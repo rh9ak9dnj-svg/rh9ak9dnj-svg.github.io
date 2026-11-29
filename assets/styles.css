@@ -421,7 +421,7 @@ details[open] { padding-bottom: 1rem; }
 
 /* ---------- partner picks (Klook affiliate) ---------- */
 
-.partner-block { margin: 0 0 2.6rem; }
+.partner-block { margin: 0 auto 2.6rem; }
 .partner-block h2 { font-size: clamp(1.25rem, 1.05rem + .8vw, 1.55rem); margin-bottom: .5rem; }
 .partner-lede { font-size: .95rem; color: var(--ink-soft); max-width: 68ch; margin: 0 0 1.1rem; }
 .partner-strip {
