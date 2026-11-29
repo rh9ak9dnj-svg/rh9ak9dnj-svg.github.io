@@ -1,0 +1,224 @@
+/* WonBack — Seoul transit pass calculator UI. Depends on assets/transit.js (window.WonBackTransit). */
+(function () {
+  'use strict';
+
+  var T = window.WonBackTransit;
+  var $ = function (sel) { return document.querySelector(sel); };
+
+  var els = {
+    days: $('#days'),
+    trips: $('#trips'),
+    fare: $('#fare'),
+    travellers: $('#travellers'),
+    climateCard: $('#climate-card'),
+    tmoneyCard: $('#tmoney-card'),
+    airport: $('#airport'),
+    climateTotal: $('#climate-total'),
+    tmoneyTotal: $('#tmoney-total'),
+    climatePerDay: $('#climate-perday'),
+    tmoneyPerDay: $('#tmoney-perday'),
+    saveAmount: $('#save-amount'),
+    saveLabel: $('#save-label'),
+    verdict: $('#verdict'),
+    verdictNote: $('#verdict-note'),
+    planList: $('#plan-list'),
+    planEmpty: $('#plan-empty'),
+    bdTransit: $('#bd-transit'),
+    bdPayg: $('#bd-payg'),
+    bdCard: $('#bd-card'),
+    bdAirport: $('#bd-airport'),
+    copy: $('#copy-plan')
+  };
+
+  // ---------- formatting ----------
+  function group(n) {
+    var s = String(Math.round(Math.abs(n)));
+    return s.replace(/\B(?=(\d{3})+(?!\d))/g, ',');
+  }
+  function won(n) { return '\u20A9' + group(n); }
+  function pct(n) { return (Math.round(n * 10) / 10).toFixed(1); }
+
+  function options() {
+    return {
+      days: T.toInt(els.days.value),
+      tripsPerDay: T.toInt(els.trips.value),
+      fare: T.toInt(els.fare.value) || T.SUBWAY_FARE,
+      travellers: T.toInt(els.travellers.value) || 1,
+      climateCard: els.climateCard.value,
+      tmoneyCard: els.tmoneyCard.value,
+      airportLeg: els.airport.value
+    };
+  }
+
+  function segmentLabel(seg, people) {
+    if (seg.kind === 'pass') {
+      return seg.days === 1 ? '1-day Climate Card' : seg.days + '-day Climate Card';
+    }
+    return seg.days === 1 ? '1 day paying per ride' : seg.days + ' days paying per ride';
+  }
+
+  function render() {
+    var o = options();
+    var r = T.compare(o);
+    var people = r.travellers;
+
+    els.climateTotal.textContent = won(r.costs.climate.total);
+    els.tmoneyTotal.textContent = won(r.costs.tmoney.total);
+    els.climatePerDay.textContent = r.days ? won(r.costs.climate.perDay) + ' a day' : '—';
+    els.tmoneyPerDay.textContent = r.days ? won(r.costs.tmoney.perDay) + ' a day' : '—';
+
+    // Verdict
+    if (!r.days) {
+      els.verdict.textContent = 'Tell us how long you are staying';
+      els.verdictNote.textContent = 'Enter the nights you will spend in Seoul and roughly how many rides a day you will take.';
+      els.saveLabel.textContent = 'Difference';
+      els.saveAmount.textContent = '—';
+    } else if (r.verdict === 'pass') {
+      els.saveLabel.textContent = 'You save with the pass';
+      els.saveAmount.textContent = won(r.savings);
+      els.verdict.textContent = 'Buy the Climate Card';
+      els.verdictNote.textContent = 'Cheaper than tapping a card for every ride, once your stay and ride pattern are taken into account.';
+    } else if (r.plan.passDays === 0) {
+      els.saveLabel.textContent = 'Nothing to save';
+      els.saveAmount.textContent = won(0);
+      els.verdict.textContent = 'Skip the pass — pay per ride';
+      els.verdictNote.textContent = 'At this many rides a day, no Seoul transit pass is cheaper than paying per ride.';
+    } else {
+      els.saveLabel.textContent = 'T-money is cheaper by';
+      els.saveAmount.textContent = won(r.savings);
+      els.verdict.textContent = 'Pay per ride instead';
+      els.verdictNote.textContent = 'A pass still leaves you paying for some days, and the extra rides do not cover it.';
+    }
+
+    // Plan
+    els.planList.innerHTML = '';
+    if (r.days) {
+      r.plan.segments.forEach(function (seg) {
+        var li = document.createElement('li');
+        var who = document.createElement('span');
+        who.className = 'who';
+        who.textContent = segmentLabel(seg);
+        var amt = document.createElement('span');
+        amt.className = 'amt';
+        amt.textContent = seg.price ? won(seg.price) : 'included';
+        li.appendChild(who);
+        li.appendChild(amt);
+        els.planList.appendChild(li);
+      });
+      if (r.plan.segments.length > 1) {
+        var totalLi = document.createElement('li');
+        var totalWho = document.createElement('span');
+        totalWho.className = 'who';
+        totalWho.textContent = 'Pass and rides together';
+        var totalAmt = document.createElement('span');
+        totalAmt.className = 'amt';
+        totalAmt.textContent = won(r.costs.climate.transit + r.costs.climate.payg);
+        totalLi.appendChild(totalWho);
+        totalLi.appendChild(totalAmt);
+        els.planList.appendChild(totalLi);
+      }
+
+      if (r.plan.passDays > 0) {
+        var note = document.createElement('li');
+        var noteText = document.createElement('span');
+        noteText.className = 'note';
+        noteText.textContent = 'Covers Seoul subway and Seoul-licensed buses only. No Shinbundang Line, GTX, or buses licensed outside Seoul.';
+        note.appendChild(noteText);
+        els.planList.appendChild(note);
+      }
+      if (o.airportLeg !== 'none') {
+        var air = document.createElement('li');
+        var airText = document.createElement('span');
+        airText.className = 'note';
+        airText.textContent = o.airportLeg === 'both'
+          ? 'Airport: arriving by AREX is paid separately, because the pass cannot be used to board at Incheon Airport. Leaving, the pass can cover the AREX all-stop train if you board inside Seoul.'
+          : 'Airport: the AREX all-stop fare to Seoul is paid separately; the pass cannot be used to board at Incheon Airport.';
+        air.appendChild(airText);
+        els.planList.appendChild(air);
+      }
+    }
+    els.planEmpty.hidden = !!r.days;
+    els.copy.disabled = !r.days;
+
+    // Climate Card breakdown
+    els.bdTransit.textContent = won(r.costs.climate.transit);
+    els.bdPayg.textContent = won(r.costs.climate.payg);
+    els.bdCard.textContent = won(r.costs.climate.cardFee);
+    els.bdAirport.textContent = won(r.costs.climate.airport);
+
+    var be = r.breakEven;
+    var hint = $('#break-even-hint');
+    if (hint) {
+      hint.textContent = be
+        ? 'Above ' + pct(be) + ' rides a day, the pass part of this plan pays for itself.'
+        : 'No pass in this plan — you are better off paying per ride.';
+    }
+  }
+
+  function copyPlan() {
+    var o = options();
+    var r = T.compare(o);
+    if (!r.days) return;
+    var lines = ['Seoul transit: Climate Card vs T-money'];
+    lines.push(r.days + ' days, about ' + r.tripsPerDay + ' rides a day, ' + r.travellers + (r.travellers === 1 ? ' traveller' : ' travellers'));
+    r.plan.segments.forEach(function (seg) { lines.push('· ' + segmentLabel(seg) + ': ' + won(seg.price)); });
+    lines.push('Climate Card total: ' + won(r.costs.climate.total) + ' (' + won(r.costs.climate.perDay) + ' a day)');
+    lines.push('T-money total: ' + won(r.costs.tmoney.total) + ' (' + won(r.costs.tmoney.perDay) + ' a day)');
+    lines.push(r.verdict === 'pass'
+      ? 'Cheaper with the Climate Card by ' + won(r.savings)
+      : 'Cheaper paying per ride by ' + won(r.savings));
+    lines.push('Fares checked 29 Nov 2026: subway ' + won(T.SUBWAY_FARE) + ', bus ' + won(T.BUS_FARE) + '. WonBack');
+
+    var text = lines.join('\n');
+    var done = function () { toast('Plan copied'); };
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(text).then(done, function () { fallbackCopy(text, done); });
+    } else {
+      fallbackCopy(text, done);
+    }
+  }
+
+  function fallbackCopy(text, done) {
+    var ta = document.createElement('textarea');
+    ta.value = text;
+    ta.setAttribute('readonly', '');
+    ta.style.position = 'fixed';
+    ta.style.opacity = '0';
+    document.body.appendChild(ta);
+    ta.select();
+    try { document.execCommand('copy'); done(); } catch (e) { /* ignore */ }
+    document.body.removeChild(ta);
+  }
+
+  var toastTimer;
+  function toast(msg) {
+    var el = $('#toast');
+    if (!el) {
+      el = document.createElement('div');
+      el.id = 'toast';
+      el.className = 'toast';
+      el.setAttribute('role', 'status');
+      document.body.appendChild(el);
+    }
+    el.textContent = msg;
+    el.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function () { el.classList.remove('show'); }, 2200);
+  }
+
+  // ---------- wiring ----------
+  [els.days, els.trips, els.travellers].forEach(function (el) {
+    el.addEventListener('input', render);
+    el.addEventListener('blur', function () {
+      var v = T.toInt(el.value);
+      if (v) el.value = group(v);
+    });
+  });
+  [els.fare, els.climateCard, els.tmoneyCard, els.airport].forEach(function (el) {
+    el.addEventListener('change', render);
+  });
+  els.copy.addEventListener('click', copyPlan);
+
+  // Start
+  render();
+})();
