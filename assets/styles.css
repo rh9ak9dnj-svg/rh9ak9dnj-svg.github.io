@@ -419,12 +419,50 @@ details[open] { padding-bottom: 1rem; }
 .tool-card p { margin: 0; font-size: .86rem; color: var(--muted); }
 .tool-card[aria-current="page"] { border-color: var(--brand); }
 
+/* ---------- partner picks (Klook affiliate) ---------- */
+
+.partner-block { margin: 0 0 2.6rem; }
+.partner-block h2 { font-size: clamp(1.25rem, 1.05rem + .8vw, 1.55rem); margin-bottom: .5rem; }
+.partner-lede { font-size: .95rem; color: var(--ink-soft); max-width: 68ch; margin: 0 0 1.1rem; }
+.partner-strip {
+  display: grid; grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1rem;
+}
+.partner-strip.three { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+@media (max-width: 860px) { .partner-strip.three { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 720px) {
+  .partner-strip, .partner-strip.three { grid-template-columns: 1fr; }
+}
+.partner-card {
+  display: flex; flex-direction: column; text-decoration: none; color: inherit;
+  background: var(--surface); border: 1px solid var(--line);
+  border-radius: var(--radius); box-shadow: var(--shadow); padding: 1.05rem 1.15rem;
+  transition: border-color .15s;
+}
+.partner-card:hover { border-color: var(--brand); }
+.partner-card .kicker {
+  display: block; font-size: .7rem; font-weight: 650; letter-spacing: .06em;
+  text-transform: uppercase; color: var(--brand-ink); margin-bottom: .3rem;
+}
+.partner-card h3 { margin: 0 0 .3rem; font-size: 1.02rem; }
+.partner-card p { margin: 0; font-size: .86rem; color: var(--muted); }
+.partner-card .meta {
+  display: block; margin-top: .55rem; font-size: .76rem;
+  color: var(--ink-soft); font-variant-numeric: tabular-nums;
+}
+.partner-card .go {
+  display: block; margin-top: .7rem; font-size: .82rem; font-weight: 650;
+  color: var(--brand-ink);
+}
+.partner-card:hover .go { color: var(--brand); }
+.disclosure { font-size: .75rem; color: var(--muted); margin: .8rem 0 0; max-width: 84ch; }
+
 @media (prefers-reduced-motion: reduce) {
   * { transition: none !important; scroll-behavior: auto !important; }
 }
 
 @media print {
-  .site-head, .site-foot, .ad-slot, .btn, .receipt-remove { display: none !important; }
+  .site-head, .site-foot, .ad-slot, .btn, .receipt-remove, .partner-block { display: none !important; }
   body { background: #fff; }
   .card { box-shadow: none; }
 }
