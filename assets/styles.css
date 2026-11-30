@@ -419,7 +419,7 @@ details[open] { padding-bottom: 1rem; }
 .tool-card p { margin: 0; font-size: .86rem; color: var(--muted); }
 .tool-card[aria-current="page"] { border-color: var(--brand); }
 
-/* ---------- partner picks (Klook affiliate) ---------- */
+/* ---------- partner picks (Klook & Trip.com affiliate) ---------- */
 
 .partner-block { margin: 0 auto 2.6rem; }
 .partner-block h2 { font-size: clamp(1.25rem, 1.05rem + .8vw, 1.55rem); margin-bottom: .5rem; }
