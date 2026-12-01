@@ -248,7 +248,7 @@
     <section class="view active" id="view-office">
       <div class="office-grid">
         <div class="stage">
-          <canvas id="scene" width="780" height="520" aria-label="도킹 1·2·3·4가 각자 책상에서 일하는 아이소메트릭 픽셀 사무실"></canvas>
+          <canvas id="scene" width="700" height="520" aria-label="도킹 1·2·3·4가 각자 책상에서 일하는 아이소메트릭 픽셀 사무실"></canvas>
           <div class="stage-hint">캐릭터나 책상을 눌러 보고서를 열어 보세요</div>
           <div class="chips" id="chips"></div>
         </div>
@@ -277,10 +277,10 @@
    ========================================================================= */
 
 const DATA_URL = "data.json";
-const W = 780, H = 520;            // 논리 캔버스 크기
+const W = 700, H = 520;            // 논리 캔버스 크기
 const HW = 28, HH = 14;            // 타일 반폭/반높이 (56x28 타일)
 const R = 11;                      // 바닥 타일 수
-const CX = 384, CY = 150;          // 바닥 위쪽 꼭짓점
+const CX = 350, CY = 150;          // 바닥 위쪽 꼭짓점
 const WALL_H = 132;                // 벽 높이
 
 let DATA = null;
@@ -634,6 +634,12 @@ function drawDesk(ctx, m, t, selected) {
   poly(ctx, [[D[0], D[1] - h], [C[0], C[1] - h], [C[0] + 2, C[1] - h - 6], [D[0] + 2, D[1] - h - 6]], "#e3c9a3");
   poly(ctx, [[B[0], B[1] - h], [C[0], C[1] - h], [C[0] + 2, C[1] - h - 6], [B[0] + 2, B[1] - h - 6]], "#d4b58c");
 
+  // 책상 앞면 이름표
+  ctx.font = '700 10px -apple-system,"Apple SD Gothic Neo","Malgun Gothic",system-ui,sans-serif';
+  ctx.textAlign = "center";
+  ctx.fillStyle = "rgba(255,252,246,.92)";
+  ctx.fillText(m.name, Math.round((B[0] + C[0]) / 2) + 2, Math.round((B[1] + C[1]) / 2) - 10);
+  ctx.textAlign = "left";
   // 서랍 손잡이
   ctx.fillStyle = "#8a6a48";
   ctx.fillRect(Math.round((D[0] + C[0]) / 2 - 6), Math.round((D[1] + C[1]) / 2 - h + 12), 12, 3);
@@ -714,17 +720,17 @@ function drawDesk(ctx, m, t, selected) {
 
 function drawCharacter(ctx, m, t, selected) {
   const { i, j } = deskGeom(m);
-  const base = [m.desk.x + 14, m.desk.y - 20];   // 책상 중앙 뒤쪽 (발은 책상에 가림)
-  const px = 5;
+  const base = [m.desk.x + 13, m.desk.y - 26];   // 책상 중앙 뒤쪽 (발은 책상에 가림)
+  const px = 4;
   const bob = Math.round(Math.abs(Math.sin(t / 620)) * 1.6);
   const kind = m.sprite;
   const gridW = SPRITES[kind][0].length * px;
   const x = Math.round(base[0] - gridW / 2);
-  const y = Math.round(base[1] - 50 - bob);
+  const y = Math.round(base[1] - 41 - bob);
 
   // 의자 등받이 (캐릭터 어깨 뒤로 살짝 보이게)
-  roundRect(ctx, base[0] - 31, base[1] - 52, 62, 48, 11, "#c3ccd5");
-  roundRect(ctx, base[0] - 25, base[1] - 44, 50, 32, 8, "#aab5c0");
+  roundRect(ctx, base[0] - 28, base[1] - 46, 56, 42, 10, "#c3ccd5");
+  roundRect(ctx, base[0] - 22, base[1] - 39, 44, 28, 7, "#aab5c0");
 
   // 그림자
   shadow(ctx, base[0], base[1] + 2, 22, 8, selected ? 0.2 : 0.12);
@@ -735,7 +741,7 @@ function drawCharacter(ctx, m, t, selected) {
   const frame = Math.floor(t / 170) % 2;
   const handColor = m.colorDark;
   ctx.fillStyle = handColor;
-  const hy = y + 25 + (frame ? 0 : 2);
+  const hy = y + 21 + (frame ? 0 : 2);
   ctx.fillRect(x - 4, hy, 4, 6);
   ctx.fillRect(x + gridW, hy + (frame ? 2 : 0), 4, 6);
   // 타자 스파클
@@ -839,7 +845,7 @@ function drawScene(ctx, t) {
   ctx.fillStyle = "rgba(255,236,186,.55)";
   for (let k = 0; k < 6; k++) {
     const ph = ((t / 2600) + k / 6) % 1;
-    const dx = 170 + k * 76 + Math.sin(ph * 6 + k) * 6;
+    const dx = 150 + k * 70 + Math.sin(ph * 6 + k) * 6;
     const dy = 200 + Math.cos(ph * 5 + k) * 40 - ph * 20;
     ctx.globalAlpha = 0.5 * Math.sin(ph * Math.PI);
     ctx.fillRect(Math.round(dx), Math.round(dy), 2, 2);
