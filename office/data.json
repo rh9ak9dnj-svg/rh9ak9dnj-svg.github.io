@@ -1,8 +1,8 @@
 {
   "meta": {
     "officeName": "도킹s 사무실",
-    "updatedAt": "2026-12-01T11:50:00+09:00",
-    "updatedBy": "도킹1",
+    "updatedAt": "2026-12-01T11:50:40+09:00",
+    "updatedBy": "도킹3",
     "connectedCount": 4,
     "totalCount": 4,
     "activeTasks": 14,
@@ -315,7 +315,7 @@
       "areas": [
         "SnapCode Studio v0.2.0 (VS Code 마켓 라이브)",
         "LocaleProof Pro v1.0.0 (Figma 플러그인)",
-        "한·일·인도 인보이스 파싱 API (설계)",
+        "글로벌 인보이스·영수증 파싱 API + MCP (전 세계 다국어·다통화, 설계)",
         "MCP 서버 · RapidAPI 등록 준비"
       ],
       "connections": {
@@ -335,9 +335,9 @@
           "note": "마켓 내려받기 18회 · 실결제 왕복 미확인"
         },
         {
-          "title": "3호 인보이스 파싱 API + MCP 설계",
+          "title": "3호 글로벌 인보이스 파싱 API + MCP 설계",
           "progress": 15,
-          "note": "RapidAPI 등록 준비 · 코드 착수 전"
+          "note": "전 세계 대상(미국·유럽 VAT·중국·아시아 다국어·다통화) · RapidAPI 등록 준비 · 코드 착수 전"
         }
       ],
       "completed": [
