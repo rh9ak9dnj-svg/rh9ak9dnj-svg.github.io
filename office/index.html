@@ -1116,7 +1116,8 @@ document.getElementById("tabs").addEventListener("click", (e) => {
 /* ---------- 데이터 ---------- */
 async function loadData(force) {
   try {
-    const res = await fetch(DATA_URL + (force ? "?v=" + Date.now() : ""), { cache: force ? "no-store" : "default" });
+    // 캐시된 옛 데이터가 보이지 않도록 항상 새로 받는다
+    const res = await fetch(DATA_URL + "?v=" + Date.now(), { cache: "no-store" });
     if (!res.ok) throw new Error("HTTP " + res.status);
     const json = await res.json();
     if (!json || !Array.isArray(json.members)) throw new Error("형식 오류");
