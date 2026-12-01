@@ -1,0 +1,12 @@
+<!doctype html><html lang="ko"><head><meta charset="utf-8"><title>뷰포트 검증 프레임</title>
+<style>html,body{margin:0;background:#2a2724;display:grid;justify-items:center;align-items:start}iframe{border:0;background:#fff;display:block}</style>
+</head><body>
+<iframe id="f" title="검증 프레임"></iframe>
+<script>
+  var q = new URLSearchParams(location.search);
+  var w = parseInt(q.get("w") || "390", 10), h = parseInt(q.get("h") || "844", 10);
+  var f = document.getElementById("f");
+  f.style.width = w + "px"; f.style.height = h + "px";
+  f.src = "index.html" + (location.hash || "");
+</script>
+</body></html>
