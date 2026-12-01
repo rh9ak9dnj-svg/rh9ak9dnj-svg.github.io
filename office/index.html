@@ -981,7 +981,7 @@ function fmtTime(s) {
   const d = new Date(s);
   if (isNaN(d)) return s;
   const p = n => String(n).padStart(2, "0");
-  return `${String(d.getFullYear()).slice(2)}-${p(d.getMonth() + 1)}-${p(d.getDate())} ${p(d.getHours())}:${p(d.getMinutes())}`;
+  return `${d.getFullYear()}-${p(d.getMonth() + 1)}-${p(d.getDate())} ${p(d.getHours())}:${p(d.getMinutes())}`;
 }
 
 function selectMember(id, scroll) {
