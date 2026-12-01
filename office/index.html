@@ -936,7 +936,7 @@ function panelHTML() {
       <div class="mood">책상 위 캐릭터를 누르면 담당 영역·진행 업무·최근 보고·개선 포인트가 열립니다.</div>
       <div class="sec-title">전체 요약</div>
       <ul class="clean">
-        <li>연동 완료 <b>${DATA.meta.connectedCount} / ${DATA.meta.totalCount}</b> · 3종(GitHub·Google·네이버 메일)</li>
+        <li>연동 완료 <b>${connCount().ok} / ${connCount().total}</b> · 3종(GitHub·Google·네이버 메일)</li>
         <li>활성 업무 <b>${active}건</b> · 마지막 갱신 <b>${fmtTime(DATA.meta.updatedAt)}</b> (${DATA.meta.updatedBy})</li>
         <li>이 화면은 office/data.json만 커밋하면 자동으로 갱신됩니다.</li>
       </ul>
@@ -1019,12 +1019,19 @@ function selectMember(id, scroll) {
 $("#scrim").addEventListener("click", () => selectMember(null, false));
 
 /* ---------- 상단 통계 / 칩 ---------- */
+function connCount() {
+  if (!DATA) return { ok: 0, total: 0 };
+  const ok = DATA.members.filter(m => m.connections && m.connections.github && m.connections.google && m.connections.naver).length;
+  return { ok, total: DATA.members.length };
+}
+
 function renderStats() {
   const el = $("#stats");
   if (!DATA) { el.innerHTML = '<div class="stat">데이터 불러오는 중…</div>'; return; }
   const active = DATA.members.reduce((s, x) => s + (x.current ? x.current.length : 0), 0);
+  const cc = connCount();
   el.innerHTML = `
-    <div class="stat"><span class="dot"></span> 연동 완료 <b>${DATA.meta.connectedCount}/${DATA.meta.totalCount}</b></div>
+    <div class="stat"><span class="dot"></span> 연동 완료 <b>${cc.ok}/${cc.total}</b></div>
     <div class="stat">활성 업무 <b>${active}</b>건</div>
     <div class="stat">마지막 업데이트 <b>${fmtTime(DATA.meta.updatedAt)}</b></div>
     <div class="stat">갱신 <b>${DATA.meta.updatedBy}</b></div>`;
@@ -1065,7 +1072,7 @@ function renderBoard() {
           <tbody>${rows}</tbody>
         </table>
       </div>
-      <p class="note" style="margin-top:10px">연동 3종: ${Object.values(DATA.connections).join(" · ")} · 전원 완료 ${DATA.meta.connectedCount}/${DATA.meta.totalCount}</p>
+      <p class="note" style="margin-top:10px">연동 3종: ${Object.values(DATA.connections).join(" · ")} · 전원 완료 ${connCount().ok}/${connCount().total}</p>
     </div>`;
 }
 
