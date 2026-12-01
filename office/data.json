@@ -1,8 +1,8 @@
 {
  "meta": {
   "officeName": "도킹s 사무실",
-  "updatedAt": "2026-12-01T12:02:24+09:00",
-  "updatedBy": "도킹2",
+  "updatedAt": "2026-12-01T12:04:00+09:00",
+  "updatedBy": "도킹3",
   "connectedCount": 4,
   "totalCount": 4,
   "activeTasks": 16,
@@ -107,15 +107,6 @@
    "urgency": "보통",
    "due": "확인",
    "copyPrompt": "11월 23일 Vooy 로그인이랑 11월 24일 복구 정보 변경 알림이 내가 한 건지 확인해줘. 아니면 바로 비밀번호부터 바꿔줘."
-  },
-  {
-   "id": "pa09",
-   "owner": "도킹3",
-   "title": "LocaleProof Pro v1.0.0 출시 방식 결정",
-   "detail": "빌드·검증 완료. 영어 UI + Polar($19/$29) 연결 후 Figma Community에 바로 게시할지, 한국어로 먼저 테스트할지 선택.",
-   "urgency": "보통",
-   "due": "결정",
-   "copyPrompt": "LocaleProof Pro 1.0.0 출시 방식을 정하자. 영어 UI에 Polar 19달러·29달러 붙여서 Figma Community에 바로 올리는 쪽이랑 한국어로 먼저 테스트하는 쪽, 장단점 짧게 비교해줘."
   },
   {
    "id": "pa10",
@@ -345,7 +336,7 @@
     "y": 370
    },
    "role": "글로벌 개발 툴 (VS Code · Figma)",
-   "mood": "1호 라이브 · 2호 선택 대기",
+   "mood": "1호 라이브 · 2호 영문+Polar 완료",
    "areas": [
     "SnapCode Studio v0.2.0 (VS Code 마켓 라이브)",
     "LocaleProof Pro v1.0.0 (Figma 플러그인)",
@@ -359,9 +350,9 @@
    },
    "current": [
     {
-     "title": "LocaleProof Pro v1.0.0 게시 마무리",
-     "progress": 85,
-     "note": "manifest id 교체 · 영어 UI·Polar 실연동 선택 대기"
+     "title": "LocaleProof Pro v1.0.0",
+     "progress": 95,
+     "note": "영어 UI 전환·Polar($19/$29) 실연동·139/139 검증 완료 · Figma 데스크톱 manifest id 교체 및 게시 대기"
     },
     {
      "title": "SnapCode 데스크톱 왕복 테스트",
@@ -375,9 +366,9 @@
     }
    ],
    "completed": [
+    "12-01 12:01 LocaleProof Pro v1.0.0 영어 UI + Polar($19/$29) 실연동 · 139/139 통과",
     "12-01 08:26 통합 본부 01·02·03에 도킹3 현황·검수 보강 반영",
-    "11-30 15:11 SnapCode Studio v0.2.0 마켓 공개 · Polar $9 연동 · 테스트 121개",
-    "11-30 LocaleProof Pro v1.0.0 검증 137/137 · 배포 패키지 완성"
+    "11-30 15:11 SnapCode Studio v0.2.0 마켓 공개 · Polar $9 연동 · 테스트 121개"
    ],
    "improve": [
     "LocaleProof manifest id 교체 후 Figma Community 리스팅 게시",
