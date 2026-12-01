@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="ko">
+<head><meta charset="utf-8"><title>layout test 390 / 360 / 1440</title>
+<style>body{margin:0;background:#2b2622;color:#eee;font:12px/1.4 monospace}iframe{border:0;background:#fff;display:block}#out{padding:10px;white-space:pre-wrap}</style>
+</head>
+<body>
+<div style="display:flex;gap:12px;padding:12px;align-items:flex-start">
+  <iframe id="m390" width="390" height="844" title="390"></iframe>
+  <iframe id="m360" width="360" height="844" title="360"></iframe>
+  <iframe id="p" width="1440" height="900" title="1440"></iframe>
+</div>
+<pre id="out">loading…</pre>
+<script>
+function wait(f){return new Promise(function(r){ if(f.contentDocument && f.contentDocument.readyState==='complete' && f.contentDocument.querySelector('.hot')){r(true);} else { f.addEventListener('load', function(){ setTimeout(function(){r(true);},1200); }, {once:true}); } });}
+function measure(f){
+  var w=f.contentWindow, d=f.contentDocument;
+  var iw=w.innerWidth, sw=d.documentElement.scrollWidth;
+  var bad=[];
+  var all=d.querySelectorAll('body *');
+  for (var i=0;i<all.length;i++){
+    var el=all[i], r=el.getBoundingClientRect();
+    if (r.width===0&&r.height===0) continue;
+    if (r.right>iw+0.6 || r.left<-0.6) bad.push(el.tagName.toLowerCase()+'.'+(el.className||'')+' '+Math.round(r.left)+'~'+Math.round(r.right));
+    if (bad.length>10) break;
+  }
+  return {innerWidth:iw, scrollWidth:sw, overflow:sw-iw, offenders:bad};
+}
+(async function(){
+  var q=Date.now();
+  var ids=['m390','m360','p']; var res={};
+  ids.forEach(function(id){ var f=document.getElementById(id); f.src='index.html?v='+q+'-'+id; });
+  await wait(document.getElementById('m390'));
+  await wait(document.getElementById('m360'));
+  await wait(document.getElementById('p'));
+  await new Promise(function(r){setTimeout(r,1500);});
+  res.m390=measure(document.getElementById('m390'));
+  res.m360=measure(document.getElementById('m360'));
+  res.p1440=measure(document.getElementById('p'));
+  window.__res=res;
+  document.getElementById('out').textContent=JSON.stringify(res,null,1);
+})();
+</script>
+</body>
+</html>
