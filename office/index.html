@@ -97,7 +97,7 @@
   }
   #scene{display:block;width:100%;height:auto;touch-action:manipulation;cursor:default}
   .stage-hint{
-    position:absolute;left:12px;bottom:10px;font-size:11.5px;color:#8b7f70;background:rgba(255,253,249,.86);
+    position:absolute;right:10px;top:10px;font-size:11.5px;color:#8b7f70;background:rgba(255,253,249,.86);
     border:1px solid var(--line);border-radius:8px;padding:3px 8px;pointer-events:none;
   }
   .chips{display:flex;gap:6px;flex-wrap:wrap;padding:10px 12px;border-top:2px solid var(--line);background:#fffdf8}
@@ -248,7 +248,7 @@
     <section class="view active" id="view-office">
       <div class="office-grid">
         <div class="stage">
-          <canvas id="scene" width="960" height="520" aria-label="도킹 1·2·3·4가 각자 책상에서 일하는 아이소메트릭 픽셀 사무실"></canvas>
+          <canvas id="scene" width="780" height="520" aria-label="도킹 1·2·3·4가 각자 책상에서 일하는 아이소메트릭 픽셀 사무실"></canvas>
           <div class="stage-hint">캐릭터나 책상을 눌러 보고서를 열어 보세요</div>
           <div class="chips" id="chips"></div>
         </div>
@@ -277,10 +277,10 @@
    ========================================================================= */
 
 const DATA_URL = "data.json";
-const W = 960, H = 520;            // 논리 캔버스 크기
+const W = 780, H = 520;            // 논리 캔버스 크기
 const HW = 28, HH = 14;            // 타일 반폭/반높이 (56x28 타일)
 const R = 11;                      // 바닥 타일 수
-const CX = 480, CY = 152;          // 바닥 위쪽 꼭짓점
+const CX = 384, CY = 150;          // 바닥 위쪽 꼭짓점
 const WALL_H = 132;                // 벽 높이
 
 let DATA = null;
@@ -714,17 +714,17 @@ function drawDesk(ctx, m, t, selected) {
 
 function drawCharacter(ctx, m, t, selected) {
   const { i, j } = deskGeom(m);
-  const base = iso(i + 0.4, j - 0.05);   // 책상 뒤쪽, 화면상 책상 중앙
+  const base = [m.desk.x + 13, m.desk.y - 34];   // 책상 중앙 뒤쪽
   const px = 4;
   const bob = Math.round(Math.abs(Math.sin(t / 620)) * 1.6);
   const kind = m.sprite;
   const gridW = SPRITES[kind][0].length * px;
   const x = Math.round(base[0] - gridW / 2);
-  const y = Math.round(base[1] - 40 - bob);
+  const y = Math.round(base[1] - 42 - bob);
 
   // 의자 등받이 (캐릭터 어깨 뒤로 살짝 보이게)
-  roundRect(ctx, base[0] - 27, base[1] - 40, 54, 34, 9, "#c3ccd5");
-  roundRect(ctx, base[0] - 22, base[1] - 33, 44, 22, 7, "#aab5c0");
+  roundRect(ctx, base[0] - 27, base[1] - 44, 54, 40, 9, "#c3ccd5");
+  roundRect(ctx, base[0] - 22, base[1] - 37, 44, 26, 7, "#aab5c0");
 
   // 그림자
   shadow(ctx, base[0], base[1] + 2, 22, 8, selected ? 0.2 : 0.12);
@@ -839,7 +839,7 @@ function drawScene(ctx, t) {
   ctx.fillStyle = "rgba(255,236,186,.55)";
   for (let k = 0; k < 6; k++) {
     const ph = ((t / 2600) + k / 6) % 1;
-    const dx = 260 + k * 88 + Math.sin(ph * 6 + k) * 6;
+    const dx = 170 + k * 76 + Math.sin(ph * 6 + k) * 6;
     const dy = 200 + Math.cos(ph * 5 + k) * 40 - ph * 20;
     ctx.globalAlpha = 0.5 * Math.sin(ph * Math.PI);
     ctx.fillRect(Math.round(dx), Math.round(dy), 2, 2);
