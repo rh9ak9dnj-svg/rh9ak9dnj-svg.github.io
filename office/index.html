@@ -278,8 +278,8 @@
 
 const DATA_URL = "data.json";
 const W = 700, H = 520;            // 논리 캔버스 크기
-const HW = 28, HH = 14;            // 타일 반폭/반높이 (56x28 타일)
-const R = 11;                      // 바닥 타일 수
+const HW = 26, HH = 13;            // 타일 반폭/반높이 (52x26 타일)
+const R = 12;                      // 바닥 타일 수
 const CX = 350, CY = 150;          // 바닥 위쪽 꼭짓점
 const WALL_H = 132;                // 벽 높이
 
@@ -615,139 +615,139 @@ function deskGeom(m) {
 
 function drawDesk(ctx, m, t, selected) {
   const { i, j } = deskGeom(m);
-  const w = 1.9, d = 1.0, h = 28;
+  const w = 2.2, d = 1.0, h = 18, tt = 4;         // 폭·깊이·상판 높이·상판 두께
   const A = iso(i, j), B = iso(i + w, j), C = iso(i + w, j + d), D = iso(i, j + d);
+  const at = (p, dz) => [p[0], p[1] - dz];
 
-  // 그림자
-  shadow(ctx, (A[0] + C[0]) / 2 + 4, (A[1] + C[1]) / 2 + 6, 58, 22, 0.14);
-
-  // 선택 표시
+  // 그림자 · 선택 표시
+  shadow(ctx, (A[0] + C[0]) / 2 + 8, (A[1] + C[1]) / 2 + 12, 62, 20, 0.13);
   if (selected) {
-    poly(ctx, [[A[0], A[1] + 3], [B[0], B[1] + 3], [C[0], C[1] + 3], [D[0], D[1] + 3]], "rgba(230,87,79,.20)");
+    const g = [at(A, -3), at(B, -3), at(C, -3), at(D, -3)];
+    poly(ctx, [[g[3][0] + 4, g[3][1]], [g[0][0] + 4, g[0][1]], [g[1][0] + 4, g[1][1]], [g[2][0] + 4, g[2][1]]], "rgba(230,87,79,.16)");
   }
 
-  // 상판 아래 서랍장
-  poly(ctx, [D, C, [C[0], C[1] - h + 6], [D[0], D[1] - h + 6]], "#c49a72");
-  poly(ctx, [B, C, [C[0], C[1] - h + 6], [B[0], B[1] - h + 6]], "#ab7f5b");
-  // 상판
-  poly(ctx, [[A[0], A[1] - h], [B[0], B[1] - h], [C[0], C[1] - h], [D[0], D[1] - h]], "#efd9b8");
-  poly(ctx, [[D[0], D[1] - h], [C[0], C[1] - h], [C[0] + 2, C[1] - h - 6], [D[0] + 2, D[1] - h - 6]], "#e3c9a3");
-  poly(ctx, [[B[0], B[1] - h], [C[0], C[1] - h], [C[0] + 2, C[1] - h - 6], [B[0] + 2, B[1] - h - 6]], "#d4b58c");
-
-  // 책상 앞면 이름표
-  ctx.font = '700 10px -apple-system,"Apple SD Gothic Neo","Malgun Gothic",system-ui,sans-serif';
-  ctx.textAlign = "center";
-  ctx.fillStyle = "rgba(255,252,246,.92)";
-  ctx.fillText(m.name, Math.round((B[0] + C[0]) / 2) + 2, Math.round((B[1] + C[1]) / 2) - 8);
-  ctx.textAlign = "left";
-  // 서랍 손잡이
-  ctx.fillStyle = "#8a6a48";
-  ctx.fillRect(Math.round((D[0] + C[0]) / 2 - 6), Math.round((D[1] + C[1]) / 2 - h + 12), 12, 3);
-
-  // 듀얼 모니터
-  const mh = 17, base = h + 7;
-  const scr = (i0, i1) => {
-    const p0 = iso(i0, j + 0.22), p1 = iso(i1, j + 0.22);
-    const y0 = p0[1] - base, y1 = p1[1] - base;
-    // 스탠드
-    ctx.fillStyle = "#4d453d";
-    ctx.fillRect(Math.round((p0[0] + p1[0]) / 2 - 2), Math.round(y0), 4, 10);
-    ctx.fillRect(Math.round((p0[0] + p1[0]) / 2 - 7), Math.round(y0 + 9), 14, 3);
-    // 프레임
-    poly(ctx, [[p0[0], y0 - mh], [p1[0], y1 - mh], [p1[0], y1], [p0[0], y0]], "#3b3630");
-    // 화면
-    poly(ctx, [[p0[0] + 2, y0 - mh + 2], [p1[0] - 2, y1 - mh + 2], [p1[0] - 2, y1 - 3], [p0[0] + 2, y0 - 3]], "#243c4f");
-    return { x0: p0[0], y0: y0 - mh, x1: p1[0], y1: y1 };
+  // 다리 (뒤 → 앞)
+  const leg = (p, col) => {
+    const x = Math.round(p[0] - 3), yTop = Math.round(p[1] - h);
+    ctx.fillStyle = col; ctx.fillRect(x, yTop, 6, h + 7);
+    ctx.fillStyle = "rgba(60,40,20,.16)"; ctx.fillRect(x + 4, yTop, 2, h + 7);
   };
-  const s1 = scr(i + 0.22, i + 0.85);
-  const s2 = scr(i + 1.05, i + 1.68);
-  // 화면 코드 라인 (깜빡임)
-  const blink = (Math.sin(t / 420) > 0) ? 1 : 0.55;
-  ctx.globalAlpha = 0.75 * blink;
-  ctx.fillStyle = "#7fd0e8";
-  for (let k = 0; k < 5; k++) {
-    const y = s1.y0 + 6 + k * 3.4;
-    ctx.fillRect(Math.round(s1.x0 + 4 + (k % 2) * 3), Math.round(y), Math.round((s1.x1 - s1.x0) * (0.35 + (k % 3) * 0.18)), 2);
-  }
-  for (let k = 0; k < 4; k++) {
-    const y = s2.y0 + 6 + k * 3.6;
-    ctx.fillRect(Math.round(s2.x0 + 4), Math.round(y), Math.round((s2.x1 - s2.x0) * (0.5 - (k % 2) * 0.2)), 2);
+  leg(A, "#9c7752"); leg(B, "#8f6c49"); leg(D, "#8f6c49");
+
+  // 상판 아래쪽 면(두께)
+  poly(ctx, [at(D, h), at(C, h), at(C, h - tt), at(D, h - tt)], "#cba57a");
+  poly(ctx, [at(B, h), at(C, h), at(C, h - tt), at(B, h - tt)], "#b28c60");
+  // 상판 윗면
+  poly(ctx, [at(A, h), at(B, h), at(C, h), at(D, h)], "#f2ddba");
+  // 앞 다리
+  leg(C, "#9c7752");
+
+  // 듀얼 모니터 (양 끝, 가운데는 캐릭터 자리)
+  const mh = 12, stand = 3;
+  const mon = (i0, i1) => {
+    const p0 = iso(i0, j + 0.3), p1 = iso(i1, j + 0.3);
+    const baseY0 = p0[1] - h - tt, baseY1 = p1[1] - h - tt;
+    const cx = Math.round((p0[0] + p1[0]) / 2);
+    ctx.fillStyle = "#4c443c";
+    ctx.fillRect(cx - 2, Math.round(baseY0 - stand), 4, stand + 2);
+    ctx.fillRect(cx - 7, Math.round(baseY0 - 1), 14, 3);
+    const topY0 = baseY0 - stand - mh, topY1 = baseY1 - stand - mh;
+    poly(ctx, [[p0[0], topY0 - 2], [p1[0], topY1 - 2], [p1[0], baseY1 - 1], [p0[0], baseY0 - 1]], "#3f3931");
+    poly(ctx, [[p0[0] + 2, topY0 + 1], [p1[0] - 2, topY1 + 1], [p1[0] - 2, baseY1 - 4], [p0[0] + 2, baseY0 - 4]], "#25405a");
+    return { x0: p0[0] + 3, y0: topY0 + 2, x1: p1[0] - 3, y1: baseY1 - 5 };
+  };
+  const s1 = mon(i + 0.05, i + 0.85);
+  const s2 = mon(i + 1.35, i + 2.15);
+
+  // 화면 내용 (깜빡임)
+  const blink = 0.55 + 0.45 * (Math.sin(t / 380 + (m.id === "d2" ? 1 : 0)) * 0.5 + 0.5);
+  ctx.globalAlpha = blink;
+  for (let k = 0; k < 3; k++) {
+    ctx.fillStyle = "#8fd6ea";
+    ctx.fillRect(Math.round(s1.x0 + 2), Math.round(s1.y0 + 3 + k * 3), Math.round((s1.x1 - s1.x0) * (0.4 + (k % 2) * 0.25)), 2);
+    ctx.fillRect(Math.round(s2.x0 + 2), Math.round(s2.y0 + 3 + k * 3), Math.round((s2.x1 - s2.x0) * (0.55 - (k % 2) * 0.2)), 2);
   }
   ctx.globalAlpha = 1;
-  poly(ctx, [[s1.x0 + 2, s1.y0 + 2], [s1.x1 - 2, s1.y1 + 2], [s1.x1 - 2, s1.y1 - 3], [s1.x0 + 2, s1.y0 - 3]], "rgba(120,200,230,.16)");
-  poly(ctx, [[s2.x0 + 2, s2.y0 + 2], [s2.x1 - 2, s2.y1 + 2], [s2.x1 - 2, s2.y1 - 3], [s2.x0 + 2, s2.y0 - 3]], "rgba(120,200,230,.16)");
 
-  // 키보드
-  const kb = iso(i + 0.55, j + 0.62);
-  ctx.fillStyle = "#e7e0d4";
-  ctx.fillRect(Math.round(kb[0]), Math.round(kb[1] - h - 4), 34, 8);
-  ctx.fillStyle = "#cfc6b7";
-  ctx.fillRect(Math.round(kb[0] + 2), Math.round(kb[1] - h - 2), 30, 2);
+  // 키보드 · 마우스
+  const kb = iso(i + 0.95, j + 0.66);
+  ctx.fillStyle = "#eae2d5";
+  ctx.fillRect(Math.round(kb[0]), Math.round(kb[1] - h - tt - 3), 26, 6);
+  ctx.fillStyle = "#cfc4b3";
+  ctx.fillRect(Math.round(kb[0] + 2), Math.round(kb[1] - h - tt - 1), 22, 2);
+  ctx.fillStyle = "#e2d8c8";
+  ctx.fillRect(Math.round(kb[0] + 30), Math.round(kb[1] - h - tt - 3), 6, 5);
 
-  // 머그컵 (도킹1)
+  // 책상 위 소품
   if (m.id === "d1") {
-    const mg = iso(i + 1.62, j + 0.62);
-    ctx.fillStyle = "#f6f1e7"; ctx.fillRect(Math.round(mg[0]), Math.round(mg[1] - h - 10), 9, 10);
-    ctx.fillStyle = "#c96b5c"; ctx.fillRect(Math.round(mg[0]), Math.round(mg[1] - h - 10), 9, 3);
-    ctx.fillStyle = "rgba(255,255,255,.8)";
-    const ph = (t / 1100) % 1;
-    ctx.globalAlpha = 0.5 * (1 - ph);
-    ctx.fillRect(Math.round(mg[0] + 3), Math.round(mg[1] - h - 14 - ph * 10), 2, 3);
+    const mg = iso(i + 1.85, j + 0.62);
+    ctx.fillStyle = "#f7f2e8"; ctx.fillRect(Math.round(mg[0]), Math.round(mg[1] - h - tt - 8), 8, 8);
+    ctx.fillStyle = "#c96b5c"; ctx.fillRect(Math.round(mg[0]), Math.round(mg[1] - h - tt - 8), 8, 2);
+    const ph = (t / 1200) % 1;
+    ctx.globalAlpha = 0.55 * (1 - ph);
+    ctx.fillStyle = "#fff";
+    ctx.fillRect(Math.round(mg[0] + 3), Math.round(mg[1] - h - tt - 12 - ph * 9), 2, 3);
     ctx.globalAlpha = 1;
   }
-  // 서류 더미 (도킹2)
   if (m.id === "d2") {
-    const pp = iso(i + 1.55, j + 0.6);
-    ctx.fillStyle = "#fffdf7"; ctx.fillRect(Math.round(pp[0]), Math.round(pp[1] - h - 6), 16, 6);
-    ctx.fillStyle = "#ffd9a8"; ctx.fillRect(Math.round(pp[0] + 1), Math.round(pp[1] - h - 9), 14, 4);
+    const pp = iso(i + 1.8, j + 0.58);
+    ctx.fillStyle = "#fffdf7"; ctx.fillRect(Math.round(pp[0]), Math.round(pp[1] - h - tt - 5), 14, 5);
+    ctx.fillStyle = "#ffd9a8"; ctx.fillRect(Math.round(pp[0] + 1), Math.round(pp[1] - h - tt - 8), 12, 3);
   }
-  // 작은 화분 (도킹3)
   if (m.id === "d3") {
-    const pl = iso(i + 1.62, j + 0.55);
-    ctx.fillStyle = "#c98a63"; ctx.fillRect(Math.round(pl[0]), Math.round(pl[1] - h - 8), 8, 8);
-    ctx.fillStyle = "#59a862"; ctx.fillRect(Math.round(pl[0] + 1), Math.round(pl[1] - h - 14), 6, 6);
+    const pl = iso(i + 1.85, j + 0.6);
+    ctx.fillStyle = "#c98a63"; ctx.fillRect(Math.round(pl[0]), Math.round(pl[1] - h - tt - 7), 7, 7);
+    ctx.fillStyle = "#59a862"; ctx.fillRect(Math.round(pl[0] + 1), Math.round(pl[1] - h - tt - 12), 5, 5);
   }
-  // 노트북 (도킹4)
   if (m.id === "d4") {
-    const nb = iso(i + 1.5, j + 0.58);
-    ctx.fillStyle = "#cfd6df"; ctx.fillRect(Math.round(nb[0]), Math.round(nb[1] - h - 4), 20, 4);
-    ctx.fillStyle = "#9aa6b4"; ctx.fillRect(Math.round(nb[0] + 18), Math.round(nb[1] - h - 14), 3, 11);
-    ctx.fillStyle = "#7fd0e8"; ctx.fillRect(Math.round(nb[0] + 12), Math.round(nb[1] - h - 12), 6, 6);
+    const nb = iso(i + 1.75, j + 0.55);
+    ctx.fillStyle = "#cfd6df"; ctx.fillRect(Math.round(nb[0]), Math.round(nb[1] - h - tt - 4), 17, 4);
+    ctx.fillStyle = "#9aa6b4"; ctx.fillRect(Math.round(nb[0] + 15), Math.round(nb[1] - h - tt - 12), 3, 9);
+    ctx.fillStyle = "#8fd6ea"; ctx.fillRect(Math.round(nb[0] + 10), Math.round(nb[1] - h - tt - 11), 5, 5);
   }
 
-  return { i, j, w, d, h };
+  // 이름표 (바닥 앞쪽)
+  ctx.font = '700 10px -apple-system,"Apple SD Gothic Neo","Malgun Gothic",system-ui,sans-serif';
+  ctx.textAlign = "center";
+  ctx.fillStyle = "rgba(90,68,45,.45)";
+  ctx.fillText(m.name, Math.round(C[0]) - 2, Math.round(C[1]) + 15);
+  ctx.fillStyle = "rgba(255,252,246,.95)";
+  ctx.fillText(m.name, Math.round(C[0]) - 2, Math.round(C[1]) + 14);
+  ctx.textAlign = "left";
 }
 
 function drawCharacter(ctx, m, t, selected) {
   const { i, j } = deskGeom(m);
-  const base = [m.desk.x + 13, m.desk.y - 38];   // 책상 중앙 뒤쪽 (발은 책상에 가림)
   const px = 4;
-  const bob = Math.round(Math.abs(Math.sin(t / 620)) * 1.6);
+  const base = [m.desk.x + 22, m.desk.y - 4];    // 책상 앞 중앙, 발은 상판 뒤로
+  const bob = Math.round(Math.abs(Math.sin(t / 640)) * 1.5);
   const kind = m.sprite;
   const gridW = SPRITES[kind][0].length * px;
   const x = Math.round(base[0] - gridW / 2);
   const y = Math.round(base[1] - 41 - bob);
 
-  // 의자 등받이 (캐릭터 어깨 뒤로 살짝 보이게)
-  roundRect(ctx, base[0] - 28, base[1] - 46, 56, 42, 10, "#c3ccd5");
-  roundRect(ctx, base[0] - 22, base[1] - 39, 44, 28, 7, "#aab5c0");
-
-  // 그림자
-  shadow(ctx, base[0], base[1] + 2, 22, 8, selected ? 0.2 : 0.12);
+  // 좌석 그림자
+  shadow(ctx, base[0], base[1] + 1, 24, 8, selected ? 0.22 : 0.13);
 
   drawSprite(ctx, kind, m, px, x, y);
 
-  // 타이핑 손 (2프레임)
-  const frame = Math.floor(t / 170) % 2;
-  const handColor = m.colorDark;
-  ctx.fillStyle = handColor;
+  // 타이핑 손
+  const frame = Math.floor(t / 180) % 2;
+  ctx.fillStyle = m.colorDark;
   const hy = y + 21 + (frame ? 0 : 2);
   ctx.fillRect(x - 4, hy, 4, 6);
   ctx.fillRect(x + gridW, hy + (frame ? 2 : 0), 4, 6);
-  // 타자 스파클
   if (frame) {
     ctx.fillStyle = "#ffd479";
-    ctx.fillRect(x + gridW / 2 - 1, hy + 11, 4, 2);
+    ctx.fillRect(x + gridW / 2 - 2, hy + 11, 4, 2);
+  }
+  // 선택 링
+  if (selected) {
+    ctx.strokeStyle = "rgba(230,87,79,.55)";
+    ctx.lineWidth = 2;
+    ctx.beginPath();
+    ctx.ellipse(base[0], base[1] + 2, 30, 11, 0, 0, Math.PI * 2);
+    ctx.stroke();
   }
   return { x, y, base, gridW };
 }
@@ -755,8 +755,8 @@ function drawCharacter(ctx, m, t, selected) {
 function drawBubble(ctx, m, t, charInfo) {
   const text = m.mood || "";
   if (!text) return;
-  const padX = 9, padY = 7, maxW = 156;
-  ctx.font = '600 12px -apple-system,"Apple SD Gothic Neo","Malgun Gothic",system-ui,sans-serif';
+  const padX = 8, padY = 6, maxW = 128;
+  ctx.font = '700 11.5px -apple-system,"Apple SD Gothic Neo","Malgun Gothic",system-ui,sans-serif';
   // 줄바꿈
   const words = text.split(" ");
   const lines = [];
@@ -767,7 +767,7 @@ function drawBubble(ctx, m, t, charInfo) {
     else cur = test;
   }
   if (cur) lines.push(cur);
-  const lh = 15;
+  const lh = 14;
   let tw = 0;
   for (const l of lines) tw = Math.max(tw, ctx.measureText(l).width);
   const bw = Math.round(tw + padX * 2), bh = Math.round(lines.length * lh + padY * 2);
@@ -810,11 +810,11 @@ function drawScene(ctx, t) {
 
   // 바닥 소품 (뒤쪽 먼저)
   const props = [
-    { d: 0.9, fn: () => drawPlant(ctx, 0.7, 1.4, t) },
-    { d: 1.6, fn: () => drawBookshelf(ctx, 9.1, 0.9) },
-    { d: 1.0, fn: () => drawCoffeeCorner(ctx, 8.4, 0.55, t) },
-    { d: 9.4, fn: () => drawWaterCooler(ctx, 0.9, 8.9) },
-    { d: 19.4, fn: () => drawCat(ctx, 9.6, 9.6, t) }
+    { d: 1.4, fn: () => drawPlant(ctx, 1.0, 7.6, t) },
+    { d: 1.4, fn: () => drawBookshelf(ctx, 10.3, 1.2) },
+    { d: 1.0, fn: () => drawCoffeeCorner(ctx, 10.5, 4.6, t) },
+    { d: 2.0, fn: () => drawWaterCooler(ctx, 2.2, 10.4) },
+    { d: 19.2, fn: () => drawCat(ctx, 9.6, 9.6, t) }
   ];
 
   const members = (DATA && DATA.members) ? DATA.members : [];
