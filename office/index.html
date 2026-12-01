@@ -788,17 +788,23 @@
     .p-id h2{font-size:16.5px}
     .copy-mini{padding:5px 9px;font-size:11px}
     .task-h b{font-size:13px}
-    .bubble{max-width:140px;padding:4px 8px 5px}
+    .bubble{max-width:132px;padding:4px 8px 5px}
     .b-name{font-size:10px}
     .b-mood{font-size:10px;line-height:1.4}
+    .b-mood{display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;overflow:hidden}
     .toast{font-size:12px;padding:9px 13px}
+  }
+  @media (max-width:430px){
+    .bubble{max-width:118px;padding:3px 7px 4px}
+    .b-name{font-size:9.6px}
+    .b-mood{font-size:9.6px;line-height:1.36}
   }
   @media (max-width:380px){
     .brand{font-size:15px}
     .depts button b{font-size:12.1px}
     .depts button small{font-size:10px}
-    .bubble{max-width:124px}
-    .b-name,.b-mood{font-size:9.5px}
+    .bubble{max-width:110px}
+    .b-name,.b-mood{font-size:9.3px}
     .p-actions .btn{flex:1 1 100%}
     .kpi-c .v{font-size:16.5px}
     .kpi-c .lb{font-size:9.4px}
