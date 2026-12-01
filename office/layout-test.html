@@ -1,7 +1,7 @@
 <!doctype html>
 <html lang="ko">
 <head><meta charset="utf-8"><title>layout test 390 / 360 / 1440</title>
-<style>body{margin:0;background:#2b2622;color:#eee;font:12px/1.4 monospace}iframe{border:0;background:#fff;display:block}#out{padding:10px;white-space:pre-wrap}</style>
+<style>body{margin:0;background:#2b2622;color:#eee;font:12px/1.4 monospace}iframe{border:0;background:#fff;display:block;flex:0 0 auto}#out{padding:10px;white-space:pre-wrap}</style>
 </head>
 <body>
 <div style="display:flex;gap:12px;padding:12px;align-items:flex-start">
@@ -11,7 +11,7 @@
 </div>
 <pre id="out">loading…</pre>
 <script>
-function wait(f){return new Promise(function(r){ if(f.contentDocument && f.contentDocument.readyState==='complete' && f.contentDocument.querySelector('.hot')){r(true);} else { f.addEventListener('load', function(){ setTimeout(function(){r(true);},1200); }, {once:true}); } });}
+function wait(f){return new Promise(function(r){ var n=0; var t=setInterval(function(){ n++; var ok=false; try{ ok = f.contentDocument && f.contentDocument.querySelector('.hot'); }catch(e){} if(ok||n>60){clearInterval(t);r(true);} },250); });}
 function measure(f){
   var w=f.contentWindow, d=f.contentDocument;
   var iw=w.innerWidth, sw=d.documentElement.scrollWidth;
