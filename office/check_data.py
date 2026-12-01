@@ -13,12 +13,16 @@ from __future__ import annotations
 import json
 import re
 import sys
+from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent
 DATA = ROOT / "data.json"
 
-REQUIRED_TOP = ["meta", "pendingApprovals", "links", "members", "securityLog", "securityRules", "reviewRules"]
+REQUIRED_TOP = [
+    "meta", "pendingApprovals", "revenueBoard", "deadlines", "reviewPipeline",
+    "links", "members", "securityLog", "securityRules", "reviewRules",
+]
 REQUIRED_MEMBER = [
     "id", "name", "short", "color", "colorDark", "sprite", "desk", "role",
     "mood", "areas", "connections", "current", "completed", "improve",
@@ -37,6 +41,30 @@ FORBIDDEN = [
     (re.compile(r"도훈|지혜"), "실명"),
     (re.compile(r"(?i)password\s*[:=]|비밀번호\s*[:=]"), "비밀번호 표기"),
 ]
+
+# 수익·트랙션 보드 한 채널에 반드시 있어야 하는 항목
+REQUIRED_REVENUE = ["id", "name", "owner", "value", "metric", "status", "tone", "gate"]
+REVENUE_TONES = ("up", "wait", "zero", "neutral")
+# 마감 타임라인 한 건
+REQUIRED_DEADLINE = ["date", "dDay", "owner", "title", "detail"]
+# 검수 파이프라인 한 건
+REQUIRED_PIPELINE = ["id", "title", "author", "reviewer", "status", "statusTone", "updatedAt", "note"]
+PIPELINE_TONES = ("ok", "run", "wait")
+
+
+def parse_day(value):
+    """date·dateEnd 문자열을 KST 기준 datetime으로. 실패하면 None."""
+    raw = str(value or "").strip()
+    if not raw:
+        return None
+    try:
+        dt = datetime.fromisoformat(raw.replace("Z", "+00:00"))
+    except ValueError:
+        return None
+    if dt.tzinfo is None:
+        dt = dt.replace(tzinfo=timezone(timedelta(hours=9)))
+    return dt
+
 
 errors: list[str] = []
 warnings: list[str] = []
@@ -112,6 +140,107 @@ def check_data() -> None:
         seen_ids.add(aid)
         if names and str(a.get("owner", "")) not in names:
             warnings.append(f"pendingApprovals[{i}]({aid}): owner '{a.get('owner')}' 가 members 의 이름과 다릅니다 (색 점이 기본색으로 나옴)")
+
+    check_revenue_board(data, names)
+    check_deadlines(data, names)
+    check_review_pipeline(data, names)
+
+
+def check_revenue_board(data: dict, names: set[str]) -> None:
+    """수익·트랙션 보드: 국내·해외 두 그룹과 채널 한 건의 모양을 검사한다."""
+    board = data.get("revenueBoard")
+    if not isinstance(board, dict):
+        errors.append("revenueBoard 는 객체({domestic:[], global:[]})여야 합니다")
+        return
+    if not str(board.get("asOf", "")).strip() or parse_day(board.get("asOf")) is None:
+        warnings.append("revenueBoard.asOf 는 ISO 시각(2026-12-01T12:04:00+09:00)으로 적어 주세요")
+    if not isinstance(board.get("summary"), dict):
+        warnings.append("revenueBoard.summary 가 없습니다 (상단 국내·해외 합계 타일이 비게 됩니다)")
+    seen: set[str] = set()
+    for group in ("domestic", "global"):
+        channels = board.get(group)
+        if not isinstance(channels, list) or not channels:
+            errors.append(f"revenueBoard.{group} 는 채널을 1건 이상 담은 배열이어야 합니다")
+            continue
+        for i, c in enumerate(channels):
+            if not isinstance(c, dict):
+                errors.append(f"revenueBoard.{group}[{i}]: 객체여야 합니다")
+                continue
+            cid = str(c.get("id", "?"))
+            for key in REQUIRED_REVENUE:
+                if not str(c.get(key, "")).strip():
+                    errors.append(f"revenueBoard.{group}[{i}]({cid}): '{key}' 값이 비었습니다")
+            if c.get("tone") not in REVENUE_TONES:
+                errors.append(f"revenueBoard.{group}[{i}]({cid}): tone 은 up·wait·zero·neutral 중 하나입니다 (현재 {c.get('tone')!r})")
+            if names and str(c.get("owner", "")) not in names:
+                warnings.append(f"revenueBoard.{group}[{i}]({cid}): owner '{c.get('owner')}' 가 members 의 이름과 다릅니다")
+            if not re.search(r"\d", str(c.get("value", ""))):
+                warnings.append(f"revenueBoard.{group}[{i}]({cid}): value 에 금액 숫자가 없습니다 (0원·$0 처럼 적어 주세요)")
+            if cid in seen:
+                errors.append(f"revenueBoard: id '{cid}' 가 중복입니다")
+            seen.add(cid)
+
+
+def check_deadlines(data: dict, names: set[str]) -> None:
+    """마감 타임라인: 날짜가 해석되고 D-Day 순으로 정렬돼 있는지 본다."""
+    rows = data.get("deadlines")
+    if not isinstance(rows, list):
+        errors.append("deadlines 는 배열이어야 합니다 (마감이 없으면 빈 배열 [])")
+        return
+    prev = None
+    for i, d in enumerate(rows):
+        if not isinstance(d, dict):
+            errors.append(f"deadlines[{i}]: 객체여야 합니다")
+            continue
+        title = str(d.get("title", f"deadlines[{i}]"))
+        for key in REQUIRED_DEADLINE:
+            if not str(d.get(key, "")).strip():
+                errors.append(f"deadlines[{i}]({title}): '{key}' 값이 비었습니다")
+        start = parse_day(d.get("date"))
+        if start is None:
+            errors.append(f"deadlines[{i}]({title}): date 를 2026-12-02 또는 2026-12-02T17:00:00+09:00 형식으로 적어 주세요")
+        end = parse_day(d.get("dateEnd"))
+        if d.get("dateEnd") and end is None:
+            errors.append(f"deadlines[{i}]({title}): dateEnd 형식이 잘못됢습니다")
+        if start and end and end < start:
+            errors.append(f"deadlines[{i}]({title}): dateEnd 가 date 보다 빠릅니다")
+        if not isinstance(d.get("urgent"), bool):
+            errors.append(f"deadlines[{i}]({title}): urgent 는 true·false 여야 합니다")
+        if names and str(d.get("owner", "")) not in names:
+            warnings.append(f"deadlines[{i}]({title}): owner '{d.get('owner')}' 가 members 의 이름과 다릅니다")
+        if start:
+            if prev and start < prev:
+                warnings.append(f"deadlines[{i}]({title}): D-Day 순이 아닙니다 (화면은 자동 정렬하지만 data.json도 맞춰 주세요)")
+            prev = start
+
+
+def check_review_pipeline(data: dict, names: set[str]) -> None:
+    """검수 파이프라인: 담당·검수자·상태·시각을 검사한다."""
+    rows = data.get("reviewPipeline")
+    if not isinstance(rows, list):
+        errors.append("reviewPipeline 는 배열이어야 합니다 (진행 중인 검수가 없으면 빈 배열 [])")
+        return
+    seen: set[str] = set()
+    for i, r in enumerate(rows):
+        if not isinstance(r, dict):
+            errors.append(f"reviewPipeline[{i}]: 객체여야 합니다")
+            continue
+        rid = str(r.get("id", "?"))
+        for key in REQUIRED_PIPELINE:
+            if not str(r.get(key, "")).strip():
+                errors.append(f"reviewPipeline[{i}]({rid}): '{key}' 값이 비었습니다")
+        if r.get("statusTone") not in PIPELINE_TONES:
+            errors.append(f"reviewPipeline[{i}]({rid}): statusTone 은 ok·run·wait 중 하나입니다 (현재 {r.get('statusTone')!r})")
+        if parse_day(r.get("updatedAt")) is None:
+            errors.append(f"reviewPipeline[{i}]({rid}): updatedAt 은 ISO 시각으로 적어 주세요")
+        if names and str(r.get("author", "")) not in names:
+            warnings.append(f"reviewPipeline[{i}]({rid}): author '{r.get('author')}' 가 members 의 이름과 다릅니다")
+        if names and not any(n in str(r.get("reviewer", "")) for n in names):
+            warnings.append(f"reviewPipeline[{i}]({rid}): reviewer 에 도킹 이름이 없습니다")
+        if rid in seen:
+            errors.append(f"reviewPipeline: id '{rid}' 가 중복입니다")
+        seen.add(rid)
+
 
 
 def check_secrets() -> None:

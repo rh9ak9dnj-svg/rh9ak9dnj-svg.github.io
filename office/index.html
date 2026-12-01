@@ -97,6 +97,8 @@
   .stat .dot{width:7px;height:7px;border-radius:50%;background:var(--ok);box-shadow:0 0 0 3px rgba(47,157,120,.14)}
   .stat.pin{background:#fff2ec;border-color:#f3cdc0;color:#a8483a}
   .stat.pin b{color:#a8483a}
+  .stat.soon{background:#fff9ec;border-color:#f0dcb4;color:#a4711b}
+  .stat.soon b{color:#a4711b}
   .btn{
     font-size:12.5px;font-weight:800;color:var(--ink);
     background:var(--card);border:1px solid var(--line-2);border-radius:11px;
@@ -404,6 +406,8 @@
   }
   .pill.ok{background:#eefaf3;color:#2f7d5f;border:1px solid #d3ead9}
   .pill.wait{background:#fff6e6;color:#a4711b;border:1px solid #f0dcb4}
+  .pill.run{background:#eef4fd;color:#2a5ea8;border:1px solid #d3e2f5}
+  .pill.zero{background:#f7f2ea;color:#8a7861;border:1px solid #e9dcc7}
   .note{font-size:11.4px;font-weight:500;color:var(--ink-faint);line-height:1.5}
   .callout{
     border-left:4px solid #e8b9a6;background:linear-gradient(90deg,#fff7f2,#fffaf6);
@@ -509,6 +513,94 @@
   .ap-more:hover{background:#f6ead8;color:#6b5843}
   .appr-empty{font-size:12.3px;font-weight:600;color:#9c8c76;line-height:1.55;padding:7px 2px 1px}
 
+  /* ---------- 수익·트랙션 보드 ---------- */
+  .rb-sum{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:12px 0 2px}
+  .rb-sum > div{
+    min-width:0;border:1px solid var(--line);border-radius:14px;padding:10px 12px;
+    background:linear-gradient(180deg,#fffdf8,#fdf6ec);
+  }
+  .rb-sum span{display:block;font-size:10.6px;font-weight:800;letter-spacing:.05em;color:var(--ink-faint)}
+  .rb-sum b{display:block;font-size:20px;font-weight:900;letter-spacing:-.03em;line-height:1.28;color:#3f352b;font-variant-numeric:tabular-nums}
+  .rb-sum small{display:block;font-size:10.5px;font-weight:600;color:#a2947f;line-height:1.4;margin-top:1px}
+  .rb-note{font-size:11.6px;font-weight:500;color:#8b7b66;line-height:1.55;margin-top:9px}
+  .rb-group{margin-top:15px}
+  .rb-group > h4{
+    display:flex;align-items:center;gap:7px;margin-bottom:8px;
+    font-size:11px;font-weight:800;letter-spacing:.06em;color:var(--ink-faint);
+  }
+  .rb-group > h4 .cnt{font-size:10.5px;letter-spacing:0;color:#8a7861;background:#f2e8d8;border-radius:999px;padding:1px 7px}
+  .rb-group > h4::after{content:"";flex:1;height:1px;background:linear-gradient(90deg,var(--line),rgba(236,223,204,0))}
+  .rb-grid{display:grid;gap:9px;grid-template-columns:repeat(auto-fit,minmax(min(268px,100%),1fr))}
+  .rb{
+    --rc:#b09a80;
+    display:flex;flex-direction:column;gap:5px;min-width:0;
+    border:1px solid var(--line);border-left:3px solid var(--rc);border-radius:13px;
+    background:#fffefa;padding:10px 11px 11px;
+  }
+  .rb-top{display:flex;align-items:center;gap:6px;flex-wrap:wrap;min-width:0}
+  .rb-owner{display:inline-flex;align-items:center;gap:4px;font-size:10.6px;font-weight:800;color:#5f5040;white-space:nowrap}
+  .rb-owner i{width:6px;height:6px;border-radius:50%;background:var(--oc,#b98b5e);flex:none}
+  .rb-top .pill{margin-left:auto}
+  .rb-val{display:flex;align-items:baseline;gap:6px;flex-wrap:wrap}
+  .rb-val b{font-size:18px;font-weight:900;letter-spacing:-.03em;line-height:1.25;color:#3f352b;font-variant-numeric:tabular-nums}
+  .rb-val span{font-size:10.8px;font-weight:700;color:#a2947f}
+  .rb-metric{font-size:11.4px;font-weight:500;color:#6b5b49;line-height:1.5;word-break:keep-all;overflow-wrap:anywhere}
+  .rb-gate{
+    font-size:11.2px;font-weight:500;color:#8b7b66;line-height:1.5;margin-top:auto;
+    padding-top:6px;border-top:1px dashed #f0e6d7;word-break:keep-all;overflow-wrap:anywhere;
+  }
+  .rb-gate span{
+    display:inline-block;font-size:9.8px;font-weight:900;letter-spacing:.04em;
+    color:#8a7861;background:#f7efe2;border:1px solid #ecdfc9;border-radius:5px;padding:0 5px;margin-right:5px;vertical-align:1px;
+  }
+  .rb[data-t="up"]{--rc:#2f9d78}
+  .rb[data-t="wait"]{--rc:#c58a2e}
+  .rb[data-t="zero"]{--rc:#cfc0a9}
+
+  /* ---------- 마감 타임라인 ---------- */
+  .dl{list-style:none;padding:0;margin:2px 0 0}
+  .dl-day{display:flex;align-items:center;gap:7px;margin:15px 0 4px;font-size:11.4px;font-weight:900;color:#7e6c58;letter-spacing:-.01em}
+  .dl-day:first-child{margin-top:0}
+  .dl-day b{font-weight:900;font-variant-numeric:tabular-nums}
+  .dl-day .n{font-size:10.4px;font-weight:800;color:#a2947f;background:#f7efe2;border-radius:999px;padding:0 6px}
+  .dl-day::after{content:"";flex:1;height:1px;background:linear-gradient(90deg,var(--line),rgba(236,223,204,0))}
+  .dl-i{display:grid;grid-template-columns:58px minmax(0,1fr);gap:9px;padding:7px 0 8px;border-bottom:1px dashed #f1e7d8}
+  .dl-i:last-child{border-bottom:0;padding-bottom:0}
+  .dl-when{display:flex;flex-direction:column;gap:2px;padding-top:1px}
+  .dl-dday{
+    display:inline-block;text-align:center;font-size:10px;font-weight:900;letter-spacing:.02em;
+    color:#8a7861;background:#faf6ef;border:1px solid #e9dcc7;border-radius:6px;padding:1px 0;font-variant-numeric:tabular-nums;
+  }
+  .dl-time{font-size:10.6px;font-weight:800;color:#a2947f;text-align:center;font-variant-numeric:tabular-nums}
+  .dl-i[data-u="1"] .dl-dday{color:#a8483a;background:#fff1ea;border-color:#f3cdc0}
+  .dl-i[data-u="1"] .dl-time{color:#b4695a}
+  .dl-body{min-width:0}
+  .dl-t{display:flex;align-items:baseline;gap:6px;flex-wrap:wrap}
+  .dl-t b{font-size:12.7px;font-weight:800;letter-spacing:-.015em;line-height:1.42;color:#3f352b;word-break:keep-all;overflow-wrap:anywhere}
+  .dl-owner{display:inline-flex;align-items:center;gap:4px;font-size:10.4px;font-weight:800;color:#8a7861;white-space:nowrap}
+  .dl-owner i{width:5px;height:5px;border-radius:50%;background:var(--oc,#b98b5e);flex:none}
+  .dl-d{font-size:11.2px;font-weight:500;color:#8b7b66;line-height:1.5;margin-top:1px;word-break:keep-all;overflow-wrap:anywhere}
+
+  /* ---------- 검수 파이프라인 ---------- */
+  .rp-grid{display:grid;gap:9px;grid-template-columns:repeat(auto-fit,minmax(min(250px,100%),1fr));margin-top:11px}
+  .rp{
+    --pc:#dcc9ac;
+    display:flex;flex-direction:column;gap:5px;min-width:0;
+    border:1px solid var(--line);border-left:3px solid var(--pc);border-radius:13px;
+    background:#fffefa;padding:9px 11px 10px;
+  }
+  .rp[data-s="ok"]{--pc:#2f9d78}
+  .rp[data-s="run"]{--pc:#3f7fe0}
+  .rp[data-s="wait"]{--pc:#c58a2e}
+  .rp-top{display:flex;align-items:center;gap:7px;justify-content:space-between;flex-wrap:wrap}
+  .rp-time{font-size:10.4px;font-weight:700;color:#b0a28d;white-space:nowrap;font-variant-numeric:tabular-nums}
+  .rp h4{font-size:12.7px;font-weight:800;letter-spacing:-.015em;line-height:1.42;color:#3f352b;word-break:keep-all;overflow-wrap:anywhere}
+  .rp-flow{display:flex;align-items:center;gap:5px;flex-wrap:wrap;font-size:10.6px;font-weight:800;color:#6b5b49}
+  .rp-flow .who{background:#f7efe2;border:1px solid #ecdfc9;border-radius:6px;padding:1px 6px;white-space:nowrap}
+  .rp-flow .arw{color:#c6b59c;font-weight:900}
+  .rp p{font-size:11.2px;font-weight:500;color:#8b7b66;line-height:1.5;word-break:keep-all;overflow-wrap:anywhere}
+  .rp-legend{display:flex;gap:6px;flex-wrap:wrap;margin-top:10px}
+
   /* ---------- 반응형 ---------- */
   @media (max-width:1020px){
     .office-grid{grid-template-columns:minmax(0,1fr) 330px;gap:14px}
@@ -567,7 +659,10 @@
     #refresh{grid-area:refresh}
     .stats .stat:nth-child(n+4){display:none}
     .tabs{display:grid;grid-template-columns:1fr 1fr;width:100%;gap:3px;margin:12px 0 13px}
-    .tabs button{padding:9px 6px;font-size:12.3px}
+    .tabs button{padding:9px 6px;font-size:12.3px;white-space:normal;line-height:1.3}
+    .tabs button:last-child:nth-child(odd){grid-column:1 / -1}
+    .rb-sum b{font-size:18px}
+    .dl-i{grid-template-columns:52px minmax(0,1fr);gap:8px}
     .stage-foot{padding:9px 11px;gap:7px}
     .stage-foot .hint{font-size:11px;white-space:normal}
     .chips{margin-left:0;width:100%}
@@ -613,8 +708,9 @@
   <nav class="tabs" id="tabs" aria-label="보기 전환">
     <button type="button" data-view="office" class="active">사무실 3D 뷰</button>
     <button type="button" data-view="board">전체 현황표</button>
+    <button type="button" data-view="revenue">수익·마감 보드</button>
     <button type="button" data-view="log">보안·작업 로그</button>
-    <button type="button" data-view="rules">검수함 규칙</button>
+    <button type="button" data-view="rules">교차 검수 현황 &amp; 규칙</button>
   </nav>
 
   <main>
@@ -643,6 +739,7 @@
     </section>
 
     <section class="view" id="view-board"></section>
+    <section class="view" id="view-revenue"></section>
     <section class="view" id="view-log"></section>
     <section class="view" id="view-rules"></section>
   </main>
@@ -785,6 +882,7 @@ function renderStats() {
   const cc = connCount();
   el.innerHTML =
     '<div class="stat pin">결재 대기 <b>' + approvalList().length + "</b>건</div>" +
+    '<div class="stat soon">마감 임박 <b>' + imminentDeadlineCount() + "</b>건</div>" +
     '<div class="stat"><span class="dot" aria-hidden="true"></span>연동 완료 <b>' + cc.ok + "/" + cc.total + "</b></div>" +
     '<div class="stat">활성 업무 <b>' + activeCount() + "</b>건</div>" +
     '<div class="stat">갱신 <b>' + fmtShort(DATA.meta.updatedAt) + "</b></div>" +
@@ -1052,6 +1150,7 @@ function showView(name) {
   $$("#tabs button").forEach((x) => x.classList.toggle("active", x.dataset.view === name));
   $$(".view").forEach((v) => v.classList.toggle("active", v.id === "view-" + name));
   if (name === "board") renderBoard();
+  if (name === "revenue") renderRevenue();
   if (name === "log") renderLog();
   if (name === "rules") renderRules();
   if (name === "office") requestAnimationFrame(layoutBubbles);
@@ -1065,6 +1164,173 @@ function openMember(id) {
   showView("office");
   selectMember(id, true);
   window.scrollTo({ top: 0, behavior: "smooth" });
+}
+
+/* ---------- 수익·트랙션 보드 · 마감 타임라인 · 검수 파이프라인 ---------- */
+const TONE_PILL = { up: "ok", wait: "wait", zero: "zero", neutral: "" };
+const KST_OFFSET = 9 * 3600000;
+function kstDayNumber(ms) {
+  const d = new Date(ms + KST_OFFSET);
+  return Date.UTC(d.getUTCFullYear(), d.getUTCMonth(), d.getUTCDate());
+}
+function daysLeft(iso) {
+  const t = Date.parse(iso);
+  if (isNaN(t)) return null;
+  return Math.round((kstDayNumber(t) - kstDayNumber(Date.now())) / 86400000);
+}
+function kstParts(iso) {
+  const t = Date.parse(iso);
+  if (isNaN(t)) return null;
+  return new Date(t + KST_OFFSET);
+}
+function kstShort(iso) {
+  const d = kstParts(iso);
+  if (!d) return String(iso || "-");
+  const p = (n) => String(n).padStart(2, "0");
+  return p(d.getUTCMonth() + 1) + "-" + p(d.getUTCDate());
+}
+function kstStamp(iso) {
+  const d = kstParts(iso);
+  if (!d) return String(iso || "-");
+  const p = (n) => String(n).padStart(2, "0");
+  return p(d.getUTCMonth() + 1) + "-" + p(d.getUTCDate()) + " " + p(d.getUTCHours()) + ":" + p(d.getUTCMinutes());
+}
+function dayLabel(iso) {
+  const d = kstParts(iso);
+  if (!d) return String(iso || "");
+  const wd = ["일", "월", "화", "수", "목", "금", "토"][d.getUTCDay()];
+  return kstShort(iso) + " (" + wd + ")";
+}
+function timeLabel(iso) {
+  if (String(iso).length <= 10) return "";
+  const d = kstParts(iso);
+  if (!d) return "";
+  const p = (n) => String(n).padStart(2, "0");
+  return p(d.getUTCHours()) + ":" + p(d.getUTCMinutes());
+}
+function ddayText(iso, fallback) {
+  const n = daysLeft(iso);
+  if (n === null) return fallback || "";
+  if (n === 0) return "D-DAY";
+  return n > 0 ? "D-" + n : "D+" + -n;
+}
+function rangeLabel(d) {
+  if (!d || !d.dateEnd) return "";
+  const a = kstShort(d.date), b = kstShort(d.dateEnd);
+  if (!a || !b) return "";
+  return a.slice(0, 2) === b.slice(0, 2) ? a + "~" + b.slice(3) : a + "~" + b;
+}
+
+function rbCard(c) {
+  const tone = ["up", "wait", "zero", "neutral"].indexOf(c.tone) >= 0 ? c.tone : "neutral";
+  const pill = TONE_PILL[tone];
+  return '<article class="rb" data-t="' + tone + '">' +
+    '<div class="rb-top">' +
+      '<span class="rb-owner" style="--oc:' + esc(ownerColor(c.owner)) + '"><i aria-hidden="true"></i>' + esc(c.owner) + "</span>" +
+      (c.status ? '<span class="pill ' + pill + '">' + esc(c.status) + "</span>" : "") +
+    "</div>" +
+    '<div class="rb-val"><b>' + esc(c.value) + "</b>" + (c.valueNote ? "<span>" + esc(c.valueNote) + "</span>" : "") + "</div>" +
+    (c.metric ? '<p class="rb-metric">' + esc(c.metric) + "</p>" : "") +
+    (c.gate ? '<p class="rb-gate"><span>관문</span>' + esc(c.gate) + "</p>" : "") +
+  "</article>";
+}
+
+function deadlineAll() {
+  return DATA && Array.isArray(DATA.deadlines) ? DATA.deadlines : [];
+}
+function deadlineList() {
+  return deadlineAll().filter((d) => {
+    const n = daysLeft(d.date);
+    return n === null || n >= 0;
+  }).slice().sort((a, b) => {
+    const ta = Date.parse(a.date), tb = Date.parse(b.date);
+    if (isNaN(ta) || isNaN(tb)) return 0;
+    return ta - tb;
+  });
+}
+function imminentDeadlineCount() {
+  return deadlineAll().filter((d) => {
+    const n = daysLeft(d.date);
+    return n !== null && n >= 0 && n <= 1;
+  }).length;
+}
+
+function deadlineCard() {
+  const list = deadlineList();
+  const past = deadlineAll().length - list.length;
+  let rows = "";
+  let curKey = "";
+  list.forEach((d) => {
+    const key = String(d.date).slice(0, 10);
+    if (key !== curKey) {
+      curKey = key;
+      const cnt = list.filter((x) => String(x.date).slice(0, 10) === key).length;
+      rows += '<li class="dl-day"><b>' + esc(dayLabel(d.date)) + '</b><span class="n">' + esc(ddayText(d.date, d.dDay)) + " · " + cnt + "건</span></li>";
+    }
+    const time = timeLabel(d.date);
+    const range = rangeLabel(d);
+    rows += '<li class="dl-i" data-u="' + (d.urgent ? "1" : "0") + '">' +
+      '<div class="dl-when"><span class="dl-dday">' + esc(ddayText(d.date, d.dDay)) + "</span>" +
+        (time ? '<span class="dl-time">' + esc(time) + "</span>" : "") +
+      "</div>" +
+      '<div class="dl-body">' +
+        '<div class="dl-t"><b>' + esc(d.title) + "</b>" +
+          '<span class="dl-owner" style="--oc:' + esc(ownerColor(d.owner)) + '"><i aria-hidden="true"></i>' + esc(d.owner) + "</span>" +
+          (range ? '<span class="dl-owner">' + esc(range) + "</span>" : "") +
+        "</div>" +
+        (d.detail ? '<p class="dl-d">' + esc(d.detail) + "</p>" : "") +
+      "</div>" +
+    "</li>";
+  });
+  return '<div class="card">' +
+    "<h3>이번 주 마감 타임라인</h3>" +
+    '<p class="lead">D-Day 순으로 정렬합니다. 급한 건은 붉은 표시로 올리고, 지난 마감은 접어 둡니다.</p>' +
+    (list.length ? '<ol class="dl">' + rows + "</ol>" : '<p class="note">표시할 마감이 없습니다.</p>') +
+    '<p class="note" style="margin-top:11px">' + (past > 0 ? "지난 마감 " + past + "건은 숨겼습니다. " : "") +
+      "마감을 고치거나 새 일정이 잡히면 data.json의 deadlines에 한 줄씩 넣습니다.</p>" +
+  "</div>";
+}
+
+function renderRevenue() {
+  const el = $("#view-revenue");
+  if (!DATA) { el.innerHTML = '<div class="card"><p class="note">데이터를 불러오는 중입니다.</p></div>'; return; }
+  const rb = DATA.revenueBoard || {};
+  const sum = rb.summary || {};
+  const groups = [
+    { label: "국내 · 원화", list: Array.isArray(rb.domestic) ? rb.domestic : [] },
+    { label: "해외 · 달러", list: Array.isArray(rb.global) ? rb.global : [] }
+  ].map((g) =>
+    '<section class="rb-group"><h4>' + g.label + ' <span class="cnt">' + g.list.length + "채널</span></h4>" +
+      '<div class="rb-grid">' + (g.list.map(rbCard).join("") || '<p class="note">등록된 채널이 없습니다.</p>') + "</div></section>"
+  ).join("");
+  el.innerHTML =
+    '<div class="card">' +
+      "<h3>수익·트랙션 보드</h3>" +
+      '<p class="lead">국내 원화와 해외 달러를 한 화면에 모았습니다. 확인된 값만 적고, 정산 전 채널은 0원(준비중)으로 둡니다.</p>' +
+      '<div class="rb-sum">' +
+        '<div><span>국내 확인 수익</span><b>' + esc(sum.domestic || "0원") + "</b><small>출석·앱테크 · 블로그 · 스레드 · 외주</small></div>" +
+        '<div><span>해외 확인 수익</span><b>' + esc(sum.global || "$0") + "</b><small>어필리에이트 · 툴 · 출판</small></div>" +
+      "</div>" +
+      (sum.line ? '<p class="rb-note">' + esc(sum.line) + "</p>" : "") +
+      groups +
+      '<p class="note" style="margin-top:14px">기준 ' + esc(kstStamp(rb.asOf || DATA.meta.updatedAt)) + " · " + esc(rb.note || "") + "</p>" +
+    "</div>" +
+    deadlineCard();
+}
+
+function pipelineHtml() {
+  const list = DATA && Array.isArray(DATA.reviewPipeline) ? DATA.reviewPipeline : [];
+  if (!list.length) return '<p class="note">진행 중인 검수가 없습니다.</p>';
+  return '<div class="rp-grid">' + list.map((r) => {
+    const s = ["ok", "run", "wait"].indexOf(r.statusTone) >= 0 ? r.statusTone : "wait";
+    return '<article class="rp" data-s="' + s + '">' +
+      '<div class="rp-top"><span class="pill ' + s + '">' + esc(r.status) + "</span>" +
+        '<span class="rp-time">' + esc(kstStamp(r.updatedAt)) + "</span></div>" +
+      "<h4>" + esc(r.title) + "</h4>" +
+      '<div class="rp-flow"><span class="who">' + esc(r.author) + '</span><span class="arw" aria-hidden="true">→</span><span class="who">' + esc(r.reviewer) + "</span></div>" +
+      '<p>' + esc(r.note || "") + "</p>" +
+    "</article>";
+  }).join("") + "</div>";
 }
 
 /* ---------- 현황표 · 로그 · 규칙 ---------- */
@@ -1132,7 +1398,13 @@ function renderRules() {
   const checks = R.checks.map((c) => "<tr><td data-l=\"항목\"><b>" + esc(c.item) + '</b></td><td data-l="확인할 것">' + esc(c.what) + "</td></tr>").join("");
   el.innerHTML =
     '<div class="card">' +
-      "<h3>검수함 규칙</h3>" +
+      "<h3>검수 파이프라인 <span class=\"cnt\" style=\"font-size:10.5px;font-weight:800;color:#8a7861;background:#f2e8d8;border-radius:999px;padding:1px 7px\">" +
+        (Array.isArray(DATA.reviewPipeline) ? DATA.reviewPipeline.length : 0) + "건</span></h3>" +
+      '<p class="lead">검수함에 올라온 초안이 어디까지 왔는지, 누가 보고 있는지 바로 확인합니다. 통과·진행·대기 세 가지로 표시합니다.</p>' +
+      pipelineHtml() +
+    "</div>" +
+    '<div class="card">' +
+      "<h3>교차 검수 규칙</h3>" +
       '<p class="lead">외부 공개·고액 산출물은 만들기 전후 두 번 검수하고, 최종본은 대표님 승인 뒤에 나갑니다.</p>' +
       '<div class="callout">' + esc(R.principle) + "</div>" +
       '<section class="sec"><h3>교차 검수 순서</h3><div class="steps">' + steps + "</div></section>" +
@@ -1160,6 +1432,7 @@ async function loadData() {
     renderChips();
     panelHTML();
     if (view === "board") renderBoard();
+    if (view === "revenue") renderRevenue();
     if (view === "log") renderLog();
     if (view === "rules") renderRules();
   } catch (err) {
