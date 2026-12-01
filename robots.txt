@@ -1,6 +1,7 @@
 # WonBack — robots.txt
 User-agent: *
 Allow: /
+Disallow: /office/
 
 # Ad crawlers need to reach the pages that carry ads
 User-agent: Mediapartners-Google
