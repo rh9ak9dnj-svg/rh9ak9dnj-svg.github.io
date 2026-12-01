@@ -1244,6 +1244,37 @@ function layoutBubbles() {
     }
     if (!moved) break;
   }
+  /* 3) 그래도 겹치면 좌우로 밀어 떼어 놓는다 (무대 안까지만) */
+  for (let pass = 0; pass < 3; pass++) {
+    let moved = false;
+    for (let i = 0; i < bubbles.length; i++) {
+      for (let j = i + 1; j < bubbles.length; j++) {
+        const A = bubbles[i].getBoundingClientRect();
+        const B = bubbles[j].getBoundingClientRect();
+        const ox = Math.min(A.right, B.right) - Math.max(A.left, B.left);
+        const oy = Math.min(A.bottom, B.bottom) - Math.max(A.top, B.top);
+        if (ox <= 1 || oy <= 1) continue;
+        const left = A.left <= B.left ? bubbles[i] : bubbles[j];
+        const right = left === bubbles[i] ? bubbles[j] : bubbles[i];
+        const push = ox / 2 + 2;
+        const lr = left.getBoundingClientRect();
+        const rr = right.getBoundingClientRect();
+        const lShot = Math.max(0, lr.left - (sr.left + pad));
+        const rShot = Math.max(0, sr.right - pad - rr.right);
+        const dl = -Math.min(push, lShot);
+        const dr = Math.min(push, rShot);
+        if (!dl && !dr) continue;
+        const shift = (el, d) => {
+          const cur = parseFloat(el.style.getPropertyValue("--shift")) || 0;
+          el.style.setProperty("--shift", (cur + d).toFixed(1) + "px");
+        };
+        shift(left, dl);
+        shift(right, dr);
+        moved = true;
+      }
+    }
+    if (!moved) break;
+  }
 }
 
 /* ---------- 칩 ---------- */
