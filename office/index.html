@@ -131,7 +131,7 @@
     background:var(--card);border:1px solid var(--line);border-radius:var(--r-xl);
     box-shadow:var(--sh);
   }
-  .stage{position:relative;width:100%;border-radius:15px;overflow:hidden;background:#1b1916;isolation:isolate}
+  .stage{position:relative;width:100%;border-radius:15px;overflow:hidden;background:#1b1916;isolation:isolate;--u:9px}
   .stage .bgimg{display:block;width:100%;height:100%;object-fit:cover;object-position:center;user-select:none;-webkit-user-drag:none}
 
   /* 말풍선 토글 */
@@ -437,7 +437,7 @@
      · 그림 좌상단 칩으로 자동 / 아침 / 낮 / 노을 / 밤 미리보기
      · .fx 레이어는 pointer-events:none — 클릭·말풍선·이름표를 가리지 않는다
      ============================================================ */
-  .fx{position:absolute;inset:0;z-index:2;pointer-events:none;overflow:hidden;border-radius:inherit;--u:9px}
+  .fx{position:absolute;inset:0;z-index:2;pointer-events:none;overflow:hidden;border-radius:inherit}
   .fx > span,.fx .tw > span,.fxset > span,#charfx > span,.wsh{position:absolute}
   .fxset,#charfx{position:absolute;inset:0}
   .wsh{inset:0;opacity:0;transition:opacity 1s ease}
