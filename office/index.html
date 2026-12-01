@@ -1001,6 +1001,7 @@ function summaryPanel() {
     '<div class="mini-grid">' + minis + "</div>" +
     '<section class="sec"><h3>전체 요약</h3><div class="kv">' +
       "<div><span>결재 대기</span><b>" + approvalList().length + "건</b></div>" +
+      "<div><span>마감 임박</span><b>" + imminentDeadlineCount() + "건</b></div>" +
       "<div><span>연동 완료</span><b>" + cc.ok + " / " + cc.total + "</b></div>" +
       "<div><span>활성 업무</span><b>" + activeCount() + "건</b></div>" +
       "<div><span>마지막 갱신</span><b>" + fmtShort(DATA.meta.updatedAt) + "</b></div>" +
@@ -1158,7 +1159,12 @@ $("#panel").addEventListener("click", (e) => {
 /* ---------- 탭 ---------- */
 function showView(name) {
   view = name;
-  $$("#tabs button").forEach((x) => x.classList.toggle("active", x.dataset.view === name));
+  $$("#tabs button").forEach((x) => {
+    const on = x.dataset.view === name;
+    x.classList.toggle("active", on);
+    if (on) x.setAttribute("aria-current", "true");
+    else x.removeAttribute("aria-current");
+  });
   $$(".view").forEach((v) => v.classList.toggle("active", v.id === "view-" + name));
   if (name === "board") renderBoard();
   if (name === "revenue") renderRevenue();
