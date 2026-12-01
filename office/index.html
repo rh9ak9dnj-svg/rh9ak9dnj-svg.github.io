@@ -174,8 +174,8 @@
     position:absolute;left:0;bottom:2px;
     transform:translateX(calc(-50% + var(--shift))) translateY(0);
     display:flex;flex-direction:column;gap:1px;
-    min-width:74px;max-width:154px;
-    padding:5px 9px 6px;
+    min-width:80px;max-width:176px;
+    padding:6px 10px 7px;
     border-radius:12px;
     background:rgba(255,253,248,.93);
     border:1px solid rgba(255,255,255,.9);
@@ -198,12 +198,12 @@
   }
   .b-name{
     display:flex;align-items:center;gap:5px;
-    font-size:10.5px;font-weight:800;letter-spacing:-.01em;color:#4a3d31;
+    font-size:11px;font-weight:800;letter-spacing:-.01em;color:#4a3d31;
     line-height:1.4;white-space:nowrap;
   }
   .b-name i{width:6px;height:6px;border-radius:50%;background:var(--c);flex:none;box-shadow:0 0 0 2px rgba(255,255,255,.9)}
   .b-mood{
-    font-size:10.5px;font-weight:600;color:#7b6a58;line-height:1.42;
+    font-size:11px;font-weight:600;color:#7b6a58;line-height:1.42;
     word-break:keep-all;overflow-wrap:anywhere;
   }
   .bubble.is-on{
@@ -442,8 +442,8 @@
     .office-grid{grid-template-columns:minmax(0,1fr)}
     .panel{position:relative;top:auto;margin-top:14px;scroll-margin-top:12px}
     .p-close{display:inline-flex;align-items:center;justify-content:center}
-    .bubble{max-width:132px;padding:4px 8px 5px}
-    .b-name,.b-mood{font-size:10px}
+    .bubble{max-width:150px;padding:5px 9px 6px}
+    .b-name,.b-mood{font-size:10.2px}
   }
   @media (max-width:720px){
     .stats{width:100%;margin-left:0}
@@ -468,6 +468,15 @@
   }
   @media (max-width:600px){
     .wrap{padding-inline:12px}
+    .topbar .wrap{
+      display:grid;grid-template-columns:1fr auto;
+      grid-template-areas:"brand refresh" "stats stats";
+      gap:8px 10px;padding-block:10px;
+    }
+    .brand{grid-area:brand}
+    .stats{grid-area:stats;margin:0;width:100%;gap:5px}
+    #refresh{grid-area:refresh}
+    .stats .stat:nth-child(4){display:none}
     .tabs{display:grid;grid-template-columns:1fr 1fr;width:100%;gap:3px;margin:12px 0 13px}
     .tabs button{padding:9px 6px;font-size:12.3px}
     .stage-foot{padding:9px 11px;gap:7px}
@@ -479,15 +488,15 @@
     .stage-card{border-radius:20px}
     .p-avatar{width:42px;height:42px;border-radius:13px;font-size:13px}
     .p-id h2{font-size:16.5px}
-    .bubble{max-width:118px}
-    .b-name,.b-mood{font-size:9.6px;line-height:1.38}
-    .bubble{padding:4px 7px 4px;border-radius:10px}
+    .bubble{max-width:140px;padding:4px 8px 5px}
+    .b-name{font-size:10px}
+    .b-mood{font-size:10px;line-height:1.4}
     .toast{font-size:12px;padding:9px 13px}
   }
   @media (max-width:380px){
     .brand{font-size:15px}
-    .bubble{max-width:106px}
-    .b-name,.b-mood{font-size:9.2px}
+    .bubble{max-width:124px}
+    .b-name,.b-mood{font-size:9.5px}
     .p-actions .btn{flex:1 1 100%}
   }
   @media (hover:hover){
