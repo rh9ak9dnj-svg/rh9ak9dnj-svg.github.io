@@ -615,7 +615,7 @@ function deskGeom(m) {
 
 function drawDesk(ctx, m, t, selected) {
   const { i, j } = deskGeom(m);
-  const w = 1.9, d = 1.0, h = 22;
+  const w = 1.9, d = 1.0, h = 28;
   const A = iso(i, j), B = iso(i + w, j), C = iso(i + w, j + d), D = iso(i, j + d);
 
   // 그림자
@@ -638,7 +638,7 @@ function drawDesk(ctx, m, t, selected) {
   ctx.font = '700 10px -apple-system,"Apple SD Gothic Neo","Malgun Gothic",system-ui,sans-serif';
   ctx.textAlign = "center";
   ctx.fillStyle = "rgba(255,252,246,.92)";
-  ctx.fillText(m.name, Math.round((B[0] + C[0]) / 2) + 2, Math.round((B[1] + C[1]) / 2) - 10);
+  ctx.fillText(m.name, Math.round((B[0] + C[0]) / 2) + 2, Math.round((B[1] + C[1]) / 2) - 8);
   ctx.textAlign = "left";
   // 서랍 손잡이
   ctx.fillStyle = "#8a6a48";
@@ -720,7 +720,7 @@ function drawDesk(ctx, m, t, selected) {
 
 function drawCharacter(ctx, m, t, selected) {
   const { i, j } = deskGeom(m);
-  const base = [m.desk.x + 13, m.desk.y - 26];   // 책상 중앙 뒤쪽 (발은 책상에 가림)
+  const base = [m.desk.x + 13, m.desk.y - 38];   // 책상 중앙 뒤쪽 (발은 책상에 가림)
   const px = 4;
   const bob = Math.round(Math.abs(Math.sin(t / 620)) * 1.6);
   const kind = m.sprite;
@@ -814,7 +814,7 @@ function drawScene(ctx, t) {
     { d: 1.6, fn: () => drawBookshelf(ctx, 9.1, 0.9) },
     { d: 1.0, fn: () => drawCoffeeCorner(ctx, 8.4, 0.55, t) },
     { d: 9.4, fn: () => drawWaterCooler(ctx, 0.9, 8.9) },
-    { d: 17.2, fn: () => drawCat(ctx, 8.7, 8.9, t) }
+    { d: 19.4, fn: () => drawCat(ctx, 9.6, 9.6, t) }
   ];
 
   const members = (DATA && DATA.members) ? DATA.members : [];
