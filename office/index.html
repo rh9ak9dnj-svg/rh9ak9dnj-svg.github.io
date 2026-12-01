@@ -938,6 +938,7 @@ function kpiTiles() {
       key: "deadline", tone: "soon", lb: "오늘·긴급 마감",
       v: String(dl.total), unit: "건",
       sub: dl.urgentNext ? "오늘 " + dl.today + " · 내일 긴급 " + dl.urgentNext : "오늘 " + dl.today + "건",
+      title: "오늘 마감 " + dl.today + "건 + 내일(D-1) 긴급 " + dl.urgentNext + "건",
       aria: "오늘·긴급 마감 " + dl.total + "건, 오늘 " + dl.today + "건, 내일 긴급 " + dl.urgentNext + "건. 수익·마감 보드로 이동"
     },
     {
@@ -955,7 +956,8 @@ function renderKpi() {
   el.innerHTML =
     '<div class="kpi-cap"><span>3초 요약</span><span class="at">기준 ' + fmtShort(DATA.meta.updatedAt) + "</span></div>" +
     '<div class="kpi-row">' + kpiTiles().map((t) =>
-      '<button class="kpi-c" type="button" data-kpi="' + t.key + '" data-t="' + t.tone + '" aria-label="' + esc(t.aria) + '">' +
+      '<button class="kpi-c" type="button" data-kpi="' + t.key + '" data-t="' + t.tone + '" aria-label="' + esc(t.aria) + '"' +
+        (t.title ? ' title="' + esc(t.title) + '"' : "") + ">" +
         '<span class="lb">' + esc(t.lb) + "</span>" +
         '<span class="v">' + esc(t.v) + (t.unit ? "<i>" + esc(t.unit) + "</i>" : "") + "</span>" +
         '<span class="sub">' + esc(t.sub) + "</span>" +
@@ -1054,7 +1056,7 @@ function renderStats() {
   const cc = connCount();
   el.innerHTML =
     '<div class="stat pin">결재 대기 <b>' + approvalList().length + "</b>건</div>" +
-    '<div class="stat soon">마감 임박 <b>' + imminentDeadlineCount() + "</b>건</div>" +
+    '<div class="stat soon" title="오늘과 내일(D-1) 마감 전체">마감 임박 <b>' + imminentDeadlineCount() + "</b>건</div>" +
     '<div class="stat"><span class="dot" aria-hidden="true"></span>연동 완료 <b>' + cc.ok + "/" + cc.total + "</b></div>" +
     '<div class="stat">활성 업무 <b>' + activeCount() + "</b>건</div>" +
     '<div class="stat">갱신 <b>' + fmtShort(DATA.meta.updatedAt) + "</b></div>" +
@@ -1592,8 +1594,6 @@ function renderLog() {
     '<div class="card">' +
       "<h3>보안·작업 로그</h3>" +
       '<p class="lead">같은 공용 계정을 쓰기 때문에 로그인 알림·인증 코드·비밀번호 변경 메일이 네 도킹 모두에게 옵니다. 기록이 없으면 서로 대표님께 같은 질문을 반복하게 됩니다.</p>' +
-      '<div class="callout">보안 메일을 보면 이 로그를 먼저 대조하세요. 같은 서비스의 ±30분 내 기록이 있으면 그 도킹의 작업이고, 기록에 없는 외부 시도일 때만 대표님께 한 번 확인합니다.</div>' +
-      '<section class="sec"><h3>기록 규칙</h3><ul class="tl">' + rules + "</ul></section>" +
       '<section class="sec"><h3>작업 기록 <span class="cnt">' + list.length + (LOG_FILTER === "all" ? "" : " / " + all.length) + "</span></h3>" +
         '<p class="lead">끝난 일은 <b>완료</b>로, 진행 중·확인 대기인 일은 <b>진행·대기</b>로 남깁니다. 필터로 한 종류만 모아 볼 수 있습니다.</p>' +
         segHtml("log", LOG_FILTER, "작업 기록 상태 필터", [
@@ -1602,6 +1602,9 @@ function renderLog() {
           ["done", "완료", all.filter((r) => kind(r) === "done").length]
         ]) +
         table + "</section>" +
+      '<section class="sec"><h3>기록 규칙</h3>' +
+        '<div class="callout">보안 메일을 보면 이 로그를 먼저 대조하세요. 같은 서비스의 ±30분 내 기록이 있으면 그 도킹의 작업이고, 기록에 없는 외부 시도일 때만 대표님께 한 번 확인합니다.</div>' +
+        '<ul class="tl">' + rules + "</ul></section>" +
       '<p class="note" style="margin-top:10px">정본은 <a href="' + esc(DATA.links.securityLog.url) + '" target="_blank" rel="noopener">04 보안·작업 로그</a> 문서입니다. 기록 추가는 그 문서에 합니다.</p>' +
     "</div>";
 }
