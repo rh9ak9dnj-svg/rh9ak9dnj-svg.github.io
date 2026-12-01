@@ -5,7 +5,7 @@
 
 | 사무실 | 탭 | 자료 파일 | 배경 |
 | --- | --- | --- | --- |
-| 사무실 1 · 피클 본부 | `🏢 사무실 1` | `data.json` | `office-bg.png`/`.webp` (1402×1122 우드톤 다락방) |
+| 사무실 1 · 피클 본부 | `🏢 사무실 1` | `data.json` | `office-bg-loft.png`/`.webp` (1402×1122 우드톤 다락방) |
 | 사무실 2 · 키링 하위부서 | `🌾 사무실 2` | `keyring-data.json` | `office-bg-keyring.png`/`.webp` (1254×1254 2D 도트) |
 
 - 주소: GitHub Pages `office/` 경로 (검사기 규칙상 계정 식별자는 문서에 적지 않습니다)
@@ -183,7 +183,7 @@ python3 office/check_data.py
 배경 그림은 고정이므로 캐릭터 위치도 자료 파일의 `members[].hotspot`에 있다.
 값은 **그 사무실 배경 그림 기준 백분율(%)**이다.
 
-### 사무실 1 · 피클 본부 (`office-bg.png` 1402×1122)
+### 사무실 1 · 피클 본부 (`office-bg-loft.png` 1402×1122)
 
 | 이름 | 색 | 캐릭터 자리 | `x` | `y` | `w` | `h` |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -212,7 +212,7 @@ python3 office/check_data.py
 
 - 전환: 페이지 위 `🌾 사무실 2` 버튼, 또는 주소에 `#keyring`
 - 자료: `keyring-data.json` (스키마는 `data.json`과 같고 항목 이름도 같음). 고치는 사람은 **키링1**
-- 배경: `office-bg-keyring` (2D 도트) · 캐릭터 다섯 번째 항목처럼 `hotspot`으로 클릭 영역을 잡음
+- 배경: `office-bg-keyring` (2D 도트) · 캐릭터 위치는 `members[].hotspot`으로 클릭 영역을 잡음
 - 색·이름: `members[].name`이 `키링1`~`키링4`, `id`는 `k1`~`k4`
 - 연동 표시: `meta.connectionKeys`에 적힌 항목만 보여 줍니다. 키링은 `["github", "google"]` 두 개다
 - 문서: `keyring/README.md`(협업 규칙)·`keyring/meetings/`(회의록), 원본 문서는 Drive `키링-하위부서`
@@ -245,7 +245,7 @@ python3 office/check_data.py
 | `index.html` | 화면·말풍선·보고 패널·탭 5종·사무실 전환 (외부 라이브러리 없음) |
 | `data.json` | 사무실 1(피클 본부) 상태 데이터 |
 | `keyring-data.json` | 사무실 2(키링 하위부서) 상태 데이터 — 같은 스키마 |
-| `office-bg.png` / `.webp` | 사무실 1 배경 (1402×1122, `work/office-upgrade-a-cozy-loft.png`에서 크림 배경 합성) |
+| `office-bg-loft.png` / `.webp` | 사무실 1 배경 (1402×1122, `work/office-upgrade-a-cozy-loft.png`에서 크림 배경 합성) |
 | `office-bg-keyring.png` / `.webp` | 사무실 2 배경 (1254×1254, `work/office-concept-2d.png`) |
 | `keyring/README.md` | 키링 1·2·3·4 역할·회의·중복 방지·피클 검수 규칙 |
 | `keyring/meetings/` | 회의록·안건 보드 (`00-template.md` · 날짜별 `YYYY-MM-DD-NN.md`) |
