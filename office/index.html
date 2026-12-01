@@ -205,7 +205,7 @@
   .bubble{
     --shift:0px;
     position:absolute;left:0;bottom:2px;
-    transform:translateX(calc(-50% + var(--shift))) translateY(0);
+    transform:translateX(calc(-50% + var(--shift))) translateY(var(--dy,0px));
     display:flex;flex-direction:column;gap:1px;
     width:max-content;
     min-width:80px;max-width:176px;
@@ -248,8 +248,8 @@
   .bubble.is-on .b-name{color:#33291f}
   .bubble.is-on .b-mood{color:#5c4c3b}
   @keyframes floaty{
-    0%,100%{transform:translateX(calc(-50% + var(--shift))) translateY(0)}
-    50%{transform:translateX(calc(-50% + var(--shift))) translateY(-2.5px)}
+    0%,100%{transform:translateX(calc(-50% + var(--shift))) translateY(var(--dy,0px))}
+    50%{transform:translateX(calc(-50% + var(--shift))) translateY(calc(var(--dy,0px) - 2.5px))}
   }
 
   /* 무대 하단 */
@@ -917,8 +917,8 @@ const DEPTS = {
     dataUrl: "keyring-data.json",
     hash: "keyring",
     bg: {
-      webp: "office-bg-keyring.webp", png: "office-bg-keyring.png", w: 1254, h: 1254, ratio: "1 / 1",
-      alt: "키링 1·2·3·4가 도트 그래픽 사무실에서 각자 책상에 앉아 일하는 모습"
+      webp: "office-bg-keyring2.webp", png: "office-bg-keyring2.png", w: 1000, h: 1000, ratio: "1 / 1",
+      alt: "빨강·주황·노랑·초록 키링 1·2·3·4가 온실 라운지 사무실에서 각자 책상에 앉아 일하는 모습"
     },
     icon: "🌾", name: "키링 하위부서", sub: "사무실 2",
     title: "키링 하위부서 · 사무실 2",
@@ -1201,15 +1201,37 @@ function layoutBubbles() {
   const sr = stage.getBoundingClientRect();
   if (!sr.width) return;
   const pad = 5;
-  $$(".bubble").forEach((b) => {
+  const bubbles = $$(".bubble");
+  bubbles.forEach((b) => {
     b.style.setProperty("--shift", "0px");
-    let r = b.getBoundingClientRect();
+    b.style.setProperty("--dy", "0px");
+  });
+  /* 1) 무대 밖으로 나가는 말풍선을 좌우로 당긴다 */
+  bubbles.forEach((b) => {
+    const r = b.getBoundingClientRect();
     if (!r.width) return;
     let dx = 0;
     if (r.left < sr.left + pad) dx = sr.left + pad - r.left;
     else if (r.right > sr.right - pad) dx = sr.right - pad - r.right;
     b.style.setProperty("--shift", dx.toFixed(1) + "px");
   });
+  /* 2) 같은 높이에서 서로 겹치는 말풍선은 뒤쪽을 위로 올린다 (좁은 화면) */
+  for (let pass = 0; pass < 3; pass++) {
+    let moved = false;
+    for (let i = 0; i < bubbles.length; i++) {
+      for (let j = i + 1; j < bubbles.length; j++) {
+        const A = bubbles[i].getBoundingClientRect();
+        const B = bubbles[j].getBoundingClientRect();
+        const ox = Math.min(A.right, B.right) - Math.max(A.left, B.left);
+        const oy = Math.min(A.bottom, B.bottom) - Math.max(A.top, B.top);
+        if (ox <= 1 || oy <= 1) continue;
+        const cur = parseFloat(bubbles[j].style.getPropertyValue("--dy")) || 0;
+        bubbles[j].style.setProperty("--dy", (cur - oy - 6).toFixed(1) + "px");
+        moved = true;
+      }
+    }
+    if (!moved) break;
+  }
 }
 
 /* ---------- 칩 ---------- */

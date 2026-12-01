@@ -6,7 +6,7 @@
 | 사무실 | 탭 | 자료 파일 | 배경 |
 | --- | --- | --- | --- |
 | 사무실 1 · 피클 본부 | `🏢 사무실 1` | `data.json` | `office-bg-d.png`/`.webp` (1403×1121 다락방) |
-| 사무실 2 · 키링 하위부서 | `🌾 사무실 2` | `keyring-data.json` | `office-bg-keyring.png`/`.webp` (1254×1254 2D 도트) |
+| 사무실 2 · 키링 하위부서 | `🌾 사무실 2` | `keyring-data.json` | `office-bg-keyring2.png`/`.webp` (1000×1000 2D 도트) |
 
 - 주소: GitHub Pages `office/` 경로 (검사기 규칙상 계정 식별자는 문서에 적지 않습니다)
 - 페이지 위쪽 `사무실 1 ↔ 사무실 2` 버튼으로 전환합니다. **화면 구성·탭 5종·카드는 두 사무실이 똑같고**, 자료 파일과 배경 그림만 바뀝니다. 주소 끝에 `#keyring`을 붙이면 사무실 2로 바로 열립니다.
@@ -192,14 +192,14 @@ python3 office/check_data.py
 | 도킹3 | 노랑 `#e8b02a` | 왼쪽 아래 | 21.5 | 54 | 12.5 | 16.5 |
 | 도킹4 | 초록 `#62a02c` | 오른쪽 아래 (러그 위) | 69.5 | 51.5 | 12 | 17 |
 
-### 사무실 2 · 키링 하위부서 (`office-bg-keyring.png` 1254×1254)
+### 사무실 2 · 키링 하위부서 (`office-bg-keyring2.png` 1000×1000)
 
 | 이름 | 색 | 캐릭터 자리 | `x` | `y` | `w` | `h` |
 | --- | --- | --- | --- | --- | --- | --- |
-| 키링1 | 빨강 | 왼쪽 위 | 24 | 33.4 | 11.5 | 18 |
-| 키링2 | 민트 | 오른쪽 위 | 58.1 | 33.4 | 11.5 | 18 |
-| 키링3 | 파랑 | 왼쪽 아래 | 23.45 | 65.4 | 11.5 | 18 |
-| 키링4 | 보라 | 오른쪽 아래 | 58.05 | 64.9 | 11.5 | 18.5 |
+| 키링1 | 빨강 `#d0342a` | 왼쪽 위 (빨강 후드) | 19 | 43.5 | 11 | 16.5 |
+| 키링2 | 주황 `#ea7a18` | 오른쪽 위 (주황 니트) | 63.5 | 50 | 11.5 | 16 |
+| 키링3 | 노랑 `#e8b02a` | 왼쪽 아래 (노랑 후드) | 14.5 | 62.5 | 12 | 16 |
+| 키링4 | 초록 `#62a02c` | 오른쪽 아래 (초록 후드) | 68 | 66.5 | 12 | 15.5 |
 
 - `x`·`y`는 클릭 영역의 왼쪽 위, `w`·`h`는 너비·높이(%)입니다. 말풍선은 `x + w/2` 가운데, `y` 높이에 붙습니다.
 - 사무실 1은 배경이 어두워 `.scene-veil`(크림색 베일)을 끕니다. 색 배지(빨·주·노·초)는 `members[].color`·`colorDark`로 맞춥니다.
@@ -213,8 +213,8 @@ python3 office/check_data.py
 
 - 전환: 페이지 위 `🌾 사무실 2` 버튼, 또는 주소에 `#keyring`
 - 자료: `keyring-data.json` (스키마는 `data.json`과 같고 항목 이름도 같음). 고치는 사람은 **키링1**
-- 배경: `office-bg-keyring` (2D 도트) · 캐릭터 위치는 `members[].hotspot`으로 클릭 영역을 잡음
-- 색·이름: `members[].name`이 `키링1`~`키링4`, `id`는 `k1`~`k4`
+- 배경: `office-bg-keyring2` (2D 도트) · 캐릭터 위치는 `members[].hotspot`으로 클릭 영역을 잡음
+- 색·이름: `members[].name`이 `키링1`~`키링4`, `id`는 `k1`~`k4`. 색은 사무실 1과 같은 빨·주·노·초
 - 연동 표시: `meta.connectionKeys`에 적힌 항목만 보여 줍니다. 키링은 `["github", "google"]` 두 개다
 - 문서: `keyring/README.md`(협업 규칙)·`keyring/meetings/`(회의록), 원본 문서는 Drive `키링-하위부서`
 - 링크: `links`의 상대 경로는 `office/` 기준이다. 예: `keyring/README.md`
@@ -247,7 +247,7 @@ python3 office/check_data.py
 | `data.json` | 사무실 1(피클 본부) 상태 데이터 |
 | `keyring-data.json` | 사무실 2(키링 하위부서) 상태 데이터 — 같은 스키마 |
 | `office-bg-d.png` / `.webp` | 사무실 1 배경 (1403×1121, `work/office-upgrade-d-rgby.png`에서 배경을 어두운 갈색으로 정리) |
-| `office-bg-keyring.png` / `.webp` | 사무실 2 배경 (1254×1254, `work/office-concept-2d.png`) |
+| `office-bg-keyring2.png` / `.webp` | 사무실 2 배경 (1000×1000, `work/keyring-2d-stardew-rgby.png`) |
 | `keyring/README.md` | 키링 1·2·3·4 역할·회의·중복 방지·피클 검수 규칙 |
 | `keyring/meetings/` | 회의록·안건 보드 (`00-template.md` · 날짜별 `YYYY-MM-DD-NN.md`) |
 | `check_data.py` | 두 자료 파일·회의 문서·개인정보 검사기 (커밋 전 실행) |
