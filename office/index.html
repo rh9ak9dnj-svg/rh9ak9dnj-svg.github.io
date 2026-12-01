@@ -615,7 +615,7 @@ function deskGeom(m) {
 
 function drawDesk(ctx, m, t, selected) {
   const { i, j } = deskGeom(m);
-  const w = 1.9, d = 1.0, h = 24;
+  const w = 1.9, d = 1.0, h = 22;
   const A = iso(i, j), B = iso(i + w, j), C = iso(i + w, j + d), D = iso(i, j + d);
 
   // 그림자
@@ -639,7 +639,7 @@ function drawDesk(ctx, m, t, selected) {
   ctx.fillRect(Math.round((D[0] + C[0]) / 2 - 6), Math.round((D[1] + C[1]) / 2 - h + 12), 12, 3);
 
   // 듀얼 모니터
-  const mh = 20, base = h + 8;
+  const mh = 17, base = h + 7;
   const scr = (i0, i1) => {
     const p0 = iso(i0, j + 0.22), p1 = iso(i1, j + 0.22);
     const y0 = p0[1] - base, y1 = p1[1] - base;
@@ -714,17 +714,17 @@ function drawDesk(ctx, m, t, selected) {
 
 function drawCharacter(ctx, m, t, selected) {
   const { i, j } = deskGeom(m);
-  const base = [m.desk.x + 13, m.desk.y - 34];   // 책상 중앙 뒤쪽
-  const px = 4;
+  const base = [m.desk.x + 14, m.desk.y - 20];   // 책상 중앙 뒤쪽 (발은 책상에 가림)
+  const px = 5;
   const bob = Math.round(Math.abs(Math.sin(t / 620)) * 1.6);
   const kind = m.sprite;
   const gridW = SPRITES[kind][0].length * px;
   const x = Math.round(base[0] - gridW / 2);
-  const y = Math.round(base[1] - 42 - bob);
+  const y = Math.round(base[1] - 50 - bob);
 
   // 의자 등받이 (캐릭터 어깨 뒤로 살짝 보이게)
-  roundRect(ctx, base[0] - 27, base[1] - 44, 54, 40, 9, "#c3ccd5");
-  roundRect(ctx, base[0] - 22, base[1] - 37, 44, 26, 7, "#aab5c0");
+  roundRect(ctx, base[0] - 31, base[1] - 52, 62, 48, 11, "#c3ccd5");
+  roundRect(ctx, base[0] - 25, base[1] - 44, 50, 32, 8, "#aab5c0");
 
   // 그림자
   shadow(ctx, base[0], base[1] + 2, 22, 8, selected ? 0.2 : 0.12);
@@ -735,13 +735,13 @@ function drawCharacter(ctx, m, t, selected) {
   const frame = Math.floor(t / 170) % 2;
   const handColor = m.colorDark;
   ctx.fillStyle = handColor;
-  const hy = y + 20 + (frame ? 0 : 2);
-  ctx.fillRect(x - 3, hy, 3, 5);
-  ctx.fillRect(x + gridW, hy + (frame ? 2 : 0), 3, 5);
+  const hy = y + 25 + (frame ? 0 : 2);
+  ctx.fillRect(x - 4, hy, 4, 6);
+  ctx.fillRect(x + gridW, hy + (frame ? 2 : 0), 4, 6);
   // 타자 스파클
   if (frame) {
     ctx.fillStyle = "#ffd479";
-    ctx.fillRect(x + gridW / 2 - 1, hy + 9, 3, 2);
+    ctx.fillRect(x + gridW / 2 - 1, hy + 11, 4, 2);
   }
   return { x, y, base, gridW };
 }
@@ -767,7 +767,7 @@ function drawBubble(ctx, m, t, charInfo) {
   const bw = Math.round(tw + padX * 2), bh = Math.round(lines.length * lh + padY * 2);
   const float = Math.sin(t / 900 + (m.id === "d1" ? 0 : 1)) * 1.2;
   let bx = Math.round(charInfo.base[0] - bw / 2);
-  let by = Math.round(charInfo.y - bh - 12 + float);
+  let by = Math.round(charInfo.y - bh - 10 + float);
   // 화면 밖으로 나가지 않게
   bx = clamp(bx, 8, W - bw - 8);
   by = clamp(by, 8, H - bh - 8);
