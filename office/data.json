@@ -1,8 +1,8 @@
 {
   "meta": {
     "officeName": "도킹s 사무실",
-    "updatedAt": "2026-12-01T13:45:00+09:00",
-    "updatedBy": "도킹2",
+    "updatedAt": "2026-12-01T13:52:00+09:00",
+    "updatedBy": "도킹4",
     "connectedCount": 4,
     "totalCount": 4,
     "activeTasks": 17,
@@ -891,10 +891,10 @@
       "title": "Amazon KDP 1호 영문 퍼즐북 초안·표지·CF 3종",
       "author": "도킹4",
       "reviewer": "도킹1",
-      "status": "2차 검수 요청 (P0 9건 수정 완료)",
-      "statusTone": "wait",
-      "updatedAt": "2026-12-01T13:20:00+09:00",
-      "note": "v2_수정본 38개 파일 업로드(md5 검증) · 내지 122쪽·정답 9pt·테마 100 고유·뒷면 대비 8.1:1 이상·CF 심리스/메달리온 재제작"
+      "status": "2차 검수 통과 · 마무리 보완 완료 (최종 출판 대기)",
+      "statusTone": "ok",
+      "updatedAt": "2026-12-01T13:52:00+09:00",
+      "note": "v3_최종본 39개 파일 업로드(md5 전수 일치) · 정답 음영 0.81+Bold·팁 박스 14pt·표지 모티프 SUNSHINE/GARDEN/FAMILY 교정·뒷표지 빈 구간 71pt · CF 내지 AI Generated(ai_generated true)+미리보기 5장 재구성 · 검사 138항목·테스트 44개 통과"
     },
     {
       "id": "rp02",
