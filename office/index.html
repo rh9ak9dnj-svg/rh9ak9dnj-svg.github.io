@@ -653,7 +653,8 @@ function drawDesk(ctx, m, t, selected) {
     ctx.fillRect(cx - 7, Math.round(baseY0 - 1), 14, 3);
     const topY0 = baseY0 - stand - mh, topY1 = baseY1 - stand - mh;
     poly(ctx, [[p0[0], topY0 - 2], [p1[0], topY1 - 2], [p1[0], baseY1 - 1], [p0[0], baseY0 - 1]], "#3f3931");
-    poly(ctx, [[p0[0] + 2, topY0 + 1], [p1[0] - 2, topY1 + 1], [p1[0] - 2, baseY1 - 4], [p0[0] + 2, baseY0 - 4]], "#25405a");
+    poly(ctx, [[p0[0] + 1, topY0 + 1], [p1[0] - 1, topY1 + 1], [p1[0] - 1, baseY1 - 3], [p0[0] + 1, baseY0 - 3]], "#b9b2a6");
+    poly(ctx, [[p0[0] + 3, topY0 + 3], [p1[0] - 3, topY1 + 3], [p1[0] - 3, baseY1 - 5], [p0[0] + 3, baseY0 - 5]], "#26445f");
     return { x0: p0[0] + 3, y0: topY0 + 2, x1: p1[0] - 3, y1: baseY1 - 5 };
   };
   const s1 = mon(i + 0.05, i + 0.85);
@@ -706,20 +707,20 @@ function drawDesk(ctx, m, t, selected) {
     ctx.fillStyle = "#8fd6ea"; ctx.fillRect(Math.round(nb[0] + 10), Math.round(nb[1] - h - tt - 11), 5, 5);
   }
 
-  // 이름표 (바닥 앞쪽)
-  ctx.font = '700 10px -apple-system,"Apple SD Gothic Neo","Malgun Gothic",system-ui,sans-serif';
+  // 이름표 (상판 앞면에 매단 태그)
+  const tagX = Math.round(C[0] - 19), tagY = Math.round(C[1] - h - tt + 1);
+  roundRect(ctx, tagX, tagY, 38, 13, 4, "#fffdf7", "#b28c60", 1.5);
+  ctx.font = '800 9.5px -apple-system,"Apple SD Gothic Neo","Malgun Gothic",system-ui,sans-serif';
   ctx.textAlign = "center";
-  ctx.fillStyle = "rgba(90,68,45,.45)";
-  ctx.fillText(m.name, Math.round(C[0]) - 2, Math.round(C[1]) + 15);
-  ctx.fillStyle = "rgba(255,252,246,.95)";
-  ctx.fillText(m.name, Math.round(C[0]) - 2, Math.round(C[1]) + 14);
+  ctx.fillStyle = "#6b5642";
+  ctx.fillText(m.name, tagX + 19, tagY + 9.5);
   ctx.textAlign = "left";
 }
 
 function drawCharacter(ctx, m, t, selected) {
   const { i, j } = deskGeom(m);
   const px = 4;
-  const base = [m.desk.x + 22, m.desk.y - 4];    // 책상 앞 중앙, 발은 상판 뒤로
+  const base = [m.desk.x + 22, m.desk.y - 16];   // 책상 앞 중앙, 발은 상판 뒤로
   const bob = Math.round(Math.abs(Math.sin(t / 640)) * 1.5);
   const kind = m.sprite;
   const gridW = SPRITES[kind][0].length * px;
@@ -811,8 +812,8 @@ function drawScene(ctx, t) {
   // 바닥 소품 (뒤쪽 먼저)
   const props = [
     { d: 1.4, fn: () => drawPlant(ctx, 1.0, 7.6, t) },
-    { d: 1.4, fn: () => drawBookshelf(ctx, 10.3, 1.2) },
-    { d: 1.0, fn: () => drawCoffeeCorner(ctx, 10.5, 4.6, t) },
+    { d: 1.4, fn: () => drawBookshelf(ctx, 8.8, 0.8) },
+    { d: 1.0, fn: () => drawCoffeeCorner(ctx, 10.5, 3.6, t) },
     { d: 2.0, fn: () => drawWaterCooler(ctx, 2.2, 10.4) },
     { d: 19.2, fn: () => drawCat(ctx, 9.6, 9.6, t) }
   ];
