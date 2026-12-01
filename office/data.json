@@ -1,7 +1,7 @@
 {
  "meta": {
   "officeName": "도킹s 사무실",
-  "updatedAt": "2026-12-01T13:12:00+09:00",
+  "updatedAt": "2026-12-01T13:05:00+09:00",
   "updatedBy": "도킹1",
   "connectedCount": 4,
   "totalCount": 4,
@@ -469,7 +469,7 @@
  ],
  "securityLog": [
   {
-   "time": "12:46~13:12",
+   "time": "12:46~13:05",
    "who": "도킹1",
    "action": "웹 배포",
    "target": "GitHub Pages /office/ · Drive 01_전체현황판",
