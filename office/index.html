@@ -615,7 +615,7 @@ function renderScene() {
     const on = SELECTED === m.id;
     return (
       '<button class="hot" type="button" data-id="' + m.id + '" aria-pressed="' + on + '"' +
-      ' aria-label="' + esc(m.name) + " 보고 열기"' +
+      ' aria-label="' + esc(m.name) + ' 보고 열기"' +
       ' style="left:' + h.x + "%;top:" + h.y + "%;width:" + h.w + "%;height:" + h.h + "%;--c:" + esc(m.color) + '"></button>' +
       '<div class="marker" style="left:' + cx + "%;top:" + h.y + '%">' +
         '<div class="bubble' + (on ? " is-on" : "") + '" data-id="' + m.id + '" data-name="' + esc(m.name) + '"' +
