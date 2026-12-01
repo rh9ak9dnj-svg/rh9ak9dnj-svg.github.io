@@ -3,6 +3,7 @@
 
 도킹 1·2·3·4 누구나 data.json을 커밋할 때 GitHub Actions가 이 검사를 돌린다.
 - JSON 형식과 필수 항목이 맞는지
+- 대표님 결재 대기함(pendingApprovals)·오늘의 성과(meta.highlights) 모양이 맞는지
 - 공개 페이지에 실명·연락처·이메일 같은 개인정보가 들어가지 않았는지
 
 실행: python3 office/check_data.py
@@ -17,11 +18,15 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent
 DATA = ROOT / "data.json"
 
-REQUIRED_TOP = ["meta", "links", "members", "securityLog", "securityRules", "reviewRules"]
+REQUIRED_TOP = ["meta", "pendingApprovals", "links", "members", "securityLog", "securityRules", "reviewRules"]
 REQUIRED_MEMBER = [
     "id", "name", "short", "color", "colorDark", "sprite", "desk", "role",
     "mood", "areas", "connections", "current", "completed", "improve",
 ]
+# 대표님 결재 대기함 한 건에 반드시 있어야 하는 항목
+REQUIRED_APPROVAL = ["id", "owner", "title", "detail", "urgency", "copyPrompt"]
+URGENCIES = ("긴급", "보통", "낮음")
+TONES = ("up", "wait", "neutral")
 
 # 공개 페이지에 있으면 안 되는 것들
 FORBIDDEN = [
@@ -68,6 +73,45 @@ def check_data() -> None:
     meta = data.get("meta", {})
     if not re.fullmatch(r"\d{4}-\d{2}-\d{2}T\d{2}:\d{2}(:\d{2})?(\+09:00|Z)?", str(meta.get("updatedAt", ""))):
         warnings.append("meta.updatedAt 은 2026-12-01T10:45:00+09:00 형식으로 적어 주세요")
+    if not str(meta.get("updatedBy", "")).strip():
+        errors.append("meta.updatedBy 에 data.json을 고친 도킹 이름을 적어 주세요")
+
+    # 상단 ‘오늘의 성과’ 칩
+    highlights = meta.get("highlights")
+    if not isinstance(highlights, list) or not highlights:
+        warnings.append("meta.highlights 가 비어 있습니다 (상단 성과 칩이 표시되지 않습니다)")
+    else:
+        for i, h in enumerate(highlights):
+            if not isinstance(h, dict) or not str(h.get("label", "")).strip() or not str(h.get("value", "")).strip():
+                errors.append(f"meta.highlights[{i}]: label 과 value 가 필요합니다")
+                continue
+            if h.get("tone") and h["tone"] not in TONES:
+                warnings.append(f"meta.highlights[{i}]: tone 은 up·wait·neutral 중 하나입니다 (현재 {h['tone']})")
+
+    # 대표님 결재 대기함
+    approvals = data.get("pendingApprovals")
+    if not isinstance(approvals, list):
+        errors.append("pendingApprovals 는 배열이어야 합니다 (대기 안건이 없으면 빈 배열 [])")
+        return
+    names = {str(m.get("name", "")) for m in members} if isinstance(members, list) else set()
+    seen_ids: set[str] = set()
+    for i, a in enumerate(approvals):
+        if not isinstance(a, dict):
+            errors.append(f"pendingApprovals[{i}]: 객체여야 합니다")
+            continue
+        aid = str(a.get("id", "?"))
+        for key in REQUIRED_APPROVAL:
+            if not str(a.get(key, "")).strip():
+                errors.append(f"pendingApprovals[{i}]({aid}): '{key}' 값이 비었습니다")
+        if a.get("urgency") not in URGENCIES:
+            errors.append(f"pendingApprovals[{i}]({aid}): urgency 는 긴급·보통·낮음 중 하나입니다 (현재 {a.get('urgency')!r})")
+        if "due" in a and not str(a.get("due", "")).strip():
+            warnings.append(f"pendingApprovals[{i}]({aid}): due 가 비었습니다 (urgency 값이 대신 표시됩니다)")
+        if aid in seen_ids:
+            errors.append(f"pendingApprovals: id '{aid}' 가 중복입니다")
+        seen_ids.add(aid)
+        if names and str(a.get("owner", "")) not in names:
+            warnings.append(f"pendingApprovals[{i}]({aid}): owner '{a.get('owner')}' 가 members 의 이름과 다릅니다 (색 점이 기본색으로 나옴)")
 
 
 def check_secrets() -> None:

@@ -95,6 +95,8 @@
   }
   .stat b{color:var(--ink);font-weight:800;font-variant-numeric:tabular-nums}
   .stat .dot{width:7px;height:7px;border-radius:50%;background:var(--ok);box-shadow:0 0 0 3px rgba(47,157,120,.14)}
+  .stat.pin{background:#fff2ec;border-color:#f3cdc0;color:#a8483a}
+  .stat.pin b{color:#a8483a}
   .btn{
     font-size:12.5px;font-weight:800;color:var(--ink);
     background:var(--card);border:1px solid var(--line-2);border-radius:11px;
@@ -436,6 +438,76 @@
   }
   .toast.on{opacity:1;transform:translate(-50%,0)}
 
+  /* ---------- 브리핑: 오늘의 성과 · 대표님 결재 대기함 ---------- */
+  .brief{display:grid;gap:9px;margin-bottom:16px}
+  .perf{display:flex;align-items:center;gap:6px;flex-wrap:wrap;padding:0 2px}
+  .perf-lb{font-size:10.5px;font-weight:800;letter-spacing:.06em;color:var(--ink-faint);margin-right:1px}
+  .perf-chip{
+    display:inline-flex;align-items:center;gap:6px;
+    font-size:11.6px;font-weight:600;color:#6b5b49;line-height:1.35;
+    background:#fffdf8;border:1px solid var(--line);border-radius:999px;
+    padding:3px 10px;white-space:nowrap;
+  }
+  .perf-chip .k{color:#9c8c76;font-weight:700}
+  .perf-chip b{font-weight:900;font-variant-numeric:tabular-nums;color:#4a3d31}
+  .perf-chip.up{border-color:#d3ead9;background:#f5fbf8}
+  .perf-chip.up b{color:#2f7d5f}
+  .perf-chip.wait{border-color:#f0dcb4;background:#fffaf0}
+  .perf-chip.wait b{color:#a4711b}
+  .perf-at{margin-left:auto;font-size:10.8px;font-weight:600;color:#b0a28d;white-space:nowrap}
+
+  .appr{
+    background:var(--card);border:1px solid var(--line);border-radius:var(--r-lg);
+    box-shadow:var(--shadow);padding:13px 15px 15px;
+  }
+  .ap-h{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+  .ap-h .ico{
+    width:27px;height:27px;border-radius:9px;flex:none;display:grid;place-items:center;font-size:13px;
+    background:linear-gradient(155deg,#fff3ec,#ffe0d3);border:1px solid #f2cdbd;
+  }
+  .ap-h h2{font-size:15px;font-weight:800;letter-spacing:-.02em;line-height:1.3}
+  .ap-h h2 b{font-weight:900;color:var(--accent);font-variant-numeric:tabular-nums}
+  .ap-urg{
+    font-size:10.8px;font-weight:800;color:#a8483a;background:#fff1ea;
+    border:1px solid #f3cdc0;border-radius:999px;padding:2px 8px;white-space:nowrap;
+  }
+  .ap-h .sub{margin-left:auto;font-size:11px;font-weight:600;color:var(--ink-faint)}
+  .ap-list{display:grid;gap:8px;grid-template-columns:repeat(auto-fit,minmax(292px,1fr));margin-top:11px}
+  .ap{
+    position:relative;display:grid;grid-template-columns:minmax(0,1fr) auto;
+    grid-template-areas:"top copy" "title title" "detail detail";
+    gap:2px 8px;background:#fffefa;border:1px solid var(--line);border-radius:13px;
+    padding:9px 10px 10px 13px;min-width:0;
+  }
+  .ap::before{content:"";position:absolute;left:0;top:9px;bottom:9px;width:3px;border-radius:0 3px 3px 0;background:var(--u,#dcc9ac)}
+  .ap-top{grid-area:top;display:flex;align-items:center;gap:6px;min-width:0;flex-wrap:wrap}
+  .ap-owner{display:inline-flex;align-items:center;gap:4px;font-size:10.8px;font-weight:800;color:#5f5040;white-space:nowrap}
+  .ap-owner i{width:6px;height:6px;border-radius:50%;background:var(--oc,#b98b5e);flex:none;box-shadow:0 0 0 2px rgba(255,255,255,.9)}
+  .ap-due{
+    font-size:10.6px;font-weight:800;color:var(--u,#8a7861);background:var(--ub,#faf6ef);
+    border:1px solid var(--ul,#e9dcc7);border-radius:6px;padding:1px 6px;white-space:nowrap;
+  }
+  .ap-title{grid-area:title;font-size:12.9px;font-weight:800;letter-spacing:-.015em;line-height:1.42;color:#3f352b;margin-top:3px;word-break:keep-all;overflow-wrap:anywhere}
+  .ap-detail{grid-area:detail;font-size:11.4px;font-weight:500;line-height:1.5;color:#8b7b66;margin-top:1px;word-break:keep-all;overflow-wrap:anywhere}
+  .ap-copy{
+    grid-area:copy;align-self:start;cursor:pointer;white-space:nowrap;
+    display:inline-flex;align-items:center;gap:3px;
+    font-family:inherit;font-size:10.6px;font-weight:800;color:#8a5a3e;line-height:1.4;
+    background:#fdf4ec;border:1px solid #efdbca;border-radius:8px;padding:3px 7px;
+    transition:background .15s,border-color .15s;
+  }
+  .ap-copy:hover{background:#f9e9da;border-color:#e6cbb3;color:#6f442c}
+  .ap[data-u="urgent"]{--u:#c0563f;--ub:#fff1ea;--ul:#f3cdc0}
+  .ap[data-u="soon"]{--u:#c58a2e;--ub:#fff9ec;--ul:#f0dcb4}
+  .ap[data-u="normal"]{--u:#b09a80;--ub:#faf6ef;--ul:#e9dcc7}
+  .ap-more{
+    display:none;width:100%;margin-top:8px;cursor:pointer;font-family:inherit;
+    font-size:11.6px;font-weight:800;color:#8a7861;background:#fbf3e7;
+    border:1px dashed #e3d2b8;border-radius:10px;padding:7px 10px;
+  }
+  .ap-more:hover{background:#f6ead8;color:#6b5843}
+  .appr-empty{font-size:12.3px;font-weight:600;color:#9c8c76;line-height:1.55;padding:7px 2px 1px}
+
   /* ---------- 반응형 ---------- */
   @media (max-width:1020px){
     .office-grid{grid-template-columns:minmax(0,1fr) 330px;gap:14px}
@@ -469,8 +541,20 @@
     .rtable td:last-child{border-bottom:0}
     .card p.lead{margin-bottom:11px}
   }
+  @media (max-width:760px){
+    .ap-list{grid-template-columns:minmax(0,1fr)}
+    .ap-list:not(.is-open) .ap:nth-child(n+5){display:none}
+    .ap-more{display:block}
+    .ap-h .sub{display:none}
+    .perf-at{display:none}
+  }
   @media (max-width:600px){
     .wrap{padding-inline:12px}
+    .appr{padding:12px 12px 13px;border-radius:20px}
+    .perf-chip{font-size:11px;padding:3px 9px}
+    .ap{padding:9px 9px 10px 12px}
+    .ap-title{font-size:12.6px}
+    .ap-detail{font-size:11.1px}
     .topbar .wrap{
       display:grid;grid-template-columns:1fr auto;
       grid-template-areas:"brand refresh" "stats stats";
@@ -479,7 +563,7 @@
     .brand{grid-area:brand}
     .stats{grid-area:stats;margin:0;width:100%;gap:5px}
     #refresh{grid-area:refresh}
-    .stats .stat:nth-child(4){display:none}
+    .stats .stat:nth-child(n+4){display:none}
     .tabs{display:grid;grid-template-columns:1fr 1fr;width:100%;gap:3px;margin:12px 0 13px}
     .tabs button{padding:9px 6px;font-size:12.3px}
     .stage-foot{padding:9px 11px;gap:7px}
@@ -533,6 +617,10 @@
 
   <main>
     <section class="view active" id="view-office">
+      <div class="brief">
+        <div class="perf" id="perf" aria-label="오늘의 성과·수익 요약"></div>
+        <div class="appr" id="appr"></div>
+      </div>
       <div class="office-grid">
         <div class="stage-card">
           <div class="stage" id="stage">
@@ -607,12 +695,94 @@ function activeCount() {
   return DATA ? DATA.members.reduce((sum, m) => sum + (m.current ? m.current.length : 0), 0) : 0;
 }
 
+/* ---------- 오늘의 성과 · 대표님 결재 대기함 ---------- */
+const URGENCY_CLASS = { "긴급": "urgent", "보통": "soon", "낮음": "normal" };
+const URGENCY_RANK = { "긴급": 0, "보통": 1, "낮음": 2 };
+
+function approvalList() {
+  if (!DATA || !Array.isArray(DATA.pendingApprovals)) return [];
+  return DATA.pendingApprovals.slice().sort((a, b) => {
+    const ra = URGENCY_RANK[a.urgency] == null ? 1 : URGENCY_RANK[a.urgency];
+    const rb = URGENCY_RANK[b.urgency] == null ? 1 : URGENCY_RANK[b.urgency];
+    return ra - rb;
+  });
+}
+function ownerColor(name) {
+  const m = (DATA && DATA.members ? DATA.members : []).filter((x) => x.name === name)[0];
+  return m ? m.color : "#b98b5e";
+}
+function renderPerf() {
+  const el = $("#perf");
+  if (!DATA) { el.innerHTML = ""; return; }
+  const list = DATA.meta && Array.isArray(DATA.meta.highlights) ? DATA.meta.highlights : [];
+  if (!list.length) { el.innerHTML = ""; return; }
+  el.innerHTML =
+    '<span class="perf-lb">오늘의 성과</span>' +
+    list.map((h) => {
+      const tone = h.tone === "up" ? " up" : h.tone === "wait" ? " wait" : "";
+      return '<span class="perf-chip' + tone + '"><span class="k">' + esc(h.label) + "</span><b>" + esc(h.value) + "</b></span>";
+    }).join("") +
+    '<span class="perf-at">기준 ' + fmtShort(DATA.meta.updatedAt) + "</span>";
+}
+function renderApprovals() {
+  const el = $("#appr");
+  if (!DATA) {
+    el.innerHTML = '<div class="ap-h"><span class="ico" aria-hidden="true">🖋️</span><h2>대표님 결재 대기</h2></div>' +
+      '<p class="appr-empty">data.json을 불러오는 중입니다.</p>';
+    return;
+  }
+  const list = approvalList();
+  const urgent = list.filter((a) => a.urgency === "긴급").length;
+  const head =
+    '<div class="ap-h"><span class="ico" aria-hidden="true">🖋️</span>' +
+      "<h2>대표님 결재 대기 <b>" + list.length + "</b>건</h2>" +
+      (urgent ? '<span class="ap-urg">긴급 ' + urgent + "건</span>" : "") +
+      '<span class="sub">' + (list.length ? "마감 임박 순 · 지시문 복사로 바로 전달" : "현재 대기 안건 없음") + "</span>" +
+    "</div>";
+  if (!list.length) {
+    el.innerHTML = head + '<p class="appr-empty">지금은 결정할 안건이 없습니다. 새 안건이 생기면 도킹들이 data.json의 pendingApprovals에 추가합니다.</p>';
+    return;
+  }
+  const items = list.map((a) => {
+    const u = URGENCY_CLASS[a.urgency] || "soon";
+    return '<article class="ap" data-u="' + u + '">' +
+      '<div class="ap-top">' +
+        '<span class="ap-owner" style="--oc:' + esc(ownerColor(a.owner)) + '"><i aria-hidden="true"></i>' + esc(a.owner) + "</span>" +
+        '<span class="ap-due">' + esc(a.due || a.urgency || "") + "</span>" +
+      "</div>" +
+      '<h3 class="ap-title">' + esc(a.title) + "</h3>" +
+      '<p class="ap-detail">' + esc(a.detail || "") + "</p>" +
+      '<button class="ap-copy" type="button" data-ap="' + esc(a.id) + '" aria-label="' + esc(a.title) + ' 지시문 복사"><span aria-hidden="true">📋</span>지시문 복사</button>' +
+    "</article>";
+  }).join("");
+  el.innerHTML = head + '<div class="ap-list">' + items + "</div>" +
+    (list.length > 4 ? '<button class="ap-more" type="button" id="ap-more">나머지 ' + (list.length - 4) + "건 더 보기</button>" : "");
+}
+
+$("#appr").addEventListener("click", (e) => {
+  const copy = e.target.closest("[data-ap]");
+  if (copy) {
+    const a = approvalList().filter((x) => x.id === copy.dataset.ap)[0];
+    if (a && a.copyPrompt) copyText(a.copyPrompt);
+    else toast("복사할 지시문이 없습니다.");
+    return;
+  }
+  const more = e.target.closest("#ap-more");
+  if (more) {
+    const list = $("#appr .ap-list");
+    if (!list) return;
+    const on = list.classList.toggle("is-open");
+    more.textContent = on ? "접기" : "나머지 " + (approvalList().length - 4) + "건 더 보기";
+  }
+});
+
 /* ---------- 상단 통계 ---------- */
 function renderStats() {
   const el = $("#stats");
   if (!DATA) { el.innerHTML = '<div class="stat">데이터 불러오는 중…</div>'; return; }
   const cc = connCount();
   el.innerHTML =
+    '<div class="stat pin">결재 대기 <b>' + approvalList().length + "</b>건</div>" +
     '<div class="stat"><span class="dot" aria-hidden="true"></span>연동 완료 <b>' + cc.ok + "/" + cc.total + "</b></div>" +
     '<div class="stat">활성 업무 <b>' + activeCount() + "</b>건</div>" +
     '<div class="stat">갱신 <b>' + fmtShort(DATA.meta.updatedAt) + "</b></div>" +
@@ -719,6 +889,7 @@ function summaryPanel() {
     '<p class="hint-line">사무실에서 캐릭터나 이름표를 누르면 그 도킹의 담당 영역·진행 업무·최근 보고가 이곳에 열립니다.</p>' +
     '<div class="mini-grid">' + minis + "</div>" +
     '<section class="sec"><h3>전체 요약</h3><div class="kv">' +
+      "<div><span>결재 대기</span><b>" + approvalList().length + "건</b></div>" +
       "<div><span>연동 완료</span><b>" + cc.ok + " / " + cc.total + "</b></div>" +
       "<div><span>활성 업무</span><b>" + activeCount() + "건</b></div>" +
       "<div><span>마지막 갱신</span><b>" + fmtShort(DATA.meta.updatedAt) + "</b></div>" +
@@ -980,6 +1151,8 @@ async function loadData() {
     const json = await res.json();
     if (!json || !Array.isArray(json.members)) throw new Error("형식 오류");
     DATA = json;
+    renderPerf();
+    renderApprovals();
     renderStats();
     renderScene();
     renderChips();
@@ -999,6 +1172,8 @@ window.addEventListener("resize", () => { layoutBubbles(); });
 window.addEventListener("orientationchange", () => setTimeout(layoutBubbles, 220));
 if (document.fonts && document.fonts.ready) document.fonts.ready.then(layoutBubbles);
 
+renderPerf();
+renderApprovals();
 renderStats();
 panelHTML();
 loadData();
