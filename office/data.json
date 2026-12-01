@@ -1,8 +1,8 @@
 {
   "meta": {
     "officeName": "도킹s 사무실",
-    "updatedAt": "2026-12-01T11:00:00+09:00",
-    "updatedBy": "도킹2",
+    "updatedAt": "2026-12-01T10:50:00+09:00",
+    "updatedBy": "도킹3",
     "connectedCount": 4,
     "totalCount": 4,
     "activeTasks": 14,
@@ -183,12 +183,12 @@
         "y": 370
       },
       "role": "글로벌 개발 툴 (VS Code · Figma)",
-      "mood": "플러그인 게시 준비",
+      "mood": "1호 라이브 · 2호 선택 대기",
       "areas": [
-        "SnapCode Studio (VS Code 확장)",
-        "LocaleProof (Figma 플러그인)",
-        "인보이스 파싱 API (예정)",
-        "RapidAPI 등록 준비"
+        "SnapCode Studio v0.2.0 (VS Code 마켓 라이브)",
+        "LocaleProof Pro v1.0.0 (Figma 플러그인)",
+        "한·일·인도 인보이스 파싱 API (설계)",
+        "MCP 서버 · RapidAPI 등록 준비"
       ],
       "connections": {
         "github": true,
@@ -197,30 +197,30 @@
       },
       "current": [
         {
-          "title": "LocaleProof Pro v1.0.0 게시 준비",
-          "progress": 75,
-          "note": "manifest id 자리표시자 교체 필요"
-        },
-        {
-          "title": "LocaleProof 영어 UI · Polar 연결",
-          "progress": 45,
-          "note": "게시 방식 결정 대기"
+          "title": "LocaleProof Pro v1.0.0 게시 마무리",
+          "progress": 85,
+          "note": "manifest id 교체 · 영어 UI·Polar 실연동 선택 대기"
         },
         {
           "title": "SnapCode 데스크톱 왕복 테스트",
           "progress": 30,
-          "note": "설치 0건 · 매출 확인 전"
+          "note": "마켓 내려받기 18회 · 실결제 왕복 미확인"
+        },
+        {
+          "title": "3호 인보이스 파싱 API + MCP 설계",
+          "progress": 15,
+          "note": "RapidAPI 등록 준비 · 코드 착수 전"
         }
       ],
       "completed": [
-        "11-30 SnapCode Studio v0.2.0 마켓 공개 확인",
-        "LocaleProof 빌드·검증 137/137 통과 · 배포 패키지 완성",
-        "12-01 Google 연동 후 통합 본부 합류"
+        "12-01 08:26 통합 본부 01·02·03에 도킹3 현황·검수 보강 반영",
+        "11-30 15:11 SnapCode Studio v0.2.0 마켓 공개 · Polar $9 연동 · 테스트 121개",
+        "11-30 LocaleProof Pro v1.0.0 검증 137/137 · 배포 패키지 완성"
       ],
       "improve": [
-        "리스팅 문구는 교차검수(03) → 대표님 승인 절차로 게시",
-        "첫 사용자 확보용 무료 체험 흐름 설계",
-        "확장 업데이트 자동 배포 파이프라인 정리"
+        "LocaleProof manifest id 교체 후 Figma Community 리스팅 게시",
+        "SnapCode 데스크톱 클립보드·실결제 왕복 확인",
+        "3호 API는 수요가 확인된 카테고리부터 좁혀 등록"
       ]
     },
     {
@@ -326,12 +326,12 @@
       "memo": "기존 계정 저장소 6곳 공동 작업자 초대·수락 후 단독 연결 정리"
     },
     {
-      "time": "12-01 연동 시점",
+      "time": "12-01 08:09~08:26",
       "who": "도킹3",
       "action": "계정 연동",
       "target": "Google (Mail·Drive·Calendar)",
       "result": "완료",
-      "memo": "통합본부 열람 확인"
+      "memo": "통합본부 열람 · 문서 3종 반영"
     },
     {
       "time": "12-01 00:25",
