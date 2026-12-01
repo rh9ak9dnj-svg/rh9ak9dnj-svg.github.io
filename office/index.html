@@ -457,12 +457,12 @@
       border:1px solid var(--line);border-radius:14px;background:#fffdf9;
       padding:8px 12px 10px;margin-bottom:9px;
     }
-    .rtable td{border:0;padding:5px 0;font-size:12.6px;display:grid;grid-template-columns:66px 1fr;gap:9px}
+    .rtable td{border:0;padding:5px 0 5px 76px;font-size:12.6px;display:block;position:relative}
     .rtable td::before{
-      content:attr(data-l);
-      font-size:10.5px;font-weight:800;color:var(--ink-faint);letter-spacing:.03em;padding-top:2px;
+      content:attr(data-l);position:absolute;left:0;top:7px;width:66px;
+      font-size:10.5px;font-weight:800;color:var(--ink-faint);letter-spacing:.03em;line-height:1.5;
     }
-    .rtable td:first-child{display:block;padding-bottom:6px}
+    .rtable td:first-child{display:block;padding-left:0;padding-bottom:6px}
     .rtable td:first-child::before{display:none}
     .rtable td:last-child{border-bottom:0}
     .card p.lead{margin-bottom:11px}
