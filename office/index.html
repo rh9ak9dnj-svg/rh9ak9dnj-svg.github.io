@@ -620,11 +620,30 @@ function deskGeom(m) {
   return { i, j };
 }
 
+function drawChair(ctx, i, j, accent) {
+  const w = 0.5, d = 0.5, h = 11;
+  const A = iso(i, j), B = iso(i + w, j), C = iso(i + w, j + d), D = iso(i, j + d);
+  const at = (p, dz) => [p[0], p[1] - dz];
+  // 다리
+  ctx.fillStyle = "#8d8579";
+  ctx.fillRect(Math.round(A[0] - 2), Math.round(A[1] - h), 3, h + 4);
+  ctx.fillRect(Math.round(C[0] - 1), Math.round(C[1] - h), 3, h + 4);
+  // 등받이 (뒤쪽)
+  poly(ctx, [at(A, h), at(B, h), at(B, h + 20), at(A, h + 20)], "#aab4c0");
+  poly(ctx, [at(A, h + 3), at(B, h + 3), at(B, h + 17), at(A, h + 17)], accent);
+  // 좌판
+  poly(ctx, [at(D, h), at(C, h), at(B, h), at(A, h)], "#c7d1dc");
+  poly(ctx, [at(D, h), at(C, h), at(C, h - 4), at(D, h - 4)], "#b6c1cd");
+}
+
 function drawDesk(ctx, m, t, selected) {
   const { i, j } = deskGeom(m);
   const w = 2.2, d = 1.0, h = 18, tt = 4;         // 폭·깊이·상판 높이·상판 두께
   const A = iso(i, j), B = iso(i + w, j), C = iso(i + w, j + d), D = iso(i, j + d);
   const at = (p, dz) => [p[0], p[1] - dz];
+
+  // 의자 (책상 오른쪽에 살짝 걸치게)
+  drawChair(ctx, i + 1.95, j - 0.25, m.color);
 
   // 그림자 · 선택 표시
   shadow(ctx, (A[0] + C[0]) / 2 + 8, (A[1] + C[1]) / 2 + 12, 62, 20, 0.13);
