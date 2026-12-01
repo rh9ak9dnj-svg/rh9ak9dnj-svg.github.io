@@ -1,7 +1,7 @@
 {
   "meta": {
     "officeName": "도킹s 사무실",
-    "updatedAt": "2026-12-01T21:00:00+09:00",
+    "updatedAt": "2026-12-02T04:50:00+09:00",
     "updatedBy": "도킹2",
     "connectedCount": 4,
     "totalCount": 4,
@@ -263,7 +263,7 @@
         "y": 230
       },
       "role": "외주 · 디지털 상품 · 청약 모니터링",
-      "mood": "프롬프트베이스 8번 라이브 · 노션 1종 게시",
+      "mood": "프롬프트베이스 8번 라이브 · 노션 3종 게시",
       "areas": [
         "크몽 「킹서치」",
         "크티",
@@ -287,9 +287,9 @@
           "note": "19:27 8번 Dirty Csv Profiler 라이브 승인 · 12번 One-Page Executive Summary Builder Pending · 슬롯 1/2"
         },
         {
-          "title": "노션 마켓 1종 게시 · Stripe 정산 계좌",
-          "progress": 80,
-          "note": "15:13 판매 인증(Complete) & 첫 템플릿($24) 게시 · 18:35 Stripe checking/debit card 추가 요청"
+          "title": "노션 마켓 3종 게시 · Stripe 정산 계좌",
+          "progress": 85,
+          "note": "판매 인증(Complete) & 3종 게시(Agency/SaaS/Creator) · 4종 심사 대기 · Stripe checking/debit card 추가 요청"
         },
         {
           "title": "Apify 액터 정산 수취인 검증",
@@ -313,6 +313,7 @@
         }
       ],
       "completed": [
+        "12-02 04:43 노션 마켓 'SaaS Runway OS' · 'Creator Sponsorship OS' 추가 게시(누적 3종 게시 · 4종 심사 대기)",
         "12-01 19:27 프롬프트베이스 8번 'Dirty Csv Profiler And Cleaning Plan' 라이브 승인(총 11종 라이브)",
         "12-01 15:13 노션 마켓 판매 인증 완료(Complete) 및 첫 템플릿 'Agency Retainer Profit OS'($24) 게시",
         "12-01 13:34 프롬프트베이스 8번 'Dirty Csv Profiler' 최종 재제출 — 검증 5종 조건부화(N/A 문구)·예시 변수 12칸 입력(reviewing edits)",
@@ -713,7 +714,7 @@
         "owner": "도킹2",
         "value": "$0",
         "valueNote": "첫 과금 전",
-        "metric": "LaunchLint v1.0.1 웹스토어 공개($29 평생·$9 월) · Apify 액터 3종 유료화·KYC 승인 · 프롬프트베이스 11종 라이브($0) · 노션 마켓 1종 게시($24)",
+        "metric": "LaunchLint v1.0.1 웹스토어 공개($29 평생·$9 월) · Apify 액터 3종 유료화·KYC 승인 · 프롬프트베이스 11종 라이브($0) · 노션 마켓 3종 게시",
         "status": "Apify 수취인 검증 대기",
         "tone": "wait",
         "gate": "Apify 수취인 검증 통과(최대 5영업일) → 첫 실행 과금 1건"
