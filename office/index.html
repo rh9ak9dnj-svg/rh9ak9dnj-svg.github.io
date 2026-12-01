@@ -389,6 +389,11 @@
     background:var(--card);border:1px solid var(--line);border-radius:var(--r-lg);
     box-shadow:var(--shadow);padding:18px;margin-bottom:16px;
   }
+  .card h3 .hcnt{
+    display:inline-block;vertical-align:1px;margin-left:5px;
+    font-size:10.5px;font-weight:800;letter-spacing:0;color:#8a7861;
+    background:#f2e8d8;border-radius:999px;padding:1px 7px;
+  }
   .card h3{font-size:15.5px;font-weight:800;letter-spacing:-.02em;margin-bottom:3px}
   .card p.lead{font-size:12.6px;font-weight:500;color:var(--ink-soft);line-height:1.6;margin-bottom:13px}
   .card a{color:#a8483a;font-weight:700;text-decoration:none;border-bottom:1px solid rgba(168,72,58,.25)}
@@ -542,6 +547,7 @@
   .rb-owner i{width:6px;height:6px;border-radius:50%;background:var(--oc,#b98b5e);flex:none}
   .rb-top .pill{margin-left:auto}
   .rb-val{display:flex;align-items:baseline;gap:6px;flex-wrap:wrap}
+  .rb-name{font-size:13.2px;font-weight:800;letter-spacing:-.02em;line-height:1.35;color:#3f352b;margin-top:1px;word-break:keep-all;overflow-wrap:anywhere}
   .rb-val b{font-size:18px;font-weight:900;letter-spacing:-.03em;line-height:1.25;color:#3f352b;font-variant-numeric:tabular-nums}
   .rb-val span{font-size:10.8px;font-weight:700;color:#a2947f}
   .rb-metric{font-size:11.4px;font-weight:500;color:#6b5b49;line-height:1.5;word-break:keep-all;overflow-wrap:anywhere}
@@ -1229,6 +1235,7 @@ function rbCard(c) {
       '<span class="rb-owner" style="--oc:' + esc(ownerColor(c.owner)) + '"><i aria-hidden="true"></i>' + esc(c.owner) + "</span>" +
       (c.status ? '<span class="pill ' + pill + '">' + esc(c.status) + "</span>" : "") +
     "</div>" +
+    '<h4 class="rb-name">' + esc(c.name) + "</h4>" +
     '<div class="rb-val"><b>' + esc(c.value) + "</b>" + (c.valueNote ? "<span>" + esc(c.valueNote) + "</span>" : "") + "</div>" +
     (c.metric ? '<p class="rb-metric">' + esc(c.metric) + "</p>" : "") +
     (c.gate ? '<p class="rb-gate"><span>관문</span>' + esc(c.gate) + "</p>" : "") +
@@ -1398,7 +1405,7 @@ function renderRules() {
   const checks = R.checks.map((c) => "<tr><td data-l=\"항목\"><b>" + esc(c.item) + '</b></td><td data-l="확인할 것">' + esc(c.what) + "</td></tr>").join("");
   el.innerHTML =
     '<div class="card">' +
-      "<h3>검수 파이프라인 <span class=\"cnt\" style=\"font-size:10.5px;font-weight:800;color:#8a7861;background:#f2e8d8;border-radius:999px;padding:1px 7px\">" +
+      "<h3>검수 파이프라인 <span class=\"hcnt\">" +
         (Array.isArray(DATA.reviewPipeline) ? DATA.reviewPipeline.length : 0) + "건</span></h3>" +
       '<p class="lead">검수함에 올라온 초안이 어디까지 왔는지, 누가 보고 있는지 바로 확인합니다. 통과·진행·대기 세 가지로 표시합니다.</p>' +
       pipelineHtml() +
