@@ -5,8 +5,8 @@
 </head>
 <body>
 <div style="display:flex;gap:16px;padding:16px;align-items:flex-start">
-  <div><div>mobile 390</div><iframe id="m" src="index.html?v=5" width="390" height="844"></iframe></div>
-  <div><div>pc 1440</div><iframe id="p" src="index.html?v=5" width="1440" height="900"></iframe></div>
+  <div><div>mobile 390</div><iframe id="m" width="390" height="844"></iframe></div>
+  <div><div>pc 1440</div><iframe id="p" width="1440" height="900"></iframe></div>
 </div>
 <pre id="out">loading…</pre>
 <script>
@@ -28,6 +28,8 @@ function measure(f){
 }
 (async function(){
   var f1=document.getElementById('m'), f2=document.getElementById('p');
+  f1.src='index.html?v='+Date.now();
+  f2.src='index.html?v='+Date.now()+'-pc';
   await wait(f1); await wait(f2);
   await new Promise(function(r){setTimeout(r,1800);});
   var res={mobile390:measure(f1), pc1440:measure(f2)};
