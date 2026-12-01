@@ -438,7 +438,7 @@
      · .fx 레이어는 pointer-events:none — 클릭·말풍선·이름표를 가리지 않는다
      ============================================================ */
   .fx{position:absolute;inset:0;z-index:2;pointer-events:none;overflow:hidden;border-radius:inherit;--u:9px}
-  .fx span,.fx i,.wsh{position:absolute}
+  .fx > span,.fx .tw > span,.fxset > span,#charfx > span,.wsh{position:absolute}
   .fxset,#charfx{position:absolute;inset:0}
   .wsh{inset:0;opacity:0;transition:opacity 1s ease}
   .wsh.m{background:
@@ -449,8 +449,8 @@
     mix-blend-mode:screen}
   .wsh.s{background:
       radial-gradient(48% 42% at 99% 15%, rgba(255,148,74,.78), rgba(255,132,64,0) 64%),
-      radial-gradient(78% 76% at 44% 20%, rgba(255,168,106,.32), rgba(255,140,90,0) 74%),
-      linear-gradient(184deg, rgba(255,138,72,.18), rgba(255,120,90,.12));
+      radial-gradient(78% 76% at 44% 20%, rgba(255,168,106,.30), rgba(255,140,90,0) 74%),
+      linear-gradient(184deg, rgba(255,138,72,.10), rgba(255,120,90,.07));
     mix-blend-mode:screen}
   .wsh.n{background:radial-gradient(76% 72% at 50% 42%, rgba(26,38,74,.60), rgba(12,18,42,.88));
     mix-blend-mode:multiply}
@@ -509,12 +509,12 @@
     filter:blur(calc(var(--u) * .7));
     animation:beamPulse var(--dur,12s) ease-in-out var(--dly,0s) infinite}
   .fx-lp{aspect-ratio:1;transform:translate(-50%,-50%) scaleY(var(--tilt,.55)) rotate(var(--rot,0deg))}
-  .fx-disc{inset:0;border-radius:50%;animation:spin 2.9s linear infinite;
-    background:radial-gradient(closest-side,rgba(255,248,232,.16) 0 30%,rgba(255,244,224,.05) 52%,rgba(255,244,224,0) 74%);
-    box-shadow:inset 0 0 0 1px rgba(255,246,220,.32),0 0 calc(var(--u) * 1.8) rgba(255,214,150,.45)}
+  .fx-disc{position:absolute;inset:0;border-radius:50%;animation:spin 2.9s linear infinite;
+    background:radial-gradient(closest-side,rgba(255,248,232,.10) 0 30%,rgba(255,244,224,.04) 52%,rgba(255,244,224,0) 74%);
+    box-shadow:inset 0 0 0 1px rgba(255,246,220,.16),0 0 calc(var(--u) * 1.2) rgba(255,214,150,.22)}
   .fx-disc::after{content:"";position:absolute;inset:0;border-radius:50%;mix-blend-mode:screen;
     background:conic-gradient(from 0deg,rgba(255,255,255,0),rgba(255,252,238,.5) 22deg,rgba(255,252,238,0) 58deg,rgba(255,255,255,0) 168deg,rgba(255,252,238,.32) 196deg,rgba(255,255,255,0) 236deg)}
-  .fx-disc i{left:calc(50% - .5px);top:5%;width:1.5px;height:45%;border-radius:1px;
+  .fx-disc i{position:absolute;left:calc(50% - .5px);top:5%;width:1.5px;height:45%;border-radius:1px;
     background:linear-gradient(180deg,rgba(255,252,238,.95),rgba(255,250,232,0));transform-origin:50% 100%}
   .fx-note{font-size:calc(var(--u) * 2.4);line-height:1;font-weight:700;color:rgba(255,250,236,.95);
     text-shadow:0 0 calc(var(--u) * 1.6) rgba(255,214,150,.95);
@@ -1535,8 +1535,8 @@ function buildFX() {
     const bx = h.x + h.w + 0.7;
     const by = h.y + h.h * 0.3;
     const first = i % 2 ? BADGE_REST[0] : BADGE_WORK[0];
-    const bdg = '<span class="bdg on" aria-hidden="true" data-m="' + esc(m.id) + '" style="left:' + n2(bx) + "%;top:" + n2(by) +
-      ";--dur:" + (4.2 + (i % 3) * .5) + 's"><span class="e">' + first[0] + '</span><span class="tl2">' + esc(first[1]) + "</span></span>";
+    const bdg = '<span class="bdg on" aria-hidden="true" data-m="' + esc(m.id) + '" style="left:' + n2(bx) + "%;top:" + n2(by) + "%;--dur:" +
+      (4.2 + (i % 3) * .5) + 's"><span class="e">' + first[0] + '</span><span class="tl2">' + esc(first[1]) + "</span></span>";
     return halo + bdg;
   }).join("");
   setUnits();

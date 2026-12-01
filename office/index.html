@@ -432,6 +432,167 @@
 
   @keyframes fade{from{opacity:.4}to{opacity:1}}
 
+  /* ============================================================
+     v5.1 — 시간대(아침·낮·노을·밤) 분위기 + 살아 움직이는 모션
+     · 그림 좌상단 칩으로 자동 / 아침 / 낮 / 노을 / 밤 미리보기
+     · .fx 레이어는 pointer-events:none — 클릭·말풍선·이름표를 가리지 않는다
+     ============================================================ */
+  .fx{position:absolute;inset:0;z-index:2;pointer-events:none;overflow:hidden;border-radius:inherit;--u:9px}
+  .fx > span,.fx .tw > span,.fxset > span,#charfx > span,.wsh{position:absolute}
+  .fxset,#charfx{position:absolute;inset:0}
+  .wsh{inset:0;opacity:0;transition:opacity 1s ease}
+  .wsh.m{background:
+      radial-gradient(52% 48% at 2% 34%, rgba(255,222,158,.80), rgba(255,214,150,0) 66%),
+      radial-gradient(88% 76% at 26% 16%, rgba(255,226,172,.30), rgba(255,226,172,0) 72%);
+    mix-blend-mode:screen}
+  .wsh.d{background:radial-gradient(88% 72% at 46% 2%, rgba(255,250,232,.30), rgba(255,255,255,0) 74%);
+    mix-blend-mode:screen}
+  .wsh.s{background:
+      radial-gradient(48% 42% at 99% 15%, rgba(255,148,74,.78), rgba(255,132,64,0) 64%),
+      radial-gradient(78% 76% at 44% 20%, rgba(255,168,106,.30), rgba(255,140,90,0) 74%),
+      linear-gradient(184deg, rgba(255,138,72,.10), rgba(255,120,90,.07));
+    mix-blend-mode:screen}
+  .wsh.n{background:radial-gradient(76% 72% at 50% 42%, rgba(26,38,74,.60), rgba(12,18,42,.88));
+    mix-blend-mode:multiply}
+  .wsh.nw{background:
+      radial-gradient(30% 26% at 52% 14%, rgba(255,186,112,.30), rgba(255,186,112,0) 72%),
+      radial-gradient(24% 20% at 86% 39%, rgba(255,178,98,.26), rgba(255,178,98,0) 74%),
+      radial-gradient(22% 20% at 12% 48%, rgba(255,168,96,.20), rgba(255,168,96,0) 74%);
+    mix-blend-mode:screen}
+  .stage[data-tod="morning"] .wsh.m{opacity:.95}
+  .stage[data-tod="day"] .wsh.d{opacity:1}
+  .stage[data-tod="sunset"] .wsh.s{opacity:.95}
+  .stage[data-tod="night"] .wsh.n{opacity:.9}
+  .stage[data-tod="night"] .wsh.nw{opacity:1}
+
+  /* 시간대 전용 모션 묶음 */
+  .fx .tw{position:absolute;inset:0;display:none}
+  .stage[data-tod="morning"] .fx .tod-m,
+  .stage[data-tod="day"] .fx .tod-d,
+  .stage[data-tod="sunset"] .fx .tod-s,
+  .stage[data-tod="night"] .fx .tod-n{display:block}
+
+  /* 공통 모션 요소 */
+  .fx-glow{border-radius:50%;mix-blend-mode:screen;
+    background:radial-gradient(closest-side,rgba(var(--gc),var(--o)) 0%,rgba(var(--gc),calc(var(--o) * .55)) 46%,rgba(var(--gc),0) 100%);
+    animation:breathe var(--dur,7s) ease-in-out var(--dly,0s) infinite}
+  .fx-drift{animation:drift var(--dur,10s) ease-in-out var(--dly,0s) infinite}
+  .fx-flick{animation:flick var(--dur,6s) ease-in-out var(--dly,0s) infinite}
+  .fx-sway{animation:sway var(--dur,14s) ease-in-out var(--dly,0s) infinite}
+  .fx-screen{border-radius:16%/22%;mix-blend-mode:screen;
+    background:radial-gradient(closest-side,rgba(208,232,255,var(--o,.28)),rgba(150,200,255,0) 100%);
+    animation:flick var(--dur,6s) ease-in-out var(--dly,0s) infinite}
+  .fx-halo{border-radius:50%;mix-blend-mode:screen;
+    background:radial-gradient(closest-side,rgba(255,238,202,var(--o,.16)) 0%,rgba(255,232,190,calc(var(--o) * .5)) 46%,rgba(255,232,190,0) 100%);
+    animation:halo var(--dur,5.4s) ease-in-out var(--dly,0s) infinite}
+  .fx-star{border-radius:50%;background:rgba(var(--gc),.95);
+    box-shadow:0 0 calc(var(--u) * 1.3) rgba(var(--gc),.9);
+    animation:twinkle var(--dur,4s) ease-in-out var(--dly,0s) infinite}
+  .fx-spark{mix-blend-mode:screen;
+    background:
+      radial-gradient(circle at 50% 50%,rgba(255,252,240,.95) 0 12%,rgba(255,252,240,0) 48%),
+      linear-gradient(90deg,rgba(255,244,214,0) 44%,rgba(255,246,220,.9) 50%,rgba(255,244,214,0) 56%),
+      linear-gradient(0deg,rgba(255,244,214,0) 44%,rgba(255,246,220,.9) 50%,rgba(255,244,214,0) 56%);
+    animation:spark var(--dur,6s) ease-in-out var(--dly,0s) infinite}
+  .fx-dust{border-radius:50%;background:rgba(255,240,210,.85);
+    box-shadow:0 0 calc(var(--u) * 1.1) rgba(255,226,170,.8);
+    animation:mote var(--dur,22s) ease-in-out var(--dly,0s) infinite}
+  .fx-steam{border-radius:50%;
+    background:radial-gradient(closest-side,rgba(255,255,255,.55),rgba(255,255,255,0));
+    animation:steamUp var(--dur,7s) ease-in-out var(--dly,0s) infinite}
+  .fx-fly{border-radius:50%;
+    background:radial-gradient(circle,#fffbe0 0 28%,#ffc65a 68%,rgba(255,150,40,0) 100%);
+    box-shadow:0 0 calc(var(--u) * 2.2) rgba(255,200,90,.8);
+    animation:flyUp var(--dur,9s) ease-in-out var(--dly,0s) infinite}
+  .fx-beam{border-radius:40% 40% 45% 45%;mix-blend-mode:screen;transform:rotate(var(--rot,0deg));transform-origin:50% 0;
+    background:linear-gradient(180deg,rgba(255,238,196,.55),rgba(255,232,180,.14) 46%,rgba(255,232,180,0));
+    filter:blur(calc(var(--u) * .7));
+    animation:beamPulse var(--dur,12s) ease-in-out var(--dly,0s) infinite}
+  .fx-lp{aspect-ratio:1;transform:translate(-50%,-50%) scaleY(var(--tilt,.55)) rotate(var(--rot,0deg))}
+  .fx-disc{position:absolute;inset:0;border-radius:50%;animation:spin 2.9s linear infinite;
+    background:radial-gradient(closest-side,rgba(255,248,232,.10) 0 30%,rgba(255,244,224,.04) 52%,rgba(255,244,224,0) 74%);
+    box-shadow:inset 0 0 0 1px rgba(255,246,220,.16),0 0 calc(var(--u) * 1.2) rgba(255,214,150,.22)}
+  .fx-disc::after{content:"";position:absolute;inset:0;border-radius:50%;mix-blend-mode:screen;
+    background:conic-gradient(from 0deg,rgba(255,255,255,0),rgba(255,252,238,.5) 22deg,rgba(255,252,238,0) 58deg,rgba(255,255,255,0) 168deg,rgba(255,252,238,.32) 196deg,rgba(255,255,255,0) 236deg)}
+  .fx-disc i{position:absolute;left:calc(50% - .5px);top:5%;width:1.5px;height:45%;border-radius:1px;
+    background:linear-gradient(180deg,rgba(255,252,238,.95),rgba(255,250,232,0));transform-origin:50% 100%}
+  .fx-note{font-size:calc(var(--u) * 2.4);line-height:1;font-weight:700;color:rgba(255,250,236,.95);
+    text-shadow:0 0 calc(var(--u) * 1.6) rgba(255,214,150,.95);
+    animation:noteUp var(--dur,7s) ease-in-out var(--dly,0s) infinite}
+
+  /* 캐릭터 상태 미니 배지 — 얼굴을 가리지 않는 우측 어깨 위 */
+  .bdg{transform:translate(-50%,-50%);display:inline-flex;align-items:center;gap:calc(var(--u) * .34);
+    padding:calc(var(--u) * .22) calc(var(--u) * .68) calc(var(--u) * .24) calc(var(--u) * .5);
+    border-radius:999px;background:rgba(255,252,245,.93);color:#332d26;
+    font-size:clamp(8.2px,calc(var(--u) * 1.25),11.4px);font-weight:800;line-height:1.3;letter-spacing:-.01em;
+    white-space:nowrap;pointer-events:none;user-select:none;
+    box-shadow:0 1px 3px rgba(0,0,0,.34),0 0 0 1px rgba(255,255,255,.45);
+    opacity:0;transition:opacity .3s ease;
+    animation:bdgBob 4.8s ease-in-out infinite}
+  .bdg.on{opacity:1}
+  .bdg .e{line-height:1;font-size:1.02em}
+
+  /* 시간대 미리보기 칩 */
+  .todbar{
+    position:absolute;top:10px;left:10px;z-index:6;
+    display:inline-flex;align-items:center;gap:2px;padding:3px;
+    border-radius:999px;border:1px solid rgba(255,255,255,.26);
+    background:rgba(26,24,21,.52);
+    -webkit-backdrop-filter:blur(9px);backdrop-filter:blur(9px);
+  }
+  .todbar button{
+    display:inline-flex;align-items:center;gap:3px;
+    border:0;background:transparent;border-radius:999px;
+    padding:3px 8px;cursor:pointer;
+    font-size:10.8px;font-weight:800;line-height:1.35;white-space:nowrap;
+    color:rgba(255,250,240,.76);
+    transition:background .16s,color .16s;
+  }
+  .todbar button:hover{color:#fff;background:rgba(255,255,255,.12)}
+  .todbar button[aria-pressed="true"]{background:rgba(255,252,244,.95);color:#3a322a;box-shadow:0 1px 2px rgba(0,0,0,.25)}
+  .todbar button .em{font-size:11.4px;line-height:1}
+
+  @keyframes spin{to{transform:rotate(360deg)}}
+  @keyframes breathe{0%,100%{opacity:calc(var(--o, .2) * .7);transform:scale(.97)}50%{opacity:var(--o, .2);transform:scale(1.03)}}
+  @keyframes flick{0%,100%{opacity:calc(var(--o, .28) * .7)}14%{opacity:var(--o, .28)}30%{opacity:calc(var(--o, .28) * .78)}47%{opacity:calc(var(--o, .28) * 1.08)}64%{opacity:calc(var(--o, .28) * .76)}82%{opacity:calc(var(--o, .28) * .98)}}
+  @keyframes drift{0%,100%{transform:translate(-1.2%,0) scale(1)}50%{transform:translate(1.2%,-1%) scale(1.04)}}
+  @keyframes sway{0%,100%{transform:translate(-1.5%,.5%) scale(1)}50%{transform:translate(1.5%,-.6%) scale(1.05)}}
+  @keyframes halo{0%,100%{opacity:calc(var(--o, .16) * .55);transform:scale(.97)}50%{opacity:var(--o, .16);transform:scale(1.03)}}
+  @keyframes twinkle{0%,100%{opacity:.15;transform:scale(.72)}45%{opacity:1;transform:scale(1)}}
+  @keyframes spark{0%,100%{opacity:0;transform:scale(.35) rotate(0)}42%{opacity:1;transform:scale(1) rotate(10deg)}62%{opacity:.5;transform:scale(.82) rotate(18deg)}}
+  @keyframes mote{
+    0%{opacity:0;transform:translate(0,0)}
+    14%{opacity:.68}
+    58%{opacity:.4;transform:translate(calc(var(--u) * var(--mx,2)),calc(var(--u) * var(--my,-3)))}
+    100%{opacity:0;transform:translate(calc(var(--u) * var(--mx,2) * 1.9),calc(var(--u) * var(--my,-3) * 1.9))}}
+  @keyframes steamUp{
+    0%{opacity:0;transform:translate(0,0) scale(.5)}
+    24%{opacity:.6}
+    58%{opacity:.34;transform:translate(calc(var(--u) * var(--tx,.7)),calc(var(--u) * var(--ty,-2.2))) scale(.92)}
+    100%{opacity:0;transform:translate(calc(var(--u) * var(--tx,.7) * -.8),calc(var(--u) * var(--ty,-2.2) * 2)) scale(1.2)}}
+  @keyframes flyUp{
+    0%{opacity:0;transform:translate(0,0) scale(.7)}
+    16%{opacity:.95}
+    46%{opacity:.45;transform:translate(calc(var(--u) * var(--tx,2)),calc(var(--u) * var(--ty,-2)))}
+    74%{opacity:.9}
+    100%{opacity:0;transform:translate(calc(var(--u) * var(--tx,2) * 1.7),calc(var(--u) * var(--ty,-2) * 1.7)) scale(.8)}}
+  @keyframes noteUp{
+    0%{opacity:0;transform:translate(-50%,-50%) scale(.7) rotate(-10deg)}
+    14%{opacity:.95}
+    58%{opacity:.78;transform:translate(calc(-50% + var(--u) * 1.3),calc(-50% - var(--u) * 5.4)) scale(.94) rotate(6deg)}
+    100%{opacity:0;transform:translate(calc(-50% - var(--u) * 1.1),calc(-50% - var(--u) * 10)) scale(1.06) rotate(-5deg)}}
+  @keyframes bdgBob{0%,100%{transform:translate(-50%,-50%)}50%{transform:translate(-50%,calc(-50% - var(--u) * .3))}}
+  @keyframes beamPulse{0%,100%{opacity:calc(var(--o, .18) * .65)}50%{opacity:var(--o, .18)}}
+
+  @media (max-width:600px){
+    .todbar{top:7px;left:7px;padding:2px;gap:1px}
+    .todbar button{padding:2px 5px;font-size:9.8px;gap:2px}
+    .todbar button .tl{display:none}
+    .todbar button .em{font-size:10px}
+    .bdg{font-size:9.5px;padding:2px;gap:0}
+    .bdg .tl2{display:none}
+  }
+
   /* ---------------- 반응형 ---------------- */
   @media (max-width:900px){
     .mc-body{grid-template-columns:minmax(0,1fr) minmax(0,1.1fr)}
@@ -555,7 +716,19 @@
   <section class="stagecard">
     <div class="stage" id="stage" style="aspect-ratio:1403 / 1121">
       <img class="bgimg" id="bgimg" src="office-bg-d.webp" alt="빨강·주황·노랑·초록 도킹 1·2·3·4가 조명이 켜진 다락방 사무실에서 각자 책상에 앉아 일하는 모습" width="1403" height="1121" fetchpriority="high" decoding="async">
+      <div class="fx" id="fx" aria-hidden="true">
+        <div class="wsh m"></div><div class="wsh d"></div><div class="wsh s"></div><div class="wsh n"></div><div class="wsh nw"></div>
+        <div class="fxset" id="fxset"></div>
+        <div id="charfx"></div>
+      </div>
       <div class="overlay" id="overlay"></div>
+      <div class="todbar" id="todbar" role="group" aria-label="시간대 미리보기">
+        <button type="button" data-tod="auto" aria-pressed="true" title="한국 시간에 맞춰 자동">자동</button>
+        <button type="button" data-tod="morning" aria-pressed="false" aria-label="아침"><span class="em" aria-hidden="true">🌅</span><span class="tl">아침</span></button>
+        <button type="button" data-tod="day" aria-pressed="false" aria-label="낮"><span class="em" aria-hidden="true">☀️</span><span class="tl">낮</span></button>
+        <button type="button" data-tod="sunset" aria-pressed="false" aria-label="노을"><span class="em" aria-hidden="true">🌇</span><span class="tl">노을</span></button>
+        <button type="button" data-tod="night" aria-pressed="false" aria-label="밤"><span class="em" aria-hidden="true">🌙</span><span class="tl">밤</span></button>
+      </div>
       <button class="tg" type="button" id="bubtg" aria-pressed="false"><span class="sw" aria-hidden="true"></span><span id="bubtg-t">💬 말풍선 켜기</span></button>
     </div>
     <div class="foot">
@@ -611,7 +784,7 @@ const DEPTS = {
   }
 };
 
-const S = { dept: "pickle", sel: null, bubbles: false, tab: "appr" };
+const S = { dept: "pickle", sel: null, bubbles: false, tab: "appr", tod: "auto" };
 let DATA = null;
 const dept = () => DEPTS[S.dept];
 
@@ -1086,6 +1259,316 @@ function footerHTML() {
     "<div>" + esc(dept().footNote) + "</div>";
 }
 
+/* ---------------- 시간대(아침·낮·노을·밤) · 살아 움직이는 모션 ---------------- */
+const BADGE_WORK = [["💻", "열일 중"], ["⌨️", "타이핑 중"], ["📊", "검수 중"], ["☕", "커피 한잔"]];
+const BADGE_REST = [["🎧", "음악 감상"], ["🍸", "바에서 한잔"], ["🎵", "리듬 타는 중"], ["✨", "아이디어 번쩍"]];
+const REDUCE = window.matchMedia("(prefers-reduced-motion: reduce)");
+let badgeTimers = [];
+let fxKey = "";
+
+const n2 = (v) => Math.round(v * 100) / 100;
+const U = (v) => "calc(var(--u)*" + n2(v) + ")";
+
+function kstHour() { return new Date(Date.now() + KST).getUTCHours(); }
+function autoTod() {
+  const h = kstHour();
+  if (h >= 6 && h < 10) return "morning";
+  if (h >= 10 && h < 17) return "day";
+  if (h >= 17 && h < 20) return "sunset";
+  return "night";
+}
+function todNow() { return S.tod === "auto" ? autoTod() : S.tod; }
+function applyTod() {
+  const stage = $("#stage");
+  if (!stage) return;
+  stage.setAttribute("data-tod", todNow());
+  $$("#todbar button").forEach((b) => b.setAttribute("aria-pressed", String(b.dataset.tod === S.tod)));
+}
+
+/* ── FX 조각 생성기 (좌표는 그림 대비 %) ── */
+function fxGlow(x, y, w, h, o, gc, dur, dly, cls) {
+  return '<span class="fx-glow' + (cls ? " " + cls : "") + '" style="left:' + n2(x - w / 2) + "%;top:" + n2(y - h / 2) +
+    "%;width:" + n2(w) + "%;height:" + n2(h) + ";--o:" + o + ";--gc:" + gc + ";--dur:" + dur + "s;--dly:" + dly + 's"></span>';
+}
+function fxScreen(x, y, w, h, o, dur, dly) {
+  return '<span class="fx-screen" style="left:' + n2(x - w / 2) + "%;top:" + n2(y - h / 2) + "%;width:" + n2(w) +
+    "%;height:" + n2(h) + ";--o:" + o + ";--dur:" + dur + "s;--dly:" + dly + 's"></span>';
+}
+function fxHalo(x, y, w, h, o, dur, dly) {
+  return '<span class="fx-halo" style="left:' + n2(x - w / 2) + "%;top:" + n2(y - h / 2) + "%;width:" + n2(w) +
+    "%;height:" + n2(h) + ";--o:" + o + ";--dur:" + dur + "s;--dly:" + dly + 's"></span>';
+}
+function fxStar(x, y, s, dur, dly, gc) {
+  gc = gc || "255,248,226";
+  return '<span class="fx-star" style="left:' + n2(x) + "%;top:" + n2(y) + "%;width:" + U(s) + ";height:" + U(s) +
+    ";margin-left:" + U(-s / 2) + ";margin-top:" + U(-s / 2) + ";--gc:" + gc + ";--dur:" + dur + "s;--dly:" + dly + 's"></span>';
+}
+function fxSpark(x, y, s, dur, dly) {
+  return '<span class="fx-spark" style="left:' + n2(x) + "%;top:" + n2(y) + "%;width:" + U(s) + ";height:" + U(s) +
+    ";margin-left:" + U(-s / 2) + ";margin-top:" + U(-s / 2) + ";--dur:" + dur + "s;--dly:" + dly + 's"></span>';
+}
+function fxDust(x, y, s, dur, dly, mx, my) {
+  return '<span class="fx-dust" style="left:' + n2(x) + "%;top:" + n2(y) + "%;width:" + U(s) + ";height:" + U(s) +
+    ";margin-left:" + U(-s / 2) + ";margin-top:" + U(-s / 2) + ";--mx:" + mx + ";--my:" + my +
+    ";--dur:" + dur + "s;--dly:" + dly + 's"></span>';
+}
+function fxSteam(x, y, s, dur, dly, tx, ty) {
+  return '<span class="fx-steam" style="left:' + n2(x) + "%;top:" + n2(y) + "%;width:" + U(s) + ";height:" + U(s) +
+    ";margin-left:" + U(-s / 2) + ";margin-top:" + U(-s / 2) + ";--tx:" + tx + ";--ty:" + ty +
+    ";--dur:" + dur + "s;--dly:" + dly + 's"></span>';
+}
+function fxFly(x, y, dur, dly, tx, ty) {
+  return '<span class="fx-fly" style="left:' + n2(x) + "%;top:" + n2(y) + "%;width:" + U(1.5) + ";height:" + U(1.5) +
+    ";margin-left:" + U(-0.75) + ";margin-top:" + U(-0.75) + ";--tx:" + tx + ";--ty:" + ty +
+    ";--dur:" + dur + "s;--dly:" + dly + 's"></span>';
+}
+function fxNote(x, y, ch, dur, dly, size) {
+  return '<span class="fx-note" style="left:' + n2(x) + "%;top:" + n2(y) + "%;font-size:" + U(size || 2.4) +
+    ";--dur:" + dur + "s;--dly:" + dly + 's">' + ch + "</span>";
+}
+function fxBeam(x, y, w, h, rot, o, dur, dly) {
+  return '<span class="fx-beam" style="left:' + n2(x - w / 2) + "%;top:" + n2(y - h / 2) + "%;width:" + n2(w) +
+    "%;height:" + n2(h) + "%;--rot:" + rot + "deg;--o:" + o + ";--dur:" + dur + "s;--dly:" + dly + 's"></span>';
+}
+function fxLP(x, y, w, tilt, rot) {
+  return '<span class="fx-lp" style="left:' + n2(x) + "%;top:" + n2(y) + "%;width:" + n2(w) + "%;--tilt:" + tilt +
+    ";--rot:" + rot + 'deg"><span class="fx-disc"><i></i></span></span>';
+}
+
+/* ── 사무실 1 · 피클 본부 ── */
+function fxPickle() {
+  const alw = [
+    /* 미니바 — 따뜻한 펜던트 조명 글로우 */
+    fxGlow(51.5, 13.2, 34, 27, .20, "255,194,116", 8, 0),
+    fxGlow(50.5, 10, 22, 12, .16, "255,184,104", 7.2, .8),
+    /* 잔·병 반짝임 */
+    fxSpark(44.0, 9.2, 2.2, 5.4, .4),
+    fxSpark(49.8, 7.2, 1.9, 6.2, 2.0),
+    fxSpark(55.4, 9.8, 2.1, 5.8, 3.3),
+    fxSpark(59.8, 13.3, 1.7, 6.6, 1.1),
+    fxSpark(61.5, 17.0, 1.6, 7.2, 4.1),
+    /* 바 앞 은은한 김·빛 흔들림 */
+    fxGlow(52.5, 26.4, 27, 8, .13, "255,234,206", 10, 0, "fx-drift"),
+    fxGlow(54.5, 24.6, 18, 6, .11, "255,212,148", 6.4, 1.1, "fx-flick"),
+    /* 우측 LP 턴테이블 — 회전 + 음표 */
+    fxLP(81.8, 34.5, 6.1, .54, -14),
+    fxNote(79.6, 31.6, "♪", 6.8, 0),
+    fxNote(83.2, 32.6, "♫", 7.8, 2.2, 2.2),
+    fxNote(81.2, 30.3, "♪", 8.4, 4.4, 2.0),
+    /* 책상 모니터 — 화면 빛 깜빡임 */
+    fxScreen(45.3, 45.9, 6.2, 5.4, .30, 6.6, 0),
+    fxScreen(62.0, 41.2, 5.6, 3.6, .26, 7.2, 1.4),
+    fxScreen(27.0, 67.2, 6.0, 4.8, .27, 6.9, .7),
+    fxScreen(35.8, 66.0, 5.4, 4.4, .24, 7.6, 2.3),
+    fxScreen(31.5, 62.2, 4.6, 3.4, .22, 8.2, 3.8),
+    fxScreen(69.4, 61.1, 5.4, 4.6, .27, 6.2, 3.1),
+    /* 실내 공기 중 따뜻한 빛 먼지 */
+    fxDust(29, 42, .72, 23, 0, 2.6, -3.2),
+    fxDust(37, 57, .60, 26, 3.4, -2.2, -2.4),
+    fxDust(47, 69, .66, 21, 6.2, 2.8, -3.6),
+    fxDust(58, 50, .58, 27, 1.6, -2.6, -3),
+    fxDust(66, 72, .62, 24, 8.4, 2.2, -2.8),
+    fxDust(24, 66, .56, 28, 4.8, 2.4, -3.4),
+    fxDust(74, 44, .60, 22, 2.2, -2.4, -3),
+    fxDust(43, 31, .54, 25, 7.2, 2.2, -2.6)
+  ];
+  const morning = [
+    /* 왼쪽 창으로 들어오는 상쾌한 빛줄기 */
+    fxBeam(7, 32, 3.6, 62, 24, .22, 14, 0),
+    fxBeam(10, 34, 2.6, 56, 20, .16, 12, 1.4),
+    fxBeam(4.6, 40, 2.2, 46, 27, .14, 16, .6),
+    fxGlow(9, 40, 28, 36, .16, "255,222,166", 9, 0, "fx-drift")
+  ];
+  const day = [
+    fxGlow(69.2, 20, 13, 19, .15, "236,246,255", 9, 0),
+    fxSpark(69.0, 18.0, 1.6, 8, 0),
+    fxSpark(70.4, 24.0, 1.4, 9, 3)
+  ];
+  const sunset = [
+    /* 오른쪽 창으로 지는 해 — 따뜻한 선셋 글로우 */
+    fxGlow(69.4, 20, 15, 21, .40, "255,150,84", 7.6, 0),
+    fxGlow(69.0, 22, 8, 14, .26, "255,178,118", 5.6, 1.2),
+    fxGlow(58, 40, 32, 36, .12, "255,150,90", 10, .5, "fx-drift"),
+    fxGlow(20, 30, 30, 26, .10, "255,168,110", 12, 1.6, "fx-sway")
+  ];
+  const night = [
+    /* 창밖 별빛 */
+    fxStar(67.2, 15.2, 1.0, 3.6, .2),
+    fxStar(68.6, 18.4, .8, 4.4, 1.4),
+    fxStar(70.4, 14.6, 1.1, 3.9, 2.2),
+    fxStar(69.8, 21.2, .9, 4.8, .8),
+    fxStar(67.8, 24.6, 1.0, 4.2, 3.0),
+    fxStar(71.0, 25.8, .8, 5.0, 1.8),
+    /* 아늑한 램프빛 */
+    fxGlow(34.2, 10.4, 9, 8, .34, "255,186,110", 6.4, 0),
+    fxGlow(26.4, 14.8, 8, 7, .30, "255,182,104", 7.0, .6),
+    fxGlow(11.2, 21.4, 8, 7, .28, "255,178,100", 6.8, 1.2),
+    fxGlow(86.8, 38.9, 11, 10, .34, "255,190,120", 7.4, .4),
+    fxGlow(76.6, 70.2, 8, 7, .26, "255,176,98", 6.6, 1.6),
+    fxGlow(56.3, 26.8, 8, 7, .22, "255,196,130", 7.2, .9),
+    /* 창문 달빛 줄기와 바닥 달빛 */
+    fxBeam(69, 27.5, 9, 34, 16, .12, 12, 0),
+    fxGlow(58, 52, 34, 26, .10, "180,214,255", 11, .5, "fx-drift")
+  ];
+  return alw.join("") +
+    '<div class="tw tod-m">' + morning.join("") + "</div>" +
+    '<div class="tw tod-d">' + day.join("") + "</div>" +
+    '<div class="tw tod-s">' + sunset.join("") + "</div>" +
+    '<div class="tw tod-n">' + night.join("") + "</div>";
+}
+
+/* ── 사무실 2 · 키링 하위부서(온실) ── */
+function fxKeyring() {
+  const alw = [
+    /* 유리창·천장 너머로 살랑이는 햇살 그림자 */
+    fxGlow(30, 22, 26, 22, .12, "255,236,170", 15, 0, "fx-sway"),
+    fxGlow(52, 34, 24, 20, .10, "255,240,186", 17, 1.6, "fx-sway"),
+    fxGlow(20, 46, 22, 18, .09, "255,232,168", 13, 2.6, "fx-sway"),
+    fxGlow(16, 11, 18, 14, .10, "255,238,178", 16, 1.2, "fx-sway"),
+    /* 창으로 들어오는 빛줄기 */
+    fxBeam(38, 24, 3.6, 44, -14, .18, 13, 0),
+    fxBeam(52, 26, 2.8, 40, -10, .14, 15, 1.5),
+    /* 턴테이블 LP — 회전 + 음표 */
+    fxLP(37.5, 41.0, 6.2, .62, 0),
+    fxNote(34.8, 38.2, "♪", 7.0, 0, 2.4),
+    fxNote(40.2, 39.0, "♫", 8.0, 2.4, 2.2),
+    /* 모니터 화면 빛 깜빡임 */
+    fxScreen(31.0, 54.6, 6.2, 5.0, .26, 6.8, 0),
+    fxScreen(63.0, 60.0, 5.8, 4.6, .24, 7.4, 1.2),
+    fxScreen(27.5, 74.6, 6.0, 4.8, .25, 6.4, .6),
+    fxScreen(67.0, 78.0, 5.8, 4.6, .24, 7.0, 2.2),
+    /* 커피·차 김 모락모락 */
+    fxSteam(19.1, 79.2, 2.6, 6.4, 0, .8, -4),
+    fxSteam(72.9, 61.4, 2.4, 7.0, 1.4, .7, -3.6),
+    fxSteam(78.6, 84.0, 2.6, 6.8, 2.6, .9, -4.2),
+    fxSteam(66.0, 43.0, 3.4, 8.0, .8, 1.2, -4.6),
+    /* 펜던트 조명 글로우 + 스파클 */
+    fxGlow(48.7, 19.4, 17, 15, .22, "255,214,150", 8, 0),
+    fxSpark(48.7, 18.2, 2.2, 6.0, .4),
+    fxSpark(16.6, 21.6, 1.9, 6.8, 2.4),
+    fxSpark(27.0, 16.4, 1.7, 7.4, 1.2),
+    /* 바 — 조명과 병 반짝임 */
+    fxGlow(78, 34, 34, 24, .16, "255,196,126", 8.6, .6),
+    fxGlow(62, 39.6, 13, 11, .28, "255,198,130", 7.2, .3),
+    fxSpark(66.0, 29.0, 1.8, 6.6, .8),
+    fxSpark(72.0, 27.6, 1.6, 7.4, 2.6),
+    fxSpark(78.0, 30.2, 1.9, 6.2, 1.6),
+    fxSpark(84.0, 32.4, 1.6, 7.8, 3.4),
+    fxSpark(90.0, 28.0, 1.5, 6.8, .4)
+  ];
+  const morning = [
+    fxBeam(34, 26, 4.2, 46, -16, .22, 13, 0),
+    fxBeam(48, 28, 3.0, 42, -12, .16, 15, 1.4),
+    fxGlow(44, 26, 34, 30, .14, "255,226,170", 10, .4, "fx-drift")
+  ];
+  const day = [
+    fxGlow(44, 26, 36, 32, .14, "255,252,232", 10, 0, "fx-drift"),
+    fxSpark(30.5, 44.2, 1.6, 9, 0),
+    fxSpark(52.0, 46.5, 1.5, 10, 3.4)
+  ];
+  const sunset = [
+    fxGlow(44, 26, 40, 36, .40, "255,150,84", 8, 0),
+    fxGlow(30, 20, 20, 18, .26, "255,176,112", 6.4, 1.2),
+    fxGlow(46, 52, 34, 30, .12, "255,150,90", 11, .6, "fx-drift")
+  ];
+  const night = [
+    /* 창밖 별빛 */
+    fxStar(31, 16, .9, 3.8, .2),
+    fxStar(38, 13.5, .8, 4.6, 1.4),
+    fxStar(45, 18, 1.0, 4.0, 2.2),
+    fxStar(52, 15, .9, 4.9, .8),
+    fxStar(57, 22, .8, 4.2, 3.0),
+    fxStar(34, 26, .9, 5.2, 1.8),
+    fxStar(47, 28, .8, 4.4, 2.6),
+    fxStar(56, 34, .9, 5.0, 1.0),
+    /* 온실 안 반딧불이 */
+    fxFly(18, 60, 9, 0, 2.6, -2.2),
+    fxFly(28, 48, 11, 1.2, -2.2, -2.6),
+    fxFly(40, 66, 10, 2.4, 2.2, -1.8),
+    fxFly(55, 58, 12, .6, -2.4, -2.4),
+    fxFly(66, 70, 9.6, 1.8, 2.4, -2.0),
+    fxFly(75, 52, 11.4, 3.0, -2.0, -2.6),
+    fxFly(84, 64, 10.2, 2.1, 2.2, -2.2),
+    fxFly(48, 80, 11, 1.0, -2.4, -2.0),
+    /* 벽난로 온기와 펜던트 램프 */
+    fxGlow(10.5, 54, 15, 13, .34, "255,176,96", 7.2, 0),
+    fxGlow(48.7, 19.8, 24, 20, .30, "255,196,126", 7.6, .4),
+    fxGlow(16.6, 21.8, 9, 8, .22, "255,190,120", 6.8, 1.1),
+    fxGlow(62, 39.6, 13, 11, .30, "255,198,130", 7.0, .2),
+    /* 달빛 그림자 */
+    fxGlow(42, 30, 32, 28, .10, "176,206,255", 16, 0, "fx-sway")
+  ];
+  return alw.join("") +
+    '<div class="tw tod-m">' + morning.join("") + "</div>" +
+    '<div class="tw tod-d">' + day.join("") + "</div>" +
+    '<div class="tw tod-s">' + sunset.join("") + "</div>" +
+    '<div class="tw tod-n">' + night.join("") + "</div>";
+}
+
+function setUnits() {
+  const s = $("#stage");
+  if (!s) return;
+  const r = s.getBoundingClientRect();
+  if (!r.height) return;
+  s.style.setProperty("--u", (r.height / 100).toFixed(3) + "px");
+}
+
+/* 캐릭터별 숨쉬기 글로우 + 상태 미니 배지 */
+function stopBadges() {
+  badgeTimers.forEach(clearTimeout);
+  badgeTimers = [];
+}
+function buildFX() {
+  const set = $("#fxset");
+  const ch = $("#charfx");
+  if (!set || !ch) return;
+  const members = (DATA && Array.isArray(DATA.members)) ? DATA.members : [];
+  const key = S.dept + "|" + members.map((m) => m.id + ":" + (m.hotspot ? m.hotspot.x + "," + m.hotspot.y + "," + m.hotspot.w + "," + m.hotspot.h : "-")).join("|");
+  if (key === fxKey) { setUnits(); return; }
+  fxKey = key;
+  set.innerHTML = S.dept === "keyring" ? fxKeyring() : fxPickle();
+  ch.innerHTML = members.map((m, i) => {
+    const h = m.hotspot || { x: 50, y: 50, w: 10, h: 10 };
+    const cx = h.x + h.w / 2;
+    const cy = h.y + h.h * 0.44;
+    const halo = fxHalo(cx, cy, h.w * 1.72, h.h * 1.3, .17, 5.2 + (i % 3) * .7, i * .6);
+    const bx = h.x + h.w + 0.7;
+    const by = h.y + h.h * 0.3;
+    const first = i % 2 ? BADGE_REST[0] : BADGE_WORK[0];
+    const bdg = '<span class="bdg on" aria-hidden="true" data-m="' + esc(m.id) + '" style="left:' + n2(bx) + "%;top:" + n2(by) + "%;--dur:" +
+      (4.2 + (i % 3) * .5) + 's"><span class="e">' + first[0] + '</span><span class="tl2">' + esc(first[1]) + "</span></span>";
+    return halo + bdg;
+  }).join("");
+  setUnits();
+  startBadges();
+}
+function startBadges() {
+  stopBadges();
+  $$("#charfx .bdg").forEach((el, i) => {
+    let rest = i % 2 === 1;
+    let last = -1;
+    const tick = () => {
+      if (document.hidden) { badgeTimers.push(setTimeout(tick, 4000)); return; }
+      const pool = rest ? BADGE_REST : BADGE_WORK;
+      let k = Math.floor(Math.random() * pool.length);
+      if (pool.length > 1 && k === last) k = (k + 1) % pool.length;
+      last = k;
+      rest = !rest;
+      const put = () => {
+        el.innerHTML = '<span class="e">' + pool[k][0] + '</span><span class="tl2">' + esc(pool[k][1]) + "</span>";
+        el.classList.add("on");
+      };
+      if (REDUCE.matches) put();
+      else {
+        el.classList.remove("on");
+        badgeTimers.push(setTimeout(put, 280));
+      }
+      badgeTimers.push(setTimeout(tick, 6000 + Math.random() * 4000));
+    };
+    badgeTimers.push(setTimeout(tick, 900 + i * 800 + Math.random() * 1400));
+  });
+}
+
 /* ---------------- 렌더 ---------------- */
 function applyDept() {
   const d = dept();
@@ -1102,6 +1585,8 @@ function applyDept() {
   img.height = d.h;
   $("#stage").style.aspectRatio = d.ratio;
   $$("#depts button").forEach((b) => b.setAttribute("aria-pressed", String(b.dataset.dept === S.dept)));
+  applyTod();
+  requestAnimationFrame(setUnits);
 }
 function renderScene() {
   $("#overlay").innerHTML = overlayHTML();
@@ -1132,14 +1617,16 @@ function layoutTags() {
     t.style.transform = "translate(-50%," + dy.toFixed(1) + "px)";
   });
 }
-window.addEventListener("resize", layoutTags);
-window.addEventListener("orientationchange", () => setTimeout(layoutTags, 220));
+window.addEventListener("resize", () => { layoutTags(); setUnits(); });
+window.addEventListener("orientationchange", () => setTimeout(() => { layoutTags(); setUnits(); }, 220));
 if (document.fonts && document.fonts.ready) document.fonts.ready.then(layoutTags);
 function renderTabs() {
   $("#tabbar").innerHTML = tabbarHTML();
   $("#panel").innerHTML = panelHTML();
 }
 function renderAll() {
+  applyTod();
+  buildFX();
   $("#upd").innerHTML = DATA ? "갱신 <b>" + esc(stamp(DATA.meta.updatedAt)) + "</b> · 작성 " + esc(DATA.meta.updatedBy || "-") : "";
   $("#kpis").innerHTML = kpiHTML();
   $("#ticker").innerHTML = tickerHTML();
@@ -1205,6 +1692,14 @@ document.addEventListener("click", (e) => {
       copyText("[" + mm.name + "] " + tk.title + " — " + (Number(tk.progress) || 0) + "%\n메모: " + (tk.note || "없음") +
         "\n이어서 진행하고, 끝나면 진행률과 결과를 office/data.json에 반영해줘.");
     }
+    return;
+  }
+
+  const tdp = e.target.closest("#todbar button[data-tod]");
+  if (tdp) {
+    S.tod = tdp.dataset.tod;
+    try { localStorage.setItem("office-tod", S.tod); } catch (err) {}
+    applyTod();
     return;
   }
 
@@ -1280,6 +1775,7 @@ function showDept(name) {
   S.sel = null;
   DATA = null;
   applyDept();
+  buildFX();
   $("#kpis").innerHTML = "";
   $("#ticker").innerHTML = "";
   renderScene();
@@ -1298,11 +1794,25 @@ window.addEventListener("hashchange", () => {
 
 /* 시작 */
 S.dept = location.hash.replace(/^#/, "") === DEPTS.keyring.hash ? "keyring" : "pickle";
+try {
+  const saved = localStorage.getItem("office-tod");
+  if (saved && (saved === "auto" || ["morning", "day", "sunset", "night"].indexOf(saved) >= 0)) S.tod = saved;
+} catch (err) {}
 applyDept();
+applyTod();
 renderTabs();
 $("#foot").innerHTML = footerHTML();
 loadData(false);
 setInterval(() => { if (!document.hidden) loadData(false); }, 120000);
+/* 자동 모드: 1분마다 한국 시간대를 다시 본다 */
+setInterval(() => {
+  if (document.hidden || S.tod !== "auto") return;
+  const t = todNow();
+  if ($("#stage").getAttribute("data-tod") !== t) applyTod();
+}, 60000);
+document.addEventListener("visibilitychange", () => {
+  if (!document.hidden) { setUnits(); if (S.tod === "auto") applyTod(); }
+});
 </script>
 </body>
 </html>
