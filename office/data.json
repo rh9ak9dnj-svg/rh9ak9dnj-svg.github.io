@@ -1,12 +1,22 @@
 {
  "meta": {
   "officeName": "도킹s 사무실",
-  "updatedAt": "2026-12-01T12:39:00+09:00",
-  "updatedBy": "도킹4",
+  "updatedAt": "2026-12-01T13:05:00+09:00",
+  "updatedBy": "도킹1",
   "connectedCount": 4,
   "totalCount": 4,
   "activeTasks": 17,
   "notice": "공개 페이지만 담당합니다. 계정·개인정보는 이 파일에 넣지 않고 통합본부 문서 링크로만 연결합니다.",
+  "todayPoints": 3638,
+  "todayPointsNote": "12-01 08:36~08:44 출석·포인트·앱테크 적립 합계",
+  "blogCounts": {
+   "published": 13,
+   "public": 12,
+   "neighbor": 1,
+   "drafts": 21,
+   "asOf": "2026-12-01T07:59:00+09:00",
+   "note": "관리자 글 관리 스캔 — 공개 12 + 서로이웃공개 1 = 발행 13 · 임시저장 21"
+  },
   "highlights": [
    {
     "label": "오늘 출석·포인트",
@@ -26,7 +36,8 @@
    {
     "label": "네이버 블로그",
     "value": "발행 13 · 임시 21",
-    "tone": "neutral"
+    "tone": "neutral",
+    "note": "공개 12 + 서로이웃공개 1 · 임시저장 21 (12-01 07:59 스캔)"
    },
    {
     "label": "KDP 1단계 초안",

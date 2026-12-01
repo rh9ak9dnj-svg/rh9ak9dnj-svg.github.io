@@ -116,6 +116,8 @@ def check_data() -> None:
             if h.get("tone") and h["tone"] not in TONES:
                 warnings.append(f"meta.highlights[{i}]: tone 은 up·wait·neutral 중 하나입니다 (현재 {h['tone']})")
 
+    check_summary_numbers(meta, highlights if isinstance(highlights, list) else [])
+
     # 대표님 결재 대기함
     approvals = data.get("pendingApprovals")
     if not isinstance(approvals, list):
@@ -144,6 +146,41 @@ def check_data() -> None:
     check_revenue_board(data, names)
     check_deadlines(data, names)
     check_review_pipeline(data, names)
+
+
+def check_summary_numbers(meta: dict, highlights: list) -> None:
+    """3초 요약·블로그 편수처럼 두 곳에 적히는 숫자가 서로 맞는지 본다.
+
+    같은 편수를 성과 칩과 blogCounts 에 나눠 적으면 한쪽만 고쳐 화면과 문서가
+    어긋나는 일이 생깁니다. 어긋나면 배포 전에 검사기가 막습니다.
+    """
+    points = meta.get("todayPoints")
+    if points is None:
+        warnings.append("meta.todayPoints 가 없습니다 (3초 요약 '오늘 적립'을 성과 칩에서 추정합니다)")
+    elif isinstance(points, bool) or not isinstance(points, (int, float)) or points < 0:
+        errors.append(f"meta.todayPoints 는 0 이상의 숫자(원)여야 합니다 (현재 {points!r})")
+
+    bc = meta.get("blogCounts")
+    if not isinstance(bc, dict):
+        warnings.append("meta.blogCounts 가 없습니다 (블로그 편수 불일치 자동 점검이 꺼집니다)")
+        return
+    for key in ("published", "public", "neighbor", "drafts"):
+        value = bc.get(key)
+        if isinstance(value, bool) or not isinstance(value, int) or value < 0:
+            errors.append(f"meta.blogCounts.{key} 는 0 이상의 정수여야 합니다 (현재 {value!r})")
+    pub, public, neighbor = bc.get("published"), bc.get("public"), bc.get("neighbor")
+    if all(isinstance(v, int) and not isinstance(v, bool) for v in (pub, public, neighbor)):
+        if pub != public + neighbor:
+            errors.append(f"meta.blogCounts: published({pub}) 가 public({public}) + neighbor({neighbor}) 와 다릅니다")
+    chip = [h for h in highlights if isinstance(h, dict) and "블로그" in str(h.get("label", ""))]
+    drafts = bc.get("drafts")
+    if chip and isinstance(pub, int) and isinstance(drafts, int):
+        text = str(chip[0].get("value", ""))
+        numbers = [int(x) for x in re.findall(r"\d+", text)]
+        if pub not in numbers or drafts not in numbers:
+            errors.append(
+                f"meta.highlights 의 블로그 칩 값 '{text}' 이 meta.blogCounts(발행 {pub} · 임시 {drafts})와 다릅니다"
+            )
 
 
 def check_revenue_board(data: dict, names: set[str]) -> None:
