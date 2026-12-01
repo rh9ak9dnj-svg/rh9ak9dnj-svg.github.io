@@ -734,7 +734,8 @@
       gap:8px 10px;padding-block:10px;
     }
     .brand{grid-area:brand}
-    .stats{grid-area:stats;margin:0;width:100%;gap:5px}
+    .stats{display:none}
+    .topbar .wrap{grid-template-areas:"brand refresh";padding-block:9px}
     #refresh{grid-area:refresh}
     .stats .stat:nth-child(n+4){display:none}
     .tabs{display:grid;grid-template-columns:1fr 1fr;width:100%;gap:3px;margin:12px 0 13px}
@@ -970,7 +971,15 @@ document.addEventListener("click", (e) => {
     return;
   }
   showView("revenue");
-  window.scrollTo({ top: 0, behavior: "smooth" });
+  const target = b.dataset.kpi === "deadline" ? $("#deadline-card") : null;
+  if (target) {
+    requestAnimationFrame(() => {
+      const top = window.scrollY + target.getBoundingClientRect().top - 10;
+      window.scrollTo({ top: top < 0 ? 0 : top, behavior: "smooth" });
+    });
+  } else {
+    window.scrollTo({ top: 0, behavior: "smooth" });
+  }
 });
 function renderPerf() {
   const el = $("#perf");
@@ -1452,7 +1461,7 @@ function deadlineCard() {
       "</div>" +
     "</li>";
   });
-  return '<div class="card">' +
+  return '<div class="card" id="deadline-card">' +
     "<h3>이번 주 마감 타임라인</h3>" +
     '<p class="lead">D-Day 순으로 정렬합니다. 급한 건은 붉게 표시하고, 지난 마감은 접어 둡니다.</p>' +
     (list.length ? '<ol class="dl">' + rows + "</ol>" : '<p class="note">표시할 마감이 없습니다.</p>') +
