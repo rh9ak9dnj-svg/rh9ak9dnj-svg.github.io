@@ -63,7 +63,7 @@
   @supports (overflow:clip){
     html,body{overflow-x:clip}
   }
-  h1,h2,h3,p,ul,ol{margin:0}
+  h1,h2,h3,h4,h5,h6,p,ul,ol{margin:0}
   button{font-family:inherit}
   a{-webkit-tap-highlight-color:transparent}
   :focus-visible{outline:2px solid #c98a5f;outline-offset:2px}
@@ -1291,7 +1291,7 @@ function deadlineCard() {
   });
   return '<div class="card">' +
     "<h3>이번 주 마감 타임라인</h3>" +
-    '<p class="lead">D-Day 순으로 정렬합니다. 급한 건은 붉은 표시로 올리고, 지난 마감은 접어 둡니다.</p>' +
+    '<p class="lead">D-Day 순으로 정렬합니다. 급한 건은 붉게 표시하고, 지난 마감은 접어 둡니다.</p>' +
     (list.length ? '<ol class="dl">' + rows + "</ol>" : '<p class="note">표시할 마감이 없습니다.</p>') +
     '<p class="note" style="margin-top:11px">' + (past > 0 ? "지난 마감 " + past + "건은 숨겼습니다. " : "") +
       "마감을 고치거나 새 일정이 잡히면 data.json의 deadlines에 한 줄씩 넣습니다.</p>" +
@@ -1315,8 +1315,8 @@ function renderRevenue() {
       "<h3>수익·트랙션 보드</h3>" +
       '<p class="lead">국내 원화와 해외 달러를 한 화면에 모았습니다. 확인된 값만 적고, 정산 전 채널은 0원(준비중)으로 둡니다.</p>' +
       '<div class="rb-sum">' +
-        '<div><span>국내 확인 수익</span><b>' + esc(sum.domestic || "0원") + "</b><small>출석·앱테크 · 블로그 · 스레드 · 외주</small></div>" +
-        '<div><span>해외 확인 수익</span><b>' + esc(sum.global || "$0") + "</b><small>어필리에이트 · 툴 · 출판</small></div>" +
+        '<div><span>국내 판매·광고</span><b>' + esc(sum.domestic || "0원") + "</b><small>크몽·크티 · 애드센스 · 쿠팡 파트너스</small></div>" +
+        '<div><span>해외 커미션·판매</span><b>' + esc(sum.global || "$0") + "</b><small>어필리에이트 · 마켓 툴 · 출판</small></div>" +
       "</div>" +
       (sum.line ? '<p class="rb-note">' + esc(sum.line) + "</p>" : "") +
       groups +
