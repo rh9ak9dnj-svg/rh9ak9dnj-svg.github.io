@@ -7,9 +7,10 @@ const p = new URLSearchParams(location.search);
 const w = +(p.get("w") || 390);
 const tab = p.get("tab") || "office";
 const limit = +(p.get("max") || 0);
+const cb = p.get("cb") || Date.now();
 const f = document.createElement("iframe");
 f.width = w; f.style.width = w + "px"; f.height = 900; f.style.height = "900px";
-f.src = "index.html";
+f.src = "index.html?cb=" + cb;
 document.body.appendChild(f);
 f.addEventListener("load", () => {
   const d = f.contentDocument;
