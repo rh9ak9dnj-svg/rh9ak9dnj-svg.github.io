@@ -1215,8 +1215,8 @@ function layoutBubbles() {
     else if (r.right > sr.right - pad) dx = sr.right - pad - r.right;
     b.style.setProperty("--shift", dx.toFixed(1) + "px");
   });
-  /* 2) 같은 높이에서 서로 겹치는 말풍선은 뒤쪽을 위로 올린다 (좁은 화면) */
-  for (let pass = 0; pass < 3; pass++) {
+  /* 2) 같은 높이에서 서로 겹치는 말풍선은 위쪽 것을 더 올려 떼어 놓는다 (좁은 화면) */
+  for (let pass = 0; pass < 5; pass++) {
     let moved = false;
     for (let i = 0; i < bubbles.length; i++) {
       for (let j = i + 1; j < bubbles.length; j++) {
@@ -1225,8 +1225,14 @@ function layoutBubbles() {
         const ox = Math.min(A.right, B.right) - Math.max(A.left, B.left);
         const oy = Math.min(A.bottom, B.bottom) - Math.max(A.top, B.top);
         if (ox <= 1 || oy <= 1) continue;
-        const cur = parseFloat(bubbles[j].style.getPropertyValue("--dy")) || 0;
-        bubbles[j].style.setProperty("--dy", (cur - oy - 6).toFixed(1) + "px");
+        let up = A.top <= B.top ? i : j;
+        if (Math.abs(A.top - B.top) < 2) up = j;
+        const box = bubbles[up];
+        const cur = parseFloat(box.style.getPropertyValue("--dy")) || 0;
+        const next = cur - oy - 6;
+        const topNow = up === i ? A.top : B.top;
+        if (topNow + (next - cur) < sr.top + 4) continue; /* 무대 밖으로 나가면 두는 편이 낫다 */
+        box.style.setProperty("--dy", next.toFixed(1) + "px");
         moved = true;
       }
     }
