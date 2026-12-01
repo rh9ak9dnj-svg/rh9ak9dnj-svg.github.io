@@ -7,6 +7,6 @@
   var w = parseInt(q.get("w") || "390", 10), h = parseInt(q.get("h") || "844", 10);
   var f = document.getElementById("f");
   f.style.width = w + "px"; f.style.height = h + "px";
-  f.src = "index.html" + (location.hash || "");
+  f.src = (q.get("u") || "index.html") + (location.hash || "");
 </script>
 </body></html>
