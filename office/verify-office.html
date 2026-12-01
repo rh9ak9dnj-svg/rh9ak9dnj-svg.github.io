@@ -23,6 +23,7 @@
   const dept = q.get("dept") || "pickle";
   const wait = Number(q.get("wait") || 1800);
   const doSwitch = q.get("switch") === "1";
+  const shot = q.get("shot") === "1";
   const lines = [];
   const log = (s) => lines.push(s);
 
@@ -144,7 +145,7 @@
       log("bubbles=" + b.n + " overlap=" + (b.bad.length ? b.bad.join(",") : "none"));
       log("kpi=" + d.querySelectorAll("#kpi .kpi-c").length + " approvals=" + d.querySelectorAll("#appr .ap").length +
         " chips=" + d.querySelectorAll("#perf .perf-chip").length + " members=" + d.querySelectorAll(".hot").length);
-      log(panel());
+      if (!shot) log(panel());
       log("tabs " + tabs());
       return sleep(200);
     })
