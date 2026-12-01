@@ -564,13 +564,17 @@
   .rb[data-t="zero"]{--rc:#cfc0a9}
 
   /* ---------- 마감 타임라인 ---------- */
-  .dl{list-style:none;padding:0;margin:2px 0 0}
+  .dl{list-style:none;padding:0;margin:2px 0 0;max-width:880px}
   .dl-day{display:flex;align-items:center;gap:7px;margin:15px 0 4px;font-size:11.4px;font-weight:900;color:#7e6c58;letter-spacing:-.01em}
   .dl-day:first-child{margin-top:0}
   .dl-day b{font-weight:900;font-variant-numeric:tabular-nums}
   .dl-day .n{font-size:10.4px;font-weight:800;color:#a2947f;background:#f7efe2;border-radius:999px;padding:0 6px}
   .dl-day::after{content:"";flex:1;height:1px;background:linear-gradient(90deg,var(--line),rgba(236,223,204,0))}
   .dl-i{display:grid;grid-template-columns:58px minmax(0,1fr);gap:9px;padding:7px 0 8px;border-bottom:1px dashed #f1e7d8}
+  .dl-i[data-u="1"]{
+    border-radius:10px;padding-inline:7px;margin-inline:-7px;
+    background:linear-gradient(90deg,#fff7f2,rgba(255,250,246,0));
+  }
   .dl-i:last-child{border-bottom:0;padding-bottom:0}
   .dl-when{display:flex;flex-direction:column;gap:2px;padding-top:1px}
   .dl-dday{
@@ -581,11 +585,12 @@
   .dl-i[data-u="1"] .dl-dday{color:#a8483a;background:#fff1ea;border-color:#f3cdc0}
   .dl-i[data-u="1"] .dl-time{color:#b4695a}
   .dl-body{min-width:0}
-  .dl-t{display:flex;align-items:baseline;gap:6px;flex-wrap:wrap}
-  .dl-t b{font-size:12.7px;font-weight:800;letter-spacing:-.015em;line-height:1.42;color:#3f352b;word-break:keep-all;overflow-wrap:anywhere}
+  .dl-t{display:block;font-size:12.7px;font-weight:800;letter-spacing:-.015em;line-height:1.42;color:#3f352b;word-break:keep-all;overflow-wrap:anywhere}
+  .dl-d{display:flex;align-items:baseline;flex-wrap:wrap;gap:0 6px;margin-top:2px;font-size:11.2px;font-weight:500;color:#8b7b66;line-height:1.5;word-break:keep-all;overflow-wrap:anywhere}
   .dl-owner{display:inline-flex;align-items:center;gap:4px;font-size:10.4px;font-weight:800;color:#8a7861;white-space:nowrap}
   .dl-owner i{width:5px;height:5px;border-radius:50%;background:var(--oc,#b98b5e);flex:none}
-  .dl-d{font-size:11.2px;font-weight:500;color:#8b7b66;line-height:1.5;margin-top:1px;word-break:keep-all;overflow-wrap:anywhere}
+  .dl-tag{font-size:10.2px;font-weight:800;color:#8a7861;background:#f7efe2;border:1px solid #ecdfc9;border-radius:5px;padding:0 5px;white-space:nowrap;font-variant-numeric:tabular-nums}
+  .dl-sep{color:#cbbba4}
 
   /* ---------- 검수 파이프라인 ---------- */
   .rp-grid{display:grid;gap:9px;grid-template-columns:repeat(auto-fit,minmax(min(250px,100%),1fr));margin-top:11px}
@@ -1281,11 +1286,12 @@ function deadlineCard() {
         (time ? '<span class="dl-time">' + esc(time) + "</span>" : "") +
       "</div>" +
       '<div class="dl-body">' +
-        '<div class="dl-t"><b>' + esc(d.title) + "</b>" +
+        '<b class="dl-t">' + esc(d.title) + "</b>" +
+        '<p class="dl-d">' +
           '<span class="dl-owner" style="--oc:' + esc(ownerColor(d.owner)) + '"><i aria-hidden="true"></i>' + esc(d.owner) + "</span>" +
-          (range ? '<span class="dl-owner">' + esc(range) + "</span>" : "") +
-        "</div>" +
-        (d.detail ? '<p class="dl-d">' + esc(d.detail) + "</p>" : "") +
+          (range ? '<span class="dl-tag">' + esc(range) + "</span>" : "") +
+          (d.detail ? '<span class="dl-sep" aria-hidden="true">·</span><span>' + esc(d.detail) + "</span>" : "") +
+        "</p>" +
       "</div>" +
     "</li>";
   });
