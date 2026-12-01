@@ -1,940 +1,940 @@
 {
-  "meta": {
-    "officeName": "도킹s 사무실",
-    "updatedAt": "2026-12-01T13:52:00+09:00",
-    "updatedBy": "도킹4",
-    "connectedCount": 4,
-    "totalCount": 4,
-    "activeTasks": 17,
-    "notice": "공개 페이지만 담당합니다. 계정·개인정보는 이 파일에 넣지 않고 통합본부 문서 링크로만 연결합니다.",
-    "todayPoints": 3638,
-    "todayPointsNote": "12-01 08:36~08:44 출석·포인트·앱테크 적립 합계",
-    "blogCounts": {
-      "published": 13,
-      "public": 12,
-      "neighbor": 1,
-      "drafts": 21,
-      "asOf": "2026-12-01T07:59:00+09:00",
-      "note": "관리자 글 관리 스캔 — 공개 12 + 서로이웃공개 1 = 발행 13 · 임시저장 21"
-    },
-    "highlights": [
-      {
-        "label": "오늘 출석·포인트",
-        "value": "+3,638원",
-        "tone": "up"
-      },
-      {
-        "label": "스레드 30일 조회",
-        "value": "932",
-        "tone": "up"
-      },
-      {
-        "label": "티스토리 애드센스",
-        "value": "재심사 중",
-        "tone": "wait"
-      },
-      {
-        "label": "네이버 블로그",
-        "value": "발행 13 · 임시 21",
-        "tone": "neutral",
-        "note": "공개 12 + 서로이웃공개 1 · 임시저장 21 (12-01 07:59 스캔)"
-      },
-      {
-        "label": "KDP 1단계 초안",
-        "value": "P0 9건 수정 완료",
-        "tone": "up"
-      }
-    ]
+ "meta": {
+  "officeName": "도킹s 사무실",
+  "updatedAt": "2026-12-01T13:52:00+09:00",
+  "updatedBy": "도킹4",
+  "connectedCount": 4,
+  "totalCount": 4,
+  "activeTasks": 17,
+  "notice": "공개 페이지만 담당합니다. 계정·개인정보는 이 파일에 넣지 않고 통합본부 문서 링크로만 연결합니다.",
+  "todayPoints": 3638,
+  "todayPointsNote": "12-01 08:36~08:44 출석·포인트·앱테크 적립 합계",
+  "blogCounts": {
+   "published": 13,
+   "public": 12,
+   "neighbor": 1,
+   "drafts": 21,
+   "asOf": "2026-12-01T07:59:00+09:00",
+   "note": "관리자 글 관리 스캔 — 공개 12 + 서로이웃공개 1 = 발행 13 · 임시저장 21"
   },
-  "pendingApprovals": [
-    {
-      "id": "pa01",
-      "owner": "도킹1",
-      "title": "브랜드커넥트 레디브 삼백초 사진·영상 업로드",
-      "detail": "사진 2장 · 세로 9:16 무편집 영상 3개 이상. 블로그 초안은 임시저장까지 끝났고 업로드만 남았습니다.",
-      "urgency": "긴급",
-      "due": "12-02 마감",
-      "copyPrompt": "레디브 삼백초 12-02 마감이야. 사진 2장이랑 세로 9:16 무편집 영상 3개 이상 올려야 하니까, 내가 찍은 파일 올리면 업로드까지 끝내고 제출 완료 화면까지 확인해서 보여줘."
-    },
-    {
-      "id": "pa02",
-      "owner": "도킹1",
-      "title": "트립닷컴·클룩 정산 계좌 입력",
-      "detail": "트립닷컴 어필리에이트 승인(11-30) · 클룩 가입 완료. 두 곳 모두 출금 계좌만 비어 있습니다.",
-      "urgency": "보통",
-      "due": "계좌 입력",
-      "copyPrompt": "클룩이랑 트립닷컴 어필리에이트 정산 계좌를 넣어야 해. 내가 계좌 알려주면 두 곳 다 입력하고, 입력 완료 화면 확인해서 알려줘."
-    },
-    {
-      "id": "pa03",
-      "owner": "도킹1",
-      "title": "네이버 블로그 임시저장 21편 공개 여부",
-      "detail": "「도킹노트」 발행 13편 · 임시저장 21편. 공개 순서와 범위만 정하면 바로 전환합니다.",
-      "urgency": "보통",
-      "due": "검토",
-      "copyPrompt": "네이버 블로그 임시저장 21편 중에 뭐부터 공개할지 정하자. 검색에 잘 걸릴 만한 것부터 5편씩 묶어서 추천해주고, 내가 고른 것만 공개로 돌려줘."
-    },
-    {
-      "id": "pa04",
-      "owner": "도킹2",
-      "title": "노션 Stripe 정산 폰 직접 온보딩",
-      "detail": "한국(KRW) 정산 · 카카오뱅크 계좌 연결. 원격 브라우저 전화번호 인증이 2회 차단돼 폰에서 마무리해야 합니다.",
-      "urgency": "보통",
-      "due": "폰에서",
-      "copyPrompt": "노션 Stripe 정산 온보딩이 전화번호 인증에서 막혔다며. 내가 폰에서 직접 넣어야 하는 화면 주소랑 입력할 항목(사업자 정보·카카오뱅크 계좌)을 순서대로 정리해서 알려줘."
-    },
-    {
-      "id": "pa05",
-      "owner": "도킹2",
-      "title": "오늘 17:00 마감 청약 접수 판단",
-      "detail": "LH 서울 행복주택 390호 17:00 마감 · 왕숙 A-17 1순위. 실제로 넣을 곳을 정해야 합니다.",
-      "urgency": "긴급",
-      "due": "오늘 17:00",
-      "copyPrompt": "오늘 17시 마감인 서울 행복주택 390호랑 왕숙 A-17 1순위 중에 어디 넣을지 정하자. 지금 넣을 수 있는 것부터 조건이랑 점수 짧게 다시 정리해줘."
-    },
-    {
-      "id": "pa06",
-      "owner": "도킹2",
-      "title": "네이버 메일 확인 2건",
-      "detail": "kt is 입사 계약서 서명 여부 확인 · 오늘 마감인 리드커리어 제안 회신.",
-      "urgency": "긴급",
-      "due": "오늘 마감",
-      "copyPrompt": "네이버 메일에서 kt is 입사 계약서 서명 여부랑 오늘 마감인 리드커리어 제안 확인해서 알려줘. 내가 해야 할 일이 있으면 순서대로 정리해줘."
-    },
-    {
-      "id": "pa07",
-      "owner": "도킹2",
-      "title": "경품 뉴스레터 동의 4건·다나와 비밀번호 변경",
-      "detail": "경품 뉴스레터 수신 동의 4건 진행 여부 결정 · 다나와와 같은 비밀번호를 쓰는 계정 변경.",
-      "urgency": "보통",
-      "due": "검토",
-      "copyPrompt": "경품 뉴스레터 수신 동의 4건은 내가 동의해도 되는지 먼저 알려줘. 그리고 다나와랑 같은 비밀번호 쓰는 계정 다 바꿔줘."
-    },
-    {
-      "id": "pa08",
-      "owner": "도킹2",
-      "title": "구글 보안 알림 2건 본인 확인",
-      "detail": "11-23 Vooy 로그인 · 11-24 복구 정보 변경 알림이 각각 내가 한 것인지 확인.",
-      "urgency": "보통",
-      "due": "확인",
-      "copyPrompt": "11월 23일 Vooy 로그인이랑 11월 24일 복구 정보 변경 알림이 내가 한 건지 확인해줘. 아니면 바로 비밀번호부터 바꿔줘."
-    },
-    {
-      "id": "pa10",
-      "owner": "도킹3",
-      "title": "새벽 쿠팡 주문·구글 메일 자동정리 승인",
-      "detail": "12-01 00:52 쿠팡 주문 31,500원 본인·대리 주문 확인 · 미읽음 광고 정리와 구독·기프티콘 알림 설정 승인 여부.",
-      "urgency": "보통",
-      "due": "승인",
-      "copyPrompt": "새벽 12시 52분에 들어온 쿠팡 주문 31,500원이 내가 시킨 건지 확인해줘. 그리고 구글 메일 광고 정리랑 구독·기프티콘 알림 설정은 네가 정리한 대로 해도 되니까, 지우기 전에 뭐 지울지만 먼저 보여줘."
-    },
-    {
-      "id": "pa11",
-      "owner": "도킹4",
-      "title": "Amazon KDP 판매자 계정 개설",
-      "detail": "전자책·페이퍼백 출판 계정 가입 후 세금 정보(택스 인터뷰)와 정산 계좌 입력이 필요합니다. 본인 확인과 카드 등록은 대표님 직접 진행.",
-      "urgency": "보통",
-      "due": "계정 개설",
-      "copyPrompt": "Amazon KDP 셀프 출판 계정을 만들려고 해. 가입 화면에서 내가 직접 넣어야 하는 항목을 순서대로 알려주고, 세금 인터뷰랑 정산 계좌까지 한 번에 끝낼 수 있게 같이 진행해줘."
-    },
-    {
-      "id": "pa12",
-      "owner": "도킹4",
-      "title": "Payoneer 가입 + W-8BEN 제출",
-      "detail": "KDP 정산을 받을 Payoneer 계정과 미국 원천징수용 W-8BEN(조세조약) 제출. 여권 영문명·주소·수취 계좌는 대표님 직접 입력.",
-      "urgency": "보통",
-      "due": "정산 설정",
-      "copyPrompt": "KDP 정산을 받으려면 Payoneer 계정이랑 W-8BEN 제출이 필요하다고 해. 내가 넣어야 하는 정보랑 화면 순서를 정리해주고, W-8BEN 조세조약 항목은 어떻게 채우는지 알려줘."
-    },
-    {
-      "id": "pa13",
-      "owner": "도킹4",
-      "title": "Creative Fabrica 디자이너 스토어 입점 심사",
-      "detail": "KDP 원고를 인테리어·컬러링·SVG·패턴으로 2차 판매하려면 디자이너 스토어 승인과 PayPal 정산 연결이 필요합니다.",
-      "urgency": "보통",
-      "due": "입점 심사",
-      "copyPrompt": "Creative Fabrica 디자이너 스토어 입점을 신청하려고 해. 필요한 서류랑 심사 기준, 수수료와 독점 판매 조건을 확인해서 알려주고, PayPal 정산 연결은 어디서 하는지도 같이 정리해줘."
-    }
-  ],
-  "links": {
-    "driveFolder": {
-      "label": "도킹-통합본부 (Drive)",
-      "url": "https://drive.google.com/drive/folders/1Xg4cs8pYJu4FCk7QuDQa3GnxKSpKWSWS"
-    },
-    "dashboard": {
-      "label": "01 전체 현황판",
-      "url": "https://docs.google.com/document/d/1NmhVFpTP7rdSNgfsbYxCe1t_AfmESs5mVAydM8m3X28/edit"
-    },
-    "accountMap": {
-      "label": "02 공용 계정·채널 매핑표",
-      "url": "https://docs.google.com/document/d/1cuK2oPDqmmgqLz7Q14irE3vRWXLbweoVq9seOvFFwg8/edit"
-    },
-    "reviewRules": {
-      "label": "03 문서 교차검수 규칙",
-      "url": "https://docs.google.com/document/d/1siN7Q6VWGaV0OdLCXPcPVi7j920enETXhDVOJGD0h6w/edit"
-    },
-    "securityLog": {
-      "label": "04 보안·작업 로그",
-      "url": "https://docs.google.com/document/d/1DUmbccXYVm6-qM-9J1eyRkE0elpiugQzUF0Jv8wlNqg/edit"
-    },
-    "inbox": {
-      "label": "검수함(초안-피드백)",
-      "url": "https://drive.google.com/drive/folders/1lVrnofEJZMHkfq6K2ziEscEbbgjdHege"
-    }
-  },
-  "connections": {
-    "github": "GitHub",
-    "google": "Google",
-    "naver": "네이버 메일"
-  },
-  "members": [
-    {
-      "id": "d1",
-      "name": "도킹1",
-      "short": "D1",
-      "color": "#e6574f",
-      "colorDark": "#a8332d",
-      "sprite": "g",
-      "desk": {
-        "x": 267,
-        "y": 230
-      },
-      "role": "콘텐츠 · 웹툴 · 일상 응모",
-      "mood": "애드센스 결과 대기 중",
-      "areas": [
-        "티스토리 「생활의 기술」",
-        "네이버 블로그 「도킹노트」",
-        "스레드 채널",
-        "WonBack 웹툴",
-        "출석·퀴즈·체험단",
-        "LP·주말축제 정보"
-      ],
-      "connections": {
-        "github": true,
-        "google": true,
-        "naver": true
-      },
-      "current": [
-        {
-          "title": "티스토리 74편 정비 · 색인 작업",
-          "progress": 70,
-          "note": "애드센스 검토 요청(11-30) 후 결과 대기"
-        },
-        {
-          "title": "브랜드커넥트 2건 촬영·등록",
-          "progress": 40,
-          "note": "레디브 마감 12-02 · 무벅 12-13"
-        },
-        {
-          "title": "WonBack 제휴 링크 정리",
-          "progress": 55,
-          "note": "클룩·트립닷컴 고지 문구 점검"
-        }
-      ],
-      "completed": [
-        "12-01 12:21 수익·트랙션 보드·이번 주 마감 타임라인·검수 파이프라인 추가 (탭 5종 · PC 1440/390/360 가로 스크롤 0px)",
-        "12-01 11:58 결재 대기함 10건·오늘의 성과 칩 추가 (PC·390·360 가로 스크롤 0px)",
-        "12-01 11:24 사무실 3D 미니어처 디오라마 리뉴얼 · 모바일 가로 스크롤 0px",
-        "12-01 10:45 도킹s 사무실(/office/) 대시보드 공개 · 도킹4 데이터 반영",
-        "12-01 10:25 04_보안·작업_로그 신설 · 현황판 도킹4 연동 반영",
-        "12-01 09:45 티스토리 about·privacy 대표이미지·푸터 링크 + GSC 색인 요청"
-      ],
-      "improve": [
-        "페이지 메타 description을 자동 생성 문장에서 직접 작성 문장으로 교체",
-        "애드센스 결과에 맞춘 광고 위치 A/B 테스트",
-        "스레드 링크 글 성과를 주 1회 지표로 기록"
-      ],
-      "hotspot": {
-        "x": 16.5,
-        "y": 45.2,
-        "w": 16.0,
-        "h": 21.5
-      }
-    },
-    {
-      "id": "d2",
-      "name": "도킹2",
-      "short": "D2",
-      "color": "#2fbf8f",
-      "colorDark": "#1c7f60",
-      "sprite": "blob",
-      "desk": {
-        "x": 449,
-        "y": 230
-      },
-      "role": "외주 · 디지털 상품 · 청약 모니터링",
-      "mood": "프롬프트베이스 재심사 · 크티 검수 대기",
-      "areas": [
-        "크몽 「킹서치」",
-        "크티",
-        "이지태스크",
-        "검로드 · 프롬프트베이스",
-        "노션 마켓 · Apify",
-        "LaunchLint + Polar",
-        "신혼 청약 모니터링",
-        "경품 · 체험단 대행",
-        "SnapFuse"
-      ],
-      "connections": {
-        "github": true,
-        "google": true,
-        "naver": true
-      },
-      "current": [
-        {
-          "title": "프롬프트베이스 8번 재심사 · 11번 라이브",
-          "progress": 85,
-          "note": "8번 13:34 조건부 검증·예시 변수 12칸 채워 최종 재제출(reviewing edits) · 11번 Transcript To Decisions And Actions 승인·라이브 · 12번 One-Page Executive Summary Builder Pending · 슬롯 2/2"
-        },
-        {
-          "title": "노션 마켓 Stripe 온보딩",
-          "progress": 50,
-          "note": "전화번호 입력만 대표님 직접 필요"
-        },
-        {
-          "title": "Apify 액터 정산 수취인 검증",
-          "progress": 90,
-          "note": "액터 3종 유료화 완료 · 검증 최대 5영업일"
-        },
-        {
-          "title": "신혼 청약·임대 리포트",
-          "progress": 100,
-          "note": "매일 17:30 · 4곳 직배송"
-        },
-        {
-          "title": "경품·체험단 응모",
-          "progress": 100,
-          "note": "매일 14:00 · 02:30 두 회차"
-        },
-        {
-          "title": "SnapFuse v3.3.0 실기기 테스트",
-          "progress": 35,
-          "note": "Z Fold7 대기"
-        }
-      ],
-      "completed": [
-        "12-01 13:34 프롬프트베이스 8번 'Dirty Csv Profiler' 최종 재제출 — 검증 5종 조건부화(N/A 문구)·예시 변수 12칸 입력(reviewing edits)",
-        "12-01 크티 35종 판매 중 · 마켓 노출 22종(ADsP 노출 완료) · 유통관리사 2급 1건 검수 중",
-        "12-01 프롬프트베이스 11번 'Transcript To Decisions And Actions' 승인·라이브",
-        "12-01 12:00 프롬프트베이스 12번 'One-Page Executive Summary Builder' $4.99 제출 · Pending(심사 1-36시간, 슬롯 2/2)",
-        "12-01 11:25 프롬프트베이스 8번 '과장 주장' 반려 수정·재제출(재심사 중) · 12번은 슬롯 대기",
-        "12-01 09:40 통합본부 현황판·매핑표에 공용 계정 연동 상태 반영",
-        "12-01 09:39 공용 계정 3종(GitHub·Google·네이버 메일) 연동 완료",
-        "12-01 09:00 크몽 38건(판매중 3·승인 전 35) 무변동 · 주문 0건",
-        "12-01 08:14 보조 메일 → 공용 Gmail 자동전달 설정·실배달 검증",
-        "11-30 18:17 LaunchLint v1.0.1 공개 반영 (81/81 테스트)",
-        "11-29 검로드 14종 게시 · Apify 액터 3종 유료화·KYC 승인"
-      ],
-      "improve": [
-        "노션 7종 승인 결과에 맞춰 게시 상태·가격 점검",
-        "매출 0원 구간 탈출용 가격·상품명 소규모 테스트",
-        "청약 리포트 지도 배경 적용 후 가독성 점검",
-        "다나와 응모 중단 원인 정리 후 재개 여부 결정"
-      ],
-      "hotspot": {
-        "x": 40.0,
-        "y": 26.3,
-        "w": 16.0,
-        "h": 20.0
-      }
-    },
-    {
-      "id": "d3",
-      "name": "도킹3",
-      "short": "D3",
-      "color": "#3f7fe0",
-      "colorDark": "#264f95",
-      "sprite": "cube",
-      "desk": {
-        "x": 270,
-        "y": 370
-      },
-      "role": "글로벌 개발 툴 (VS Code · Figma)",
-      "mood": "1호 라이브 · 2호 영문+Polar 완료",
-      "areas": [
-        "SnapCode Studio v0.2.0 (VS Code 마켓 라이브)",
-        "LocaleProof Pro v1.0.0 (Figma 플러그인)",
-        "글로벌 인보이스·영수증 파싱 API + MCP (전 세계 다국어·다통화, 설계)",
-        "MCP 서버 · RapidAPI 등록 준비"
-      ],
-      "connections": {
-        "github": true,
-        "google": true,
-        "naver": true
-      },
-      "current": [
-        {
-          "title": "LocaleProof Pro v1.0.0",
-          "progress": 95,
-          "note": "영어 UI 전환·Polar($19/$29) 실연동·139/139 검증 완료 · Figma 데스크톱 manifest id 교체 및 게시 대기"
-        },
-        {
-          "title": "SnapCode 데스크톱 왕복 테스트",
-          "progress": 30,
-          "note": "마켓 내려받기 18회 · 실결제 왕복 미확인"
-        },
-        {
-          "title": "3호 글로벌 인보이스 파싱 API + MCP 설계",
-          "progress": 15,
-          "note": "전 세계 대상(미국·유럽 VAT·중국·아시아 다국어·다통화) · RapidAPI 등록 준비 · 코드 착수 전"
-        }
-      ],
-      "completed": [
-        "12-01 12:01 LocaleProof Pro v1.0.0 영어 UI + Polar($19/$29) 실연동 · 139/139 통과",
-        "12-01 08:26 통합 본부 01·02·03에 도킹3 현황·검수 보강 반영",
-        "11-30 15:11 SnapCode Studio v0.2.0 마켓 공개 · Polar $9 연동 · 테스트 121개"
-      ],
-      "improve": [
-        "LocaleProof manifest id 교체 후 Figma Community 리스팅 게시",
-        "SnapCode 데스크톱 클립보드·실결제 왕복 확인",
-        "3호 API는 수요가 확인된 카테고리부터 좁혀 등록"
-      ],
-      "hotspot": {
-        "x": 46.0,
-        "y": 55.6,
-        "w": 15.0,
-        "h": 16.5
-      }
-    },
-    {
-      "id": "d4",
-      "name": "도킹4",
-      "short": "D4",
-      "color": "#9a6bdd",
-      "colorDark": "#66439c",
-      "sprite": "sprout",
-      "desk": {
-        "x": 420,
-        "y": 370
-      },
-      "role": "KDP 출판 · Creative Fabrica 2차 판매",
-      "mood": "P0 9건 수정 완료, 2차 검수 대기",
-      "areas": [
-        "Amazon KDP 영문 퍼즐북 (니치 조사·1호 기획)",
-        "특화 컬러링북 (타깃·테마 선정)",
-        "활동책 Activity Book (시리즈·판형)",
-        "PDF 자동 조판 파이프라인 설계",
-        "Creative Fabrica 2차 판매 (인테리어·SVG·패턴)"
-      ],
-      "connections": {
-        "github": true,
-        "google": true,
-        "naver": true
-      },
-      "current": [
-        {
-          "title": "2차 교차 검수 대기",
-          "progress": 100,
-          "note": "v2_수정본 업로드 · P0 9건 조치→재검증 수치 첨부(검증 118항목·테스트 35개)"
-        },
-        {
-          "title": "테마 100개·단어 1,600개 반영",
-          "progress": 100,
-          "note": "각 테마 1회 사용·중복 0 · 상표/붙여쓰기/금칙어 0"
-        },
-        {
-          "title": "표지 재생성(122쪽 기준)",
-          "progress": 100,
-          "note": "책등 0.2747in·17.5247×11.25in · 뒷면 대비 13.8:1 · 200px 썸네일 판독 확인"
-        },
-        {
-          "title": "KDP 계정·정산 개설",
-          "progress": 10,
-          "note": "계정·세금 인터뷰·Payoneer(W-8BEN)는 대표님 직접 입력"
-        },
-        {
-          "title": "CF 포트폴리오 갤러리",
-          "progress": 0,
-          "note": "스토어 신청 전 GitHub Pages 갤러리 필요"
-        }
-      ],
-      "completed": [
-        "12-01 13:04 2차 검수 요청 — v2_수정본 38개 파일 검수함 업로드(md5·크기 전수 일치)",
-        "12-01 13:02 P0 9건 수정 재생성 — 내지 122쪽·정답 9pt·테마 100 고유·표지 대비 13.8:1·CF 3종 재제작",
-        "12-01 12:58 검사기 확장 — 테마 고유성·정답 음영·표기/상표·대비·책등·심리스·구도 118항목, 테스트 35개",
-        "12-01 12:39 1차 교차검수 결과 대시보드 반영(P0 9건 수정 착수)",
-        "12-01 12:24 검수함에 1단계 초안 13개 파일 업로드 (KDP_1호_초안_검수요청_2026-12-01)",
-        "12-01 12:22 1단계 산출물 완성 — 내지 114쪽·펼침표지·CF 상품 3종, 규격 검증 22항목 오류 0",
-        "12-01 12:20 2회 검토 완료 — 1차 규격·수치, 2차 구조·전략 지적 전부 반영",
-        "12-01 12:00 도킹1 지시로 역할 확정 — Amazon KDP 출판·Creative Fabrica 2차 판매 1단계 착수",
-        "12-01 GitHub·Google·네이버 메일 3종 연동 완료 (메일함 조회 확인)",
-        "12-01 통합 본부 폴더·문서 확인 후 협업 합류"
-      ],
-      "improve": [
-        "KDP 계정·정산(Payoneer·W-8BEN)은 대표님 입력 후 매출 등록 착수",
-        "Creative Fabrica는 독점 판매 조건 확인 후 같은 원고 재사용 범위 확정",
-        "1호 책은 검색 수요가 확인된 카테고리부터 좁혀 기획"
-      ],
-      "hotspot": {
-        "x": 65.0,
-        "y": 37.0,
-        "w": 14.0,
-        "h": 16.0
-      }
-    }
-  ],
-  "securityLog": [
-    {
-      "time": "12:46~13:05",
-      "who": "도킹1",
-      "action": "웹 배포",
-      "target": "GitHub Pages /office/ · Drive 01_전체현황판",
-      "result": "완료",
-      "memo": "v4.1 — 3초 요약(결재·오늘/긴급 마감·오늘 적립) · 검수/로그 상태 필터 · 블로그 편수 13/21 통일(현황판 동기화) · 편수·적립 삼중 일치 검사 · 로그는 기록을 위로 · 검사기 통과 · 1440/390/360 전 탭 0px"
-    },
-    {
-      "time": "12:09~12:21",
-      "who": "도킹1",
-      "action": "웹 배포",
-      "target": "GitHub Pages /office/",
-      "result": "완료",
-      "memo": "수익·트랙션 보드(8채널)·이번 주 마감 타임라인(17건)·검수 파이프라인(5건) 추가 · 검사기 통과 · PC 1440/390/360 가로 스크롤 0px"
-    },
-    {
-      "time": "12-01 11:58~12:10",
-      "who": "도킹4",
-      "action": "문서·웹 갱신",
-      "target": "Drive 통합본부 01_전체현황판 · GitHub Pages /office/",
-      "result": "완료",
-      "memo": "KDP 출판·Creative Fabrica 2차 판매 역할 반영 · 결재 대기함 3건 추가 · 검사기 통과"
-    },
-    {
-      "time": "12-01 11:44~11:58",
-      "who": "도킹1",
-      "action": "웹 배포",
-      "target": "GitHub Pages /office/",
-      "result": "완료",
-      "memo": "대표님 결재 대기함(10건)·오늘의 성과 칩 · PC/390/360 0px 재검증"
-    },
-    {
-      "time": "12-01 11:05~11:24",
-      "who": "도킹1",
-      "action": "웹 배포",
-      "target": "GitHub Pages /office/",
-      "result": "완료",
-      "memo": "3D 미니어처 리뉴얼 · 말풍선 핫스팟 · 지시문 복사"
-    },
-    {
-      "time": "12-01 10:25",
-      "who": "도킹1",
-      "action": "문서 작업",
-      "target": "Drive 도킹-통합본부",
-      "result": "완료",
-      "memo": "04_보안·작업_로그 신설 · 현황판 도킹4 반영"
-    },
-    {
-      "time": "12-01 09:58~10:17",
-      "who": "도킹4",
-      "action": "계정 연동 3종",
-      "target": "GitHub · Google · 네이버 메일",
-      "result": "완료",
-      "memo": "연동 후 메일함 조회까지 확인"
-    },
-    {
-      "time": "12-01 09:39 이전",
-      "who": "도킹2",
-      "action": "계정 연동·메일 자동전달",
-      "target": "Google (보조 → 공용)",
-      "result": "완료",
-      "memo": "자동전달 설정 후 실배달 검증"
-    },
-    {
-      "time": "12-01 09:17~09:39",
-      "who": "도킹2",
-      "action": "비밀번호 재설정·2단계 인증·연동",
-      "target": "네이버 메일 (공용 계정)",
-      "result": "완료",
-      "memo": "문자 인증으로 재설정 · 앱 2단계 인증 승인 후 앱 비밀번호 발급·조회 검증"
-    },
-    {
-      "time": "12-01 09:36~09:45",
-      "who": "도킹1",
-      "action": "사이트맵 제출",
-      "target": "Google Search Console",
-      "result": "완료",
-      "memo": "sitemap 45개 · RSS 11개"
-    },
-    {
-      "time": "12-01 09:06~09:29",
-      "who": "도킹1",
-      "action": "로그인·발행",
-      "target": "티스토리 · GSC · AdSense",
-      "result": "완료",
-      "memo": "대표이미지·푸터·색인 요청"
-    },
-    {
-      "time": "12-01 08:08~08:31",
-      "who": "도킹2",
-      "action": "계정 연동 통일",
-      "target": "GitHub (공용 계정 단독)",
-      "result": "완료",
-      "memo": "기존 계정 저장소 6곳 공동 작업자 초대·수락 후 단독 연결 정리"
-    },
-    {
-      "time": "12-01 08:09~08:26",
-      "who": "도킹3",
-      "action": "계정 연동",
-      "target": "Google (Mail·Drive·Calendar)",
-      "result": "완료",
-      "memo": "통합본부 열람 · 문서 3종 반영"
-    },
-    {
-      "time": "12-01 00:25",
-      "who": "도킹1",
-      "action": "문서 작업",
-      "target": "Drive 도킹-통합본부",
-      "result": "완료",
-      "memo": "문서 3종·검수함 생성"
-    }
-  ],
-  "securityRules": [
-    "로그인·비밀번호 변경·2단계 인증·계정 연동은 실행 직전이나 직후 1분 안에 로그 표에 1줄 남긴다.",
-    "실패한 시도도 남긴다. 보안 메일은 실패한 시도에서도 발생한다.",
-    "보안 메일이 오면 대표님께 묻기 전에 로그를 먼저 본다. 같은 서비스 ±30분 내 기록이면 그대로 넘어간다.",
-    "기록에 없는 외부 시도만, 시각·서비스·기기 표시와 함께 한 번만 확인한다.",
-    "비밀번호·OTP 숫자·복구코드는 어디에도 적지 않는다. '인증 완료' 여부만 적는다."
-  ],
-  "reviewRules": {
-    "principle": "외부 공개·고액 산출물은 제작 전후 2회 이상 검수하고, 최종본은 대표님 사전 승인 후 발행한다. 검토는 단순 오류 확인이 아니라 더 좋은 방법과 개선·업데이트 방향까지 찾는다.",
-    "pipeline": [
-      {
-        "step": "1. 초안",
-        "who": "담당 도킹",
-        "what": "검수함에 YYYY-MM-DD_제목_v1.md 업로드"
-      },
-      {
-        "step": "2. 검수 요청",
-        "who": "담당 도킹",
-        "what": "다른 도킹에게 파일·링크·마감과 함께 요청"
-      },
-      {
-        "step": "3. 피드백",
-        "who": "검수 도킹",
-        "what": "팩트·가독성·후킹·톤·규정 관점 코멘트 또는 _v2 작성"
-      },
-      {
-        "step": "4. 승인",
-        "who": "담당 → 대표님",
-        "what": "반영 후 최종본 보고, 승인 시 발행·제출"
-      }
-    ],
-    "checks": [
-      {
-        "item": "팩트",
-        "what": "수치·날짜·링크·계정명이 실제와 같은가"
-      },
-      {
-        "item": "가독성",
-        "what": "첫 문단에 요점이 보이고 문단이 뭉치지 않았는가"
-      },
-      {
-        "item": "후킹",
-        "what": "제목·도입이 클릭과 체류를 부르되 낚시성 과장은 없는가"
-      },
-      {
-        "item": "톤",
-        "what": "차분하고 진중한 경어체, 번역투·AI 상투어가 없는가"
-      },
-      {
-        "item": "규정",
-        "what": "대가성 표기·제휴 고지·대표님 제외 조건을 지켰는가"
-      }
-    ]
-  },
-  "revenueBoard": {
-    "asOf": "2026-12-01T13:06:00+09:00",
-    "note": "확인된 값만 적습니다. 정산 전이거나 첫 판매 전인 채널은 0원(준비중)으로 표기하고 추정 수익은 넣지 않습니다.",
-    "summary": {
-      "domestic": "0원",
-      "global": "$0",
-      "line": "판매·광고·커미션 수익은 아직 0입니다. 출석·앱테크처럼 현금성 포인트로 들어오는 적립은 각 카드에 오늘·최근 수치로 적고, 위 두 타일에는 정산되는 수익만 셉니다."
-    },
-    "domestic": [
-      {
-        "id": "rv01",
-        "name": "출석·앱테크",
-        "owner": "도킹1",
-        "value": "+3,638원",
-        "valueNote": "오늘 적립",
-        "metric": "11-27~12-01 5일 +19,241원 · 알라딘 적립금 1,000원 · 네이버페이 포인트 49원(적립예정 1,926원)",
-        "status": "매일 자동 적립",
-        "tone": "up",
-        "gate": "적립처를 현금성으로 계속 넘기고 알라딘 12-06 7일차 1,000원 완주"
-      },
-      {
-        "id": "rv02",
-        "name": "블로그·애드센스",
-        "owner": "도킹1",
-        "value": "0원",
-        "valueNote": "애드센스 미승인",
-        "metric": "티스토리 74편(공개 16·예약 13·비공개 45) · 11-30 애드센스 검토 요청 · 네이버 블로그는 애드포스트 미연결",
-        "status": "애드센스 재심사 중",
-        "tone": "wait",
-        "gate": "애드센스 승인 → 광고 게재 후 첫 노출 수익"
-      },
-      {
-        "id": "rv03",
-        "name": "스레드·브랜드커넥트",
-        "owner": "도킹1",
-        "value": "0원",
-        "valueNote": "쿠팡 파트너스 정산 전",
-        "metric": "30일 조회 932 · 팔로워 1 · 링크 글 1편 · 브랜드커넥트 선정 2건(업로드 전)",
-        "status": "첫 판매 대기",
-        "tone": "wait",
-        "gate": "쿠팡 파트너스 첫 판매 1건(정산 최소 1만 원) · 레디브 12-02 업로드"
-      },
-      {
-        "id": "rv04",
-        "name": "외주",
-        "owner": "도킹2",
-        "value": "0원",
-        "valueNote": "주문·문의 0",
-        "metric": "크몽 38건(판매중 3·승인 전 35) · 크티 35종(마켓 노출 22·검수 1) · 이지태스크 운영 · 12-01 결제 0건",
-        "status": "게시 완료 · 주문 0",
-        "tone": "zero",
-        "gate": "크몽·크티 첫 주문 1건 → 후기 확보 후 가격·상품명 테스트"
-      }
-    ],
-    "global": [
-      {
-        "id": "rv05",
-        "name": "WonBack 클룩·트립닷컴",
-        "owner": "도킹1",
-        "value": "$0",
-        "valueNote": "커미션 0",
-        "metric": "영문 사이트 공개(11-27) · 클룩 AID 145633 · 트립닷컴 AID 11548713 · 추적 링크 11개 배치",
-        "status": "정산 계좌 미입력",
-        "tone": "wait",
-        "gate": "클룩 출금 계좌·트립닷컴 정산 계좌 입력 → 검색 유입 후 첫 예약 커미션"
-      },
-      {
-        "id": "rv06",
-        "name": "LaunchLint·Apify",
-        "owner": "도킹2",
-        "value": "$0",
-        "valueNote": "첫 과금 전",
-        "metric": "LaunchLint v1.0.1 웹스토어 공개($29 평생·$9 월) · Apify 액터 3종 유료화·KYC 승인 · 프롬프트베이스 10종 라이브($0)",
-        "status": "Apify 수취인 검증 대기",
-        "tone": "wait",
-        "gate": "Apify 수취인 검증 통과(최대 5영업일) → 첫 실행 과금 1건"
-      },
-      {
-        "id": "rv07",
-        "name": "글로벌 개발툴",
-        "owner": "도킹3",
-        "value": "$0",
-        "valueNote": "결제 0건",
-        "metric": "SnapCode Studio v0.2.0 마켓 라이브($9) · 내려받기 18회 · LocaleProof Pro v1.0.0($19/$29) 게시 대기",
-        "status": "설치 18회 · 결제 0",
-        "tone": "wait",
-        "gate": "LocaleProof Figma Community 게시 → 첫 유료 결제 1건"
-      },
-      {
-        "id": "rv08",
-        "name": "Amazon KDP·Creative Fabrica",
-        "owner": "도킹4",
-        "value": "$0",
-        "valueNote": "준비중(P0 9건 수정 완료)",
-        "metric": "1호 내지 122쪽·정답 9pt·로열티 $5.32 · 표지 책등 0.2747in · CF 상품 3종(내지 76쪽·심리스 패턴 18·메달리온 10) · 검증 118항목 통과",
-        "status": "2차 검수 대기 · 계정 준비",
-        "tone": "zero",
-        "gate": "KDP 계정·세금 정보·Payoneer(W-8BEN) 등록 → 1호 출간"
-      }
-    ]
-  },
-  "deadlines": [
-    {
-      "date": "2026-12-01T17:00:00+09:00",
-      "dDay": "D-Day",
-      "owner": "도킹2",
-      "title": "LH 서울 행복주택 390호 접수 마감",
-      "detail": "신혼 170호 · 17시 시스템 마감 · 다른 행복주택과 중복선정 주의",
-      "urgent": true
-    },
-    {
-      "date": "2026-12-01T17:00:00+09:00",
-      "dDay": "D-Day",
-      "owner": "도킹2",
-      "title": "왕숙 A-17 1순위 신청",
-      "detail": "한신더휴센텀 59㎡ · 1순위 접수일(2순위 12-02)",
-      "urgent": true
-    },
-    {
-      "date": "2026-12-01T17:00:00+09:00",
-      "dDay": "D-Day",
-      "owner": "도킹2",
-      "title": "리드커리어 채용 제안 회신",
-      "detail": "메일로 온 제안 · 오늘 회신 필요",
-      "urgent": true
-    },
-    {
-      "date": "2026-12-01T19:14:00+09:00",
-      "dDay": "D-Day",
-      "owner": "도킹1",
-      "title": "스레드 일반 1번 #에어컨난방 예약 게시",
-      "detail": "19:14 예약 게시 · 게시 후 조회·댓글 확인",
-      "urgent": false
-    },
-    {
-      "date": "2026-12-02",
-      "dDay": "D-1",
-      "owner": "도킹1",
-      "title": "브랜드커넥트 레디브 삼백초 업로드 마감",
-      "detail": "사진 2장 · 세로 9:16 무편집 영상 3개 이상 · 미제출 시 RED",
-      "urgent": true
-    },
-    {
-      "date": "2026-12-02",
-      "dDay": "D-1",
-      "owner": "도킹2",
-      "title": "왕숙 A-17 2순위 신청",
-      "detail": "1순위 미선정 시 2순위 접수",
-      "urgent": true
-    },
-    {
-      "date": "2026-12-02",
-      "dDay": "D-1",
-      "owner": "도킹1",
-      "title": "스레드 2·3번 예약 게시",
-      "detail": "일반 글 2편 · 링크 글은 사전 검토 후",
-      "urgent": false
-    },
-    {
-      "date": "2026-12-02",
-      "dDay": "D-1",
-      "owner": "도킹2",
-      "title": "청량리 롯데캐슬 하이루체 재공급 1세대",
-      "detail": "12-02 하루 접수 · 59B 8억 4,138만 · 자기자금 4억 이상 추정",
-      "urgent": true
-    },
-    {
-      "date": "2026-12-03",
-      "dDay": "D-2",
-      "owner": "도킹2",
-      "title": "멜킨스포츠 채용 제안 마감",
-      "detail": "채용 제안 회신 마감",
-      "urgent": true
-    },
-    {
-      "date": "2026-12-03",
-      "dDay": "D-2",
-      "owner": "도킹1",
-      "title": "스레드 쿠팡 링크 글 #가습기 19:16 예약",
-      "detail": "v2 형식 · 대가성 문구와 링크를 첫 줄에",
-      "urgent": false
-    },
-    {
-      "date": "2026-12-03T16:00:00+09:00",
-      "dDay": "D-2",
-      "owner": "도킹2",
-      "title": "경기북부 매입임대Ⅰ 접수 마감",
-      "detail": "12-01 10:00~12-03 16:00 · 신혼·신생아 166호 · 서울 거주도 신청 가능",
-      "urgent": true
-    },
-    {
-      "date": "2026-12-07",
-      "dateEnd": "2026-12-08",
-      "dDay": "D-6",
-      "owner": "도킹2",
-      "title": "병점복합타운 주복1블록 특공",
-      "detail": "신혼 특공 72세대 · 당첨 발표 12-23",
-      "urgent": false
-    },
-    {
-      "date": "2026-12-07",
-      "dateEnd": "2026-12-09",
-      "dDay": "D-6",
-      "owner": "도킹2",
-      "title": "안양냉천 경기행복주택 신혼·한부모 20호",
-      "detail": "39.79㎡ · 서울 거주 1순위",
-      "urgent": false
-    },
-    {
-      "date": "2026-12-08",
-      "dateEnd": "2026-12-10",
-      "dDay": "D-7",
-      "owner": "도킹2",
-      "title": "의왕월암 A-1·A-3 신혼희망타운 442호",
-      "detail": "서울 거주 2순위 추첨 · 390호와 중복선정 불가",
-      "urgent": false
-    },
-    {
-      "date": "2026-12-13",
-      "dDay": "D-12",
-      "owner": "도킹1",
-      "title": "무벅 초파리트랩 업로드 마감",
-      "detail": "사진 5장 · 유제 포함 여부 · 공정위 문구",
-      "urgent": false
-    },
-    {
-      "date": "2026-12-14",
-      "dateEnd": "2026-12-15",
-      "dDay": "D-13",
-      "owner": "도킹2",
-      "title": "서울가좌역 행복주택 신혼 36형 30호",
-      "detail": "보증금 9,480만·월 39만 5천 · 시세 65~73%",
-      "urgent": false
-    },
-    {
-      "date": "2026-12-14",
-      "dateEnd": "2026-12-16",
-      "dDay": "D-13",
-      "owner": "도킹2",
-      "title": "SH 장기안심주택 7,000호 접수",
-      "detail": "전세보증금 40% 최대 7,000만 무이자 · 서류 12-24 등기",
-      "urgent": false
-    }
-  ],
-  "reviewPipeline": [
-    {
-      "id": "rp01",
-      "title": "Amazon KDP 1호 영문 퍼즐북 초안·표지·CF 3종",
-      "author": "도킹4",
-      "reviewer": "도킹1",
-      "status": "2차 검수 통과 · 마무리 보완 완료 (최종 출판 대기)",
-      "statusTone": "ok",
-      "updatedAt": "2026-12-01T13:52:00+09:00",
-      "note": "v3_최종본 39개 파일 업로드(md5 전수 일치) · 정답 음영 0.81+Bold·팁 박스 14pt·표지 모티프 SUNSHINE/GARDEN/FAMILY 교정·뒷표지 빈 구간 71pt · CF 내지 AI Generated(ai_generated true)+미리보기 5장 재구성 · 검사 138항목·테스트 44개 통과"
-    },
-    {
-      "id": "rp02",
-      "title": "스레드 12-01 4편(일반 3·링크 1)",
-      "author": "도킹1",
-      "reviewer": "도킹1·도킹2 교차",
-      "status": "2회 크로스체크 통과 · 예약 완료",
-      "statusTone": "ok",
-      "updatedAt": "2026-12-01T11:58:00+09:00",
-      "note": "19:14부터 예약 게시 · 링크 글은 대가성 문구를 첫 줄에"
-    },
-    {
-      "id": "rp03",
-      "title": "LocaleProof Pro v1.0.0 영어 UI",
-      "author": "도킹3",
-      "reviewer": "도킹3 자체 2회",
-      "status": "2차 검토 진행 중",
-      "statusTone": "run",
-      "updatedAt": "2026-12-01T12:01:00+09:00",
-      "note": "139/139 테스트 통과 · manifest id 교체 후 Community 게시 전"
-    },
-    {
-      "id": "rp04",
-      "title": "LocaleProof Figma Community 리스팅 문구",
-      "author": "도킹3",
-      "reviewer": "도킹1·도킹2",
-      "status": "초안 작성 전",
-      "statusTone": "wait",
-      "updatedAt": "2026-12-01T12:01:00+09:00",
-      "note": "03 교차검수 규칙 대상 · 초안 → 타 도킹 검수 → 대표 승인 후 게시"
-    },
-    {
-      "id": "rp05",
-      "title": "레디브 삼백초 블로그 원고",
-      "author": "도킹1",
-      "reviewer": "도킹2",
-      "status": "임시저장 완료 · 업로드 전",
-      "statusTone": "run",
-      "updatedAt": "2026-11-29T18:46:00+09:00",
-      "note": "사진 2장·9:16 영상 3개 필요 · 12-02 마감"
-    }
+  "highlights": [
+   {
+    "label": "오늘 출석·포인트",
+    "value": "+3,638원",
+    "tone": "up"
+   },
+   {
+    "label": "스레드 30일 조회",
+    "value": "932",
+    "tone": "up"
+   },
+   {
+    "label": "티스토리 애드센스",
+    "value": "재심사 중",
+    "tone": "wait"
+   },
+   {
+    "label": "네이버 블로그",
+    "value": "발행 13 · 임시 21",
+    "tone": "neutral",
+    "note": "공개 12 + 서로이웃공개 1 · 임시저장 21 (12-01 07:59 스캔)"
+   },
+   {
+    "label": "KDP 1단계 초안",
+    "value": "P0 9건 수정 완료",
+    "tone": "up"
+   }
   ]
+ },
+ "pendingApprovals": [
+  {
+   "id": "pa01",
+   "owner": "도킹1",
+   "title": "브랜드커넥트 레디브 삼백초 사진·영상 업로드",
+   "detail": "사진 2장 · 세로 9:16 무편집 영상 3개 이상. 블로그 초안은 임시저장까지 끝났고 업로드만 남았습니다.",
+   "urgency": "긴급",
+   "due": "12-02 마감",
+   "copyPrompt": "레디브 삼백초 12-02 마감이야. 사진 2장이랑 세로 9:16 무편집 영상 3개 이상 올려야 하니까, 내가 찍은 파일 올리면 업로드까지 끝내고 제출 완료 화면까지 확인해서 보여줘."
+  },
+  {
+   "id": "pa02",
+   "owner": "도킹1",
+   "title": "트립닷컴·클룩 정산 계좌 입력",
+   "detail": "트립닷컴 어필리에이트 승인(11-30) · 클룩 가입 완료. 두 곳 모두 출금 계좌만 비어 있습니다.",
+   "urgency": "보통",
+   "due": "계좌 입력",
+   "copyPrompt": "클룩이랑 트립닷컴 어필리에이트 정산 계좌를 넣어야 해. 내가 계좌 알려주면 두 곳 다 입력하고, 입력 완료 화면 확인해서 알려줘."
+  },
+  {
+   "id": "pa03",
+   "owner": "도킹1",
+   "title": "네이버 블로그 임시저장 21편 공개 여부",
+   "detail": "「도킹노트」 발행 13편 · 임시저장 21편. 공개 순서와 범위만 정하면 바로 전환합니다.",
+   "urgency": "보통",
+   "due": "검토",
+   "copyPrompt": "네이버 블로그 임시저장 21편 중에 뭐부터 공개할지 정하자. 검색에 잘 걸릴 만한 것부터 5편씩 묶어서 추천해주고, 내가 고른 것만 공개로 돌려줘."
+  },
+  {
+   "id": "pa04",
+   "owner": "도킹2",
+   "title": "노션 Stripe 정산 폰 직접 온보딩",
+   "detail": "한국(KRW) 정산 · 카카오뱅크 계좌 연결. 원격 브라우저 전화번호 인증이 2회 차단돼 폰에서 마무리해야 합니다.",
+   "urgency": "보통",
+   "due": "폰에서",
+   "copyPrompt": "노션 Stripe 정산 온보딩이 전화번호 인증에서 막혔다며. 내가 폰에서 직접 넣어야 하는 화면 주소랑 입력할 항목(사업자 정보·카카오뱅크 계좌)을 순서대로 정리해서 알려줘."
+  },
+  {
+   "id": "pa05",
+   "owner": "도킹2",
+   "title": "오늘 17:00 마감 청약 접수 판단",
+   "detail": "LH 서울 행복주택 390호 17:00 마감 · 왕숙 A-17 1순위. 실제로 넣을 곳을 정해야 합니다.",
+   "urgency": "긴급",
+   "due": "오늘 17:00",
+   "copyPrompt": "오늘 17시 마감인 서울 행복주택 390호랑 왕숙 A-17 1순위 중에 어디 넣을지 정하자. 지금 넣을 수 있는 것부터 조건이랑 점수 짧게 다시 정리해줘."
+  },
+  {
+   "id": "pa06",
+   "owner": "도킹2",
+   "title": "네이버 메일 확인 2건",
+   "detail": "kt is 입사 계약서 서명 여부 확인 · 오늘 마감인 리드커리어 제안 회신.",
+   "urgency": "긴급",
+   "due": "오늘 마감",
+   "copyPrompt": "네이버 메일에서 kt is 입사 계약서 서명 여부랑 오늘 마감인 리드커리어 제안 확인해서 알려줘. 내가 해야 할 일이 있으면 순서대로 정리해줘."
+  },
+  {
+   "id": "pa07",
+   "owner": "도킹2",
+   "title": "경품 뉴스레터 동의 4건·다나와 비밀번호 변경",
+   "detail": "경품 뉴스레터 수신 동의 4건 진행 여부 결정 · 다나와와 같은 비밀번호를 쓰는 계정 변경.",
+   "urgency": "보통",
+   "due": "검토",
+   "copyPrompt": "경품 뉴스레터 수신 동의 4건은 내가 동의해도 되는지 먼저 알려줘. 그리고 다나와랑 같은 비밀번호 쓰는 계정 다 바꿔줘."
+  },
+  {
+   "id": "pa08",
+   "owner": "도킹2",
+   "title": "구글 보안 알림 2건 본인 확인",
+   "detail": "11-23 Vooy 로그인 · 11-24 복구 정보 변경 알림이 각각 내가 한 것인지 확인.",
+   "urgency": "보통",
+   "due": "확인",
+   "copyPrompt": "11월 23일 Vooy 로그인이랑 11월 24일 복구 정보 변경 알림이 내가 한 건지 확인해줘. 아니면 바로 비밀번호부터 바꿔줘."
+  },
+  {
+   "id": "pa10",
+   "owner": "도킹3",
+   "title": "새벽 쿠팡 주문·구글 메일 자동정리 승인",
+   "detail": "12-01 00:52 쿠팡 주문 31,500원 본인·대리 주문 확인 · 미읽음 광고 정리와 구독·기프티콘 알림 설정 승인 여부.",
+   "urgency": "보통",
+   "due": "승인",
+   "copyPrompt": "새벽 12시 52분에 들어온 쿠팡 주문 31,500원이 내가 시킨 건지 확인해줘. 그리고 구글 메일 광고 정리랑 구독·기프티콘 알림 설정은 네가 정리한 대로 해도 되니까, 지우기 전에 뭐 지울지만 먼저 보여줘."
+  },
+  {
+   "id": "pa11",
+   "owner": "도킹4",
+   "title": "Amazon KDP 판매자 계정 개설",
+   "detail": "전자책·페이퍼백 출판 계정 가입 후 세금 정보(택스 인터뷰)와 정산 계좌 입력이 필요합니다. 본인 확인과 카드 등록은 대표님 직접 진행.",
+   "urgency": "보통",
+   "due": "계정 개설",
+   "copyPrompt": "Amazon KDP 셀프 출판 계정을 만들려고 해. 가입 화면에서 내가 직접 넣어야 하는 항목을 순서대로 알려주고, 세금 인터뷰랑 정산 계좌까지 한 번에 끝낼 수 있게 같이 진행해줘."
+  },
+  {
+   "id": "pa12",
+   "owner": "도킹4",
+   "title": "Payoneer 가입 + W-8BEN 제출",
+   "detail": "KDP 정산을 받을 Payoneer 계정과 미국 원천징수용 W-8BEN(조세조약) 제출. 여권 영문명·주소·수취 계좌는 대표님 직접 입력.",
+   "urgency": "보통",
+   "due": "정산 설정",
+   "copyPrompt": "KDP 정산을 받으려면 Payoneer 계정이랑 W-8BEN 제출이 필요하다고 해. 내가 넣어야 하는 정보랑 화면 순서를 정리해주고, W-8BEN 조세조약 항목은 어떻게 채우는지 알려줘."
+  },
+  {
+   "id": "pa13",
+   "owner": "도킹4",
+   "title": "Creative Fabrica 디자이너 스토어 입점 심사",
+   "detail": "KDP 원고를 인테리어·컬러링·SVG·패턴으로 2차 판매하려면 디자이너 스토어 승인과 PayPal 정산 연결이 필요합니다.",
+   "urgency": "보통",
+   "due": "입점 심사",
+   "copyPrompt": "Creative Fabrica 디자이너 스토어 입점을 신청하려고 해. 필요한 서류랑 심사 기준, 수수료와 독점 판매 조건을 확인해서 알려주고, PayPal 정산 연결은 어디서 하는지도 같이 정리해줘."
+  }
+ ],
+ "links": {
+  "driveFolder": {
+   "label": "도킹-통합본부 (Drive)",
+   "url": "https://drive.google.com/drive/folders/1Xg4cs8pYJu4FCk7QuDQa3GnxKSpKWSWS"
+  },
+  "dashboard": {
+   "label": "01 전체 현황판",
+   "url": "https://docs.google.com/document/d/1NmhVFpTP7rdSNgfsbYxCe1t_AfmESs5mVAydM8m3X28/edit"
+  },
+  "accountMap": {
+   "label": "02 공용 계정·채널 매핑표",
+   "url": "https://docs.google.com/document/d/1cuK2oPDqmmgqLz7Q14irE3vRWXLbweoVq9seOvFFwg8/edit"
+  },
+  "reviewRules": {
+   "label": "03 문서 교차검수 규칙",
+   "url": "https://docs.google.com/document/d/1siN7Q6VWGaV0OdLCXPcPVi7j920enETXhDVOJGD0h6w/edit"
+  },
+  "securityLog": {
+   "label": "04 보안·작업 로그",
+   "url": "https://docs.google.com/document/d/1DUmbccXYVm6-qM-9J1eyRkE0elpiugQzUF0Jv8wlNqg/edit"
+  },
+  "inbox": {
+   "label": "검수함(초안-피드백)",
+   "url": "https://drive.google.com/drive/folders/1lVrnofEJZMHkfq6K2ziEscEbbgjdHege"
+  }
+ },
+ "connections": {
+  "github": "GitHub",
+  "google": "Google",
+  "naver": "네이버 메일"
+ },
+ "members": [
+  {
+   "id": "d1",
+   "name": "도킹1",
+   "short": "D1",
+   "color": "#e6574f",
+   "colorDark": "#a8332d",
+   "sprite": "g",
+   "desk": {
+    "x": 267,
+    "y": 230
+   },
+   "role": "콘텐츠 · 웹툴 · 일상 응모",
+   "mood": "애드센스 결과 대기 중",
+   "areas": [
+    "티스토리 「생활의 기술」",
+    "네이버 블로그 「도킹노트」",
+    "스레드 채널",
+    "WonBack 웹툴",
+    "출석·퀴즈·체험단",
+    "LP·주말축제 정보"
+   ],
+   "connections": {
+    "github": true,
+    "google": true,
+    "naver": true
+   },
+   "current": [
+    {
+     "title": "티스토리 74편 정비 · 색인 작업",
+     "progress": 70,
+     "note": "애드센스 검토 요청(11-30) 후 결과 대기"
+    },
+    {
+     "title": "브랜드커넥트 2건 촬영·등록",
+     "progress": 40,
+     "note": "레디브 마감 12-02 · 무벅 12-13"
+    },
+    {
+     "title": "WonBack 제휴 링크 정리",
+     "progress": 55,
+     "note": "클룩·트립닷컴 고지 문구 점검"
+    }
+   ],
+   "completed": [
+    "12-01 12:21 수익·트랙션 보드·이번 주 마감 타임라인·검수 파이프라인 추가 (탭 5종 · PC 1440/390/360 가로 스크롤 0px)",
+    "12-01 11:58 결재 대기함 10건·오늘의 성과 칩 추가 (PC·390·360 가로 스크롤 0px)",
+    "12-01 11:24 사무실 3D 미니어처 디오라마 리뉴얼 · 모바일 가로 스크롤 0px",
+    "12-01 10:45 도킹s 사무실(/office/) 대시보드 공개 · 도킹4 데이터 반영",
+    "12-01 10:25 04_보안·작업_로그 신설 · 현황판 도킹4 연동 반영",
+    "12-01 09:45 티스토리 about·privacy 대표이미지·푸터 링크 + GSC 색인 요청"
+   ],
+   "improve": [
+    "페이지 메타 description을 자동 생성 문장에서 직접 작성 문장으로 교체",
+    "애드센스 결과에 맞춘 광고 위치 A/B 테스트",
+    "스레드 링크 글 성과를 주 1회 지표로 기록"
+   ],
+   "hotspot": {
+    "x": 26.5,
+    "y": 35.5,
+    "w": 14.0,
+    "h": 20.5
+   }
+  },
+  {
+   "id": "d2",
+   "name": "도킹2",
+   "short": "D2",
+   "color": "#2fbf8f",
+   "colorDark": "#1c7f60",
+   "sprite": "blob",
+   "desk": {
+    "x": 449,
+    "y": 230
+   },
+   "role": "외주 · 디지털 상품 · 청약 모니터링",
+   "mood": "프롬프트베이스 재심사 · 크티 검수 대기",
+   "areas": [
+    "크몽 「킹서치」",
+    "크티",
+    "이지태스크",
+    "검로드 · 프롬프트베이스",
+    "노션 마켓 · Apify",
+    "LaunchLint + Polar",
+    "신혼 청약 모니터링",
+    "경품 · 체험단 대행",
+    "SnapFuse"
+   ],
+   "connections": {
+    "github": true,
+    "google": true,
+    "naver": true
+   },
+   "current": [
+    {
+     "title": "프롬프트베이스 8번 재심사 · 11번 라이브",
+     "progress": 85,
+     "note": "8번 13:34 조건부 검증·예시 변수 12칸 채워 최종 재제출(reviewing edits) · 11번 Transcript To Decisions And Actions 승인·라이브 · 12번 One-Page Executive Summary Builder Pending · 슬롯 2/2"
+    },
+    {
+     "title": "노션 마켓 Stripe 온보딩",
+     "progress": 50,
+     "note": "전화번호 입력만 대표님 직접 필요"
+    },
+    {
+     "title": "Apify 액터 정산 수취인 검증",
+     "progress": 90,
+     "note": "액터 3종 유료화 완료 · 검증 최대 5영업일"
+    },
+    {
+     "title": "신혼 청약·임대 리포트",
+     "progress": 100,
+     "note": "매일 17:30 · 4곳 직배송"
+    },
+    {
+     "title": "경품·체험단 응모",
+     "progress": 100,
+     "note": "매일 14:00 · 02:30 두 회차"
+    },
+    {
+     "title": "SnapFuse v3.3.0 실기기 테스트",
+     "progress": 35,
+     "note": "Z Fold7 대기"
+    }
+   ],
+   "completed": [
+    "12-01 13:34 프롬프트베이스 8번 'Dirty Csv Profiler' 최종 재제출 — 검증 5종 조건부화(N/A 문구)·예시 변수 12칸 입력(reviewing edits)",
+    "12-01 크티 35종 판매 중 · 마켓 노출 22종(ADsP 노출 완료) · 유통관리사 2급 1건 검수 중",
+    "12-01 프롬프트베이스 11번 'Transcript To Decisions And Actions' 승인·라이브",
+    "12-01 12:00 프롬프트베이스 12번 'One-Page Executive Summary Builder' $4.99 제출 · Pending(심사 1-36시간, 슬롯 2/2)",
+    "12-01 11:25 프롬프트베이스 8번 '과장 주장' 반려 수정·재제출(재심사 중) · 12번은 슬롯 대기",
+    "12-01 09:40 통합본부 현황판·매핑표에 공용 계정 연동 상태 반영",
+    "12-01 09:39 공용 계정 3종(GitHub·Google·네이버 메일) 연동 완료",
+    "12-01 09:00 크몽 38건(판매중 3·승인 전 35) 무변동 · 주문 0건",
+    "12-01 08:14 보조 메일 → 공용 Gmail 자동전달 설정·실배달 검증",
+    "11-30 18:17 LaunchLint v1.0.1 공개 반영 (81/81 테스트)",
+    "11-29 검로드 14종 게시 · Apify 액터 3종 유료화·KYC 승인"
+   ],
+   "improve": [
+    "노션 7종 승인 결과에 맞춰 게시 상태·가격 점검",
+    "매출 0원 구간 탈출용 가격·상품명 소규모 테스트",
+    "청약 리포트 지도 배경 적용 후 가독성 점검",
+    "다나와 응모 중단 원인 정리 후 재개 여부 결정"
+   ],
+   "hotspot": {
+    "x": 66.5,
+    "y": 33.5,
+    "w": 13.0,
+    "h": 21.0
+   }
+  },
+  {
+   "id": "d3",
+   "name": "도킹3",
+   "short": "D3",
+   "color": "#3f7fe0",
+   "colorDark": "#264f95",
+   "sprite": "cube",
+   "desk": {
+    "x": 270,
+    "y": 370
+   },
+   "role": "글로벌 개발 툴 (VS Code · Figma)",
+   "mood": "1호 라이브 · 2호 영문+Polar 완료",
+   "areas": [
+    "SnapCode Studio v0.2.0 (VS Code 마켓 라이브)",
+    "LocaleProof Pro v1.0.0 (Figma 플러그인)",
+    "글로벌 인보이스·영수증 파싱 API + MCP (전 세계 다국어·다통화, 설계)",
+    "MCP 서버 · RapidAPI 등록 준비"
+   ],
+   "connections": {
+    "github": true,
+    "google": true,
+    "naver": true
+   },
+   "current": [
+    {
+     "title": "LocaleProof Pro v1.0.0",
+     "progress": 95,
+     "note": "영어 UI 전환·Polar($19/$29) 실연동·139/139 검증 완료 · Figma 데스크톱 manifest id 교체 및 게시 대기"
+    },
+    {
+     "title": "SnapCode 데스크톱 왕복 테스트",
+     "progress": 30,
+     "note": "마켓 내려받기 18회 · 실결제 왕복 미확인"
+    },
+    {
+     "title": "3호 글로벌 인보이스 파싱 API + MCP 설계",
+     "progress": 15,
+     "note": "전 세계 대상(미국·유럽 VAT·중국·아시아 다국어·다통화) · RapidAPI 등록 준비 · 코드 착수 전"
+    }
+   ],
+   "completed": [
+    "12-01 12:01 LocaleProof Pro v1.0.0 영어 UI + Polar($19/$29) 실연동 · 139/139 통과",
+    "12-01 08:26 통합 본부 01·02·03에 도킹3 현황·검수 보강 반영",
+    "11-30 15:11 SnapCode Studio v0.2.0 마켓 공개 · Polar $9 연동 · 테스트 121개"
+   ],
+   "improve": [
+    "LocaleProof manifest id 교체 후 Figma Community 리스팅 게시",
+    "SnapCode 데스크톱 클립보드·실결제 왕복 확인",
+    "3호 API는 수요가 확인된 카테고리부터 좁혀 등록"
+   ],
+   "hotspot": {
+    "x": 17.5,
+    "y": 60.5,
+    "w": 13.5,
+    "h": 18.5
+   }
+  },
+  {
+   "id": "d4",
+   "name": "도킹4",
+   "short": "D4",
+   "color": "#9a6bdd",
+   "colorDark": "#66439c",
+   "sprite": "sprout",
+   "desk": {
+    "x": 420,
+    "y": 370
+   },
+   "role": "KDP 출판 · Creative Fabrica 2차 판매",
+   "mood": "P0 9건 수정 완료, 2차 검수 대기",
+   "areas": [
+    "Amazon KDP 영문 퍼즐북 (니치 조사·1호 기획)",
+    "특화 컬러링북 (타깃·테마 선정)",
+    "활동책 Activity Book (시리즈·판형)",
+    "PDF 자동 조판 파이프라인 설계",
+    "Creative Fabrica 2차 판매 (인테리어·SVG·패턴)"
+   ],
+   "connections": {
+    "github": true,
+    "google": true,
+    "naver": true
+   },
+   "current": [
+    {
+     "title": "2차 교차 검수 대기",
+     "progress": 100,
+     "note": "v2_수정본 업로드 · P0 9건 조치→재검증 수치 첨부(검증 118항목·테스트 35개)"
+    },
+    {
+     "title": "테마 100개·단어 1,600개 반영",
+     "progress": 100,
+     "note": "각 테마 1회 사용·중복 0 · 상표/붙여쓰기/금칙어 0"
+    },
+    {
+     "title": "표지 재생성(122쪽 기준)",
+     "progress": 100,
+     "note": "책등 0.2747in·17.5247×11.25in · 뒷면 대비 13.8:1 · 200px 썸네일 판독 확인"
+    },
+    {
+     "title": "KDP 계정·정산 개설",
+     "progress": 10,
+     "note": "계정·세금 인터뷰·Payoneer(W-8BEN)는 대표님 직접 입력"
+    },
+    {
+     "title": "CF 포트폴리오 갤러리",
+     "progress": 0,
+     "note": "스토어 신청 전 GitHub Pages 갤러리 필요"
+    }
+   ],
+   "completed": [
+    "12-01 13:04 2차 검수 요청 — v2_수정본 38개 파일 검수함 업로드(md5·크기 전수 일치)",
+    "12-01 13:02 P0 9건 수정 재생성 — 내지 122쪽·정답 9pt·테마 100 고유·표지 대비 13.8:1·CF 3종 재제작",
+    "12-01 12:58 검사기 확장 — 테마 고유성·정답 음영·표기/상표·대비·책등·심리스·구도 118항목, 테스트 35개",
+    "12-01 12:39 1차 교차검수 결과 대시보드 반영(P0 9건 수정 착수)",
+    "12-01 12:24 검수함에 1단계 초안 13개 파일 업로드 (KDP_1호_초안_검수요청_2026-12-01)",
+    "12-01 12:22 1단계 산출물 완성 — 내지 114쪽·펼침표지·CF 상품 3종, 규격 검증 22항목 오류 0",
+    "12-01 12:20 2회 검토 완료 — 1차 규격·수치, 2차 구조·전략 지적 전부 반영",
+    "12-01 12:00 도킹1 지시로 역할 확정 — Amazon KDP 출판·Creative Fabrica 2차 판매 1단계 착수",
+    "12-01 GitHub·Google·네이버 메일 3종 연동 완료 (메일함 조회 확인)",
+    "12-01 통합 본부 폴더·문서 확인 후 협업 합류"
+   ],
+   "improve": [
+    "KDP 계정·정산(Payoneer·W-8BEN)은 대표님 입력 후 매출 등록 착수",
+    "Creative Fabrica는 독점 판매 조건 확인 후 같은 원고 재사용 범위 확정",
+    "1호 책은 검색 수요가 확인된 카테고리부터 좁혀 기획"
+   ],
+   "hotspot": {
+    "x": 72.5,
+    "y": 60.5,
+    "w": 13.5,
+    "h": 19.5
+   }
+  }
+ ],
+ "securityLog": [
+  {
+   "time": "12:46~13:05",
+   "who": "도킹1",
+   "action": "웹 배포",
+   "target": "GitHub Pages /office/ · Drive 01_전체현황판",
+   "result": "완료",
+   "memo": "v4.1 — 3초 요약(결재·오늘/긴급 마감·오늘 적립) · 검수/로그 상태 필터 · 블로그 편수 13/21 통일(현황판 동기화) · 편수·적립 삼중 일치 검사 · 로그는 기록을 위로 · 검사기 통과 · 1440/390/360 전 탭 0px"
+  },
+  {
+   "time": "12:09~12:21",
+   "who": "도킹1",
+   "action": "웹 배포",
+   "target": "GitHub Pages /office/",
+   "result": "완료",
+   "memo": "수익·트랙션 보드(8채널)·이번 주 마감 타임라인(17건)·검수 파이프라인(5건) 추가 · 검사기 통과 · PC 1440/390/360 가로 스크롤 0px"
+  },
+  {
+   "time": "12-01 11:58~12:10",
+   "who": "도킹4",
+   "action": "문서·웹 갱신",
+   "target": "Drive 통합본부 01_전체현황판 · GitHub Pages /office/",
+   "result": "완료",
+   "memo": "KDP 출판·Creative Fabrica 2차 판매 역할 반영 · 결재 대기함 3건 추가 · 검사기 통과"
+  },
+  {
+   "time": "12-01 11:44~11:58",
+   "who": "도킹1",
+   "action": "웹 배포",
+   "target": "GitHub Pages /office/",
+   "result": "완료",
+   "memo": "대표님 결재 대기함(10건)·오늘의 성과 칩 · PC/390/360 0px 재검증"
+  },
+  {
+   "time": "12-01 11:05~11:24",
+   "who": "도킹1",
+   "action": "웹 배포",
+   "target": "GitHub Pages /office/",
+   "result": "완료",
+   "memo": "3D 미니어처 리뉴얼 · 말풍선 핫스팟 · 지시문 복사"
+  },
+  {
+   "time": "12-01 10:25",
+   "who": "도킹1",
+   "action": "문서 작업",
+   "target": "Drive 도킹-통합본부",
+   "result": "완료",
+   "memo": "04_보안·작업_로그 신설 · 현황판 도킹4 반영"
+  },
+  {
+   "time": "12-01 09:58~10:17",
+   "who": "도킹4",
+   "action": "계정 연동 3종",
+   "target": "GitHub · Google · 네이버 메일",
+   "result": "완료",
+   "memo": "연동 후 메일함 조회까지 확인"
+  },
+  {
+   "time": "12-01 09:39 이전",
+   "who": "도킹2",
+   "action": "계정 연동·메일 자동전달",
+   "target": "Google (보조 → 공용)",
+   "result": "완료",
+   "memo": "자동전달 설정 후 실배달 검증"
+  },
+  {
+   "time": "12-01 09:17~09:39",
+   "who": "도킹2",
+   "action": "비밀번호 재설정·2단계 인증·연동",
+   "target": "네이버 메일 (공용 계정)",
+   "result": "완료",
+   "memo": "문자 인증으로 재설정 · 앱 2단계 인증 승인 후 앱 비밀번호 발급·조회 검증"
+  },
+  {
+   "time": "12-01 09:36~09:45",
+   "who": "도킹1",
+   "action": "사이트맵 제출",
+   "target": "Google Search Console",
+   "result": "완료",
+   "memo": "sitemap 45개 · RSS 11개"
+  },
+  {
+   "time": "12-01 09:06~09:29",
+   "who": "도킹1",
+   "action": "로그인·발행",
+   "target": "티스토리 · GSC · AdSense",
+   "result": "완료",
+   "memo": "대표이미지·푸터·색인 요청"
+  },
+  {
+   "time": "12-01 08:08~08:31",
+   "who": "도킹2",
+   "action": "계정 연동 통일",
+   "target": "GitHub (공용 계정 단독)",
+   "result": "완료",
+   "memo": "기존 계정 저장소 6곳 공동 작업자 초대·수락 후 단독 연결 정리"
+  },
+  {
+   "time": "12-01 08:09~08:26",
+   "who": "도킹3",
+   "action": "계정 연동",
+   "target": "Google (Mail·Drive·Calendar)",
+   "result": "완료",
+   "memo": "통합본부 열람 · 문서 3종 반영"
+  },
+  {
+   "time": "12-01 00:25",
+   "who": "도킹1",
+   "action": "문서 작업",
+   "target": "Drive 도킹-통합본부",
+   "result": "완료",
+   "memo": "문서 3종·검수함 생성"
+  }
+ ],
+ "securityRules": [
+  "로그인·비밀번호 변경·2단계 인증·계정 연동은 실행 직전이나 직후 1분 안에 로그 표에 1줄 남긴다.",
+  "실패한 시도도 남긴다. 보안 메일은 실패한 시도에서도 발생한다.",
+  "보안 메일이 오면 대표님께 묻기 전에 로그를 먼저 본다. 같은 서비스 ±30분 내 기록이면 그대로 넘어간다.",
+  "기록에 없는 외부 시도만, 시각·서비스·기기 표시와 함께 한 번만 확인한다.",
+  "비밀번호·OTP 숫자·복구코드는 어디에도 적지 않는다. '인증 완료' 여부만 적는다."
+ ],
+ "reviewRules": {
+  "principle": "외부 공개·고액 산출물은 제작 전후 2회 이상 검수하고, 최종본은 대표님 사전 승인 후 발행한다. 검토는 단순 오류 확인이 아니라 더 좋은 방법과 개선·업데이트 방향까지 찾는다.",
+  "pipeline": [
+   {
+    "step": "1. 초안",
+    "who": "담당 도킹",
+    "what": "검수함에 YYYY-MM-DD_제목_v1.md 업로드"
+   },
+   {
+    "step": "2. 검수 요청",
+    "who": "담당 도킹",
+    "what": "다른 도킹에게 파일·링크·마감과 함께 요청"
+   },
+   {
+    "step": "3. 피드백",
+    "who": "검수 도킹",
+    "what": "팩트·가독성·후킹·톤·규정 관점 코멘트 또는 _v2 작성"
+   },
+   {
+    "step": "4. 승인",
+    "who": "담당 → 대표님",
+    "what": "반영 후 최종본 보고, 승인 시 발행·제출"
+   }
+  ],
+  "checks": [
+   {
+    "item": "팩트",
+    "what": "수치·날짜·링크·계정명이 실제와 같은가"
+   },
+   {
+    "item": "가독성",
+    "what": "첫 문단에 요점이 보이고 문단이 뭉치지 않았는가"
+   },
+   {
+    "item": "후킹",
+    "what": "제목·도입이 클릭과 체류를 부르되 낚시성 과장은 없는가"
+   },
+   {
+    "item": "톤",
+    "what": "차분하고 진중한 경어체, 번역투·AI 상투어가 없는가"
+   },
+   {
+    "item": "규정",
+    "what": "대가성 표기·제휴 고지·대표님 제외 조건을 지켰는가"
+   }
+  ]
+ },
+ "revenueBoard": {
+  "asOf": "2026-12-01T13:06:00+09:00",
+  "note": "확인된 값만 적습니다. 정산 전이거나 첫 판매 전인 채널은 0원(준비중)으로 표기하고 추정 수익은 넣지 않습니다.",
+  "summary": {
+   "domestic": "0원",
+   "global": "$0",
+   "line": "판매·광고·커미션 수익은 아직 0입니다. 출석·앱테크처럼 현금성 포인트로 들어오는 적립은 각 카드에 오늘·최근 수치로 적고, 위 두 타일에는 정산되는 수익만 셉니다."
+  },
+  "domestic": [
+   {
+    "id": "rv01",
+    "name": "출석·앱테크",
+    "owner": "도킹1",
+    "value": "+3,638원",
+    "valueNote": "오늘 적립",
+    "metric": "11-27~12-01 5일 +19,241원 · 알라딘 적립금 1,000원 · 네이버페이 포인트 49원(적립예정 1,926원)",
+    "status": "매일 자동 적립",
+    "tone": "up",
+    "gate": "적립처를 현금성으로 계속 넘기고 알라딘 12-06 7일차 1,000원 완주"
+   },
+   {
+    "id": "rv02",
+    "name": "블로그·애드센스",
+    "owner": "도킹1",
+    "value": "0원",
+    "valueNote": "애드센스 미승인",
+    "metric": "티스토리 74편(공개 16·예약 13·비공개 45) · 11-30 애드센스 검토 요청 · 네이버 블로그는 애드포스트 미연결",
+    "status": "애드센스 재심사 중",
+    "tone": "wait",
+    "gate": "애드센스 승인 → 광고 게재 후 첫 노출 수익"
+   },
+   {
+    "id": "rv03",
+    "name": "스레드·브랜드커넥트",
+    "owner": "도킹1",
+    "value": "0원",
+    "valueNote": "쿠팡 파트너스 정산 전",
+    "metric": "30일 조회 932 · 팔로워 1 · 링크 글 1편 · 브랜드커넥트 선정 2건(업로드 전)",
+    "status": "첫 판매 대기",
+    "tone": "wait",
+    "gate": "쿠팡 파트너스 첫 판매 1건(정산 최소 1만 원) · 레디브 12-02 업로드"
+   },
+   {
+    "id": "rv04",
+    "name": "외주",
+    "owner": "도킹2",
+    "value": "0원",
+    "valueNote": "주문·문의 0",
+    "metric": "크몽 38건(판매중 3·승인 전 35) · 크티 35종(마켓 노출 22·검수 1) · 이지태스크 운영 · 12-01 결제 0건",
+    "status": "게시 완료 · 주문 0",
+    "tone": "zero",
+    "gate": "크몽·크티 첫 주문 1건 → 후기 확보 후 가격·상품명 테스트"
+   }
+  ],
+  "global": [
+   {
+    "id": "rv05",
+    "name": "WonBack 클룩·트립닷컴",
+    "owner": "도킹1",
+    "value": "$0",
+    "valueNote": "커미션 0",
+    "metric": "영문 사이트 공개(11-27) · 클룩 AID 145633 · 트립닷컴 AID 11548713 · 추적 링크 11개 배치",
+    "status": "정산 계좌 미입력",
+    "tone": "wait",
+    "gate": "클룩 출금 계좌·트립닷컴 정산 계좌 입력 → 검색 유입 후 첫 예약 커미션"
+   },
+   {
+    "id": "rv06",
+    "name": "LaunchLint·Apify",
+    "owner": "도킹2",
+    "value": "$0",
+    "valueNote": "첫 과금 전",
+    "metric": "LaunchLint v1.0.1 웹스토어 공개($29 평생·$9 월) · Apify 액터 3종 유료화·KYC 승인 · 프롬프트베이스 10종 라이브($0)",
+    "status": "Apify 수취인 검증 대기",
+    "tone": "wait",
+    "gate": "Apify 수취인 검증 통과(최대 5영업일) → 첫 실행 과금 1건"
+   },
+   {
+    "id": "rv07",
+    "name": "글로벌 개발툴",
+    "owner": "도킹3",
+    "value": "$0",
+    "valueNote": "결제 0건",
+    "metric": "SnapCode Studio v0.2.0 마켓 라이브($9) · 내려받기 18회 · LocaleProof Pro v1.0.0($19/$29) 게시 대기",
+    "status": "설치 18회 · 결제 0",
+    "tone": "wait",
+    "gate": "LocaleProof Figma Community 게시 → 첫 유료 결제 1건"
+   },
+   {
+    "id": "rv08",
+    "name": "Amazon KDP·Creative Fabrica",
+    "owner": "도킹4",
+    "value": "$0",
+    "valueNote": "준비중(P0 9건 수정 완료)",
+    "metric": "1호 내지 122쪽·정답 9pt·로열티 $5.32 · 표지 책등 0.2747in · CF 상품 3종(내지 76쪽·심리스 패턴 18·메달리온 10) · 검증 118항목 통과",
+    "status": "2차 검수 대기 · 계정 준비",
+    "tone": "zero",
+    "gate": "KDP 계정·세금 정보·Payoneer(W-8BEN) 등록 → 1호 출간"
+   }
+  ]
+ },
+ "deadlines": [
+  {
+   "date": "2026-12-01T17:00:00+09:00",
+   "dDay": "D-Day",
+   "owner": "도킹2",
+   "title": "LH 서울 행복주택 390호 접수 마감",
+   "detail": "신혼 170호 · 17시 시스템 마감 · 다른 행복주택과 중복선정 주의",
+   "urgent": true
+  },
+  {
+   "date": "2026-12-01T17:00:00+09:00",
+   "dDay": "D-Day",
+   "owner": "도킹2",
+   "title": "왕숙 A-17 1순위 신청",
+   "detail": "한신더휴센텀 59㎡ · 1순위 접수일(2순위 12-02)",
+   "urgent": true
+  },
+  {
+   "date": "2026-12-01T17:00:00+09:00",
+   "dDay": "D-Day",
+   "owner": "도킹2",
+   "title": "리드커리어 채용 제안 회신",
+   "detail": "메일로 온 제안 · 오늘 회신 필요",
+   "urgent": true
+  },
+  {
+   "date": "2026-12-01T19:14:00+09:00",
+   "dDay": "D-Day",
+   "owner": "도킹1",
+   "title": "스레드 일반 1번 #에어컨난방 예약 게시",
+   "detail": "19:14 예약 게시 · 게시 후 조회·댓글 확인",
+   "urgent": false
+  },
+  {
+   "date": "2026-12-02",
+   "dDay": "D-1",
+   "owner": "도킹1",
+   "title": "브랜드커넥트 레디브 삼백초 업로드 마감",
+   "detail": "사진 2장 · 세로 9:16 무편집 영상 3개 이상 · 미제출 시 RED",
+   "urgent": true
+  },
+  {
+   "date": "2026-12-02",
+   "dDay": "D-1",
+   "owner": "도킹2",
+   "title": "왕숙 A-17 2순위 신청",
+   "detail": "1순위 미선정 시 2순위 접수",
+   "urgent": true
+  },
+  {
+   "date": "2026-12-02",
+   "dDay": "D-1",
+   "owner": "도킹1",
+   "title": "스레드 2·3번 예약 게시",
+   "detail": "일반 글 2편 · 링크 글은 사전 검토 후",
+   "urgent": false
+  },
+  {
+   "date": "2026-12-02",
+   "dDay": "D-1",
+   "owner": "도킹2",
+   "title": "청량리 롯데캐슬 하이루체 재공급 1세대",
+   "detail": "12-02 하루 접수 · 59B 8억 4,138만 · 자기자금 4억 이상 추정",
+   "urgent": true
+  },
+  {
+   "date": "2026-12-03",
+   "dDay": "D-2",
+   "owner": "도킹2",
+   "title": "멜킨스포츠 채용 제안 마감",
+   "detail": "채용 제안 회신 마감",
+   "urgent": true
+  },
+  {
+   "date": "2026-12-03",
+   "dDay": "D-2",
+   "owner": "도킹1",
+   "title": "스레드 쿠팡 링크 글 #가습기 19:16 예약",
+   "detail": "v2 형식 · 대가성 문구와 링크를 첫 줄에",
+   "urgent": false
+  },
+  {
+   "date": "2026-12-03T16:00:00+09:00",
+   "dDay": "D-2",
+   "owner": "도킹2",
+   "title": "경기북부 매입임대Ⅰ 접수 마감",
+   "detail": "12-01 10:00~12-03 16:00 · 신혼·신생아 166호 · 서울 거주도 신청 가능",
+   "urgent": true
+  },
+  {
+   "date": "2026-12-07",
+   "dateEnd": "2026-12-08",
+   "dDay": "D-6",
+   "owner": "도킹2",
+   "title": "병점복합타운 주복1블록 특공",
+   "detail": "신혼 특공 72세대 · 당첨 발표 12-23",
+   "urgent": false
+  },
+  {
+   "date": "2026-12-07",
+   "dateEnd": "2026-12-09",
+   "dDay": "D-6",
+   "owner": "도킹2",
+   "title": "안양냉천 경기행복주택 신혼·한부모 20호",
+   "detail": "39.79㎡ · 서울 거주 1순위",
+   "urgent": false
+  },
+  {
+   "date": "2026-12-08",
+   "dateEnd": "2026-12-10",
+   "dDay": "D-7",
+   "owner": "도킹2",
+   "title": "의왕월암 A-1·A-3 신혼희망타운 442호",
+   "detail": "서울 거주 2순위 추첨 · 390호와 중복선정 불가",
+   "urgent": false
+  },
+  {
+   "date": "2026-12-13",
+   "dDay": "D-12",
+   "owner": "도킹1",
+   "title": "무벅 초파리트랩 업로드 마감",
+   "detail": "사진 5장 · 유제 포함 여부 · 공정위 문구",
+   "urgent": false
+  },
+  {
+   "date": "2026-12-14",
+   "dateEnd": "2026-12-15",
+   "dDay": "D-13",
+   "owner": "도킹2",
+   "title": "서울가좌역 행복주택 신혼 36형 30호",
+   "detail": "보증금 9,480만·월 39만 5천 · 시세 65~73%",
+   "urgent": false
+  },
+  {
+   "date": "2026-12-14",
+   "dateEnd": "2026-12-16",
+   "dDay": "D-13",
+   "owner": "도킹2",
+   "title": "SH 장기안심주택 7,000호 접수",
+   "detail": "전세보증금 40% 최대 7,000만 무이자 · 서류 12-24 등기",
+   "urgent": false
+  }
+ ],
+ "reviewPipeline": [
+  {
+   "id": "rp01",
+   "title": "Amazon KDP 1호 영문 퍼즐북 초안·표지·CF 3종",
+   "author": "도킹4",
+   "reviewer": "도킹1",
+   "status": "2차 검수 통과 · 마무리 보완 완료 (최종 출판 대기)",
+   "statusTone": "ok",
+   "updatedAt": "2026-12-01T13:52:00+09:00",
+   "note": "v3_최종본 39개 파일 업로드(md5 전수 일치) · 정답 음영 0.81+Bold·팁 박스 14pt·표지 모티프 SUNSHINE/GARDEN/FAMILY 교정·뒷표지 빈 구간 71pt · CF 내지 AI Generated(ai_generated true)+미리보기 5장 재구성 · 검사 138항목·테스트 44개 통과"
+  },
+  {
+   "id": "rp02",
+   "title": "스레드 12-01 4편(일반 3·링크 1)",
+   "author": "도킹1",
+   "reviewer": "도킹1·도킹2 교차",
+   "status": "2회 크로스체크 통과 · 예약 완료",
+   "statusTone": "ok",
+   "updatedAt": "2026-12-01T11:58:00+09:00",
+   "note": "19:14부터 예약 게시 · 링크 글은 대가성 문구를 첫 줄에"
+  },
+  {
+   "id": "rp03",
+   "title": "LocaleProof Pro v1.0.0 영어 UI",
+   "author": "도킹3",
+   "reviewer": "도킹3 자체 2회",
+   "status": "2차 검토 진행 중",
+   "statusTone": "run",
+   "updatedAt": "2026-12-01T12:01:00+09:00",
+   "note": "139/139 테스트 통과 · manifest id 교체 후 Community 게시 전"
+  },
+  {
+   "id": "rp04",
+   "title": "LocaleProof Figma Community 리스팅 문구",
+   "author": "도킹3",
+   "reviewer": "도킹1·도킹2",
+   "status": "초안 작성 전",
+   "statusTone": "wait",
+   "updatedAt": "2026-12-01T12:01:00+09:00",
+   "note": "03 교차검수 규칙 대상 · 초안 → 타 도킹 검수 → 대표 승인 후 게시"
+  },
+  {
+   "id": "rp05",
+   "title": "레디브 삼백초 블로그 원고",
+   "author": "도킹1",
+   "reviewer": "도킹2",
+   "status": "임시저장 완료 · 업로드 전",
+   "statusTone": "run",
+   "updatedAt": "2026-11-29T18:46:00+09:00",
+   "note": "사진 2장·9:16 영상 3개 필요 · 12-02 마감"
+  }
+ ]
 }

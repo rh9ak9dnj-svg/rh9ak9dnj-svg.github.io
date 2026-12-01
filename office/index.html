@@ -134,6 +134,32 @@
   }
   .view{display:none}
   .view.active{display:block;animation:fade .22s ease}
+
+  /* ---------- 사무실 전환 (사무실 1 · 피클 본부 ↔ 사무실 2 · 키링 하위부서) ---------- */
+  .depts{
+    display:grid;grid-template-columns:1fr 1fr;gap:5px;
+    margin:15px 0 0;padding:5px;max-width:540px;
+    background:rgba(238,224,205,.72);
+    border:1px solid var(--line-2);border-radius:16px;
+    box-shadow:inset 0 1px 3px rgba(96,72,46,.07);
+  }
+  .depts button{
+    display:flex;align-items:center;gap:8px;min-width:0;
+    padding:8px 11px;border:0;border-radius:12px;cursor:pointer;
+    background:transparent;font-family:inherit;text-align:left;
+    color:#8a7660;transition:background .16s,color .16s,box-shadow .16s;
+  }
+  .depts button .em{font-size:18px;line-height:1;flex:none}
+  .depts button .tx{display:flex;flex-direction:column;min-width:0}
+  .depts button b{font-size:13.2px;font-weight:800;letter-spacing:-.01em;line-height:1.32;white-space:nowrap}
+  .depts button small{font-size:11px;font-weight:700;color:inherit;opacity:.82;line-height:1.32;white-space:nowrap}
+  .depts button:hover{color:#7d5c3e;background:rgba(255,250,242,.55)}
+  .depts button[aria-selected="true"]{
+    background:#fffdf9;color:#a8483a;
+    box-shadow:0 1px 2px rgba(96,72,46,.12), 0 0 0 1px rgba(228,198,172,.9);
+  }
+  .depts button[data-dept="keyring"][aria-selected="true"]{color:#2f7a52}
+  .depts button[aria-selected="true"] small{opacity:.95}
   @keyframes fade{from{opacity:.35}to{opacity:1}}
 
   /* ---------- 사무실 ---------- */
@@ -740,6 +766,11 @@
     .topbar .wrap{grid-template-areas:"brand refresh";padding-block:9px}
     #refresh{grid-area:refresh}
     .stats .stat:nth-child(n+4){display:none}
+    .depts{max-width:none;margin:12px 0 0;padding:4px;gap:4px;border-radius:14px}
+    .depts button{padding:7px 8px;gap:6px;border-radius:11px}
+    .depts button .em{font-size:16px}
+    .depts button b{font-size:12.6px}
+    .depts button small{font-size:10.4px}
     .tabs{display:grid;grid-template-columns:1fr 1fr;width:100%;gap:3px;margin:12px 0 13px}
     .tabs button{padding:9px 6px;font-size:12.3px;white-space:normal;line-height:1.3}
     .tabs button:last-child:nth-child(odd){grid-column:1 / -1}
@@ -763,6 +794,8 @@
   }
   @media (max-width:380px){
     .brand{font-size:15px}
+    .depts button b{font-size:12.1px}
+    .depts button small{font-size:10px}
     .bubble{max-width:124px}
     .b-name,.b-mood{font-size:9.5px}
     .p-actions .btn{flex:1 1 100%}
@@ -784,13 +817,24 @@
 
 <header class="topbar">
   <div class="wrap">
-    <div class="brand"><span class="logo" aria-hidden="true">🧸</span> 도킹s 사무실 <small>통합 본부</small></div>
+    <div class="brand"><span class="logo" id="brand-icon" aria-hidden="true">🧸</span> <span id="brand-name">도킹s 사무실</span> <small id="brand-sub">통합 본부</small></div>
     <div class="stats" id="stats"></div>
     <button class="btn" id="refresh" type="button"><span class="em" aria-hidden="true">↻</span>새로고침</button>
   </div>
 </header>
 
 <div class="wrap">
+  <div class="depts" id="depts" role="group" aria-label="사무실 전환">
+    <button type="button" data-dept="pickle" aria-selected="true">
+      <span class="em" aria-hidden="true">🏢</span>
+      <span class="tx"><b>사무실 1</b><small>피클 본부</small></span>
+    </button>
+    <button type="button" data-dept="keyring" aria-selected="false">
+      <span class="em" aria-hidden="true">🌾</span>
+      <span class="tx"><b>사무실 2</b><small>키링 하위부서</small></span>
+    </button>
+  </div>
+
   <nav class="tabs" id="tabs" aria-label="보기 전환">
     <button type="button" data-view="office" class="active">사무실 3D 뷰</button>
     <button type="button" data-view="board">전체 현황표</button>
@@ -808,16 +852,16 @@
       </div>
       <div class="office-grid">
         <div class="stage-card">
-          <div class="stage" id="stage">
-            <picture class="bg">
+          <div class="stage" id="stage" style="aspect-ratio:1402 / 1122">
+            <picture class="bg" id="stage-bg">
               <source srcset="office-bg.webp" type="image/webp">
-              <img src="office-bg.png" alt="도킹 1·2·3·4가 각자 책상에서 일하는 3D 미니어처 사무실" width="1200" height="1200" fetchpriority="high" decoding="async">
+              <img src="office-bg.png" alt="도킹 1·2·3·4가 따뜻한 우드톤 다락방 사무실에서 각자 책상에 앉아 일하는 모습" width="1402" height="1122" fetchpriority="high" decoding="async">
             </picture>
             <div class="scene-veil" aria-hidden="true"></div>
             <div class="overlay" id="overlay"></div>
           </div>
           <div class="stage-foot">
-            <span class="hint">이름표를 눌러 보고 열기</span>
+            <span class="hint" id="stage-hint">이름표를 눌러 보고 열기</span>
             <div class="chips" id="chips"></div>
           </div>
         </div>
@@ -832,8 +876,8 @@
   </main>
 
   <footer>
-    <div><b>도킹s 사무실</b> · 도킹 1·2·3·4 통합 본부 대시보드 · 공개 GitHub Pages</div>
-    <div>이 페이지에는 실명·연락처·주소·이메일·비밀번호를 담지 않습니다. 계정 정보와 문서는 접근 권한이 있는 Google Drive 통합본부 링크로만 연결합니다.</div>
+    <div><b id="foot-name">도킹s 사무실</b> · <span id="foot-sub">도킹 1·2·3·4 통합 본부 대시보드 · 공개 GitHub Pages</span></div>
+    <div id="foot-note">이 페이지에는 실명·연락처·주소·이메일·비밀번호를 담지 않습니다. 계정 정보와 문서는 접근 권한이 있는 Google Drive 통합본부 링크로만 연결합니다.</div>
   </footer>
 </div>
 
@@ -844,16 +888,62 @@
 
 const $  = (sel, root = document) => root.querySelector(sel);
 const $$ = (sel, root = document) => Array.prototype.slice.call(root.querySelectorAll(sel));
-const DATA_URL = "data.json";
 const clamp = (v, a, b) => Math.max(a, Math.min(b, v));
 const PHONE = "(max-width:900px)";
 
+/* ---------- 사무실(부서) 정의 ----------
+   사무실 1 = 피클 본부(data.json) · 사무실 2 = 키링 하위부서(keyring-data.json)
+   화면 구성·탭·카드는 같고, 자료 파일과 배경 그림만 바뀝니다. */
+const DEPTS = {
+  pickle: {
+    dataUrl: "data.json",
+    hash: "office",
+    bg: {
+      webp: "office-bg.webp", png: "office-bg.png", w: 1402, h: 1122, ratio: "1402 / 1122",
+      alt: "도킹 1·2·3·4가 따뜻한 우드톤 다락방 사무실에서 각자 책상에 앉아 일하는 모습"
+    },
+    icon: "🧸", name: "도킹s 사무실", sub: "통합 본부",
+    title: "도킹s 사무실 · 통합 본부",
+    panelIcon: "🏢", panelTitle: "도킹s 사무실", panelSub: "도킹 1·2·3·4 통합 본부",
+    hint: "이름표를 눌러 보고 열기",
+    memberLabel: "피클", groupLabel: "도킹", docsTitle: "통합 본부 문서",
+    footName: "도킹s 사무실",
+    footSub: "도킹 1·2·3·4 통합 본부 대시보드 · 공개 GitHub Pages",
+    footNote: "이 페이지에는 실명·연락처·주소·이메일·비밀번호를 담지 않습니다. 계정 정보와 문서는 접근 권한이 있는 Google Drive 통합본부 링크로만 연결합니다.",
+    panelHint: "사무실에서 캐릭터나 이름표를 누르면 그 도킹의 담당 영역·진행 업무·최근 보고가 이곳에 열립니다."
+  },
+  keyring: {
+    dataUrl: "keyring-data.json",
+    hash: "keyring",
+    bg: {
+      webp: "office-bg-keyring.webp", png: "office-bg-keyring.png", w: 1254, h: 1254, ratio: "1 / 1",
+      alt: "키링 1·2·3·4가 도트 그래픽 사무실에서 각자 책상에 앉아 일하는 모습"
+    },
+    icon: "🌾", name: "키링 하위부서", sub: "사무실 2",
+    title: "키링 하위부서 · 사무실 2",
+    panelIcon: "🌾", panelTitle: "키링 하위부서", panelSub: "키링 1·2·3·4 · 도킹1 피클 본부 산하",
+    hint: "키링 이름표를 눌러 보고 열기",
+    memberLabel: "키링", groupLabel: "키링", docsTitle: "연결 문서 (GitHub · Drive)",
+    footName: "키링 하위부서",
+    footSub: "사무실 2 · 키링 1·2·3·4 하위부서 대시보드 · 공개 GitHub Pages",
+    footNote: "사무실 2에는 실명·연락처·주소·이메일·계좌를 담지 않습니다. 회의와 제출물은 GitHub office/keyring/ 문서와 Drive 키링-하위부서 폴더로만 연결합니다.",
+    panelHint: "키링 이름표를 누르면 그 키링의 담당 영역·진행 중인 리서치·피클 본부 검수 상태가 이곳에 열립니다."
+  }
+};
+
+let DEPT = "pickle";
 let DATA = null;
 let SELECTED = null;
 let view = "office";
 let PIPE_FILTER = "all";
 let LOG_FILTER = "all";
 let toastTimer = 0;
+let bgDept = null;
+const dept = () => DEPTS[DEPT] || DEPTS.pickle;
+const connKeys = () => {
+  const keys = DATA && DATA.meta && Array.isArray(DATA.meta.connectionKeys) ? DATA.meta.connectionKeys : null;
+  return keys && keys.length ? keys : ["github", "google", "naver"];
+};
 
 function esc(value) {
   return String(value == null ? "" : value).replace(/[&<>"']/g, (c) => (
@@ -876,7 +966,8 @@ function fmtShort(s) {
 }
 function connCount() {
   if (!DATA) return { ok: 0, total: 0 };
-  const ok = DATA.members.filter((m) => m.connections && m.connections.github && m.connections.google && m.connections.naver).length;
+  const keys = connKeys();
+  const ok = DATA.members.filter((m) => m.connections && keys.every((k) => m.connections[k])).length;
   return { ok, total: DATA.members.length };
 }
 function activeCount() {
@@ -1134,7 +1225,7 @@ function renderChips() {
 /* ---------- 보고 패널 ---------- */
 function connectionBadges(m) {
   const L = (DATA && DATA.connections) || { github: "GitHub", google: "Google", naver: "네이버 메일" };
-  return ["github", "google", "naver"].map((k) => {
+  return connKeys().map((k) => {
     const ok = m.connections && m.connections[k];
     return '<span class="badge' + (ok ? "" : " no") + '"><span class="tick" aria-hidden="true">' + (ok ? "✓" : "·") + "</span>" + esc(L[k] || k) + "</span>";
   }).join("");
@@ -1158,10 +1249,10 @@ function summaryPanel() {
   }).join("");
   return (
     '<div class="p-head">' +
-      '<div class="p-avatar" style="background:linear-gradient(155deg,#e9c69f,#cf9a62)">🏢</div>' +
-      '<div class="p-id"><h2>도킹s 사무실</h2><p>도킹 1·2·3·4 통합 본부</p></div>' +
+      '<div class="p-avatar" style="background:linear-gradient(155deg,#e9c69f,#cf9a62)">' + esc(dept().panelIcon) + "</div>" +
+      '<div class="p-id"><h2>' + esc(dept().panelTitle) + '</h2><p>' + esc(dept().panelSub) + "</p></div>" +
     "</div>" +
-    '<p class="hint-line">사무실에서 캐릭터나 이름표를 누르면 그 도킹의 담당 영역·진행 업무·최근 보고가 이곳에 열립니다.</p>' +
+    '<p class="hint-line">' + esc(dept().panelHint) + "</p>" +
     '<div class="mini-grid">' + minis + "</div>" +
     '<section class="sec"><h3>전체 요약</h3><div class="kv">' +
       "<div><span>결재 대기</span><b>" + approvalList().length + "건</b></div>" +
@@ -1170,8 +1261,8 @@ function summaryPanel() {
       "<div><span>활성 업무</span><b>" + activeCount() + "건</b></div>" +
       "<div><span>마지막 갱신</span><b>" + fmtShort(DATA.meta.updatedAt) + "</b></div>" +
     "</div></section>" +
-    '<section class="sec"><h3>통합 본부 문서</h3><div class="docs">' + links + "</div></section>" +
-    '<p class="p-foot">DATA: office/data.json · 1분마다 자동 갱신</p>'
+    '<section class="sec"><h3>' + esc(dept().docsTitle) + '</h3><div class="docs">' + links + "</div></section>" +
+    '<p class="p-foot">DATA: office/' + esc(dept().dataUrl) + " · 1분마다 자동 갱신</p>"
   );
 }
 
@@ -1216,7 +1307,7 @@ function memberPanel(m) {
       (done ? '<ul class="tl">' + done + "</ul>" : '<p class="note">기록이 없습니다.</p>') + "</section>" +
     '<section class="sec"><h3>개선 포인트</h3>' +
       (imp ? '<ol class="imp">' + imp + "</ol>" : '<p class="note">제안이 없습니다.</p>') + "</section>" +
-    '<section class="sec"><h3>통합 본부 문서</h3><div class="docs">' + docs + "</div></section>" +
+    '<section class="sec"><h3>' + esc(dept().docsTitle) + '</h3><div class="docs">' + docs + "</div></section>" +
     '<p class="p-foot">‘지시문 복사’를 누르면 이 내용으로 피클 앱에 붙여넣을 지시문이 클립보드에 담깁니다.</p>'
   );
 }
@@ -1224,7 +1315,7 @@ function memberPanel(m) {
 function panelHTML() {
   const panel = $("#panel");
   if (!DATA) {
-    panel.innerHTML = '<div class="p-head"><div class="p-avatar" style="background:#e8ceb0">…</div><div class="p-id"><h2>불러오는 중</h2><p>data.json</p></div></div><p class="hint-line">데이터를 불러오지 못했습니다. 새로고침을 눌러 주세요.</p>';
+    panel.innerHTML = '<div class="p-head"><div class="p-avatar" style="background:#e8ceb0">…</div><div class="p-id"><h2>불러오는 중</h2><p>' + esc(dept().dataUrl) + '</p></div></div><p class="hint-line">데이터를 불러오지 못했습니다. 새로고침을 눌러 주세요.</p>';
     return;
   }
   const m = DATA.members.filter((x) => x.id === SELECTED)[0];
@@ -1491,8 +1582,8 @@ function renderRevenue() {
       "<h3>수익·트랙션 보드</h3>" +
       '<p class="lead">국내 원화와 해외 달러를 한 화면에 모았습니다. 확인된 값만 적고, 정산 전 채널은 0원(준비중)으로 둡니다.</p>' +
       '<div class="rb-sum">' +
-        '<div><span>국내 판매·광고</span><b>' + esc(sum.domestic || "0원") + "</b><small>크몽·크티 · 애드센스 · 쿠팡 파트너스</small></div>" +
-        '<div><span>해외 커미션·판매</span><b>' + esc(sum.global || "$0") + "</b><small>어필리에이트 · 마켓 툴 · 출판</small></div>" +
+        '<div><span>국내 판매·광고</span><b>' + esc(sum.domestic || "0원") + "</b><small>" + esc(sum.domesticNote || "크몽·크티 · 애드센스 · 쿠팡 파트너스") + "</small></div>" +
+        '<div><span>해외 커미션·판매</span><b>' + esc(sum.global || "$0") + "</b><small>" + esc(sum.globalNote || "어필리에이트 · 마켓 툴 · 출판") + "</small></div>" +
       "</div>" +
       (sum.line ? '<p class="rb-note">' + esc(sum.line) + "</p>" : "") +
       groups +
@@ -1545,11 +1636,11 @@ function renderBoard() {
   const el = $("#view-board");
   if (!DATA) { el.innerHTML = '<div class="card"><p class="note">데이터를 불러오는 중입니다.</p></div>'; return; }
   const rows = DATA.members.map((m) => {
-    const conn = ["github", "google", "naver"].map((k) =>
+    const conn = connKeys().map((k) =>
       '<span class="pill ' + (m.connections[k] ? "ok" : "wait") + '">' + (m.connections[k] ? "연결" : "대기") + "</span>").join("");
     const tasks = (m.current || []).map((tk) => "· " + esc(tk.title) + ' <span class="note">' + (Number(tk.progress) || 0) + "%</span>").join("<br>");
     return '<tr>' +
-      '<td data-l="피클"><b>' + esc(m.name) + '</b> <button class="mini-link" type="button" data-open="' + m.id + '">보고</button><div class="note">' + esc(m.role) + "</div></td>" +
+      '<td data-l="' + esc(dept().memberLabel) + '"><b>' + esc(m.name) + '</b> <button class="mini-link" type="button" data-open="' + m.id + '">보고</button><div class="note">' + esc(m.role) + "</div></td>" +
       '<td data-l="연동">' + conn + "</td>" +
       '<td data-l="담당 영역">' + (m.areas || []).map((a) => '<div class="note">· ' + esc(a) + "</div>").join("") + "</td>" +
       '<td data-l="진행 업무">' + (tasks || '<span class="note">없음</span>') + "</td>" +
@@ -1560,11 +1651,11 @@ function renderBoard() {
     '<div class="card">' +
       '<h3>전체 현황표</h3>' +
       '<p class="lead">기준 ' + fmtTime(DATA.meta.updatedAt) + " · 갱신 " + esc(DATA.meta.updatedBy) +
-      ' · 상세 기록은 <a href="' + esc(DATA.links.dashboard.url) + '" target="_blank" rel="noopener">01 전체 현황판</a>에서 봅니다.</p>' +
+      ' · 상세 기록은 <a href="' + esc(DATA.links.dashboard.url) + '" target="_blank" rel="noopener">' + esc(DATA.links.dashboard.label || "01 전체 현황판") + "</a>에서 봅니다.</p>" +
       '<div class="table-scroll"><table class="rtable">' +
-        "<thead><tr><th>피클</th><th>연동</th><th>담당 영역</th><th>진행 중 업무</th><th>완료 / 개선</th></tr></thead>" +
+        "<thead><tr><th>" + esc(dept().memberLabel) + "</th><th>연동</th><th>담당 영역</th><th>진행 중 업무</th><th>완료 / 개선</th></tr></thead>" +
         "<tbody>" + rows + "</tbody></table></div>" +
-      '<p class="note" style="margin-top:10px">연동 3종: ' + esc(Object.keys(DATA.connections).map((k) => DATA.connections[k]).join(" · ")) +
+      '<p class="note" style="margin-top:10px">연동 ' + connKeys().length + '종: ' + esc(connKeys().map((k) => (DATA.connections || {})[k] || k).join(" · ")) +
       " · 전원 완료 " + connCount().ok + "/" + connCount().total + "</p>" +
     "</div>";
   $$("[data-open]", el).forEach((b) => b.addEventListener("click", () => openMember(b.dataset.open)));
@@ -1579,7 +1670,7 @@ function renderLog() {
   const rows = list.map((r) =>
     "<tr data-k=\"" + kind(r) + "\">" +
       '<td data-l="시각" class="mono">' + esc(r.time) + "</td>" +
-      '<td data-l="도킹"><b>' + esc(r.who) + "</b></td>" +
+      '<td data-l="' + esc(dept().groupLabel) + '"><b>' + esc(r.who) + "</b></td>" +
       '<td data-l="작업">' + esc(r.action) + "</td>" +
       '<td data-l="대상">' + esc(r.target) + "</td>" +
       '<td data-l="결과"><span class="pill ' + (r.result === "완료" ? "ok" : "wait") + '">' + esc(r.result) + "</span></td>" +
@@ -1587,14 +1678,14 @@ function renderLog() {
     "</tr>").join("");
   const table = rows
     ? '<div class="table-scroll"><table class="rtable">' +
-        "<thead><tr><th>시각</th><th>도킹</th><th>작업</th><th>대상</th><th>결과</th><th>메모</th></tr></thead>" +
+        "<thead><tr><th>시각</th><th>" + esc(dept().groupLabel) + "</th><th>작업</th><th>대상</th><th>결과</th><th>메모</th></tr></thead>" +
         "<tbody>" + rows + "</tbody></table></div>"
     : '<p class="note">' + (LOG_FILTER === "done" ? "완료된 기록이 없습니다." : "진행·대기 중인 기록이 없습니다.") + "</p>";
   const rules = (DATA.securityRules || []).map((r) => "<li>" + esc(r) + "</li>").join("");
   el.innerHTML =
     '<div class="card">' +
       "<h3>보안·작업 로그</h3>" +
-      '<p class="lead">같은 공용 계정을 쓰기 때문에 로그인 알림·인증 코드·비밀번호 변경 메일이 네 도킹 모두에게 옵니다. 기록이 없으면 서로 대표님께 같은 질문을 반복하게 됩니다.</p>' +
+      '<p class="lead">같은 공용 계정을 쓰기 때문에 로그인 알림·인증 코드·비밀번호 변경 메일이 ' + esc(dept().groupLabel) + ' 모두에게 옵니다. 기록이 없으면 서로 대표님께 같은 질문을 반복하게 됩니다.</p>' +
       '<section class="sec"><h3>작업 기록 <span class="cnt">' + list.length + (LOG_FILTER === "all" ? "" : " / " + all.length) + "</span></h3>" +
         '<p class="lead">끝난 일은 <b>완료</b>로, 진행 중·확인 대기인 일은 <b>진행·대기</b>로 남깁니다. 필터로 한 종류만 모아 볼 수 있습니다.</p>' +
         segHtml("log", LOG_FILTER, "작업 기록 상태 필터", [
@@ -1606,7 +1697,7 @@ function renderLog() {
       '<section class="sec"><h3>기록 규칙</h3>' +
         '<div class="callout">보안 메일을 보면 이 로그를 먼저 대조하세요. 같은 서비스의 ±30분 내 기록이 있으면 그 도킹의 작업이고, 기록에 없는 외부 시도일 때만 대표님께 한 번 확인합니다.</div>' +
         '<ul class="tl">' + rules + "</ul></section>" +
-      '<p class="note" style="margin-top:10px">정본은 <a href="' + esc(DATA.links.securityLog.url) + '" target="_blank" rel="noopener">04 보안·작업 로그</a> 문서입니다. 기록 추가는 그 문서에 합니다.</p>' +
+      '<p class="note" style="margin-top:10px">정본은 <a href="' + esc(DATA.links.securityLog.url) + '" target="_blank" rel="noopener">' + esc(DATA.links.securityLog.label || "04 보안·작업 로그") + "</a> 문서입니다. 기록 추가는 그 문서에 합니다.</p>" +
     "</div>";
 }
 
@@ -1632,19 +1723,87 @@ function renderRules() {
       '<section class="sec"><h3>검수 체크리스트</h3><div class="table-scroll"><table class="rtable">' +
         "<thead><tr><th>항목</th><th>확인할 것</th></tr></thead><tbody>" + checks + "</tbody></table></div></section>" +
       '<div class="docs" style="margin-top:16px">' +
-        '<a class="doc" href="' + esc(DATA.links.reviewRules.url) + '" target="_blank" rel="noopener"><span class="em" aria-hidden="true">📄</span>03 문서 교차검수 규칙<span class="arrow" aria-hidden="true">↗</span></a>' +
-        '<a class="doc" href="' + esc(DATA.links.inbox.url) + '" target="_blank" rel="noopener"><span class="em" aria-hidden="true">📥</span>검수함(초안-피드백)<span class="arrow" aria-hidden="true">↗</span></a>' +
+        '<a class="doc" href="' + esc(DATA.links.reviewRules.url) + '" target="_blank" rel="noopener"><span class="em" aria-hidden="true">📄</span>' + esc(DATA.links.reviewRules.label || "03 문서 교차검수 규칙") + '<span class="arrow" aria-hidden="true">↗</span></a>' +
+        '<a class="doc" href="' + esc(DATA.links.inbox.url) + '" target="_blank" rel="noopener"><span class="em" aria-hidden="true">📥</span>' + esc(DATA.links.inbox.label || "검수함(초안-피드백)") + '<span class="arrow" aria-hidden="true">↗</span></a>' +
       "</div>" +
     "</div>";
 }
 
+/* ---------- 사무실 전환 ---------- */
+function setStageBg(d) {
+  const pic = $("#stage-bg");
+  if (!pic || bgDept === DEPT) return;
+  bgDept = DEPT;
+  const stage = $("#stage");
+  if (stage && d.bg.ratio) stage.style.aspectRatio = d.bg.ratio;
+  pic.innerHTML =
+    '<source srcset="' + esc(d.bg.webp) + '" type="image/webp">' +
+    '<img src="' + esc(d.bg.png) + '" alt="' + esc(d.bg.alt) + '" width="' + d.bg.w + '" height="' + d.bg.h + '" decoding="async">';
+}
+
+function applyDept() {
+  const d = dept();
+  document.documentElement.setAttribute("data-dept", DEPT);
+  document.title = d.title;
+  const icon = $("#brand-icon"), name = $("#brand-name"), sub = $("#brand-sub");
+  if (icon) icon.textContent = d.icon;
+  if (name) name.textContent = d.name;
+  if (sub) sub.textContent = d.sub;
+  const hint = $("#stage-hint");
+  if (hint) hint.textContent = d.hint;
+  const fn = $("#foot-name"), fs = $("#foot-sub"), fnote = $("#foot-note");
+  if (fn) fn.textContent = d.footName;
+  if (fs) fs.textContent = d.footSub;
+  if (fnote) fnote.textContent = d.footNote;
+  $$("#depts button").forEach((b) => {
+    const on = b.dataset.dept === DEPT;
+    b.setAttribute("aria-selected", String(on));
+  });
+}
+
+function showDept(name, syncHash) {
+  if (!DEPTS[name]) name = "pickle";
+  DEPT = name;
+  SELECTED = null;
+  PIPE_FILTER = "all";
+  LOG_FILTER = "all";
+  DATA = null;
+  applyDept();
+  setStageBg(dept());
+  $$(".view").forEach((v) => { if (v.id !== "view-office") v.innerHTML = ""; });
+  renderKpi();
+  renderPerf();
+  renderApprovals();
+  renderStats();
+  renderScene();
+  renderChips();
+  panelHTML();
+  if (syncHash) {
+    const h = "#" + dept().hash;
+    if (location.hash !== h) history.replaceState(null, "", h);
+  }
+  window.scrollTo({ top: 0, behavior: "auto" });
+  loadData();
+}
+$("#depts").addEventListener("click", (e) => {
+  const b = e.target.closest("button[data-dept]");
+  if (b && b.dataset.dept !== DEPT) showDept(b.dataset.dept, true);
+});
+window.addEventListener("hashchange", () => {
+  const want = location.hash.replace(/^#/, "") === DEPTS.keyring.hash ? "keyring" : "pickle";
+  if (want !== DEPT) showDept(want, false);
+});
+
 /* ---------- 데이터 ---------- */
 async function loadData() {
+  const url = dept().dataUrl;
+  const want = DEPT;
   try {
-    const res = await fetch(DATA_URL + "?v=" + Date.now(), { cache: "no-store" });
+    const res = await fetch(url + "?v=" + Date.now(), { cache: "no-store" });
     if (!res.ok) throw new Error("HTTP " + res.status);
     const json = await res.json();
     if (!json || !Array.isArray(json.members)) throw new Error("형식 오류");
+    if (want !== DEPT) return; /* 전환 중 늦게 도착한 응답은 버린다 */
     DATA = json;
     renderKpi();
     renderPerf();
@@ -1658,7 +1817,8 @@ async function loadData() {
     if (view === "log") renderLog();
     if (view === "rules") renderRules();
   } catch (err) {
-    $("#stats").innerHTML = '<div class="stat">데이터 로드 실패 · 새로고침해 주세요</div>';
+    if (want !== DEPT) return;
+    $("#stats").innerHTML = '<div class="stat">' + esc(url) + ' 불러오기 실패 · 새로고침해 주세요</div>';
     console.warn("data load failed", err);
   }
 }
@@ -1668,6 +1828,10 @@ setInterval(() => { if (!document.hidden) loadData(); }, 60000);
 window.addEventListener("resize", () => { layoutBubbles(); });
 window.addEventListener("orientationchange", () => setTimeout(layoutBubbles, 220));
 if (document.fonts && document.fonts.ready) document.fonts.ready.then(layoutBubbles);
+
+DEPT = location.hash.replace(/^#/, "") === DEPTS.keyring.hash ? "keyring" : "pickle";
+applyDept();
+setStageBg(dept());
 
 renderPerf();
 renderKpi();

@@ -1,10 +1,12 @@
 #!/usr/bin/env python3
-"""office/data.json 검사기.
+"""office/ 자료 검사기.
 
-도킹 1·2·3·4 누구나 data.json을 커밋할 때 GitHub Actions가 이 검사를 돌린다.
-- JSON 형식과 필수 항목이 맞는지
+도킹 1·2·3·4와 키링 1·2·3·4 누구나 커밋할 때 이 검사를 돌린다.
+- data.json(사무실 1 · 피클 본부)과 keyring-data.json(사무실 2 · 키링 하위부서)의
+  JSON 형식과 필수 항목이 맞는지
 - 대표님 결재 대기함(pendingApprovals)·오늘의 성과(meta.highlights) 모양이 맞는지
 - 공개 페이지에 실명·연락처·이메일 같은 개인정보가 들어가지 않았는지
+  (office/ 아래 .html·.json·.md·.js·.css 전체 — keyring/ 하위 문서 포함)
 
 실행: python3 office/check_data.py
 """
@@ -18,6 +20,8 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent
 DATA = ROOT / "data.json"
+KEYRING = ROOT / "keyring-data.json"
+TARGETS = (DATA, KEYRING)
 
 REQUIRED_TOP = [
     "meta", "pendingApprovals", "revenueBoard", "deadlines", "reviewPipeline",
@@ -31,6 +35,10 @@ REQUIRED_MEMBER = [
 REQUIRED_APPROVAL = ["id", "owner", "title", "detail", "urgency", "copyPrompt"]
 URGENCIES = ("긴급", "보통", "낮음")
 TONES = ("up", "wait", "neutral")
+DEFAULT_CONNECTION_KEYS = ["github", "google", "naver"]
+
+# 사무실 2(키링 하위부서)는 4명 이름이 키링1~4로 고정이다.
+KEYRING_NAMES = ("키링1", "키링2", "키링3", "키링4")
 
 # 공개 페이지에 있으면 안 되는 것들
 FORBIDDEN = [
@@ -51,6 +59,11 @@ REQUIRED_DEADLINE = ["date", "dDay", "owner", "title", "detail"]
 REQUIRED_PIPELINE = ["id", "title", "author", "reviewer", "status", "statusTone", "updatedAt", "note"]
 PIPELINE_TONES = ("ok", "run", "wait")
 
+TEXT_SUFFIXES = {".html", ".json", ".md", ".js", ".css", ".txt", ".yml", ".yaml"}
+
+errors: list[str] = []
+warnings: list[str] = []
+
 
 def parse_day(value):
     """date·dateEnd 문자열을 KST 기준 datetime으로. 실패하면 None."""
@@ -66,86 +79,117 @@ def parse_day(value):
     return dt
 
 
-errors: list[str] = []
-warnings: list[str] = []
+def connection_keys(data: dict) -> list[str]:
+    keys = data.get("meta", {}).get("connectionKeys")
+    if isinstance(keys, list) and keys:
+        return [str(k) for k in keys]
+    return list(DEFAULT_CONNECTION_KEYS)
 
 
-def check_data() -> None:
+def check_file(path: Path) -> None:
+    """data.json · keyring-data.json 공통 검사."""
+    name = path.name
+    if not path.exists():
+        errors.append(f"{name} 파일이 없습니다 ({path})")
+        return
     try:
-        data = json.loads(DATA.read_text(encoding="utf-8"))
+        data = json.loads(path.read_text(encoding="utf-8"))
     except json.JSONDecodeError as exc:
-        errors.append(f"data.json JSON 문법 오류: {exc}")
+        errors.append(f"{name} JSON 문법 오류: {exc}")
         return
 
     for key in REQUIRED_TOP:
         if key not in data:
-            errors.append(f"data.json에 '{key}' 항목이 없습니다")
+            errors.append(f"{name}: '{key}' 항목이 없습니다")
 
     members = data.get("members", [])
+    names: set[str] = set()
     if not isinstance(members, list) or len(members) != 4:
-        errors.append(f"members 는 4명이어야 합니다 (현재 {len(members) if isinstance(members, list) else '형식 오류'})")
-
+        errors.append(f"{name}: members 는 4명이어야 합니다 (현재 {len(members) if isinstance(members, list) else '형식 오류'})")
+    conn_keys = connection_keys(data)
     for m in members if isinstance(members, list) else []:
         mid = m.get("id", "?")
         for key in REQUIRED_MEMBER:
             if key not in m:
-                errors.append(f"{mid}: '{key}' 항목이 없습니다")
+                errors.append(f"{name}: {mid}: '{key}' 항목이 없습니다")
+        names.add(str(m.get("name", "")))
         desk = m.get("desk") or {}
         if not isinstance(desk, dict) or "x" not in desk or "y" not in desk:
-            errors.append(f"{mid}: desk.x / desk.y 가 필요합니다")
+            errors.append(f"{name}: {mid}: desk.x / desk.y 가 필요합니다")
         conn = m.get("connections") or {}
-        for key in ("github", "google", "naver"):
+        for key in conn_keys:
             if key not in conn:
-                warnings.append(f"{mid}: connections.{key} 값이 없습니다 (연동 여부 표시가 비게 됩니다)")
+                warnings.append(f"{name}: {mid}: connections.{key} 값이 없습니다 (연동 여부 표시가 비게 됩니다)")
+        spot = m.get("hotspot")
+        if spot is None:
+            warnings.append(f"{name}: {mid}: hotspot 이 없습니다 (캐릭터 클릭 영역이 기본값으로 그려집니다)")
+        elif not isinstance(spot, dict) or not all(isinstance(spot.get(k), (int, float)) for k in ("x", "y", "w", "h")):
+            errors.append(f"{name}: {mid}: hotspot 은 x·y·w·h 숫자여야 합니다")
+        else:
+            if not (0 <= spot["x"] <= 100 and 0 <= spot["y"] <= 100):
+                errors.append(f"{name}: {mid}: hotspot.x·y 는 0~100 사이 백분율입니다")
+            if spot["w"] <= 0 or spot["h"] <= 0:
+                errors.append(f"{name}: {mid}: hotspot.w·h 는 0보다 커야 합니다")
+            if spot["x"] + spot["w"] > 101 or spot["y"] + spot["h"] > 101:
+                warnings.append(f"{name}: {mid}: hotspot 이 배경 밖으로 나갑니다")
+
+    if path == KEYRING:
+        if names and tuple(sorted(names)) != tuple(sorted(KEYRING_NAMES)):
+            errors.append(
+                f"{name}: members 이름은 {', '.join(KEYRING_NAMES)} 네 명이어야 합니다 (현재 {', '.join(sorted(names))})"
+            )
 
     meta = data.get("meta", {})
     if not re.fullmatch(r"\d{4}-\d{2}-\d{2}T\d{2}:\d{2}(:\d{2})?(\+09:00|Z)?", str(meta.get("updatedAt", ""))):
-        warnings.append("meta.updatedAt 은 2026-12-01T10:45:00+09:00 형식으로 적어 주세요")
+        warnings.append(f"{name}: meta.updatedAt 은 2026-12-01T10:45:00+09:00 형식으로 적어 주세요")
     if not str(meta.get("updatedBy", "")).strip():
-        errors.append("meta.updatedBy 에 data.json을 고친 도킹 이름을 적어 주세요")
+        errors.append(f"{name}: meta.updatedBy 에 파일을 고친 이름을 적어 주세요")
+    if path == KEYRING and not str(meta.get("updatedBy", "")).startswith("키링") and str(meta.get("updatedBy", "")) != "도킹1":
+        warnings.append(f"{name}: meta.updatedBy 는 키링1~4(또는 초기 시드 도킹1)로 적어 주세요")
 
     # 상단 ‘오늘의 성과’ 칩
     highlights = meta.get("highlights")
     if not isinstance(highlights, list) or not highlights:
-        warnings.append("meta.highlights 가 비어 있습니다 (상단 성과 칩이 표시되지 않습니다)")
+        warnings.append(f"{name}: meta.highlights 가 비어 있습니다 (상단 성과 칩이 표시되지 않습니다)")
     else:
         for i, h in enumerate(highlights):
             if not isinstance(h, dict) or not str(h.get("label", "")).strip() or not str(h.get("value", "")).strip():
-                errors.append(f"meta.highlights[{i}]: label 과 value 가 필요합니다")
+                errors.append(f"{name}: meta.highlights[{i}]: label 과 value 가 필요합니다")
                 continue
             if h.get("tone") and h["tone"] not in TONES:
-                warnings.append(f"meta.highlights[{i}]: tone 은 up·wait·neutral 중 하나입니다 (현재 {h['tone']})")
+                warnings.append(f"{name}: meta.highlights[{i}]: tone 은 up·wait·neutral 중 하나입니다 (현재 {h['tone']})")
 
-    check_summary_numbers(data, meta, highlights if isinstance(highlights, list) else [])
+    check_summary_numbers(name, data, meta, highlights if isinstance(highlights, list) else [])
+
+    check_links(name, data)
 
     # 대표님 결재 대기함
     approvals = data.get("pendingApprovals")
     if not isinstance(approvals, list):
-        errors.append("pendingApprovals 는 배열이어야 합니다 (대기 안건이 없으면 빈 배열 [])")
+        errors.append(f"{name}: pendingApprovals 는 배열이어야 합니다 (대기 안건이 없으면 빈 배열 [])")
         return
-    names = {str(m.get("name", "")) for m in members} if isinstance(members, list) else set()
     seen_ids: set[str] = set()
     for i, a in enumerate(approvals):
         if not isinstance(a, dict):
-            errors.append(f"pendingApprovals[{i}]: 객체여야 합니다")
+            errors.append(f"{name}: pendingApprovals[{i}]: 객체여야 합니다")
             continue
         aid = str(a.get("id", "?"))
         for key in REQUIRED_APPROVAL:
             if not str(a.get(key, "")).strip():
-                errors.append(f"pendingApprovals[{i}]({aid}): '{key}' 값이 비었습니다")
+                errors.append(f"{name}: pendingApprovals[{i}]({aid}): '{key}' 값이 비었습니다")
         if a.get("urgency") not in URGENCIES:
-            errors.append(f"pendingApprovals[{i}]({aid}): urgency 는 긴급·보통·낮음 중 하나입니다 (현재 {a.get('urgency')!r})")
+            errors.append(f"{name}: pendingApprovals[{i}]({aid}): urgency 는 긴급·보통·낮음 중 하나입니다 (현재 {a.get('urgency')!r})")
         if "due" in a and not str(a.get("due", "")).strip():
-            warnings.append(f"pendingApprovals[{i}]({aid}): due 가 비었습니다 (urgency 값이 대신 표시됩니다)")
+            warnings.append(f"{name}: pendingApprovals[{i}]({aid}): due 가 비었습니다 (urgency 값이 대신 표시됩니다)")
         if aid in seen_ids:
-            errors.append(f"pendingApprovals: id '{aid}' 가 중복입니다")
+            errors.append(f"{name}: pendingApprovals: id '{aid}' 가 중복입니다")
         seen_ids.add(aid)
         if names and str(a.get("owner", "")) not in names:
-            warnings.append(f"pendingApprovals[{i}]({aid}): owner '{a.get('owner')}' 가 members 의 이름과 다릅니다 (색 점이 기본색으로 나옴)")
+            warnings.append(f"{name}: pendingApprovals[{i}]({aid}): owner '{a.get('owner')}' 가 members 의 이름과 다릅니다 (색 점이 기본색으로 나옴)")
 
-    check_revenue_board(data, names)
-    check_deadlines(data, names)
-    check_review_pipeline(data, names)
+    check_revenue_board(name, data, names)
+    check_deadlines(name, data, names)
+    check_review_pipeline(name, data, names)
 
 
 def amounts(text: str) -> list[int]:
@@ -153,7 +197,24 @@ def amounts(text: str) -> list[int]:
     return [int(x.replace(",", "")) for x in re.findall(r"\d[\d,]*", str(text))]
 
 
-def check_summary_numbers(data: dict, meta: dict, highlights: list) -> None:
+def check_links(name: str, data: dict) -> None:
+    """links 는 주소 문자열을 가진 객체여야 하고, 상대 경로는 office/ 밖으로 나가면 안 된다."""
+    links = data.get("links")
+    if not isinstance(links, dict) or not links:
+        errors.append(f"{name}: links 는 문서 링크를 담은 객체여야 합니다")
+        return
+    for key, link in links.items():
+        if not isinstance(link, dict) or not str(link.get("url", "")).strip():
+            errors.append(f"{name}: links.{key}.url 이 비었습니다")
+            continue
+        url = str(link["url"])
+        if not re.match(r"^https?://", url) and (".." in url or url.startswith("/")):
+            errors.append(f"{name}: links.{key}.url 은 office/ 안의 상대 경로이거나 http(s) 주소여야 합니다 (현재 '{url}')")
+        if not str(link.get("label", "")).strip():
+            warnings.append(f"{name}: links.{key}.label 이 비었습니다 (링크 이름이 키로 표시됩니다)")
+
+
+def check_summary_numbers(name: str, data: dict, meta: dict, highlights: list) -> None:
     """3초 요약·블로그 편수처럼 두 곳 이상에 적히는 숫자가 서로 맞는지 본다.
 
     같은 금액·편수를 성과 칩과 revenueBoard·blogCounts 에 나눠 적으면 한쪽만 고쳐
@@ -161,16 +222,16 @@ def check_summary_numbers(data: dict, meta: dict, highlights: list) -> None:
     """
     points = meta.get("todayPoints")
     if points is None:
-        warnings.append("meta.todayPoints 가 없습니다 (3초 요약 '오늘 적립'을 성과 칩에서 추정합니다)")
+        warnings.append(f"{name}: meta.todayPoints 가 없습니다 (3초 요약 '오늘 적립'을 성과 칩에서 추정합니다)")
     elif isinstance(points, bool) or not isinstance(points, (int, float)) or points < 0:
-        errors.append(f"meta.todayPoints 는 0 이상의 숫자(원)여야 합니다 (현재 {points!r})")
+        errors.append(f"{name}: meta.todayPoints 는 0 이상의 숫자(원)여야 합니다 (현재 {points!r})")
     else:
         want = int(points)
         chip = [h for h in highlights if isinstance(h, dict) and re.search(r"출석|포인트|적립", str(h.get("label", "")))]
         if chip:
             text = str(chip[0].get("value", ""))
             if want not in amounts(text):
-                errors.append(f"meta.todayPoints({want})와 성과 칩 '{chip[0].get('label')} {text}' 의 금액이 다릅니다")
+                errors.append(f"{name}: meta.todayPoints({want})와 성과 칩 '{chip[0].get('label')} {text}' 의 금액이 다릅니다")
         board = data.get("revenueBoard") if isinstance(data.get("revenueBoard"), dict) else {}
         for group in ("domestic", "global"):
             for c in board.get(group) or []:
@@ -178,20 +239,21 @@ def check_summary_numbers(data: dict, meta: dict, highlights: list) -> None:
                     continue
                 text = str(c.get("value", ""))
                 if want not in amounts(text):
-                    errors.append(f"meta.todayPoints({want})와 수익 보드 '{c.get('name')}' 값 '{text}' 이 다릅니다")
+                    errors.append(f"{name}: meta.todayPoints({want})와 수익 보드 '{c.get('name')}' 값 '{text}' 이 다릅니다")
 
     bc = meta.get("blogCounts")
     if not isinstance(bc, dict):
-        warnings.append("meta.blogCounts 가 없습니다 (블로그 편수 불일치 자동 점검이 꺼집니다)")
+        if name == "data.json":
+            warnings.append(f"{name}: meta.blogCounts 가 없습니다 (블로그 편수 불일치 자동 점검이 꺼집니다)")
         return
     for key in ("published", "public", "neighbor", "drafts"):
         value = bc.get(key)
         if isinstance(value, bool) or not isinstance(value, int) or value < 0:
-            errors.append(f"meta.blogCounts.{key} 는 0 이상의 정수여야 합니다 (현재 {value!r})")
+            errors.append(f"{name}: meta.blogCounts.{key} 는 0 이상의 정수여야 합니다 (현재 {value!r})")
     pub, public, neighbor = bc.get("published"), bc.get("public"), bc.get("neighbor")
     if all(isinstance(v, int) and not isinstance(v, bool) for v in (pub, public, neighbor)):
         if pub != public + neighbor:
-            errors.append(f"meta.blogCounts: published({pub}) 가 public({public}) + neighbor({neighbor}) 와 다릅니다")
+            errors.append(f"{name}: meta.blogCounts: published({pub}) 가 public({public}) + neighbor({neighbor}) 와 다릅니다")
     chip = [h for h in highlights if isinstance(h, dict) and "블로그" in str(h.get("label", ""))]
     drafts = bc.get("drafts")
     if chip and isinstance(pub, int) and isinstance(drafts, int):
@@ -199,120 +261,147 @@ def check_summary_numbers(data: dict, meta: dict, highlights: list) -> None:
         numbers = amounts(text)
         if pub not in numbers or drafts not in numbers:
             errors.append(
-                f"meta.highlights 의 블로그 칩 값 '{text}' 이 meta.blogCounts(발행 {pub} · 임시 {drafts})와 다릅니다"
+                f"{name}: meta.highlights 의 블로그 칩 값 '{text}' 이 meta.blogCounts(발행 {pub} · 임시 {drafts})와 다릅니다"
             )
 
 
-def check_revenue_board(data: dict, names: set[str]) -> None:
+def check_revenue_board(name: str, data: dict, names: set[str]) -> None:
     """수익·트랙션 보드: 국내·해외 두 그룹과 채널 한 건의 모양을 검사한다."""
     board = data.get("revenueBoard")
     if not isinstance(board, dict):
-        errors.append("revenueBoard 는 객체({domestic:[], global:[]})여야 합니다")
+        errors.append(f"{name}: revenueBoard 는 객체({{domestic:[], global:[]}})여야 합니다")
         return
     if not str(board.get("asOf", "")).strip() or parse_day(board.get("asOf")) is None:
-        warnings.append("revenueBoard.asOf 는 ISO 시각(2026-12-01T12:04:00+09:00)으로 적어 주세요")
+        warnings.append(f"{name}: revenueBoard.asOf 는 ISO 시각(2026-12-01T12:04:00+09:00)으로 적어 주세요")
     if not isinstance(board.get("summary"), dict):
-        warnings.append("revenueBoard.summary 가 없습니다 (상단 국내·해외 합계 타일이 비게 됩니다)")
+        warnings.append(f"{name}: revenueBoard.summary 가 없습니다 (상단 국내·해외 합계 타일이 비게 됩니다)")
     seen: set[str] = set()
     for group in ("domestic", "global"):
         channels = board.get(group)
         if not isinstance(channels, list) or not channels:
-            errors.append(f"revenueBoard.{group} 는 채널을 1건 이상 담은 배열이어야 합니다")
+            errors.append(f"{name}: revenueBoard.{group} 는 채널을 1건 이상 담은 배열이어야 합니다")
             continue
         for i, c in enumerate(channels):
             if not isinstance(c, dict):
-                errors.append(f"revenueBoard.{group}[{i}]: 객체여야 합니다")
+                errors.append(f"{name}: revenueBoard.{group}[{i}]: 객체여야 합니다")
                 continue
             cid = str(c.get("id", "?"))
             for key in REQUIRED_REVENUE:
                 if not str(c.get(key, "")).strip():
-                    errors.append(f"revenueBoard.{group}[{i}]({cid}): '{key}' 값이 비었습니다")
+                    errors.append(f"{name}: revenueBoard.{group}[{i}]({cid}): '{key}' 값이 비었습니다")
             if c.get("tone") not in REVENUE_TONES:
-                errors.append(f"revenueBoard.{group}[{i}]({cid}): tone 은 up·wait·zero·neutral 중 하나입니다 (현재 {c.get('tone')!r})")
+                errors.append(f"{name}: revenueBoard.{group}[{i}]({cid}): tone 은 up·wait·zero·neutral 중 하나입니다 (현재 {c.get('tone')!r})")
             if names and str(c.get("owner", "")) not in names:
-                warnings.append(f"revenueBoard.{group}[{i}]({cid}): owner '{c.get('owner')}' 가 members 의 이름과 다릅니다")
+                warnings.append(f"{name}: revenueBoard.{group}[{i}]({cid}): owner '{c.get('owner')}' 가 members 의 이름과 다릅니다")
             if not re.search(r"\d", str(c.get("value", ""))):
-                warnings.append(f"revenueBoard.{group}[{i}]({cid}): value 에 금액 숫자가 없습니다 (0원·$0 처럼 적어 주세요)")
+                warnings.append(f"{name}: revenueBoard.{group}[{i}]({cid}): value 에 금액 숫자가 없습니다 (0원·$0 처럼 적어 주세요)")
             if cid in seen:
-                errors.append(f"revenueBoard: id '{cid}' 가 중복입니다")
+                errors.append(f"{name}: revenueBoard: id '{cid}' 가 중복입니다")
             seen.add(cid)
 
 
-def check_deadlines(data: dict, names: set[str]) -> None:
+def check_deadlines(name: str, data: dict, names: set[str]) -> None:
     """마감 타임라인: 날짜가 해석되고 D-Day 순으로 정렬돼 있는지 본다."""
     rows = data.get("deadlines")
     if not isinstance(rows, list):
-        errors.append("deadlines 는 배열이어야 합니다 (마감이 없으면 빈 배열 [])")
+        errors.append(f"{name}: deadlines 는 배열이어야 합니다 (마감이 없으면 빈 배열 [])")
         return
     prev = None
     for i, d in enumerate(rows):
         if not isinstance(d, dict):
-            errors.append(f"deadlines[{i}]: 객체여야 합니다")
+            errors.append(f"{name}: deadlines[{i}]: 객체여야 합니다")
             continue
         title = str(d.get("title", f"deadlines[{i}]"))
         for key in REQUIRED_DEADLINE:
             if not str(d.get(key, "")).strip():
-                errors.append(f"deadlines[{i}]({title}): '{key}' 값이 비었습니다")
+                errors.append(f"{name}: deadlines[{i}]({title}): '{key}' 값이 비었습니다")
         start = parse_day(d.get("date"))
         if start is None:
-            errors.append(f"deadlines[{i}]({title}): date 를 2026-12-02 또는 2026-12-02T17:00:00+09:00 형식으로 적어 주세요")
+            errors.append(f"{name}: deadlines[{i}]({title}): date 를 2026-12-02 또는 2026-12-02T17:00:00+09:00 형식으로 적어 주세요")
         end = parse_day(d.get("dateEnd"))
         if d.get("dateEnd") and end is None:
-            errors.append(f"deadlines[{i}]({title}): dateEnd 형식이 잘못됢습니다")
+            errors.append(f"{name}: deadlines[{i}]({title}): dateEnd 형식이 잘못됐습니다")
         if start and end and end < start:
-            errors.append(f"deadlines[{i}]({title}): dateEnd 가 date 보다 빠릅니다")
+            errors.append(f"{name}: deadlines[{i}]({title}): dateEnd 가 date 보다 빠릅니다")
         if not isinstance(d.get("urgent"), bool):
-            errors.append(f"deadlines[{i}]({title}): urgent 는 true·false 여야 합니다")
+            errors.append(f"{name}: deadlines[{i}]({title}): urgent 는 true·false 여야 합니다")
         if names and str(d.get("owner", "")) not in names:
-            warnings.append(f"deadlines[{i}]({title}): owner '{d.get('owner')}' 가 members 의 이름과 다릅니다")
+            warnings.append(f"{name}: deadlines[{i}]({title}): owner '{d.get('owner')}' 가 members 의 이름과 다릅니다")
         if start:
             if prev and start < prev:
-                warnings.append(f"deadlines[{i}]({title}): D-Day 순이 아닙니다 (화면은 자동 정렬하지만 data.json도 맞춰 주세요)")
+                warnings.append(f"{name}: deadlines[{i}]({title}): D-Day 순이 아닙니다 (화면은 자동 정렬하지만 JSON도 맞춰 주세요)")
             prev = start
 
 
-def check_review_pipeline(data: dict, names: set[str]) -> None:
+def check_review_pipeline(name: str, data: dict, names: set[str]) -> None:
     """검수 파이프라인: 담당·검수자·상태·시각을 검사한다."""
     rows = data.get("reviewPipeline")
     if not isinstance(rows, list):
-        errors.append("reviewPipeline 는 배열이어야 합니다 (진행 중인 검수가 없으면 빈 배열 [])")
+        errors.append(f"{name}: reviewPipeline 는 배열이어야 합니다 (진행 중인 검수가 없으면 빈 배열 [])")
         return
     seen: set[str] = set()
     for i, r in enumerate(rows):
         if not isinstance(r, dict):
-            errors.append(f"reviewPipeline[{i}]: 객체여야 합니다")
+            errors.append(f"{name}: reviewPipeline[{i}]: 객체여야 합니다")
             continue
         rid = str(r.get("id", "?"))
         for key in REQUIRED_PIPELINE:
             if not str(r.get(key, "")).strip():
-                errors.append(f"reviewPipeline[{i}]({rid}): '{key}' 값이 비었습니다")
+                errors.append(f"{name}: reviewPipeline[{i}]({rid}): '{key}' 값이 비었습니다")
         if r.get("statusTone") not in PIPELINE_TONES:
-            errors.append(f"reviewPipeline[{i}]({rid}): statusTone 은 ok·run·wait 중 하나입니다 (현재 {r.get('statusTone')!r})")
+            errors.append(f"{name}: reviewPipeline[{i}]({rid}): statusTone 은 ok·run·wait 중 하나입니다 (현재 {r.get('statusTone')!r})")
         if parse_day(r.get("updatedAt")) is None:
-            errors.append(f"reviewPipeline[{i}]({rid}): updatedAt 은 ISO 시각으로 적어 주세요")
+            errors.append(f"{name}: reviewPipeline[{i}]({rid}): updatedAt 은 ISO 시각으로 적어 주세요")
         if names and str(r.get("author", "")) not in names:
-            warnings.append(f"reviewPipeline[{i}]({rid}): author '{r.get('author')}' 가 members 의 이름과 다릅니다")
-        if names and not any(n in str(r.get("reviewer", "")) for n in names):
-            warnings.append(f"reviewPipeline[{i}]({rid}): reviewer 에 도킹 이름이 없습니다")
+            warnings.append(f"{name}: reviewPipeline[{i}]({rid}): author '{r.get('author')}' 가 members 의 이름과 다릅니다")
+        if names and not any(n in str(r.get("reviewer", "")) for n in names) and "도킹" not in str(r.get("reviewer", "")):
+            warnings.append(f"{name}: reviewPipeline[{i}]({rid}): reviewer 에 담당 이름이나 피클(도킹) 이름이 없습니다")
         if rid in seen:
-            errors.append(f"reviewPipeline: id '{rid}' 가 중복입니다")
+            errors.append(f"{name}: reviewPipeline: id '{rid}' 가 중복입니다")
         seen.add(rid)
 
 
+def check_meetings() -> None:
+    """키링 회의 문서가 있는지, 회의록에 필수 절이 있는지 본다."""
+    meetings = ROOT / "keyring" / "meetings"
+    readme = ROOT / "keyring" / "README.md"
+    if not readme.exists():
+        errors.append("keyring/README.md 가 없습니다 (키링 협업 규칙 문서)")
+    if not meetings.is_dir():
+        errors.append("keyring/meetings/ 폴더가 없습니다 (키링 회의록 자리)")
+        return
+    template = meetings / "00-template.md"
+    if not template.exists():
+        errors.append("keyring/meetings/00-template.md 가 없습니다 (회의록 템플릿)")
+    for path in sorted(meetings.glob("*.md")):
+        text = path.read_text(encoding="utf-8")
+        for need in ("안건", "결정", "피클 검수"):
+            if need not in text:
+                warnings.append(f"keyring/meetings/{path.name}: '{need}' 절이 없습니다 (회의록 형식 확인)")
+
 
 def check_secrets() -> None:
-    for path in sorted(ROOT.glob("*")):
-        if path.suffix.lower() not in {".html", ".json", ".md", ".js", ".css"}:
+    """office/ 아래 텍스트 파일 전체에서 개인정보 패턴을 찾는다 (keyring/ 하위 포함)."""
+    for path in sorted(ROOT.rglob("*")):
+        if not path.is_file() or path.suffix.lower() not in TEXT_SUFFIXES:
             continue
-        text = path.read_text(encoding="utf-8", errors="ignore")
+        if any(part.startswith(".") for part in path.relative_to(ROOT).parts):
+            continue
+        try:
+            text = path.read_text(encoding="utf-8", errors="ignore")
+        except OSError:
+            continue
+        rel = path.relative_to(ROOT)
         for pattern, label in FORBIDDEN:
             for hit in pattern.finditer(text):
                 line = text[: hit.start()].count("\n") + 1
-                errors.append(f"{path.name}:{line} 에 {label}로 보이는 문자열이 있습니다 → '{hit.group(0)}'")
+                errors.append(f"{rel}:{line} 에 {label}로 보이는 문자열이 있습니다 → '{hit.group(0)}'")
 
 
 def main() -> int:
-    check_data()
+    for target in TARGETS:
+        check_file(target)
+    check_meetings()
     check_secrets()
     for w in warnings:
         print(f"경고: {w}")
@@ -321,7 +410,10 @@ def main() -> int:
         for e in errors:
             print(f"  - {e}")
         return 1
-    print("office 검사 통과: data.json 형식 정상, 개인정보 패턴 0건")
+    print(
+        "office 검사 통과: data.json · keyring-data.json 형식 정상, "
+        "회의 문서 정상, 개인정보 패턴 0건"
+    )
     return 0
 
 
