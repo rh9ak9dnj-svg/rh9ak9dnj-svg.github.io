@@ -8,8 +8,8 @@
 <style>
   body{margin:0;padding:8px;font:12px/1.5 ui-monospace,SFMono-Regular,Menlo,monospace;background:#fff;color:#111}
   pre{margin:0 0 10px;white-space:pre-wrap;word-break:break-all}
-  iframe{border:1px solid #bbb;display:block;background:#fff}
   .pass{color:#0a7d3c}.fail{color:#c0271a;font-weight:700}
+  iframe{border:1px solid #bbb;display:block;background:#fff}
 </style>
 </head>
 <body>
@@ -21,11 +21,15 @@
   const W = Number(q.get("w") || 390);
   const H = Number(q.get("h") || 900);
   const dept = q.get("dept") || "pickle";
-  const view = q.get("view") || "office";
-  const wait = Number(q.get("wait") || 1500);
-  const shot = q.get("shot") === "1";
+  const wait = Number(q.get("wait") || 1800);
+  const doSwitch = q.get("switch") === "1";
   const lines = [];
   const log = (s) => lines.push(s);
+
+  const EXP = {
+    pickle: { d1: [29.5, 34.5, 14, 18.5], d2: [60, 32.5, 11.5, 17.5], d3: [21.5, 54, 12.5, 16.5], d4: [69.5, 51.5, 12, 17] },
+    keyring: { k1: [24, 33.4, 11.5, 18], k2: [58.1, 33.4, 11.5, 18], k3: [23.45, 65.4, 11.5, 18], k4: [58.05, 64.9, 11.5, 18.5] }
+  };
 
   const frame = document.createElement("iframe");
   frame.id = "f";
@@ -33,144 +37,128 @@
   frame.height = H;
   frame.style.width = W + "px";
   frame.style.height = H + "px";
-  frame.src = "index.html?" + (dept === "keyring" ? "#keyring&" : "") + "v=" + Date.now();
+  frame.src = "index.html?v=" + Date.now() + (dept === "keyring" ? "#keyring" : "");
   document.getElementById("host").appendChild(frame);
 
   const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
+  const doc = () => frame.contentDocument;
 
   function measure() {
-    const win = frame.contentWindow;
-    const doc = frame.contentDocument;
-    const de = doc.documentElement;
-    const inner = win.innerWidth;
-    const out = {
-      inner,
-      docW: de.scrollWidth,
-      bodyW: doc.body.scrollWidth,
-      over: []
-    };
-    doc.querySelectorAll("body *").forEach((el) => {
+    const d = doc();
+    const inner = frame.contentWindow.innerWidth;
+    const over = [];
+    d.querySelectorAll("body *").forEach((el) => {
       const r = el.getBoundingClientRect();
       if (!r.width || !r.height) return;
       if (r.right > inner + 1 || r.left < -1) {
-        out.over.push((el.tagName + "." + (el.className || "")).slice(0, 44) + " @" + Math.round(r.left) + "~" + Math.round(r.right));
+        over.push((el.tagName + "." + (el.className || "")).slice(0, 40) + " @" + Math.round(r.left) + "~" + Math.round(r.right));
       }
     });
-    return out;
+    return { inner, docW: d.documentElement.scrollWidth, bodyW: d.body.scrollWidth, over };
   }
 
-  function tabReport() {
-    const doc = frame.contentDocument;
-    const res = [];
-    doc.querySelectorAll("#tabs button").forEach((b) => {
-      b.click();
-      const m = measure();
-      res.push(b.dataset.view + " " + m.docW + "/" + m.bodyW + "/" + m.inner + (m.docW <= m.inner && m.bodyW <= m.inner ? " PASS" : " FAIL"));
-    });
-    doc.querySelectorAll("#tabs button")[0].click();
-    return res;
-  }
-
-  function hotspotReport() {
-    const doc = frame.contentDocument;
-    const win = frame.contentWindow;
-    const stage = doc.getElementById("stage").getBoundingClientRect();
-    const out = [];
-    doc.querySelectorAll(".hot").forEach((h) => {
+  function hotspots() {
+    const stage = doc().getElementById("stage").getBoundingClientRect();
+    const exp = EXP[doc().documentElement.dataset.dept] || {};
+    const rows = [];
+    doc().querySelectorAll(".hot").forEach((h) => {
       const r = h.getBoundingClientRect();
-      const pct = (v, base, off) => (((v - off) / base) * 100).toFixed(2);
-      out.push(
-        h.dataset.id + " px=" + Math.round(r.width) + "x" + Math.round(r.height) +
-        " x%=" + pct(r.left, stage.width, stage.left) +
-        " y%=" + pct(r.top, stage.height, stage.top) +
-        " w%=" + ((r.width / stage.width) * 100).toFixed(2) +
-        " h%=" + ((r.height / stage.height) * 100).toFixed(2)
-      );
+      const x = ((r.left - stage.left) / stage.width) * 100;
+      const y = ((r.top - stage.top) / stage.height) * 100;
+      const w = (r.width / stage.width) * 100;
+      const hh = (r.height / stage.height) * 100;
+      const e = exp[h.dataset.id];
+      const d = e ? Math.max(Math.abs(x - e[0]), Math.abs(y - e[1]), Math.abs(w - e[2]), Math.abs(hh - e[3])) : null;
+      rows.push(h.dataset.id + " " + x.toFixed(2) + "/" + y.toFixed(2) + "/" + w.toFixed(2) + "/" + hh.toFixed(2) +
+        (d === null ? "" : d < 0.6 ? " PASS(Δ" + d.toFixed(2) + ")" : " FAIL(Δ" + d.toFixed(2) + ")"));
     });
-    return { stage: Math.round(stage.width) + "x" + Math.round(stage.height), out };
+    return { stage: Math.round(stage.width) + "x" + Math.round(stage.height), rows };
   }
 
-  function bubbleReport() {
-    const doc = frame.contentDocument;
-    const b = Array.prototype.map.call(doc.querySelectorAll(".bubble"), (x) => x.getBoundingClientRect());
+  function bubbles() {
+    const d = doc();
+    const b = Array.prototype.map.call(d.querySelectorAll(".bubble"), (x) => x.getBoundingClientRect());
     const bad = [];
     for (let i = 0; i < b.length; i++) {
       for (let j = i + 1; j < b.length; j++) {
-        const A = b[i], B = b[j];
-        const ox = Math.min(A.right, B.right) - Math.max(A.left, B.left);
-        const oy = Math.min(A.bottom, B.bottom) - Math.max(A.top, B.top);
+        const ox = Math.min(b[i].right, b[j].right) - Math.max(b[i].left, b[j].left);
+        const oy = Math.min(b[i].bottom, b[j].bottom) - Math.max(b[i].top, b[j].top);
         if (ox > 1 && oy > 1) bad.push(i + "↔" + j + " " + Math.round(ox) + "x" + Math.round(oy));
       }
     }
-    return { count: b.length, bad };
+    return { n: b.length, bad };
   }
 
-  function panelReport(id) {
-    const doc = frame.contentDocument;
-    const hot = doc.querySelector('.hot[data-id="' + id + '"]');
-    if (!hot) return "no hotspot " + id;
-    hot.click();
-    const h2 = doc.querySelector("#panel h2");
-    const tasks = doc.querySelectorAll("#panel .task").length;
-    const copyBtn = doc.querySelector('#panel [data-copy="member"]') ? "yes" : "no";
-    return "panel=" + (h2 ? h2.textContent.trim() : "-") + " tasks=" + tasks + " copy=" + copyBtn;
+  function tabs() {
+    const d = doc();
+    const out = [];
+    d.querySelectorAll("#tabs button").forEach((b) => {
+      b.click();
+      const m = measure();
+      out.push(b.dataset.view + " " + m.docW + "/" + m.bodyW + "/" + m.inner + (m.docW <= m.inner && m.bodyW <= m.inner ? " PASS" : " FAIL"));
+    });
+    d.querySelectorAll("#tabs button")[0].click();
+    return out.join(" | ");
   }
 
-  function switchReport() {
-    const doc = frame.contentDocument;
-    const before = doc.getElementById("brand-name").textContent;
-    doc.querySelector('[data-dept="keyring"]').click();
+  function panel() {
+    const d = doc();
+    const first = d.querySelector(".hot");
+    if (!first) return "no hotspot";
+    first.click();
+    const h2 = d.querySelector("#panel h2");
+    return "panel=" + (h2 ? h2.textContent.trim() : "-") +
+      " tasks=" + d.querySelectorAll("#panel .task").length +
+      " copy=" + (d.querySelector('#panel [data-copy="member"]') ? "yes" : "no");
+  }
+
+  function switchTo() {
+    const d = doc();
+    const before = d.getElementById("brand-name").textContent;
+    d.querySelector('[data-dept="keyring"]').click();
     return sleep(wait).then(() => {
-      const after = doc.getElementById("brand-name").textContent;
-      const kpi = doc.querySelectorAll("#kpi .kpi-c").length;
-      const appr = doc.querySelectorAll("#appr .ap").length;
-      const img = doc.querySelector("#stage-bg img");
-      return "switch " + before + " → " + after + " kpi=" + kpi + " approvals=" + appr +
-        " img=" + (img ? img.currentSrc.split("/").pop() : "none") +
+      const img = d.querySelector("#stage-bg img");
+      return "switch " + before + " → " + d.getElementById("brand-name").textContent +
+        " | kpi=" + d.querySelectorAll("#kpi .kpi-c").length +
+        " approvals=" + d.querySelectorAll("#appr .ap").length +
+        " | img=" + (img ? img.currentSrc.split("/").pop() : "none") +
         " natural=" + (img ? img.naturalWidth + "x" + img.naturalHeight : "-") +
-        " hash=" + location.hash;
+        " | stage=" + (d.getElementById("stage").getBoundingClientRect().width | 0) + "x" + (d.getElementById("stage").getBoundingClientRect().height | 0) +
+        " | hash=" + location.hash + " | title=" + d.title;
     });
   }
 
-  new Promise((resolve) => {
-    frame.onload = () => resolve();
-  })
+  new Promise((r) => { frame.onload = r; })
     .then(() => sleep(wait))
     .then(() => {
-      const doc = frame.contentDocument;
-      log("== W=" + W + " dept=" + dept + " view=" + view + " ==");
-      log("title=" + doc.title + " html[data-dept]=" + doc.documentElement.getAttribute("data-dept"));
+      const d = doc();
+      log("== W=" + W + " dept=" + dept + " ==");
+      log("title=" + d.title + " data-dept=" + d.documentElement.dataset.dept);
       const m = measure();
-      log("width: doc=" + m.docW + " body=" + m.bodyW + " inner=" + m.inner +
-        (m.docW <= m.inner && m.bodyW <= m.inner ? "  PASS(가로스크롤 0)" : "  FAIL"));
-      log("overflow: " + (m.over.length ? m.over.slice(0, 6).join(" | ") : "none"));
-      const hr = hotspotReport();
-      log("stage=" + hr.stage);
-      hr.out.forEach((x) => log("  hot " + x));
-      const br = bubbleReport();
-      log("bubbles=" + br.count + " overlap=" + (br.bad.length ? br.bad.join(",") : "none"));
-      log("kpi=" + doc.querySelectorAll("#kpi .kpi-c").length +
-        " approvals=" + doc.querySelectorAll("#appr .ap").length +
-        " chips=" + doc.querySelectorAll("#perf .perf-chip").length);
-      const first = doc.querySelector(".hot");
-      if (first) log(panelReport(first.dataset.id));
-      log("tabs: " + tabReport().join(" | "));
-      return sleep(250);
+      log("width doc=" + m.docW + " body=" + m.bodyW + " inner=" + m.inner + (m.docW <= m.inner && m.bodyW <= m.inner ? " PASS" : " FAIL"));
+      log("overflow " + (m.over.length ? m.over.slice(0, 5).join(" | ") : "none"));
+      const hs = hotspots();
+      log("stage=" + hs.stage);
+      hs.rows.forEach((r) => log("  hot " + r));
+      const b = bubbles();
+      log("bubbles=" + b.n + " overlap=" + (b.bad.length ? b.bad.join(",") : "none"));
+      log("kpi=" + d.querySelectorAll("#kpi .kpi-c").length + " approvals=" + d.querySelectorAll("#appr .ap").length +
+        " chips=" + d.querySelectorAll("#perf .perf-chip").length + " members=" + d.querySelectorAll(".hot").length);
+      log(panel());
+      log("tabs " + tabs());
+      return sleep(200);
     })
-    .then(() => sleep(200))
-    .then(() => {
-      if (!shot) return switchReport();
-      return null;
-    })
+    .then(() => (doSwitch ? switchTo() : null))
     .then((s) => {
       if (s) log(s);
       document.getElementById("out").innerHTML = lines.join("\n")
-        .replace(/PASS\(가로스크롤 0\)|PASS/g, (x) => '<span class="pass">' + x + "</span>")
-        .replace(/FAIL/g, (x) => '<span class="fail">' + x + "</span>");
+        .replace(/PASS(\(Δ[\d.]+\))?/g, (x) => '<span class="pass">' + x + "</span>")
+        .replace(/FAIL(\(Δ[\d.]+\))?/g, (x) => '<span class="fail">' + x + "</span>");
       document.title = "verify done";
     })
     .catch((e) => {
       document.getElementById("out").textContent = lines.join("\n") + "\nERROR " + e;
+      document.title = "verify error";
     });
 })();
 </script>
