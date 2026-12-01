@@ -1,6 +1,6 @@
 <!doctype html>
 <html lang="ko"><meta charset="utf-8"><title>v4.1 measure</title>
-<style>html,body{margin:0;background:#1d1a17}iframe{display:block;border:0;background:#fff}#out{color:#fff;font:12px/1.5 monospace;white-space:pre-wrap;padding:12px}#row{display:flex;gap:12px;align-items:flex-start;padding:12px}</style>
+<style>html,body{margin:0;background:#1d1a17}iframe{display:block;border:0;background:#fff}#out{color:#fff;font:12px/1.5 monospace;white-space:pre-wrap;padding:12px}#row{display:block;padding:12px}#row>div{overflow:auto;margin-bottom:12px}</style>
 <body>
 <pre id="out">measuring…</pre>
 <div id="row"></div>
@@ -11,9 +11,9 @@ const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 
 function addFrame(w,h){
   const f = document.createElement("iframe");
-  f.width = w; f.height = h; f.style.width = w + "px"; f.style.height = h + "px";
+  f.width = w; f.height = h; f.style.width = w + "px"; f.style.height = h + "px"; f.style.flex = "none";
   f.src = "index.html";
-  document.getElementById("row").appendChild(f);
+  const box=document.createElement("div");box.appendChild(f);document.getElementById("row").appendChild(box);
   return f;
 }
 function ready(f){
@@ -55,7 +55,7 @@ function measureOne(f){
     const f = addFrame(w, h);
     const ok = await ready(f);
     await sleep(450);
-    res.push({size: w + "x" + h, ready: ok, tabs: ok ? measureOne(f) : []});
+    res.push({size: w + "x" + h, innerWidth: f.contentWindow.innerWidth, innerHeight: f.contentWindow.innerHeight, ready: ok, tabs: ok ? measureOne(f) : []});
   }
   document.getElementById("out").textContent = JSON.stringify(res, null, 1);
   document.title = "DONE";
