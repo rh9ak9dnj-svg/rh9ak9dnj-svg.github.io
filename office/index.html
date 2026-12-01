@@ -756,7 +756,7 @@ function drawCharacter(ctx, m, t, selected) {
 function drawBubble(ctx, m, t, charInfo) {
   const text = m.mood || "";
   if (!text) return;
-  const padX = 8, padY = 6, maxW = 128;
+  const padX = 9, padY = 6, maxW = 140;
   ctx.font = '700 11.5px -apple-system,"Apple SD Gothic Neo","Malgun Gothic",system-ui,sans-serif';
   // 줄바꿈
   const words = text.split(" ");
