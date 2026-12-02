@@ -636,8 +636,9 @@
     .tg[aria-pressed="true"] .sw::after{left:9px}
     .tag{font-size:9.2px;padding:1px 6px 1px 5px;gap:4px;transform:translate(-50%,1px)}
     .tag i{width:5px;height:5px}
-    .bub{max-width:132px;padding:4px 8px 5px}
-    .bub-n,.bub-t{font-size:9.8px}
+    /* 6인용 무대에서는 말풍선이 위 캐릭터 얼굴까지 덮지 않도록 이름·상태를 한 줄로 납작하게 */
+    .bub{max-width:none;padding:3px 8px 4px;border-radius:10px;flex-direction:row;align-items:center;gap:5px}
+    .bub-n,.bub-t{font-size:8.8px;white-space:nowrap}
 
     .foot{gap:6px;padding:8px 2px 1px}
     .members{gap:5px;flex:1 1 100%}
