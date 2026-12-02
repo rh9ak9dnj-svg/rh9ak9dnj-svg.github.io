@@ -56,6 +56,7 @@ body {
 h1, h2, h3, section[id], article[id] { scroll-margin-top: 84px; }
 
 img { max-width: 100%; }
+.nw { white-space: nowrap; }
 
 h1, h2, h3 {
   font-family: var(--serif);
@@ -250,6 +251,7 @@ a { color: inherit; }
 }
 .stats div { min-width: 0; }
 .stats dt {
+  white-space: nowrap;
   font-size: 0.63rem;
   font-weight: 600;
   letter-spacing: 0.13em;
@@ -851,7 +853,7 @@ a { color: inherit; }
   .entry { grid-template-columns: minmax(0, 1fr); gap: 22px; }
   .entry--flip .entry__media { order: 0; }
   .dark__inner { grid-template-columns: minmax(0, 1fr); }
-  .dark__media { max-width: 260px; }
+  .dark__media { max-width: 320px; }
   .specs__grid { grid-template-columns: minmax(0, 1fr); }
   .steps { grid-template-columns: minmax(0, 1fr); }
   .licence__grid { grid-template-columns: minmax(0, 1fr); }
