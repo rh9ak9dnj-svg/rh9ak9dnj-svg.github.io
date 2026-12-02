@@ -163,7 +163,7 @@ python3 office/check_data.py
 사무실 2 화면은 이 파일 하나만 읽는다. 고치는 범위는 4-1대로 나뉜다 — 각 팀은 자기 `members[]` 항목과 `workLog` 자기 줄, 나머지 팀 전체 값은 키링1.
 
 1. `meta.updatedAt`(ISO 시각)과 `meta.updatedBy`(고친 사람 이름)를 **같이** 고친다. 둘 중 하나만 비어도 검사기가 잡는다.
-2. `members[].current`에 진행 중인 일과 진행률(`progress` 0~100)을 적는다. 끝난 일은 `completed` 맨 위에 `MM-DD 시각 내용`으로 옮긴다.
+2. `members[].current`의 업무마다 `kind`를 적는다 — `active`(지금 작업 중, `progress` 0~99%) · `routine`(매일 도는 일, `🔄 상시 가동`) · `waiting`(심사·회신·검수 대기, `⏳ 심사 대기`) · `done`(끝난 일, 목록에서 숨고 `✅ 완료된 작업 보기`로 감). `routine`·`waiting`·`done`에는 `progress`를 적지 않는다 — `100%`는 끝났다는 뜻이 아니라 표시할 진행률이 없다는 뜻이 되어 화면에서 헷갈린다. 끝난 일은 `completed` 맨 위에 `MM-DD 시각 내용`으로 옮기고 `current`에서 지운다.
 3. `reviewPipeline`은 검수 중인 것만 남긴다. 통과해 실행이 끝나면 줄을 지우고 `completed`로 옮긴다.
 4. `revenueBoard`는 **확인된 금액만** 적는다. 첫 수익 전이면 `0원`·`$0`에 `status`·`gate`로 다음 단계를 적는다.
 5. `deadlines`는 D-Day 순으로 적고 `urgent`는 `true`/`false`를 반드시 넣는다.

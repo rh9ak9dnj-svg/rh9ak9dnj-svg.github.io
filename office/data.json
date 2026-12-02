@@ -1,8 +1,8 @@
 {
   "meta": {
     "officeName": "도킹s 사무실",
-    "updatedAt": "2026-12-02T13:55:00+09:00",
-    "updatedBy": "도킹2",
+    "updatedAt": "2026-12-02T14:08:00+09:00",
+    "updatedBy": "도킹1",
     "connectedCount": 4,
     "totalCount": 4,
     "activeTasks": 17,
@@ -227,21 +227,30 @@
       "current": [
         {
           "title": "티스토리 74편 정비 · 색인 작업",
+          "kind": "active",
           "progress": 70,
-          "note": "애드센스 검토 요청(11-30) 후 결과 대기"
+          "note": "74편 색인·정비 계속 · 애드센스는 별건 대기"
+        },
+        {
+          "title": "티스토리 애드센스 재심사",
+          "kind": "waiting",
+          "note": "11-30 재검토 요청 · 결과 대기"
         },
         {
           "title": "브랜드커넥트 2건 촬영·등록",
+          "kind": "active",
           "progress": 40,
           "note": "레디브 마감 12-02 · 무벅 12-13"
         },
         {
           "title": "WonBack 제휴 링크 정리",
+          "kind": "active",
           "progress": 55,
           "note": "클룩·트립닷컴 고지 문구 점검"
         }
       ],
       "completed": [
+        "12-02 14:08 업무 상태 배지 분리 — `kind`(active·routine·waiting·done) 지원·완료 접이식 목록·카드 재분류(진행 9·상시 3·대기 5) (도킹1)",
         "12-02 10:04 지난 마감 정리 · 자동 숨김/‘지난 마감 보기’ 토글 · 1440/390 가로 스크롤 0px (도킹1)",
         "12-01 12:21 수익·트랙션 보드·이번 주 마감 타임라인·검수 파이프라인 추가 (탭 5종 · PC 1440/390/360 가로 스크롤 0px)",
         "12-01 11:58 결재 대기함 10건·오늘의 성과 칩 추가 (PC·390·360 가로 스크롤 0px)",
@@ -411,16 +420,19 @@
       "current": [
         {
           "title": "LocaleProof Pro v1.0.0",
+          "kind": "active",
           "progress": 95,
           "note": "영어 UI 전환·Polar($19/$29) 실연동·139/139 검증 완료 · Figma 데스크톱 manifest id 교체 및 게시 대기"
         },
         {
           "title": "SnapCode 데스크톱 왕복 테스트",
+          "kind": "active",
           "progress": 30,
           "note": "마켓 내려받기 18회 · 실결제 왕복 미확인"
         },
         {
           "title": "3호 글로벌 인보이스 파싱 API + MCP 설계",
+          "kind": "active",
           "progress": 15,
           "note": "전 세계 대상(미국·유럽 VAT·중국·아시아 다국어·다통화) · RapidAPI 등록 준비 · 코드 착수 전"
         }
@@ -549,6 +561,14 @@
     }
   ],
   "securityLog": [
+    {
+      "time": "13:52~14:08",
+      "who": "도킹1",
+      "action": "웹 배포",
+      "target": "GitHub Pages /office/",
+      "result": "완료",
+      "memo": "업무 상태 배지 분리 — tasks[].kind(routine 🔄 상시 가동·waiting ⏳ 심사 대기·done ✅ 접이식)·100%·90%대 항목을 대기·상시로 재분류(도킹2·도킹4와 같은 규칙)·애드센스 재심사 대기 1건 추가·키링1 완료 2건 접이식·검사기 통과"
+    },
     {
       "time": "10:31~10:48",
       "who": "도킹1",

@@ -274,10 +274,32 @@
   .tk-h{display:flex;align-items:baseline;gap:8px;justify-content:space-between}
   .tk-t{font-size:12.2px;font-weight:700;line-height:1.45;color:#332e27}
   .tk-p{font-size:10.8px;font-weight:900;color:#8d8273;font-variant-numeric:tabular-nums;flex:none}
+  /* 업무 종류 배지 — active(진행률 %) / routine(상시 가동) / waiting(심사 대기) */
+  .tk-k{
+    flex:none;font-size:9.6px;font-weight:800;letter-spacing:-.01em;line-height:1.5;white-space:nowrap;
+    border-radius:999px;padding:1.5px 7px;
+  }
+  .tk-k.routine{color:#276e52;background:#e9f4ed;border:1px solid #cde5d6}
+  .tk-k.waiting{color:#8f5c0c;background:#fdf1de;border:1px solid #f1ddbd}
   .tk-bar{height:5px;border-radius:99px;background:#f1eade;overflow:hidden;margin:5px 0 4px}
   .tk-bar i{display:block;height:100%;border-radius:99px;background:linear-gradient(90deg,var(--c),var(--cd))}
+  .tk-bar.k-routine{background:#eaf4ed}
+  .tk-bar.k-routine i{width:100%;background:repeating-linear-gradient(90deg,#79bd8f 0 8px,#b9dcc4 8px 13px)}
+  .tk-bar.k-waiting{background:#fbf2e3}
+  .tk-bar.k-waiting i{width:100%;background:repeating-linear-gradient(90deg,#dfa95c 0 3px,transparent 3px 9px)}
   .tk-n{display:flex;align-items:flex-start;gap:8px;font-size:11px;font-weight:500;color:#8b8172;line-height:1.5}
   .tk-n span{flex:1;min-width:0}
+  /* 완료된 작업 접이식 목록 */
+  .tk-more{
+    display:flex;align-items:center;gap:6px;width:100%;margin-top:9px;padding:5px 9px;cursor:pointer;text-align:left;
+    font-size:10.6px;font-weight:800;color:#8a7c6a;background:#fbf7ef;border:1px dashed #e6dac7;border-radius:8px;
+  }
+  .tk-more:hover{background:#f7f0e4;color:#6f6456}
+  .tk-more .chev{margin-left:auto}
+  .tk-dl{list-style:none;margin:6px 0 0;padding:0;display:grid;gap:5px}
+  .tk-dl li{display:flex;gap:6px;font-size:11px;line-height:1.5;color:#8b8172;word-break:keep-all}
+  .tk-dl li b{font-weight:700;color:#6f6558}
+  .tk-dl .ok{flex:none;font-size:10px;line-height:1.6;opacity:.75}
   .mini-copy{
     flex:none;cursor:pointer;font-size:10px;font-weight:800;color:#8a7c6a;
     background:#f7f1e6;border:1px solid #ece2d1;border-radius:7px;padding:2px 6px;line-height:1.5;white-space:nowrap;
@@ -1137,6 +1159,13 @@ function docLinksHTML(m) {
       '<span class="ar2" aria-hidden="true">↗</span></a>'
   ).join("");
 }
+/* 업무 종류(kind) — 값이 없거나 모르는 값이면 active(진행률 %)로 본다. 기존 자료와 하위 호환 */
+const TASK_KINDS = ["active", "routine", "waiting", "done"];
+const KIND_BADGE = { routine: "🔄 상시 가동", waiting: "⏳ 심사 대기" };
+function taskKind(tk) {
+  const k = String((tk && (tk.kind || tk.type)) || "active").trim().toLowerCase();
+  return TASK_KINDS.indexOf(k) >= 0 ? k : "active";
+}
 function memberHTML() {
   if (!DATA || !S.sel) return "";
   const m = DATA.members.filter((x) => x.id === S.sel)[0];
@@ -1148,15 +1177,33 @@ function memberHTML() {
       esc((DATA.connections || {})[k] || k) + "</span>";
   }).join("");
   const areas = (m.areas || []).map((a) => '<span class="ar">' + esc(a) + "</span>").join("");
-  const tasks = (m.current || []).map((tk, i) => {
+  const items = (m.current || []).map((tk, i) => ({ tk: tk, i: i, kind: taskKind(tk) }));
+  const live = items.filter((x) => x.kind !== "done");
+  const finished = items.filter((x) => x.kind === "done");
+  const tasks = live.map((x) => {
+    const tk = x.tk;
     const p = Math.max(0, Math.min(100, Number(tk.progress) || 0));
+    const head = x.kind === "active"
+      ? '<span class="tk-p">' + p + "%</span>"
+      : '<span class="tk-k ' + x.kind + '">' + KIND_BADGE[x.kind] + "</span>";
+    const bar = x.kind === "active"
+      ? '<div class="tk-bar"><i style="width:' + p + '%"></i></div>'
+      : '<div class="tk-bar k-' + x.kind + '"><i></i></div>';
     return '<div class="tk">' +
-      '<div class="tk-h"><span class="tk-t">' + esc(tk.title) + '</span><span class="tk-p">' + p + "%</span></div>" +
-      '<div class="tk-bar"><i style="width:' + p + '%"></i></div>' +
+      '<div class="tk-h"><span class="tk-t">' + esc(tk.title) + "</span>" + head + "</div>" +
+      bar +
       '<div class="tk-n"><span>' + esc(tk.note || "") + "</span>" +
-        '<button class="mini-copy" type="button" data-task="' + i + '">지시문</button></div>' +
+        '<button class="mini-copy" type="button" data-task="' + x.i + '">지시문</button></div>' +
     "</div>";
   }).join("");
+  const doneFold = finished.length
+    ? '<button class="tk-more" type="button" data-more="1" aria-expanded="false" aria-controls="tk-done-b">' +
+        "✅ 완료된 작업 " + finished.length + '건 보기<span class="chev" aria-hidden="true"></span></button>' +
+      '<div id="tk-done-b" hidden><ul class="tk-dl">' +
+        finished.map((x) => '<li><span class="ok" aria-hidden="true">✅</span><span><b>' + esc(x.tk.title) + "</b>" +
+          (x.tk.note ? " — " + esc(x.tk.note) : "") + "</span></li>").join("") +
+      "</ul></div>"
+    : "";
   const done = (m.completed || []).map((x) => "<li>" + esc(x) + "</li>").join("");
   const imp = (m.improve || []).map((x) => "<li>" + esc(x) + "</li>").join("");
 
@@ -1175,8 +1222,8 @@ function memberHTML() {
         '<div class="bds">' + conn + "</div>" +
       "</div>" +
       '<div class="c2">' +
-        '<div class="mc-h">진행 중인 업무 <span class="cnt">' + (m.current || []).length + "</span></div>" +
-        (tasks || '<p class="row-note">진행 중인 업무가 없습니다.</p>') +
+        '<div class="mc-h">진행 중인 업무 <span class="cnt">' + live.length + "</span></div>" +
+        '<div class="tk-wrap">' + (tasks || '<p class="row-note">진행 중인 업무가 없습니다.</p>') + "</div>" + doneFold +
       "</div>" +
       '<div class="c3">' +
         '<div class="mc-h">문서 · 지시문</div>' +
@@ -1414,6 +1461,11 @@ function databarHTML() {
   const bc = meta.blogCounts || {};
   const ck = Array.isArray(meta.connectionKeys) ? meta.connectionKeys : ["github", "google", "naver"];
   const kv = (k, v) => v ? '<b>' + k + "</b><span>" + v + "</span>" : "";
+  const kinds = { active: 0, routine: 0, waiting: 0, done: 0 };
+  (DATA.members || []).forEach((mm) => (mm.current || []).forEach((tk) => { kinds[taskKind(tk)] += 1; }));
+  const liveTasks = kinds.active + kinds.routine + kinds.waiting;
+  const kindNote = " (진행 " + kinds.active + " · 상시 " + kinds.routine + " · 대기 " + kinds.waiting + ")" +
+    (kinds.done ? " · 완료 " + kinds.done : "");
   return '<button type="button" data-acc aria-expanded="false" aria-controls="databar-b">' +
       "데이터 기준 · 갱신 " + esc(stamp(meta.updatedAt)) + " · 작성 " + esc(meta.updatedBy || "-") +
       '<span class="chev" aria-hidden="true"></span></button>' +
@@ -1426,7 +1478,7 @@ function databarHTML() {
           : "불러오기 실패 · 새로고침해 주세요") +
       kv("자동 갱신", "화면이 보일 때 90초마다 최신 커밋 확인 · 바뀐 경우에만 다시 읽기(시간당 40회 상한)") +
       kv("갱신 시각", esc(stamp(meta.updatedAt)) + " · " + esc(meta.updatedBy || "-")) +
-      kv("인원·업무", "연동 " + esc(meta.connectedCount) + "/" + esc(meta.totalCount) + " · 활성 업무 " + esc(meta.activeTasks) + "건") +
+      kv("인원·업무", "연동 " + esc(meta.connectedCount) + "/" + esc(meta.totalCount) + " · 업무 " + liveTasks + "건" + kindNote) +
       kv("연동 항목", esc(ck.map((k) => (DATA.connections || {})[k] || k).join(" · "))) +
       kv("오늘 적립", esc(fmtNum(meta.todayPoints)) + "원 — " + esc(meta.todayPointsNote || "")) +
       (bc.published != null ? kv("블로그 편수", "발행 " + esc(bc.published) + "편(공개 " + esc(bc.public) + " · 서로이웃공개 " + esc(bc.neighbor) + ") · 임시저장 " + esc(bc.drafts) + "편 — " + esc(stamp(bc.asOf)) + " · " + esc(bc.note || "")) : "") +
@@ -1936,6 +1988,15 @@ document.addEventListener("click", (e) => {
   const tab = e.target.closest("[data-tab]");
   if (tab) { openTab(tab.dataset.tab, false); return; }
 
+  const more = e.target.closest("[data-more]");
+  if (more) {
+    const box = document.getElementById(more.getAttribute("aria-controls"));
+    const open = more.getAttribute("aria-expanded") === "true";
+    more.setAttribute("aria-expanded", String(!open));
+    if (box) box.hidden = open;
+    return;
+  }
+
   const m = e.target.closest("[data-m]");
   if (m) { selectMember(m.dataset.m, true); return; }
 
@@ -1950,8 +2011,15 @@ document.addEventListener("click", (e) => {
     const mm = DATA && DATA.members.filter((x) => x.id === S.sel)[0];
     const tk = mm && (mm.current || [])[Number(task.dataset.task)];
     if (mm && tk) {
-      copyText("[" + mm.name + "] " + tk.title + " — " + (Number(tk.progress) || 0) + "%\n메모: " + (tk.note || "없음") +
-        "\n이어서 진행하고, 끝나면 진행률과 결과를 office/data.json에 반영해줘.");
+      const k = taskKind(tk);
+      const state = k === "active" ? (Math.max(0, Math.min(100, Number(tk.progress) || 0)) + "%")
+        : k === "routine" ? "🔄 상시 가동" : k === "waiting" ? "⏳ 심사 대기" : "✅ 완료";
+      const tail = k === "active"
+        ? "\n이어서 진행하고, 끝나면 진행률과 결과를 office/data.json에 반영해줘."
+        : k === "routine" ? "\n이번 회차를 돌리고 결과를 office/data.json에 반영해줘."
+        : k === "waiting" ? "\n심사·회신 결과를 확인해서 office/data.json에 반영해줘."
+        : "\n끝난 일은 completed로 옮기고 current에서 지워줘.";
+      copyText("[" + mm.name + "] " + tk.title + " — " + state + "\n메모: " + (tk.note || "없음") + tail);
     }
     return;
   }
@@ -1972,8 +2040,15 @@ function doCopy(key) {
   if (key === "member") {
     const m = DATA && DATA.members.filter((x) => x.id === S.sel)[0];
     if (!m) return;
+    const line = (t, i) => {
+      const k = taskKind(t);
+      const state = k === "active" ? (Math.max(0, Math.min(100, Number(t.progress) || 0)) + "%")
+        : k === "routine" ? "🔄 상시 가동" : k === "waiting" ? "⏳ 심사 대기" : "✅ 완료";
+      return (i + 1) + ". " + t.title + " — " + state + (t.note ? " (" + t.note + ")" : "");
+    };
+    const live = (m.current || []).filter((t) => taskKind(t) !== "done");
     copyText("[" + m.name + "] 업무 지시\n담당: " + m.role + "\n현재 상태: " + (m.mood || "-") + "\n\n진행 중인 업무\n" +
-      (m.current || []).map((t, i) => (i + 1) + ". " + t.title + " — " + (Number(t.progress) || 0) + "%" + (t.note ? " (" + t.note + ")" : "")).join("\n") +
+      (live.length ? live.map(line).join("\n") : "(진행 중인 업무 없음)") +
       "\n\n요청 사항\n- ");
     return;
   }

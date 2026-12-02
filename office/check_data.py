@@ -36,6 +36,8 @@ REQUIRED_APPROVAL = ["id", "owner", "title", "detail", "urgency", "copyPrompt"]
 URGENCIES = ("긴급", "보통", "낮음")
 TONES = ("up", "wait", "neutral")
 DEFAULT_CONNECTION_KEYS = ["github", "google", "naver"]
+# 업무 상태(members[].current[].kind) — 없으면 active 로 본다(기존 자료 호환)
+TASK_KINDS = ("active", "routine", "waiting", "done")
 
 # 사무실 2(키링 하위부서)는 6명 이름이 키링1~4·브이1~2로 고정이다.
 KEYRING_NAMES = ("키링1", "키링2", "키링3", "키링4", "브이1", "브이2")
@@ -110,12 +112,40 @@ def check_file(path: Path) -> None:
     if not isinstance(members, list) or len(members) != want_count:
         errors.append(f"{name}: members 는 {want_count}명이어야 합니다 (현재 {len(members) if isinstance(members, list) else '형식 오류'})")
     conn_keys = connection_keys(data)
+    task_live = 0
     for m in members if isinstance(members, list) else []:
         mid = m.get("id", "?")
         for key in REQUIRED_MEMBER:
             if key not in m:
                 errors.append(f"{name}: {mid}: '{key}' 항목이 없습니다")
         names.add(str(m.get("name", "")))
+        tasks = m.get("current")
+        if not isinstance(tasks, list):
+            errors.append(f"{name}: {mid}: current 는 업무 배열이어야 합니다 (내용이 없으면 빈 배열 [])")
+        else:
+            for j, t in enumerate(tasks):
+                if not isinstance(t, dict):
+                    errors.append(f"{name}: {mid}: current[{j}]: 객체여야 합니다")
+                    continue
+                kind = str(t.get("kind") or t.get("type") or "active").strip().lower()
+                label = str(t.get("title") or f"current[{j}]")
+                if kind not in TASK_KINDS:
+                    errors.append(
+                        f"{name}: {mid}: '{label}' kind '{kind}' — active·routine·waiting·done 중 하나여야 합니다"
+                    )
+                    continue
+                if kind != "done":
+                    task_live += 1
+                pr = t.get("progress")
+                if pr is not None:
+                    if isinstance(pr, bool) or not isinstance(pr, (int, float)) or not (0 <= pr <= 100):
+                        errors.append(f"{name}: {mid}: '{label}' progress 는 0~100 숫자여야 합니다 (현재 {pr!r})")
+                    elif pr >= 100:
+                        warnings.append(
+                            f"{name}: {mid}: '{label}' progress 가 {pr}% 입니다 — 100%는 진행률이 아니라 완료 뜻으로 읽힙니다. 끝났으면 done, 심사·화신 대기는 waiting, 매일 도는 일은 routine 으로 kind 를 바꿔 주세요"
+                        )
+                elif kind == "active":
+                    warnings.append(f"{name}: {mid}: '{label}' 가 active 인데 progress 가 없습니다 (0%로 보입니다)")
         desk = m.get("desk") or {}
         if not isinstance(desk, dict) or "x" not in desk or "y" not in desk:
             errors.append(f"{name}: {mid}: desk.x / desk.y 가 필요합니다")
@@ -151,6 +181,11 @@ def check_file(path: Path) -> None:
             )
 
     meta = data.get("meta", {})
+    meta_active = meta.get("activeTasks")
+    if isinstance(meta_active, int) and not isinstance(meta_active, bool) and meta_active != task_live:
+        warnings.append(
+            f"{name}: meta.activeTasks({meta_active}) 와 완료(done)를 뺀 업무 수({task_live})가 다릅니다"
+        )
     if not re.fullmatch(r"\d{4}-\d{2}-\d{2}T\d{2}:\d{2}(:\d{2})?(\+09:00|Z)?", str(meta.get("updatedAt", ""))):
         warnings.append(f"{name}: meta.updatedAt 은 2026-12-01T10:45:00+09:00 형식으로 적어 주세요")
     if not str(meta.get("updatedBy", "")).strip():

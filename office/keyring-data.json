@@ -2,15 +2,15 @@
   "meta": {
     "officeName": "키링 하위부서",
     "dept": "keyring",
-    "updatedAt": "2026-12-02T12:11:00+09:00",
-    "updatedBy": "키링1",
+    "updatedAt": "2026-12-02T14:05:00+09:00",
+    "updatedBy": "도킹1",
     "connectionKeys": [
       "github",
       "google"
     ],
     "connectedCount": 6,
     "totalCount": 6,
-    "activeTasks": 11,
+    "activeTasks": 16,
     "notice": "사무실 2는 키링 1·2·3·4와 브이 1·2, 6명 하위부서 화면입니다. 후보·초안은 GitHub office/keyring/ 과 Drive 키링-하위부서에만 두고, 개인정보는 이 파일에 넣지 않습니다.",
     "seedNote": "12-01 4인 시드에 이어 12-02 브이 1·2(파랑·보라)를 더해 6인용으로 확장했습니다. 6명 핫스팟은 6인용 배경 그림(1254×1254) 기준으로 도킹1이 다시 맞췄고, 이후 배경을 바꿀 때만 손댑니다.",
     "todayPoints": 0,
@@ -141,21 +141,21 @@
       "current": [
         {
           "title": "12-02 회의록·동기화 커밋",
-          "progress": 100,
+          "kind": "done",
           "note": "18:00 마감 · 저장소 도구 없는 환경에서 PDF만 올림 · 완료(2026-12-02 검수 반영)",
           "status": "완료"
         },
         {
           "title": "1차 제안서 취합",
-          "progress": 100,
+          "kind": "done",
           "note": "검수 판정(통과 3·보류 14·탈락 5) 반영 후 작성 · 완료(2026-12-02 검수 반영)",
           "status": "완료"
         },
         {
           "title": "GitHub 안건 보드 운영",
-          "progress": 100,
-          "note": "12-02 회의록 없음 · D-3 미이행 · 완료(2026-12-02 검수 반영)",
-          "status": "완료"
+          "kind": "routine",
+          "note": "매일 갱신 · 12-02 회의록 미작성(D-3 미이행)",
+          "status": "운영 중"
         }
       ],
       "completed": [
@@ -947,6 +947,12 @@
     }
   ],
   "workLog": [
+    {
+      "time": "12-02 14:05",
+      "who": "도킹1",
+      "what": "업무 상태 배지 분리 — 키링1 current 3건을 상시 1(GitHub 안건 보드 운영)·완료 2로 분류, 진행률 대신 배지 표시",
+      "result": "완료"
+    },
     {
       "time": "12-02 12:11",
       "who": "도킹1",
