@@ -7,7 +7,7 @@
 <meta name="description" content="도킹 1·2·3·4 통합 본부 사무실 대시보드">
 <meta name="theme-color" content="#f6f2ea">
 <title>도킹s 사무실 · 통합 본부</title>
-<link rel="preload" as="image" href="office-bg-d.webp" type="image/webp">
+<link rel="preload" as="image" href="office-bg-city-day.webp" type="image/webp" media="(min-width:1px)">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='88'%3E%F0%9F%A7%B8%3C/text%3E%3C/svg%3E">
 <style>
   /* ============================================================
@@ -155,6 +155,17 @@
   }
   .stage{position:relative;width:100%;border-radius:15px;overflow:hidden;background:#1b1916;isolation:isolate;--u:9px}
   .stage .bgimg{display:block;width:100%;height:100%;object-fit:cover;object-position:center;user-select:none;-webkit-user-drag:none}
+  /* 도심 뷰 3종(낮·노을·야경) 레이어 — 시간대에 따라 부드럽게 크로스페이드 */
+  .bglayer{position:absolute;inset:0;z-index:0}
+  .bglayer .bg-city{position:absolute;inset:0;opacity:0;transition:opacity .9s ease}
+  .stage[data-tod="morning"] .bg-city[data-tod="day"],
+  .stage[data-tod="day"] .bg-city[data-tod="day"],
+  .stage[data-tod="sunset"] .bg-city[data-tod="sunset"],
+  .stage[data-tod="night"] .bg-city[data-tod="night"]{opacity:1}
+  /* 아침은 낮 그림에 은은한 아침빛 필터 */
+  .stage[data-tod="morning"] .bg-city[data-tod="day"]{filter:brightness(1.035) saturate(.92) sepia(.10)}
+  html[data-dept="keyring"] .bglayer{display:none}
+  html[data-dept="pickle"] #bgimg{display:none}
 
   /* 말풍선 토글 */
   .tg{
@@ -500,6 +511,15 @@
   /* 온실(사무실 2)은 유리창이 밝아 밤을 조금 더 깊게 */
   html[data-dept="keyring"] .stage[data-tod="night"] .wsh.n{opacity:.97}
   .stage[data-tod="night"] .wsh.nw{opacity:1}
+  /* 도심 사진은 자체 조명이 이미 있어 워시를 옅게 — 사무실 2(온실)는 그대로 */
+  html[data-dept="pickle"] .stage[data-tod="morning"] .wsh.m{opacity:.50}
+  html[data-dept="pickle"] .stage[data-tod="day"] .wsh.d{opacity:.42}
+  html[data-dept="pickle"] .stage[data-tod="sunset"] .wsh.s{opacity:.38}
+  html[data-dept="pickle"] .stage[data-tod="night"] .wsh.n{opacity:.46}
+  html[data-dept="pickle"] .stage[data-tod="night"] .wsh.nw{background:
+      radial-gradient(26% 20% at 34% 16%, rgba(255,186,112,.22), rgba(255,186,112,0) 74%),
+      radial-gradient(30% 18% at 57% 13%, rgba(255,178,98,.20), rgba(255,178,98,0) 74%),
+      radial-gradient(26% 16% at 46% 25%, rgba(255,168,96,.15), rgba(255,168,96,0) 74%)}
 
   /* 시간대 전용 모션 묶음 */
   .fx .tw{position:absolute;inset:0;display:none}
@@ -545,15 +565,47 @@
     filter:blur(calc(var(--u) * .7));
     animation:beamPulse var(--dur,12s) ease-in-out var(--dly,0s) infinite}
   .fx-lp{aspect-ratio:1;transform:translate(-50%,-50%) scaleY(var(--tilt,.55)) rotate(var(--rot,0deg))}
-  .fx-disc{position:absolute;inset:0;border-radius:50%;animation:spin 2.9s linear infinite;
-    background:none;box-shadow:0 0 calc(var(--u) * 1.1) rgba(255,214,150,.16)}
+  .fx-disc{position:absolute;inset:0;border-radius:50%;animation:spin 3.4s linear infinite;
+    background:repeating-radial-gradient(circle at 50% 50%, rgba(255,252,238,.05) 0 .5%, rgba(255,252,238,0) .7% 1.9%);
+    box-shadow:0 0 calc(var(--u) * 1.1) rgba(255,214,150,.16)}
   .fx-disc::after{content:"";position:absolute;inset:0;border-radius:50%;mix-blend-mode:screen;
-    background:conic-gradient(from 0deg,rgba(255,255,255,0),rgba(255,252,238,.34) 20deg,rgba(255,252,238,0) 54deg,rgba(255,255,255,0) 172deg,rgba(255,252,238,.22) 198deg,rgba(255,255,255,0) 232deg)}
-  .fx-disc i{position:absolute;left:calc(50% - .5px);top:6%;width:1.5px;height:44%;border-radius:1px;
-    background:linear-gradient(180deg,rgba(255,252,238,.85),rgba(255,250,232,0));transform-origin:50% 100%;mix-blend-mode:screen}
+    background:conic-gradient(from 0deg,rgba(255,255,255,0),rgba(255,252,238,.52) 20deg,rgba(255,252,238,0) 56deg,rgba(255,255,255,0) 170deg,rgba(255,252,238,.36) 198deg,rgba(255,255,255,0) 236deg)}
+  .fx-disc i{position:absolute;left:calc(50% - .5px);top:13%;width:1.5px;height:36%;border-radius:1px;
+    background:linear-gradient(180deg,rgba(255,252,238,.55),rgba(255,250,232,0));transform-origin:50% 100%;mix-blend-mode:screen;filter:blur(.4px)}
   .fx-note{font-size:calc(var(--u) * 2.4);line-height:1;font-weight:700;color:rgba(255,250,236,.95);
     text-shadow:0 0 calc(var(--u) * 1.6) rgba(255,214,150,.95);
     animation:noteUp var(--dur,7s) ease-in-out var(--dly,0s) infinite}
+
+  /* ── ② 대형 어항: 물빛 글로우 · 수면 물결 · 기포 ───────────────── */
+  .aq{position:absolute;inset:0;overflow:hidden}
+  .aq-water{position:absolute;inset:0;mix-blend-mode:screen;animation:aqGlow 9.4s ease-in-out infinite;
+    background:
+      radial-gradient(42% 40% at 24% 54%, rgba(118,232,255,.34), rgba(96,206,255,0) 72%),
+      radial-gradient(38% 32% at 60% 42%, rgba(150,244,255,.24), rgba(120,220,255,0) 74%),
+      linear-gradient(184deg, rgba(176,242,255,.22), rgba(28,116,196,.05) 64%)}
+  .aq-cau{position:absolute;inset:-14%;mix-blend-mode:screen;opacity:.15;filter:blur(calc(var(--u) * .26));
+    background:repeating-linear-gradient(114deg,
+      rgba(255,255,255,.55) 0 .5%, rgba(255,255,255,0) 1.2% 3.4%,
+      rgba(188,250,255,.42) 3.9% 4.4%, rgba(255,255,255,0) 5.1% 7.8%);
+    animation:cauShift 17s linear infinite}
+  .aq-cau.c2{opacity:.10;animation-duration:23s;animation-direction:reverse;
+    background:repeating-linear-gradient(103deg,
+      rgba(226,255,255,.55) 0 .6%, rgba(255,255,255,0) 1.5% 4.6%, rgba(255,255,255,.32) 5.2% 5.7%, rgba(255,255,255,0) 6.4% 9.4%)}
+  .aq-bub{position:absolute;border-radius:50%;
+    background:radial-gradient(circle at 36% 30%, rgba(255,255,255,.72), rgba(228,250,255,.34) 42%, rgba(196,240,255,.10) 68%, rgba(170,230,255,0) 100%);
+    box-shadow:inset 0 0 calc(var(--u) * .07) rgba(255,255,255,.65), 0 0 calc(var(--u) * .4) rgba(170,238,255,.36);
+    animation:bubUp var(--dur,7s) linear var(--dly,0s) infinite}
+  .aq-surf{position:absolute;left:8.2%;top:35.6%;width:18%;height:1.4%;
+    transform:translate(-50%,-50%) rotate(-18.4deg);mix-blend-mode:screen;
+    filter:blur(calc(var(--u) * .3));opacity:.3;
+    background:linear-gradient(90deg, rgba(255,255,255,0), rgba(238,254,255,.5) 16%, rgba(188,246,255,.12) 38%, rgba(255,255,255,.42) 60%, rgba(255,255,255,0));
+    background-size:230% 100%;background-position:0 0;
+    animation:surfFlow 11s ease-in-out infinite}
+
+  /* ── ① 스피커 우퍼 미세 진동 ────────────────────────────────── */
+  .fx-woof{position:absolute;border-radius:50%;mix-blend-mode:screen;transform:translate(-50%,-50%);
+    box-shadow:0 0 0 calc(var(--u) * .1) rgba(255,224,172,.5), inset 0 0 calc(var(--u) * .6) rgba(255,206,140,.22);
+    opacity:0;animation:woofPulse var(--dur,1.6s) ease-out var(--dly,0s) infinite}
 
   /* 캐릭터 상태 미니 배지 — 얼굴을 가리지 않는 우측 어깨 위 */
   .bdg{transform:translate(0,-50%);display:inline-flex;align-items:center;gap:calc(var(--u) * .34);
@@ -621,6 +673,19 @@
     100%{opacity:0;transform:translate(calc(-50% - var(--u) * 1.1),calc(-50% - var(--u) * 10)) scale(1.06) rotate(-5deg)}}
   @keyframes bdgBob{0%,100%{transform:translate(0,-50%)}50%{transform:translate(0,calc(-50% - var(--u) * .3))}}
   @keyframes beamPulse{0%,100%{opacity:calc(var(--o, .18) * .65)}50%{opacity:var(--o, .18)}}
+  @keyframes aqGlow{0%,100%{opacity:.30}50%{opacity:.47}}
+  @keyframes cauShift{from{transform:translateX(-2.6%)}to{transform:translateX(2.6%)}}
+  @keyframes surfFlow{0%,100%{background-position:0% 0;opacity:.32}50%{background-position:100% 0;opacity:.58}}
+  @keyframes bubUp{
+    0%{opacity:0;transform:translate(0,0) scale(.55)}
+    10%{opacity:.9}
+    50%{opacity:.85;transform:translate(calc(var(--u) * var(--sw,.5)),calc(var(--u) * var(--rise,-18) * .52)) scale(.94)}
+    84%{opacity:.6}
+    100%{opacity:0;transform:translate(calc(var(--u) * var(--sw,.5) * 1.5),calc(var(--u) * var(--rise,-18))) scale(1.02)}}
+  @keyframes woofPulse{
+    0%{opacity:.4;transform:translate(-50%,-50%) scale(.9)}
+    55%{opacity:.14}
+    100%{opacity:0;transform:translate(-50%,-50%) scale(1.16)}}
 
   @media (max-width:600px){
     .todbar{top:7px;left:7px;padding:2px;gap:1px}
@@ -670,8 +735,12 @@
     .tag{font-size:9.2px;padding:1px 6px 1px 5px;gap:4px;transform:translate(-50%,1px)}
     .tag i{width:5px;height:5px}
     /* 6인용 무대에서는 말풍선이 위 캐릭터 얼굴까지 덮지 않도록 이름·상태를 한 줄로 납작하게 */
-    .bub{max-width:none;padding:3px 8px 4px;border-radius:10px;flex-direction:row;align-items:center;gap:5px}
-    .bub-n,.bub-t{font-size:8.8px;white-space:nowrap}
+    .bub{max-width:min(64vw,240px);padding:1px 6px 2px;border-radius:9px;flex-direction:row;align-items:center;gap:4px;
+      transform:translate(-50%,calc(-100% - 3px))}
+    .bub::after{width:7px;height:7px;bottom:-3px}
+    .bub-n,.bub-t{font-size:7.8px;line-height:1.2;white-space:nowrap}
+    .bub-n i{width:5px;height:5px}
+    .bub-t{display:block;max-width:6.6em;overflow:hidden;text-overflow:ellipsis}
 
     .foot{gap:6px;padding:8px 2px 1px}
     .members{gap:5px;flex:1 1 100%}
@@ -756,8 +825,13 @@
   <div class="ticker" id="ticker"></div>
 
   <section class="stagecard">
-    <div class="stage" id="stage" style="aspect-ratio:1403 / 1121">
-      <img class="bgimg" id="bgimg" src="office-bg-d.webp" alt="빨강·주황·노랑·초록 도킹 1·2·3·4가 조명이 켜진 다락방 사무실에서 각자 책상에 앉아 일하는 모습" width="1403" height="1121" fetchpriority="high" decoding="async">
+    <div class="stage" id="stage" style="aspect-ratio:1672 / 941">
+      <div class="bglayer" id="bglayer">
+        <img class="bgimg bg-city" data-tod="day" src="office-bg-city-day.webp" alt="빨강·주황·노랑·초록 도킹 1·2·3·4가 도심이 내려다보이는 사무실에서 각자 책상에 앉아 일하는 낮 풍경" width="1672" height="941" fetchpriority="high" decoding="async">
+        <img class="bgimg bg-city" data-tod="sunset" src="office-bg-city-sunset.webp" alt="" width="1672" height="941" loading="lazy" decoding="async">
+        <img class="bgimg bg-city" data-tod="night" src="office-bg-city-night.webp" alt="" width="1672" height="941" loading="lazy" decoding="async">
+      </div>
+      <img class="bgimg" id="bgimg" src="office-bg-keyring6.webp" alt="" width="1254" height="1254" decoding="async">
       <div class="fx" id="fx" aria-hidden="true">
         <div class="wsh m"></div><div class="wsh d"></div><div class="wsh s"></div><div class="wsh n"></div><div class="wsh nw"></div>
         <div class="fxset" id="fxset"></div>
@@ -805,9 +879,9 @@ const DEPTS = {
   pickle: {
     data: "./data.json",
     hash: "office",
-    bg: "office-bg-d.webp",
-    w: 1403, h: 1121, ratio: "1403 / 1121",
-    bgAlt: "빨강·주황·노랑·초록 도킹 1·2·3·4가 조명이 켜진 다락방 사무실에서 각자 책상에 앉아 일하는 모습",
+    bg: "office-bg-city-day.webp",
+    w: 1672, h: 941, ratio: "1672 / 941",
+    bgAlt: "빨강·주황·노랑·초록 도킹 1·2·3·4가 도심이 내려다보이는 사무실에서 각자 책상에 앉아 일하는 낮 풍경",
     icon: "🧸", name: "도킹s 사무실", sub: "통합 본부",
     title: "도킹s 사무실 · 통합 본부",
     hint: "캐릭터나 이름표를 눌러 상세 카드 열기",
@@ -1025,7 +1099,11 @@ function overlayHTML() {
       ' aria-label="' + esc(m.name) + " 상세 카드 열기" + '"' +
       ' style="left:' + h.x + "%;top:" + h.y + "%;width:" + h.w + "%;height:" + h.h + "%;--c:" + esc(m.color) + '"></button>';
     if (S.bubbles) {
-      out += '<div class="bub" style="left:' + cx + "%;top:" + h.y + "%;--c:" + esc(m.color) + '">' +
+      /* m.bub 로 말풍선 꼬리 좌표를 직접 준 경우 그 자리에 띄운다(얼굴·노트북 침범 방지) */
+      const bp = m.bub && isFinite(m.bub.x) && isFinite(m.bub.y) ? m.bub : null;
+      const bx = bp ? Number(bp.x) : cx;
+      const by = bp ? Number(bp.y) : h.y;
+      out += '<div class="bub" style="left:' + bx + "%;top:" + by + "%;--c:" + esc(m.color) + '">' +
         '<span class="bub-n"><i aria-hidden="true"></i>' + esc(m.name) + "</span>" +
         '<span class="bub-t">' + esc(m.mood || "") + "</span></div>";
     } else {
@@ -1379,12 +1457,14 @@ const n2 = (v) => Math.round(v * 100) / 100;
 const U = (v) => "calc(var(--u)*" + n2(v) + ")";
 
 function kstHour() { return new Date(Date.now() + KST).getUTCHours(); }
+/* KST 분 단위 — 자동 모드는 06:00 / 10:00 / 16:30 / 19:00 경계로 배경을 바꾼다 */
 function autoTod() {
-  const h = kstHour();
-  if (h >= 6 && h < 10) return "morning";
-  if (h >= 10 && h < 17) return "day";
-  if (h >= 17 && h < 20) return "sunset";
-  return "night";
+  const d = new Date(Date.now() + KST);
+  const m = d.getUTCHours() * 60 + d.getUTCMinutes();
+  if (m >= 360 && m < 600) return "morning";    /* 06:00~09:59 낮 그림 + 아침빛 */
+  if (m >= 600 && m < 990) return "day";        /* 10:00~16:29 */
+  if (m >= 990 && m < 1140) return "sunset";    /* 16:30~18:59 */
+  return "night";                              /* 19:00~05:59 */
 }
 function todNow() { return S.tod === "auto" ? autoTod() : S.tod; }
 function applyTod() {
@@ -1445,80 +1525,135 @@ function fxLP(x, y, w, tilt, rot) {
     ";--rot:" + rot + 'deg"><span class="fx-disc"><i></i></span></span>';
 }
 
-/* ── 사무실 1 · 피클 본부 ── */
+/* ── 사무실 1 · 피클 본부 — 도심 뷰(낮·노을·야경) 위 정밀 모션 ──
+   좌표는 배경 1672×941 원본을 1% 격자로 직접 재서 넣었다.
+   · LP 플래터 (93.7, 52.9) · 우퍼 3개 · 어항 수면선 y=40.2→30.2 · 책상 램프 4개 · 노트북 화면 4개 */
+function fxWoof(x, y, w, dur, dly) {
+  const h = w * (1672 / 941);          /* 화면에서 정원이 되도록 세로 보정 */
+  return '<span class="fx-woof" style="left:' + n2(x) + "%;top:" + n2(y) + "%;width:" + n2(w) +
+    "%;height:" + n2(h) + "%;--dur:" + dur + "s;--dly:" + dly + 's"></span>';
+}
+/* 어항: 수조 영역 클립 → 물빛·물결무늬·기포 */
+function fxAquarium() {
+  const poly = "polygon(0% 40.2%, 16.6% 30.2%, 16.6% 42.6%, 0% 62.6%)";
+  let bub = "";
+  for (let i = 0; i < 15; i++) {
+    const x = 1.3 + i * 0.98;
+    const yb = 62.6 - 1.205 * x - 1.0;                 /* 수조 바닥 바로 위에서 출발 */
+    const rise = -(22.4 - 0.602 * x - 2.2);            /* 수면 바로 아래까지 */
+    const sz = 0.44 + (i % 4) * 0.16;
+    const dur = 6.6 + (i % 5) * 1.15;
+    const dly = (i * 1.43) % 7.4;
+    const sw = (i % 2 ? 0.55 : -0.5) + (i % 3) * 0.12;
+    bub += '<span class="aq-bub" style="left:' + n2(x) + "%;top:" + n2(yb) + "%;width:" + U(sz) +
+      ";height:" + U(sz) + ";--rise:" + n2(rise) + ";--sw:" + n2(sw) + ";--dur:" + n2(dur) +
+      "s;--dly:" + n2(dly) + 's"></span>';
+  }
+  return '<span class="aq" style="clip-path:' + poly + ';-webkit-clip-path:' + poly + '">' +
+    '<span class="aq-water"></span><span class="aq-cau"></span><span class="aq-cau c2"></span>' +
+    bub + "</span>" + '<span class="aq-surf"></span>';
+}
 function fxPickle() {
   const alw = [
-    /* 미니바 — 따뜻한 펜던트 조명 글로우 */
-    fxGlow(51.5, 13.2, 34, 27, .20, "255,194,116", 8, 0),
-    fxGlow(50.5, 10, 22, 12, .16, "255,184,104", 7.2, .8),
-    /* 잔·병 반짝임 */
-    fxSpark(44.0, 9.2, 2.2, 5.4, .4),
-    fxSpark(49.8, 7.2, 1.9, 6.2, 2.0),
-    fxSpark(55.4, 9.8, 2.1, 5.8, 3.3),
-    fxSpark(59.8, 13.3, 1.7, 6.6, 1.1),
-    fxSpark(61.5, 17.0, 1.6, 7.2, 4.1),
-    /* 바 앞 은은한 김·빛 흔들림 */
-    fxGlow(52.5, 26.4, 27, 8, .13, "255,234,206", 10, 0, "fx-drift"),
-    fxGlow(54.5, 24.6, 18, 6, .11, "255,212,148", 6.4, 1.1, "fx-flick"),
-    /* 우측 LP 턴테이블 — 플래터(검은 판) 중심에 정확히 — 회전 + 음표 */
-    fxLP(79.83, 33.36, 5.49, .57, -10),
-    fxNote(77.3, 30.6, "♪", 6.8, 0),
-    fxNote(80.9, 31.5, "♫", 7.8, 2.2, 2.2),
-    fxNote(78.9, 29.3, "♪", 8.4, 4.4, 2.0),
-    /* 책상 모니터 — 화면 빛 깜빡임 */
-    fxScreen(45.3, 45.9, 6.2, 5.4, .30, 6.6, 0),
-    fxScreen(62.0, 41.2, 5.6, 3.6, .26, 7.2, 1.4),
-    fxScreen(27.0, 67.2, 6.0, 4.8, .27, 6.9, .7),
-    fxScreen(35.8, 66.0, 5.4, 4.4, .24, 7.6, 2.3),
-    fxScreen(31.5, 62.2, 4.6, 3.4, .22, 8.2, 3.8),
-    fxScreen(69.4, 61.1, 5.4, 4.6, .27, 6.2, 3.1),
-    /* 실내 공기 중 따뜻한 빛 먼지 */
-    fxDust(29, 42, .72, 23, 0, 2.6, -3.2),
-    fxDust(37, 57, .60, 26, 3.4, -2.2, -2.4),
-    fxDust(47, 69, .66, 21, 6.2, 2.8, -3.6),
-    fxDust(58, 50, .58, 27, 1.6, -2.6, -3),
-    fxDust(66, 72, .62, 24, 8.4, 2.2, -2.8),
-    fxDust(24, 66, .56, 28, 4.8, 2.4, -3.4),
-    fxDust(74, 44, .60, 22, 2.2, -2.4, -3),
-    fxDust(43, 31, .54, 25, 7.2, 2.2, -2.6)
+    /* ── ① 오른쪽 아래 LP 턴테이블 & 스피커 ── */
+    fxGlow(93.7, 52.9, 9.8, 7.2, .10, "255,206,150", 6.8, 0, "fx-flick"),
+    fxLP(93.7, 52.9, 5.2, .40, -3),
+    fxNote(91.8, 49.9, "♪", 7.4, 0, 2.2),
+    fxNote(94.6, 48.8, "♫", 8.2, 2.4, 2.0),
+    fxNote(92.9, 47.3, "♪", 9.0, 4.8, 1.8),
+    fxWoof(86.75, 53.45, 2.35, 1.55, 0),
+    fxWoof(87.10, 48.15, 2.10, 1.70, .55),
+    fxWoof(97.50, 72.60, 3.45, 1.45, .30),
+
+    /* ── ② 왼쪽 대형 어항 ── */
+    fxAquarium(),
+
+    /* ── ③ 오른쪽 미니바 — 선반 LED·유리병 반짝임·펜던트 ── */
+    fxGlow(84.8, 7.6, 8.2, 3.4, .22, "255,204,138", 7.8, 0),
+    fxGlow(85.0, 17.8, 8.6, 3.4, .24, "255,204,138", 7.2, .5),
+    fxGlow(84.6, 27.7, 10.0, 3.6, .24, "255,204,138", 8.2, 1.0),
+    fxGlow(77.3, 12.8, 7.8, 7.2, .24, "255,198,126", 7.4, .3),
+    fxGlow(79.0, 31.4, 17.0, 7.6, .12, "255,192,120", 9.2, 0, "fx-sway"),
+    fxSpark(82.3, 11.4, 2.0, 5.6, .4),
+    fxSpark(85.4, 10.2, 1.8, 6.4, 2.1),
+    fxSpark(88.2, 12.4, 2.1, 5.9, 3.4),
+    fxSpark(82.9, 19.4, 1.8, 6.8, 1.2),
+    fxSpark(86.3, 21.0, 2.0, 6.2, 3.0),
+    fxSpark(88.8, 19.8, 1.7, 7.2, 4.4),
+    fxSpark(80.6, 28.8, 1.9, 6.6, .8),
+    fxSpark(84.4, 30.4, 2.0, 6.0, 2.8),
+    fxSpark(87.6, 29.2, 1.7, 7.0, 4.0),
+    fxSpark(89.4, 31.4, 1.6, 7.6, 5.2),
+
+    /* ── ③ 갤러리 액자 조명(숨쉬기) ── */
+    fxHalo(75.0, 18.9, 5.0, 8.8, .11, 8.6, 0),
+    fxHalo(96.6, 32.8, 9.8, 26.0, .07, 11.5, 1.2),
+    fxHalo(7.2, 12.6, 6.4, 7.6, .07, 12.0, 0),
+    fxHalo(13.6, 8.6, 5.2, 5.6, .06, 14.0, 2.4),
+
+    /* ── 책상 스탠드 4개 — 은은한 숨쉬기 ── */
+    fxHalo(41.5, 39.2, 4.6, 4.2, .22, 6.6, 0),
+    fxHalo(66.4, 38.5, 4.6, 4.2, .22, 7.2, .9),
+    fxHalo(25.9, 69.7, 4.8, 4.4, .22, 6.9, 1.7),
+    fxHalo(61.0, 71.1, 4.8, 4.4, .22, 7.5, .4),
+
+    /* ── ④ 노트북 화면 빛 반사 4대 ── */
+    fxScreen(36.6, 43.1, 3.6, 3.4, .30, 6.6, 0),
+    fxScreen(62.2, 43.2, 3.8, 3.6, .28, 7.2, 1.4),
+    fxScreen(34.0, 71.3, 6.8, 4.6, .27, 6.9, .7),
+    fxScreen(66.4, 73.8, 8.0, 5.0, .26, 7.6, 2.3),
+
+    /* 실내 공기 중 먼지 */
+    fxDust(31, 40, .66, 24, 0, 2.6, -3.2),
+    fxDust(48, 50, .58, 27, 3.4, -2.2, -2.4),
+    fxDust(57, 44, .62, 22, 6.2, 2.8, -3.4),
+    fxDust(70, 58, .56, 26, 1.6, -2.4, -3.0),
+    fxDust(20, 52, .60, 25, 8.4, 2.2, -2.6)
   ];
   const morning = [
-    /* 왼쪽 창으로 들어오는 상쾌한 빛줄기 */
-    fxBeam(7, 32, 3.6, 62, 24, .26, 14, 0),
-    fxBeam(10, 34, 2.6, 56, 20, .19, 12, 1.4),
-    fxBeam(4.6, 40, 2.2, 46, 27, .16, 16, .6),
-    fxGlow(9, 40, 28, 36, .19, "255,222,166", 9, 0, "fx-drift")
+    /* 큰 창으로 스며드는 아침 햇살 */
+    fxGlow(44, 15, 60, 32, .15, "255,228,180", 12, 0, "fx-drift"),
+    fxGlow(20, 26, 34, 26, .09, "255,214,158", 10, 1.4, "fx-sway"),
+    fxGlow(88, 22, 20, 22, .07, "255,206,146", 13, .8, "fx-sway")
   ];
   const day = [
-    fxGlow(69.2, 20, 13, 19, .15, "236,246,255", 9, 0),
-    fxSpark(69.0, 18.0, 1.6, 8, 0),
-    fxSpark(70.4, 24.0, 1.4, 9, 3)
+    fxGlow(44, 6, 34, 12, .11, "255,252,234", 10, 0, "fx-drift"),
+    fxGlow(66, 12, 22, 16, .08, "236,246,255", 12, 1.6, "fx-sway")
   ];
   const sunset = [
-    /* 오른쪽 창으로 지는 해 — 따뜻한 선셋 글로우 */
-    fxGlow(69.4, 20, 15, 21, .40, "255,150,84", 7.6, 0),
-    fxGlow(69.0, 22, 8, 14, .26, "255,178,118", 5.6, 1.2),
-    fxGlow(58, 40, 32, 36, .12, "255,150,90", 10, .5, "fx-drift"),
-    fxGlow(20, 30, 30, 26, .10, "255,168,110", 12, 1.6, "fx-sway")
+    /* 창밖으로 지는 해 — 노을 글로우와 방 안으로 번지는 빛 */
+    fxGlow(60.35, 13.3, 11.5, 10.0, .40, "255,168,88", 7.2, 0),
+    fxGlow(60.35, 13.3, 4.8, 4.4, .30, "255,228,176", 5.4, .6),
+    fxSpark(59.4, 12.6, 2.0, 6.8, 1.2),
+    fxGlow(56, 26, 56, 40, .12, "255,142,74", 11, .4, "fx-drift"),
+    fxGlow(20, 30, 34, 30, .07, "255,168,110", 13, 1.6, "fx-sway")
   ];
   const night = [
-    /* 창밖 별빛 */
-    fxStar(67.2, 15.2, 1.0, 3.6, .2),
-    fxStar(68.6, 18.4, .8, 4.4, 1.4),
-    fxStar(70.4, 14.6, 1.1, 3.9, 2.2),
-    fxStar(69.8, 21.2, .9, 4.8, .8),
-    fxStar(67.8, 24.6, 1.0, 4.2, 3.0),
-    fxStar(71.0, 25.8, .8, 5.0, 1.8),
-    /* 아늑한 램프빛 */
-    fxGlow(34.2, 10.4, 9, 8, .34, "255,186,110", 6.4, 0),
-    fxGlow(26.4, 14.8, 8, 7, .30, "255,182,104", 7.0, .6),
-    fxGlow(11.2, 21.4, 8, 7, .28, "255,178,100", 6.8, 1.2),
-    fxGlow(86.8, 38.9, 11, 10, .34, "255,190,120", 7.4, .4),
-    fxGlow(76.6, 70.2, 8, 7, .26, "255,176,98", 6.6, 1.6),
-    fxGlow(56.3, 26.8, 8, 7, .22, "255,196,130", 7.2, .9),
-    /* 창문 달빛 줄기와 바닥 달빛 */
-    fxBeam(69, 27.5, 9, 34, 16, .12, 12, 0),
-    fxGlow(58, 52, 34, 26, .10, "180,214,255", 11, .5, "fx-drift")
+    /* 창밖 별빛 (원본 사진의 별자리 근처) */
+    fxStar(24.6, 4.2, 0.61, 3.8, .2),
+    fxStar(27.8, 2.6, 0.55, 4.6, 1.4),
+    fxStar(30.4, 5.6, 0.68, 4.0, 2.2),
+    fxStar(33.6, 3.1, 0.55, 4.9, .8),
+    fxStar(36.2, 6.2, 0.61, 4.2, 3.0),
+    fxStar(38.9, 2.2, 0.68, 5.0, 1.8),
+    fxStar(41.6, 4.6, 0.55, 4.4, 2.6),
+    fxStar(44.2, 1.9, 0.61, 5.2, 1.0),
+    fxStar(47.0, 3.4, 0.55, 4.2, 3.4),
+    fxStar(50.4, 5.2, 0.61, 4.8, 2.0),
+    fxStar(53.2, 2.6, 0.55, 5.4, .6),
+    fxStar(59.4, 1.8, 0.61, 4.6, 2.8),
+    fxStar(62.6, 3.6, 0.55, 5.0, 1.2),
+    fxStar(69.0, 4.8, 0.55, 4.4, 3.6),
+    /* 도시 불빛 번짐 */
+    fxGlow(46, 20, 46, 18, .10, "255,196,120", 9.5, 0, "fx-drift"),
+    /* 밤에 더 또렷해지는 램프·펜던트·액자 불빛 */
+    fxGlow(41.5, 39.2, 6.2, 5.6, .24, "255,196,124", 6.6, 0),
+    fxGlow(66.4, 38.5, 6.2, 5.6, .24, "255,196,124", 7.2, .7),
+    fxGlow(25.9, 69.7, 6.4, 5.8, .24, "255,192,120", 6.9, 1.4),
+    fxGlow(61.0, 71.1, 6.4, 5.8, .24, "255,196,124", 7.5, .3),
+    fxGlow(77.3, 12.8, 8.6, 8.0, .28, "255,198,126", 7.4, .3),
+    fxGlow(96.6, 32.8, 8.4, 8.0, .10, "255,176,110", 10, 1.0),
+    fxGlow(37, 47, 22, 8, .08, "255,180,110", 9, .5, "fx-sway")
   ];
   return alw.join("") +
     '<div class="tw tod-m">' + morning.join("") + "</div>" +
@@ -1691,10 +1826,12 @@ function applyDept() {
   $("#bsub").textContent = d.sub;
   $("#foothint").textContent = d.hint;
   const img = $("#bgimg");
-  img.src = d.bg;
-  img.alt = d.bgAlt;
-  img.width = d.w;
-  img.height = d.h;
+  if (S.dept !== "pickle") {          /* 피클 본부는 도심 뷰 3장 레이어가 그린다 */
+    img.src = d.bg;
+    img.alt = d.bgAlt;
+    img.width = d.w;
+    img.height = d.h;
+  }
   $("#stage").style.aspectRatio = d.ratio;
   $$("#depts button").forEach((b) => b.setAttribute("aria-pressed", String(b.dataset.dept === S.dept)));
   applyTod();
