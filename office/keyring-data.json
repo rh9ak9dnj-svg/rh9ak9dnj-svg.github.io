@@ -2,7 +2,7 @@
  "meta": {
   "officeName": "키링 하위부서",
   "dept": "keyring",
-  "updatedAt": "2026-12-02T12:13:00+09:00",
+  "updatedAt": "2026-12-02T12:11:00+09:00",
   "updatedBy": "도킹1",
   "connectionKeys": [
    "github",
@@ -605,7 +605,7 @@
   ]
  },
  "revenueBoard": {
-  "asOf": "2026-12-02T12:13:00+09:00",
+  "asOf": "2026-12-02T12:11:00+09:00",
   "note": "키링은 아직 첫 수익 전입니다. 확인된 값만 적고 추정 수익은 넣지 않습니다. 12-02 12:05 1차 검수 판정 반영.",
   "summary": {
    "domestic": "0원",
@@ -729,7 +729,7 @@
    "reviewer": "도킹1",
    "status": "통과 · 대표님 게시 승인 대기",
    "statusTone": "ok",
-   "updatedAt": "2026-12-02T12:13:00+09:00",
+   "updatedAt": "2026-12-02T12:11:00+09:00",
    "note": "심사 0·실효 5.3%·한국 정산 확인. 무료 1+유료 1로 시작"
   },
   {
@@ -739,7 +739,7 @@
    "reviewer": "도킹1",
    "status": "보류 · 배포 URL 404",
    "statusTone": "run",
-   "updatedAt": "2026-12-02T12:13:00+09:00",
+   "updatedAt": "2026-12-02T12:11:00+09:00",
    "note": "공개 URL·차별 기능 1개·무료/저가 플랜 + WonBack 무료 임베드 방향"
   },
   {
@@ -749,7 +749,7 @@
    "reviewer": "도킹1",
    "status": "보류 · Payoneer 확보 시",
    "statusTone": "run",
-   "updatedAt": "2026-12-02T12:13:00+09:00",
+   "updatedAt": "2026-12-02T12:11:00+09:00",
    "note": "30장 중 20장 이상을 도킹4 KDP·CF 자산에서 재활용"
   },
   {
@@ -759,7 +759,7 @@
    "reviewer": "도킹1",
    "status": "보류 · AI 표기 수정",
    "statusTone": "run",
-   "updatedAt": "2026-12-02T12:13:00+09:00",
+   "updatedAt": "2026-12-02T12:11:00+09:00",
    "note": "Hand Drawn·no AI generation 삭제 · 가격은 대표님 결재"
   },
   {
@@ -769,7 +769,7 @@
    "reviewer": "도킹1",
    "status": "보류 · Adobe와 중복",
    "statusTone": "wait",
-   "updatedAt": "2026-12-02T12:13:00+09:00",
+   "updatedAt": "2026-12-02T12:11:00+09:00",
    "note": "첫 지급 2개월+한 달 스킵. 지금은 Adobe 1곳만"
   },
   {
@@ -779,7 +779,7 @@
    "reviewer": "도킹1",
    "status": "보류 · 가입만",
    "statusTone": "wait",
-   "updatedAt": "2026-12-02T12:13:00+09:00",
+   "updatedAt": "2026-12-02T12:11:00+09:00",
    "note": "Awin·CJ 한국 적격 확인. 트래픽 생긴 뒤 본격화"
   },
   {
@@ -789,7 +789,7 @@
    "reviewer": "도킹1",
    "status": "탈락 3 · 보류 2",
    "statusTone": "wait",
-   "updatedAt": "2026-12-02T12:13:00+09:00",
+   "updatedAt": "2026-12-02T12:11:00+09:00",
    "note": "스마트스토어·OGQ·공모전 탈락, 위버딩·마플샵 보류(사유는 12-02 검수 문서)"
   },
   {
@@ -799,7 +799,7 @@
    "reviewer": "도킹1",
    "status": "탈락 · 한국 직접 정산 불가",
    "statusTone": "wait",
-   "updatedAt": "2026-12-02T12:13:00+09:00",
+   "updatedAt": "2026-12-02T12:11:00+09:00",
    "note": "Stripe 지원국 47개에 한국 없음 — 해외 법인 선행은 첫 매출 경로가 아님"
   },
   {
@@ -809,7 +809,7 @@
    "reviewer": "도킹1",
    "status": "보류 · 게이트·정산 미확인",
    "statusTone": "wait",
-   "updatedAt": "2026-12-02T12:13:00+09:00",
+   "updatedAt": "2026-12-02T12:11:00+09:00",
    "note": "10설치 게이트·한국 정산 문서 없음·$0.50 고정비"
   },
   {
@@ -819,7 +819,7 @@
    "reviewer": "도킹1",
    "status": "통과 · KDP 후보 5건 압축",
    "statusTone": "ok",
-   "updatedAt": "2026-12-02T12:13:00+09:00",
+   "updatedAt": "2026-12-02T12:11:00+09:00",
    "note": "확인값과 추정을 분리 표기. 5건 표로 재제출"
   },
   {
@@ -829,7 +829,7 @@
    "reviewer": "도킹1",
    "status": "통과 · 본부 응모 파이프라인 흡수",
    "statusTone": "ok",
-   "updatedAt": "2026-12-02T12:13:00+09:00",
+   "updatedAt": "2026-12-02T12:11:00+09:00",
    "note": "확정 0건. 응모 전 공식 페이지 마감 재확인 필수"
   },
   {
@@ -839,13 +839,13 @@
    "reviewer": "도킹1",
    "status": "보류 · 플랫폼 수치 필요",
    "statusTone": "wait",
-   "updatedAt": "2026-12-02T12:13:00+09:00",
+   "updatedAt": "2026-12-02T12:11:00+09:00",
    "note": "매출 0 원인은 노출 수치가 있어야 판정 가능"
   }
  ],
  "workLog": [
   {
-   "time": "12-02 12:13",
+   "time": "12-02 12:11",
    "who": "도킹1",
    "what": "1차 검수 판정을 keyring-data.json에 반영(reviewPipeline 12 · pendingApprovals 4 · deadlines 7)",
    "result": "완료"
