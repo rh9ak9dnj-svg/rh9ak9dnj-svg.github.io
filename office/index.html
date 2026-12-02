@@ -117,6 +117,7 @@
   }
   .btn:hover{background:#fdfaf5;border-color:#dbd1c1}
   .btn:active{transform:translateY(1px)}
+  .btn:disabled{opacity:.55;cursor:progress}
 
   /* ---------------- 3초 요약 ---------------- */
   .kpis{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-top:16px}
@@ -641,7 +642,7 @@
   @media (max-width:600px){
     .wrap{padding:0 12px}
     .live{padding:3px 7px;font-size:10.2px;gap:4px}
-    .live .lt{display:none}
+    .live .ts{font-size:10px}
     .top .wrap{gap:10px;padding-block:9px;min-height:0}
     .brand{font-size:15.5px}
     .brand em{display:none}
