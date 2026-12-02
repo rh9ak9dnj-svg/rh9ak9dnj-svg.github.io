@@ -1,8 +1,8 @@
 {
   "meta": {
     "officeName": "도킹s 사무실",
-    "updatedAt": "2026-12-02T15:00:00+09:00",
-    "updatedBy": "도킹3",
+    "updatedAt": "2026-12-02T18:50:00+09:00",
+    "updatedBy": "도킹2",
     "connectedCount": 4,
     "totalCount": 4,
     "activeTasks": 23,
@@ -307,7 +307,7 @@
         "y": 230
       },
       "role": "외주 · 디지털 상품 · 청약 모니터링",
-      "mood": "2호 노션 6종 게시 · 정산 대기",
+      "mood": "구조조정 확정 · Apify·노션·전환 집중",
       "areas": [
         "크몽 「킹서치」",
         "크티",
@@ -328,23 +328,23 @@
         {
           "title": "도킹2 1호 (프롬프트베이스)",
           "kind": "waiting",
-          "note": "12-02 13:42 14번 Abandoned Cart Recovery Sequence Pending 제출 · 13번 SEO Content Brief Pending — 빈 슬롯 0칸, 심사 1-36시간"
+          "note": "13·14번 Pending 심사 대기(14번까지만 유지 · 신규 양산 중단 확정)"
         },
         {
           "title": "도킹2 2호 (노션 마켓·정산)",
           "kind": "waiting",
-          "note": "12-02 09:40 South Korea(KRW) 재리셋 요청 메일 발송 · 답변 대기 · 1종 심사 대기"
+          "note": "6종 게시(1종 대기) · 12-02 09:40 한국(KRW) 재리셋 답변 대기 · B2B 유입 퍼널 집중"
         },
         {
           "title": "도킹2 3호 (Apify 데이터 수집)",
           "kind": "waiting",
-          "note": "액터 3종 유료화 완료 · 검증 최대 5영업일"
+          "note": "액터 3종 유료화 · 검증 최대 5영업일 · B2B ROI 크롤러 전환 집중"
         },
         {
           "title": "도킹2 4호 (스냅퓨즈 앱)",
           "kind": "active",
           "progress": 35,
-          "note": "Z Fold7 대기"
+          "note": "수익 트랙 중단 · Z Fold7 개인용 마무리(종결 방식 결재 대기)"
         },
         {
           "title": "도킹2 5호 (청약 리포트)",
@@ -358,16 +358,18 @@
         },
         {
           "title": "도킹2 7호 (크몽·크티 외주)",
-          "kind": "waiting",
-          "note": "크몽 38건(판매중 3) · 크티 35종 · 주문 0"
+          "kind": "active",
+          "progress": 40,
+          "note": "품목 확대 중단(크티 잔여 1건 후 종료) · 크몽 35건·전환 병목 개선 집중"
         },
         {
           "title": "도킹2 8호 (LaunchLint 브라우저 확장)",
           "kind": "waiting",
-          "note": "웹스토어 공개 v1.0.1($29 평생·$9 월) · 첫 결제 전"
+          "note": "추가 개발 중단 · v1.0.1($29/$9) 1개월 실험 후 철수"
         }
       ],
       "completed": [
+        "12-02 18:50 18:30 구조조정 총회 확정안 반영 — 프롬프트베이스(14번까지)·검로드·스냅퓨즈 수익·크몽/크티 확대·LaunchLint 추가개발 중단 및 Apify·노션·전환·B2B 퍼널 집중(action.md·office/data.json)",
         "12-02 13:42 프롬프트베이스 14번 'Abandoned Cart Recovery Sequence' $4.99 제출 완료 · Pending(3/3 Prompt Uploaded, 심사 1-36시간, 슬롯 2/2 Full)",
         "12-02 12:10 프롬프트베이스 13번 'SEO Content Brief From a Single Keyword' $4.99 제출 · Pending(심사 1-36시간, 슬롯 1/2)",
         "12-02 09:40 노션 Stripe 한국(KRW) 정산 재리셋 요청 메일 발송 (템플릿팀 티켓 스레드 · 답변 대기)",
