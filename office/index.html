@@ -404,6 +404,18 @@
   .pill.run{background:#edf3fb;color:#2f6396}
   .pill.pin{background:#fceeeb;color:#a8483a}
   .pill.mute{background:#f5f0e7;color:#8d8273}
+  /* 수익 보드 3색 상태 — 12-02 총회의 확정 */
+  .pill.cut{background:#f0ebe3;color:#8f8577}
+  .pill.cut::before{content:"✕";font-size:8.4px;font-weight:900;opacity:.72}
+  .pill.keep{background:#e9f6ef;color:#25785a}
+  .pill.keep::before{content:"●";font-size:8px}
+  .pill.new{background:#eceffa;color:#4a55a6}
+  .pill.new::before{content:"+";font-size:10px;font-weight:900}
+  .rlegend{display:flex;flex-wrap:wrap;align-items:center;gap:6px;margin:11px 2px 2px;font-size:10.8px;font-weight:700;color:#8b8172;line-height:1.6}
+  .rlegend .pill{font-size:10.2px}
+  .rlegend .lb{margin-left:2px}
+  .exp{margin-top:7px;font-size:11.6px;font-weight:600;color:#635a4d;line-height:1.55}
+  .exp b{font-size:9.6px;font-weight:900;letter-spacing:.05em;color:#a3957f;margin-right:5px}
   .own{display:inline-flex;align-items:center;gap:5px;font-size:10.8px;font-weight:800;color:#857a6b;white-space:nowrap}
   .own i{width:6px;height:6px;border-radius:50%;background:var(--c,#b8aa93);flex:none}
   .val{font-size:12.6px;font-weight:900;color:#3a342c;font-variant-numeric:tabular-nums;white-space:nowrap}
@@ -1304,13 +1316,15 @@ function panelAppr() {
   return head + rows;
 }
 
+const REV_STATE_CLASS = { "접음": "cut", "유지": "keep", "신규": "new" };
+function revStateClass(s) { return REV_STATE_CLASS[s] || ""; }
 function panelRev() {
   const rb = (DATA && DATA.revenueBoard) || {};
   const sum = rb.summary || {};
   const dom = Array.isArray(rb.domestic) ? rb.domestic : [];
   const glo = Array.isArray(rb.global) ? rb.global : [];
   const head = '<div class="phead"><h2>수익 보드</h2>' +
-    "<p>확인된 값만 적습니다. 정산 전 채널은 0원(준비중), 남은 단계는 관문으로 표시합니다.</p></div>";
+    "<p>12-02 총회의 확정판입니다. 접음·유지·신규 3색으로 나누고, 노출 지표는 제목을 눌러 펼칩니다. 확인된 값만 적습니다.</p></div>";
   const tiles = '<div class="rs">' +
     "<div><span>국내 판매·광고</span><b>" + esc(sum.domestic || "0원") + "</b><small>" +
       esc(sum.domesticNote || "크몽·크티 · 애드센스 · 쿠팡 파트너스") + "</small></div>" +
@@ -1318,14 +1332,24 @@ function panelRev() {
       esc(sum.globalNote || "어필리에이트 · 마켓 툴 · 출판") + "</small></div>" +
   "</div>" + (sum.line ? '<p class="rs-note">' + esc(sum.line) + "</p>" : "");
 
+  const count = { "접음": 0, "유지": 0, "신규": 0 };
+  dom.concat(glo).forEach((c) => { if (count[c.state] != null) count[c.state] += 1; });
+  const legend = '<div class="rlegend">' +
+    ["접음", "유지", "신규"].map((s) =>
+      '<span class="pill ' + revStateClass(s) + '">' + s + " " + count[s] + "</span>").join("") +
+    '<span class="lb">접음은 재개 조건만 남긴 트랙입니다.</span></div>';
+
   const card = (c) => {
     const tone = ["up", "wait", "run", "zero"].indexOf(c.tone) >= 0 ? c.tone : "mute";
+    const sc = revStateClass(c.state);
     return rowHTML({
       id: "rv-" + c.id,
       title: esc(c.name),
-      meta: ownerTag(c.owner) + '<b class="val">' + esc(c.value) + "</b>" +
+      meta: (sc ? '<span class="pill ' + sc + '">' + esc(c.state) + "</span>" : "") +
+        ownerTag(c.owner) + '<b class="val">' + esc(c.value) + "</b>" +
         (c.status ? '<span class="pill ' + tone + '">' + esc(c.status) + "</span>" : ""),
-      body: (c.valueNote ? '<p class="row-note">' + esc(c.valueNote) + "</p>" : "") +
+      body: (c.exposure ? '<p class="exp"><b>노출 지표</b>' + esc(c.exposure) + "</p>" : "") +
+        (c.valueNote ? '<p class="row-note">' + esc(c.valueNote) + "</p>" : "") +
         (c.metric ? '<p class="row-d">' + esc(c.metric) + "</p>" : "") +
         (c.gate ? '<p class="row-note"><b>관문</b> · ' + esc(c.gate) + "</p>" : "")
     });
@@ -1333,7 +1357,7 @@ function panelRev() {
   const group = (label, list) => '<div class="ghead">' + label + ' <span class="n">' + list.length + "채널</span></div>" +
     (list.length ? list.map(card).join("") : '<p class="empty">등록된 채널이 없습니다.</p>');
 
-  return head + tiles +
+  return head + tiles + legend +
     group("국내 · 원화", dom) + group("해외 · 달러", glo) +
     '<p class="row-note" style="margin-top:12px">기준 ' + esc(stamp(rb.asOf || (DATA.meta && DATA.meta.updatedAt))) +
       " · " + esc(rb.note || "") + "</p>";

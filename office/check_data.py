@@ -55,8 +55,10 @@ FORBIDDEN = [
 ]
 
 # 수익·트랙션 보드 한 채널에 반드시 있어야 하는 항목
-REQUIRED_REVENUE = ["id", "name", "owner", "value", "metric", "status", "tone", "gate"]
+REQUIRED_REVENUE = ["id", "name", "owner", "state", "value", "exposure", "metric", "status", "tone", "gate"]
 REVENUE_TONES = ("up", "wait", "zero", "neutral")
+# 12-02 총회의 확정 — 채널마다 접음·유지·신규 3색 상태를 적는다
+REVENUE_STATES = ("접음", "유지", "신규")
 # 마감 타임라인 한 건
 REQUIRED_DEADLINE = ["date", "dDay", "owner", "title", "detail"]
 # 검수 파이프라인 한 건
@@ -338,6 +340,10 @@ def check_revenue_board(name: str, data: dict, names: set[str]) -> None:
                     errors.append(f"{name}: revenueBoard.{group}[{i}]({cid}): '{key}' 값이 비었습니다")
             if c.get("tone") not in REVENUE_TONES:
                 errors.append(f"{name}: revenueBoard.{group}[{i}]({cid}): tone 은 up·wait·zero·neutral 중 하나입니다 (현재 {c.get('tone')!r})")
+            if c.get("state") not in REVENUE_STATES:
+                errors.append(f"{name}: revenueBoard.{group}[{i}]({cid}): state 는 접음·유지·신규 중 하나입니다 (현재 {c.get('state')!r})")
+            if len(str(c.get("exposure", "")).strip()) < 2:
+                errors.append(f"{name}: revenueBoard.{group}[{i}]({cid}): exposure(노출 지표)를 한 줄 적어 주세요")
             if names and str(c.get("owner", "")) not in names:
                 warnings.append(f"{name}: revenueBoard.{group}[{i}]({cid}): owner '{c.get('owner')}' 가 members 의 이름과 다릅니다")
             if not re.search(r"\d", str(c.get("value", ""))):
