@@ -2,8 +2,8 @@
  "meta": {
   "officeName": "키링 하위부서",
   "dept": "keyring",
-  "updatedAt": "2026-12-02T11:29:50+09:00",
-  "updatedBy": "브이2",
+  "updatedAt": "2026-12-02T11:33:49+09:00",
+  "updatedBy": "키링3",
   "connectionKeys": [
    "github",
    "google"
@@ -240,7 +240,7 @@
     "y": 820
    },
    "role": "해외 디지털 상품 · 어필리에이트",
-   "mood": "해외 정산 경로 확인 중",
+   "mood": "열일 중 · 48시간 대규모 업데이트",
    "areas": [
     "해외 디지털 상품",
     "해외 어필리에이트",
@@ -252,6 +252,11 @@
     "google": true
    },
    "current": [
+    {
+     "title": "48시간 대규모 업데이트",
+     "progress": 10,
+     "note": "Etsy 카피·가격 재검토, Adobe 30장 구성 확정"
+    },
     {
      "title": "해외 상품 후보 10건 추리기",
      "progress": 30,
