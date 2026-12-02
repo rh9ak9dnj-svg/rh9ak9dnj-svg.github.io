@@ -1,8 +1,8 @@
 {
   "meta": {
     "officeName": "도킹s 사무실",
-    "updatedAt": "2026-12-02T14:49:20+09:00",
-    "updatedBy": "도킹1",
+    "updatedAt": "2026-12-02T15:05:00+09:00",
+    "updatedBy": "도킹4",
     "connectedCount": 4,
     "totalCount": 4,
     "activeTasks": 22,
@@ -527,8 +527,8 @@
         {
           "title": "도킹4 2호 (크리에이티브 패브리카)",
           "kind": "active",
-          "progress": 0,
-          "note": "스토어 신청 전 GitHub Pages 갤러리 필요"
+          "progress": 45,
+          "note": "포트폴리오 갤러리 3개 상품 라인 배포 완료(cf-portfolio) · 다음: 디자이너 스토어 입점 신청(대표님 계정·PayPal 확인)"
         },
         {
           "title": "도킹4 3호 (아마존 책 2호)",
@@ -543,6 +543,7 @@
         }
       ],
       "completed": [
+        "12-02 15:05 도킹4 2호 (크리에이티브 패브리카) 포트폴리오 갤러리 제작·배포 — GitHub Pages `cf-portfolio` 3개 상품 라인·57개 파일 스펙 시트·라이트박스 갤러리·가로 스크롤 0px(1440/390/360)·개인정보 0건",
         "12-02 14:32 KDP 2호 니치 분석·기획 초안 — 후보 3안 비교(카쿠로·킬러스도쿠·ADHD), 카쿠로 XL 1순위·$13.99·$5.09, 경쟁 22권 실측(07 문서)",
         "12-02 14:32 브이1 리포트 수치 오독 3건 정정 — sudoku 중앙리뷰 9→5~19(9는 순위)·activity 17→18·중앙가 $12→$9.99",
         "12-02 13:55 office/data.json 도킹4 항목 4대 규칙(routine·waiting·active) 반영 및 v3 완료 동기화",
