@@ -1,11 +1,11 @@
 {
   "meta": {
     "officeName": "도킹s 사무실",
-    "updatedAt": "2026-12-02T15:05:00+09:00",
-    "updatedBy": "도킹4",
+    "updatedAt": "2026-12-02T15:00:00+09:00",
+    "updatedBy": "도킹3",
     "connectedCount": 4,
     "totalCount": 4,
-    "activeTasks": 22,
+    "activeTasks": 23,
     "notice": "공개 페이지만 담당합니다. 계정·개인정보는 이 파일에 넣지 않고 통합본부 문서 링크로만 연결합니다.",
     "todayPoints": 3553,
     "todayPointsNote": "12-02 08:30~09:06 출석·앱테크 적립 (알라딘 +3,500 · 네이버페이 +43 · 지마켓 +10)",
@@ -424,13 +424,13 @@
         "x": 270,
         "y": 370
       },
-      "role": "글로벌 개발 툴 (VS Code · Figma)",
-      "mood": "1호 라이브 · 2호 게시 대기 · 3호 결재 대기",
+      "role": "글로벌 개발 툴 (VS Code · Figma · API · Framer)",
+      "mood": "1호 0.3.0 재배포 대기 · 2호 게시 대기 · 3호 배포 승인 대기 · 4호 명세 대기",
       "areas": [
-        "SnapCode Studio v0.2.0 (VS Code 마켓 라이브)",
-        "LocaleProof Pro v1.0.0 (Figma 플러그인)",
-        "글로벌 인보이스·영수증 파싱 API + MCP (전 세계 다국어·다통화, 설계)",
-        "MCP 서버 · RapidAPI 등록 준비"
+        "도킹3 1호 (VS코드 스니펫) SnapCode Studio v0.3.0 — 마켓 라이브 0.2.0 · 0.3.0 재배포 대기",
+        "도킹3 2호 (피그마 다국어 검수) LocaleProof Pro v1.0.0 — Figma Community 게시 대기",
+        "도킹3 3호 (인보이스 API) 글로벌 인보이스·영수증 파싱 API + MCP — 비EU 크로스보더 MVP 완성 · RapidAPI 등록 승인 대기",
+        "도킹3 4호 (프레이머 유료 플러그인) Framer + Creem 유료 플러그인 — 키링4 명세 12-03 18:00 대기"
       ],
       "connections": {
         "github": true,
@@ -440,27 +440,34 @@
       "current": [
         {
           "title": "도킹3 1호 (VS코드 스니펫)",
-          "kind": "active",
-          "progress": 30,
-          "note": "SnapCode 데스크톱 왕복 테스트 · 마켓 내려받기 25회(12-02 06:01 스캔) · 실결제 왕복 미확인 · 상세·스크린샷·리뷰 유도 보완"
+          "kind": "waiting",
+          "note": "SnapCode Studio v0.3.0 완성 · 테스트 142/142 · 마켓 갤러리 5장 폰트 깨짐 버그 수정 · All sizes·브랜드 프리셋 공유(Pro)·리뷰 유도 추가 · vsix 17파일 1.25MB · GitHub 푸시 → 마켓 0.3.0 재배포 승인 대기 · 실기 VS Code 5개 플로우 미검증 · 내려받기 26회·리뷰 0·결제 0(12-02 14:58 마켓 실측)"
         },
         {
           "title": "도킹3 2호 (피그마 다국어 검수)",
           "kind": "waiting",
-          "note": "LocaleProof Pro v1.0.0 영어 UI·Polar($19/$29) 실연동·139/139 검증 완료 · Figma 데스크톱 manifest id 교체 → 검수함 교차검수·승인 → Community 게시·심사 대기 · 10일 내 초기 리뷰 확보"
+          "note": "LocaleProof Pro v1.0.0 보강 완료 · 157/157(신규 18) · RTL 정렬·용어집 마스킹·말투·3언어 체험판·클레임 자동 대조 41항목 · 썸네일·리스팅 사실 오류 수정 · 패키지 9파일 214KB · Figma plugin id 교체 → 검수함 교차검수·승인 → Community 게시 대기"
         },
         {
           "title": "도킹3 3호 (인보이스 API)",
           "kind": "waiting",
-          "note": "설계 770줄 완료(미국·유럽 VAT·중국·아시아 다국어·다통화) · MVP 범위·RapidAPI 계정 결재 대기(12-01 12:58 카드) · 코드 착수 전"
+          "note": "비EU 크로스보더 인보이스 인테이크 MVP 완성 · pytest 175 · 실기동 크로스체크 20/20(uvicorn + MCP stdio·HTTP) · UBL·CII·Factur-X PDF·인도 GST 파서 · EU VAT 11개국 체크섬 · 무료 100건/월 + $29 Pro·원격 MCP·RapidAPI 계정 승인 대기"
         },
         {
-          "title": "도킹3 상시 (48시간 품질 점검)",
+          "title": "도킹3 4호 (프레이머 유료 플러그인)",
+          "kind": "waiting",
+          "note": "Framer + Creem 유료 플러그인 · 키링4 기능 명세(무료/유료 분리) 12-03 18:00 대기 · 명세 수령 후 구현·Creem 결제 연동 예정"
+        },
+        {
+          "title": "도킹3 상시 (48시간 주기 제품 퀄리티 업데이트)",
           "kind": "routine",
-          "note": "상시 가동 · 1~3호·자동화를 구매자 시점 5대 기준으로 점검·수정 · 다음 회차 12-04 13:52"
+          "note": "상시 가동 · 1~4호·자동화를 구매자 시점 5대 기준으로 점검·수정 · 완료 즉시 office/data.json·통합본부 동기화 · 다음 회차 12-04 14:43"
         }
       ],
       "completed": [
+        "12-02 14:58 도킹3 1호 (VS코드 스니펫) v0.3.0 완성 — 테스트 142/142 · 마켓 갤러리 폰트 버그 5장 수정 · All sizes·브랜드 프리셋 공유 추가 · vsix 17파일 1.25MB (냉정 감사: 품질 정상, 문제는 유입·전환)",
+        "12-02 14:51 도킹3 3호 (인보이스 API) 비EU 크로스보더 MVP 완성 — pytest 175 · 실기동 크로스체크 20/20 · UBL·CII·Factur-X PDF·인도 GST 파서 (EU 영역은 무료 검증기와 경쟁 불가로 범위 재조정)",
+        "12-02 14:37 도킹3 2호 (피그마 다국어 검수) v1.0.0 보강 — 157/157 · RTL·용어집·말투·3언어 체험판 · 클레임 자동 대조 41항목 · 썸네일 재생성 (냉정 감사: 번역이 아니라 검수 도구로 포지셔닝)",
         "12-02 14:14 사무실 업무 상태 kind 규칙 적용 — 루틴 1·대기 2·진행 1로 재분류(100% 표기 제거)",
         "12-01 12:01 LocaleProof Pro v1.0.0 영어 UI + Polar($19/$29) 실연동 · 139/139 통과",
         "12-01 08:26 통합 본부 01·02·03에 도킹3 현황·검수 보강 반영",
@@ -857,14 +864,14 @@
       },
       {
         "id": "rv07",
-        "name": "도킹3 1·2호 (글로벌 개발툴)",
+        "name": "도킹3 1·2·3호 (글로벌 개발툴)",
         "owner": "도킹3",
         "value": "$0",
         "valueNote": "결제 0건",
-        "metric": "SnapCode Studio v0.2.0 마켓 라이브($9) · 내려받기 18회 · LocaleProof Pro v1.0.0($19/$29) 게시 대기",
-        "status": "설치 18회 · 결제 0",
+        "metric": "SnapCode Studio v0.2.0 라이브 → 0.3.0 재배포 대기($9 · 내려받기 26회·리뷰 0) · LocaleProof Pro v1.0.0 게시 대기($19/$29 · 157/157) · 3호 인보이스 API MVP 완성(미출시 · 175/175)",
+        "status": "설치 26회 · 결제 0",
         "tone": "wait",
-        "gate": "LocaleProof Figma Community 게시 → 첫 유료 결제 1건"
+        "gate": "1호 0.3.0 재배포 · 2호 Figma Community 게시 · 3호 RapidAPI 등록 승인 → 첫 유료 결제 1건"
       },
       {
         "id": "rv08",
