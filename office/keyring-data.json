@@ -2,7 +2,7 @@
   "meta": {
     "officeName": "키링 하위부서",
     "dept": "keyring",
-    "updatedAt": "2026-12-02T11:34:00+09:00",
+    "updatedAt": "2026-12-02T11:34:10+09:00",
     "updatedBy": "키링4",
     "connectionKeys": [
       "github",
@@ -308,7 +308,7 @@
         "y": 840
       },
       "role": "마이크로 툴 · 검증(수수료·AI 정책)",
-      "mood": "열일 중 · 12·02 2차 보강 — 후보 6건 정산 실측",
+      "mood": "대기 · 다음 지시 대기",
       "areas": [
         "마이크로 툴·SaaS 아이디어",
         "수수료 구조 계산",
@@ -322,7 +322,7 @@
       "current": [
         {
           "title": "12·02 2차 보강 — 후보 6건 정산 실측",
-          "progress": 10,
+          "progress": 100,
           "note": "시작"
         },
         {
