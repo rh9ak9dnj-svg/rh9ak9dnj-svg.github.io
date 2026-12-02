@@ -2,7 +2,7 @@
   "meta": {
     "officeName": "키링 하위부서",
     "dept": "keyring",
-    "updatedAt": "2026-12-02T14:05:00+09:00",
+    "updatedAt": "2026-12-02T14:52:00+09:00",
     "updatedBy": "도킹1",
     "connectionKeys": [
       "github",
@@ -140,22 +140,22 @@
       },
       "current": [
         {
-          "title": "12-02 회의록·동기화 커밋",
+          "title": "키링1 1호 (회의록·동기화 커밋)",
           "kind": "done",
-          "note": "18:00 마감 · 저장소 도구 없는 환경에서 PDF만 올림 · 완료(2026-12-02 검수 반영)",
-          "status": "완료"
+          "status": "완료",
+          "note": "18:00 마감 · 저장소 도구 없는 환경에서 PDF만 올림 · 완료(2026-12-02 검수 반영)"
         },
         {
-          "title": "1차 제안서 취합",
+          "title": "키링1 2호 (1차 제안서 취합)",
           "kind": "done",
-          "note": "검수 판정(통과 3·보류 14·탈락 5) 반영 후 작성 · 완료(2026-12-02 검수 반영)",
-          "status": "완료"
+          "status": "완료",
+          "note": "검수 판정(통과 3·보류 14·탈락 5) 반영 후 작성 · 완료(2026-12-02 검수 반영)"
         },
         {
-          "title": "GitHub 안건 보드 운영",
+          "title": "키링1 3호 (안건 보드 운영)",
           "kind": "routine",
-          "note": "매일 갱신 · 12-02 회의록 미작성(D-3 미이행)",
-          "status": "운영 중"
+          "status": "운영 중",
+          "note": "매일 갱신 · 12-02 회의록 미작성(D-3 미이행)"
         }
       ],
       "completed": [
@@ -211,17 +211,17 @@
       },
       "current": [
         {
-          "title": "마플샵·OGQ 수수료·정산 확인",
+          "title": "키링2 1호 (마플샵·OGQ 수수료와 정산 확인)",
           "progress": 20,
           "note": "3건 미확인 · 12-03 12:00까지 확인 또는 삭제"
         },
         {
-          "title": "국내 디지털 상품 후보 재정리",
+          "title": "키링2 2호 (국내 디지털 상품 후보 정리)",
           "progress": 40,
           "note": "탈락 3건(스마트스토어·OGQ·공모전) 사유 반영"
         },
         {
-          "title": "국내 정산 경로 정리",
+          "title": "키링2 3호 (국내 정산 경로 정리)",
           "progress": 25,
           "note": "스마트스토어·위버딩만 확인, 마플샵·OGQ 미확인"
         }
@@ -275,17 +275,17 @@
       },
       "current": [
         {
-          "title": "Etsy 카피 AI 표기 수정",
+          "title": "키링3 1호 (Etsy 상품 AI 표기 수정)",
           "progress": 0,
           "note": "Hand Drawn·no AI generation 삭제 · 12-03 18:00"
         },
         {
-          "title": "Adobe Stock 30장 재활용 계획",
+          "title": "키링3 2호 (Adobe Stock 사진 30장 재활용)",
           "progress": 10,
           "note": "20장 이상을 도킹4 KDP·CF 자산에서 가져온다"
         },
         {
-          "title": "어필리에이트 가입만 준비",
+          "title": "키링3 3호 (해외 어필리에이트 가입 준비)",
           "progress": 20,
           "note": "Awin·CJ 한국 적격 확인 · 트래픽 생긴 뒤 본격화"
         }
@@ -341,17 +341,17 @@
       },
       "current": [
         {
-          "title": "계산기 프로토타입 공개 URL 살리기",
+          "title": "키링4 1호 (계산기 위젯 공개 주소 살리기)",
           "progress": 0,
           "note": "404 해소 · 저장소 커밋 · 12-03 18:00"
         },
         {
-          "title": "Framer 플러그인 1호 명세",
+          "title": "키링4 2호 (프레이머 유료 플러그인 명세)",
           "progress": 0,
           "note": "무료 1개 + 유료 1개 기능 분리"
         },
         {
-          "title": "Webflow·Shopify·Atlassian 정리",
+          "title": "키링4 3호 (Webflow·Shopify·Atlassian 정리)",
           "progress": 60,
           "note": "Webflow 탈락 · Shopify·Atlassian 보류로 내림"
         }
@@ -405,17 +405,17 @@
       },
       "current": [
         {
-          "title": "해외 니치 100건 → KDP 후보 5건",
+          "title": "브이1 1호 (해외 판매 주제 100건 조사)",
           "progress": 21,
           "note": "85행 수집 · 21행만 확인값 · 12-03 10:00"
         },
         {
-          "title": "해외 어필리에이트 정책·수수료 대조",
+          "title": "브이1 2호 (해외 어필리에이트 정책·수수료 대조)",
           "progress": 60,
           "note": "Notion·PromptBase·Gumroad 확인"
         },
         {
-          "title": "경쟁작 패턴·수준 판정",
+          "title": "브이1 3호 (경쟁작 수준 판정)",
           "progress": 30,
           "note": "KDP 퍼즐 상위 10위만 확인 · 판정은 채널 데이터 수신 후"
         }
@@ -473,17 +473,17 @@
       },
       "current": [
         {
-          "title": "Drive 재업로드(본문 확인)",
+          "title": "브이2 1호 (Drive 문서 다시 올리기)",
           "progress": 0,
           "note": "빈 파일 금지 · 올린 뒤 본문 2줄 확인 · 12-03 10:00"
         },
         {
-          "title": "줍줍 마감 임박 5건 2차 확인",
+          "title": "브이2 2호 (줍줍 마감 임박 5건 확인)",
           "progress": 10,
           "note": "공식 페이지 날짜 확인 · 12-03"
         },
         {
-          "title": "국내 상위 패턴 수치 확보",
+          "title": "브이2 3호 (국내 상위 글 패턴 수치 확보)",
           "progress": 5,
           "note": "수치 확인 0건 · 크몽 6건 1회 확인뿐"
         }

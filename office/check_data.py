@@ -236,6 +236,7 @@ def check_file(path: Path) -> None:
     check_revenue_board(name, data, names)
     check_deadlines(name, data, names)
     check_review_pipeline(name, data, names)
+    check_number_labels(name, data)
 
 
 def amounts(text: str) -> list[int]:
@@ -405,6 +406,30 @@ def check_review_pipeline(name: str, data: dict, names: set[str]) -> None:
         if rid in seen:
             errors.append(f"{name}: reviewPipeline: id '{rid}' 가 중복입니다")
         seen.add(rid)
+
+
+NUMBER_LABEL = re.compile(r"^(도킹|키링|브이)\d+\s+(\d+(-\d+)?호|상시)\s*\(")
+
+
+def check_number_labels(name: str, data: dict) -> None:
+    """업무 제목이 프로젝트 번호표(`도킹N M호 (쉬운 한국어)`)로 시작하는지 본다.
+
+    카드·보고·대화에서 같은 프로젝트를 다른 이름으로 부르지 않도록 12-02에 정한 규칙이다.
+    번호가 없는 일회성 작업은 completed로 옮기면 되므로 오류가 아니라 경고로 둔다.
+    """
+    for m in data.get("members", []) if isinstance(data.get("members"), list) else []:
+        if not isinstance(m, dict):
+            continue
+        who = m.get("name") or m.get("id") or "?"
+        for j, t in enumerate(m.get("current") or []):
+            if not isinstance(t, dict):
+                continue
+            title = str(t.get("title", "")).strip()
+            if not NUMBER_LABEL.match(title):
+                warnings.append(
+                    f"{name}: {who}: current[{j}] '{title}' 에 프로젝트 번호표가 없습니다"
+                    f" — `도킹N M호 (쉬운 한국어)` 형식으로 적어 주세요"
+                )
 
 
 def check_meetings() -> None:
