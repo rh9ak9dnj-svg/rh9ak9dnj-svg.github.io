@@ -367,6 +367,15 @@
   .row-h.dl[data-u="1"] .row-t{color:#3f2e29}
   .row.hot-dl{background:linear-gradient(90deg,#fdf3ef,rgba(253,250,246,0));border-radius:10px;box-shadow:inset 2px 0 0 #e6bcab}
   .row.past{opacity:.62}
+  /* 지난 마감 접기 토글 */
+  .pastbtn{
+    display:flex;align-items:center;gap:8px;width:100%;margin:14px 2px 0;padding:9px 11px;
+    border:1px dashed #e2d7c4;background:#fbf8f2;border-radius:10px;font-family:inherit;
+    font-size:11.4px;font-weight:800;color:#8d8273;cursor:pointer;text-align:left;
+  }
+  .pastbtn:hover{color:#8f3d2b;border-color:#d8c6aa}
+  .pastbtn .chev{margin-left:auto;flex:none}
+  #past-dl{padding-top:4px}
 
   /* 구분 머리 */
   .ghead{display:flex;align-items:center;gap:8px;margin:16px 2px 0;font-size:10.8px;font-weight:800;letter-spacing:.07em;color:#8d8273}
@@ -863,8 +872,16 @@ function approvals() {
     return ra - rb;
   });
 }
-function deadlines() {
-  const list = DATA && Array.isArray(DATA.deadlines) ? DATA.deadlines.slice() : [];
+/* 마감일(KST)이 오늘보다 지났는지 — dateEnd 가 있으면 마지막 날 기준 */
+function pastDeadline(d) {
+  const end = d && d.dateEnd ? d.dateEnd : d && d.date;
+  const n = daysLeft(end);
+  return n !== null && n < 0;
+}
+/* 지난 마감은 기본으로 숨긴다. includePast=true 면 지난 건까지 정렬해 돌려준다 */
+function deadlines(includePast) {
+  const all = DATA && Array.isArray(DATA.deadlines) ? DATA.deadlines.slice() : [];
+  const list = includePast ? all : all.filter((d) => !pastDeadline(d));
   return list.sort((a, b) => {
     const ta = Date.parse(a.date), tb = Date.parse(b.date);
     if (isNaN(ta) || isNaN(tb)) return 0;
@@ -873,11 +890,11 @@ function deadlines() {
 }
 function dlStats() {
   let today = 0, urgentNext = 0, past = 0;
-  deadlines().forEach((d) => {
+  deadlines(true).forEach((d) => {
     const n = daysLeft(d.date);
     if (n === null) return;
-    if (n < 0) past += 1;
-    else if (n === 0) today += 1;
+    if (pastDeadline(d)) past += 1;
+    else if (n <= 0) today += 1;
     else if (n === 1 && d.urgent) urgentNext += 1;
   });
   return { today, urgentNext, past, total: today + urgentNext };
@@ -910,7 +927,8 @@ function kpiHTML() {
       k: "due", tone: "soon", lb: "긴급 마감",
       v: String(dl.total), unit: "건",
       sub: "오늘 " + dl.today + " · 내일 긴급 " + dl.urgentNext,
-      aria: "긴급 마감 " + dl.total + "건, 오늘 " + dl.today + "건, 내일 긴급 " + dl.urgentNext + "건. 마감·검수 탭 열기"
+      aria: "긴급 마감 " + dl.total + "건, 오늘 " + dl.today + "건, 내일 긴급 " + dl.urgentNext + "건" +
+        (dl.past ? ", 지난 마감 " + dl.past + "건은 숨김" : "") + ". 마감·검수 탭 열기"
     },
     {
       k: "rev", tone: "up", lb: "오늘 수익",
@@ -1139,37 +1157,48 @@ function panelRev() {
       " · " + esc(rb.note || "") + "</p>";
 }
 
-function panelDue() {
-  const dl = deadlines();
-  const rp = (DATA && Array.isArray(DATA.reviewPipeline)) ? DATA.reviewPipeline : [];
-  const R = (DATA && DATA.reviewRules) || {};
-  const head = '<div class="phead"><h2>마감 · 검수</h2>' +
-    "<p>마감은 D-Day 순, 검수함 초안 진행은 그 아래에 붙였습니다.</p></div>";
-
+function dlRowHTML(d, i) {
+  const time = timeLabel(d.date);
+  const range = rangeLabel(d);
+  const gone = pastDeadline(d);
+  return rowHTML({
+    cls: (d.urgent ? "hot-dl" : "") + (gone ? " past" : ""),
+    attr: ' data-u="' + (d.urgent ? 1 : 0) + '"',
+    id: "dl-" + i,
+    lead: '<span class="dday"><b>' + esc(dday(d.date, d.dDay)) + "</b>" + (time ? "<small>" + esc(time) + "</small>" : "") + "</span>",
+    title: esc(d.title) + (gone ? ' <span class="pill mute">지남</span>' : ""),
+    meta: ownerTag(d.owner) + (range ? '<span class="pill mute">' + esc(range) + "</span>" : ""),
+    body: '<p class="row-d">' + esc(d.detail || "") + "</p>" +
+      '<p class="row-note">' + esc(dayLabel(d.date)) + (time ? " " + esc(time) : "") +
+      (d.dateEnd ? " ~ " + esc(dayLabel(d.dateEnd)) : "") + " · " + esc(dday(d.date)) + "</p>"
+  });
+}
+function dlRowsHTML(list, offset) {
   let rows = "";
   let cur = "";
-  dl.forEach((d, i) => {
+  list.forEach((d, k) => {
     const key = String(d.date).slice(0, 10);
     if (key !== cur) {
       cur = key;
-      const n = dl.filter((x) => String(x.date).slice(0, 10) === key).length;
+      const n = list.filter((x) => String(x.date).slice(0, 10) === key).length;
       rows += '<div class="dh">' + esc(dayLabel(d.date)) + ' <span class="n">' + n + "건</span></div>";
     }
-    const left = daysLeft(d.date);
-    const time = timeLabel(d.date);
-    const range = rangeLabel(d);
-    rows += rowHTML({
-      cls: (d.urgent ? "hot-dl" : "") + (left !== null && left < 0 ? " past" : ""),
-      attr: ' data-u="' + (d.urgent ? 1 : 0) + '"',
-      id: "dl-" + i,
-      lead: '<span class="dday"><b>' + esc(dday(d.date, d.dDay)) + "</b>" + (time ? "<small>" + esc(time) + "</small>" : "") + "</span>",
-      title: esc(d.title) + (left !== null && left < 0 ? ' <span class="pill mute">지남</span>' : ""),
-      meta: ownerTag(d.owner) + (range ? '<span class="pill mute">' + esc(range) + "</span>" : ""),
-      body: '<p class="row-d">' + esc(d.detail || "") + "</p>" +
-        '<p class="row-note">' + esc(dayLabel(d.date)) + (time ? " " + esc(time) : "") +
-        (d.dateEnd ? " ~ " + esc(dayLabel(d.dateEnd)) : "") + " · " + esc(dday(d.date)) + "</p>"
-    });
+    rows += dlRowHTML(d, (offset || 0) + k);
   });
+  return rows;
+}
+
+function panelDue() {
+  const dl = deadlines();
+  const past = deadlines(true).filter(pastDeadline);
+  const rp = (DATA && Array.isArray(DATA.reviewPipeline)) ? DATA.reviewPipeline : [];
+  const R = (DATA && DATA.reviewRules) || {};
+  const head = '<div class="phead"><h2>마감 · 검수</h2>' +
+    "<p>마감은 D-Day 순입니다. " +
+    (past.length
+      ? "지난 마감 " + past.length + "건은 아래에 접어 두고, 긴급 마감·탭 숫자에서도 뺐습니다."
+      : "지난 마감은 자동으로 숨기고, 긴급 마감·탭 숫자에서도 뺍니다.") +
+    "</p></div>";
 
   const rpRows = rp.length ? rp.map((r) => {
     const s = ["ok", "run", "wait"].indexOf(r.statusTone) >= 0 ? r.statusTone : "wait";
@@ -1199,7 +1228,12 @@ function panelDue() {
 
   return head +
     '<div class="ghead">마감 타임라인 <span class="n">' + dl.length + "건</span></div>" +
-    (rows || '<p class="empty">표시할 마감이 없습니다.</p>') +
+    (dl.length ? dlRowsHTML(dl, 0) : '<p class="empty">예정된 마감이 없습니다.</p>') +
+    (past.length
+      ? '<button class="pastbtn" type="button" data-past="1" data-n="' + past.length + '" aria-expanded="false" aria-controls="past-dl">' +
+          '<span class="pb-t">지난 마감 ' + past.length + '건 보기</span><span class="chev" aria-hidden="true"></span></button>' +
+        '<div id="past-dl" hidden>' + dlRowsHTML(past, 900) + "</div>"
+      : "") +
     '<div class="ghead">검수 파이프라인 <span class="n">' + rp.length + "건</span></div>" + rpRows +
     '<div class="ghead">규칙 <span class="n">접이식</span></div>' + ruleRow;
 }
@@ -1687,6 +1721,17 @@ document.addEventListener("click", (e) => {
   }
   const kpi = e.target.closest("[data-kpi]");
   if (kpi) { openTab(kpi.dataset.kpi === "appr" ? "appr" : kpi.dataset.kpi === "due" ? "due" : "rev", true); return; }
+
+  const pastBtn = e.target.closest("[data-past]");
+  if (pastBtn) {
+    const box = document.getElementById("past-dl");
+    const open = pastBtn.getAttribute("aria-expanded") === "true";
+    pastBtn.setAttribute("aria-expanded", String(!open));
+    if (box) box.hidden = open;
+    const lab = pastBtn.querySelector(".pb-t");
+    if (lab) lab.textContent = (open ? "지난 마감 " : "지난 마감 ") + (pastBtn.dataset.n || "") + (open ? "건 보기" : "건 접기");
+    return;
+  }
 
   const tab = e.target.closest("[data-tab]");
   if (tab) { openTab(tab.dataset.tab, false); return; }
