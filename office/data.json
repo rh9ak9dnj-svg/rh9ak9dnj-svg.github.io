@@ -1,7 +1,7 @@
 {
   "meta": {
     "officeName": "도킹s 사무실",
-    "updatedAt": "2026-12-02T10:36:00+09:00",
+    "updatedAt": "2026-12-02T10:41:00+09:00",
     "updatedBy": "도킹1",
     "connectedCount": 4,
     "totalCount": 4,
@@ -479,6 +479,14 @@
     }
   ],
   "securityLog": [
+    {
+      "time": "10:31~10:46",
+      "who": "도킹1",
+      "action": "웹 배포",
+      "target": "GitHub Pages /office/",
+      "result": "완료",
+      "memo": "실시간 직독 — data.json·keyring-data.json을 GitHub contents API(raw)로 직접 읽어 Pages 빌드 대기 없이 커밋 직후 반영 · 화면이 보일 때만 90초마다 최신 커밋 1건 확인(시간당 40회 상한)·바뀐 경우에만 재로딩 · 403·한도 초과 시 정적 파일 폴백과 상단 '실시간/정적' 표시 · 오늘 적립 3,553(지마켓 +10) · 검사기 통과 · 1440/390 0px · 콘솔 오류 0"
+    },
     {
       "time": "10:00~10:04",
       "who": "도킹1",
