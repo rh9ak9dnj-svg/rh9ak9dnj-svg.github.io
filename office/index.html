@@ -849,7 +849,7 @@ function ghUrl(path) {
 }
 const LIVE = {
   checkMs: 90000,            // 변경 감지 주기 (90초 → 시간당 40회)
-  maxPerHour: 40,            // 변경 감지 호출 상한 (나머지는 JSON 직독·수동 새로고침 몫)
+  maxPerHour: 40,            // API 호출(변경 감지+내용 직독) 시간당 상한 — 남은 20회는 수동 새로고침·다른 탭 몫
   lowRemaining: 6,           // 남은 한도가 이 값 이하면 자동 확인을 멈춘다
   calls: [],                 // 최근 1시간 변경 감지 호출 시각
   sha: "",                   // 마지막으로 본 office 최신 커밋 SHA
@@ -1907,10 +1907,22 @@ function takeRemaining(res) {
   const v = parseInt(res.headers.get("x-ratelimit-remaining"), 10);
   if (!isNaN(v)) LIVE.remaining = v;
 }
+/* API 호출 시각을 적아 둔다. 새로고침으로 페이지를 다시 열어도 시간당 상한이 유지되도록
+   localStorage에 남기고, 1시간이 지난 기록은 버린다. */
+function noteCall(now) {
+  LIVE.calls.push(now);
+  LIVE.calls = LIVE.calls.filter((t) => now - t < 3600000);
+  try { localStorage.setItem("office-gh-calls", JSON.stringify(LIVE.calls.slice(-60))); } catch (e) {}
+}
+try {
+  const savedCalls = JSON.parse(localStorage.getItem("office-gh-calls") || "[]");
+  if (Array.isArray(savedCalls)) LIVE.calls = savedCalls.filter((t) => Date.now() - t < 3600000);
+} catch (e) {}
 /* 1) GitHub contents API로 원본 JSON을 직접 읽는다 (Pages 캐시·빌드 대기 없음) */
 async function readRemote() {
   const url = ghUrl("/contents/" + dataPath() + "?ref=" + GH_REF + "&t=" + Date.now());
   if (!url) throw new Error("깃허브 페이지 주소가 아님");
+  noteCall(Date.now());
   const res = await fetch(url, {
     headers: { Accept: "application/vnd.github.raw+json" },
     cache: "no-store"
@@ -1977,7 +1989,7 @@ async function checkCommits(silent) {
   }
   LIVE.busy = true;
   if (!silent) setLive("check");
-  LIVE.calls.push(now);
+  noteCall(now);
   try {
     const res = await fetch(url + "&t=" + now, {
       headers: { Accept: "application/vnd.github+json" },
@@ -1992,7 +2004,7 @@ async function checkCommits(silent) {
       const first = !LIVE.sha;   // 첫 확인은 기준 SHA만 잡는다
       LIVE.sha = sha;
       LIVE.busy = false;
-      if (!first) { await loadData(false); return; }
+      if (!first) { await loadData(false); toast("새 커밋을 받아 자료를 자동 갱신했어요 · " + hhmm(LIVE.lastCheck)); return; }
     }
     setLive(modeState());
   } catch (e) {
