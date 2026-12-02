@@ -2,8 +2,8 @@
  "meta": {
   "officeName": "키링 하위부서",
   "dept": "keyring",
-  "updatedAt": "2026-12-02T10:04:47+09:00",
-  "updatedBy": "도킹1",
+  "updatedAt": "2026-12-02T11:28:33+09:00",
+  "updatedBy": "브이1",
   "connectionKeys": [
    "github",
    "google"
@@ -345,12 +345,12 @@
     "h": 12.12
    },
    "tag": {
-    "x": 71.0,
+    "x": 71,
     "y": 73.9
    },
    "badge": {
     "x": 76.05,
-    "y": 64.0
+    "y": 64
    }
   },
   {
@@ -365,7 +365,7 @@
     "y": 1030
    },
    "role": "해외 물량·니치 대량 발굴 전담 · 한도 무제한",
-   "mood": "해외 니치 100건 조사 중",
+   "mood": "1차 완료 · 다음 회차 16:00",
    "areas": [
     "해외 마켓 니치 대량 발굴",
     "KDP·Creative Fabrica 판매 주제 전수 조사",
@@ -378,22 +378,24 @@
    },
    "current": [
     {
-     "title": "해외 니치 100건 전수 리스트업",
-     "progress": 25,
-     "note": "한도 무제한 · 아마존 KDP·Creative Fabrica 판매 상위 주제부터"
+     "title": "해외 니치 키워드 100건 리스트업",
+     "progress": 21,
+     "note": "94건 수집 · 21건만 KDPTop 니치 수치 확인 · 나머지 미확인으로 표시"
     },
     {
-     "title": "해외 어필리에이트 정책 수집",
-     "progress": 15,
-     "note": "쿠키 기간·최소 정산액·AI 생성물 허용 여부를 원문 링크와 함께"
+     "title": "해외 어필리에이트 정책·수수료 대조",
+     "progress": 60,
+     "note": "Notion·PromptBase·Gumroad 공식 대조 완료 · Creative Fabrica 1차 출처 미확인 · Lemon Squeezy 제외"
     },
     {
-     "title": "키링3 후보 교차 확인",
-     "progress": 10,
-     "note": "키링3가 10건으로 좁히는 동안 브이1은 100건 원본을 남겨 겹침 0% 확인"
+     "title": "경쟁작 패턴·수준 판정",
+     "progress": 30,
+     "note": "KDP 퍼즐 상위 10위만 2회 확인 · 다른 플랫폼은 접근 막혀 다음 회차"
     }
    ],
    "completed": [
+    "12-02 09:50 경쟁작 패턴·수준 판정 1차 초안 (Drive 문서·GitHub candidates)",
+    "12-02 09:53 해외 니치 키워드·어필리에이트 1차 (Drive 문서·GitHub candidates)",
     "12-02 09:00 GitHub PAT·Google Drive 연동 완료 (대표님 토큰 발급)",
     "12-02 09:00 브이1 지시문 수령 · 해외 물량 전담 시작"
    ],
