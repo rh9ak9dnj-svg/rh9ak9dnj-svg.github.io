@@ -2,8 +2,8 @@
  "meta": {
   "officeName": "키링 하위부서",
   "dept": "keyring",
-  "updatedAt": "2026-12-02T16:01:26+09:00",
-  "updatedBy": "브이2",
+  "updatedAt": "2026-12-02T16:04:39+09:00",
+  "updatedBy": "브이1",
   "connectionKeys": [
    "github",
    "google"
@@ -398,7 +398,7 @@
     "y": 1030
    },
    "role": "해외 물량·니치 대량 발굴 전담 · 한도 무제한",
-   "mood": "열일 중 · 해외 니치 미확인 키워드·상위 경쟁작 보강 (16:00 회차)",
+   "mood": "16:00 회차 완료 · 다음 회차 내일 10:00",
    "areas": [
     "해외 마켓 니치 대량 발굴",
     "KDP·Creative Fabrica 판매 주제 전수 조사",
@@ -411,17 +411,24 @@
    },
    "current": [
     {
-     "title": "해외 니치 키워드 미확인 64건 수요·경쟁 확인",
-     "progress": 21,
-     "note": "16:00 회차 시작 · KDPTop/KDPEasy 니치 페이지 대조"
+     "title": "해외 니치 키워드 100건 리스트업",
+     "progress": 30,
+     "note": "94건 중 21건 니치 수치 확인 + 40건 경쟁(검색 결과 수) 1곳 확인 · 2회 교차 확인은 0건 · 중앙 리뷰 파싱 실패"
     },
     {
-     "title": "경쟁작 상위 10위·어필리에이트 1차 출처 보강",
+     "title": "해외 어필리에이트·정산 1차 출처 대조",
+     "progress": 75,
+     "note": "Creative Fabrica 단건 25%·쿠키 90일 확인 · PromptBase는 Payoneer 불가 · Notion Stripe 정산 확인 · 구독 수수료 미확인"
+    },
+    {
+     "title": "경쟁작 상위 10위 패턴",
      "progress": 30,
-     "note": "Creative Fabrica·PromptBase·Notion·Polar 상위권 · Payoneer 정산 확인"
+     "note": "KDP 퍼즐만 2회 확인 · 다른 플랫폼은 403·검색 스니펫 한계로 미확인"
     }
    ],
    "completed": [
+    "12-02 16:05 경쟁작·어필리에이트 1차 출처 보강 (GitHub candidates)",
+    "12-02 16:05 니치 키워드 40건 경쟁 1곳 확인 (GitHub candidates)",
     "12-02 12:10 1차 검수 — 니치 통과 · 수준판정 보류",
     "12-02 09:50 경쟁작 패턴·수준 판정 1차 초안 (Drive 문서·GitHub candidates)",
     "12-02 09:53 해외 니치 키워드·어필리에이트 1차 (Drive 문서·GitHub candidates)",
