@@ -298,9 +298,12 @@
     background:var(--card);border:1px solid var(--line);border-radius:var(--r-lg);
     box-shadow:var(--sh);
   }
-  /* 사무실 2 정방형 그림은 PC에서 높이를 눌러 준다 */
+  /* 사무실 2 정방형 그림 — PC에서도 답답하지 않게 폭을 넓게 쓴다(6인용이라 캐릭터가 작아 보이지 않도록) */
   @media (min-width:901px){
-    html[data-dept="keyring"] .stagecard{max-width:860px;margin-left:auto;margin-right:auto}
+    html[data-dept="keyring"] .stagecard{max-width:1000px;margin-left:auto;margin-right:auto}
+  }
+  @media (min-width:1280px){
+    html[data-dept="keyring"] .stagecard{max-width:1040px}
   }
   .phead{padding:14px 2px 8px;border-bottom:1px solid var(--line2)}
   .phead h2{font-size:14.6px;font-weight:800;letter-spacing:-.02em;line-height:1.35}
@@ -532,6 +535,9 @@
     animation:bdgBob 4.8s ease-in-out infinite}
   .bdg.on{opacity:1}
   .bdg .e{line-height:1;font-size:1.02em}
+  /* 왼쪽 줄 캐릭터는 모니터가 오른쪽에 있어 배지를 왼쪽 어깨(의자 쪽)에 붙인다 */
+  .bdg.rt{transform:translate(-100%,-50%);animation-name:bdgBobR}
+  @keyframes bdgBobR{0%,100%{transform:translate(-100%,-50%)}50%{transform:translate(-100%,calc(-50% - var(--u) * .3))}}
 
   /* 시간대 미리보기 칩 */
   .todbar{
@@ -621,8 +627,9 @@
     .ticker{font-size:10.8px;gap:5px;margin-top:8px}
     .ticker .lb{font-size:9.6px}
 
-    .stagecard{padding:6px;border-radius:18px;margin-top:10px}
-    .stage{border-radius:12px}
+    /* 휴대폰에서는 그림이 최대한 크게 보이도록 카드 여백을 줄여 양옆으로 조금 내보낸다 */
+    .stagecard{padding:5px;border-radius:16px;margin-top:10px;margin-left:-6px;margin-right:-6px}
+    .stage{border-radius:11px}
     .tg{top:7px;right:7px;padding:4px 8px 4px 6px;font-size:10.2px;gap:5px}
     .tg .sw{width:18px;height:11px}
     .tg .sw::after{width:7px;height:7px}
@@ -774,9 +781,9 @@ const DEPTS = {
   keyring: {
     data: "./keyring-data.json",
     hash: "keyring",
-    bg: "office-bg-keyring2.webp",
-    w: 1000, h: 1000, ratio: "1 / 1",
-    bgAlt: "빨강·주황·노랑·초록 키링 1·2·3·4가 온실 라운지 사무실에서 각자 책상에 앉아 일하는 모습",
+    bg: "office-bg-keyring6.webp",
+    w: 1254, h: 1254, ratio: "1 / 1",
+    bgAlt: "빨강·주황·노랑·초록·파랑·보라 키링 1·2·3·4와 브이 1·2가 유리 온실 사무실에서 각자 책상에 앉아 일하는 모습",
     icon: "🌾", name: "키링 하위부서", sub: "사무실 2",
     title: "키링 하위부서 · 사무실 2",
     hint: "키링 이름표를 눌러 상세 카드 열기",
@@ -946,7 +953,11 @@ function overlayHTML() {
         '<span class="bub-n"><i aria-hidden="true"></i>' + esc(m.name) + "</span>" +
         '<span class="bub-t">' + esc(m.mood || "") + "</span></div>";
     } else {
-      out += '<span class="tag" data-m="' + esc(m.id) + '" style="left:' + cx + "%;top:" + by + "%;--c:" + esc(m.color) + '"><i aria-hidden="true"></i>' + esc(m.name) + "</span>";
+      /* m.tag 로 좌표를 직접 준 경우(6인용처럼 책상 배치가 빈틈없을 때) 그 자리에 고정한다 */
+      const tx = m.tag && isFinite(m.tag.x) ? Number(m.tag.x) : cx;
+      const ty = m.tag && isFinite(m.tag.y) ? Number(m.tag.y) : by;
+      const fix = m.tag && isFinite(m.tag.x) && isFinite(m.tag.y) ? ' data-fixed="1"' : "";
+      out += '<span class="tag" data-m="' + esc(m.id) + '"' + fix + ' style="left:' + tx + "%;top:" + ty + "%;--c:" + esc(m.color) + '"><i aria-hidden="true"></i>' + esc(m.name) + "</span>";
     }
     return out;
   }).join("");
@@ -1351,11 +1362,11 @@ function fxPickle() {
     /* 바 앞 은은한 김·빛 흔들림 */
     fxGlow(52.5, 26.4, 27, 8, .13, "255,234,206", 10, 0, "fx-drift"),
     fxGlow(54.5, 24.6, 18, 6, .11, "255,212,148", 6.4, 1.1, "fx-flick"),
-    /* 우측 LP 턴테이블 — 회전 + 음표 */
-    fxLP(81.8, 34.5, 6.1, .54, -14),
-    fxNote(79.6, 31.6, "♪", 6.8, 0),
-    fxNote(83.2, 32.6, "♫", 7.8, 2.2, 2.2),
-    fxNote(81.2, 30.3, "♪", 8.4, 4.4, 2.0),
+    /* 우측 LP 턴테이블 — 플래터(검은 판) 중심에 정확히 — 회전 + 음표 */
+    fxLP(79.83, 33.36, 5.49, .57, -10),
+    fxNote(77.3, 30.6, "♪", 6.8, 0),
+    fxNote(80.9, 31.5, "♫", 7.8, 2.2, 2.2),
+    fxNote(78.9, 29.3, "♪", 8.4, 4.4, 2.0),
     /* 책상 모니터 — 화면 빛 깜빡임 */
     fxScreen(45.3, 45.9, 6.2, 5.4, .30, 6.6, 0),
     fxScreen(62.0, 41.2, 5.6, 3.6, .26, 7.2, 1.4),
@@ -1429,10 +1440,10 @@ function fxKeyring() {
     /* 창으로 들어오는 빛줄기 */
     fxBeam(38, 24, 3.6, 44, -14, .18, 13, 0),
     fxBeam(52, 26, 2.8, 40, -10, .14, 15, 1.5),
-    /* 턴테이블 LP — 회전 + 음표 */
-    fxLP(37.5, 41.0, 6.2, .62, 0),
-    fxNote(34.8, 38.2, "♪", 7.0, 0, 2.4),
-    fxNote(40.2, 39.0, "♫", 8.0, 2.4, 2.2),
+    /* 턴테이블 LP — 뒤쪽 선반 위 플래터 중심 — 회전 + 음표 */
+    fxLP(39.79, 40.99, 5.26, .57, -4),
+    fxNote(36.9, 37.2, "♪", 7.0, 0, 2.4),
+    fxNote(42.3, 38.1, "♫", 8.0, 2.4, 2.2),
     /* 모니터 화면 빛 깜빡임 */
     fxScreen(31.0, 54.6, 6.2, 5.0, .26, 6.8, 0),
     fxScreen(63.0, 60.0, 5.8, 4.6, .24, 7.4, 1.2),
@@ -1533,10 +1544,12 @@ function buildFX() {
     const cx = h.x + h.w / 2;
     const cy = h.y + h.h * 0.44;
     const halo = fxHalo(cx, cy, h.w * 1.72, h.h * 1.3, .17, 5.2 + (i % 3) * .7, i * .6);
-    const bx = h.x + h.w + 0.3;
-    const by = h.y + h.h * 0.28;
+    const bp = m.badge && isFinite(m.badge.x) && isFinite(m.badge.y) ? m.badge : null;
+    const bx = bp ? Number(bp.x) : h.x + h.w + 0.3;
+    const by = bp ? Number(bp.y) : h.y + h.h * 0.28;
+    const rt = bp && bp.align === "right" ? " rt" : "";
     const first = i % 2 ? BADGE_REST[0] : BADGE_WORK[0];
-    const bdg = '<span class="bdg on" aria-hidden="true" data-m="' + esc(m.id) + '" style="left:' + n2(bx) + "%;top:" + n2(by) + "%;--dur:" +
+    const bdg = '<span class="bdg on' + rt + '" aria-hidden="true" data-m="' + esc(m.id) + '" style="left:' + n2(bx) + "%;top:" + n2(by) + "%;--dur:" +
       (4.2 + (i % 3) * .5) + 's"><span class="e">' + first[0] + '</span><span class="tl2">' + esc(first[1]) + "</span></span>";
     return halo + bdg;
   }).join("");
@@ -1605,6 +1618,7 @@ function layoutTags() {
   const sr = stage.getBoundingClientRect();
   if (!sr.height) return;
   $$(".tag", stage).forEach((t) => {
+    if (t.dataset.fixed === "1") { t.style.transform = "translate(-50%,0)"; return; }
     let dy = 2;
     t.style.transform = "translate(-50%,2px)";
     const hot = $('.hot[data-m="' + t.dataset.m + '"]', stage);

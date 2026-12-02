@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """office/ 자료 검사기.
 
-도킹 1·2·3·4와 키링 1·2·3·4 누구나 커밋할 때 이 검사를 돌린다.
+도킹 1·2·3·4와 키링 1·2·3·4, 브이 1·2 누구나 커밋할 때 이 검사를 돌린다.
 - data.json(사무실 1 · 피클 본부)과 keyring-data.json(사무실 2 · 키링 하위부서)의
   JSON 형식과 필수 항목이 맞는지
 - 대표님 결재 대기함(pendingApprovals)·오늘의 성과(meta.highlights) 모양이 맞는지
@@ -37,8 +37,10 @@ URGENCIES = ("긴급", "보통", "낮음")
 TONES = ("up", "wait", "neutral")
 DEFAULT_CONNECTION_KEYS = ["github", "google", "naver"]
 
-# 사무실 2(키링 하위부서)는 4명 이름이 키링1~4로 고정이다.
-KEYRING_NAMES = ("키링1", "키링2", "키링3", "키링4")
+# 사무실 2(키링 하위부서)는 6명 이름이 키링1~4·브이1~2로 고정이다.
+KEYRING_NAMES = ("키링1", "키링2", "키링3", "키링4", "브이1", "브이2")
+# 사무실별 인원 (data.json 4명 · keyring-data.json 6명)
+EXPECTED_MEMBERS = {DATA: 4, KEYRING: 6}
 
 # 공개 페이지에 있으면 안 되는 것들
 FORBIDDEN = [
@@ -104,8 +106,9 @@ def check_file(path: Path) -> None:
 
     members = data.get("members", [])
     names: set[str] = set()
-    if not isinstance(members, list) or len(members) != 4:
-        errors.append(f"{name}: members 는 4명이어야 합니다 (현재 {len(members) if isinstance(members, list) else '형식 오류'})")
+    want_count = EXPECTED_MEMBERS.get(path, 4)
+    if not isinstance(members, list) or len(members) != want_count:
+        errors.append(f"{name}: members 는 {want_count}명이어야 합니다 (현재 {len(members) if isinstance(members, list) else '형식 오류'})")
     conn_keys = connection_keys(data)
     for m in members if isinstance(members, list) else []:
         mid = m.get("id", "?")
@@ -120,6 +123,14 @@ def check_file(path: Path) -> None:
         for key in conn_keys:
             if key not in conn:
                 warnings.append(f"{name}: {mid}: connections.{key} 값이 없습니다 (연동 여부 표시가 비게 됩니다)")
+        for opt in ("tag", "badge"):
+            pos = m.get(opt)
+            if pos is None:
+                continue
+            if not isinstance(pos, dict) or not all(isinstance(pos.get(k), (int, float)) for k in ("x", "y")):
+                errors.append(f"{name}: {mid}: {opt} 는 x·y 숫자여야 합니다")
+            elif not (0 <= pos["x"] <= 100 and 0 <= pos["y"] <= 100):
+                errors.append(f"{name}: {mid}: {opt}.x·y 는 0~100 사이 백분율입니다")
         spot = m.get("hotspot")
         if spot is None:
             warnings.append(f"{name}: {mid}: hotspot 이 없습니다 (캐릭터 클릭 영역이 기본값으로 그려집니다)")
@@ -136,7 +147,7 @@ def check_file(path: Path) -> None:
     if path == KEYRING:
         if names and tuple(sorted(names)) != tuple(sorted(KEYRING_NAMES)):
             errors.append(
-                f"{name}: members 이름은 {', '.join(KEYRING_NAMES)} 네 명이어야 합니다 (현재 {', '.join(sorted(names))})"
+                f"{name}: members 이름은 {', '.join(KEYRING_NAMES)} {len(KEYRING_NAMES)}명이어야 합니다 (현재 {', '.join(sorted(names))})"
             )
 
     meta = data.get("meta", {})
@@ -144,8 +155,8 @@ def check_file(path: Path) -> None:
         warnings.append(f"{name}: meta.updatedAt 은 2026-12-01T10:45:00+09:00 형식으로 적어 주세요")
     if not str(meta.get("updatedBy", "")).strip():
         errors.append(f"{name}: meta.updatedBy 에 파일을 고친 이름을 적어 주세요")
-    if path == KEYRING and not str(meta.get("updatedBy", "")).startswith("키링") and str(meta.get("updatedBy", "")) != "도킹1":
-        warnings.append(f"{name}: meta.updatedBy 는 키링1~4(또는 초기 시드 도킹1)로 적어 주세요")
+    if path == KEYRING and not str(meta.get("updatedBy", "")).startswith(("키링", "브이")) and str(meta.get("updatedBy", "")) != "도킹1":
+        warnings.append(f"{name}: meta.updatedBy 는 키링1~4·브이1~2(또는 초기 시드 도킹1)로 적어 주세요")
 
     # 상단 ‘오늘의 성과’ 칩
     highlights = meta.get("highlights")
