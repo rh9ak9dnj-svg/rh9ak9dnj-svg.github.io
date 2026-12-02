@@ -88,6 +88,27 @@
   .top-right{margin-left:auto;display:flex;align-items:center;gap:10px}
   .top-right .upd{font-size:11.5px;font-weight:600;color:var(--ink3);white-space:nowrap}
   .top-right .upd b{font-weight:800;color:var(--ink2);font-variant-numeric:tabular-nums}
+  /* 실시간 연동 표시 — GitHub API 직독 여부와 마지막 확인 시각 */
+  .live{
+    display:inline-flex;align-items:center;gap:5px;flex:0 0 auto;
+    border:1px solid var(--line);background:#fff;border-radius:999px;
+    padding:3px 9px 3px 7px;font-size:11px;font-weight:800;line-height:1.5;color:var(--ink3);
+    white-space:nowrap;font-variant-numeric:tabular-nums;cursor:default;
+  }
+  .live .dot{width:7px;height:7px;border-radius:50%;background:#b8ada0;flex:0 0 auto}
+  .live .ts{color:var(--ink3);font-weight:700}
+  .live[data-s="live"]{color:#2b7f60;border-color:rgba(47,143,107,.3);background:#f3faf6}
+  .live[data-s="live"] .dot{background:var(--ok);box-shadow:0 0 0 3px rgba(47,143,107,.15)}
+  .live[data-s="live"] .ts{color:#5d8a77}
+  .live[data-s="static"]{color:#8a6414;border-color:rgba(169,118,26,.3);background:#fdf8ee}
+  .live[data-s="static"] .dot{background:var(--warn);box-shadow:0 0 0 3px rgba(169,118,26,.13)}
+  .live[data-s="static"] .ts{color:#a3833c}
+  .live[data-s="check"]{color:var(--run);border-color:rgba(53,98,147,.28);background:#f5f8fc}
+  .live[data-s="check"] .dot{background:var(--run);animation:livePulse 1.1s ease-in-out infinite}
+  .live[data-s="off"]{color:#9d6a5e;border-color:rgba(176,81,58,.26);background:#fdf6f4}
+  .live[data-s="off"] .dot{background:var(--brand)}
+  @keyframes livePulse{0%,100%{opacity:1}50%{opacity:.3}}
+  @media (prefers-reduced-motion:reduce){.live[data-s="check"] .dot{animation:none}}
   .btn{
     display:inline-flex;align-items:center;justify-content:center;gap:6px;
     border:1px solid var(--line);background:#fff;border-radius:10px;
@@ -619,6 +640,8 @@
   }
   @media (max-width:600px){
     .wrap{padding:0 12px}
+    .live{padding:3px 7px;font-size:10.2px;gap:4px}
+    .live .lt{display:none}
     .top .wrap{gap:10px;padding-block:9px;min-height:0}
     .brand{font-size:15.5px}
     .brand em{display:none}
@@ -720,6 +743,7 @@
       <button type="button" data-dept="keyring" aria-pressed="false"><span class="em" aria-hidden="true">🌾</span>사무실 2 · 키링 하위부서</button>
     </div>
     <div class="top-right">
+      <span class="live" id="live" data-s="idle" role="status" aria-live="polite" title="GitHub에서 직접 읽는 중"><span class="dot" aria-hidden="true"></span><span class="lt">실시간</span><span class="ts" id="livets">—</span></span>
       <span class="upd" id="upd"></span>
       <button class="btn" type="button" id="refresh"><span aria-hidden="true">↻</span>새로고침</button>
     </div>
@@ -804,6 +828,38 @@ const DEPTS = {
 const S = { dept: "pickle", sel: null, bubbles: false, tab: "appr", tod: "auto" };
 let DATA = null;
 const dept = () => DEPTS[S.dept];
+
+/* ---------------- 실시간 연동 (GitHub API 직독) ----------------
+   Pages 빌드(약 1분)를 기다리지 않고 커밋 직후 수 초 내에 최신 JSON을 읽는다.
+   · 불러오기: contents API raw 로 data.json/keyring-data.json 직독 (Pages 캐시 우회)
+   · 실패·403 Rate Limit: 같은 폴더의 정적 파일로 자동 폴백
+   · 자동 갱신: 화면이 보일 때만 90초마다 최신 커밋 1회 조회(시간당 40회 상한),
+     커밋 SHA가 바뀰을 때만 JSON을 다시 읽는다 (비인증 한도 IP당 시간당 60회 보호) */
+const GH_REF = "main";
+/* 저장소 경로는 페이지 주소에서 만든다. 공개 페이지에는 계정 식별자를 적지 않는다(검사기 규칙).
+   이 사이트는 사용자 Pages 저장소 <owner>.github.io 이므로 호스트 앞부분이 곧 owner다. */
+function ghTarget() {
+  const m = /^([a-z0-9-]+)\.github\.io$/i.exec(location.hostname || "");
+  if (!m) return null;
+  return { owner: m[1], repo: m[1] + ".github.io" };
+}
+function ghUrl(path) {
+  const t = ghTarget();
+  return t ? "https://api.github.com/repos/" + t.owner + "/" + t.repo + path : "";
+}
+const LIVE = {
+  checkMs: 90000,            // 변경 감지 주기 (90초 → 시간당 40회)
+  maxPerHour: 40,            // 변경 감지 호출 상한 (나머지는 JSON 직독·수동 새로고침 몫)
+  lowRemaining: 6,           // 남은 한도가 이 값 이하면 자동 확인을 멈춘다
+  calls: [],                 // 최근 1시간 변경 감지 호출 시각
+  sha: "",                   // 마지막으로 본 office 최신 커밋 SHA
+  lastCheck: 0,              // 마지막 확인 시각 (ms)
+  remaining: null,           // X-RateLimit-Remaining
+  mode: "init",              // api | static | init | off
+  reason: "",
+  busy: false,
+  timer: 0
+};
 
 /* ---------------- 공통 유틸 ---------------- */
 function esc(v) {
@@ -1284,6 +1340,12 @@ function databarHTML() {
       '<span class="chev" aria-hidden="true"></span></button>' +
     '<div class="body" id="databar-b" hidden><div class="kv">' +
       kv("자료 파일", "office/" + esc(dept().data.replace(/^\.\//, ""))) +
+      kv("불러온 곳", LIVE.mode === "api"
+        ? "GitHub API 직독(커밋 직후 반영) · 마지막 확인 " + esc(hhmm(LIVE.lastCheck))
+        : LIVE.mode === "static"
+          ? "GitHub Pages 정적 파일(API 폴백" + (LIVE.reason ? " · " + esc(LIVE.reason) : "") + ") · 마지막 확인 " + esc(hhmm(LIVE.lastCheck))
+          : "불러오기 실패 · 새로고침해 주세요") +
+      kv("자동 갱신", "화면이 보일 때 90초마다 최신 커밋 확인 · 바뀐 경우에만 다시 읽기(시간당 40회 상한)") +
       kv("갱신 시각", esc(stamp(meta.updatedAt)) + " · " + esc(meta.updatedBy || "-")) +
       kv("인원·업무", "연동 " + esc(meta.connectedCount) + "/" + esc(meta.totalCount) + " · 활성 업무 " + esc(meta.activeTasks) + "건") +
       kv("연동 항목", esc(ck.map((k) => (DATA.connections || {})[k] || k).join(" · "))) +
@@ -1810,26 +1872,147 @@ $("#bubtg").addEventListener("click", (e) => {
   S.bubbles = !S.bubbles;
   renderScene();
 });
-$("#refresh").addEventListener("click", () => loadData(true));
+$("#refresh").addEventListener("click", (e) => manualRefresh(e.currentTarget));
 
-/* ---------------- 자료 ---------------- */
+/* ---------------- 자료 · 실시간 직독 ---------------- */
+function hhmm(ms) {
+  if (!ms) return "—";
+  const d = new Date(ms + KST);
+  return pad(d.getUTCHours()) + ":" + pad(d.getUTCMinutes());
+}
+function modeState() {
+  return LIVE.mode === "static" ? "static" : LIVE.mode === "off" ? "off" : "live";
+}
+function setLive(state, note) {
+  const el = $("#live");
+  if (!el) return;
+  el.setAttribute("data-s", state);
+  const lb = el.querySelector(".lt");
+  if (lb) lb.textContent = { live: "실시간", static: "정적", check: "확인 중", idle: "대기", off: "연결 안 됨" }[state] || "실시간";
+  const ts = $("#livets");
+  if (ts) ts.textContent = hhmm(LIVE.lastCheck);
+  el.title = note || (
+    (LIVE.mode === "api"
+      ? "GitHub API에서 직접 읽었습니다(커밋 직후 반영)"
+      : LIVE.mode === "static"
+        ? "GitHub Pages 정적 파일로 읽었습니다 — API 차단·한도 초과 시 폴백"
+        : "GitHub에서 자료를 읽습니다")
+    + " · 화면이 보일 때 90초마다 새 커밋만 확인합니다 · 마지막 확인 " + hhmm(LIVE.lastCheck)
+  );
+}
+function dataPath() {
+  return S.dept === "keyring" ? "office/keyring-data.json" : "office/data.json";
+}
+function takeRemaining(res) {
+  const v = parseInt(res.headers.get("x-ratelimit-remaining"), 10);
+  if (!isNaN(v)) LIVE.remaining = v;
+}
+/* 1) GitHub contents API로 원본 JSON을 직접 읽는다 (Pages 캐시·빌드 대기 없음) */
+async function readRemote() {
+  const url = ghUrl("/contents/" + dataPath() + "?ref=" + GH_REF + "&t=" + Date.now());
+  if (!url) throw new Error("깃허브 페이지 주소가 아님");
+  const res = await fetch(url, {
+    headers: { Accept: "application/vnd.github.raw+json" },
+    cache: "no-store"
+  });
+  takeRemaining(res);
+  if (!res.ok) throw new Error("API " + res.status);
+  const json = await res.json();
+  if (!json || !Array.isArray(json.members)) throw new Error("형식 오류");
+  return json;
+}
+/* 2) 폴백: 같은 폴더의 정적 파일 (블라우저 캐시만 비운다) */
+async function readStatic() {
+  const res = await fetch(dept().data + "?t=" + Date.now(), { cache: "no-store" });
+  if (!res.ok) throw new Error("HTTP " + res.status);
+  const json = await res.json();
+  if (!json || !Array.isArray(json.members)) throw new Error("형식 오류");
+  return json;
+}
 async function loadData(force) {
-  const url = dept().data;
   const want = S.dept;
+  let json = null, mode = "api", err = null;
   try {
-    const res = await fetch(url + "?v=" + Date.now(), { cache: "no-store" });
-    if (!res.ok) throw new Error("HTTP " + res.status);
-    const json = await res.json();
-    if (!json || !Array.isArray(json.members)) throw new Error("형식 오류");
-    if (want !== S.dept) return;
-    DATA = json;
-    if (S.sel && !DATA.members.some((m) => m.id === S.sel)) S.sel = null;
-    renderAll();
-    if (force) toast("자료를 다시 불러왔어요.");
-  } catch (err) {
-    $("#kpis").innerHTML = '<div class="kpi"><span class="lb">자료 불러오기 실패</span><span class="v">—</span><span class="sub">' + esc(url) + " · 새로고침해 주세요</span></div>";
-    console.warn("load failed", err);
+    json = await readRemote();
+  } catch (e) {
+    err = e;
+    try { json = await readStatic(); mode = "static"; } catch (e2) { err = e2; }
   }
+  if (want !== S.dept) return;
+  if (!json) {
+    LIVE.mode = "off";
+    LIVE.reason = (err && err.message) || "";
+    setLive("off", "자료를 불러오지 못했습니다(" + LIVE.reason + ") · 새로고침해 주세요");
+    $("#kpis").innerHTML = '<div class="kpi"><span class="lb">자료 불러오기 실패</span><span class="v">—</span><span class="sub">' + esc(dept().data) + " · 새로고침해 주세요</span></div>";
+    console.warn("load failed", err);
+    return;
+  }
+  LIVE.mode = mode;
+  LIVE.reason = mode === "static" && err ? (err.message || "") : "";
+  LIVE.lastCheck = Date.now();
+  DATA = json;
+  if (S.sel && !DATA.members.some((m) => m.id === S.sel)) S.sel = null;
+  renderAll();
+  setLive(modeState(), mode === "api"
+    ? "GitHub API에서 직접 읽은 최신 자료입니다 · 마지막 확인 " + hhmm(LIVE.lastCheck)
+    : "GitHub API 실패(" + LIVE.reason + ") → Pages 정적 파일로 읽었습니다 · 마지막 확인 " + hhmm(LIVE.lastCheck));
+  if (force) toast(mode === "api"
+    ? "GitHub에서 바로 불러왔어요 · " + hhmm(Date.now())
+    : "API 대신 정적 파일로 불러왔어요 · " + hhmm(Date.now()));
+}
+/* 3) 가벼운 변경 감지 — 최신 커밋 1건만 조회, 시간당 40회 상한 */
+function budgetOk(now) {
+  LIVE.calls = LIVE.calls.filter((t) => now - t < 3600000);
+  if (LIVE.calls.length >= LIVE.maxPerHour) return false;
+  return !(typeof LIVE.remaining === "number" && LIVE.remaining <= LIVE.lowRemaining);
+}
+async function checkCommits(silent) {
+  if (LIVE.busy || document.visibilityState !== "visible") return;
+  const url = ghUrl("/commits?path=office&per_page=1");
+  if (!url) return;   /* 로컬 미리보기 등 Pages 주소가 아니면 자동 확인을 하지 않는다 */
+  const now = Date.now();
+  if (!budgetOk(now)) {
+    setLive(modeState(), "자동 확인을 잠시 쉬는 중입니다(시간당 40회 상한 · GitHub 남은 한도 " + (LIVE.remaining == null ? "?" : LIVE.remaining) + "회) · 마지막 확인 " + hhmm(LIVE.lastCheck));
+    return;
+  }
+  LIVE.busy = true;
+  if (!silent) setLive("check");
+  LIVE.calls.push(now);
+  try {
+    const res = await fetch(url + "&t=" + now, {
+      headers: { Accept: "application/vnd.github+json" },
+      cache: "no-store"
+    });
+    takeRemaining(res);
+    if (!res.ok) throw new Error("HTTP " + res.status);
+    const arr = await res.json();
+    const sha = arr && arr[0] ? arr[0].sha : "";
+    LIVE.lastCheck = Date.now();
+    if (sha && sha !== LIVE.sha) {
+      const first = !LIVE.sha;   // 첫 확인은 기준 SHA만 잡는다
+      LIVE.sha = sha;
+      LIVE.busy = false;
+      if (!first) { await loadData(false); return; }
+    }
+    setLive(modeState());
+  } catch (e) {
+    setLive(modeState(), "새 커밋 확인에 실패했습니다(" + (e.message || "알 수 없음") + ") · 다음 확인 때 다시 시도합니다");
+  } finally {
+    LIVE.busy = false;
+  }
+}
+async function manualRefresh(btn) {
+  if (btn) btn.disabled = true;
+  try {
+    await loadData(true);
+    await checkCommits(true);   /* 이후 자동 확인이 헛됨을 돌지 않도록 기준 SHA도 맞춘다 */
+  } finally {
+    if (btn) btn.disabled = false;
+  }
+}
+function startLiveLoop() {
+  clearInterval(LIVE.timer);
+  LIVE.timer = setInterval(() => { checkCommits(true); }, LIVE.checkMs);
 }
 function showDept(name) {
   S.dept = DEPTS[name] ? name : "pickle";
@@ -1863,8 +2046,8 @@ applyDept();
 applyTod();
 renderTabs();
 $("#foot").innerHTML = footerHTML();
-loadData(false);
-setInterval(() => { if (!document.hidden) loadData(false); }, 120000);
+loadData(false).then(() => checkCommits(true));
+startLiveLoop();
 /* 자동 모드: 1분마다 한국 시간대를 다시 본다 */
 setInterval(() => {
   if (document.hidden || S.tod !== "auto") return;
@@ -1872,7 +2055,7 @@ setInterval(() => {
   if ($("#stage").getAttribute("data-tod") !== t) applyTod();
 }, 60000);
 document.addEventListener("visibilitychange", () => {
-  if (!document.hidden) { setUnits(); if (S.tod === "auto") applyTod(); }
+  if (!document.hidden) { setUnits(); if (S.tod === "auto") applyTod(); checkCommits(true); }
 });
 </script>
 </body>

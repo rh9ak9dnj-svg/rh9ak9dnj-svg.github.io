@@ -36,7 +36,8 @@ python3 office/check_data.py
 
    `data.json`과 `keyring-data.json` 두 파일의 형식, `keyring/` 회의 문서, 그리고 `office/` 아래 모든 `.html`·`.json`·`.md`·`.js`·`.css`의 개인정보 패턴을 함께 본다. 형식이 틀리거나 이메일·전화번호·실명 같은 개인정보가 들어가면 무엇이 문제인지 알려 주고 실패한다.
 
-4. 커밋·푸시하면 1분 안에(또는 새로고침 버튼으로 바로) 반영된다.
+4. 커밋·푸시하면 **수 초 안에** 반영된다. 페이지가 `data.json`·`keyring-data.json`을 GitHub Pages 대신 GitHub contents API(`Accept: application/vnd.github.raw+json`)로 직접 읽어 빌드(약 1분)를 기다리지 않고, 화면이 보일 때 90초마다 최신 커밋만 확인해 바뀐 경우에만 다시 읽는다. API가 403(비인증 시간당 60회 초과) 등으로 막히면 같은 폴더의 정적 파일로 자동 폴백하고, 상단 표시가 `실시간`→`정적`으로 바뀐다. 새로고침 버튼은 언제나 API 직독을 다시 시도한다.
+   - 자동 확인은 **화면이 보일 때만**(`visibilityState === 'visible'`) 돌고, 시간당 40회를 넘기지 않는다. 남은 한도(`X-RateLimit-Remaining`)가 6회 이하면 자동 확인을 멈춘다.
 
 ## 3초 요약 (`meta.todayPoints` · `meta.blogCounts`)
 
