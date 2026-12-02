@@ -1,7 +1,7 @@
 {
   "meta": {
     "officeName": "도킹s 사무실",
-    "updatedAt": "2026-12-02T13:45:00+09:00",
+    "updatedAt": "2026-12-02T13:55:00+09:00",
     "updatedBy": "도킹2",
     "connectedCount": 4,
     "totalCount": 4,
@@ -308,31 +308,32 @@
       "current": [
         {
           "title": "프롬프트베이스 13·14번 심사 중 (슬롯 2/2)",
-          "progress": 100,
+          "kind": "waiting",
           "note": "12-02 13:42 14번 Abandoned Cart Recovery Sequence Pending 제출 · 13번 SEO Content Brief Pending — 빈 슬롯 0칸, 심사 1-36시간"
         },
         {
           "title": "노션 마켓 6종 게시 · 한국 정산 재리셋 요청",
-          "progress": 95,
+          "kind": "waiting",
           "note": "12-02 09:40 South Korea(KRW) 재리셋 요청 메일 발송 · 답변 대기 · 1종 심사 대기"
         },
         {
           "title": "Apify 액터 정산 수취인 검증",
-          "progress": 90,
+          "kind": "waiting",
           "note": "액터 3종 유료화 완료 · 검증 최대 5영업일"
         },
         {
           "title": "신혼 청약·임대 리포트",
-          "progress": 100,
+          "kind": "routine",
           "note": "매일 17:30 · 4곳 직배송"
         },
         {
           "title": "경품·체험단 응모",
-          "progress": 100,
+          "kind": "routine",
           "note": "매일 14:00 · 02:30 두 회차"
         },
         {
           "title": "SnapFuse v3.3.0 실기기 테스트",
+          "kind": "active",
           "progress": 35,
           "note": "Z Fold7 대기"
         }
