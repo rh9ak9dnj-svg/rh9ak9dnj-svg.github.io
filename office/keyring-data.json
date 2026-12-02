@@ -2,8 +2,8 @@
  "meta": {
   "officeName": "키링 하위부서",
   "dept": "keyring",
-  "updatedAt": "2026-12-02T15:15:26+09:00",
-  "updatedBy": "키링4",
+  "updatedAt": "2026-12-02T16:01:03+09:00",
+  "updatedBy": "브이1",
   "connectionKeys": [
    "github",
    "google"
@@ -398,7 +398,7 @@
     "y": 1030
    },
    "role": "해외 물량·니치 대량 발굴 전담 · 한도 무제한",
-   "mood": "1차 완료 · 1호 후보 5건 압축",
+   "mood": "열일 중 · 해외 니치 미확인 키워드·상위 경쟁작 보강 (16:00 회차)",
    "areas": [
     "해외 마켓 니치 대량 발굴",
     "KDP·Creative Fabrica 판매 주제 전수 조사",
@@ -411,19 +411,14 @@
    },
    "current": [
     {
-     "title": "브이1 1호 (해외 판매 주제 100건 조사)",
+     "title": "해외 니치 키워드 미확인 64건 수요·경쟁 확인",
      "progress": 21,
-     "note": "85행 수집 · 21행만 확인값 · 12-03 10:00"
+     "note": "16:00 회차 시작 · KDPTop/KDPEasy 니치 페이지 대조"
     },
     {
-     "title": "브이1 2호 (해외 어필리에이트 정책·수수료 대조)",
-     "progress": 60,
-     "note": "Notion·PromptBase·Gumroad 확인"
-    },
-    {
-     "title": "브이1 3호 (경쟁작 수준 판정)",
+     "title": "경쟁작 상위 10위·어필리에이트 1차 출처 보강",
      "progress": 30,
-     "note": "KDP 퍼즐 상위 10위만 확인 · 판정은 채널 데이터 수신 후"
+     "note": "Creative Fabrica·PromptBase·Notion·Polar 상위권 · Payoneer 정산 확인"
     }
    ],
    "completed": [
