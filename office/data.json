@@ -2,7 +2,7 @@
   "meta": {
     "officeName": "도킹s 사무실",
     "updatedAt": "2026-12-02T18:50:00+09:00",
-    "updatedBy": "도킹2",
+    "updatedBy": "도킹3",
     "connectedCount": 4,
     "totalCount": 4,
     "activeTasks": 23,
@@ -426,13 +426,13 @@
         "x": 270,
         "y": 370
       },
-      "role": "글로벌 개발 툴 (VS Code · Figma · API · Framer)",
-      "mood": "1호 0.3.0 재배포 대기 · 2호 게시 대기 · 3호 배포 승인 대기 · 4호 명세 대기",
+      "role": "글로벌 개발 툴 — 1순위 피그마 다국어 검수 · 2순위 프레이머 유료 플러그인",
+      "mood": "18:30 총회 확정 · 2호 1순위 게시 대기 · 4호 2순위 협업 대기 · 3호 비EU 피벗 · 1호 3~4주 판정",
       "areas": [
-        "도킹3 1호 (VS코드 스니펫) SnapCode Studio v0.3.0 — 마켓 라이브 0.2.0 · 0.3.0 재배포 대기",
-        "도킹3 2호 (피그마 다국어 검수) LocaleProof Pro v1.0.0 — Figma Community 게시 대기",
-        "도킹3 3호 (인보이스 API) 글로벌 인보이스·영수증 파싱 API + MCP — 비EU 크로스보더 MVP 완성 · RapidAPI 등록 승인 대기",
-        "도킹3 4호 (프레이머 유료 플러그인) Framer + Creem 유료 플러그인 — 키링4 명세 12-03 18:00 대기"
+        "도킹3 2호 (피그마 다국어 검수) LocaleProof Pro v1.0.0 — 1순위 · Figma Community 게시 대기(plugin id 발급·게시 승인)",
+        "도킹3 4호 (프레이머 유료 플러그인) Framer + Creem — 2순위 · 키링4 1순위 템플릿 이후 2단계 협업(첫 판매 6개월 전제)",
+        "도킹3 3호 (인보이스 API) 비EU 크로스보더 인테이크 — EU 원안 폐기 · 무료 100건/월 + $29 Pro · RapidAPI·원격 MCP 승인 대기",
+        "도킹3 1호 (VS코드 스니펫) SnapCode Studio v0.3.0 — 마켓 라이브 0.2.0 · 0.3.0 재배포 대기 · 재배포 후 3~4주 내 무전환 시 정리"
       ],
       "connections": {
         "github": true,
@@ -441,29 +441,29 @@
       },
       "current": [
         {
-          "title": "도킹3 1호 (VS코드 스니펫)",
-          "kind": "waiting",
-          "note": "SnapCode Studio v0.3.0 완성 · 테스트 142/142 · 마켓 갤러리 5장 폰트 깨짐 버그 수정 · All sizes·브랜드 프리셋 공유(Pro)·리뷰 유도 추가 · vsix 17파일 1.25MB · GitHub 푸시 → 마켓 0.3.0 재배포 승인 대기 · 실기 VS Code 5개 플로우 미검증 · 내려받기 26회·리뷰 0·결제 0(12-02 14:58 마켓 실측)"
-        },
-        {
           "title": "도킹3 2호 (피그마 다국어 검수)",
           "kind": "waiting",
-          "note": "LocaleProof Pro v1.0.0 보강 완료 · 157/157(신규 18) · RTL 정렬·용어집 마스킹·말투·3언어 체험판·클레임 자동 대조 41항목 · 썸네일·리스팅 사실 오류 수정 · 패키지 9파일 214KB · Figma plugin id 교체 → 검수함 교차검수·승인 → Community 게시 대기"
-        },
-        {
-          "title": "도킹3 3호 (인보이스 API)",
-          "kind": "waiting",
-          "note": "비EU 크로스보더 인보이스 인테이크 MVP 완성 · pytest 175 · 실기동 크로스체크 20/20(uvicorn + MCP stdio·HTTP) · UBL·CII·Factur-X PDF·인도 GST 파서 · EU VAT 11개국 체크섬 · 무료 100건/월 + $29 Pro·원격 MCP·RapidAPI 계정 승인 대기"
+          "note": "총회 확정 1순위 · LocaleProof Pro v1.0.0 보강 완료 157/157(신규 18) · RTL 정렬·용어집 마스킹·말투·3언어 체험판·클레임 자동 대조 41항목 · 썸네일·리스팅 사실 오류 수정 · 패키지 9파일 214KB · Figma plugin id 발급 → 검수함 교차검수·승인 → Community 게시 대표님 결재 대기 · 게시 후 10일 내 초기 리뷰 확보"
         },
         {
           "title": "도킹3 4호 (프레이머 유료 플러그인)",
           "kind": "waiting",
-          "note": "Framer + Creem 유료 플러그인 · 키링4 기능 명세(무료/유료 분리) 12-03 18:00 대기 · 명세 수령 후 구현·Creem 결제 연동 예정"
+          "note": "총회 확정 2순위 · Framer + Creem 유료 플러그인 · 키링4 1순위 템플릿 완료 후 2단계 협업(첫 판매 6개월 전제) · Creem 결제 연동·무료/유료 기능 명세 대기"
+        },
+        {
+          "title": "도킹3 3호 (인보이스 API)",
+          "kind": "waiting",
+          "note": "총회 확정 비EU 크로스보더 인테이크 피벗 · EU 원안 폐기 · MVP pytest 175 · 실기동 크로스체크 20/20 · UBL·CII·Factur-X PDF·인도 GST 파서 · 무료 100건/월 + $29 Pro · CSV 추가 후 비공개 베타 5명 · RapidAPI 계정·원격 MCP 승인 대기 · 유통 3개월 내 유료 3명 미만 시 중단"
+        },
+        {
+          "title": "도킹3 1호 (VS코드 스니펫)",
+          "kind": "waiting",
+          "note": "총회 확정: v0.3.0 마켓 재배포 후 3~4주 내 유료 전환 없으면 정리 · v0.3.0 완성 142/142 · 갤러리 폰트 버그 5장 수정 · vsix 17파일 1.25MB · 재배포 승인 대기 · 실기 VS Code 5개 플로우 미검증 · 내려받기 26회·리뷰 0·결제 0(12-02 14:58 마켓 실측)"
         },
         {
           "title": "도킹3 상시 (48시간 주기 제품 퀄리티 업데이트)",
           "kind": "routine",
-          "note": "상시 가동 · 1~4호·자동화를 구매자 시점 5대 기준으로 점검·수정 · 완료 즉시 office/data.json·통합본부 동기화 · 다음 회차 12-04 14:43"
+          "note": "상시 가동 · 확정 우선순위(2호→4호→3호→1호) 기준으로 구매자 시점 5대 기준 점검·수정 · 완료 즉시 office/data.json·통합본부 동기화 · 다음 회차 12-04 14:43"
         }
       ],
       "completed": [
@@ -866,14 +866,14 @@
       },
       {
         "id": "rv07",
-        "name": "도킹3 1·2·3호 (글로벌 개발툴)",
+        "name": "도킹3 1·2·3·4호 (글로벌 개발툴)",
         "owner": "도킹3",
         "value": "$0",
         "valueNote": "결제 0건",
-        "metric": "SnapCode Studio v0.2.0 라이브 → 0.3.0 재배포 대기($9 · 내려받기 26회·리뷰 0) · LocaleProof Pro v1.0.0 게시 대기($19/$29 · 157/157) · 3호 인보이스 API MVP 완성(미출시 · 175/175)",
-        "status": "설치 26회 · 결제 0",
+        "metric": "2호 LocaleProof Pro v1.0.0 게시 대기($19/$29 · 157/157 · 1순위) · 4호 Framer+Creem 2단계 협업 대기(2순위) · 3호 비EU 인보이스 API 피벗(미출시 · 175/175 · EU 원안 폐기) · 1호 SnapCode 0.3.0 재배포 대기($9 · 내려받기 26회·리뷰 0 · 3~4주 판정)",
+        "status": "설치 26회 · 결제 0 · 2호 1순위",
         "tone": "wait",
-        "gate": "1호 0.3.0 재배포 · 2호 Figma Community 게시 · 3호 RapidAPI 등록 승인 → 첫 유료 결제 1건"
+        "gate": "2호 Figma Community 게시 승인(1순위) → 첫 유료 결제 1건 · 1호는 재배포 후 3~4주 내 무전환 시 정리"
       },
       {
         "id": "rv08",
