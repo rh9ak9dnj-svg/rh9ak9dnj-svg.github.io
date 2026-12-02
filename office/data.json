@@ -1,7 +1,7 @@
 {
   "meta": {
     "officeName": "도킹s 사무실",
-    "updatedAt": "2026-12-02T11:20:00+09:00",
+    "updatedAt": "2026-12-02T13:15:00+09:00",
     "updatedBy": "도킹1",
     "connectedCount": 4,
     "totalCount": 4,
@@ -293,9 +293,9 @@
       },
       "current": [
         {
-          "title": "프롬프트베이스 11종 라이브 · 12번 심사 중",
-          "progress": 90,
-          "note": "19:27 8번 Dirty Csv Profiler 라이브 승인 · 12번 One-Page Executive Summary Builder Pending · 슬롯 1/2"
+          "title": "프롬프트베이스 13번 심사 중 · 14번 제출 직전",
+          "progress": 93,
+          "note": "12-02 12:10 13번 SEO Content Brief Pending · 14번 Abandoned Cart 폼 전체 입력 후 reCAPTCHA 이미지에서 멈춤(원격 핸드오버 대기)"
         },
         {
           "title": "노션 마켓 6종 게시 · 한국 정산 재리셋 요청",
@@ -324,6 +324,8 @@
         }
       ],
       "completed": [
+        "12-02 12:10 프롬프트베이스 13번 'SEO Content Brief From a Single Keyword' $4.99 제출 · Pending(심사 1-36시간, 슬롯 1/2)",
+        "12-02 12:19 프롬프트베이스 14번 'Abandoned Cart Recovery Sequence' $4.99 — 프롬프트·예시 4쌍·지침·공유링크 입력 완료, reCAPTCHA 이미지(bicycles)에서 제출 대기",
         "12-02 09:40 노션 Stripe 한국(KRW) 정산 재리셋 요청 메일 발송 (템플릿팀 티켓 스레드 · 답변 대기)",
         "12-02 06:13 노션 마켓 'OKR Execution OS' · 'Restaurant Unit Economics OS' 추가 게시(누적 6종 게시 · 1종 심사 대기)",
         "12-02 04:50 노션 마켓 'Short-Term Rental Profit OS — STR HQ' 추가 게시(누적 4종 게시 · 3종 심사 대기)",
