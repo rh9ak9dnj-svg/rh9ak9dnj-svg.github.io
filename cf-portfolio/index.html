@@ -24,9 +24,9 @@
 {"@context":"https://schema.org","@graph":[
  {"@type":"Organization","name":"Tessellate Studio","url":"","description":"A print studio making vector pattern, puzzle and line-art products for publishers and print-on-demand sellers.","foundingDate":"2026"},
  {"@type":"ItemList","name":"Tessellate Studio collection","itemListElement":[
-  {"@type":"ListItem","position":1,"item":{"@type":"Product","name":"Large Print Word Search Interior","description":"A 76-page, 60-puzzle large-print word search interior with a full answer key. Print-ready PDF, 8.5 x 11 in, 24-point letters.","image":"assets/img/ws-hero.webp","brand":{"@type":"Organization","name":"Tessellate Studio"}}},
-  {"@type":"ListItem","position":2,"item":{"@type":"Product","name":"Mid-Century Tile Patterns","description":"Six seamless 12 x 12 in tile patterns in three colourways, as SVG and 300 DPI PNG.","image":"assets/img/tp-hero.webp","brand":{"@type":"Organization","name":"Tessellate Studio"}}},
-  {"@type":"ListItem","position":3,"item":{"@type":"Product","name":"Tile Medallions","description":"Ten medallion coloring pages in five structures, as SVG and 300 DPI PNG, 8.5 x 11 in.","image":"assets/img/md-hero.webp","brand":{"@type":"Organization","name":"Tessellate Studio"}}}
+  {"@type":"ListItem","position":1,"item":{"@type":"Product","name":"Large Print Word Search Interior","description":"A 76-page, 60-puzzle large-print word search interior with a full answer key. Print-ready PDF, 8.5 x 11 in, 24-point letters.","image":"assets/img/ws-puzzle.webp","brand":{"@type":"Organization","name":"Tessellate Studio"}}},
+  {"@type":"ListItem","position":2,"item":{"@type":"Product","name":"Mid-Century Tile Patterns","description":"Six seamless 12 x 12 in tile patterns in three colourways, as SVG and 300 DPI PNG.","image":"assets/img/tp-quarter-fan.webp","brand":{"@type":"Organization","name":"Tessellate Studio"}}},
+  {"@type":"ListItem","position":3,"item":{"@type":"Product","name":"Tile Medallions","description":"Ten medallion coloring pages in five structures, as SVG and 300 DPI PNG, 8.5 x 11 in.","image":"assets/img/md-03.webp","brand":{"@type":"Organization","name":"Tessellate Studio"}}}
  ]}
 ]}
 </script>
@@ -100,8 +100,16 @@
 
   <!-- 01 ─────────────────────────────────────────────────────────── -->
   <article class="entry" id="work">
-    <div class="entry__media">
-      <img src="assets/img/ws-hero.webp" alt="Three pages from the word search interior: a puzzle page, the title page and an answer key page, fanned out on cream paper." width="1400" height="875" loading="lazy" decoding="async">
+    <div class="entry__media stack stack--portrait">
+      <figure class="stack__item stack__item--l">
+        <img src="assets/img/ws-answer.webp" alt="Answer key page with six letter grids and shaded solutions." width="900" height="1165" loading="lazy" decoding="async">
+      </figure>
+      <figure class="stack__item stack__item--r">
+        <img src="assets/img/ws-contents.webp" alt="Contents page listing the sixty puzzle themes with page numbers." width="900" height="1165" loading="lazy" decoding="async">
+      </figure>
+      <figure class="stack__item stack__item--c">
+        <img src="assets/img/ws-puzzle.webp" alt="Puzzle page with a 14 by 14 letter grid and twelve words listed below." width="900" height="1165" loading="lazy" decoding="async">
+      </figure>
     </div>
     <div class="entry__text">
       <p class="entry__no"><span>01</span> Word search interior</p>
@@ -146,8 +154,16 @@
 
   <!-- 02 ─────────────────────────────────────────────────────────── -->
   <article class="entry entry--flip" id="patterns">
-    <div class="entry__media">
-      <img src="assets/img/tp-hero.webp" alt="A teal quarter-fan tile beside two smaller tiles in rust and mono, on a faintly tiled background." width="1400" height="875" loading="lazy" decoding="async">
+    <div class="entry__media stack stack--square">
+      <figure class="stack__item stack__item--l">
+        <img src="assets/img/tp-sunburst.webp" alt="Seamless sunburst tile pattern in rust." width="820" height="820" loading="lazy" decoding="async">
+      </figure>
+      <figure class="stack__item stack__item--r">
+        <img src="assets/img/tp-dot-grid.webp" alt="Seamless dot grid tile pattern in mono." width="820" height="820" loading="lazy" decoding="async">
+      </figure>
+      <figure class="stack__item stack__item--c">
+        <img src="assets/img/tp-quarter-fan.webp" alt="Seamless quarter fan tile pattern in teal." width="820" height="820" loading="lazy" decoding="async">
+      </figure>
     </div>
     <div class="entry__text">
       <p class="entry__no"><span>02</span> Seamless patterns</p>
@@ -158,6 +174,11 @@
       <ul class="chips" aria-label="Specifications">
         <li>SVG + PNG</li><li>12 × 12 in</li><li>300 dpi</li><li>6 styles</li><li>3 colourways</li>
       </ul>
+      <div class="swatches">
+        <figure><img src="assets/img/tp-swatch-mono.webp" alt="Sunburst tile in the mono colourway." width="360" height="360" loading="lazy" decoding="async"><figcaption>Mono</figcaption></figure>
+        <figure><img src="assets/img/tp-swatch-teal.webp" alt="Sunburst tile in the teal colourway." width="360" height="360" loading="lazy" decoding="async"><figcaption>Teal</figcaption></figure>
+        <figure><img src="assets/img/tp-swatch-rust.webp" alt="Sunburst tile in the rust colourway." width="360" height="360" loading="lazy" decoding="async"><figcaption>Rust</figcaption></figure>
+      </div>
       <ul class="includes">
         <li>18 SVG files — one per style and colourway</li>
         <li>18 PNG files, 3600 × 3600 px at 300 dpi</li>
@@ -195,8 +216,16 @@
 
   <!-- 03 ─────────────────────────────────────────────────────────── -->
   <article class="entry" id="medallions">
-    <div class="entry__media">
-      <img src="assets/img/md-hero.webp" alt="Three medallion coloring pages overlapping on a cream surface: square mosaic, petal ring and star burst." width="1400" height="875" loading="lazy" decoding="async">
+    <div class="entry__media stack stack--square">
+      <figure class="stack__item stack__item--l">
+        <img src="assets/img/md-01.webp" alt="Coloring page: circular petal ring medallion, first drawing." width="760" height="760" loading="lazy" decoding="async">
+      </figure>
+      <figure class="stack__item stack__item--r">
+        <img src="assets/img/md-04.webp" alt="Coloring page: star burst medallion, first drawing." width="760" height="760" loading="lazy" decoding="async">
+      </figure>
+      <figure class="stack__item stack__item--c">
+        <img src="assets/img/md-03.webp" alt="Coloring page: banded ring medallion, first drawing." width="760" height="760" loading="lazy" decoding="async">
+      </figure>
     </div>
     <div class="entry__text">
       <p class="entry__no"><span>03</span> Line art</p>
