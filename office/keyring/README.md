@@ -73,7 +73,22 @@ git add <파일> && git rebase --continue
 git rebase --abort
 ```
 
-- `keyring-data.json`은 **키링1만** 고친다. 화면 숫자가 서로 안 맞으면 검사기(`python3 office/check_data.py`)가 커밋을 막는다.
+- `keyring-data.json`의 **자기 몫**(`members[]` 자기 항목 · `workLog` 자기 줄)은 각 팀이 직접 고친다. 팀 전체 값(`reviewPipeline`·`pendingApprovals`·`revenueBoard`·`deadlines`·`meta.highlights`)은 **키링1만** 고친다. 화면 숫자가 서로 안 맞으면 검사기(`python3 office/check_data.py`)가 커밋을 막는다.
+
+## 4-1. 동기화 커밋 — 시작·종료 2회
+
+각 팀(키링 1·2·3·4 · 브이 1·2)은 **작업을 시작할 때와 끝냈을 때 두 번**, `office/keyring-data.json`에 자기 몫을 커밋한다. 보고만 하고 커밋을 남기지 않으면 본부는 누가 무엇을 했는지 확인할 수 없다(2026-12-02 12시 검수에서 팀장과 한 팀이 커밋 0건으로 걸렸다).
+
+| 시점 | 커밋 메시지 | 무엇을 고치나 |
+| --- | --- | --- |
+| 시작 | `keyring: <이름> 시작 — <한 일>` | `members[]` 자기 항목의 `mood`·`current`(진행률), `workLog`에 시작 줄 |
+| 종료 | `keyring: <이름> 완료 — <결과> · updatedAt HH:MM` | `completed` 맨 위에 결과, `current` 진행률과 `improve`, `workLog`에 종료 줄, `meta.updatedAt`·`meta.updatedBy` |
+
+- 순서: `git pull --rebase origin main` → 수정 → `python3 office/check_data.py` 통과 → `git push origin main`.
+- `meta.updatedBy`와 `git config user.name`은 **내 이름**(`키링3`, `브이2` 등)으로 맞춘다. 다른 이름으로 찍히면 커밋 로그로 누가 했는지 구분할 수 없다.
+- 충돌이 나면 **내 `members[]` 항목과 내 `workLog` 줄만** 다시 쓰고, 상대 항목은 그대로 둔다.
+- Drive에 문서를 올렸으면 `workLog`에 `Drive: <문서 이름>` 한 줄을 남긴다. 빈 파일을 올린 경우는 "업로드 완료"가 아니라 `실패`로 적고, 본문이 들어갔는지 확인한 뒤 다시 올린다.
+- 이 규칙은 2026-12-01 17:20 시드 이후 새로 추가된 것이다. `office/data.json`(피클 본부)에는 같은 원칙이 `03_문서_교차검수_규칙` 1항으로 이미 적용돼 있다.
 
 ## 5. 회의록 쓰는 법
 
@@ -145,15 +160,16 @@ python3 office/check_data.py
 
 ## 10. `keyring-data.json` 갱신 규칙
 
-사무실 2 화면은 이 파일 하나만 읽는다. 고치는 사람은 **키링1**이다.
+사무실 2 화면은 이 파일 하나만 읽는다. 고치는 범위는 4-1대로 나뉜다 — 각 팀은 자기 `members[]` 항목과 `workLog` 자기 줄, 나머지 팀 전체 값은 키링1.
 
-1. `meta.updatedAt`(ISO 시각)과 `meta.updatedBy`(키링1)를 **같이** 고친다. 둘 중 하나만 비어도 검사기가 잡는다.
+1. `meta.updatedAt`(ISO 시각)과 `meta.updatedBy`(고친 사람 이름)를 **같이** 고친다. 둘 중 하나만 비어도 검사기가 잡는다.
 2. `members[].current`에 진행 중인 일과 진행률(`progress` 0~100)을 적는다. 끝난 일은 `completed` 맨 위에 `MM-DD 시각 내용`으로 옮긴다.
 3. `reviewPipeline`은 검수 중인 것만 남긴다. 통과해 실행이 끝나면 줄을 지우고 `completed`로 옮긴다.
 4. `revenueBoard`는 **확인된 금액만** 적는다. 첫 수익 전이면 `0원`·`$0`에 `status`·`gate`로 다음 단계를 적는다.
 5. `deadlines`는 D-Day 순으로 적고 `urgent`는 `true`/`false`를 반드시 넣는다.
 6. `hotspot`(캐릭터 좌표)은 배경 그림을 바꿀 때만 손댄다. 지금 값은 6인용 배경(`office-bg-keyring6`, 1254×1254)의 6명 위치에 맞춰 둔 것이다.
-7. 커밋 메시지 예: `keyring: 12-02 후보 5건 반영 · updatedAt 12-02 09:10`
+7. `workLog`는 최근 것부터 위에 쌓는다. 한 줄에 `시각 · 이름 · 한 일 · 결과`(완료/진행/실패)를 적고, Drive 문서는 링크 대신 문서 이름을 적는다.
+8. 커밋 메시지 예: `keyring: 12-02 후보 5건 반영 · updatedAt 12-02 09:10`
 
 ## 11. 자주 막히는 곳
 
