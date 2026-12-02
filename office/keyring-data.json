@@ -23,7 +23,7 @@
    },
    {
     "label": "1차 검수 판정",
-    "value": "23건",
+    "value": "22건",
     "tone": "up"
    },
    {
@@ -46,7 +46,7 @@
    "at": "2026-12-02 12:03",
    "by": "도킹1",
    "doc": "keyring/meetings/2026-12-02-review-1200.md",
-   "result": "통과 3 · 보류 12 · 탈락 8"
+   "result": "통과 3 · 보류 14 · 탈락 5 (22건)"
   }
  },
  "pendingApprovals": [
@@ -147,7 +147,7 @@
     {
      "title": "1차 제안서 취합",
      "progress": 20,
-     "note": "검수 판정(통과 3·보류 12·탈락 8) 반영 후 작성"
+     "note": "검수 판정(통과 3·보류 14·탈락 5) 반영 후 작성"
     },
     {
      "title": "GitHub 안건 보드 운영",
@@ -288,7 +288,7 @@
     }
    ],
    "completed": [
-    "12-02 12:10 1차 검수 — 보류 3(Adobe·Etsy·Magnific) · 탈락 2(Gumroad·…)",
+    "12-02 12:10 1차 검수 — 보류 3(Adobe·Etsy·Magnific) · 탈락 1(Gumroad)",
     "12-02 11:34 48시간 대규모 업데이트 — Etsy 가격표 재계산($9.50)·디지털 준비금 미적용·Adobe Payout 요청형 반영",
     "12-01 16:40 Google Drive·GitHub 연결 세팅 완료 (대표님 진행)"
    ],
@@ -723,131 +723,231 @@
  ],
  "reviewPipeline": [
   {
-   "id": "rk01",
-   "title": "Framer + Creem 유료 플러그인 1호",
-   "author": "키링4",
+   "id": "rp01",
+   "title": "키링1 팀장 의무(회의록·동기화)",
+   "author": "키링1",
    "reviewer": "도킹1",
-   "status": "통과 · 대표님 게시 승인 대기",
-   "statusTone": "ok",
-   "updatedAt": "2026-12-02T12:11:00+09:00",
-   "note": "심사 0·실효 5.3%·한국 정산 확인. 무료 1+유료 1로 시작"
-  },
-  {
-   "id": "rk02",
-   "title": "계산기 위젯 빌더 + Creem",
-   "author": "키링4",
-   "reviewer": "도킹1",
-   "status": "보류 · 배포 URL 404",
+   "status": "보류 · 커밋 0",
    "statusTone": "run",
    "updatedAt": "2026-12-02T12:11:00+09:00",
-   "note": "공개 URL·차별 기능 1개·무료/저가 플랜 + WonBack 무료 임베드 방향"
+   "note": "18:00까지 회의록·동기화 커밋. 도구 없는 환경이 원인"
   },
   {
-   "id": "rk03",
-   "title": "Adobe Stock AI 이미지",
+   "id": "rp02",
+   "title": "키링2 스마트스토어 엑셀 서식",
+   "author": "키링2",
+   "reviewer": "도킹1",
+   "status": "탈락 · 채널 중복",
+   "statusTone": "wait",
+   "updatedAt": "2026-12-02T12:11:00+09:00",
+   "note": "본부 디지털 템플릿 73건이 매출 0. 첫 판매 후 재상정"
+  },
+  {
+   "id": "rp03",
+   "title": "키링2 위버딩 굿노트 서식",
+   "author": "키링2",
+   "reviewer": "도킹1",
+   "status": "보류 · 마진·중복",
+   "statusTone": "run",
+   "updatedAt": "2026-12-02T12:11:00+09:00",
+   "note": "수수료 20%·크티와 상품 유형 겹침. 태블릿 서식 1건 필요"
+  },
+  {
+   "id": "rp04",
+   "title": "키링2 마플샵 POD 굿즈",
+   "author": "키링2",
+   "reviewer": "도킹1",
+   "status": "보류 · 3건 미확인",
+   "statusTone": "run",
+   "updatedAt": "2026-12-02T12:11:00+09:00",
+   "note": "수수료·정산·제조 단가 미확인. 실물 CS 책임"
+  },
+  {
+   "id": "rp05",
+   "title": "키링2 OGQ 스티커·컬러링",
+   "author": "키링2",
+   "reviewer": "도킹1",
+   "status": "탈락 · 자산 중복",
+   "statusTone": "wait",
+   "updatedAt": "2026-12-02T12:11:00+09:00",
+   "note": "디자인 자산 채널 중복 + AI 표기 시 정산률 하락"
+  },
+  {
+   "id": "rp06",
+   "title": "키링2 공공데이터 공모전",
+   "author": "키링2",
+   "reviewer": "도킹1",
+   "status": "탈락 · 업무 중복",
+   "statusTone": "wait",
+   "updatedAt": "2026-12-02T12:11:00+09:00",
+   "note": "본부 공모전·경품 업무와 범위 겹침"
+  },
+  {
+   "id": "rp07",
+   "title": "키링3 Adobe Stock",
    "author": "키링3",
    "reviewer": "도킹1",
-   "status": "보류 · Payoneer 확보 시",
+   "status": "보류 · Payoneer 대기",
    "statusTone": "run",
    "updatedAt": "2026-12-02T12:11:00+09:00",
    "note": "30장 중 20장 이상을 도킹4 KDP·CF 자산에서 재활용"
   },
   {
-   "id": "rk04",
-   "title": "Etsy 디지털 다운로드",
+   "id": "rp08",
+   "title": "키링3 Etsy 디지털 다운로드",
    "author": "키링3",
    "reviewer": "도킹1",
    "status": "보류 · AI 표기 수정",
    "statusTone": "run",
    "updatedAt": "2026-12-02T12:11:00+09:00",
-   "note": "Hand Drawn·no AI generation 삭제 · 가격은 대표님 결재"
+   "note": "Hand Drawn·no AI generation 삭제. 가격은 대표님 결재"
   },
   {
-   "id": "rk05",
-   "title": "Magnific 기여자",
+   "id": "rp09",
+   "title": "키링3 Magnific",
    "author": "키링3",
    "reviewer": "도킹1",
    "status": "보류 · Adobe와 중복",
-   "statusTone": "wait",
+   "statusTone": "run",
    "updatedAt": "2026-12-02T12:11:00+09:00",
    "note": "첫 지급 2개월+한 달 스킵. 지금은 Adobe 1곳만"
   },
   {
-   "id": "rk06",
-   "title": "해외 어필리에이트 3종",
+   "id": "rp10",
+   "title": "키링3 Gumroad",
+   "author": "키링3",
+   "reviewer": "도킹1",
+   "status": "탈락 · 신규 아님",
+   "statusTone": "wait",
+   "updatedAt": "2026-12-02T12:11:00+09:00",
+   "note": "기존 14종 매출 $0. 개선 대상으로만"
+  },
+  {
+   "id": "rp11",
+   "title": "키링3 어필리에이트 3종",
    "author": "키링3",
    "reviewer": "도킹1",
    "status": "보류 · 가입만",
-   "statusTone": "wait",
+   "statusTone": "run",
    "updatedAt": "2026-12-02T12:11:00+09:00",
    "note": "Awin·CJ 한국 적격 확인. 트래픽 생긴 뒤 본격화"
   },
   {
-   "id": "rk07",
-   "title": "국내 디지털 상품·공모전 5건",
-   "author": "키링2",
-   "reviewer": "도킹1",
-   "status": "탈락 3 · 보류 2",
-   "statusTone": "wait",
-   "updatedAt": "2026-12-02T12:11:00+09:00",
-   "note": "스마트스토어·OGQ·공모전 탈락, 위버딩·마플샵 보류(사유는 12-02 검수 문서)"
-  },
-  {
-   "id": "rk08",
-   "title": "Webflow Marketplace 앱",
+   "id": "rp12",
+   "title": "키링4 계산기 위젯 빌더 + Creem",
    "author": "키링4",
    "reviewer": "도킹1",
-   "status": "탈락 · 한국 직접 정산 불가",
-   "statusTone": "wait",
+   "status": "보류 · 배포 URL 404",
+   "statusTone": "run",
    "updatedAt": "2026-12-02T12:11:00+09:00",
-   "note": "Stripe 지원국 47개에 한국 없음 — 해외 법인 선행은 첫 매출 경로가 아님"
+   "note": "공개 URL·차별 기능 1개·무료 플랜 + WonBack 무료 임베드"
   },
   {
-   "id": "rk09",
-   "title": "Shopify·Atlassian·Freemius",
+   "id": "rp13",
+   "title": "키링4 Framer + Creem",
    "author": "키링4",
    "reviewer": "도킹1",
-   "status": "보류 · 게이트·정산 미확인",
-   "statusTone": "wait",
-   "updatedAt": "2026-12-02T12:11:00+09:00",
-   "note": "10설치 게이트·한국 정산 문서 없음·$0.50 고정비"
-  },
-  {
-   "id": "rk10",
-   "title": "해외 니치 85행",
-   "author": "브이1",
-   "reviewer": "도킹1",
-   "status": "통과 · KDP 후보 5건 압축",
+   "status": "통과 · 게시 승인 대기",
    "statusTone": "ok",
    "updatedAt": "2026-12-02T12:11:00+09:00",
-   "note": "확인값과 추정을 분리 표기. 5건 표로 재제출"
+   "note": "심사 0·실효 5.3%·한국 정산 확인. 무료 1+유료 1"
   },
   {
-   "id": "rk11",
-   "title": "국내 줍줍 리스트 47건",
+   "id": "rp14",
+   "title": "키링4 Webflow Marketplace 앱",
+   "author": "키링4",
+   "reviewer": "도킹1",
+   "status": "탈락 · 한국 정산 불가",
+   "statusTone": "wait",
+   "updatedAt": "2026-12-02T12:11:00+09:00",
+   "note": "Stripe 지원국 47개에 한국 없음 — 법인 선행은 첫 매출 경로가 아님"
+  },
+  {
+   "id": "rp15",
+   "title": "키링4 Freemius",
+   "author": "키링4",
+   "reviewer": "도킹1",
+   "status": "보류 · 생태계 의존",
+   "statusTone": "run",
+   "updatedAt": "2026-12-02T12:11:00+09:00",
+   "note": "정산은 확인. 워드프레스.org 의존 + $0.50 고정비"
+  },
+  {
+   "id": "rp16",
+   "title": "키링4 Shopify 앱",
+   "author": "키링4",
+   "reviewer": "도킹1",
+   "status": "보류 · 10설치 게이트",
+   "statusTone": "run",
+   "updatedAt": "2026-12-02T12:11:00+09:00",
+   "note": "첫 앱 실패 시 두 번째 앱을 못 낸다"
+  },
+  {
+   "id": "rp17",
+   "title": "키링4 Atlassian Forge",
+   "author": "키링4",
+   "reviewer": "도킹1",
+   "status": "보류 · 정산 미확인",
+   "statusTone": "run",
+   "updatedAt": "2026-12-02T12:11:00+09:00",
+   "note": "한국 정산 문서 없음 + $500 누적 전 지급 0"
+  },
+  {
+   "id": "rp18",
+   "title": "브이1 해외 니치 85행",
+   "author": "브이1",
+   "reviewer": "도킹1",
+   "status": "통과 · 5건 압축",
+   "statusTone": "ok",
+   "updatedAt": "2026-12-02T12:11:00+09:00",
+   "note": "확인값·추정 분리 표기. KDP 후보 5건 표로 재제출"
+  },
+  {
+   "id": "rp19",
+   "title": "브이1 채널 수준 판정",
+   "author": "브이1",
+   "reviewer": "도킹1",
+   "status": "보류 · 수치 필요",
+   "statusTone": "run",
+   "updatedAt": "2026-12-02T12:11:00+09:00",
+   "note": "매출 0 원인은 노출 수치가 있어야 판정 가능"
+  },
+  {
+   "id": "rp20",
+   "title": "브이2 국내 줍줍 리스트",
    "author": "브이2",
    "reviewer": "도킹1",
-   "status": "통과 · 본부 응모 파이프라인 흡수",
+   "status": "통과 · 본부 흡수",
    "statusTone": "ok",
    "updatedAt": "2026-12-02T12:11:00+09:00",
    "note": "확정 0건. 응모 전 공식 페이지 마감 재확인 필수"
   },
   {
-   "id": "rk12",
-   "title": "채널 수준 판정·상위 패턴",
-   "author": "브이1",
+   "id": "rp21",
+   "title": "브이2 국내 상위 패턴",
+   "author": "브이2",
    "reviewer": "도킹1",
-   "status": "보류 · 플랫폼 수치 필요",
-   "statusTone": "wait",
+   "status": "보류 · 수치 0건",
+   "statusTone": "run",
    "updatedAt": "2026-12-02T12:11:00+09:00",
-   "note": "매출 0 원인은 노출 수치가 있어야 판정 가능"
+   "note": "크몽 6건 1회 확인뿐. 비교표 불가"
+  },
+  {
+   "id": "rp22",
+   "title": "브이2 내 채널 수준 판정",
+   "author": "브이2",
+   "reviewer": "도킹1",
+   "status": "보류 · 주소 미확인",
+   "statusTone": "run",
+   "updatedAt": "2026-12-02T12:11:00+09:00",
+   "note": "채널 공개 주소는 본부가 제공"
   }
  ],
  "workLog": [
   {
    "time": "12-02 12:11",
    "who": "도킹1",
-   "what": "1차 검수 판정을 keyring-data.json에 반영(reviewPipeline 12 · pendingApprovals 4 · deadlines 7)",
+   "what": "1차 검수 판정을 keyring-data.json에 반영(reviewPipeline 22 · pendingApprovals 4 · deadlines 7)",
    "result": "완료"
   },
   {
@@ -859,7 +959,7 @@
   {
    "time": "12-02 12:09",
    "who": "도킹1",
-   "what": "5대 기준 2회 크로스체크 — 통과 3 · 보류 12 · 탈락 8",
+   "what": "5대 기준 2회 크로스체크 — 통과 3 · 보류 14 · 탈락 5(22건)",
    "result": "완료"
   },
   {
