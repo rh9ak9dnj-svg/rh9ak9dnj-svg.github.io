@@ -1,7 +1,7 @@
 {
   "meta": {
     "officeName": "도킹s 사무실",
-    "updatedAt": "2026-12-02T10:41:00+09:00",
+    "updatedAt": "2026-12-02T10:48:00+09:00",
     "updatedBy": "도킹1",
     "connectedCount": 4,
     "totalCount": 4,
@@ -480,7 +480,7 @@
   ],
   "securityLog": [
     {
-      "time": "10:31~10:46",
+      "time": "10:31~10:48",
       "who": "도킹1",
       "action": "웹 배포",
       "target": "GitHub Pages /office/",
