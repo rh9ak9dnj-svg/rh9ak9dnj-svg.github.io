@@ -1,7 +1,7 @@
 {
  "meta": {
   "officeName": "도킹s 사무실",
-  "updatedAt": "2026-12-03T06:10:00+09:00",
+  "updatedAt": "2026-12-03T11:55:00+09:00",
   "updatedBy": "도킹3",
   "connectedCount": 4,
   "totalCount": 4,
@@ -361,11 +361,11 @@
     "y": 370
    },
    "role": "글로벌 개발 툴 — 1순위 피그마 다국어 검수 · 2순위 프레이머 유료 플러그인",
-   "mood": "1호 v0.3.0 마켓 라이브 · 2호 1순위 게시 대기 · 4호 2순위 · 3호 CSV·Polar $29 확보 · 1호 판정 12-23~12-30",
+   "mood": "1호 v0.3.0 마켓 라이브 · 2호 1순위 게시 대기 · 4호 2순위 · 3호 Fly 라이브·RapidAPI 초안 · 1호 판정 12-23~12-30",
    "areas": [
     "도킹3 2호 (피그마 다국어 검수) LocaleProof Pro v1.0.0 — 1순위 · Community 게시 대기(plugin id 발급)",
     "도킹3 4호 (프레이머 유료 플러그인) Framer + Creem — 2순위 · 키링4 템플릿 이후 2단계",
-    "도킹3 3호 (인보이스 API) 비EU 크로스보더 인테이크 — EU 원안 폐기 · CSV 출력·Polar $29 Pro Private 상품 완료 · GitHub 저장소·RapidAPI·Fly 대기",
+    "도킹3 3호 (인보이스 API) 비EU 크로스보더 인테이크 — Fly 라이브·RapidAPI 비공개 초안·GitHub 비공개 푸시 완료 · 공개 전환 결재 대기",
     "도킹3 1호 (VS코드 스니펫) SnapCode Studio v0.3.0 — 마켓 라이브(12-02 19:07) · 내려받기 43회 · 3~4주 내(12-23~12-30) 무전환 시 정리"
    ],
    "connections": {
@@ -386,8 +386,9 @@
     },
     {
      "title": "도킹3 3호 (인보이스 API)",
-     "kind": "waiting",
-     "note": "비EU 피벗 확정 · EU 원안 폐기 · CSV 출력 완료(POST /v1/export/csv·MCP export_invoice_csv·CLI·레이아웃 2종·수식 인젝션 차단) · pytest 205·crosscheck 28/28 · Polar $29 Pro Private 상품·체크아웃 확보(API 키 미발급이라 링크 비공개 유지) · GitHub 비공개 저장소 생성·RapidAPI 계정 로그인·Fly 토큰 대기(셋 다 대표님 손) · 무료 100건/월 · 3개월 내 유료 3명 미만 시 중단"
+     "kind": "active",
+     "note": "Fly.io 라이브 https://invoice-core-api.fly.dev (도쿄 nrt·shared-cpu-1x 512MB·유휴 시 suspend) · 실측 /health 200 · UBL·CII·Factur-X PDF·인도 GST 파싱 verified · CSV 2건·MCP 6툴 200 · 스캔 PDF NO_TEXT_LAYER 422 · RapidAPI 프록시 시크릿 적용으로 게이트웨이 외 직접 호출 403 · GitHub 비공개 저장소 첫 푸시 · RapidAPI 「Invoice Core API」 비공개 초안(엔드포인트 7개·무료 100건/월·PRO $29 3,000건/월) · 공개 전환·RapidAPI 정산 계정 연결은 대표님 결재 · Polar $29 Private 상품은 API 키 자동발급 전까지 링크 비공개 유지 · 무료 100건/월 · 3개월 내 유료 3명 미만 시 중단",
+     "progress": 65
     },
     {
      "title": "도킹3 1호 (VS코드 스니펫)",
@@ -401,6 +402,9 @@
     }
    ],
    "completed": [
+    "12-03 11:40 도킹3 3호 (인보이스 API) RapidAPI 「Invoice Core API」 비공개 초안 — 엔드포인트 7개·요금제 무료 100건/월·PRO $29(3,000건/월)·프록시 시크릿을 Fly 시크릿으로 적용(직접 호출 403·/health 200)",
+    "12-03 10:56 도킹3 3호 (인보이스 API) Fly.io 공개 배포 — https://invoice-core-api.fly.dev (도쿄 nrt·512MB·유휴 suspend) · 파싱·CSV·MCP 실측 200·스캔 422",
+    "12-03 10:47 도킹3 3호 (인보이스 API) GitHub 비공개 저장소(global-invoice-api) 첫 푸시 — 민감값 점검 2회 후 main acfb9ae",
     "12-03 06:10 도킹3 1호 (VS코드 스니펫) 내려받기 43회 실측 동기화 — 마켓 API downloadCount 43(기존 27) · 결제 0 · 판정 12-23~12-30 유지",
     "12-02 19:08 도킹3 1호 (VS코드 스니펫) v0.3.0 GitHub 푸시(cd6e6b8) 및 VS Code 마켓 공개 재배포 (19:07:55 라이브·Public·내려받기 27회·마켓 vsix SHA 일치)",
     "12-02 19:14 도킹3 3호 CSV 출력·Polar $29 상품 생성·205/205 검증 완료 (crosscheck 28/28·Polar Private·GitHub·RapidAPI·Fly 토큰 대기)",
