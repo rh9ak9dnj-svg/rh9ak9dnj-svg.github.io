@@ -1,7 +1,7 @@
 {
  "meta": {
   "officeName": "도킹s 사무실",
-  "updatedAt": "2026-12-04T00:15:00+09:00",
+  "updatedAt": "2026-12-04T00:22:00+09:00",
   "updatedBy": "도킹3",
   "connectedCount": 4,
   "totalCount": 4,
@@ -20,9 +20,9 @@
   "highlights": [
    {
     "label": "인보이스 API 공개",
-    "value": "Public · 게이트웨이 200",
+    "value": "Public · 정산 연결",
     "tone": "up",
-    "note": "RapidAPI 「Invoice Core API」 12-03 23:05 KST Public 전환 — PRO $29/3,000건 · 게이트웨이 POST 200(verified) · /mcp 인증 차단 완료 · 남은 것은 PayPal 정산 계좌 연결"
+    "note": "RapidAPI 「Invoice Core API」 12-03 23:05 KST Public 전환 — PRO $29/3,000건 · 게이트웨이 POST 200(verified) · /mcp 인증 차단 완료 · PayPal 정산 계좌 연결 완료(12-04 00:20) — 첫 유료 대기"
    },
    {
     "label": "CF 판매자 입점 신청",
@@ -93,15 +93,6 @@
   ]
  },
  "pendingApprovals": [
-  {
-   "id": "pa08",
-   "owner": "도킹3",
-   "title": "도킹3 3호 (인보이스 API) — RapidAPI PayPal 정산 계좌 연결",
-   "detail": "API는 Public으로 공개됐고 게이트웨이 호출도 200으로 확인됐습니다. 정산 계좌가 없으면 매출이 RapidAPI에 보류되므로, RapidAPI Studio의 'Link account'에서 공용 PayPal 정산 계정만 연결해 주시면 됩니다.",
-   "urgency": "보통",
-   "due": "첫 유료 구독 전",
-   "copyPrompt": "인보이스 API는 공개됐고 호출도 정상이야. RapidAPI Studio 오른쪽 위 'Link account'에서 PayPal 정산 계좌만 연결해 주면 매출이 쌓여. 연결 화면 순서 알려줄까?"
-  },
   {
    "id": "pa01",
    "owner": "도킹1",
@@ -411,11 +402,11 @@
     "y": 370
    },
    "role": "글로벌 개발 툴 — 1순위 피그마 다국어 검수 · 2순위 프레이머 유료 플러그인",
-   "mood": "3호 인보이스 API Public 전환(12-03 23:05)·게이트웨이 POST 200 · 1호 v0.3.1 라이브(검색 'code to image' 4~5위) · 4호 MVP 빌드·테스트 완료(122 통과)·G1 실기 진단 대기 · 2호 plugin id 대기",
+   "mood": "3호 인보이스 API Public 전환(12-03 23:05)·게이트웨이 POST 200 · PayPal 정산 연결 완료(12-04 00:20) · 1호 v0.3.1 라이브(검색 'code to image' 4~5위) · 4호 MVP 빌드·테스트 완료(122 통과)·G1 실기 진단 대기 · 2호 plugin id 대기",
    "areas": [
     "도킹3 2호 (피그마 다국어 검수) LocaleProof Pro v1.0.0 — 1순위 · Community 게시 대기(plugin id 발급) · 리스팅 검색어·가격 대조 완료",
     "도킹3 4호 (프레이머 유료 플러그인) Framer 번역 QA — MVP 빌드·단위테스트 완료(12-04, tsc 0·테스트 122·Vite 번들 268KB) · €29 1회 + 무료 1페이지 · Polar · Framer 데스크톱 G1 실기 진단 대기(6항목) · LocaleGuard 대응 결정 대기",
-    "도킹3 3호 (인보이스 API) 비EU 크로스보더 인테이크 — RapidAPI Public(12-03 23:05) · 무료 100건/월 · Pro $29 3,000건/월 · 크롤러 페이지 라이브 · /mcp 인증 차단 · PayPal 정산 연결 대기",
+    "도킹3 3호 (인보이스 API) 비EU 크로스보더 인테이크 — RapidAPI Public(12-03 23:05) · 무료 100건/월 · Pro $29 3,000건/월 · 크롤러 페이지 라이브 · /mcp 인증 차단 · PayPal 정산 연결 완료(12-04 00:20)",
     "도킹3 1호 (VS코드 스니펫) SnapCode Studio v0.3.1 라이브(12-03 22:56) — 검색 'code to image' 4~5위 · 내려받기 48 · +24h 재측정 12-04 22:56 · 3~4주 내(12-23~12-30) 무전환 시 정리"
    ],
    "connections": {
@@ -437,8 +428,8 @@
     {
      "title": "도킹3 3호 (인보이스 API)",
      "kind": "active",
-     "note": "RapidAPI 「Invoice Core API」 Public 라이브(12-03 23:05 KST) — https://invoice-core-api.fly.dev · BASIC 100건/월·PRO $29 3,000건/월 · 게이트웨이 경유 POST /v1/parse/invoice 200(verified, payable 2041.8) · /mcp 인증 미들웨어로 익명 403·키 200 · 직판/게이트웨이 키 분리(INVOICE_API_KEY+프록시 시크릿) · 크롤러 페이지 /·/formats/*·robots·sitemap 200 · 테스트 231·crosscheck 28/28 · 커밋 6a11f1a · 남은 것: PayPal 정산 계좌 연결(계정 소유자)",
-     "progress": 65
+     "note": "RapidAPI 「Invoice Core API」 Public 라이브(12-03 23:05 KST) — https://invoice-core-api.fly.dev · BASIC 100건/월·PRO $29 3,000건/월 · 게이트웨이 경유 POST /v1/parse/invoice 200(verified, payable 2041.8) · /mcp 인증 미들웨어로 익명 403·키 200 · 직판/게이트웨이 키 분리(INVOICE_API_KEY+프록시 시크릿) · 크롤러 페이지 /·/formats/*·robots·sitemap 200 · 테스트 231·crosscheck 28/28 · 커밋 6a11f1a · 정산: PayPal 계정 연결·Payouts 표시 확인(12-04 00:20) → 남은 것: 첫 유료 구독",
+     "progress": 70
     },
     {
      "title": "도킹3 1호 (VS코드 스니펫)",
@@ -453,6 +444,7 @@
     }
    ],
    "completed": [
+    "12-04 00:20 도킹3 3호 (인보이스 API) RapidAPI PayPal 정산 계좌 연결 완료 — RapidAPI Studio 'Link account'로 공용 PayPal 정산 계정 연결, Payouts account 창에 계정 표시(Unlink·Change 노출) 확인 · 매출 RapidAPI 보류 해소 · 남은 것: 첫 유료 구독(3개월 내 3명 미만이면 중단 판정)",
     "12-04 00:14 도킹3 4호 (프레이머 유료 플러그인) Framer 번역 QA MVP 구축 — projects/framer-plugin/ React+TS+Framer Plugin SDK: 확정/의심/통과 3단 판정 4규칙, B→A 2단계 측정(폰트 메트릭 선별→클론 setText·fit-content·getRect 실측), 원클릭 수정(폭·폰트·문구) 후 재측정, CSV·Markdown 리포트, 무료 1페이지/Pro 게이트, Polar 라이선스 3대·14일 유예, G1 내장 진단 탭(JSON·text 복사) · tsc --noEmit 0 · vitest 13파일 122 통과 · Vite 프로덕션 번들 dist 268KB · 민감값 스캔 0건(검출기 자체 시험 후 2회) · RTL 안내(사이트 설정 Reverse layout) 추가 · 다음: Framer 데스크톱 G1 실기 진단 6항목",
     "12-03 23:05 도킹3 3호 (인보이스 API) RapidAPI Public 전환 + /mcp 인증 — Visibility Private→Public 저장·재접속 확인, Hub 검색·익명 리스팅 노출, 게이트웨이 POST /v1/parse/invoice 200(verified·payable 2041.8·request id 기록), MCPAuthMiddleware로 익명 /mcp 403·직접 호출 403·키 호출 200, 게이트웨이/직판 키 분리, 크롤러 페이지 4종 라이브, pytest 231·crosscheck 28/28, GitHub 6a11f1a",
     "12-03 22:58 도킹3 4호 (프레이머 유료 플러그인) 방향 확정 + G1 스파이크 — Framer 번역 QA(LocaleProof 계열)·€29 1회+무료 1페이지·Polar 승인 반영, API 20여 항목 출처와 함께 실증(읽기·쓰기·페이지 복제·로컬라이제이션), 측정 하네스(복제→setText→fit-content→getRect) 설계와 실기 6항목 체크리스트 작성 — 조건부 통과 · 마켓: Localization 22개 실측, 무료 LocaleGuard(번역 QA 4종)·Lingolense(오버플로 감지) 발견 → 차별화 결정 대기",
@@ -1022,10 +1014,10 @@
     "value": "$0",
     "valueNote": "공개 12-03 23:05 · 판매 0",
     "exposure": "RapidAPI Public · 무료 100건/월 · Pro $29 3,000건/월 · 크롤러 페이지 /·/formats/*·robots·sitemap 라이브",
-    "metric": "게이트웨이 POST 200(verified) · /mcp 익명 403 · pytest 231·crosscheck 28/28",
-    "status": "공개 라이브 · 첫 유료 대기",
+    "metric": "게이트웨이 POST 200(verified) · /mcp 익명 403 · pytest 231·crosscheck 28/28 · PayPal 정산 연결(12-04 00:20)",
+    "status": "공개 라이브 · 정산 연결 완료 · 첫 유료 대기",
     "tone": "wait",
-    "gate": "PayPal 정산 계좌 연결 → 첫 유료 (3개월 내 3명 미만 시 중단)"
+    "gate": "첫 유료 (3개월 내 3명 미만 시 중단)"
    },
    {
     "id": "rv17",
@@ -1370,10 +1362,10 @@
    "title": "도킹3 3호 (인보이스 API) 비EU 피벗안",
    "author": "도킹3",
    "reviewer": "도킹3 자체 2회",
-   "status": "Public 공개 완료 · 게이트웨이 200 검증",
+   "status": "Public 공개 완료 · 정산 연결 완료",
    "statusTone": "ok",
-   "updatedAt": "2026-12-03T23:40:00+09:00",
-   "note": "RapidAPI Public 12-03 23:05 · 게이트웨이 POST /v1/parse/invoice 200(verified) · /mcp 인증 차단 · 크롤러 페이지 배포 · pytest 231·crosscheck 28/28 · GitHub 6a11f1a · 남은 것 PayPal 정산 연결"
+   "updatedAt": "2026-12-04T00:20:00+09:00",
+   "note": "RapidAPI Public 12-03 23:05 · 게이트웨이 POST /v1/parse/invoice 200(verified) · /mcp 인증 차단 · 크롤러 페이지 배포 · pytest 231·crosscheck 28/28 · GitHub 6a11f1a · PayPal 정산 계좌 연결 완료(12-04 00:20)·Payouts 표시 확인 · 남은 것 첫 유료"
   },
   {
    "id": "rp07",
