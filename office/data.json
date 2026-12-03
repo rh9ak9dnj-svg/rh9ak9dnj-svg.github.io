@@ -1,7 +1,7 @@
 {
  "meta": {
   "officeName": "도킹s 사무실",
-  "updatedAt": "2026-12-04T00:35:00+09:00",
+  "updatedAt": "2026-12-04T00:40:00+09:00",
   "updatedBy": "도킹3",
   "connectedCount": 4,
   "totalCount": 4,
@@ -428,7 +428,7 @@
     {
      "title": "도킹3 3호 (인보이스 API)",
      "kind": "active",
-     "note": "RapidAPI 「Invoice Core API」 Public 라이브(12-03 23:05 KST) — https://invoice-core-api.fly.dev · BASIC 100건/월·PRO $29 3,000건/월 · 게이트웨이 경유 POST /v1/parse/invoice 200(verified, payable 2041.8) · /mcp 인증 미들웨어로 익명 403·키 200 · 직판/게이트웨이 키 분리(INVOICE_API_KEY+프록시 시크릿) · 크롤러 페이지 /·/formats/*·robots·sitemap 200 · 랜딩 히어로·포맷 페이지 RapidAPI 직행 CTA 재배포(12-04) · 테스트 233·crosscheck 28/28 · 커밋 de3bdc7 · 정산: PayPal 계정 연결·Payouts 표시 확인(12-04 00:20) → 남은 것: 첫 유료 구독",
+     "note": "RapidAPI 「Invoice Core API」 Public 라이브(12-03 23:05 KST) — https://invoice-core-api.fly.dev · BASIC 100건/월·PRO $29 3,000건/월 · 게이트웨이 경유 POST /v1/parse/invoice 200(verified, payable 2041.8) · /mcp 인증 미들웨어로 익명 403·키 200 · 직판/게이트웨이 키 분리(INVOICE_API_KEY+프록시 시크릿) · 크롤러 페이지 /·/formats/*·robots·sitemap 200 · 랜딩 히어로·포맷 페이지 RapidAPI 직행 CTA 재배포(12-04) · 테스트 233·crosscheck 28/28 · 커밋 0d60fc8 · 정산: PayPal 계정 연결·Payouts 표시 확인(12-04 00:20) → 남은 것: 첫 유료 구독",
      "progress": 70
     },
     {
