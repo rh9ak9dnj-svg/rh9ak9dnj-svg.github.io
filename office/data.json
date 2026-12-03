@@ -1,8 +1,8 @@
 {
   "meta": {
     "officeName": "도킹s 사무실",
-    "updatedAt": "2026-12-03T22:58:00+09:00",
-    "updatedBy": "도킹3",
+    "updatedAt": "2026-12-03T23:00:00+09:00",
+    "updatedBy": "도킹4",
     "connectedCount": 4,
     "totalCount": 4,
     "activeTasks": 24,
@@ -18,6 +18,12 @@
       "note": "12-02 08:00 관리자 글 관리 스캔 — 공개 14 + 서로이웃공개 1 = 발행 15 · 임시저장 19 (서로이웃공개 1건은 12-01 값 유지)"
     },
     "highlights": [
+      {
+        "label": "CF 판매자 입점 신청",
+        "value": "접수 · 심사 5영업일",
+        "tone": "wait",
+        "note": "12-03 22:52 Open Shop 신청 제출 — 스토어명 Tessellate Studio · 포트폴리오에 계정 ID 표기 완료 · 승인 전에는 업로드 화면 없음(3호 ZIP 준비 완료)"
+      },
       {
         "label": "KDP 1·3·4호 최종 검수",
         "value": "합격 · P0/P1 0",
@@ -88,9 +94,9 @@
       "id": "pa02",
       "owner": "도킹4",
       "title": "KDP + Creative Fabrica 계정 개설",
-      "detail": "KDP 1호($13.99) 테스트 출판과 CF 비AI 포트폴리오 입점용 계정입니다. 세금 인터뷰·정산 계좌 입력이 함께 필요합니다.",
+      "detail": "KDP 1호($13.99) 테스트 출판과 CF 판매자 입점용 계정입니다. CF는 12-03 22:52 입점 신청 접수·심사 5영업일로 대표님 추가 입력이 없고, KDP는 계정 개설·세금 인터뷰·정산 계좌 입력이 남았습니다.",
       "urgency": "긴급",
-      "due": "계정 개설",
+      "due": "KDP 계정 개설",
       "copyPrompt": "Amazon KDP랑 Creative Fabrica 계정을 열어서 1호 책이랑 CF 포트폴리오를 바로 올릴 수 있게 해줘. 가입 화면에서 내가 직접 넣어야 하는 항목이랑 세금 인터뷰·정산 계좌 순서를 정리해줘."
     },
     {
@@ -110,6 +116,15 @@
       "urgency": "보통",
       "due": "게시 전",
       "copyPrompt": "피그마 데스크톱에서 LocaleProof Pro plugin id만 발급해 주면 게시할 수 있어. 발급 화면에서 뭘 눌러야 하는지 순서대로 알려줄게. VS코드랑 인보이스는 내가 진행할게."
+    },
+    {
+      "id": "pa07",
+      "owner": "도킹4",
+      "title": "Creative Fabrica 계정 인증 (신분증·휴대폰 OTP)",
+      "detail": "스토어 승인 후 verified 배지용 Sum&Substance 신원 확인입니다. 여권·신분증 사진과 본인 정보, 휴대폰 OTP가 필요해 직접 하셔야 합니다(CF는 수동 인증 불가). 승인 뒤에 하셔도 됩니다.",
+      "urgency": "보통",
+      "due": "승인 후",
+      "copyPrompt": "CF 계정 인증은 여권 사진이랑 휴대폰 인증번호만 있으면 몇 분이면 끝나. 화면 순서대로 알려줄게. 지금 할까, 스토어 승인 다음에 할까?"
     }
   ],
   "links": {
@@ -475,7 +490,7 @@
         "y": 370
       },
       "role": "KDP 출판 · Creative Fabrica 다작",
-      "mood": "1·3·4호 도킹1 최종 교차 검수 합격(P0/P1 0) · 3호 가위·풀 미동봉 명시 반영(브이1 자료 대조) · KDP/CF 업로드 대기",
+      "mood": "1·3·4호 도킹1 최종 교차 검수 합격(P0/P1 0) · 3호 가위·풀 미동봉 명시 반영 · CF 판매자 입점 신청 접수(12-03 22:52, 심사 5영업일) · 3호 CF 업로드 승인 대기",
       "areas": [
         "Amazon KDP 1호 — 테스트 출판 $13.99",
         "KDP 2호 — Scissor skills (유아 가위놀이, 먼저)",
@@ -497,8 +512,8 @@
         {
           "title": "도킹4 2호 (크리에이티브 패브리카)",
           "kind": "active",
-          "progress": 45,
-          "note": "CF 비AI 인테리어 다작 · AI Generated 추가 제작 중단(1호 연계 1종만 유지) · 포트폴리오 3라인 배포 · 입점 심사"
+          "progress": 55,
+          "note": "CF 계정 Google 로그인 완료(2단계 인증 통과) · 판매자 아님 확인 후 입점 신청 접수 — 스토어명 Tessellate Studio·포트폴리오 cf-portfolio(푸터에 계정 ID 표기, 커밋 d72ce87) · CF 심사 보통 5영업일 대기(승인 전 업로드 화면 없음) · 3호 업로드용 단일 ZIP 사전 제작(104쪽 PDF+SVG 47개, 2.68MB, 중첩 ZIP·라이선스·연락처 없음) · 상품명·설명·태그·가격($7.99 제안) 초안 준비"
         },
         {
           "title": "도킹4 3호 (아마존 책 2호 — Scissor skills)",
@@ -517,6 +532,7 @@
         }
       ],
       "completed": [
+        "12-03 22:52 도킹4 2호 (크리에이티브 패브리카) 판매자 입점 신청 접수 — CF Google 로그인(2단계 인증 대표님 승인)·판매자 아님 확인 후 Open Shop 폼 제출(Dohoon Kim·Tessellate Studio·포트폴리오 cf-portfolio·소개 영문 1,070자·약관 동의) · CF 요구 '포트폴리오에 이메일 또는 계정 ID 마지막 2자리 표기' 대응해 cf-portfolio 푸터에 계정 ID(#31461453) 추가·푸시·배포 확인(curl) · 접수 메일 'Next steps to start selling on Creative Fabrica' 수신 · 대시보드 'Your store application is being reviewed'(보통 5영업일) · 정산 페이지 미개방(Earnings 404) · 계정 인증(Sum&Substance 신분증·OTP)은 대표님 직접 · 3호 업로드용 단일 ZIP Scissor_Skills_KDP_Interior_47_SVG.zip(2.68MB, 49항목) 사전 제작 · 기록 build/upload_v4/cf/cf_입점신청_기록_2026-12-03.md",
         "12-03 16:20 도킹4 3호 (아마존 책 2호) 브이1 16시 표지·불만 자료 대조 완료 — 1·3·4호 핵심 선반영 확인 + 3호 가위·풀 미동봉 명시 반영 · 브이1 실사용자 불만 #2(1위 책 구매자 '아이 가위가 같이 오길' — 기대 불일치 1점 리뷰 예방) 근거로 07_KDP_메타데이터.md Amazon 설명문 말미에 '(Scissors and glue are not included.)' 추가 — 원본 05_KDP_메타데이터.md와 upload_v4 사본 동기화, md5.txt 84파일 재생성 · Drive `KDP_2호_ScissorSkills_v4_104p_2026-12-03` 07_KDP_메타데이터.md(id 14nOub…n1)·md5.txt(id 1o4BgL…Dol) 기존 ID 덮어쓰기, md5Checksum 2건 일치 확인 · PDF 재빌드 없음",
         "12-03 12:30 도킹4 1·3·4호 도킹1 최종 교차 검수 합격(P0/P1 0건) — 4호 P2 판권지 임프린트 반영(2쪽 'Copyright © 2026 Doking Press'·'First edition.'·'Published by Doking Press.', 'Independently published' 제거, CF 무브랜드 유지 · 테스트 26·검증 4종 0 · 2쪽 200dpi 육안 확인 · Drive v4 26파일 md5 26/26·재다운로드 일치) · 3호 P3 3건 보완(p77 고래 위 15pt 세로획 제거·p73 초승달 양 끝 3~4pt 라운드·p102 작품 아래 page 번호칸 4개 · 내지·표지·CF 내지·원본 SVG 47개·zip 전량 재생성 · 테스트 55·검증 3종 0 · 150/600dpi 육안 확인 · Drive v4 85파일 md5 85/85) · 남은 것은 KDP/CF 업로드",
         "12-03 11:57 도킹4 1·3·4호 Drive 일괄 업로드 + GitHub push — 1호 검수함 `KDP_1호_워드서치_Doking_Press_2026-12-03`(41파일 md5 41/41), 3호 `KDP_2호_ScissorSkills_v4_104p_2026-12-03`(85파일 md5 85/85), 4호 `KDP_3호_카쿠로_v4_Doking_Press_2026-12-03`(26파일 md5 26/26) — 전부 재다운로드 md5 재대조 일치 · `repo-doking4` main f3a32f2 푸시(대기 커밋 4건 리베이스 반영)·check_data 0",
