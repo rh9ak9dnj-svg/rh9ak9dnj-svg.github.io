@@ -1,8 +1,8 @@
 {
  "meta": {
   "officeName": "도킹s 사무실",
-  "updatedAt": "2026-12-03T23:35:00+09:00",
-  "updatedBy": "도킹4",
+  "updatedAt": "2026-12-03T23:40:00+09:00",
+  "updatedBy": "도킹3",
   "connectedCount": 4,
   "totalCount": 4,
   "activeTasks": 24,
@@ -18,6 +18,12 @@
    "note": "12-02 08:00 관리자 글 관리 스캔 — 공개 14 + 서로이웃공개 1 = 발행 15 · 임시저장 19 (서로이웃공개 1건은 12-01 값 유지)"
   },
   "highlights": [
+   {
+    "label": "인보이스 API 공개",
+    "value": "Public · 게이트웨이 200",
+    "tone": "up",
+    "note": "RapidAPI 「Invoice Core API」 12-03 23:05 KST Public 전환 — PRO $29/3,000건 · 게이트웨이 POST 200(verified) · /mcp 인증 차단 완료 · 남은 것은 PayPal 정산 계좌 연결"
+   },
    {
     "label": "CF 판매자 입점 신청",
     "value": "접수 · 심사 5영업일",
@@ -87,6 +93,15 @@
   ]
  },
  "pendingApprovals": [
+  {
+   "id": "pa08",
+   "owner": "도킹3",
+   "title": "도킹3 3호 (인보이스 API) — RapidAPI PayPal 정산 계좌 연결",
+   "detail": "API는 Public으로 공개됐고 게이트웨이 호출도 200으로 확인됐습니다. 정산 계좌가 없으면 매출이 RapidAPI에 보류되므로, RapidAPI Studio의 'Link account'에서 공용 PayPal 정산 계정만 연결해 주시면 됩니다.",
+   "urgency": "보통",
+   "due": "첫 유료 구독 전",
+   "copyPrompt": "인보이스 API는 공개됐고 호출도 정상이야. RapidAPI Studio 오른쪽 위 'Link account'에서 PayPal 정산 계좌만 연결해 주면 매출이 쌓여. 연결 화면 순서 알려줄까?"
+  },
   {
    "id": "pa01",
    "owner": "도킹1",
@@ -405,11 +420,11 @@
     "y": 370
    },
    "role": "글로벌 개발 툴 — 1순위 피그마 다국어 검수 · 2순위 프레이머 유료 플러그인",
-   "mood": "1호 v0.3.1 라이브(검색 'code to image' 4~5위) · 4호 방향 확정(Framer 번역 QA·€29 1회) + G1 조건부 통과 · 무료 경쟁 LocaleGuard 발견 · 2호 plugin id 대기",
+   "mood": "3호 인보이스 API Public 전환(12-03 23:05)·게이트웨이 POST 200 · 1호 v0.3.1 라이브(검색 'code to image' 4~5위) · 4호 G1 조건부 통과 · 2호 plugin id 대기",
    "areas": [
     "도킹3 2호 (피그마 다국어 검수) LocaleProof Pro v1.0.0 — 1순위 · Community 게시 대기(plugin id 발급) · 리스팅 검색어·가격 대조 완료",
     "도킹3 4호 (프레이머 유료 플러그인) Framer 번역 QA — 방향 확정(12-03) · €29 1회 + 무료 1페이지 · Polar · G1 조건부 통과(실기 6항목 남음) · 무료 경쟁 LocaleGuard 대응 결정 대기",
-    "도킹3 3호 (인보이스 API) 비EU 크로스보더 인테이크 — Fly 라이브·RapidAPI 비공개 초안·크롤러 페이지 준비 완료(배포 전) · 공개 전환 결재 대기",
+    "도킹3 3호 (인보이스 API) 비EU 크로스보더 인테이크 — RapidAPI Public(12-03 23:05) · 무료 100건/월 · Pro $29 3,000건/월 · 크롤러 페이지 라이브 · /mcp 인증 차단 · PayPal 정산 연결 대기",
     "도킹3 1호 (VS코드 스니펫) SnapCode Studio v0.3.1 라이브(12-03 22:56) — 검색 'code to image' 4~5위 · 내려받기 48 · +24h 재측정 12-04 22:56 · 3~4주 내(12-23~12-30) 무전환 시 정리"
    ],
    "connections": {
@@ -431,7 +446,7 @@
     {
      "title": "도킹3 3호 (인보이스 API)",
      "kind": "active",
-     "note": "Fly.io 라이브 https://invoice-core-api.fly.dev (도쿄 nrt·512MB·유휴 suspend) · /health 200 · UBL·CII·Factur-X PDF·인도 GST verified · CSV·MCP 6툴 200 · 스캔 422 · 게이트웨이 외 직접 호출 403 · RapidAPI 「Invoice Core API」 비공개 초안(BASIC 100건/월·PRO $29 3,000건/월) · 이번 보완: Pro 용량 불일치 정정(무제한→3,000건), 크롤러용 /·/formats/*·robots·sitemap 페이지 신규(테스트 219) — 배포와 공개 전환은 대표님 결재 · /mcp 자체 인증 없음(알려진 구멍, 배포 전 보완 필요)",
+     "note": "RapidAPI 「Invoice Core API」 Public 라이브(12-03 23:05 KST) — https://invoice-core-api.fly.dev · BASIC 100건/월·PRO $29 3,000건/월 · 게이트웨이 경유 POST /v1/parse/invoice 200(verified, payable 2041.8) · /mcp 인증 미들웨어로 익명 403·키 200 · 직판/게이트웨이 키 분리(INVOICE_API_KEY+프록시 시크릿) · 크롤러 페이지 /·/formats/*·robots·sitemap 200 · 테스트 231·crosscheck 28/28 · 커밋 6a11f1a · 남은 것: PayPal 정산 계좌 연결(계정 소유자)",
      "progress": 65
     },
     {
@@ -447,6 +462,7 @@
     }
    ],
    "completed": [
+    "12-03 23:05 도킹3 3호 (인보이스 API) RapidAPI Public 전환 + /mcp 인증 — Visibility Private→Public 저장·재접속 확인, Hub 검색·익명 리스팅 노출, 게이트웨이 POST /v1/parse/invoice 200(verified·payable 2041.8·request id 기록), MCPAuthMiddleware로 익명 /mcp 403·직접 호출 403·키 호출 200, 게이트웨이/직판 키 분리, 크롤러 페이지 4종 라이브, pytest 231·crosscheck 28/28, GitHub 6a11f1a",
     "12-03 22:58 도킹3 4호 (프레이머 유료 플러그인) 방향 확정 + G1 스파이크 — Framer 번역 QA(LocaleProof 계열)·€29 1회+무료 1페이지·Polar 승인 반영, API 20여 항목 출처와 함께 실증(읽기·쓰기·페이지 복제·로컬라이제이션), 측정 하네스(복제→setText→fit-content→getRect) 설계와 실기 6항목 체크리스트 작성 — 조건부 통과 · 마켓: Localization 22개 실측, 무료 LocaleGuard(번역 QA 4종)·Lingolense(오버플로 감지) 발견 → 차별화 결정 대기",
     "12-03 22:56 도킹3 1호 (VS코드 스니펫) v0.3.1 VS Code 마켓 라이브 — 표시명·검색어 28개·설명에 code screenshot/code to image 반영(코드·가격 변화 없음), 퍼블리셔 포털 업로드→검증 통과, 항목 페이지 200·버전 기록 0.3.1·갤러리 vsix SHA-256 로컬 일치 · 즉시 실측 'code to image' 4~5/50·'code image' 41/50(재색인 중) · +24h/+7d 재측정 예약 · GitHub c116be5",
     "12-03 16:28 도킹3 1호 (VS코드 스니펫) v0.3.1 검색 보강 — 표시명·검색어 28개·설명에 code screenshot/code to image 반영, 테스트 142/142, vsix 17파일 1.26MB (마켓 검색 33/50 → 배포 후 재측정)",
@@ -1010,12 +1026,12 @@
     "owner": "도킹3",
     "state": "신규",
     "value": "$0",
-    "valueNote": "출시 전",
-    "exposure": "RapidAPI 비공개 초안 · 무료 100건/월 · Pro $29 3,000건/월(정정) · 크롤러 페이지 준비(배포 전)",
-    "metric": "비EU 인보이스·CSV · pytest 219·crosscheck 28/28 · $29 Pro 3,000건",
-    "status": "신규 피벗 · 공개 전환 승인 대기",
-    "tone": "zero",
-    "gate": "GitHub 저장소·RapidAPI 로그인·Fly 토큰 → 비공개 베타 5명 → 첫 유료 (3개월 내 3명 미만 시 중단)"
+    "valueNote": "공개 12-03 23:05 · 판매 0",
+    "exposure": "RapidAPI Public · 무료 100건/월 · Pro $29 3,000건/월 · 크롤러 페이지 /·/formats/*·robots·sitemap 라이브",
+    "metric": "게이트웨이 POST 200(verified) · /mcp 익명 403 · pytest 231·crosscheck 28/28",
+    "status": "공개 라이브 · 첫 유료 대기",
+    "tone": "wait",
+    "gate": "PayPal 정산 계좌 연결 → 첫 유료 (3개월 내 3명 미만 시 중단)"
    },
    {
     "id": "rv17",
@@ -1342,10 +1358,10 @@
    "title": "도킹3 3호 (인보이스 API) 비EU 피벗안",
    "author": "도킹3",
    "reviewer": "도킹3 자체 2회",
-   "status": "CSV·Polar $29 완료 · 등록 대기",
-   "statusTone": "wait",
-   "updatedAt": "2026-12-02T19:16:00+09:00",
-   "note": "CSV 3경로 구현·pytest 205·crosscheck 28/28 · Polar $29 Pro Private 상품·체크아웃 확보(API 키 미발급 → 링크 비공개) · GitHub·RapidAPI·Fly 대기"
+   "status": "Public 공개 완료 · 게이트웨이 200 검증",
+   "statusTone": "ok",
+   "updatedAt": "2026-12-03T23:40:00+09:00",
+   "note": "RapidAPI Public 12-03 23:05 · 게이트웨이 POST /v1/parse/invoice 200(verified) · /mcp 인증 차단 · 크롤러 페이지 배포 · pytest 231·crosscheck 28/28 · GitHub 6a11f1a · 남은 것 PayPal 정산 연결"
   },
   {
    "id": "rp07",
