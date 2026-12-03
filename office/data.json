@@ -1,7 +1,7 @@
 {
  "meta": {
   "officeName": "도킹s 사무실",
-  "updatedAt": "2026-12-03T23:40:00+09:00",
+  "updatedAt": "2026-12-03T23:45:00+09:00",
   "updatedBy": "도킹3",
   "connectedCount": 4,
   "totalCount": 4,
@@ -32,9 +32,9 @@
    },
    {
     "label": "KDP 업로드 초안",
-    "value": "3호·1호 승인 · 4호 한도",
+    "value": "2SV·정산 완료 · 세금 대기",
     "tone": "wait",
-    "note": "3호 Scissor(104쪽 $9.99)·1호 워드서치(122쪽 $13.99) 내지·표지 업로드·프리뷰어 승인·정가 입력 완료(초안) · 출판 버튼은 계정 정보(2단계 인증·세금·정산) 미완료로 잠김 · 4호 카쿠로는 제목 생성 주간 한도(일 00:00 UTC 리셋)"
+    "note": "12-03 23:42 확인: 2단계 인증(휴대전화 SMS) 등록 완료 · 정산 계좌(국내은행 ****899) 연결 완료(검증 최대 3일) · 다만 KDP 세금 프로필(미국)이 Incomplete라 Publish 잠김 — 세금 인터뷰(W-8BEN)만 남음. 3호 Scissor(104쪽)·1호 워드서치(122쪽) 초안·프리뷰어 승인 상태 유지, 3호는 영국 £7.99·유럽 €9.99(60%) 반영"
    },
    {
     "label": "KDP 1·3·4호 최종 검수",
@@ -88,7 +88,7 @@
     "label": "아마존 책 2호 가위놀이",
     "value": "$9.99 확정",
     "tone": "up",
-    "note": "104쪽·47활동 v4 · 정가 $9.99·책등 무문자 대표님 최종 확정(12-03) · 로열티 $3.15 · 남은 것은 4차 검수와 KDP 업로드"
+    "note": "104쪽·47활동 v4 · 미국 $9.99·영국 £7.99·유럽 €9.99(60% 구간) 확정 · 로열티 US $3.15 / UK £2.64 / EU €3.51 · KDP 초안 저장 완료, 세금 인터뷰 후 Publish"
    }
   ]
  },
@@ -150,11 +150,11 @@
   {
    "id": "pa03",
    "owner": "도킹4",
-   "title": "KDP 계정 정보 완성 (2단계 인증·세금·정산)",
-   "detail": "책 2권이 초안까지 끝났고 Publish 버튼만 남았습니다. KDP가 '계정 정보 미완료'로 출판을 잠갔습니다 — Amazon 계정 2단계 인증(인증 앱 또는 휴대폰) 등록, 세금 인터뷰(W-8BEN), 정산 계좌(Payoneer) 입력이 필요합니다.",
+   "title": "KDP 세금 인터뷰(W-8BEN) 완료 → 3호·1호 출판",
+   "detail": "2단계 인증(휴대전화 SMS)과 정산 계좌(국내은행 ****899)는 12-03에 완료됐습니다. 남은 것은 Tax Information의 세금 인터뷰 하나이며, 미국(United States)이 Incomplete라 Publish가 잠겨 있습니다. 3호·1호는 초안·프리뷰어 승인·가격 입력까지 끝나 있어 세금 인터뷰만 끝나면 바로 출판됩니다.",
    "urgency": "긴급",
    "due": "Publish 전",
-   "copyPrompt": "KDP에 3호·1호 초안까지 다 올려놨어. 출판 버튼이 계정 정보 때문에 잠겨 있어. 아마존 계정 2단계 인증부터 등록하고, 세금 인터뷰랑 Payoneer 정산 계좌까지 넣어줘. 화면 순서대로 알려줄게."
+   "copyPrompt": "KDP 2단계 인증이랑 정산 계좌는 끝났고, 이제 세금 인터뷰(W-8BEN)만 남았어. KDP Your Account → Tax Information → Complete tax profile에서 개인·비미국인·주소·납세번호·조약(한국 10%) 순서로 5분이면 끝나. 마지막 서명만 대표님이 눌러 주면 3호·1호 바로 출판할게."
   }
  ],
  "links": {
@@ -523,7 +523,7 @@
     "y": 370
    },
    "role": "KDP 출판 · Creative Fabrica 다작",
-   "mood": "3호·1호 KDP 초안 완료 · 출판은 계정 정보 대기",
+   "mood": "2SV·정산 완료 · 세금 인터뷰만 남아 Publish 잠김",
    "areas": [
     "Amazon KDP 1호 — 테스트 출판 $13.99",
     "KDP 2호 — Scissor skills (유아 가위놀이, 먼저)",
@@ -540,7 +540,7 @@
     {
      "title": "도킹4 1호 (아마존 책 1호)",
      "kind": "waiting",
-     "note": "v3 최종본 122쪽 · 도킹1 최종 교차 검수 합격(P0/P1 0) · KDP 등록: 상세(제목·부제·설명·키워드 7·카테고리 2)·무료 ISBN·8.5x11 흑백·무블리드·매트·내지·표지 업로드·프리뷰어 오류 0 승인·정가 $13.99 입력 → 초안 저장 · 출판은 계정 정보(2단계 인증·세금·정산) 미완료로 잠김"
+     "note": "v3 최종본 122쪽 · 도킹1 최종 교차 검수 합격(P0/P1 0) · KDP 등록: 상세(제목·부제·설명·키워드 7·카테고리 2)·무료 ISBN·8.5x11 흑백·무블리드·매트·내지·표지 업로드·프리뷰어 오류 0 승인·정가 $13.99 입력 → 초안 저장 · 출판은 계정 정보(2단계 인증·세금·정산) 미완료로 잠김 · 12-03 23:42 확인: 2단계 인증(SMS, 끝자리 698) 등록·정산 계좌(국내은행 ****899) 연결 완료, 세금 인터뷰(W-8BEN)만 Incomplete로 남아 Publish 잠김"
     },
     {
      "title": "도킹4 2호 (크리에이티브 패브리카)",
@@ -551,7 +551,7 @@
     {
      "title": "도킹4 3호 (아마존 책 2호 — Scissor skills)",
      "kind": "waiting",
-     "note": "104쪽(47활동) v4 · 정가 $9.99·책등 무문자 확정 반영 · 도킹1 최종 교차 검수 합격(P0/P1 0) · KDP 등록: 상세·카테고리 2(어린이 활동북 Cut & Assemble, 공작 Papercrafts)·무료 ISBN 979-81-48413-17-2·8.5x11 흑백·무블리드·매트·내지·표지 업로드·프리뷰어 오류 0 승인·정가 $9.99 입력 → 초안 저장 · 프리뷰어가 책등 여백 0.375in 미달로 1차 반려 → 컷 가이드·캡션·가위 아이콘을 27pt 밖으로 옮겨 재빌드·재업로드(테스트 55·검증 0) · 출판은 계정 정보 미완료로 잠김"
+     "note": "104쪽(47활동) v4 · 정가 $9.99·책등 무문자 확정 반영 · 도킹1 최종 교차 검수 합격(P0/P1 0) · KDP 등록: 상세·카테고리 2(어린이 활동북 Cut & Assemble, 공작 Papercrafts)·무료 ISBN 979-81-48413-17-2·8.5x11 흑백·무블리드·매트·내지·표지 업로드·프리뷰어 오류 0 승인·정가 $9.99 입력 → 초안 저장 · 프리뷰어가 책등 여백 0.375in 미달로 1차 반려 → 컷 가이드·캡션·가위 아이콘을 27pt 밖으로 옮겨 재빌드·재업로드(테스트 55·검증 0) · 출판은 계정 정보 미완료로 잠김 · 12-03 23:40 영국 £7.99·유럽 EUR 7개 마켓 €9.99(둘 다 60% 구간, £2.64·€3.51) 반영해 초안 재저장(미국 $9.99 유지, PL 40,80zł·SE 103,14kr 자동 환산) · 2단계 인증·정산 완료, 세금 인터뷰만 남아 Publish 잠김"
     },
     {
      "title": "도킹4 4호 (아마존 책 3호 — 카쿠로 대형활자)",
@@ -565,6 +565,7 @@
     }
    ],
    "completed": [
+    "12-03 23:42 KDP 계정 상태 확인 + 3호 영국·유럽 가격 반영 — KDP 로그인 후 Your Account 확인: 2단계 인증(2SV)은 휴대전화 SMS(끝자리 698)로 등록 완료(로그인 중 코드 1회 통과), Getting Paid는 'You're all set! We added your bank account'(국내은행 ****899, 검증 최대 3일)로 완료. 그러나 Tax Information의 United States가 Incomplete — 세금 인터뷰를 열면 첫 화면(Individual/Business·미국 거주자 여부)부터 시작해 사실상 미착수. 이 때문에 3호 Rights & Pricing 하단에 'Account Information Incomplete — You must complete your account information to publish items' 경고와 함께 Publish Your Paperback Book 버튼이 disabled. 세금 인터뷰는 W-8BEN 전자서명이 들어가는 법적 신고라 대표님 확인 없이 제출하지 않고 보고 후 대기. 대신 3호는 미국 $9.99 유지, Amazon.co.uk £7.99(50%→60%, 로열티 £2.64), Amazon.com.be·de·es·fr·ie·it·nl €9,99(50%→60%, €3,51)로 수정해 Save as Draft('Your changes have been saved as a draft.'). 1호는 $13.99·자동 환산 유지(초안 정상). 근거 스크린샷 browser/kdp_account_overview-2026-12-03-233812.png · browser/kdp_tax_incomplete-2026-12-03-233824.png · browser/scissor_rights_pricing_draft-2026-12-03-234109.png",
     "12-03 23:30 도킹4 1·3호 KDP 초안 완료 + 3호 내지 KDP 규격 보정 — amazon.com 계정 로그인 후 KDP에 3호 Scissor skills(104쪽, ISBN 979-81-48413-17-2, $9.99)·1호 Large Print Word Search(122쪽, ISBN 979-81-48413-94-7, $13.99) 등록: 메타데이터·KDP 무료 ISBN·8.5x11 흑백 백색지·무블리드·매트 표지·내지/표지 PDF 업로드·AI 고지(텍스트/이미지 구분)·프리뷰어 승인·리전 가격 자동 환산까지 완료해 Draft 저장. 3호는 1차 프리뷰어에서 'This object is outside the margins'+'Insufficient gutter(104쪽 0.375in)' 2건 반려 — 활동면 컷 가이드(전 높이)·7.2pt 캡션·가위 아이콘이 책등 19.2~23.4pt에 걸린 것이 원인(내부 검증기는 0.25in 기준으로 통과시킨 오류) — 선 y18~774, 캡션 x40, 아이콘 x35로 옮기고 validate 기준도 0.375in로 고쳐 재빌드·재검증(테스트 55·검증 3종 오류 0·upload_v4 84파일 재생성) 후 재업로드, 프리뷰어 오류 0 승인. 출판(Publish)은 KDP 'Account Information Incomplete — You must complete your account information to publish items'로 잠김: Amazon 계정 2단계 인증(2SV) 미등록 + 세금·정산 정보 미입력(계정 페이지가 2SV 등록 화면으로 먼저 이동). 4호 카쿠로는 상세 입력 후 저장 시 주간 제목 생성 한도(일 00:00 UTC 리셋)로 생성 불가.",
     "12-03 22:52 도킹4 2호 (크리에이티브 패브리카) 판매자 입점 신청 접수 — CF Google 로그인(2단계 인증 대표님 승인)·판매자 아님 확인 후 Open Shop 폼 제출(Dohoon Kim·Tessellate Studio·포트폴리오 cf-portfolio·소개 영문 1,070자·약관 동의) · CF 요구 '포트폴리오에 이메일 또는 계정 ID 마지막 2자리 표기' 대응해 cf-portfolio 푸터에 계정 ID 마지막 2자리 표기 추가·푸시·배포 확인(curl) · 접수 메일 'Next steps to start selling on Creative Fabrica' 수신 · 대시보드 'Your store application is being reviewed'(보통 5영업일) · 정산 페이지 미개방(Earnings 404) · 계정 인증(Sum&Substance 신분증·OTP)은 대표님 직접 · 3호 업로드용 단일 ZIP Scissor_Skills_KDP_Interior_47_SVG.zip(2.68MB, 49항목) 사전 제작 · 기록 build/upload_v4/cf/cf_입점신청_기록_2026-12-03.md",
     "12-03 16:20 도킹4 3호 (아마존 책 2호) 브이1 16시 표지·불만 자료 대조 완료 — 1·3·4호 핵심 선반영 확인 + 3호 가위·풀 미동봉 명시 반영 · 브이1 실사용자 불만 #2(1위 책 구매자 '아이 가위가 같이 오길' — 기대 불일치 1점 리뷰 예방) 근거로 07_KDP_메타데이터.md Amazon 설명문 말미에 '(Scissors and glue are not included.)' 추가 — 원본 05_KDP_메타데이터.md와 upload_v4 사본 동기화, md5.txt 84파일 재생성 · Drive `KDP_2호_ScissorSkills_v4_104p_2026-12-03` 07_KDP_메타데이터.md(id 14nOub…n1)·md5.txt(id 1o4BgL…Dol) 기존 ID 덮어쓰기, md5Checksum 2건 일치 확인 · PDF 재빌드 없음",
@@ -826,7 +827,7 @@
   ]
  },
  "revenueBoard": {
-  "asOf": "2026-12-02T18:55:00+09:00",
+  "asOf": "2026-12-03T23:45:00+09:00",
   "note": "12-02 총회의 확정판입니다. 확인된 값만 적고 추정 수익은 넣지 않습니다. 접은 트랙은 지우지 않고 재개 조건만 남깁니다.",
   "summary": {
    "domestic": "0원",
@@ -1003,9 +1004,9 @@
     "valueNote": "출간 준비 완료",
     "exposure": "출간 전 · 내지 122쪽 · 시니어 워드서치",
     "metric": "정가 $13.99 · 로열티 $5.32 · 검증 118항목 통과",
-    "status": "KDP 초안 완료 · 출판 대기(계정 정보)",
+    "status": "KDP 초안 완료 · 세금 인터뷰 대기",
     "tone": "zero",
-    "gate": "2단계 인증·세금·정산 입력 → Publish"
+    "gate": "세금 인터뷰(W-8BEN) 완료 → Publish (2단계 인증·정산 계좌는 12-03 완료)"
    },
    {
     "id": "rv19",
@@ -1054,10 +1055,10 @@
     "value": "$0",
     "valueNote": "완성 · 정가 확정",
     "exposure": "경쟁 367권 · 중앙 리뷰 7 · 중앙가 $12.50",
-    "metric": "유아 가위놀이 워크북 104쪽 47활동 · 정가 $9.99 확정(로열티 $3.15)·책등 무문자",
-    "status": "KDP 초안 완료 · 프리뷰어 승인",
+    "metric": "유아 가위놀이 워크북 104쪽 47활동 · 미국 $9.99(로열티 $3.15)·영국 £7.99(£2.64)·유럽 €9.99(€3.51) 확정 · 책등 무문자",
+    "status": "KDP 초안 완료 · 프리뷰어 승인 · 세금 인터뷰 대기",
     "tone": "zero",
-    "gate": "계정 정보 입력 → Publish"
+    "gate": "세금 인터뷰(W-8BEN) 완료 → Publish"
    },
    {
     "id": "rv23",
@@ -1195,6 +1196,14 @@
    "title": "도킹3 1호 (VS코드 스니펫) v0.3.1 +24h 검색 재측정",
    "detail": "22:56 기준 +24h · scripts/marketplace-rank.py로 'code screenshot'·'code to image'·'screenshot code' 순위와 downloadCount 기록 · 재색인 24~48h · +7d는 12-10",
    "urgent": false
+  },
+  {
+   "date": "2026-12-04",
+   "dDay": "D-1",
+   "owner": "도킹4",
+   "title": "KDP 세금 인터뷰(W-8BEN) 완료 → 3호·1호 Publish",
+   "detail": "2단계 인증·정산 계좌는 12-03 완료 · 남은 것은 세금 인터뷰(미국 Incomplete) — 끝나는 즉시 3호(영국 £7.99·유럽 €9.99)·1호($13.99) 출판 버튼",
+   "urgent": true
   },
   {
    "date": "2026-12-06",
