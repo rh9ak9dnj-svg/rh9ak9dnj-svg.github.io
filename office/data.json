@@ -1,8 +1,8 @@
 {
  "meta": {
   "officeName": "도킹s 사무실",
-  "updatedAt": "2026-12-04T00:52:00+09:00",
-  "updatedBy": "도킹4",
+  "updatedAt": "2026-12-04T00:35:00+09:00",
+  "updatedBy": "도킹3",
   "connectedCount": 4,
   "totalCount": 4,
   "activeTasks": 24,
@@ -402,7 +402,7 @@
     "y": 370
    },
    "role": "글로벌 개발 툴 — 1순위 피그마 다국어 검수 · 2순위 프레이머 유료 플러그인",
-   "mood": "3호 인보이스 API Public 전환(12-03 23:05)·게이트웨이 POST 200 · PayPal 정산 연결 완료(12-04 00:20) · 1호 v0.3.1 라이브(검색 'code to image' 4~5위) · 4호 MVP 빌드·테스트 완료(122 통과)·G1 실기 진단 대기 · 2호 plugin id 대기",
+   "mood": "3호 인보이스 API Public 전환(12-03 23:05)·게이트웨이 POST 200 · PayPal 정산 연결 완료(12-04 00:20) · 1호 v0.3.1 라이브(검색 'code to image' 4~5위) · 4호 MVP 빌드·테스트 완료(123 통과)·G1 실기 진단 대기 · 2호 plugin id 대기",
    "areas": [
     "도킹3 2호 (피그마 다국어 검수) LocaleProof Pro v1.0.0 — 1순위 · Community 게시 대기(plugin id 발급) · 리스팅 검색어·가격 대조 완료",
     "도킹3 4호 (프레이머 유료 플러그인) Framer 번역 QA — MVP 빌드·단위테스트 완료(12-04, tsc 0·테스트 122·Vite 번들 268KB) · €29 1회 + 무료 1페이지 · Polar · Framer 데스크톱 G1 실기 진단 대기(6항목) · LocaleGuard 대응 결정 대기",
@@ -423,12 +423,12 @@
     {
      "title": "도킹3 4호 (프레이머 유료 플러그인)",
      "kind": "waiting",
-     "note": "MVP 빌드·단위테스트 완료(12-04) · Framer 데스크톱 G1 실기 진단 대기 — projects/framer-plugin/ (React+TS+Framer Plugin SDK): 확정/의심/통과 3단 판정 4규칙(가로 넘침·세로 잘림·줄수 초과·부모 이탈), B→A 2단계 측정(폰트 메트릭 선별 → 클론 실측), 원클릭 수정 후 재측정, CSV·Markdown 리포트, 무료 1페이지/Pro 게이트, Polar 라이선스 3대·14일 오프라인 유예, G1 내장 진단 탭. 검증: tsc --noEmit 0 · vitest 13파일 122 통과 · Vite 프로덕션 번들 268KB · 민감값 0건(스캐너로 2회) · RTL은 사이트 설정(Reverse layout) 안내 문구로 처리. 확정(12-03) 'Framer 번역 QA' €29 1회 + 무료 1페이지 · Polar(5%+$0.50) + 라이선스 3대 · G1 조건부 통과 근거: 읽기(getRect·overflow·textTruncation·padding·layout·Font.url)·쓰기(setText·setAttributes)·페이지 복제(WebPageNode.clone v4.0) 실증 — '재는 API'가 없어 클론 측정 하네스로 구현 · G2 확인(Framer는 결제 미처리, 리스팅 결제 URL 5요건·수수료 0%) · G3 확인(Polar 공개 검증 CORS *, 오프라인 없음→14일 캐시) · 시장: Localization 22개 실측 — LocaleGuard가 번역 완결성 4종을 무료로 주고 레이아웃은 확장률 추정만 함 → 정확 측정·원클릭 수정이 €29의 근거 · 다음: 실기 6항목(클론 정확도·containment·로컬라이제이션 접근·번역문 결합·setText 반영 시점·Polar 왕복)을 Framer 데스크톱에서 1클릭 진단 · 계획·스파이크 projects/framer-plugin/PLAN.md·G1_API_SPIKE.md"
+     "note": "MVP 빌드·단위테스트 완료(12-04) · 첫 30초 온보딩 카피(추정 아님·클론 실측·before→after) 보강 · Framer 데스크톱 G1 실기 진단 대기 — projects/framer-plugin/ (React+TS+Framer Plugin SDK): 확정/의심/통과 3단 판정 4규칙(가로 넘침·세로 잘림·줄수 초과·부모 이탈), B→A 2단계 측정(폰트 메트릭 선별 → 클론 실측), 원클릭 수정 후 재측정, CSV·Markdown 리포트, 무료 1페이지/Pro 게이트, Polar 라이선스 3대·14일 오프라인 유예, G1 내장 진단 탭. 검증: tsc --noEmit 0 · vitest 13파일 123 통과 · Vite 프로덕션 번들 269KB · 민감값 0건(스캐너로 2회) · RTL은 사이트 설정(Reverse layout) 안내 문구로 처리. 확정(12-03) 'Framer 번역 QA' €29 1회 + 무료 1페이지 · Polar(5%+$0.50) + 라이선스 3대 · G1 조건부 통과 근거: 읽기(getRect·overflow·textTruncation·padding·layout·Font.url)·쓰기(setText·setAttributes)·페이지 복제(WebPageNode.clone v4.0) 실증 — '재는 API'가 없어 클론 측정 하네스로 구현 · G2 확인(Framer는 결제 미처리, 리스팅 결제 URL 5요건·수수료 0%) · G3 확인(Polar 공개 검증 CORS *, 오프라인 없음→14일 캐시) · 시장: Localization 22개 실측 — LocaleGuard가 번역 완결성 4종을 무료로 주고 레이아웃은 확장률 추정만 함 → 정확 측정·원클릭 수정이 €29의 근거 · 다음: 실기 6항목(클론 정확도·containment·로컬라이제이션 접근·번역문 결합·setText 반영 시점·Polar 왕복)을 Framer 데스크톱에서 1클릭 진단 · 계획·스파이크 projects/framer-plugin/PLAN.md·G1_API_SPIKE.md"
     },
     {
      "title": "도킹3 3호 (인보이스 API)",
      "kind": "active",
-     "note": "RapidAPI 「Invoice Core API」 Public 라이브(12-03 23:05 KST) — https://invoice-core-api.fly.dev · BASIC 100건/월·PRO $29 3,000건/월 · 게이트웨이 경유 POST /v1/parse/invoice 200(verified, payable 2041.8) · /mcp 인증 미들웨어로 익명 403·키 200 · 직판/게이트웨이 키 분리(INVOICE_API_KEY+프록시 시크릿) · 크롤러 페이지 /·/formats/*·robots·sitemap 200 · 테스트 231·crosscheck 28/28 · 커밋 6a11f1a · 정산: PayPal 계정 연결·Payouts 표시 확인(12-04 00:20) → 남은 것: 첫 유료 구독",
+     "note": "RapidAPI 「Invoice Core API」 Public 라이브(12-03 23:05 KST) — https://invoice-core-api.fly.dev · BASIC 100건/월·PRO $29 3,000건/월 · 게이트웨이 경유 POST /v1/parse/invoice 200(verified, payable 2041.8) · /mcp 인증 미들웨어로 익명 403·키 200 · 직판/게이트웨이 키 분리(INVOICE_API_KEY+프록시 시크릿) · 크롤러 페이지 /·/formats/*·robots·sitemap 200 · 랜딩 히어로·포맷 페이지 RapidAPI 직행 CTA 재배포(12-04) · 테스트 233·crosscheck 28/28 · 커밋 de3bdc7 · 정산: PayPal 계정 연결·Payouts 표시 확인(12-04 00:20) → 남은 것: 첫 유료 구독",
      "progress": 70
     },
     {
@@ -470,7 +470,7 @@
     "11-30 15:11 SnapCode Studio v0.2.0 마켓 공개 · Polar $9 연동 · 테스트 121개"
    ],
    "improve": [
-    "피그마 Community 게시를 먼저 끝내고 Framer는 2순위로 둔다",
+    "2호 plugin id 발급·4호 G1 실기 6항목 모두 대표님 데스크톱 확인 대기 — 둘 다 풀리면 2호 Community 게시 → 4호 마켓 제출, 그 전에는 3호 첫 유료 구독과 1호 실기 5개 플로우에 집중",
     "VS코드 1호는 3~4주 내 유료 전환 없으면 미련 없이 정리",
     "비EU 인보이스는 인도·사우디·한중일 수요부터 좁혀 등록"
    ],
