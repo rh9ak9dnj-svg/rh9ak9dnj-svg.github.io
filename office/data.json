@@ -1,7 +1,7 @@
 {
   "meta": {
     "officeName": "도킹s 사무실",
-    "updatedAt": "2026-12-03T16:32:00+09:00",
+    "updatedAt": "2026-12-03T22:58:00+09:00",
     "updatedBy": "도킹3",
     "connectedCount": 4,
     "totalCount": 4,
@@ -375,10 +375,10 @@
         "y": 370
       },
       "role": "글로벌 개발 툴 — 1순위 피그마 다국어 검수 · 2순위 프레이머 유료 플러그인",
-      "mood": "1호 v0.3.1 검색어·표시명 패키지(배포 대기) · 2호 리스팅 검색어·경쟁가 6건 대조 · 3호 크롤러 페이지·요금 정합 · 4호 Polar·실측가 반영",
+      "mood": "4호 방향 확정(Framer 번역 QA·€29 1회) + G1 조건부 통과 · 무료 경쟁 LocaleGuard 발견 · 2호 plugin id 대기 · 1호 v0.3.1 배포 대기",
       "areas": [
         "도킹3 2호 (피그마 다국어 검수) LocaleProof Pro v1.0.0 — 1순위 · Community 게시 대기(plugin id 발급) · 리스팅 검색어·가격 대조 완료",
-        "도킹3 4호 (프레이머 유료 플러그인) Framer + Polar(Creem 폐기) — 2순위 · €29 1회 권장 · 키링4 템플릿 이후 착수",
+        "도킹3 4호 (프레이머 유료 플러그인) Framer 번역 QA — 방향 확정(12-03) · €29 1회 + 무료 1페이지 · Polar · G1 조건부 통과(실기 6항목 남음) · 무료 경쟁 LocaleGuard 대응 결정 대기",
         "도킹3 3호 (인보이스 API) 비EU 크로스보더 인테이크 — Fly 라이브·RapidAPI 비공개 초안·크롤러 페이지 준비 완료(배포 전) · 공개 전환 결재 대기",
         "도킹3 1호 (VS코드 스니펫) SnapCode Studio v0.3.1 패키지 완료 — v0.3.0 라이브 · 내려받기 43~45 · 3~4주 내(12-23~12-30) 무전환 시 정리"
       ],
@@ -396,7 +396,7 @@
         {
           "title": "도킹3 4호 (프레이머 유료 플러그인)",
           "kind": "waiting",
-          "note": "2순위 · Framer + Polar(5%+$0.50, Creem은 커스텀 도메인 요구로 폐기) · 실측 3건(Page Translator €29 1회·39개국, Loka $6.99/월·$59/년·1·2호 매출 $0, Frameblox $49/$99·누적 $136,933) → €29 1회+무료 1페이지 권장 · 범용 툴 대신 'Framer 번역 QA(LocaleProof 계열)' 제안 · 착수 게이트 G1(Framer API 텍스트 측정) 스파이크 · 계획 projects/framer-plugin/PLAN.md"
+          "note": "확정(12-03) · 'Framer 번역 QA' €29 1회 + 무료 1페이지 · Polar(5%+$0.50) + 라이선스 3대 · G1 조건부 통과: 읽기(getRect·overflow·textTruncation·padding·layout·Font.url)·쓰기(setText·setAttributes)·페이지 복제(WebPageNode.clone, v4.0) 확인, 단 '재는 API'가 없어 클론 측정 하네스 필요 — 실기 6항목 검증 전 코드 금지 · G2 확인(Framer는 결제 미처리, 리스팅 결제 URL 5요건·수수료 0%) · G3 확인(Polar 공개 검증 CORS *, 오프라인 없음→14일 캐시) · 시장 재확인: Localization 22개 중 LocaleGuard가 무료로 번역 QA 4종 제공 → 정확 측정·원클릭 수정만이 차별화 · 계획·스파이크 projects/framer-plugin/PLAN.md·G1_API_SPIKE.md"
         },
         {
           "title": "도킹3 3호 (인보이스 API)",
@@ -416,6 +416,7 @@
         }
       ],
       "completed": [
+        "12-03 22:58 도킹3 4호 (프레이머 유료 플러그인) 방향 확정 + G1 스파이크 — Framer 번역 QA(LocaleProof 계열)·€29 1회+무료 1페이지·Polar 승인 반영, API 20여 항목 출처와 함께 실증(읽기·쓰기·페이지 복제·로컬라이제이션), 측정 하네스(복제→setText→fit-content→getRect) 설계와 실기 6항목 체크리스트 작성 — 조건부 통과 · 마켓: Localization 22개 실측, 무료 LocaleGuard(번역 QA 4종)·Lingolense(오버플로 감지) 발견 → 차별화 결정 대기",
         "12-03 16:28 도킹3 1호 (VS코드 스니펫) v0.3.1 검색 보강 — 표시명·검색어 28개·설명에 code screenshot/code to image 반영, 테스트 142/142, vsix 17파일 1.26MB (마켓 검색 33/50 → 배포 후 재측정)",
         "12-03 16:27 도킹3 3호 (인보이스 API) 요금 불일치 정정(Pro 무제한→3,000건/월·1,000/시간) + 크롤러 페이지(/·/formats 5종·robots·sitemap) 신규 · pytest 219 통과 · 라이브 미배포(공개 전환 결재 대기·/mcp 인증 보완 필요)",
         "12-03 16:25 도킹3 2호 (피그마 다국어 검수) 리스팅 v1.1 — 제목·태그라인 검색어(localization·i18n·RTL), 경쟁 6곳 가격 대조, 무료→유료 0.03% 실측 반영 · 클레임 41·영문 검사 통과",
@@ -989,11 +990,11 @@
         "state": "신규",
         "value": "$0",
         "valueNote": "명세 대기",
-        "exposure": "출시 전 · 12-03 Framer 유료 플러그인 3건 실측",
-        "metric": "Framer + Polar(5%+$0.50) · 권장 €29/$29 1회 + 무료 1페이지",
-        "status": "신규 · 2순위",
+        "exposure": "출시 전 · Localization 카테고리 22개 실측 · LocaleGuard 무료(번역 QA 4종)",
+        "metric": "Framer 번역 QA · Polar €29 1회 + 무료 1페이지 · 라이선스 3대",
+        "status": "확정 · G1 조건부 통과 · 차별화 결정 대기",
         "tone": "zero",
-        "gate": "G1 Framer API 텍스트 측정 스파이크 → 키링4 템플릿 1호 후 착수 → 첫 결제"
+        "gate": "G1 실기 6항목(클론 측정) → LocaleGuard 대응 결정 → 키링4 1호 후 착수 → 첫 결제"
       },
       {
         "id": "rv20",
