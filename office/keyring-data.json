@@ -2,8 +2,8 @@
  "meta": {
   "officeName": "키링 하위부서",
   "dept": "keyring",
-  "updatedAt": "2026-12-03T10:14:36+09:00",
-  "updatedBy": "브이1",
+  "updatedAt": "2026-12-03T10:29:12+09:00",
+  "updatedBy": "키링4",
   "connectionKeys": [
    "github",
    "google"
@@ -328,7 +328,7 @@
     "y": 840
    },
    "role": "Framer 템플릿 · 유료 플러그인 (계산기 축 폐기)",
-   "mood": "대기 · 다음 지시 대기",
+   "mood": "5호·6호 완료 · 1호 주제 Portfolio 확정 대기",
    "areas": [
     "Framer 템플릿 (1순위)",
     "Framer 유료 플러그인 (2단계)",
@@ -342,19 +342,14 @@
    "current": [
     {
      "title": "키링4 6호 (후보 대규모 업그레이드·검수 정정)",
-     "progress": 10,
-     "note": "진행 중"
+     "progress": 100,
+     "note": "완료 · §21 오류 2건 정정·결제대행 4곳 재검증"
     },
     {
-     "title": "키링4 5호 (Framer 템플릿 1호 주제 3안·제작 시간)",
-     "progress": 10,
-     "note": "진행 중"
-    },
-    {
-     "title": "키링4 5호 (Framer 템플릿 1호 주제 선정)",
+     "title": "키링4 5호 (Framer 템플릿 1호 주제·가격 근거)",
      "kind": "active",
-     "progress": 30,
-     "note": "주제 3안·제작 시간·첫 6개월 매출 0 전제 · $49 이상 가격 근거 · 12-03 18:00"
+     "progress": 100,
+     "note": "완료 · §22 실판매 실측으로 Portfolio 재정렬 · 12-03 18:00 마감분 조기 제출"
     },
     {
      "title": "키링4 2호 (프레이머 유료 플러그인 명세)",
@@ -1045,6 +1040,12 @@
   }
  ],
  "workLog": [
+  {
+   "time": "12-03 10:30",
+   "who": "키링4",
+   "what": "§22 실판매 건수 실측 — 1순위 Resume→Portfolio 재정렬, 가격 논리 충돌 공개",
+   "result": "완료"
+  },
   {
    "time": "12-03 10:16",
    "who": "브이1",
