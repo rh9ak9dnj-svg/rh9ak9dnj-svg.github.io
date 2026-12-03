@@ -1,7 +1,7 @@
 {
  "meta": {
   "officeName": "도킹s 사무실",
-  "updatedAt": "2026-12-03T23:30:00+09:00",
+  "updatedAt": "2026-12-03T23:35:00+09:00",
   "updatedBy": "도킹4",
   "connectedCount": 4,
   "totalCount": 4,
@@ -1189,6 +1189,14 @@
    "urgent": false
   },
   {
+   "date": "2026-12-06T09:00:00+09:00",
+   "dDay": "D-3",
+   "owner": "도킹4",
+   "title": "KDP 4호 카쿠로 제목 생성 한도 리셋",
+   "detail": "주간 제목 생성 한도 리셋(일 00:00 UTC = 일 09:00 KST) — 리셋 후 생성·업로드",
+   "urgent": false
+  },
+  {
    "date": "2026-12-07",
    "dateEnd": "2026-12-08",
    "dDay": "D-5",
@@ -1204,14 +1212,6 @@
    "owner": "도킹2",
    "title": "안양냉천 경기행복주택 신혼·한부모 20호",
    "detail": "39.79㎡ · 서울 거주 1순위",
-   "urgent": false
-  },
-  {
-   "date": "2026-12-07T09:00:00+09:00",
-   "dDay": "D-4",
-   "owner": "도킹4",
-   "title": "KDP 4호 카쿠로 제목 생성 한도 리셋",
-   "detail": "주간 한도 리셋(일 00:00 UTC = 09:00 KST) — 리셋 후 생성·업로드",
    "urgent": false
   },
   {
