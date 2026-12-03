@@ -396,7 +396,7 @@
         {
           "title": "도킹3 4호 (프레이머 유료 플러그인)",
           "kind": "waiting",
-          "note": "확정(12-03) · 'Framer 번역 QA' €29 1회 + 무료 1페이지 · Polar(5%+$0.50) + 라이선스 3대 · G1 조건부 통과: 읽기(getRect·overflow·textTruncation·padding·layout·Font.url)·쓰기(setText·setAttributes)·페이지 복제(WebPageNode.clone, v4.0) 확인, 단 '재는 API'가 없어 클론 측정 하네스 필요 — 실기 6항목 검증 전 코드 금지 · G2 확인(Framer는 결제 미처리, 리스팅 결제 URL 5요건·수수료 0%) · G3 확인(Polar 공개 검증 CORS *, 오프라인 없음→14일 캐시) · 시장 재확인: Localization 22개 중 LocaleGuard가 무료로 번역 QA 4종 제공 → 정확 측정·원클릭 수정만이 차별화 · 계획·스파이크 projects/framer-plugin/PLAN.md·G1_API_SPIKE.md"
+          "note": "확정(12-03) · 'Framer 번역 QA' €29 1회 + 무료 1페이지 · Polar(5%+$0.50) + 라이선스 3대 · G1 조건부 통과: 읽기(getRect·overflow·textTruncation·padding·layout·Font.url)·쓰기(setText·setAttributes)·페이지 복제(WebPageNode.clone, v4.0) 확인, 단 '재는 API'가 없어 클론 측정 하네스 필요 — 실기 6항목 검증 전 코드 금지 · G2 확인(Framer는 결제 미처리, 리스팅 결제 URL 5요건·수수료 0%) · G3 확인(Polar 공개 검증 CORS *, 오프라인 없음→14일 캐시) · 시장 재확인: Localization 22개 실측 — LocaleGuard가 번역 완결성 4종을 무료로 주고 레이아웃은 확장률 추정만 함, 레이아웃 실측은 비어 있음 → 정확 측정·원클릭 수정이 €29의 근거 · 계획·스파이크 projects/framer-plugin/PLAN.md·G1_API_SPIKE.md"
         },
         {
           "title": "도킹3 3호 (인보이스 API)",
@@ -990,7 +990,7 @@
         "state": "신규",
         "value": "$0",
         "valueNote": "명세 대기",
-        "exposure": "출시 전 · Localization 카테고리 22개 실측 · LocaleGuard 무료(번역 QA 4종)",
+        "exposure": "출시 전 · Localization 카테고리 22개 실측 · LocaleGuard 무료(완결성 4종·레이아웃은 추정만)",
         "metric": "Framer 번역 QA · Polar €29 1회 + 무료 1페이지 · 라이선스 3대",
         "status": "확정 · G1 조건부 통과 · 차별화 결정 대기",
         "tone": "zero",
