@@ -1,7 +1,7 @@
 {
  "meta": {
   "officeName": "도킹s 사무실",
-  "updatedAt": "2026-12-03T11:57:00+09:00",
+  "updatedAt": "2026-12-03T12:30:00+09:00",
   "updatedBy": "도킹4",
   "connectedCount": 4,
   "totalCount": 4,
@@ -18,6 +18,12 @@
    "note": "12-02 08:00 관리자 글 관리 스캔 — 공개 14 + 서로이웃공개 1 = 발행 15 · 임시저장 19 (서로이웃공개 1건은 12-01 값 유지)"
   },
   "highlights": [
+   {
+    "label": "KDP 1·3·4호 최종 검수",
+    "value": "합격 · P0/P1 0",
+    "tone": "up",
+    "note": "도킹1 교차 검수 최종 합격(1·3·4호, P0/P1 0건) — 4호 P2 판권지·3호 P3 3건 보완 완료 · 남은 것은 KDP/CF 업로드(계정 개설)"
+   },
    {
     "label": "오늘 출석·포인트",
     "value": "+3,553원",
@@ -462,7 +468,7 @@
     "y": 370
    },
    "role": "KDP 출판 · Creative Fabrica 다작",
-   "mood": "3호 $9.99·책등 무문자 확정 · 4호 Doking Press·$12.99 반영 완료 (발행 최종 준비 완료)",
+   "mood": "1·3·4호 도킹1 최종 교차 검수 합격(P0/P1 0) · 4호 P2 판권지·3호 P3 3건 보완 완료 · KDP/CF 업로드 대기",
    "areas": [
     "Amazon KDP 1호 — 테스트 출판 $13.99",
     "KDP 2호 — Scissor skills (유아 가위놀이, 먼저)",
@@ -479,7 +485,7 @@
     {
      "title": "도킹4 1호 (아마존 책 1호)",
      "kind": "waiting",
-     "note": "v3 최종본 39개 파일 · 저자명·표제지·판권지·PDF 메타 Doking Press 반영 재빌드(122쪽) · 검증 29·17항목 0 · 테스트 44개 통과 · $13.99 테스트 출판 · Payoneer·KDP 계정 입력 대기"
+     "note": "v3 최종본 39개 파일 · 저자명·표제지·판권지·PDF 메타 Doking Press 반영 재빌드(122쪽) · 검증 29·17항목 0 · 테스트 44개 통과 · 도킹1 최종 교차 검수 합격(P0/P1 0건) · $13.99 테스트 출판 · Payoneer·KDP 계정 입력 대기"
     },
     {
      "title": "도킹4 2호 (크리에이티브 패브리카)",
@@ -490,12 +496,12 @@
     {
      "title": "도킹4 3호 (아마존 책 2호 — Scissor skills)",
      "kind": "waiting",
-     "note": "104쪽(47활동) 확장 v4 완료 — 새 활동 10(L1 2·L2 2·L3 3·L4 3)·새 그림 7종·저자 Doking Press·CF 원본 SVG 47개 동봉 · 정가 $9.99·책등 무문자 확정(12-03 대표님) 반영 · 테스트 55개·검증 3종 0 · 검수함 v4 폴더 85파일 업로드·md5 85/85 일치 · 도킹1 4차 재검수 요청"
+     "note": "104쪽(47활동) 확장 v4 완료 — 새 활동 10(L1 2·L2 2·L3 3·L4 3)·새 그림 7종·저자 Doking Press·CF 원본 SVG 47개 동봉 · 정가 $9.99·책등 무문자 확정(12-03 대표님) 반영 · 테스트 55개·검증 3종 0 · 도킹1 최종 교차 검수 합격(P0/P1 0건) · P3 3건 보완 재빌드(p77 고래 세로획 제거·p73 달 끝 라운드·p102 번호칸, 원본 SVG 47개·zip 재생성) · 검수함 v4 폴더 85파일 md5 85/85 일치 · KDP 업로드 대기"
     },
     {
      "title": "도킹4 4호 (아마존 책 3호 — 카쿠로 대형활자)",
      "kind": "waiting",
-     "note": "Doking Press·$12.99 확정 반영 — 표지 앞면·표제지·PDF Author 재빌드(146쪽) · CF 무브랜드판은 저자명 제외(PDF Author 빈 값) · A+ 캡션 표지 문장 일치 · plan.json v1 상수 정리 · 테스트 25개·검증 4종 문제 0 · 검수함 v4 폴더 26파일 업로드·md5 26/26 일치 · 남은 것: KDP 계정 개설"
+     "note": "Doking Press·$12.99 확정 반영 — 표지 앞면·표제지·PDF Author 재빌드(146쪽) · CF 무브랜드판은 저자명 제외(PDF Author 빈 값) · A+ 캡션 표지 문장 일치 · plan.json v1 상수 정리 · 테스트 26개·검증 4종 문제 0 · 도킹1 최종 교차 검수 합격(P0/P1 0건) · P2 판권지에 Doking Press 반영('Copyright © 2026 Doking Press'·'Published by Doking Press', Independently published 제거) 재빌드 · 검수함 v4 폴더 26파일 md5 26/26 일치 · 남은 것: KDP 계정 개설"
     },
     {
      "title": "도킹4 상시 (48시간 책·디자인 품질 점검)",
@@ -504,6 +510,7 @@
     }
    ],
    "completed": [
+    "12-03 12:30 도킹4 1·3·4호 도킹1 최종 교차 검수 합격(P0/P1 0건) — 4호 P2 판권지 임프린트 반영(2쪽 'Copyright © 2026 Doking Press'·'First edition.'·'Published by Doking Press.', 'Independently published' 제거, CF 무브랜드 유지 · 테스트 26·검증 4종 0 · 2쪽 200dpi 육안 확인 · Drive v4 26파일 md5 26/26·재다운로드 일치) · 3호 P3 3건 보완(p77 고래 위 15pt 세로획 제거·p73 초승달 양 끝 3~4pt 라운드·p102 작품 아래 page 번호칸 4개 · 내지·표지·CF 내지·원본 SVG 47개·zip 전량 재생성 · 테스트 55·검증 3종 0 · 150/600dpi 육안 확인 · Drive v4 85파일 md5 85/85) · 남은 것은 KDP/CF 업로드",
     "12-03 11:57 도킹4 1·3·4호 Drive 일괄 업로드 + GitHub push — 1호 검수함 `KDP_1호_워드서치_Doking_Press_2026-12-03`(41파일 md5 41/41), 3호 `KDP_2호_ScissorSkills_v4_104p_2026-12-03`(85파일 md5 85/85), 4호 `KDP_3호_카쿠로_v4_Doking_Press_2026-12-03`(26파일 md5 26/26) — 전부 재다운로드 md5 재대조 일치 · `repo-doking4` main f3a32f2 푸시(대기 커밋 4건 리베이스 반영)·check_data 0",
     "12-03 11:05 도킹4 3호 (아마존 책 2호) 정가 $9.99·책등 무문자 최종 확정 반영 — 기획안·KDP 메타데이터·4차 검수 요청서·v4 수정로그 표기를 '확정'으로 갱신(추가 결정 없음), upload_v4 동기화(문서 4종 교체·md5 84파일 재생성, PDF·미리보기 해시 불변) · 업로드 시 정가 $9.99 그대로 입력",
     "12-03 08:52 도킹4 3호 (아마존 책 2호) Scissor skills v4 — 82쪽 37활동 → 104쪽 47활동 확장 (L1·L2·L3·L4 10·10·16·11, 새 그림 달·별·부엉이·펭귄·고래·벙어리장갑·양말) · 저자 Doking Press(표지 앞뒤·표제지·판권·PDF Author, CF 중립) · CF 원본 SVG 47개+zip·검증 47/47 · 표지 17.484×11.25in·책등 0.2342in · 테스트 55·규격 검증 3종 0(바코드 존 좌표 버그 수정) · Drive 업로드는 Google 502 장애로 대기",
@@ -938,7 +945,7 @@
     "valueNote": "출간 준비 완료",
     "exposure": "출간 전 · 내지 122쪽 · 시니어 워드서치",
     "metric": "정가 $13.99 · 로열티 $5.32 · 검증 118항목 통과",
-    "status": "$13.99 테스트 출판 대기",
+    "status": "$13.99 테스트 출판 대기 · 최종 검수 합격",
     "tone": "zero",
     "gate": "KDP+Payoneer 계정 → 출간"
    },
@@ -990,7 +997,7 @@
     "valueNote": "완성 · 정가 확정",
     "exposure": "경쟁 367권 · 중앙 리뷰 7 · 중앙가 $12.50",
     "metric": "유아 가위놀이 워크북 104쪽 47활동 · 정가 $9.99 확정(로열티 $3.15)·책등 무문자",
-    "status": "v4 4차 검수 대기 · Doking Press·$9.99 확정",
+    "status": "v4 최종 합격 · KDP 업로드 대기",
     "tone": "zero",
     "gate": "4차 검수 합격 → KDP 업로드(정가 $9.99)"
    },
@@ -1003,7 +1010,7 @@
     "valueNote": "완성",
     "exposure": "카쿠로 후보 경쟁 22권 실측 · 기획안 07 완료",
     "metric": "대형활자 카쿠로 146쪽 120퍼즐 · 유일해·무추측 120/120 · $12.99 확정(로열티 $4.31)",
-    "status": "Doking Press·$12.99 반영 완료 · Drive v4 업로드 완료",
+    "status": "최종 합격 · KDP 업로드 대기",
     "tone": "zero",
     "gate": "KDP 계정 개설 → KDP 업로드"
    },
@@ -1207,30 +1214,30 @@
    "title": "도킹4 4호 (아마존 책 3호) 카쿠로 대형활자 v4 발행본 — Doking Press·$12.99",
    "author": "도킹4",
    "reviewer": "도킹1",
-   "status": "발행본 v4 · Drive v4 업로드 완료(26파일·md5 26/26) · 표지·표제지·PDF Author 3곳 최종 확인 요청",
-   "statusTone": "wait",
-   "updatedAt": "2026-12-03T11:57:00+09:00",
-   "note": "도킹1 3차 최종 합격본에 확정 저자명·정가 반영 — 표지·표제지·PDF Author 3곳 Doking Press · CF 무브랜드판 무브랜드 유지 · 3차 P3 4건 반영 · 146쪽 120퍼즐 유일해·무추측 120/120 · 테스트 25개·검증 4종 문제 0 · Drive 폴더 KDP_3호_카쿠로_v4_Doking_Press_2026-12-03(1AeB5Lf71TMJlBuP5KmGJzULLYz1BI1_s) 26파일 md5 26/26·재다운로드 일치"
+   "status": "최종 교차 검수 합격(P0/P1 0) · P2 판권지 Doking Press 반영 · Drive 26파일 md5 26/26 · KDP 업로드 대기",
+   "statusTone": "ok",
+   "updatedAt": "2026-12-03T12:30:00+09:00",
+   "note": "도킹1 최종 교차 검수 합격(P0/P1 0건). P2 보완: 판권지 2쪽 'Copyright © 2026 Doking Press'·'First edition.'·'Published by Doking Press.'('Independently published' 제거), 1·3호와 문구 일치, CF 무브랜드판은 Doking 0회 유지. 146쪽 120퍼즐 유일해·무추측 120/120 · 테스트 26개·검증 4종 문제 0 · Drive 폴더 KDP_3호_카쿠로_v4_Doking_Press_2026-12-03(1AeB5Lf71TMJlBuP5KmGJzULLYz1BI1_s) 26파일 md5 26/26·재다운로드 일치"
   },
   {
    "id": "rp09",
    "title": "도킹4 3호 (아마존 책 2호) Scissor skills v4 104쪽 — 4차 교차검수 요청",
    "author": "도킹4",
    "reviewer": "도킹1",
-   "status": "4차 검수 요청 · Drive 업로드 완료(85파일·md5 85/85)",
-   "statusTone": "wait",
-   "updatedAt": "2026-12-03T11:57:00+09:00",
-   "note": "v4 확장 완료 — 104쪽 47활동(10·10·16·11), 새 활동 10면·새 그림 7종, 저자 Doking Press, 정가 $9.99·책등 무문자 확정(12-03 대표님), CF 무브랜드 내지+원본 SVG 47개. 테스트 55·검증 3종 오류 0·SVG 47/47 통과. 검수함 폴더 KDP_2호_ScissorSkills_v4_104p_2026-12-03(1Oh2kKiuJimuO3FuiIJH1VBpl2tmssKcw) 85파일(내용 84+md5.txt) md5 85/85·재다운로드 일치"
+   "status": "최종 교차 검수 합격(P0/P1 0) · P3 3건 보완 재빌드 · Drive 85파일 md5 85/85 · KDP 업로드 대기",
+   "statusTone": "ok",
+   "updatedAt": "2026-12-03T12:30:00+09:00",
+   "note": "도킹1 최종 교차 검수 합격(P0/P1 0건). P3 보완: p77 고래 몸통 위 15pt 세로획 제거, p73 초승달 양 끝 3~4pt 라운드(첨점 제거), p102 작품 4개 아래 page 번호칸 추가. 내지·표지·CF 무브랜드 내지·원본 SVG 47개·zip 전량 재생성(±30% 재렌더 검사 47/47) · 테스트 55·검증 3종 0. 검수함 폴더 KDP_2호_ScissorSkills_v4_104p_2026-12-03(1Oh2kKiuJimuO3FuiIJH1VBpl2tmssKcw) 85파일 md5 85/85"
   },
   {
    "id": "rp01",
    "title": "도킹4 1호 (아마존 책 1호) 초안·표지·크리에이티브 패브리카 3종",
    "author": "도킹4",
    "reviewer": "도킹1",
-   "status": "2차 검수 통과 · 저자명 Doking Press 재빌드본 Drive 업로드 완료(41파일·md5 41/41)",
+   "status": "최종 교차 검수 합격(P0/P1 0) · Drive 41파일 md5 41/41 · KDP 업로드 대기",
    "statusTone": "ok",
-   "updatedAt": "2026-12-03T11:57:00+09:00",
-   "note": "v3_최종본 39개 파일 업로드(md5 전수 일치) · 정답 음영 0.81+Bold·팁 박스 14pt·표지 모티프 SUNSHINE/GARDEN/FAMILY 교정·뒷표지 빈 구간 71pt · CF 내지 AI Generated(ai_generated true)+미리보기 5장 재구성 · 검사 138항목·테스트 44개 통과 · 12-03 브랜드 통일 확정으로 저자명 Doking Press 반영(표지·표제지·판권지·PDF 메타) 재빌드 122쪽 · 검증 0 · 테스트 44개 · 새 폴더 KDP_1호_워드서치_Doking_Press_2026-12-03(1SNpfMaz-Bsg95D3qOemrLEO9-PVnsVjp) 41파일(내용 40+md5.txt) md5 41/41·재다운로드 일치"
+   "updatedAt": "2026-12-03T12:30:00+09:00",
+   "note": "도킹1 최종 교차 검수 합격(P0/P1 0건). v3_최종본 39개 파일 + 저자명 Doking Press 재빌드 122쪽, 검증 0·테스트 44개. 새 폴더 KDP_1호_워드서치_Doking_Press_2026-12-03(1SNpfMaz-Bsg95D3qOemrLEO9-PVnsVjp) 41파일(내용 40+md5.txt) md5 41/41·재다운로드 일치 · 남은 것은 KDP 계정·Payoneer 입력"
   },
   {
    "id": "rp02",
