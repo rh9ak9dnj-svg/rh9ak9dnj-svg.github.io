@@ -22,9 +22,9 @@
         "tone": "up"
       },
       {
-        "label": "Framer 1호 결제 전제",
-        "value": "커스텀 도메인",
-        "tone": "wait"
+        "label": "Framer 1호 결제",
+        "value": "Polar(0원 확정)",
+        "tone": "up"
       },
       {
         "label": "키링2 마플샵",
@@ -76,11 +76,11 @@
     {
       "id": "pa04",
       "owner": "키링4",
-      "title": "Framer 1호 결제 전제 — 도메인 1개 구입",
-      "detail": "Creem 계정 심사에 자체 커스텀 도메인이 필수입니다(github.io·Vercel·Notion·Gumroad 페이지는 불가). 도메인 구입만 대표님 몫이고, 약관·개인정보·지원메일 페이지는 도킹1이 만듭니다. 연 $10~15 수준이며, 이것이 없으면 템플릿을 팔아도 결제를 받을 수 없습니다.",
+      "title": "Framer 1호 결제 — Polar(polar.sh) 개설(0원)",
+      "detail": "12-03 대표님 확정: 자체 도메인(Creem·연 $10~15)은 보류하고, 초기비·도메인 0원인 Polar(polar.sh, 5%+$0.50, Stripe Express 한국 정산)로 무료 1 + 유료 포트폴리오($39~45) 세트를 진행합니다.",
       "urgency": "보통",
       "due": "12-04 10:00",
-      "copyPrompt": "Framer 템플릿을 팔려면 결제대행(Creem) 심사에 내 도메인이 필요합니다. github.io 주소로는 승인이 안 됩니다. 도메인 1개(연 1만~2만원)만 사 주시면 약관·개인정보·지원메일 페이지는 제가 만들고 심사를 넣겠습니다."
+      "copyPrompt": "Framer 템플릿 결제는 도메인 비용 없는 Polar(polar.sh)로 진행할게요. 무료 가입 후 Stripe Express 정산 연결만 해 두면 바로 유료 결제 링크를 걸 수 있습니다."
     },
     {
       "id": "pa05",
