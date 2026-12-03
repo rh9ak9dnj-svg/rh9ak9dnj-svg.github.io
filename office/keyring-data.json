@@ -2,8 +2,8 @@
  "meta": {
   "officeName": "키링 하위부서",
   "dept": "keyring",
-  "updatedAt": "2026-12-03T10:08:23+09:00",
-  "updatedBy": "키링4",
+  "updatedAt": "2026-12-03T10:13:49+09:00",
+  "updatedBy": "브이1",
   "connectionKeys": [
    "github",
    "google"
@@ -414,15 +414,33 @@
    },
    "current": [
     {
-     "title": "KDP 가위놀이·카쿠로 상위권 원문 보강",
-     "progress": 60,
-     "note": "미확인 책 보강 · 표지·구성 설명 확인",
+     "title": "브이1 1호 (해외 판매 주제 100건 조사)",
+     "progress": 30,
+     "note": "94건 수집 · 21건 니치 수치 확인 · 2회 확인 0건 · 나머지 미확인",
      "kind": "active"
     },
     {
-     "title": "초기 유입·Framer 사례 수치 2회 대조",
+     "title": "브이1 2호 (해외 어필리에이트 정책·수수료 대조)",
+     "progress": 75,
+     "note": "Notion·PromptBase·Gumroad 공식 대조 · Creative Fabrica 구독 수수료 미확인 · Lemon Squeezy 제외",
+     "kind": "active"
+    },
+    {
+     "title": "브이1 3호 (경쟁작 수준 판정)",
+     "progress": 40,
+     "note": "KDP 퍼즐 상위 10위 2회 확인 · 다른 플랫폼은 접근 막혀 미확인",
+     "kind": "active"
+    },
+    {
+     "title": "브이1 4호 (가위놀이·카쿠로 경쟁작 조사)",
+     "progress": 60,
+     "note": "Amazon 원문 가위놀이 5권·카쿠로 3권 확인 · 6~10위·표지·구성 보강 진행 중",
+     "kind": "active"
+    },
+    {
+     "title": "브이1 5호 (초기 유입·리뷰 확보 채널 조사)",
      "progress": 70,
-     "note": "핵심 수치 원문 재확인 · Framer 신규 사례 추가",
+     "note": "사례 18건 · 2회 확인 5건 · Figma·인보이스는 원문 막혀 미확인",
      "kind": "active"
     }
    ],
@@ -1024,6 +1042,12 @@
   }
  ],
  "workLog": [
+  {
+   "time": "12-03 10:15",
+   "who": "브이1",
+   "what": "번호표 형식으로 current 정리(브이1 1~5호) · 6~10위 보강 진행",
+   "result": "진행 중"
+  },
   {
    "time": "12-03 09:38",
    "who": "도킹1",
