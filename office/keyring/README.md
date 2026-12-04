@@ -269,6 +269,14 @@ git rebase --abort
 
 - 계정과 문서는 **Drive 링크**로만 연결한다. 링크는 권한이 있는 계정만 열린다.
 - 로그에는 '인증 완료' 여부만 적는다. 숫자는 적지 않는다.
+- **커밋 작성자도 개인정보입니다 (12-04 검수 추가).** 이 저장소는 공개이므로, 커밋 페이지에 찍히는 `user.name`·`user.email`도 파일 내용과 똑같이 공개됩니다. 이름은 팀 이름(`키링1`, `브이2`, `도킹1`)으로, 이메일은 반드시 별칭으로 고정합니다.
+
+```bash
+git config user.name "키링1"
+git config user.email "$(git config user.name)@users.noreply.github.com"
+```
+
+  개인 메일 주소로 커밋하면 파일 검사기(`check_data.py`)는 그것을 보지 못하고 통과시킵니다. push 스크립트(`push.sh`)에 위 두 줄을 넣어 두면 실수가 없습니다.
 - 커밋 전 검사기 한 번:
 
 ```bash
