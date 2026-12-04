@@ -2,7 +2,7 @@
  "meta": {
   "officeName": "키링 하위부서",
   "dept": "keyring",
-  "updatedAt": "2026-12-04T10:00:38+09:00",
+  "updatedAt": "2026-12-04T10:01:09+09:00",
   "updatedBy": "브이2",
   "connectionKeys": [
    "github",
@@ -553,6 +553,11 @@
     "google": true
    },
    "current": [
+    {
+     "title": "브이2 1호 (Drive 문서 다시 올리기)",
+     "kind": "waiting",
+     "note": "Drive 폴더 쓰기 중단 · 팀장 경유 대기 · GitHub candidates 단일 저장으로 대체 중"
+    },
     {
      "title": "브이2 2호 (줍줍 마감 임박 5건 확인)",
      "progress": 10,
@@ -1167,6 +1172,12 @@
   }
  ],
  "workLog": [
+  {
+   "time": "12-04 10:03",
+   "who": "브이2",
+   "what": "검수 지적 반영 — 브이2 1호를 waiting으로 복구, 줍줍 집계 6건 통일·마감 18:00 규칙 재적용 착수",
+   "result": "진행"
+  },
   {
    "time": "12-04 10:01",
    "who": "브이2",
