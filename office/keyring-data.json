@@ -2,8 +2,8 @@
  "meta": {
   "officeName": "키링 하위부서",
   "dept": "keyring",
-  "updatedAt": "2026-12-04T10:06:07+09:00",
-  "updatedBy": "키링3",
+  "updatedAt": "2026-12-04T10:51:38+09:00",
+  "updatedBy": "키링4",
   "connectionKeys": [
    "github",
    "google"
@@ -365,7 +365,7 @@
     "y": 840
    },
    "role": "Framer 템플릿 · 유료 플러그인 (계산기 축 폐기)",
-   "mood": "대기 · 다음 지시 대기",
+   "mood": "열일 중 · 키링4 1호 포트폴리오 템플릿 제작 착수",
    "areas": [
     "Framer 템플릿 (1순위)",
     "Framer 유료 플러그인 (2단계)",
@@ -377,6 +377,11 @@
     "google": true
    },
    "current": [
+    {
+     "title": "키링4 1호 포트폴리오 템플릿 제작 착수",
+     "progress": 10,
+     "note": "진행 중"
+    },
     {
      "title": "키링4 5호 (Framer 템플릿 1호 주제·가격 근거)",
      "kind": "active",
