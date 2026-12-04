@@ -1,8 +1,8 @@
 {
   "meta": {
     "officeName": "도킹s 사무실",
-    "updatedAt": "2026-12-04T17:05:00+09:00",
-    "updatedBy": "도킹4",
+    "updatedAt": "2026-12-04T23:25:00+09:00",
+    "updatedBy": "도킹3",
     "connectedCount": 4,
     "totalCount": 4,
     "activeTasks": 25,
@@ -68,9 +68,9 @@
       },
       {
         "label": "VS코드 내려받기",
-        "value": "48 · 결제 0",
+        "value": "74 · 설치 1 · 결제 0",
         "tone": "wait",
-        "note": "v0.3.1 12-03 22:56 라이브 · 검색 'code to image' 50위 밖 → 4~5위(재색인 중) · 내려받기 48·설치 1(마켓 API 12-03 23:15) · 3~4주 내(12-23~12-30) 유료 전환 없으면 정리"
+        "note": "12-04 23:07 +24h 재측정 — 내려받기 48→74(+26)·설치 1 그대로·평점 0·결제 0. 검색 'code to image' 4/50·'code image' 40/50 고정(2회 동일), 그러나 'code screenshot'·'screenshot code'는 50위·100위 모두 밖(v0.3.0 33·31위에서 악화). 원인: 이름이 'Code Screenshots'(복수)라 단수 검색어가 안 잡힘('code screenshots' 2/50). 4위 노출에도 설치 증가 0 → 순위가 아니라 수요·전환이 병목 · 3~4주 내(12-23~12-30) 유료 전환 없으면 정리"
       },
       {
         "label": "네이버 블로그",
@@ -407,12 +407,12 @@
         "y": 370
       },
       "role": "글로벌 개발 툴 — 1순위 피그마 다국어 검수 · 2순위 프레이머 유료 플러그인",
-      "mood": "3호 인보이스 API Public 전환(12-03 23:05)·게이트웨이 POST 200 · PayPal 정산 연결 완료(12-04 00:20) · 1호 v0.3.1 라이브(검색 'code to image' 4~5위) · 4호 MVP 빌드·테스트 완료(123 통과)·G1 실기 진단 대기 · 2호 plugin id 대기",
+      "mood": "3호 인보이스 API Public(12-03 23:05)·PayPal 정산 연결(12-04 00:20) · 1호 v0.3.1 +24h 재측정(12-04 23:07): 'code to image' 4/50·'code screenshot' 100위 밖·내려받기 74·설치 1·결제 0 · 4호 MVP 빌드·테스트 완료·G1 실기 대기 · 2호 plugin id 대기",
       "areas": [
         "도킹3 2호 (피그마 다국어 검수) LocaleProof Pro v1.0.0 — 1순위 · Community 게시 대기(plugin id 발급) · 리스팅 검색어·가격 대조 완료",
         "도킹3 4호 (프레이머 유료 플러그인) Framer 번역 QA — MVP 빌드·단위테스트 완료(12-04, tsc 0·테스트 122·Vite 번들 268KB) · €29 1회 + 무료 1페이지 · Polar · Framer 데스크톱 G1 실기 진단 대기(6항목) · LocaleGuard 대응 결정 대기",
         "도킹3 3호 (인보이스 API) 비EU 크로스보더 인테이크 — RapidAPI Public(12-03 23:05) · 무료 100건/월 · Pro $29 3,000건/월 · 크롤러 페이지 라이브 · /mcp 인증 차단 · PayPal 정산 연결 완료(12-04 00:20)",
-        "도킹3 1호 (VS코드 스니펫) SnapCode Studio v0.3.1 라이브(12-03 22:56) — 검색 'code to image' 4~5위 · 내려받기 48 · +24h 재측정 12-04 22:56 · 3~4주 내(12-23~12-30) 무전환 시 정리"
+        "도킹3 1호 (VS코드 스니펫) SnapCode Studio v0.3.1 라이브(12-03 22:56) — +24h 실측 'code to image' 4/50·'code screenshot' 100위 밖 · 내려받기 74·설치 1·결제 0 · 표시명 단수('Code Screenshot') 교체 검토 · +7d 재측정 12-10 · 3~4주 내(12-23~12-30) 무전환 시 정리"
       ],
       "connections": {
         "github": true,
@@ -440,7 +440,7 @@
           "title": "도킹3 1호 (VS코드 스니펫)",
           "kind": "active",
           "progress": 55,
-          "note": "v0.3.1 12-03 22:48 업로드 → 22:56 라이브(갤러리 lastUpdated 13:56Z) · 표시명 'Code Screenshots & Code to Image'·검색어 28개·설명 반영(코드·기능·가격 변화 없음) · 교차검증 2회: 항목 페이지 200·버전 기록 0.3.1·갤러리 vsix SHA-256 = 로컬 파일 · 즉시 실측 'code to image' 50위 밖 → 4~5/50, 'code image' 41/50, 단 'code screenshot'·'screenshot code'는 재색인 중 순위 밖 → 12-04 22:56(+24h)·12-10 22:56(+7d) 재측정이 판가름 · 내려받기 48(설치 1)·리뷰 0·결제 0 · 판정 12-23~12-30 · 실기 VS Code 5개 플로우 미검증"
+          "note": "v0.3.1 12-03 22:56 라이브(갤러리 lastUpdated 13:56Z) · +24h 재측정 2회 완전 동일(12-04 23:05): 'code to image' 4/50·'code image' 40/50 고정, 'code screenshot'·'screenshot code'는 50위·100위 모두 밖(v0.3.0 33·31위→악화) · 원인 규명: 마켓 검색이 단수/복수를 구분 — 'code screenshots'(복수) 2/50 vs 'code screenshot'(단수) 100위 밖, 표시명에 단수형 부재 · 내려받기 74(+26)·설치 1 불변·평점 0·결제 0 → 순위가 아니라 수요·전환이 병목 · 다음 수단: 표시명 단수 교체(메타데이터 재배포, 도킹1 검토 후) → Open VSX · +7d 재측정 12-10 · 판정 12-23~12-30 · 실기 VS Code 5개 플로우 미검증"
         },
         {
           "title": "도킹3 상시 (48시간 주기 제품 퀄리티 업데이트)",
@@ -449,6 +449,7 @@
         }
       ],
       "completed": [
+        "12-04 23:07 도킹3 1호 (VS코드 스니펫) v0.3.1 +24h 마켓 재측정 — 갤러리 API 2회 동일: 'code to image' 4/50·'code image' 40/50, 'code screenshot'·'screenshot code'는 50위·100위 모두 밖(v0.3.0 33·31위→악화), 'snapcode studio' 1/50 · 신규 진단: 'code screenshots'(복수) 2/50 vs 'code screenshot'(단수) 100위 밖 → 표시명에 단수형이 없는 것이 원인, 'snapcode' 5/9·'code image generator' 20/50·'code snippet image' 15/50 · 내려받기 27→43→48→74(+26)·설치 1 불변·평점 0(공개 페이지 0/5·0건)·결제 0 → 4위 노출에도 설치 0 · 문서 정정: weightedRating 4.44='0.3.0 리뷰 이월'은 사실 아님(리뷰 0·갤러리 기본값), 12-03 기준표 'installs' 열은 실제 downloadCount · GitHub eee4972",
         "12-04 00:20 도킹3 3호 (인보이스 API) RapidAPI PayPal 정산 계좌 연결 완료 — RapidAPI Studio 'Link account'로 공용 PayPal 정산 계정 연결, Payouts account 창에 계정 표시(Unlink·Change 노출) 확인 · 매출 RapidAPI 보류 해소 · 남은 것: 첫 유료 구독(3개월 내 3명 미만이면 중단 판정)",
         "12-04 00:14 도킹3 4호 (프레이머 유료 플러그인) Framer 번역 QA MVP 구축 — projects/framer-plugin/ React+TS+Framer Plugin SDK: 확정/의심/통과 3단 판정 4규칙, B→A 2단계 측정(폰트 메트릭 선별→클론 setText·fit-content·getRect 실측), 원클릭 수정(폭·폰트·문구) 후 재측정, CSV·Markdown 리포트, 무료 1페이지/Pro 게이트, Polar 라이선스 3대·14일 유예, G1 내장 진단 탭(JSON·text 복사) · tsc --noEmit 0 · vitest 13파일 122 통과 · Vite 프로덕션 번들 dist 268KB · 민감값 스캔 0건(검출기 자체 시험 후 2회) · RTL 안내(사이트 설정 Reverse layout) 추가 · 다음: Framer 데스크톱 G1 실기 진단 6항목",
         "12-03 23:05 도킹3 3호 (인보이스 API) RapidAPI Public 전환 + /mcp 인증 — Visibility Private→Public 저장·재접속 확인, Hub 검색·익명 리스팅 노출, 게이트웨이 POST /v1/parse/invoice 200(verified·payable 2041.8·request id 기록), MCPAuthMiddleware로 익명 /mcp 403·직접 호출 403·키 호출 200, 게이트웨이/직판 키 분리, 크롤러 페이지 4종 라이브, pytest 231·crosscheck 28/28, GitHub 6a11f1a",
@@ -475,6 +476,7 @@
         "11-30 15:11 SnapCode Studio v0.2.0 마켓 공개 · Polar $9 연동 · 테스트 121개"
       ],
       "improve": [
+        "VS코드 1호 표시명을 단수형 'Code Screenshot'으로 바꾸는 메타데이터 재배포는 도킹1 검토 후 결정(근거: 복수 'code screenshots' 2/50·단수 'code screenshot' 100위 밖) — 그 뒤에도 설치 0이면 Open VSX는 접고 12-23 판정까지 추가 투자 중단",
         "2호 plugin id 발급·4호 G1 실기 6항목 모두 대표님 데스크톱 확인 대기 — 둘 다 풀리면 2호 Community 게시 → 4호 마켓 제출, 그 전에는 3호 첫 유료 구독과 1호 실기 5개 플로우에 집중",
         "VS코드 1호는 3~4주 내 유료 전환 없으면 미련 없이 정리",
         "비EU 인보이스는 인도·사우디·한중일 수요부터 좁혀 등록"
@@ -978,11 +980,11 @@
         "state": "유지",
         "value": "$0",
         "valueNote": "결제 0",
-        "exposure": "내려받기 48 · 설치 1(마켓 API 12-03 23:15) · 리뷰 0 · 결제 0",
-        "metric": "v0.3.1 라이브(12-03 22:56) · 검색 'code to image' 4~5위 · $9",
-        "status": "v0.3.1 라이브 · 내려받기 48(설치 1) · 결제 0",
+        "exposure": "내려받기 74 · 설치 1 · 평점 0 · 결제 0 (마켓 API 12-04 23:07)",
+        "metric": "v0.3.1 라이브 · 'code to image' 4/50·'code image' 40/50 · 'code screenshot' 100위 밖 · $9",
+        "status": "v0.3.1 · 내려받기 74(설치 1)·결제 0 · +24h 설치 증가 0",
         "tone": "wait",
-        "gate": "3~4주 내(12-23~12-30) 첫 유료 전환 없으면 정리"
+        "gate": "+24h 'code to image' 4위에도 설치 0 — 3~4주 내(12-23~12-30) 첫 유료 전환 없으면 정리"
       },
       {
         "id": "rv15",
@@ -1192,14 +1194,6 @@
       "urgent": true
     },
     {
-      "date": "2026-12-04",
-      "dDay": "D-1",
-      "owner": "도킹3",
-      "title": "도킹3 1호 (VS코드 스니펫) v0.3.1 +24h 검색 재측정",
-      "detail": "22:56 기준 +24h · scripts/marketplace-rank.py로 'code screenshot'·'code to image'·'screenshot code' 순위와 downloadCount 기록 · 재색인 24~48h · +7d는 12-10",
-      "urgent": false
-    },
-    {
       "date": "2026-12-06",
       "dDay": "D-4",
       "owner": "도킹2",
@@ -1251,6 +1245,14 @@
       "urgent": false
     },
     {
+      "date": "2026-12-10",
+      "dDay": "D-6",
+      "owner": "도킹3",
+      "title": "도킹3 1호 (VS코드 스니펫) v0.3.1 +7d 검색 재측정",
+      "detail": "22:56 기준 +7d · scripts/marketplace-rank.py(단수·복수·snapcode 포함)로 순위와 downloadCount·install 기록 · +24h: 'code to image' 4/50·내려받기 74·설치 1·결제 0 · 설치 카운터 지연 감안해 이 회차로 추세 확정",
+      "urgent": false
+    },
+    {
       "date": "2026-12-13",
       "dDay": "D-11",
       "owner": "도킹1",
@@ -1286,10 +1288,10 @@
     },
     {
       "date": "2026-12-23",
-      "dDay": "D-21",
+      "dDay": "D-19",
       "owner": "도킹3",
       "title": "도킹3 1호 (VS코드 스니펫) v0.3.1 판정",
-      "detail": "12-03 22:56 v0.3.1 라이브 후 3~4주 관찰(12-23~12-30) · 내려받기 48(12-03 23:15 실측)·결제 0 · 무전환 시 확정안대로 정리",
+      "detail": "12-03 22:56 v0.3.1 라이브 후 3~4주 관찰(12-23~12-30) · +24h 실측 내려받기 74·설치 1·결제 0, 'code to image' 4/50에도 설치 증가 0 · 무전환 시 확정안대로 정리",
       "urgent": false
     }
   ],
