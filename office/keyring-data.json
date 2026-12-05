@@ -2,7 +2,7 @@
  "meta": {
   "officeName": "키링 하위부서",
   "dept": "keyring",
-  "updatedAt": "2026-12-05T18:44:00+09:00",
+  "updatedAt": "2026-12-05T18:43:00+09:00",
   "updatedBy": "도킹1",
   "connectionKeys": [
    "github",
@@ -48,7 +48,7 @@
    }
   ],
   "lastReview": {
-   "at": "2026-12-05 18:44",
+   "at": "2026-12-05 18:43",
    "by": "도킹1",
    "doc": "keyring/meetings/2026-12-05-review-1830.md",
    "result": "2차 검수 — 이행 8·부분 7·미이행 5·미확인 1. 키링 1·2·3·4 오후 커밋 0, 브이1·도킹2·3·4 통과. 브이2 RSS 날짜 오류·키링4 세금 포함가 미계산 적출"
