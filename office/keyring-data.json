@@ -2,8 +2,8 @@
  "meta": {
   "officeName": "키링 하위부서",
   "dept": "keyring",
-  "updatedAt": "2026-12-05T09:59:33+09:00",
-  "updatedBy": "키링3",
+  "updatedAt": "2026-12-05T10:01:05+09:00",
+  "updatedBy": "브이1",
   "connectionKeys": [
    "github",
    "google"
@@ -476,7 +476,7 @@
     "y": 1030
    },
    "role": "해외 물량·니치 대량 발굴 전담 · 한도 무제한",
-   "mood": "1시간 자료조사 회차 완료 (16:08~17:08) — 수집 747·걸러냄 518·남김 229, 통합 파일 업로드",
+   "mood": "열일 중 · 12-05 10:00 자료조사 회차 시작 — 정산 경로 확대·Framer 마켓 지급·KDP 교차 확인",
    "areas": [
     "해외 마켓 니치 대량 발굴",
     "KDP·Creative Fabrica 판매 주제 전수 조사",
@@ -1230,6 +1230,12 @@
   }
  ],
  "workLog": [
+  {
+   "time": "12-05 10:00",
+   "who": "브이1",
+   "what": "10:00 회차 시작 — 최소 1시간 자료조사: ①Framer 마켓플레이스 한국 지급 ②Payoneer 없이 받는 판매처 추가(Payhip·Ko-fi·Creative Market·Envato 등) ③KDP 5건 압축 다른 사이트 교차 ④표본 수 미확인 보강. 11:10 이후 취합·보고",
+   "result": "진행"
+  },
   {
    "time": "12-04 17:25",
    "who": "브이2",
