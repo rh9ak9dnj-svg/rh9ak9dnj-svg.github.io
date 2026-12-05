@@ -1500,6 +1500,16 @@
       "statusTone": "ok",
       "updatedAt": "2026-12-04T00:52:00+09:00",
       "note": "컷 가이드·캡션·가위 아이콘을 0.375in 밖으로 이동(y18~774, x40, x35) · 테스트 55·검증 0·upload_v4 재생성 · 12-04 00:52 검수함 폴더에 최신본 반영(덮어씀 70·추가 1) + 28_KDP_프리뷰어_여백보정.md 기록, 목록 85항목 md5 전수 일치"
+    },
+    {
+      "id": "rp32",
+      "title": "도킹3 3호 (인보이스 API) 공개 화면 3종 — 무가입 체험·OpenAPI·요금 문구",
+      "author": "도킹3",
+      "reviewer": "도킹1",
+      "status": "검수 대기 · 12-05 18:30 회차",
+      "statusTone": "wait",
+      "updatedAt": "2026-12-05T16:50:00+09:00",
+      "note": "/demo·/demo/{id} 11페이지(샘플 10종 실제 파싱·업로드 없음), openapi.json 게이트웨이 서버·X-RapidAPI-Key 스킴·proxy secret 제거, 직판(Polar) '초대 전용' 정정 · 라이브 200 확인 · pytest 260"
     }
   ]
 }
