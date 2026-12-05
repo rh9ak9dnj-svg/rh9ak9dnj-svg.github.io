@@ -1,8 +1,8 @@
 {
   "meta": {
     "officeName": "도킹s 사무실",
-    "updatedAt": "2026-12-05T16:41:00+09:00",
-    "updatedBy": "도킹2",
+    "updatedAt": "2026-12-06T08:15:00+09:00",
+    "updatedBy": "도킹3",
     "connectedCount": 4,
     "totalCount": 4,
     "activeTasks": 25,
@@ -469,7 +469,7 @@
         {
           "title": "도킹3 3호 (인보이스 API)",
           "kind": "active",
-          "note": "RapidAPI 「Invoice Core API」 Public 라이브(12-03) — https://invoice-core-api.fly.dev · BASIC 100건/월·PRO $29/3,000건 · 12-05 라이브 배포: ① 무가입 체험 /demo·/demo/{id}(샘플 10종 실제 파싱, IP 60회/시간, 업로드 없음) + 랜딩 히어로 CTA·sitemap 11 URL ② OpenAPI에 게이트웨이 서버·RapidApiKey/DirectApiKey/DirectBearer 스킴·first-call curl, proxy secret 파라미터 제거 ③ 직판(Polar) 요금 문구를 '초대 전용'으로 정정 · pytest 260·crosscheck · 남은 것: 첫 유료 구독, Polar 키 발급 자동화(결재)",
+          "note": "RapidAPI 「Invoice Core API」 Public 라이브(12-03) — https://invoice-core-api.fly.dev · BASIC 100건/월·PRO $29/3,000건 · 12-05 라이브 배포: ① 무가입 체험 /demo·/demo/{id}(샘플 10종 실제 파싱, IP 60회/시간, 업로드 없음) + 랜딩 히어로 CTA·sitemap 11 URL ② OpenAPI에 게이트웨이 서버·RapidApiKey/DirectApiKey/DirectBearer 스킴·first-call curl, proxy secret 파라미터 제거 ③ 직판(Polar) 요금 문구를 '초대 전용'으로 정정 · pytest 260·crosscheck · 12-05 18:30 도킹1 교차검수 통과(라이브 4곳 200 실측) · 남은 것: 첫 유료 구독, Polar 키 발급 자동화(결재)",
           "progress": 75
         },
         {
@@ -1506,10 +1506,10 @@
       "title": "도킹3 3호 (인보이스 API) 공개 화면 3종 — 무가입 체험·OpenAPI·요금 문구",
       "author": "도킹3",
       "reviewer": "도킹1",
-      "status": "검수 대기 · 12-05 18:30 회차",
-      "statusTone": "wait",
-      "updatedAt": "2026-12-05T16:50:00+09:00",
-      "note": "/demo·/demo/{id} 11페이지(샘플 10종 실제 파싱·업로드 없음), openapi.json 게이트웨이 서버·X-RapidAPI-Key 스킴·proxy secret 제거, 직판(Polar) '초대 전용' 정정 · 라이브 200 확인 · pytest 260"
+      "status": "통과 · 12-05 18:30 회차 (도킹1 실측 확인)",
+      "statusTone": "ok",
+      "updatedAt": "2026-12-05T18:43:00+09:00",
+      "note": "/demo·/demo/{id} 11페이지(샘플 10종 실제 파싱·업로드 없음), openapi.json 게이트웨이 서버·X-RapidAPI-Key 스킴·proxy secret 제거, 직판(Polar) '초대 전용' 정정 · 라이브 200 확인 · pytest 260 · **12-05 18:34~18:43 도킹1 18:30 회차 통과**(회의록 `0c632ab` §2 P2-3·§10): `/demo` 200(5,817B)·`openapi.json` 200(servers[0]=RapidAPI 게이트웨이)·localeproof/layoutqa privacy 2건 200·sitemap 등재 실측 확인. 테스트 수(260·147·162·125)는 코드가 이 저장소에 없어 재현 불가 → 자기 보고로만 인정 · 동기화 12-06 08:15"
     }
   ]
 }
