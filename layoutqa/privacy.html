@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Layout QA for Framer — Privacy Policy</title>
+<meta name="description" content="What Layout QA, the Framer translation-overflow plugin, does with your design and data: layout measurement happens inside the plugin, only the licence check leaves the machine, and there is no analytics.">
+<link rel="canonical" href="https://rh9ak9dnj-svg.github.io/layoutqa/privacy.html">
+<style>
+:root{color-scheme:light dark}
+body{margin:0;font:16px/1.65 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:#16181d;background:#fff}
+main{max-width:760px;margin:0 auto;padding:48px 20px 72px}
+h1{font-size:clamp(26px,4vw,36px);line-height:1.2;margin:0 0 6px}
+h2{font-size:19px;margin:34px 0 8px}
+p,li{color:#2b2f37}
+.muted{color:#5b6270;font-size:14px}
+table{border-collapse:collapse;width:100%;margin:10px 0}
+th,td{text-align:left;vertical-align:top;padding:8px 10px;border-bottom:1px solid #e3e5e9}
+th{font-size:13px;text-transform:uppercase;letter-spacing:.03em;color:#5b6270}
+code{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:13px}
+a{color:#1a5fd0}
+@media (prefers-color-scheme:dark){
+ body{background:#0f1216;color:#e8eaee}
+ p,li{color:#c3c8d1}
+ th,td{border-color:#252b33}
+ a{color:#7fb0ff}
+ .muted{color:#8d95a1}
+}
+</style>
+</head>
+<body>
+<main>
+<h1>Layout QA for Framer — Privacy Policy</h1>
+<p class="muted">Last updated 2026-12-05 · applies to the Layout QA Framer plugin</p>
+
+<p>Layout QA measures whether translated text still fits your Framer layout. The measurement happens inside the plugin, on a copy of your page, and no design content is uploaded anywhere. This page states exactly what leaves your machine.</p>
+
+<h2>1. Summary</h2>
+<table>
+<thead><tr><th>Action</th><th>What leaves Framer</th><th>Where it goes</th></tr></thead>
+<tbody>
+<tr><td>Scan, measurement, fix, CSV / Markdown report (Free and Pro)</td><td>Nothing</td><td>—</td></tr>
+<tr><td>Licence activation, validation, deactivation (Pro)</td><td>Licence key, Polar organization id, a device label</td><td>Polar (<code>api.polar.sh</code>)</td></tr>
+</tbody>
+</table>
+<p>There is no Layout QA account, no analytics, no telemetry, no crash reporting and no remote configuration.</p>
+
+<h2>2. Data processed inside the plugin</h2>
+<ul>
+<li><strong>Page structure and text</strong> — node sizes, positions, fonts, line heights, text content and locale settings. Read to measure and displayed as findings; your design is only modified when you press a fix, and fixes are applied to a copy you can discard.</li>
+<li><strong>Findings and reports</strong> — kept in the plugin session. A CSV or Markdown report is written only when you export it, and it goes where you save it.</li>
+<li><strong>Licence</strong> — the licence key, its activation id and the last validation time are stored in this browser's local storage (<code>window.localStorage</code>) so the plugin can work offline for up to 14 days.</li>
+</ul>
+
+<h2>3. Third parties</h2>
+<h3>3.1 Polar (licence only)</h3>
+<p>Licence keys are sold through <strong>Polar</strong> as merchant of record. The plugin calls Polar's public customer-portal endpoints at <code>https://api.polar.sh/v1/customer-portal/license-keys/{activate,validate,deactivate}</code> with your licence key, the organization id and a device label. Polar returns the licence status. These calls are not authenticated and do not reveal your Framer account.</p>
+<p>Payments happen in your browser at Polar's checkout. The plugin never receives card data.</p>
+
+<h3>3.2 No translation provider</h3>
+<p>The plugin does not call a translation service. You bring frames that are already translated — by hand, by Framer's localization, or by a TMS — and Layout QA measures them.</p>
+
+<h2>4. Your choices</h2>
+<ul>
+<li><strong>Remove from device</strong> in the License tab deletes the stored licence key and releases the activation slot.</li>
+<li>Clearing this browser's local storage or removing the plugin also removes the stored key.</li>
+<li>We do not sell or share personal information. We do not knowingly collect data from children.</li>
+</ul>
+
+<h2>5. Retention and security</h2>
+<ul>
+<li>The plugin keeps no server-side records, because it operates no server.</li>
+<li>Polar keeps purchase and licence records as required under its own policy.</li>
+<li>All network calls use HTTPS, and the only destination is <code>api.polar.sh</code>.</li>
+<li>The client-side Free/Pro gate is a conversion gate, not a security boundary; it stores which pages you have scanned in local storage.</li>
+</ul>
+
+<h2>6. Contact</h2>
+<p>Questions, data requests or deletion help: <a href="mailto:rh9ak9dnj@gmail.com">rh9ak9dnj@gmail.com</a></p>
+
+<p class="muted">Layout QA is an independent product. Framer and Polar are trademarks of their respective owners and are not affiliated with this plugin.</p>
+</main>
+</body>
+</html>

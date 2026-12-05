@@ -443,12 +443,12 @@
         "y": 370
       },
       "role": "글로벌 개발 툴 — 1순위 피그마 다국어 검수 · 2순위 프레이머 유료 플러그인",
-      "mood": "3호 인보이스 API Public(12-03 23:05)·PayPal 정산 연결(12-04 00:20) · 1호 v0.3.1 +24h 재측정(12-04 23:07): 'code to image' 4/50·'code screenshot' 100위 밖·내려받기 74·설치 1·결제 0 · 4호 MVP 빌드·테스트 완료·G1 실기 대기 · 2호 plugin id 대기",
+      "mood": "3호 무가입 체험 /demo·OpenAPI 게이트웨이 서버 라이브(12-05 16:35) · 4호 다른 상품 키로 €29 잠금 열리던 결함 차단 · 1호 v0.3.2 워크스루 패키징(마켓 업로드 결재 대기) · 2호 체험 한도 침묵 절단 → 안내 추가·개인정보 URL 호스팅",
       "areas": [
-        "도킹3 2호 (피그마 다국어 검수) LocaleProof Pro v1.0.0 — 1순위 · Community 게시 대기(plugin id 발급) · 리스팅 검색어·가격 대조 완료",
-        "도킹3 4호 (프레이머 유료 플러그인) Framer 번역 QA — MVP 빌드·단위테스트 완료(12-04, tsc 0·테스트 122·Vite 번들 268KB) · €29 1회 + 무료 1페이지 · Polar · Framer 데스크톱 G1 실기 진단 대기(6항목) · LocaleGuard 대응 결정 대기",
-        "도킹3 3호 (인보이스 API) 비EU 크로스보더 인테이크 — RapidAPI Public(12-03 23:05) · 무료 100건/월 · Pro $29 3,000건/월 · 크롤러 페이지 라이브 · /mcp 인증 차단 · PayPal 정산 연결 완료(12-04 00:20)",
-        "도킹3 1호 (VS코드 스니펫) SnapCode Studio v0.3.1 라이브(12-03 22:56) — +24h 실측 'code to image' 4/50·'code screenshot' 100위 밖 · 내려받기 74·설치 1·결제 0 · 표시명 단수('Code Screenshot') 교체 검토 · +7d 재측정 12-10 · 3~4주 내(12-23~12-30) 무전환 시 정리"
+        "도킹3 2호 (피그마 다국어 검수) LocaleProof Pro v1.0.0 — 1순위 · Community 게시 대기(plugin id 발급) · 체험 한도(3언어·150레이어) 절단 시 사전 안내로 변경 · 개인정보 URL 호스팅(2026-12-05)",
+        "도킹3 4호 (프레이머 유료 플러그인) Layout QA — 무료 1페이지 + €29 1회 · Polar 상품 미생성 → benefit 없이는 키 활성화 거부(조직 스코프 오사용 차단) · G1 실기 진단 대기",
+        "도킹3 3호 (인보이스 API) 비EU 크로스보더 인테이크 — RapidAPI Public · 무료 100건/월 · Pro $29 3,000건/월 · 무가입 체험 /demo 11페이지 라이브 · OpenAPI 게이트웨이 서버·키 스킴 정정 · 직판은 초대 전용",
+        "도킹3 1호 (VS코드 스니펫) SnapCode Studio v0.3.1 라이브 · v0.3.2(설치 직후 워크스루·지원 연락처) 로컬 패키징 완료, 마켓 업로드 결재 대기 · 내려받기 74·설치 1·결제 0 · +7d 재측정 12-10"
       ],
       "connections": {
         "github": true,
@@ -459,32 +459,36 @@
         {
           "title": "도킹3 2호 (피그마 다국어 검수)",
           "kind": "waiting",
-          "note": "1순위 · v1.0.0 157/157·클레임 41항목 통과 · 리스팅 v1.1: 제목·태그라인에 검색어(localization·i18n·RTL) 반영, 경쟁 6곳 가격 대조표 추가(Page Translator €29 1회·Loka $6.99/월·Figma 네이티브 €20/언어/월) · Figma 무료→유료 실측 1/3,000(0.03%) 대응: 무료 티어 유지·체험 후 Pro · plugin id 발급만 대표님 직접 → 교차검수·승인 → Community 게시"
+          "note": "1순위 · v1.0.0 162/162·클레임 41 통과 · 리스팅 v1.1 유지 · Figma 무료→유료 실측 대응(무료 티어 유지·체험 후 Pro) · 2026-12-05: 체험(3언어·150레이어)이 조용히 잘려 '고장'으로 보이던 문제 → 실행 전 '3 of 5 languages' 안내 토스트, `planTrial` 순수함수+테스트 5건 · 개인정보 URL 사이트 localeproof/privacy.html 호스팅·리스팅 반영 · plugin id 발급만 대표님 직접 → 교차검수 → Community 게시"
         },
         {
           "title": "도킹3 4호 (프레이머 유료 플러그인)",
           "kind": "waiting",
-          "note": "MVP 빌드·단위테스트 완료(12-04) · 첫 30초 온보딩 카피(추정 아님·클론 실측·before→after) 보강 · Framer 데스크톱 G1 실기 진단 대기 — projects/framer-plugin/ (React+TS+Framer Plugin SDK): 확정/의심/통과 3단 판정 4규칙(가로 넘침·세로 잘림·줄수 초과·부모 이탈), B→A 2단계 측정(폰트 메트릭 선별 → 클론 실측), 원클릭 수정 후 재측정, CSV·Markdown 리포트, 무료 1페이지/Pro 게이트, Polar 라이선스 3대·14일 오프라인 유예, G1 내장 진단 탭. 검증: tsc --noEmit 0 · vitest 13파일 123 통과 · Vite 프로덕션 번들 269KB · 민감값 0건(스캐너로 2회) · RTL은 사이트 설정(Reverse layout) 안내 문구로 처리. 확정(12-03) 'Framer 번역 QA' €29 1회 + 무료 1페이지 · Polar(5%+$0.50) + 라이선스 3대 · G1 조건부 통과 근거: 읽기(getRect·overflow·textTruncation·padding·layout·Font.url)·쓰기(setText·setAttributes)·페이지 복제(WebPageNode.clone v4.0) 실증 — '재는 API'가 없어 클론 측정 하네스로 구현 · G2 확인(Framer는 결제 미처리, 리스팅 결제 URL 5요건·수수료 0%) · G3 확인(Polar 공개 검증 CORS *, 오프라인 없음→14일 캐시) · 시장: Localization 22개 실측 — LocaleGuard가 번역 완결성 4종을 무료로 주고 레이아웃은 확장률 추정만 함 → 정확 측정·원클릭 수정이 €29의 근거 · 다음: 실기 6항목(클론 정확도·containment·로컬라이제이션 접근·번역문 결합·setText 반영 시점·Polar 왕복)을 Framer 데스크톱에서 1클릭 진단 · 계획·스파이크 projects/framer-plugin/PLAN.md·G1_API_SPIKE.md"
+          "note": "무료 1페이지 + €29 1회 · Polar(5%+$0.50)·라이선스 3대·14일 유예 · 12-05 결함 수정: POLAR_BENEFIT_ID가 비면 검증이 조직 스코프로 나가 SnapCode $9·LocaleProof·Invoice Core 키로도 €29이 열리던 문제 → `productConfigured=false`면 네트워크 호출 전 거부(키 미저장), 테스트 2건 추가 · 푸터 Privacy 링크가 다른 제품(WonBack) 방침으로 가던 것 → layoutqa/privacy.html로 교체 · tsc 0·vitest 125·번들 269.73KB·민감값 0 · 남은 것: Polar 상품 생성(대표님 계정)·benefit/체크아웃 주입 → G1 실기 6항목"
         },
         {
           "title": "도킹3 3호 (인보이스 API)",
           "kind": "active",
-          "note": "RapidAPI 「Invoice Core API」 Public 라이브(12-03 23:05 KST) — https://invoice-core-api.fly.dev · BASIC 100건/월·PRO $29 3,000건/월 · 게이트웨이 경유 POST /v1/parse/invoice 200(verified, payable 2041.8) · /mcp 인증 미들웨어로 익명 403·키 200 · 직판/게이트웨이 키 분리(INVOICE_API_KEY+프록시 시크릿) · 크롤러 페이지 /·/formats/*·robots·sitemap 200 · 랜딩 히어로·포맷 페이지 RapidAPI 직행 CTA 재배포(12-04) · 테스트 233·crosscheck 28/28 · 커밋 0d60fc8 · 정산: PayPal 계정 연결·Payouts 표시 확인(12-04 00:20) → 남은 것: 첫 유료 구독",
-          "progress": 70
+          "note": "RapidAPI 「Invoice Core API」 Public 라이브(12-03) — https://invoice-core-api.fly.dev · BASIC 100건/월·PRO $29/3,000건 · 12-05 라이브 배포: ① 무가입 체험 /demo·/demo/{id}(샘플 10종 실제 파싱, IP 60회/시간, 업로드 없음) + 랜딩 히어로 CTA·sitemap 11 URL ② OpenAPI에 게이트웨이 서버·RapidApiKey/DirectApiKey/DirectBearer 스킴·first-call curl, proxy secret 파라미터 제거 ③ 직판(Polar) 요금 문구를 '초대 전용'으로 정정 · pytest 260·crosscheck · 남은 것: 첫 유료 구독, Polar 키 발급 자동화(결재)",
+          "progress": 75
         },
         {
           "title": "도킹3 1호 (VS코드 스니펫)",
           "kind": "active",
-          "progress": 55,
-          "note": "v0.3.1 12-03 22:56 라이브(갤러리 lastUpdated 13:56Z) · +24h 재측정 2회 완전 동일(12-04 23:05): 'code to image' 4/50·'code image' 40/50 고정, 'code screenshot'·'screenshot code'는 50위·100위 모두 밖(v0.3.0 33·31위→악화) · 원인 규명: 마켓 검색이 단수/복수를 구분 — 'code screenshots'(복수) 2/50 vs 'code screenshot'(단수) 100위 밖, 표시명에 단수형 부재 · 내려받기 74(+26)·설치 1 불변·평점 0·결제 0 → 순위가 아니라 수요·전환이 병목 · 다음 수단: 표시명 단수 교체(메타데이터 재배포, 도킹1 검토 후) → Open VSX · +7d 재측정 12-10 · 판정 12-23~12-30 · 실기 VS Code 5개 플로우 미검증"
+          "progress": 60,
+          "note": "v0.3.1 12-03 라이브 · 12-05 실측 내려받기 74(+0)·설치 1·평점 0·결제 0 · v0.3.2 로컬 패키징 완료: 설치 직후 VS Code가 띄우는 워크스루 3단계(각 단계가 실제 명령 연결)·지원 주소 표시·CHANGELOG, 테스트 147/147, vsix 20파일 1.26MB · 마켓 업로드는 결재 대기 · 'code screenshot' 단수 표시명 교체는 도킹1 검토 후 · +7d 재측정 12-10 · 판정 12-23~12-30"
         },
         {
           "title": "도킹3 상시 (48시간 주기 제품 퀄리티 업데이트)",
           "kind": "routine",
-          "note": "상시 가동 · 확정 우선순위(2호→4호→3호→1호)로 구매자 시점 5대 기준 점검 · 다음 회차 12-04 14:43"
+          "note": "상시 가동 · 확정 우선순위(2호→4호→3호→1호)로 구매자 시점 5대 기준 점검 · 다음 회차 12-07 16:00"
         }
       ],
       "completed": [
+        "12-05 16:38 도킹3 3호 (인보이스 API) 무가입 체험·OpenAPI·요금 문구 3건 라이브 — /demo 11페이지(샘플 10종 실제 파싱, IP 60회/시간, 업로드 없음)·sitemap 등재, openapi.json servers[0]=RapidAPI 게이트웨이·X-RapidAPI-Key 스킴·proxy secret 파라미터 제거, 직판(Polar) '초대 전용' 정정 · pytest 260 · fly deploy 성공 · 라이브 200 확인",
+        "12-05 16:38 도킹3 4호 (프레이머 유료 플러그인) 라이선스 오사용 차단 + 개인정보 링크 정정 — POLAR_BENEFIT_ID 부재 시 조직 스코프 검증으로 SnapCode $9 등 다른 상품 키가 €29 플러그인을 열던 결함 → productConfigured=false면 호출 전 거부(키 미저장), vitest 125·tsc 0·번들 269.73KB·민감값 0, layoutqa/privacy.html 호스팅·POLICY_URL 교체",
+        "12-05 16:38 도킹3 2호 (피그마 다국어 검수) 체험 한도 사전 안내 + 개인정보 URL — planTrial 순수함수(3언어·150레이어 절단을 '3 of 5 languages and 150 of 400 text layers'로 고지), 테스트 5건, 162/162·클레임 41 통과, localeproof/privacy.html 호스팅·리스팅 Privacy policy 채움",
+        "12-05 16:35 도킹3 1호 (VS코드 스니펫) v0.3.2 온보딩 패키징 — contributes.walkthroughs 3단계(캡처→스타일→내보내기/Pro, 실제 명령 연결)·라이선스 창 지원 주소·CHANGELOG, walkthrough.test 5건 포함 147/147, vsix 20파일 1.26MB SHA 확인 · 마켓 업로드는 결재 대기",
         "12-04 23:07 도킹3 1호 (VS코드 스니펫) v0.3.1 +24h 마켓 재측정 — 갤러리 API 2회 동일: 'code to image' 4/50·'code image' 40/50, 'code screenshot'·'screenshot code'는 50위·100위 모두 밖(v0.3.0 33·31위→악화), 'snapcode studio' 1/50 · 신규 진단: 'code screenshots'(복수) 2/50 vs 'code screenshot'(단수) 100위 밖 → 표시명에 단수형이 없는 것이 원인, 'snapcode' 5/9·'code image generator' 20/50·'code snippet image' 15/50 · 내려받기 27→43→48→74(+26)·설치 1 불변·평점 0(공개 페이지 0/5·0건)·결제 0 → 4위 노출에도 설치 0 · 문서 정정: weightedRating 4.44='0.3.0 리뷰 이월'은 사실 아님(리뷰 0·갤러리 기본값), 12-03 기준표 'installs' 열은 실제 downloadCount · GitHub eee4972",
         "12-04 00:20 도킹3 3호 (인보이스 API) RapidAPI PayPal 정산 계좌 연결 완료 — RapidAPI Studio 'Link account'로 공용 PayPal 정산 계정 연결, Payouts account 창에 계정 표시(Unlink·Change 노출) 확인 · 매출 RapidAPI 보류 해소 · 남은 것: 첫 유료 구독(3개월 내 3명 미만이면 중단 판정)",
         "12-04 00:14 도킹3 4호 (프레이머 유료 플러그인) Framer 번역 QA MVP 구축 — projects/framer-plugin/ React+TS+Framer Plugin SDK: 확정/의심/통과 3단 판정 4규칙, B→A 2단계 측정(폰트 메트릭 선별→클론 setText·fit-content·getRect 실측), 원클릭 수정(폭·폰트·문구) 후 재측정, CSV·Markdown 리포트, 무료 1페이지/Pro 게이트, Polar 라이선스 3대·14일 유예, G1 내장 진단 탭(JSON·text 복사) · tsc --noEmit 0 · vitest 13파일 122 통과 · Vite 프로덕션 번들 dist 268KB · 민감값 스캔 0건(검출기 자체 시험 후 2회) · RTL 안내(사이트 설정 Reverse layout) 추가 · 다음: Framer 데스크톱 G1 실기 진단 6항목",
@@ -512,10 +516,10 @@
         "11-30 15:11 SnapCode Studio v0.2.0 마켓 공개 · Polar $9 연동 · 테스트 121개"
       ],
       "improve": [
-        "VS코드 1호 표시명을 단수형 'Code Screenshot'으로 바꾸는 메타데이터 재배포는 도킹1 검토 후 결정(근거: 복수 'code screenshots' 2/50·단수 'code screenshot' 100위 밖) — 그 뒤에도 설치 0이면 Open VSX는 접고 12-23 판정까지 추가 투자 중단",
-        "2호 plugin id 발급·4호 G1 실기 6항목 모두 대표님 데스크톱 확인 대기 — 둘 다 풀리면 2호 Community 게시 → 4호 마켓 제출, 그 전에는 3호 첫 유료 구독과 1호 실기 5개 플로우에 집중",
-        "VS코드 1호는 3~4주 내 유료 전환 없으면 미련 없이 정리",
-        "비EU 인보이스는 인도·사우디·한중일 수요부터 좁혀 등록"
+        "VS코드 1호 v0.3.2는 마켓 업로드 결재 후 +24h/+7d 재측정 — 설치 1이 그대로면 유입이 아니라 제품·수요 문제로 확정하고 12-23 판정까지 추가 투자 중단",
+        "3호 직판(Polar)은 상품에 license-key benefit을 붙이고 API가 그 키를 검증하도록 확장하기 전까지 공개 전환 금지(현재 랜딩은 '초대 전용'으로 정정됨)",
+        "4호는 Polar 상품 생성(대표님 계정) → VITE_POLAR_BENEFIT_ID·VITE_POLAR_CHECKOUT_URL 주입 없이는 Pro 판매 불가(현재 키도 거부하도록 잠금)",
+        "2호는 plugin id 발급 후 Community 게시, 10일 내 초기 리뷰 확보 전략 적용"
       ],
       "hotspot": {
         "x": 27.6,

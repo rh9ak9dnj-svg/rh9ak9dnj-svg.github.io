@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>LocaleProof — Privacy Policy</title>
+<meta name="description" content="What LocaleProof, the Figma translation QA plugin, does with your design and data: the free scan never touches the network, your own API key is used for translation, and no LocaleProof server exists.">
+<link rel="canonical" href="https://rh9ak9dnj-svg.github.io/localeproof/privacy.html">
+<style>
+:root{color-scheme:light dark}
+body{margin:0;font:16px/1.65 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:#16181d;background:#fff}
+main{max-width:760px;margin:0 auto;padding:48px 20px 72px}
+h1{font-size:clamp(26px,4vw,36px);line-height:1.2;margin:0 0 6px}
+h2{font-size:19px;margin:34px 0 8px}
+h3{font-size:16px;margin:22px 0 6px}
+p,li{color:#2b2f37}
+.muted{color:#5b6270;font-size:14px}
+table{border-collapse:collapse;width:100%;margin:10px 0}
+th,td{text-align:left;vertical-align:top;padding:8px 10px;border-bottom:1px solid #e3e5e9}
+th{font-size:13px;text-transform:uppercase;letter-spacing:.03em;color:#5b6270}
+code{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:13px}
+a{color:#1a5fd0}
+@media (prefers-color-scheme:dark){
+ body{background:#0f1216;color:#e8eaee}
+ p,li{color:#c3c8d1}
+ th,td{border-color:#252b33}
+ a{color:#7fb0ff}
+ .muted{color:#8d95a1}
+}
+</style>
+</head>
+<body>
+<main>
+<h1>LocaleProof — Privacy Policy</h1>
+<p class="muted">Last updated 2026-12-05 · applies to LocaleProof v1.0.0 for Figma</p>
+
+<p>LocaleProof is built so that the default experience never touches the network. This page states exactly what leaves your machine, when, and to whom. The plugin interface is English only; the layer text you scan or translate can be in any language, and it is never used to fill the interface.</p>
+
+<h2>1. Summary</h2>
+<table>
+<thead><tr><th>Action</th><th>What leaves Figma</th><th>Where it goes</th></tr></thead>
+<tbody>
+<tr><td>QA scan, pseudo-localization, score, export (Free)</td><td>Nothing</td><td>—</td></tr>
+<tr><td>Pressing <em>Generate matrix</em> with your own key (Pro)</td><td>The text strings being translated (placeholders masked)</td><td>The provider whose API key <strong>you</strong> entered</td></tr>
+<tr><td>Licence activation / validation / deactivation</td><td>Licence key, Polar organization id, a device label, an activation id</td><td>Polar (<code>api.polar.sh</code>)</td></tr>
+<tr><td>Everything else (layer names, structure, images, fills, styles)</td><td>Nothing</td><td>—</td></tr>
+</tbody>
+</table>
+<p>There is no LocaleProof account, no analytics, no telemetry, no crash reporting, no advertising identifier, and no remote configuration.</p>
+
+<h2>2. Data processed inside the plugin</h2>
+<ul>
+<li><strong>Layer text</strong> — read to measure, pseudo-localize, translate and report. Processed in memory and stored only in the copies you keep on the canvas.</li>
+<li><strong>Layer geometry and style</strong> — width, height, fonts, text case, spacing, auto-layout settings, clipping. Read locally to evaluate the QA rules.</li>
+<li><strong>Node identifiers and names</strong> — used so a report line can jump back to the right layer. They stay in the plugin UI and in the reports you export yourself.</li>
+<li><strong>Settings</strong> — pseudo mode, chosen provider, model, target languages, tone of address, limits, the glossary of terms you never want translated, and (if you enter them) API keys. Stored in Figma's plugin storage on this machine (<code>figma.clientStorage</code>), scoped to this plugin and this Figma user.</li>
+<li><strong>Translation memory</strong> — a local cache of source → translated strings for the provider/language you used, so you are not billed twice. Same local storage; capped at 4,000 entries; deletable by clearing the plugin's storage or uninstalling.</li>
+</ul>
+<p>API keys and licence keys are <strong>never</strong> written into the design file, never synced to collaborators, and never sent to LocaleProof servers (there are none).</p>
+
+<h2>3. Third parties</h2>
+<h3>3.1 Your translation provider (only when you run Pro translation)</h3>
+<p>You choose one provider and supply your own API key. When you press <em>Generate matrix</em>, the source strings for the selected frame are sent to that provider to be translated.</p>
+<ul>
+<li>Google Cloud Translation v2 — <code>https://translation.googleapis.com</code></li>
+<li>Google Gemini API — <code>https://generativelanguage.googleapis.com</code></li>
+<li>OpenAI API — <code>https://api.openai.com</code></li>
+</ul>
+<p>Before sending, LocaleProof replaces every placeholder, variable, HTML tag and URL — and every glossary term you added — with a numeric marker (<code>[[0]]</code>, <code>[[1]]</code>, …) so those tokens cannot be translated or lost. After the response the markers are restored locally. If a marker is missing, the source string is kept for that item and you are warned.</p>
+<p>Your provider processes the strings under <strong>its own terms and privacy policy</strong>; billing is between you and your provider. LocaleProof does not proxy, store, log or analyse those requests.</p>
+
+<h3>3.2 Polar (licence only)</h3>
+<p>Licence keys are sold through <strong>Polar</strong> as merchant of record. Activation and validation call Polar's public customer-portal endpoints at <code>https://api.polar.sh/v1/customer-portal/license-keys/{activate,validate,deactivate}</code>. The request contains your licence key, the Polar organization id, and an activation label such as <code>LocaleProof · Figma a1b2c3</code> (a random 6-character device id generated on first run — no hostname, no Figma user name, no email). Polar returns licence status, usage counts and expiry. These calls are not authenticated and do not reveal your Figma identity.</p>
+<p>Payments happen in your browser at Polar's checkout. LocaleProof never receives card data and does not use Figma's in-app payments.</p>
+
+<h2>4. Legal bases and your choices (GDPR / CCPA)</h2>
+<ul>
+<li><strong>Local processing</strong> (QA, pseudo, reports) — no personal data leaves your device.</li>
+<li><strong>Translation</strong> — performed only on your explicit action, with your key, under your provider contract. You can avoid it entirely by using the Free tier.</li>
+<li><strong>Licence validation</strong> — necessary to provide the paid feature you bought.</li>
+<li>You can <strong>deactivate</strong> a device in <em>License &amp; Settings</em> (removes the activation and the stored key), clear the plugin's storage, or uninstall the plugin. Uninstalling does not automatically free an activation slot; use <em>Deactivate</em> first, or contact support.</li>
+<li>We do not sell or share personal information. We do not knowingly collect data from children.</li>
+</ul>
+
+<h2>5. Retention</h2>
+<ul>
+<li>Plugin storage lives until you clear it or uninstall the plugin.</li>
+<li>Polar keeps purchase and licence records as required for tax and accounting, under Polar's own policy.</li>
+<li>Translation providers retain requests according to your account settings with them.</li>
+<li>LocaleProof keeps no server-side records, because it operates no server.</li>
+</ul>
+
+<h2>6. Security</h2>
+<ul>
+<li>All network calls use HTTPS.</li>
+<li>No <code>eval</code>, no remote code, no third-party scripts. The plugin UI bundles its only script inline.</li>
+<li>Declared network domains are limited to the four listed above, visible on the plugin's Figma Community page.</li>
+<li>API and licence keys are stored in Figma's local plugin storage. This protects against syncing keys into shared files; it is not encryption against someone who already controls your machine.</li>
+</ul>
+
+<h2>7. Changes</h2>
+<p>Material changes to this policy are published with a new plugin version and reflected in the date above. The plugin's network access list is declared in <code>manifest.json</code> and shown by Figma on the Community page, so a new domain cannot be added silently.</p>
+
+<h2>8. Contact</h2>
+<p>Questions, data requests or deletion help: <a href="mailto:rh9ak9dnj@gmail.com">rh9ak9dnj@gmail.com</a></p>
+
+<p class="muted">LocaleProof is an independent product. Figma, Google, OpenAI and Polar are trademarks of their respective owners and are not affiliated with this plugin.</p>
+</main>
+</body>
+</html>
