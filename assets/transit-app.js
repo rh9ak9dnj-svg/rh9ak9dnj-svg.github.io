@@ -57,6 +57,21 @@
     return seg.days === 1 ? '1 day paying per ride' : seg.days + ' days paying per ride';
   }
 
+  /** Same pass bought several times over a long stay is one line with a count, not eight. */
+  function groupSegments(segments) {
+    var out = [];
+    segments.forEach(function (seg) {
+      var key = seg.kind + '|' + seg.days + '|' + seg.price;
+      var hit = null;
+      for (var i = 0; i < out.length; i++) {
+        if (out[i].key === key) { hit = out[i]; break; }
+      }
+      if (hit) { hit.count += 1; }
+      else { out.push({ key: key, kind: seg.kind, days: seg.days, price: seg.price, count: 1 }); }
+    });
+    return out;
+  }
+
   function render() {
     var o = options();
     var r = T.compare(o);
@@ -93,14 +108,14 @@
     // Plan
     els.planList.innerHTML = '';
     if (r.days) {
-      r.plan.segments.forEach(function (seg) {
+      groupSegments(r.plan.segments).forEach(function (seg) {
         var li = document.createElement('li');
         var who = document.createElement('span');
         who.className = 'who';
-        who.textContent = segmentLabel(seg);
+        who.textContent = segmentLabel(seg) + (seg.count > 1 ? ' \u00D7 ' + seg.count : '');
         var amt = document.createElement('span');
         amt.className = 'amt';
-        amt.textContent = seg.price ? won(seg.price) : 'included';
+        amt.textContent = seg.price ? won(seg.price * seg.count) : 'included';
         li.appendChild(who);
         li.appendChild(amt);
         els.planList.appendChild(li);
@@ -126,6 +141,15 @@
         note.appendChild(noteText);
         els.planList.appendChild(note);
       }
+      if (T.toInt(els.days.value) > T.MAX_DAYS) {
+        var capLi = document.createElement('li');
+        var capText = document.createElement('span');
+        capText.className = 'note warn';
+        capText.textContent = 'Your stay is ' + group(T.toInt(els.days.value)) + ' days. The prices above cover the first ' +
+          T.MAX_DAYS + ' days only — a longer stay repeats the same pattern, so multiply the daily figures.';
+        capLi.appendChild(capText);
+        els.planList.appendChild(capLi);
+      }
       if (o.airportLeg !== 'none') {
         var air = document.createElement('li');
         var airText = document.createElement('span');
@@ -149,9 +173,13 @@
     var be = r.breakEven;
     var hint = $('#break-even-hint');
     if (hint) {
-      hint.textContent = be
-        ? 'Above ' + pct(be) + ' rides a day, the pass part of this plan pays for itself.'
-        : 'No pass in this plan — you are better off paying per ride.';
+      if (!r.days) {
+        hint.textContent = 'The break-even point for your plan appears here.';
+      } else {
+        hint.textContent = be
+          ? 'Above ' + pct(be) + ' rides a day, the pass part of this plan pays for itself.'
+          : 'No pass in this plan — you are better off paying per ride.';
+      }
     }
   }
 
