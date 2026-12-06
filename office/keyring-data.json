@@ -2,8 +2,8 @@
  "meta": {
   "officeName": "키링 하위부서",
   "dept": "keyring",
-  "updatedAt": "2026-12-06T09:57:57+09:00",
-  "updatedBy": "키링4",
+  "updatedAt": "2026-12-06T09:59:19+09:00",
+  "updatedBy": "키링3",
   "connectionKeys": [
    "github",
    "google"
@@ -334,7 +334,7 @@
     "y": 820
    },
    "role": "해외 디지털 상품 — Adobe · Etsy",
-   "mood": "미이행 · 패턴 3종 파일 0(18:00 마감 경과) · 마지막 커밋 10:06",
+   "mood": "열일 중 · 키링3 일일 후보 리서치",
    "areas": [
     "Adobe Stock 사진 (30장 중 20장 재활용)",
     "Etsy 디지털 다운로드 (12종 세트)",
@@ -346,6 +346,11 @@
     "google": true
    },
    "current": [
+    {
+     "title": "키링3 일일 후보 리서치",
+     "progress": 10,
+     "note": "회의록 확인·플랫폼 정책 재확인·후보 문서 갱신"
+    },
     {
      "title": "키링3 5호 (Etsy $9.50 확정 반영)",
      "progress": 40,
