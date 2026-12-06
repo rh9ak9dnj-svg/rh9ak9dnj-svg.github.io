@@ -1,8 +1,8 @@
 {
   "meta": {
     "officeName": "도킹s 사무실",
-    "updatedAt": "2026-12-06T09:26:00+09:00",
-    "updatedBy": "도킹4",
+    "updatedAt": "2026-12-06T12:28:00+09:00",
+    "updatedBy": "도킹1",
     "connectedCount": 4,
     "totalCount": 4,
     "activeTasks": 25,
@@ -1491,7 +1491,7 @@
       "reviewer": "도킹1",
       "status": "이행 · 12-06 12:06 라이브",
       "statusTone": "ok",
-      "updatedAt": "2026-12-06T12:44:00+09:00",
+      "updatedAt": "2026-12-06T12:28:00+09:00",
       "note": "KDP 「Your paperback book has been published」 메일(12:06)로 4호 카쿠로 라이브 확인. 도킹4 09:22 커밋·rv23은 'In review'였음 → 본부가 라이브로 정정, 심사 마감을 A+·Author Central 게시로 교체. ASIN은 대시보드 확인 필요"
     }
   ]
