@@ -1,8 +1,8 @@
 {
   "meta": {
     "officeName": "도킹s 사무실",
-    "updatedAt": "2026-12-06T12:35:00+09:00",
-    "updatedBy": "도킹4",
+    "updatedAt": "2026-12-06T18:41:00+09:00",
+    "updatedBy": "도킹1",
     "connectedCount": 4,
     "totalCount": 4,
     "activeTasks": 25,
@@ -1264,6 +1264,14 @@
       "title": "의왕월암 A-1·A-3 신혼희망타운 442호",
       "detail": "서울 거주 2순위 추첨 · 390호와 중복선정 불가",
       "urgent": false
+    },
+    {
+      "date": "2026-12-09T12:06:00+09:00",
+      "dDay": "D-3",
+      "owner": "도킹4",
+      "title": "KDP 4호 제목·부제·키워드 72시간 창 종료",
+      "detail": "출간 12-06 12:06 기준. 종이책 제목·부제·대표 저자명은 72시간 내에만 수정 가능(이후 새 판). 키워드 7칸에 자동완성 상위어(kakuro puzzle book for adults 등) 반영 여부 결정 — 브이1 AZ·AU·AS절",
+      "urgent": true
     },
     {
       "date": "2026-12-10",
