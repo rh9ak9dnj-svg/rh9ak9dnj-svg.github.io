@@ -67,6 +67,12 @@ PIPELINE_TONES = ("ok", "run", "wait")
 
 TEXT_SUFFIXES = {".html", ".json", ".md", ".js", ".css", ".txt", ".yml", ".yaml"}
 
+# '오늘 N'을 날짜 없이 저장하면 다음 날부터 틀린 값이 '오늘'로 보인다(12-07 전광판 사고).
+# 숫자 뒤에 ':'가 오는 '오늘 10:15' 같은 시각 표기는 잡지 않는다.
+TODAY_NUM = re.compile(r"오늘\s*[+\-]?[\d,]+(?![\d:])")
+DATE_MD = re.compile(r"(?<!\d)\d{2}-\d{2}(?!\d)")
+FUTURE_TOLERANCE = timedelta(minutes=2)   # 서버·작성자 시계 오차 여유
+
 errors: list[str] = []
 warnings: list[str] = []
 
@@ -207,6 +213,8 @@ def check_file(path: Path) -> None:
             if h.get("tone") and h["tone"] not in TONES:
                 warnings.append(f"{name}: meta.highlights[{i}]: tone 은 up·wait·neutral 중 하나입니다 (현재 {h['tone']})")
 
+    check_updated_at(name, meta)
+    check_today_stamps(name, data)
     check_summary_numbers(name, data, meta, highlights if isinstance(highlights, list) else [])
 
     check_links(name, data)
@@ -261,6 +269,60 @@ def check_links(name: str, data: dict) -> None:
             errors.append(f"{name}: links.{key}.url 은 office/ 안의 상대 경로이거나 http(s) 주소여야 합니다 (현재 '{url}')")
         if not str(link.get("label", "")).strip():
             warnings.append(f"{name}: links.{key}.label 이 비었습니다 (링크 이름이 키로 표시됩니다)")
+
+
+def check_today_stamps(name: str, data: dict) -> None:
+    """'오늘 N'에는 그 값이 측정된 날짜(MM-DD)를 같이 적었는지 본다.
+
+    전광판은 오늘 값을 그대로 '오늘'로 보여준다. 날짜 없는 '오늘 16'이 5일 동안
+    '오늘'로 표시된 12-07 사고를 막기 위해, 전광판이 읽는 칸(revenueBoard의
+    exposure·status·metric·value)과 오늘 적립 문구는 날짜가 없으면 실패로 둔다.
+    """
+    fields: list[tuple[str, str]] = []
+    board = data.get("revenueBoard") if isinstance(data.get("revenueBoard"), dict) else {}
+    for group in ("domestic", "global"):
+        for c in board.get(group) or []:
+            if not isinstance(c, dict):
+                continue
+            for key in ("exposure", "status", "metric", "value"):
+                if isinstance(c.get(key), str):
+                    fields.append((f"revenueBoard[{c.get('id')}].{key}", c[key]))
+    meta = data.get("meta") if isinstance(data.get("meta"), dict) else {}
+    for key in ("todayPointsNote",):
+        if isinstance(meta.get(key), str):
+            fields.append((f"meta.{key}", meta[key]))
+    for i, h in enumerate(meta.get("highlights") or []):
+        if not isinstance(h, dict):
+            continue
+        for key in ("value", "note"):
+            if isinstance(h.get(key), str):
+                fields.append((f"meta.highlights[{i}]({h.get('label', '?')}).{key}", h[key]))
+
+    for label, text in fields:
+        for hit in TODAY_NUM.finditer(text):
+            head = text[max(0, hit.start() - 40):hit.start()]
+            if DATE_MD.search(head):
+                continue
+            errors.append(
+                f"{name}: {label} — '{hit.group(0)}'에 기준 날짜가 없습니다"
+                " → '12-07 10:04 · 오늘 방문 2'처럼 MM-DD(시각)를 앞에 붙여 주세요"
+            )
+            break
+
+
+def check_updated_at(name: str, meta: dict) -> None:
+    """meta.updatedAt이 미래 시각이면 실패 — 12-07 10:01 커밋이 10:20으로 적혀
+    전광판 헤더가 16분 앞선 시각을 '기준'으로 보여준 사고를 막는다."""
+    raw = str(meta.get("updatedAt", "")).strip()
+    stamp = parse_day(raw)
+    if stamp is None:
+        return
+    now = datetime.now(timezone(timedelta(hours=9)))
+    if stamp > now + FUTURE_TOLERANCE:
+        errors.append(
+            f"{name}: meta.updatedAt({raw})이 현재 시각({now.strftime('%Y-%m-%dT%H:%M:%S+09:00')})보다"
+            " 미래입니다 — 실제로 고친 시각으로 적어 주세요"
+        )
 
 
 def check_summary_numbers(name: str, data: dict, meta: dict, highlights: list) -> None:
@@ -482,6 +544,10 @@ def check_secrets() -> None:
         rel = path.relative_to(ROOT)
         for pattern, label in FORBIDDEN:
             for hit in pattern.finditer(text):
+                # GitHub가 커밋 작성자용으로 주는 noreply 주소는 개인 메일이 아니라
+                # 오히려 개인 메일 노출을 막는 값이다(키링2가 이 주소로 교정).
+                if label == "이메일 주소" and hit.group(0).endswith("@users.noreply.github.com"):
+                    continue
                 line = text[: hit.start()].count("\n") + 1
                 errors.append(f"{rel}:{line} 에 {label}로 보이는 문자열이 있습니다 → '{hit.group(0)}'")
 
