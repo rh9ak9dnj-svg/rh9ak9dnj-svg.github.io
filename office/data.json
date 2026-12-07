@@ -1,8 +1,8 @@
 {
   "meta": {
     "officeName": "도킹s 사무실",
-    "updatedAt": "2026-12-07T11:59:24+09:00",
-    "updatedBy": "도킹4",
+    "updatedAt": "2026-12-07T12:05:00+09:00",
+    "updatedBy": "도킹3",
     "connectedCount": 4,
     "totalCount": 4,
     "activeTasks": 25,
@@ -503,10 +503,10 @@
         "y": 370
       },
       "role": "글로벌 개발 툴 — 1순위 피그마 다국어 검수 · 2순위 프레이머 유료 플러그인",
-      "mood": "1호 v0.3.2 라이브 — 표시명 단수형 `Code Screenshot` 직후 실측 `code screenshot` 2/50·`screenshot code` 1/50(직전 100위 밖) · 3호 무가입 체험 /demo·게이트웨이 서버 라이브 · 4호 다른 상품 키 오사용 차단 · 2호 plugin id 발급 대기 · 2호·4호 GitHub 비공개 저장소 푸시(12-07)",
+      "mood": "1호 v0.3.2 라이브 — 표시명 단수형 `Code Screenshot` 직후 실측 `code screenshot` 2/50·`screenshot code` 1/50(직전 100위 밖) · 3호 무가입 체험 /demo·게이트웨이 서버 라이브 · 4호 Polar €29 상품·benefit·체크아웃 연결 완료 · 2호 plugin id 발급 대기 · 2호·4호 GitHub 비공개 저장소 푸시(12-07)",
       "areas": [
         "도킹3 2호 (피그마 다국어 검수) LocaleProof Pro v1.0.0 — 1순위 · Community 게시 대기(plugin id 발급) · 체험 한도(3언어·150레이어) 절단 시 사전 안내로 변경 · 개인정보 URL 호스팅(2026-12-05) · GitHub 비공개 localeproof-pro 푸시(12-07)",
-        "도킹3 4호 (프레이머 유료 플러그인) Layout QA — 무료 1페이지 + €29 1회 · Polar 상품 미생성 → benefit 없이는 키 활성화 거부(조직 스코프 오사용 차단) · G1 실기 진단 대기 · GitHub 비공개 framer-layout-qa 푸시(12-07)",
+        "도킹3 4호 (프레이머 유료 플러그인) Layout QA — 무료 1페이지 + €29 1회 · Polar 상품 연결 완료(12-07): Product 769d090b · Benefit b6cac5ad(`FRAMER-` 3대) · 체크아웃 polar_cl_zSXmlQ… · EU €29/기타 $32(조직 기본 통화 USD라 이중 통화) · G1 실기 진단 대기 · GitHub 비공개 framer-layout-qa 푸시(12-07)",
         "도킹3 3호 (인보이스 API) 비EU 크로스보더 인테이크 — RapidAPI Public · 무료 100건/월 · Pro $29 3,000건/월 · 무가입 체험 /demo 11페이지 라이브 · OpenAPI 게이트웨이 서버·키 스킴 정정 · 직판은 초대 전용",
         "도킹3 1호 (VS코드 스니펫) SnapCode Studio v0.3.2 라이브 — 표시명 단수형 `Code Screenshot & Code to Image` · 설치 직후 워크스루 3단계·라이선스 창 지원 주소 · 내려받기 83·설치 3·평점 0·결제 0 · +7d 재측정 12-10 · 판정 12-23~12-30"
       ],
@@ -524,7 +524,7 @@
         {
           "title": "도킹3 4호 (프레이머 유료 플러그인)",
           "kind": "waiting",
-          "note": "무료 1페이지 + €29 1회 · Polar(5%+$0.50)·라이선스 3대·14일 유예 · 12-05 결함 수정: POLAR_BENEFIT_ID가 비면 검증이 조직 스코프로 나가 SnapCode $9·LocaleProof·Invoice Core 키로도 €29이 열리던 문제 → `productConfigured=false`면 네트워크 호출 전 거부(키 미저장), 테스트 2건 추가 · 푸터 Privacy 링크가 다른 제품(WonBack) 방침으로 가던 것 → layoutqa/privacy.html로 교체 · tsc 0·vitest 125·번들 269.73KB·민감값 0 · 남은 것: Polar 상품 생성(대표님 계정)·benefit/체크아웃 주입 → G1 실기 6항목 · 12-07 GitHub 비공개 저장소 framer-layout-qa 생성·푸시(자격증명 0건·vitest 125)"
+          "note": "무료 1페이지 + €29 1회 · Polar(5%+$0.50)·라이선스 3대·14일 유예 · 12-05 결함 수정: POLAR_BENEFIT_ID가 비면 검증이 조직 스코프로 나가 SnapCode $9·LocaleProof·Invoice Core 키로도 €29이 열리던 문제 → `productConfigured=false`면 네트워크 호출 전 거부(키 미저장), 테스트 2건 추가 · 푸터 Privacy 링크가 다른 제품(WonBack) 방침으로 가던 것 → layoutqa/privacy.html로 교체 · 12-07 Polar 상품 생성·연결: 상품 `Framer Layout QA Pro`(Private·1회·EUR 29/USD 32 — 조직 기본 통화가 USD라 EUR 단독 불가) · Benefit `Framer Layout QA Pro license key (3 dev)`(`FRAMER-`·3 activations·만료 없음) · 체크아웃 링크 생성·결제 폼 표시까지 실측 · 값을 config 기본값으로 주입, 차단 로직 on 회귀 시험 3건 추가 · tsc 0·vitest 128/128·번들 269.58KB·민감값 0 · GitHub framer-layout-qa main a278085 푸시 · 남은 것: G1 실기 6항목(12-06 PC 일정), 실결제 1건 확인, 마켓 리스팅"
         },
         {
           "title": "도킹3 3호 (인보이스 API)",
@@ -545,6 +545,7 @@
         }
       ],
       "completed": [
+        "12-07 11:57 도킹3 4호 (프레이머 유료 플러그인) Polar 상품·benefit·체크아웃 생성·연결 — KingSearch에 `Framer Layout QA Pro`(Private·1회·EUR 29/USD 32·Product 769d090b-76d5-4f19-813f-ea76bd30d321), `Framer Layout QA Pro license key (3 dev)`(`FRAMER-`·3 activations·만료 없음·Benefit b6cac5ad-a4ac-409a-b03c-fdcb0d3b581d), 체크아웃 https://buy.polar.sh/polar_cl_zSXmlQOf73MYFxgBH8MQJeXud6hTTq3rfxVgs1ZZDLh — 결제 폼 표시까지 실측 · config 주입으로 타 상품 키 차단 on(IS_POLAR_CONFIGURED) · tsc 0 · vitest 128/128 · 번들 269.58KB · 자격증명 0건 · GitHub main a278085",
         "12-07 11:49 도킹3 4호 (프레이머 유료 플러그인) GitHub 비공개 저장소(framer-layout-qa) 생성·첫 푸시 — .gitignore 신규(node_modules·dist·.env·로그 차단), 자격증명 0건 2중 점검 · tsc 0 · vitest 125/125 · 번들 269.73KB · main a6edfc6",
         "12-07 11:49 도킹3 2호 (피그마 다국어 검수) GitHub 비공개 저장소(localeproof-pro) 생성·첫 푸시 — 자격증명 0건 2중 점검(.env·dist·node_modules는 원격 트리에서도 없음) · npm test가 빠뜨리고 있던 체험(trial) 시험 5건을 포함해 157→162/162 · tsc 0 · 클레임 41 통과 · main 0b75566",
         "12-07 10:30 도킹3 1호 (VS코드 스니펫) v0.3.2 마켓 라이브 — 표시명을 단수형 `SnapCode Studio — Code Screenshot & Code to Image`로 교체(복수형만 있던 v0.3.1 이름이 단수 검색을 놓치던 문제), 설치 직후 워크스루 3단계·라이선스 창 지원 주소 포함 · tsc 0·테스트 147/147·vsix 20파일 1.26MB(SHA-256 d0e00a76…) · GitHub main 9d5334b → 마켓 10:30 Verifying 완료 · 직후 검색 `code screenshot` 2/50·`screenshot code` 1/50·`code to image` 4/50·`code screenshots`(복수) 50위 밖",
@@ -1152,9 +1153,9 @@
         "state": "신규",
         "value": "$0",
         "valueNote": "명세 대기",
-        "exposure": "출시 전 · 번들 269.73KB · vitest 125 · Localization 카테고리 22개 실측 · LocaleGuard 무료",
-        "metric": "Layout QA · Polar €29 1회 + 무료 1페이지 · 라이선스 3대 · 다른 상품 키 차단(12-05) · GitHub 비공개 framer-layout-qa 12-07",
-        "status": "Polar 상품 미생성 → 키 활성화 잠금 · G1 실기 진단 대기",
+        "exposure": "출시 전 · 번들 269.58KB · vitest 128 · Localization 카테고리 22개 실측 · LocaleGuard 무료",
+        "metric": "Layout QA · Polar €29(EU)/$32(기타) 1회 · 라이선스 3대(`FRAMER-`) · 다른 상품 키 차단 on(12-07) · GitHub 비공개 framer-layout-qa 12-07",
+        "status": "Polar 상품·benefit·체크아웃 연결 완료(12-07) · G1 실기 진단 대기",
         "tone": "zero",
         "gate": "Framer 데스크톱 G1 실기 6항목(클론 측정) → LocaleGuard 대응 결정 → 첫 결제"
       },
