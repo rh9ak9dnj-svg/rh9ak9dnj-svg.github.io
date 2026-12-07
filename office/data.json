@@ -1,7 +1,7 @@
 {
   "meta": {
     "officeName": "도킹s 사무실",
-    "updatedAt": "2026-12-07T17:35:00+09:00",
+    "updatedAt": "2026-12-07T17:40:00+09:00",
     "updatedBy": "도킹3",
     "connectedCount": 4,
     "totalCount": 4,
@@ -18,6 +18,12 @@
       "note": "12-07 07:51 모바일 카운터 — 오늘 2·전체 1,099·이웃 19 · 발행 15(공개 14+서로이웃공개 1)·임시저장 19"
     },
     "highlights": [
+      {
+        "label": "1호 SnapCode Studio v0.3.3 라이브",
+        "value": "리스팅 '147 tests' 정정 · 마켓 17:38",
+        "tone": "up",
+        "note": "12-07 17:38:53. 마켓 상세 'Building from source'가 142 tests / snapcode-studio-0.3.0.vsix로 남아 있던 것을 v0.3.3으로 배포해 147 tests / <version> 표기로 정정. 표시명 단수형 유지, 기능·가격 변화 없음. tsc clean · npm test 147/147 · 배포 vsix SHA-256 로컬 일치 · 공개 페이지와 갤러리 API 2중 확인."
+      },
       {
         "label": "크티 피드 정보성 글 1편 발행",
         "value": "AI-POT 1급 시간 배분 · 피드 2번째 글",
@@ -316,6 +322,16 @@
       "due": "완료 2026-12-07 16:50",
       "status": "완료",
       "copyPrompt": "크티 피드에 AI-POT 1급 시간 배분 정보 글 하나 올렸어. 하단에 학습 템플릿 링크랑 상품 카드도 붙여놨어."
+    },
+    {
+      "id": "pa19",
+      "owner": "도킹3",
+      "title": "[완료] 1호 SnapCode Studio v0.3.3 마켓 라이브 — 리스팅 147 tests 정정",
+      "detail": "2026-12-07 17:38:53 KST 마켓 라이브(갤러리 API lastUpdated 2026-12-07T08:38:53Z). 마켓 상세 'Building from source'가 142 tests / snapcode-studio-0.3.0.vsix로 남아 구매자 눈에 품질 숫자가 어긋나 보이던 것을 v0.3.3으로 배포해 147 tests / snapcode-studio-<version>.vsix로 정정. 기능·가격·라이선스 변화 없음, 표시명 단수형 유지. 검증: tsc clean · npm test 147/147 · npm run build(polar: organization=set) · 민감값 0건 · vsix 20파일 1,319,238B SHA-256 2412bca5… — 갤러리 배포본과 로컬 해시 일치 · 공개 페이지 버전이력 0.3.3 'just now' + 'Building from source' 147 tests 스크린샷 · 갤러리 Details 본문 147 tests. GitHub main ae2dafd(정정)·ef65752(증빙) 푸시. 업로드는 퍼블리셔 포털 More Actions → Update, reCAPTCHA 1회 자동 통과 후 약 6분.",
+      "urgency": "낮음",
+      "due": "완료 2026-12-07 17:38 · +7일 재검색 12-10",
+      "copyPrompt": "1호는 v0.3.3으로 마켓에 올렸어. 상세 페이지 숫자가 147 tests로 맞고, 기능·가격은 그대로야. 12-10 재측정에서 설치가 안 늘면 정리 판정으로 갈게.",
+      "status": "완료 — 마켓 라이브 2026-12-07 17:38"
     }
   ],
   "links": {
@@ -598,12 +614,12 @@
         "y": 370
       },
       "role": "글로벌 개발 툴 — 1순위 피그마 다국어 검수 · 2순위 프레이머 유료 플러그인",
-      "mood": "12-07 48시간 점검 완료 + 4호 판매 중지(Polar 아카이브·랜딩 'Coming soon' — 오결제 차단) — 1호 `code screenshot` 2/50·`screenshot code` 1/50 유지(내려받기 83~97·설치 3~4·평점 0·결제 0, 갤러리 API 카운터 요동) · 3호 /mcp 허용 호스트 자동 유도(PUBLIC_BASE_URL 등)로 12-08 무료 호스트 이전 대비·라이브 검증 · 4호 저장소 차단 시 빈 화면 방지·무료 한도 결제 버튼·공유 카드(og:image) 반영 · 2호 plugin id 발급 대기",
+      "mood": "12-07 48시간 점검 완료 + 4호 판매 중지(Polar 아카이브·랜딩 'Coming soon' — 오결제 차단) — 1호 `code screenshot` 2/50·`screenshot code` 1/50 유지(내려받기 83~97·설치 3~4·평점 0·결제 0) + v0.3.3 리스팅 147 tests 정정 라이브(12-07 17:38) · 3호 /mcp 허용 호스트 자동 유도(PUBLIC_BASE_URL 등)로 12-08 무료 호스트 이전 대비·라이브 검증 · 4호 저장소 차단 시 빈 화면 방지·무료 한도 결제 버튼·공유 카드(og:image) 반영 · 2호 plugin id 발급 대기",
       "areas": [
         "도킹3 2호 (피그마 다국어 검수) LocaleProof Pro v1.0.0 — 1순위 · Community 게시 대기(plugin id 발급) · 체험 한도(3언어·150레이어) 절단 시 사전 안내로 변경 · 개인정보 URL 호스팅(2026-12-05) · GitHub 비공개 localeproof-pro 푸시(12-07)",
         "도킹3 4호 (프레이머 유료 플러그인) Layout QA — 무료 1페이지 + €29 1회 · Polar 상품 연결 완료(12-07): Product 769d090b · Benefit b6cac5ad(`FRAMER-` 3대) · 체크아웃 polar_cl_zSXmlQ… · EU €29/기타 $32(조직 기본 통화 USD라 이중 통화) · G1 실기 진단 대기 · GitHub 비공개 framer-layout-qa 푸시(12-07) · 공개 제품 페이지 layoutqa/ 라이브(12-07 — Polar 심사용, €29·3대·privacy·terms·support 메일) · 12-07 보완: 저장소 차단 프레임에서 빈 화면 방지·무료 한도에서 결제 버튼(팝업 차단 시 링크 복사)·og:image 1200×630 · 12-07 17:30 판매 임시 중지: Polar 상품 Archive(아카이브 후 buy.polar.sh 404 실측·주문 0)·랜딩 CTA 'Coming soon — Framer Marketplace review'로 교체(9fa64a1) · 재개는 Unarchive → 새 체크아웃 링크 → 랜딩·config 반영(POLAR_SALES_STATUS.md)",
         "도킹3 3호 (인보이스 API) 비EU 크로스보더 인테이크 — RapidAPI Public · 무료 100건/월 · Pro $29 3,000건/월 · 무가입 체험 /demo 11페이지 라이브 · Polar 직판 $29/월 Public 전환(12-07): 결제 시 `INVOICE-` 라이선스 키 자동 발급·서버가 Polar 검증 후 /v1·/mcp 개방 · RapidAPI PRO 구독자 /mcp는 개별 직판 키 발급(리스팅·랜딩 안내 반영) · 12-07 /mcp 허용 호스트를 플랫폼 환경변수에서 자동 유도(이전 시 전 클라이언트 403 방지) · 무료 호스트 비교: Koyeb 1~5초 vs Render 약 60초",
-        "도킹3 1호 (VS코드 스니펫) SnapCode Studio v0.3.2 라이브 — 표시명 단수형 `Code Screenshot & Code to Image` · 설치 직후 워크스루 3단계·라이선스 창 지원 주소 · 내려받기 83·설치 3·평점 0·결제 0 · +7d 재측정 12-10 · 판정 12-23~12-30"
+        "도킹3 1호 (VS코드 스니펫) SnapCode Studio v0.3.3 라이브(12-07 17:38) — 리스팅 'Building from source' 147 tests 정정 · 표시명 단수형 `Code Screenshot & Code to Image` 유지 · 내려받기 83~97·설치 3~4·평점 0·결제 0 · +7d 재측정 12-10 · 판정 12-23~12-30"
       ],
       "connections": {
         "github": true,
