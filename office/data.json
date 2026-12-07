@@ -1,8 +1,8 @@
 {
   "meta": {
     "officeName": "도킹s 사무실",
-    "updatedAt": "2026-12-07T10:38:00+09:00",
-    "updatedBy": "도킹3",
+    "updatedAt": "2026-12-07T11:30:00+09:00",
+    "updatedBy": "도킹4",
     "connectedCount": 4,
     "totalCount": 4,
     "activeTasks": 25,
@@ -18,6 +18,12 @@
       "note": "12-07 07:51 모바일 카운터 — 오늘 2·전체 1,099·이웃 19 · 발행 15(공개 14+서로이웃공개 1)·임시저장 19"
     },
     "highlights": [
+      {
+        "label": "KDP A+ 3종·Author Central",
+        "value": "A+ 2종 Published · 1종 심사중",
+        "tone": "up",
+        "note": "12-07 A+ 콘텐츠 3권 전부 제출 완료 — 4호 B0HTZYS3YX(05cecb05…, Approved·상세페이지 From the Publisher 노출 확인) · 3호 B0HTZ9P3NM(083e25a7…, Approved→Published) · 1호 B0HTZ7XBQY(f4460451…, Submitted·최대 7일). 1호는 이전 세션 유실분을 b1_*.png 5종으로 재작성해 제출. Author Central `Doking Press` Bio 948자 게시 완료. 1·3호 백엔드 키워드 각 3·4칸 교체 후 재출간(Live·Updates in review). 남은 결정: Author Page URL(1회 한정 공개 주소)·3호 시리즈 등록."
+      },
       {
         "label": "1호 v0.3.2 단수형 라이브",
         "value": "code screenshot 2/50 · screenshot code 1/50",
@@ -177,20 +183,20 @@
     {
       "id": "pa09",
       "owner": "도킹4",
-      "title": "KDP A+ 콘텐츠·Author Central 게시(4호 라이브 완료)",
-      "detail": "12-07 09:59 대표님 승인 — 도킹4가 A+ 5모듈·Author Central `Doking Press`·3호 시리즈 등록을 진행 중이고, 4호 키워드·제목 보완도 72시간 창(12-09 12:06) 안에 반영합니다. 무료지만 아마존에 공개 프로필이 생기는 계정 행위라 승인 후 실행 상태입니다.",
-      "urgency": "보통",
-      "due": "라이브 확인 즉시(12-06)",
+      "title": "[완료] KDP A+ 콘텐츠·Author Central 게시",
+      "detail": "12-07 완료. A+ 5모듈 3권 전부 제출: 4호 B0HTZYS3YX `05cecb05-0ed7-4ddd-8085-19884442c39c`(Approved, 상세페이지 From the Publisher 노출 확인) · 3호 B0HTZ9P3NM `083e25a7-056a-424e-b800-aa189491d65f`(Approved→Published) · 1호 B0HTZ7XBQY `f4460451-b861-47f5-8340-9bea00876518`(Submitted, 최대 7일). 1호는 12-07 오전 첫 시도가 Apply ASINs 직후 세션 종료로 유실돼 재작성·제출(alt의 15x15→14x14 정정). Author Central `Doking Press`: Bio 948자 게시 완료. Books 화면이 스피너에서 멈춰 목록 확인 불가 → 공개 Amazon.com 저자명 검색 3 results로 3권 귀속 확인. Author Page URL은 `Create link`가 1회 한정 공개 주소라 대표님 결정 대기(추천 `doking-press`). 3호 `Cut, Color & Play!` 시리즈는 미등록(Series titles → No results).",
+      "urgency": "낮음",
+      "due": "12-07 완료 (URL·시리즈만 결정 대기)",
       "copyPrompt": "책이 라이브되면 아마존에 A+ 콘텐츠랑 작가 페이지(Doking Press)를 올릴 수 있어. 둘 다 무료고 손실 위험은 없어. 내가 문안이랑 이미지 다 만들어놨으니 올려도 될지 정해줘.",
       "status": "진행 중"
     },
     {
       "id": "pa10",
       "owner": "도킹4",
-      "title": "KDP 정산 화면 확인(계좌 유형·통화·최소금액)",
-      "detail": "브이1은 KDP 은행 위치 표 4곳에서 한국 행을 못 찾아 '한국은 수표 지급'으로 읽었고, 도킹4는 12-03 '정산 계좌(국내은행) 연결 완료'로 적었습니다. 3권이 라이브인 지금 실제 입금 경로를 모르면 첫 인세를 못 받습니다. KDP 정산 화면 1장으로 계좌 유형·지급 통화·최소 금액을 확정합니다.",
-      "urgency": "보통",
-      "due": "12-07",
+      "title": "[확인 완료] KDP 정산 화면(계좌·통화·지급 방식)",
+      "detail": "12-07 KDP Account → Getting Paid 실측: 계좌 `Korea, Republic Of ****899` · `You will be paid in: multiple currencies` · `For customer transactions made in: all Marketplaces` · 초록 안내 `You are setup to receive payments for sales across all Amazon marketplaces`(KRW·PLN·SEK 지급). 마켓별 통화는 대부분 KRW, **Amazon.se=SEK·Amazon.pl=PLN**만 통화가 다르고 두 칸에 경고 아이콘(EFT 미지원 → wire 지급). **계좌 유형(Checking/Savings) 선택 필드는 없음** — Business Type(Individual)과 Account holder(DOOHON KIM)·DOB·주소만 있고, 은행 계좌는 ****899 하나. **PSP(결제대행) 연결 없음** — 아마존이 계좌로 직접 지급. **최소지급액 설정 항목도 없음**(화면에 금액 입력 필드 자체가 없어 사실상 $0/무제한으로 읽힘 — KDP 도움말 별도 확인은 안 함). 증빙: browser/kdp_payment_details_2026-12-07-2026-12-07-103043.png · kdp_payment_bank_currencies_2026-12-07-2026-12-07-103049.png · kdp_payment_update_bank_form_2026-12-07-2026-12-07-103058.png",
+      "urgency": "낮음",
+      "due": "12-07 확인 완료",
       "copyPrompt": "KDP 정산 화면에서 계좌가 어떤 유형으로 등록돼 있고 어떤 통화·최소 금액으로 들어오는지 확인해서 알려줘. 3권 다 라이브라 첫 인세 길이 여기 달려 있어."
     },
     {
@@ -622,7 +628,7 @@
         {
           "title": "도킹4 1호 (아마존 책 1호)",
           "kind": "waiting",
-          "note": "v3 최종본 122쪽 · 도킹1 최종 교차 검수 합격(P0/P1 0) · KDP 등록: 상세(제목·부제·설명·키워드 7·카테고리 2)·무료 ISBN·8.5x11 흑백·무블리드·매트·내지·표지 업로드·프리뷰어 오류 0 승인·정가 $13.99 입력 → 초안 저장 · 출판은 계정 정보(2단계 인증·세금·정산) 미완료로 잠김 · 12-03 23:42 확인: 2단계 인증(SMS, 끝자리 698) 등록·정산 계좌(국내은행 ****899) 연결 완료, 세금 인터뷰(W-8BEN)만 Incomplete로 남아 Publish 잠김 · 12-04 00:11 출판 제출 완료 → Paperback 'In review'($13.99, 자동 환산가 그대로) · 심사 통과 시 라이브(최대 72시간, 저콘텐츠 최대 10영업일)"
+          "note": "v3 최종본 122쪽 · 도킹1 최종 교차 검수 합격(P0/P1 0) · KDP 등록: 상세(제목·부제·설명·키워드 7·카테고리 2)·무료 ISBN·8.5x11 흑백·무블리드·매트·내지·표지 업로드·프리뷰어 오류 0 승인·정가 $13.99 입력 → 초안 저장 · 출판은 계정 정보(2단계 인증·세금·정산) 미완료로 잠김 · 12-03 23:42 확인: 2단계 인증(SMS, 끝자리 698) 등록·정산 계좌(국내은행 ****899) 연결 완료, 세금 인터뷰(W-8BEN)만 Incomplete로 남아 Publish 잠김 · 12-04 00:11 출판 제출 완료 → Paperback 'In review'($13.99, 자동 환산가 그대로) · 심사 통과 시 라이브(최대 72시간, 저콘텐츠 최대 10영업일) · **12-07 백엔드 키워드 4칸 교체·재출간**(Live·Updates in review): 1 `puzzle gifts for assisted living` / 2 `easy puzzles for tired eyes` / 6 `large type puzzle gift for mom dad` / 7 `brain games for elderly adults` — 제목·부제·카테고리 중복 제거(§8-2), 50자 이내, 나머지 3칸 유지. · **12-07 A+ 5모듈 제출 완료** — Content `f4460451-b861-47f5-8340-9bea00876518`, ASIN B0HTZ7XBQY, 상태 Submitted/Awaiting approval(최대 7일). 이전 세션에서 저장 없이 유실된 건을 b1_*.png 5종·문서 §4-2로 재작성(헤더 alt 15x15→14x14 정정). 증빙 browser/aplus1_submitted_2026-12-07-2026-12-07-112031.png."
         },
         {
           "title": "도킹4 2호 (크리에이티브 패브리카)",
@@ -633,12 +639,12 @@
         {
           "title": "도킹4 3호 (아마존 책 2호 — Scissor skills)",
           "kind": "waiting",
-          "note": "104쪽(47활동) v4 · 정가 $9.99·책등 무문자 확정 반영 · 도킹1 최종 교차 검수 합격(P0/P1 0) · KDP 등록: 상세·카테고리 2(어린이 활동북 Cut & Assemble, 공작 Papercrafts)·무료 ISBN 979-81-48413-17-2·8.5x11 흑백·무블리드·매트·내지·표지 업로드·프리뷰어 오류 0 승인·정가 $9.99 입력 → 초안 저장 · 프리뷰어가 책등 여백 0.375in 미달로 1차 반려 → 컷 가이드·캡션·가위 아이콘을 27pt 밖으로 옮겨 재빌드·재업로드(테스트 55·검증 0) · 출판은 계정 정보 미완료로 잠김 · 12-03 23:40 영국 £7.99·유럽 EUR 7개 마켓 €9.99(둘 다 60% 구간, £2.64·€3.51) 반영해 초안 재저장(미국 $9.99 유지, PL 40,80zł·SE 103,14kr 자동 환산) · 2단계 인증·정산 완료, 세금 인터뷰만 남아 Publish 잠김 · 12-04 00:10 출판 제출 완료 → Paperback 'In review'(미국 $9.99·영국 £7.99·유럽 €9.99 저장값 그대로) · 12-05: 백엔드 키워드 3칸 교체안 준비(1번이 제목과 중복, 4·7번 부분 중복) — 심사 승인 후 적용(docs/A+콘텐츠·AuthorCentral_문안_2026-12-05.md §8)."
+          "note": "104쪽(47활동) v4 · 정가 $9.99·책등 무문자 확정 반영 · 도킹1 최종 교차 검수 합격(P0/P1 0) · KDP 등록: 상세·카테고리 2(어린이 활동북 Cut & Assemble, 공작 Papercrafts)·무료 ISBN 979-81-48413-17-2·8.5x11 흑백·무블리드·매트·내지·표지 업로드·프리뷰어 오류 0 승인·정가 $9.99 입력 → 초안 저장 · 프리뷰어가 책등 여백 0.375in 미달로 1차 반려 → 컷 가이드·캡션·가위 아이콘을 27pt 밖으로 옮겨 재빌드·재업로드(테스트 55·검증 0) · 출판은 계정 정보 미완료로 잠김 · 12-03 23:40 영국 £7.99·유럽 EUR 7개 마켓 €9.99(둘 다 60% 구간, £2.64·€3.51) 반영해 초안 재저장(미국 $9.99 유지, PL 40,80zł·SE 103,14kr 자동 환산) · 2단계 인증·정산 완료, 세금 인터뷰만 남아 Publish 잠김 · 12-04 00:10 출판 제출 완료 → Paperback 'In review'(미국 $9.99·영국 £7.99·유럽 €9.99 저장값 그대로) · 12-05: 백엔드 키워드 3칸 교체안 준비(1번이 제목과 중복, 4·7번 부분 중복) — 심사 승인 후 적용(docs/A+콘텐츠·AuthorCentral_문안_2026-12-05.md §8). · **12-07 백엔드 키워드 3칸 교체·재출간**(Live·Updates in review): 1 `cutting practice for 4 year olds` / 4 `preschool scissor practice sheets` / 7 `single sided pages for preschoolers` — 나머지 4칸·AI 고지·설명 유지. · **12-07 A+ 5모듈 Approved→Published** — Content `083e25a7-056a-424e-b800-aa189491d65f`, ASIN B0HTZ9P3NM. Bookshelf `View: Series titles` 결과 없음 → `Cut, Color & Play!` 시리즈는 미등록(등록은 대표님 확인 후)."
         },
         {
           "title": "도킹4 4호 (아마존 책 3호 — 카쿠로 대형활자)",
           "kind": "waiting",
-          "note": "Doking Press·$12.99 확정 · 146쪽 · 도킹1 최종 교차 검수 합격(P0/P1 0) · KDP 상세는 주간 제목 생성 한도로 12-06 09:05 생성 대기. **12-05 출판 직전 최종 점검 완료**: ①여백 재검증 — 146쪽 기준 안쪽 0.375in(27pt)·바깥/상하 0.25in(18pt)에 텍스트·벡터 도형 모두 위반 0쪽, 최소 여유 9.84pt(트림에서 0.512in) ②검증기가 텍스트만 보던 결함 수정(도형까지 검사, 테스트 28개) ③백엔드 키워드 7칸 재작성(제목·부제 중복 5칸 제거) ④설명문 HTML(h4·ul) 2,055자 + 'Large print, not easy print' 절(구매 불만 대응) ⑤표지 200px 썸네일 확인. ⑥표지 상단 숫자 타일 띠가 트림 4~14pt에 걸침(장식·블리드, 프리뷰어 경고 시 승인 가능 항목). A+ 이미지 8종·문안 준비 완료(docs/A+콘텐츠·AuthorCentral_문안_2026-12-05.md). ⑦12-05 도킹1 교차검수 P1·P2 보완: 03_band 3단계 재렌더(폭 21.8%→88.9%)·alt 2건, 최저가 $6.96, `Clue size`·`coloring`, A+ 목록 5모듈 일치(Drive 36/36 md5). · **12-06 09:20 출판 제출 완료** — 주간 제목 생성 한도 리셋(09:00 KST) 후 새 제목 생성 통과. 상세: 제목·부제(12-05 확정)·설명문 HTML 2,033자·키워드 7칸·카테고리 2개(Logic & Brain Teasers, Puzzles)·AI 고지(Texts None/Images Many with extensive editing, 3호와 동일 기준). 무료 ISBN **9798149075454**(KDP가 Imprint를 `Independently published`로 고정 — 무료 ISBN 제약, 1·3호와 동일), 8.5×11 흑백 백색지·No Bleed·Matte·146쪽. 프리뷰어 표지·146쪽 전부 로드·오류 0건 → Approve. 가격 미국 **$12.99**(60%, 로열티 $4.31, 인쇄 $3.48), CA 18.49$·UK £10.00·EU 7개국 €12.00·JP ¥2,088·AU 19.73$·PL 53.37zł·SE 134.76kr — 자동 환산 전부 60% 구간. Publish → \"Your paperback has been submitted\" → 북셸프 **In review**(Last modified December 6, 2026). 증빙: `browser/kdp_4ho_kakuro_submitted-2026-12-06-092024.png`, `browser/kdp_bookshelf_4ho_in_review2-2026-12-06-092039.png`, `browser/kakuro_previewer_cover2-2026-12-06-091909.png`. · **12-06 12:35 라이브 확인** — KDP 북셸프 Paperback **Live**(Submitted on December 6, 2026)·**ASIN B0HTZYS3YX**·US `https://www.amazon.com/dp/B0HTZYS3YX`(상세페이지 실측: Paperback from $12.99·146 pages·ISBN-13 979-8149075454·Publication date December 6, 2026). 증빙: `browser/kdp_bookshelf_4ho_live_asins_2026-12-06-2026-12-06-123546.png`, `browser/amazon_us_4ho_kakuro_live_B0HTZYS3YX-2026-12-06-123618.png`. 남은 것: A+ 5모듈·Author Central 게시(결재 pa09)."
+          "note": "Doking Press·$12.99 확정 · 146쪽 · 도킹1 최종 교차 검수 합격(P0/P1 0) · KDP 상세는 주간 제목 생성 한도로 12-06 09:05 생성 대기. **12-05 출판 직전 최종 점검 완료**: ①여백 재검증 — 146쪽 기준 안쪽 0.375in(27pt)·바깥/상하 0.25in(18pt)에 텍스트·벡터 도형 모두 위반 0쪽, 최소 여유 9.84pt(트림에서 0.512in) ②검증기가 텍스트만 보던 결함 수정(도형까지 검사, 테스트 28개) ③백엔드 키워드 7칸 재작성(제목·부제 중복 5칸 제거) ④설명문 HTML(h4·ul) 2,055자 + 'Large print, not easy print' 절(구매 불만 대응) ⑤표지 200px 썸네일 확인. ⑥표지 상단 숫자 타일 띠가 트림 4~14pt에 걸침(장식·블리드, 프리뷰어 경고 시 승인 가능 항목). A+ 이미지 8종·문안 준비 완료(docs/A+콘텐츠·AuthorCentral_문안_2026-12-05.md). ⑦12-05 도킹1 교차검수 P1·P2 보완: 03_band 3단계 재렌더(폭 21.8%→88.9%)·alt 2건, 최저가 $6.96, `Clue size`·`coloring`, A+ 목록 5모듈 일치(Drive 36/36 md5). · **12-06 09:20 출판 제출 완료** — 주간 제목 생성 한도 리셋(09:00 KST) 후 새 제목 생성 통과. 상세: 제목·부제(12-05 확정)·설명문 HTML 2,033자·키워드 7칸·카테고리 2개(Logic & Brain Teasers, Puzzles)·AI 고지(Texts None/Images Many with extensive editing, 3호와 동일 기준). 무료 ISBN **9798149075454**(KDP가 Imprint를 `Independently published`로 고정 — 무료 ISBN 제약, 1·3호와 동일), 8.5×11 흑백 백색지·No Bleed·Matte·146쪽. 프리뷰어 표지·146쪽 전부 로드·오류 0건 → Approve. 가격 미국 **$12.99**(60%, 로열티 $4.31, 인쇄 $3.48), CA 18.49$·UK £10.00·EU 7개국 €12.00·JP ¥2,088·AU 19.73$·PL 53.37zł·SE 134.76kr — 자동 환산 전부 60% 구간. Publish → \"Your paperback has been submitted\" → 북셸프 **In review**(Last modified December 6, 2026). 증빙: `browser/kdp_4ho_kakuro_submitted-2026-12-06-092024.png`, `browser/kdp_bookshelf_4ho_in_review2-2026-12-06-092039.png`, `browser/kakuro_previewer_cover2-2026-12-06-091909.png`. · **12-06 12:35 라이브 확인** — KDP 북셸프 Paperback **Live**(Submitted on December 6, 2026)·**ASIN B0HTZYS3YX**·US `https://www.amazon.com/dp/B0HTZYS3YX`(상세페이지 실측: Paperback from $12.99·146 pages·ISBN-13 979-8149075454·Publication date December 6, 2026). 증빙: `browser/kdp_bookshelf_4ho_live_asins_2026-12-06-2026-12-06-123546.png`, `browser/amazon_us_4ho_kakuro_live_B0HTZYS3YX-2026-12-06-123618.png`. 남은 것: A+ 5모듈·Author Central 게시(결재 pa09). · **12-07 72시간 창 메타데이터 반영(최종)** — 부제 `120 Cross Sum Puzzles, One Puzzle per Page, Cells up to 1.2 Inches`(91자, 이전 138자에서 `Every Puzzle Has One Answer and No Guessing` 삭제·표지에 이미 인쇄된 문구) 저장·재출간 후 북셸프 **Live** 확정. 키워드 7칸 실제값: `for adults and seniors` / `easy to medium to hard` / `gift for grandpa who loves numbers` / `japanese number grid` / `big numbers for low vision` / `no guessing needed` / `quiet afternoon for retirees`. **A+ Approved**(`05cecb05-0ed7-4ddd-8085-19884442c39c`) → 12-07 `amazon.com/dp/B0HTZYS3YX` 상세페이지 `From the Publisher`에서 헤더·3분할·오버레이·8행 표·비교표(3권 $13.99/$9.99/$12.99) 노출 확인. 문서 `kakuro/dist_v4/05_KDP_메타데이터.md` §1·§3을 최종값으로 갱신."
         },
         {
           "title": "도킹4 상시 (48시간 책·디자인 품질 점검)",
