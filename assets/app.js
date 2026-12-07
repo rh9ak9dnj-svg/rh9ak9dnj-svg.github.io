@@ -194,7 +194,8 @@
         var tip = document.createElement('span');
         tip.className = 'tip';
         tip.textContent = 'Spend ' + won(r.nextTier.gap) + ' more on this receipt (' + won(r.nextTier.from) +
-          ') and the refund becomes ' + won(r.nextTier.refund) + ' (+' + won(r.nextTier.gain) + ').';
+          ') and the refund becomes ' + won(r.nextTier.refund) + ' (+' + won(r.nextTier.gain) + ')' +
+          (r.nextTier.claimAt === 'counter' ? '. That receipt is over the in-store limit, so claim it at a counter or the airport.' : '.');
         li.appendChild(tip);
       }
 

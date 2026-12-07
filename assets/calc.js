@@ -115,6 +115,10 @@
   function toWon(value) {
     var s = String(value == null ? '' : value).trim();
     if (s.charAt(0) === '-') return 0;
+    // Won has no subunit, so a dot between 3-digit groups is a thousands
+    // separator as written on receipts and in European formatting
+    // (74.000 = 74,000). Without this, "74.000" parsed as ₩74.
+    if (/^\d{1,3}(\.\d{3})+$/.test(s)) s = s.replace(/\./g, '');
     var n = Number(s.replace(/[^0-9.]/g, ''));
     if (!isFinite(n) || n < 0) return 0;
     return Math.floor(n);
@@ -134,6 +138,12 @@
       if (won >= t[0] && won <= t[1]) return t[2];
     }
     return 0;
+  }
+
+  /** True when this receipt amount can be refunded at the till (under the in-store cap). */
+  function canRefundInStore(amount) {
+    var won = toWon(amount);
+    return won >= MIN_PURCHASE && won < INSTANT_MAX_PER_PURCHASE;
   }
 
   /** The next tier that pays more, or null. */
@@ -194,6 +204,12 @@
       if (eligible && wantsInstant && instantAllowed) running += amount;
 
       var tier = eligible ? nextTier(amount) : null;
+      // A nudge the chosen method cannot use is a contradiction: at ₩999,999
+      // refunded in store the next tier starts at ₩1,000,000, which the in-store
+      // cap excludes. Mark that jump so the UI can name the claim route.
+      if (tier && wantsInstant && !canRefundInStore(tier.from)) {
+        tier = { from: tier.from, refund: tier.refund, gap: tier.gap, gain: tier.gain, claimAt: 'counter' };
+      }
 
       totals.paid += amount;
       totals.vat += vat;
@@ -228,6 +244,7 @@
 
   return {
     MIN_PURCHASE: MIN_PURCHASE,
+    canRefundInStore: canRefundInStore,
     INSTANT_MAX_PER_PURCHASE: INSTANT_MAX_PER_PURCHASE,
     INSTANT_MAX_PER_TRIP: INSTANT_MAX_PER_TRIP,
     AGENT_MAX_PER_RECEIPT: AGENT_MAX_PER_RECEIPT,
