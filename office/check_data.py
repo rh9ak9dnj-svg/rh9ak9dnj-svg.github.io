@@ -384,6 +384,17 @@ def check_deadlines(name: str, data: dict, names: set[str]) -> None:
             if prev and start < prev:
                 warnings.append(f"{name}: deadlines[{i}]({title}): D-Day 순이 아닙니다 (화면은 자동 정렬하지만 JSON도 맞춰 주세요)")
             prev = start
+            # 화면은 날짜로 D-Day를 다시 계산하지만, JSON을 읽는 사람·에이전트는
+            # 적힌 dDay를 그대로 믿는다. 12-07 점검에서 두 파일 23건이 하루 이상
+            # 어긋나 있었다(12-07 마감이 D-1). 저장값도 오늘 기준으로 맞춘다.
+            days_left = (start.date() - datetime.now(timezone(timedelta(hours=9))).date()).days
+            want = "D-DAY" if days_left == 0 else (f"D-{days_left}" if days_left > 0 else f"D+{-days_left}")
+            stored = str(d.get("dDay", "")).strip()
+            if stored and stored != want:
+                warnings.append(
+                    f"{name}: deadlines[{i}]({title}): dDay '{stored}' 가 오늘 기준 '{want}' 와 다릅니다"
+                    " — 날짜가 지나면 JSON의 dDay도 같이 고쳐 주세요"
+                )
 
 
 def check_review_pipeline(name: str, data: dict, names: set[str]) -> None:
