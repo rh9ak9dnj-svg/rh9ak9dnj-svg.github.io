@@ -1,8 +1,8 @@
 {
   "meta": {
     "officeName": "도킹s 사무실",
-    "updatedAt": "2026-12-07T11:48:00+09:00",
-    "updatedBy": "도킹4",
+    "updatedAt": "2026-12-07T11:49:05+09:00",
+    "updatedBy": "도킹3",
     "connectedCount": 4,
     "totalCount": 4,
     "activeTasks": 25,
@@ -493,10 +493,10 @@
         "y": 370
       },
       "role": "글로벌 개발 툴 — 1순위 피그마 다국어 검수 · 2순위 프레이머 유료 플러그인",
-      "mood": "1호 v0.3.2 라이브 — 표시명 단수형 `Code Screenshot` 직후 실측 `code screenshot` 2/50·`screenshot code` 1/50(직전 100위 밖) · 3호 무가입 체험 /demo·게이트웨이 서버 라이브 · 4호 다른 상품 키 오사용 차단 · 2호 plugin id 발급 대기",
+      "mood": "1호 v0.3.2 라이브 — 표시명 단수형 `Code Screenshot` 직후 실측 `code screenshot` 2/50·`screenshot code` 1/50(직전 100위 밖) · 3호 무가입 체험 /demo·게이트웨이 서버 라이브 · 4호 다른 상품 키 오사용 차단 · 2호 plugin id 발급 대기 · 2호·4호 GitHub 비공개 저장소 푸시(12-07)",
       "areas": [
-        "도킹3 2호 (피그마 다국어 검수) LocaleProof Pro v1.0.0 — 1순위 · Community 게시 대기(plugin id 발급) · 체험 한도(3언어·150레이어) 절단 시 사전 안내로 변경 · 개인정보 URL 호스팅(2026-12-05)",
-        "도킹3 4호 (프레이머 유료 플러그인) Layout QA — 무료 1페이지 + €29 1회 · Polar 상품 미생성 → benefit 없이는 키 활성화 거부(조직 스코프 오사용 차단) · G1 실기 진단 대기",
+        "도킹3 2호 (피그마 다국어 검수) LocaleProof Pro v1.0.0 — 1순위 · Community 게시 대기(plugin id 발급) · 체험 한도(3언어·150레이어) 절단 시 사전 안내로 변경 · 개인정보 URL 호스팅(2026-12-05) · GitHub 비공개 localeproof-pro 푸시(12-07)",
+        "도킹3 4호 (프레이머 유료 플러그인) Layout QA — 무료 1페이지 + €29 1회 · Polar 상품 미생성 → benefit 없이는 키 활성화 거부(조직 스코프 오사용 차단) · G1 실기 진단 대기 · GitHub 비공개 framer-layout-qa 푸시(12-07)",
         "도킹3 3호 (인보이스 API) 비EU 크로스보더 인테이크 — RapidAPI Public · 무료 100건/월 · Pro $29 3,000건/월 · 무가입 체험 /demo 11페이지 라이브 · OpenAPI 게이트웨이 서버·키 스킴 정정 · 직판은 초대 전용",
         "도킹3 1호 (VS코드 스니펫) SnapCode Studio v0.3.2 라이브 — 표시명 단수형 `Code Screenshot & Code to Image` · 설치 직후 워크스루 3단계·라이선스 창 지원 주소 · 내려받기 83·설치 3·평점 0·결제 0 · +7d 재측정 12-10 · 판정 12-23~12-30"
       ],
@@ -509,12 +509,12 @@
         {
           "title": "도킹3 2호 (피그마 다국어 검수)",
           "kind": "waiting",
-          "note": "1순위 · v1.0.0 162/162·클레임 41 통과 · 리스팅 v1.1 유지 · Figma 무료→유료 실측 대응(무료 티어 유지·체험 후 Pro) · 2026-12-05: 체험(3언어·150레이어)이 조용히 잘려 '고장'으로 보이던 문제 → 실행 전 '3 of 5 languages' 안내 토스트, `planTrial` 순수함수+테스트 5건 · 개인정보 URL 사이트 localeproof/privacy.html 호스팅·리스팅 반영 · plugin id 발급만 대표님 직접 → 교차검수 → Community 게시"
+          "note": "1순위 · v1.0.0 162/162·클레임 41 통과 · 리스팅 v1.1 유지 · Figma 무료→유료 실측 대응(무료 티어 유지·체험 후 Pro) · 2026-12-05: 체험(3언어·150레이어)이 조용히 잘려 '고장'으로 보이던 문제 → 실행 전 '3 of 5 languages' 안내 토스트, `planTrial` 순수함수+테스트 5건 · 개인정보 URL 사이트 localeproof/privacy.html 호스팅·리스팅 반영 · plugin id 발급만 대표님 직접 → 교차검수 → Community 게시 · 12-07 GitHub 비공개 저장소 localeproof-pro 생성·푸시(자격증명 0건·162/162)"
         },
         {
           "title": "도킹3 4호 (프레이머 유료 플러그인)",
           "kind": "waiting",
-          "note": "무료 1페이지 + €29 1회 · Polar(5%+$0.50)·라이선스 3대·14일 유예 · 12-05 결함 수정: POLAR_BENEFIT_ID가 비면 검증이 조직 스코프로 나가 SnapCode $9·LocaleProof·Invoice Core 키로도 €29이 열리던 문제 → `productConfigured=false`면 네트워크 호출 전 거부(키 미저장), 테스트 2건 추가 · 푸터 Privacy 링크가 다른 제품(WonBack) 방침으로 가던 것 → layoutqa/privacy.html로 교체 · tsc 0·vitest 125·번들 269.73KB·민감값 0 · 남은 것: Polar 상품 생성(대표님 계정)·benefit/체크아웃 주입 → G1 실기 6항목"
+          "note": "무료 1페이지 + €29 1회 · Polar(5%+$0.50)·라이선스 3대·14일 유예 · 12-05 결함 수정: POLAR_BENEFIT_ID가 비면 검증이 조직 스코프로 나가 SnapCode $9·LocaleProof·Invoice Core 키로도 €29이 열리던 문제 → `productConfigured=false`면 네트워크 호출 전 거부(키 미저장), 테스트 2건 추가 · 푸터 Privacy 링크가 다른 제품(WonBack) 방침으로 가던 것 → layoutqa/privacy.html로 교체 · tsc 0·vitest 125·번들 269.73KB·민감값 0 · 남은 것: Polar 상품 생성(대표님 계정)·benefit/체크아웃 주입 → G1 실기 6항목 · 12-07 GitHub 비공개 저장소 framer-layout-qa 생성·푸시(자격증명 0건·vitest 125)"
         },
         {
           "title": "도킹3 3호 (인보이스 API)",
@@ -535,6 +535,8 @@
         }
       ],
       "completed": [
+        "12-07 11:49 도킹3 4호 (프레이머 유료 플러그인) GitHub 비공개 저장소(framer-layout-qa) 생성·첫 푸시 — .gitignore 신규(node_modules·dist·.env·로그 차단), 자격증명 0건 2중 점검 · tsc 0 · vitest 125/125 · 번들 269.73KB · main a6edfc6",
+        "12-07 11:49 도킹3 2호 (피그마 다국어 검수) GitHub 비공개 저장소(localeproof-pro) 생성·첫 푸시 — 자격증명 0건 2중 점검(.env·dist·node_modules는 원격 트리에서도 없음) · npm test가 빠뜨리고 있던 체험(trial) 시험 5건을 포함해 157→162/162 · tsc 0 · 클레임 41 통과 · main 0b75566",
         "12-07 10:30 도킹3 1호 (VS코드 스니펫) v0.3.2 마켓 라이브 — 표시명을 단수형 `SnapCode Studio — Code Screenshot & Code to Image`로 교체(복수형만 있던 v0.3.1 이름이 단수 검색을 놓치던 문제), 설치 직후 워크스루 3단계·라이선스 창 지원 주소 포함 · tsc 0·테스트 147/147·vsix 20파일 1.26MB(SHA-256 d0e00a76…) · GitHub main 9d5334b → 마켓 10:30 Verifying 완료 · 직후 검색 `code screenshot` 2/50·`screenshot code` 1/50·`code to image` 4/50·`code screenshots`(복수) 50위 밖",
         "12-05 16:38 도킹3 3호 (인보이스 API) 무가입 체험·OpenAPI·요금 문구 3건 라이브 — /demo 11페이지(샘플 10종 실제 파싱, IP 60회/시간, 업로드 없음)·sitemap 등재, openapi.json servers[0]=RapidAPI 게이트웨이·X-RapidAPI-Key 스킴·proxy secret 파라미터 제거, 직판(Polar) '초대 전용' 정정 · pytest 260 · fly deploy 성공 · 라이브 200 확인",
         "12-05 16:38 도킹3 4호 (프레이머 유료 플러그인) 라이선스 오사용 차단 + 개인정보 링크 정정 — POLAR_BENEFIT_ID 부재 시 조직 스코프 검증으로 SnapCode $9 등 다른 상품 키가 €29 플러그인을 열던 결함 → productConfigured=false면 호출 전 거부(키 미저장), vitest 125·tsc 0·번들 269.73KB·민감값 0, layoutqa/privacy.html 호스팅·POLICY_URL 교체",
@@ -1088,8 +1090,8 @@
         "state": "유지",
         "value": "$0",
         "valueNote": "게시 전",
-        "exposure": "12-05 · Community 게시 전 · 리스팅 검색어·경쟁가 6곳 대조 · 테스트 162/162 · 개인정보 URL 호스팅",
-        "metric": "LocaleProof Pro $19/$29 1회 · 체험 한도(3언어·150레이어) 사전 안내로 변경 · plugin id 발급 대기",
+        "exposure": "12-05 · Community 게시 전 · 리스팅 검색어·경쟁가 6곳 대조 · 테스트 162/162(12-07 실제 실행) · 개인정보 URL 호스팅",
+        "metric": "LocaleProof Pro $19/$29 1회 · 체험 한도(3언어·150레이어) 사전 안내로 변경 · plugin id 발급 대기 · GitHub 비공개 localeproof-pro 12-07",
         "status": "1순위 · 게시 승인 대기",
         "tone": "wait",
         "gate": "plugin id 발급 → Community 게시 → 게시 후 10일 내 초기 리뷰 → 첫 결제"
@@ -1141,7 +1143,7 @@
         "value": "$0",
         "valueNote": "명세 대기",
         "exposure": "출시 전 · 번들 269.73KB · vitest 125 · Localization 카테고리 22개 실측 · LocaleGuard 무료",
-        "metric": "Layout QA · Polar €29 1회 + 무료 1페이지 · 라이선스 3대 · 다른 상품 키 차단(12-05)",
+        "metric": "Layout QA · Polar €29 1회 + 무료 1페이지 · 라이선스 3대 · 다른 상품 키 차단(12-05) · GitHub 비공개 framer-layout-qa 12-07",
         "status": "Polar 상품 미생성 → 키 활성화 잠금 · G1 실기 진단 대기",
         "tone": "zero",
         "gate": "Framer 데스크톱 G1 실기 6항목(클론 측정) → LocaleGuard 대응 결정 → 첫 결제"
