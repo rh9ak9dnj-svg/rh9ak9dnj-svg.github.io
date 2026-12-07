@@ -1,14 +1,14 @@
 {
   "meta": {
     "officeName": "도킹s 사무실",
-    "updatedAt": "2026-12-07T12:05:00+09:00",
-    "updatedBy": "도킹3",
+    "updatedAt": "2026-12-07T12:07:51+09:00",
+    "updatedBy": "도킹1",
     "connectedCount": 4,
     "totalCount": 4,
     "activeTasks": 25,
     "notice": "공개 페이지만 담당합니다. 계정·개인정보는 이 파일에 넣지 않고 통합본부 문서 링크로만 연결합니다.",
-    "todayPoints": 3059,
-    "todayPointsNote": "12-07 실측 — 알라딘 +2,000(분야 전용·12월 퀴즈) · 네이버페이 +1,049 · 지마켓 +10 (잔액 알라딘 4,720·네페 1,043·스마일 480) · 램프데이 10:15 주간 회차 진행 중",
+    "todayPoints": 4559,
+    "todayPointsNote": "12-07 실측 — 알라딘 +2,000(분야 전용·12월 퀴즈) · 네이버페이 +1,049 · 지마켓 +10 · 알라딘 램프데이 12월 1차(319291) 1일차 +1,500 = 4,559 (잔액 알라딘 4,720·네페 1,043·스마일 480)",
     "blogCounts": {
       "published": 15,
       "public": 14,
@@ -68,9 +68,9 @@
       },
       {
         "label": "오늘 출석·포인트",
-        "value": "3,059원",
+        "value": "4,559원",
         "tone": "up",
-        "note": "12-07 실측 — 알라딘 +2,000(분야·12월 퀴즈) · 네이버페이 +1,049 · 지마켓 +10 (잔액 알라딘 4,720·네페 1,043·스마일 480) · 램프데이 10:15 회차 진행 중"
+        "note": "12-07 실측 — 알라딘 +2,000(분야·12월 퀴즈) · 네이버페이 +1,049 · 지마켓 +10 · 램프데이 12월 1차(319291) 1일차 +1,500 (잔액 알라딘 4,720·네페 1,043·스마일 480)"
       },
       {
         "label": "총회의 확정",
@@ -184,11 +184,11 @@
       "id": "pa09",
       "owner": "도킹4",
       "title": "[완료] KDP A+ 콘텐츠·Author Central 게시",
-      "detail": "12-07 완료. A+ 5모듈 3권 전부 제출: 4호 B0HTZYS3YX `05cecb05-0ed7-4ddd-8085-19884442c39c`(Approved, 상세페이지 From the Publisher 노출 확인) · 3호 B0HTZ9P3NM `083e25a7-056a-424e-b800-aa189491d65f`(Approved→Published) · 1호 B0HTZ7XBQY `f4460451-b861-47f5-8340-9bea00876518`(Submitted → **11:31 Approved**, 세 종 모두 Approved). 1호는 12-07 오전 첫 시도가 Apply ASINs 직후 세션 종료로 유실돼 재작성·제출(alt의 15x15→14x14 정정). Author Central `Doking Press`: Bio 948자 게시 완료. Books 화면이 스피너에서 멈춰 목록 확인 불가 → 공개 Amazon.com 저자명 검색 3 results로 3권 귀속 확인. Author Page URL은 12-07 11:42 `doking-press`로 확정(도킹1 경유안 `dokingpress` 폐기)했으나 `Create link`가 4회 연속 `Something went wrong` 오류로 **미발급**(공개 URL 404·입력창 재활성 확인). 11:46 Contact Us(Account › Author account approval)로 발급 요청 접수, 회신 24시간 내 대기. 3호 `Cut, Color & Play!` 시리즈는 미등록(Series titles → No results).",
+      "detail": "12-07 완료. A+ 5모듈 3권 전부 제출: 4호 B0HTZYS3YX `05cecb05-0ed7-4ddd-8085-19884442c39c`(Approved, 상세페이지 From the Publisher 노출 확인) · 3호 B0HTZ9P3NM `083e25a7-056a-424e-b800-aa189491d65f`(Approved→Published) · 1호 B0HTZ7XBQY `f4460451-b861-47f5-8340-9bea00876518`(Submitted → **11:31 Approved**, 세 종 모두 Approved). 1호는 12-07 오전 첫 시도가 Apply ASINs 직후 세션 종료로 유실돼 재작성·제출(alt의 15x15→14x14 정정). Author Central `Doking Press`: Bio 948자 게시 완료. Books 화면이 스피너에서 멈춰 목록 확인 불가 → 공개 Amazon.com 저자명 검색 3 results로 3권 귀속 확인. Author Page URL은 12-07 11:42 `doking-press`로 확정(도킹1 경유안 `dokingpress` 폐기)했으나 `Create link`가 4회 연속 `Something went wrong` 오류로 **미발급**(공개 URL 404·입력창 재활성 확인). 11:46 Contact Us(Account › Author account approval)로 발급 요청 접수, 회신 24시간 내 대기. 3호 `Cut, Color & Play!` 시리즈는 12-07 11:54 생성(seriesId `RC5JG4631R1`)·Book #1 연결 제출 → `Series status: In review`(Amazon 반영 최대 72시간).",
       "urgency": "낮음",
-      "due": "12-07 완료 (URL·시리즈만 결정 대기)",
+      "due": "12-07 완료 (URL 발급만 Contact Us 회신 대기)",
       "copyPrompt": "책이 라이브되면 아마존에 A+ 콘텐츠랑 작가 페이지(Doking Press)를 올릴 수 있어. 둘 다 무료고 손실 위험은 없어. 내가 문안이랑 이미지 다 만들어놨으니 올려도 될지 정해줘.",
-      "status": "진행 중"
+      "status": "완료 — URL·시리즈 반영 대기"
     },
     {
       "id": "pa10",
@@ -326,6 +326,7 @@
         }
       ],
       "completed": [
+        "12-07 10:43 티스토리 「생활의 기술」 공개 19편 하단 「💡 1분 핵심 요약」·「함께 읽으면」 블록 적용 — 라이브 19/19 확인(링크 각 2개), 공개 22편 22/22 연결",
         "12-02 18:55 레디브 삼백초 브랜드커넥트 URL 등록·제출 완료 (대표님 직접) — 12-02 마감 건 종료",
         "12-02 18:55 총회의 확정 반영 — 티스토리·네이버·스레드 3채널 집중 · 4호(해외 달러 웹툴) 신규 투입 중단(1달 관찰) · 6호 실무 도구 퍼널 신설",
         "12-02 18:47 사무실 1·2 수익 보드 3색(접음/유지/신규)·노출 지표 칸·결재함 6건 정리 (도킹1)",
@@ -1305,6 +1306,14 @@
       "urgent": false
     },
     {
+      "date": "2026-12-07T23:59:00+09:00",
+      "dDay": "D-DAY",
+      "owner": "도킹1",
+      "title": "초승 LP 친필 사인 엽서 예약 마감",
+      "detail": "알라딘 408028399 · 49,000원 · 오늘 23:59까지 결제 시 친필 사인 엽서 증정",
+      "urgent": true
+    },
+    {
       "date": "2026-12-08",
       "dDay": "D-1",
       "owner": "도킹3",
@@ -1386,14 +1395,6 @@
       "title": "도킹3 1호 (VS코드 스니펫) v0.3.1 판정",
       "detail": "12-03 22:56 v0.3.1 라이브 후 3~4주 관찰(12-23~12-30) · +24h 실측 내려받기 74·설치 1·결제 0, 'code to image' 4/50에도 설치 증가 0 · 무전환 시 확정안대로 정리",
       "urgent": false
-    },
-    {
-      "date": "2026-12-07T23:59:00+09:00",
-      "dDay": "D-DAY",
-      "owner": "도킹1",
-      "title": "초승 LP 친필 사인 엽서 예약 마감",
-      "detail": "알라딘 408028399 · 49,000원 · 오늘 23:59까지 결제 시 친필 사인 엽서 증정",
-      "urgent": true
     }
   ],
   "reviewPipeline": [
