@@ -1,0 +1,297 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Layout QA — find the translations that break your Framer layout</title>
+<meta name="description" content="Layout QA is a Framer plugin that measures translated text in your real layout, flags overflow, clipping, line-limit and parent-escape breaks, and fixes them in one click. Free one page per project; Pro €29 one-time for three devices.">
+<link rel="canonical" href="https://rh9ak9dnj-svg.github.io/layoutqa/">
+<meta name="robots" content="index,follow">
+<meta name="theme-color" content="#1b1f2a">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Layout QA — translation QA for Framer">
+<meta property="og:description" content="Measure translated text where it actually lives, catch the four ways a translation breaks a layout, fix it in one click. Free one page per project; Pro €29 one-time for three devices.">
+<meta property="og:url" content="https://rh9ak9dnj-svg.github.io/layoutqa/">
+<style>
+  :root{
+    color-scheme:light dark;
+    --ink:#12151c; --body:#2b303b; --muted:#5b6270; --line:#e3e5e9; --bg:#fff;
+    --card:#f7f8fa; --accent:#1a5fd0; --accent-ink:#fff;
+    --ok:#127a4b; --warn:#8a5a00; --bad:#a8321f;
+  }
+  @media (prefers-color-scheme:dark){
+    :root{
+      --ink:#eef0f4; --body:#c3c8d1; --muted:#8d95a1; --line:#252b33; --bg:#0f1216;
+      --card:#151a21; --accent:#7fb0ff; --accent-ink:#0b1220;
+      --ok:#6fd6a5; --warn:#e6be74; --bad:#f09383;
+    }
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;background:var(--bg);color:var(--body);
+    font:16px/1.65 system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif}
+  a{color:var(--accent)}
+  h1,h2,h3{color:var(--ink);line-height:1.22;letter-spacing:-.01em}
+  h1{font-size:clamp(30px,5vw,50px);margin:.35em 0 .4em}
+  h2{font-size:clamp(22px,3vw,30px);margin:0 0 10px}
+  h3{font-size:18px;margin:0 0 6px}
+  p{margin:0 0 14px}
+  .wrap{max-width:1000px;margin:0 auto;padding:0 20px}
+
+  header.site{border-bottom:1px solid var(--line);position:sticky;top:0;background:var(--bg);z-index:5}
+  .head{display:flex;align-items:center;gap:18px;min-height:62px;flex-wrap:wrap}
+  .brand{display:flex;align-items:center;gap:10px;font-weight:700;color:var(--ink);text-decoration:none}
+  .mark{width:28px;height:28px;border-radius:7px;background:var(--ink);color:var(--bg);
+    display:grid;place-items:center;font-size:15px;font-weight:800}
+  nav{margin-left:auto;display:flex;gap:18px;flex-wrap:wrap;font-size:14.5px}
+  nav a{color:var(--body);text-decoration:none}
+  nav a:hover{color:var(--accent)}
+
+  .hero{padding:64px 0 40px;border-bottom:1px solid var(--line);
+    background:linear-gradient(180deg,var(--card),transparent)}
+  .kicker{display:inline-flex;align-items:center;gap:8px;font-size:13.5px;font-weight:600;
+    color:var(--muted);border:1px solid var(--line);border-radius:999px;padding:4px 12px;background:var(--bg)}
+  .lede{font-size:clamp(17px,2.1vw,20px);color:var(--body);max-width:62ch}
+  .cta{display:flex;gap:12px;flex-wrap:wrap;margin:26px 0 10px}
+  .btn{display:inline-block;padding:12px 20px;border-radius:10px;text-decoration:none;
+    font-weight:650;font-size:16px;border:1px solid transparent}
+  .btn.primary{background:var(--accent);color:var(--accent-ink)}
+  .btn.ghost{border-color:var(--line);color:var(--ink);background:var(--bg)}
+  .fine{font-size:13.5px;color:var(--muted);margin:0}
+
+  section{padding:52px 0;border-bottom:1px solid var(--line)}
+  section:last-of-type{border-bottom:0}
+
+  .grid{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));margin-top:22px}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:18px 18px 14px}
+  .card p{margin:0;font-size:14.8px;color:var(--body)}
+  .tag{display:inline-block;font:600 11.5px/1.6 ui-monospace,SFMono-Regular,Menlo,monospace;
+    color:var(--muted);letter-spacing:.02em}
+
+  ol.steps{list-style:none;counter-reset:s;padding:0;margin:22px 0 0;display:grid;gap:18px}
+  ol.steps li{counter-increment:s;position:relative;padding-left:44px}
+  ol.steps li::before{content:counter(s);position:absolute;left:0;top:-2px;width:30px;height:30px;
+    border-radius:50%;background:var(--ink);color:var(--bg);font-weight:700;display:grid;place-items:center;font-size:14px}
+
+  /* Illustration of the Scan tab */
+  .mock{border:1px solid var(--line);border-radius:14px;overflow:hidden;background:var(--bg);margin-top:6px}
+  .mock-bar{display:flex;gap:6px;align-items:center;padding:10px 14px;border-bottom:1px solid var(--line);
+    background:var(--card);font:600 12.5px/1.4 ui-monospace,SFMono-Regular,Menlo,monospace;color:var(--muted)}
+  .dot{width:9px;height:9px;border-radius:50%;background:var(--line)}
+  .mock-body{padding:14px}
+  table{width:100%;border-collapse:collapse;font-size:14.2px}
+  th,td{text-align:left;padding:9px 10px;border-bottom:1px solid var(--line);vertical-align:top}
+  th{font-size:12px;text-transform:uppercase;letter-spacing:.04em;color:var(--muted);font-weight:600}
+  tr:last-child td{border-bottom:0}
+  .v{font-weight:650;white-space:nowrap}
+  .v.ok{color:var(--ok)} .v.warn{color:var(--warn)} .v.bad{color:var(--bad)}
+
+  .price{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));margin-top:22px}
+  .plan{border:1px solid var(--line);border-radius:14px;padding:22px;background:var(--card)}
+  .plan.pro{border-color:var(--accent);box-shadow:0 1px 0 var(--accent)}
+  .amount{font-size:38px;font-weight:750;color:var(--ink);line-height:1.1;margin:6px 0 2px}
+  .amount small{font-size:14px;font-weight:500;color:var(--muted)}
+  ul{list-style:none;padding:0;margin:14px 0 0}
+  li{padding-left:22px;position:relative;margin:0 0 8px;font-size:14.8px}
+  li::before{content:"✓";position:absolute;left:0;top:0;color:var(--ok);font-weight:700}
+  li.no::before{content:"–";color:var(--muted)}
+
+  details{border:1px solid var(--line);border-radius:10px;padding:12px 16px;margin:0 0 10px;background:var(--card)}
+  details summary{cursor:pointer;font-weight:650;color:var(--ink)}
+  details p{margin:10px 0 0;font-size:14.8px}
+
+  footer{padding:40px 0 60px;font-size:14px;color:var(--muted)}
+  footer a{color:var(--body)}
+  .footlinks{display:flex;gap:18px;flex-wrap:wrap;margin:0 0 14px}
+  .small{font-size:13px}
+</style>
+</head>
+<body>
+<header class="site">
+  <div class="wrap head">
+    <a class="brand" href="./"><span class="mark" aria-hidden="true">⌗</span> Layout QA</a>
+    <nav aria-label="Main">
+      <a href="#catches">What it catches</a>
+      <a href="#how">How it works</a>
+      <a href="#pricing">Pricing</a>
+      <a href="#faq">FAQ</a>
+      <a href="privacy.html">Privacy</a>
+      <a href="terms.html">Terms</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <div class="hero">
+    <div class="wrap">
+      <span class="kicker">Framer plugin · translation QA</span>
+      <h1>Find the translations that break your Framer layout — before your users do.</h1>
+      <p class="lede">Layout QA opens inside Framer, takes the translated text you already have, and measures it against your real page: layer widths, fixed heights, line limits and parent frames. Where a translation would overflow, clip, wrap too far or escape its container, it says so — and fixes it in one click.</p>
+      <div class="cta">
+        <a class="btn primary" href="https://buy.polar.sh/polar_cl_zSXmlQOf73MYFxgBH8MQJeXud6hTTq3rfxVgs1ZZDLh" rel="noopener">Get Layout QA Pro — €29</a>
+        <a class="btn ghost" href="#how">See how it measures</a>
+      </div>
+      <p class="fine">One-time payment · licence for 3 devices · free plan for one page per project · nothing about your design leaves your computer.</p>
+    </div>
+  </div>
+
+  <section id="catches">
+    <div class="wrap">
+      <h2>Four checks, on your layout rather than a guess</h2>
+      <p>Most of the problem is not translation — it is geometry. A German label is 30% longer, a Japanese line is taller, a fixed 48px button refuses both. Layout QA runs four narrow rules on the text layers you scan and records the evidence behind each verdict.</p>
+
+      <div class="grid">
+        <div class="card">
+          <span class="tag">overflow-x</span>
+          <h3>The text is wider than it may be</h3>
+          <p>A single line no longer fits the width it is allowed to occupy, so it wraps where the design never expected a break.</p>
+        </div>
+        <div class="card">
+          <span class="tag">clip-y</span>
+          <h3>The text needs more height than its box</h3>
+          <p>A fixed-height card or button cuts the second line off. The box does not grow with the translation, and the missing words do not come back.</p>
+        </div>
+        <div class="card">
+          <span class="tag">line-limit</span>
+          <h3>The text wraps beyond the line limit</h3>
+          <p>Truncation is set to two lines and the translation needs three, so the tail is silently dropped instead of shown.</p>
+        </div>
+        <div class="card">
+          <span class="tag">parent-escape</span>
+          <h3>The grown box leaves its parent</h3>
+          <p>The text grows past the content box of its parent and lands on top of what is next to it.</p>
+        </div>
+      </div>
+
+      <div class="grid" style="margin-top:16px">
+        <div class="card">
+          <h3>Text with no translation yet</h3>
+          <p>The scan matches your canvas text against Framer's localization source and reports how much matched, so the text still sitting in the source language — or out of sync with it — shows up instead of passing quietly.</p>
+        </div>
+        <div class="card">
+          <h3>Verdicts you can argue with</h3>
+          <p><span class="v bad">Confirmed</span> means a stable measurement on your canvas. <span class="v warn">Suspect</span> means the finding comes from font metrics alone. <span class="v ok">Passed</span> means the text fits. One-click fixes are offered on confirmed findings, with the before → after widths, heights and line counts.</p>
+        </div>
+        <div class="card">
+          <h3>Proof of the fix</h3>
+          <p>Change the width, the font size or the wording, and the scan re-measures that layer so you can see it moved from <em>confirmed</em> to <em>passed</em>. Export the whole run as CSV or Markdown.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="how">
+    <div class="wrap">
+      <h2>How it works</h2>
+      <p>Layout QA measures by cloning, not by estimating. It copies the text layer, sets your translation on the copy, lets Framer's own layout engine lay it out, and reads the rectangle that comes back — then throws the copy away. Nothing is uploaded and your page is only changed when you press a fix.</p>
+      <ol class="steps">
+        <li><strong>Pick a page or frame in Framer and press Scan.</strong> The plugin collects the text layers, their fonts, line heights, sizes, positions and localization groups.</li>
+        <li><strong>Get the findings with the numbers.</strong> Each one carries the rule it broke, the locale, the measured before and after, and how sure the plugin is.</li>
+        <li><strong>Fix in the plugin, or take the wording.</strong> Apply the suggested width, font size or shorter copy and re-measure, or copy the suggested wording into your translation source and fix it there.</li>
+      </ol>
+
+      <div class="mock" role="img" aria-label="Illustration of the Scan tab: three text layers with confirmed, suspect and passed verdicts">
+        <div class="mock-bar"><span class="dot"></span><span class="dot"></span><span class="dot"></span>&nbsp;&nbsp;Layout QA — Scan · Illustration</div>
+        <div class="mock-body">
+          <table>
+            <thead><tr><th>Layer</th><th>Locale</th><th>Rule</th><th>Before → after</th><th>Verdict</th></tr></thead>
+            <tbody>
+              <tr><td>Hero headline</td><td>de-DE</td><td>overflow-x</td><td>2 → 3 lines</td><td class="v bad">Confirmed</td></tr>
+              <tr><td>Pricing card button</td><td>fr-FR</td><td>clip-y</td><td>24 → 41 px high</td><td class="v bad">Confirmed</td></tr>
+              <tr><td>Footer note</td><td>ja-JP</td><td>line-limit</td><td>2 → 3 lines (limit 2)</td><td class="v warn">Suspect</td></tr>
+              <tr><td>Nav label</td><td>es-ES</td><td>—</td><td>fits</td><td class="v ok">Passed</td></tr>
+            </tbody>
+          </table>
+          <p class="fine" style="margin-top:10px">Illustration of the Scan tab, not a screenshot of your project.</p>
+        </div>
+      </div>
+
+      <p style="margin-top:22px"><strong>RTL is out of scope, on purpose.</strong> Framer switches direction with a per-locale <em>Site settings → Reverse layout</em> setting that a plugin cannot read or change, so Layout QA does not pretend to judge right-to-left languages and says so at the top of the report.</p>
+    </div>
+  </section>
+
+  <section id="pricing">
+    <div class="wrap">
+      <h2>Pricing</h2>
+      <p>A free plan that is useful on a real page, and one price for everything else. No subscription, no seat count to manage, no per-scan metering.</p>
+
+      <div class="price">
+        <div class="plan">
+          <span class="tag">Free</span>
+          <div class="amount">€0</div>
+          <p class="fine">One page per project</p>
+          <ul>
+            <li>Full scan of one page (re-scanning that page is always allowed)</li>
+            <li>All four checks and their verdicts</li>
+            <li>Suggested wording, copy unlimited</li>
+            <li>3 fixes applied on the canvas, as a taste</li>
+            <li class="no">Further pages, unlimited fixes</li>
+          </ul>
+        </div>
+        <div class="plan pro">
+          <span class="tag">Pro · one-time</span>
+          <div class="amount">€29 <small>· $32 USD where EUR is not offered</small></div>
+          <p class="fine">Licence for 3 devices, never expires</p>
+          <ul>
+            <li>Unlimited pages and frames in every project</li>
+            <li>Unlimited fixes, each re-measured</li>
+            <li>CSV and Markdown reports for the whole run</li>
+            <li>Works offline for 14 days between licence checks</li>
+            <li>Manage or release a device from the Licence tab</li>
+          </ul>
+          <p style="margin:18px 0 0"><a class="btn primary" href="https://buy.polar.sh/polar_cl_zSXmlQOf73MYFxgBH8MQJeXud6hTTq3rfxVgs1ZZDLh" rel="noopener">Buy Layout QA Pro</a></p>
+          <p class="fine" style="margin-top:10px">Checkout and payment are handled by Polar, the merchant of record. Your licence key arrives by email.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <h2>Questions</h2>
+
+      <details>
+        <summary>Does my design or my translation go anywhere?</summary>
+        <p>No. Scanning, measuring, fixing and report writing all happen inside the plugin, on your machine. The only network call is the licence check against Polar when Pro is activated or re-validated, and it carries the licence key, an organisation id and a device label — not your page. There is no account, no analytics and no telemetry. The <a href="privacy.html">privacy policy</a> lists exactly what leaves Framer.</p>
+      </details>
+
+      <details>
+        <summary>Which languages does it check?</summary>
+        <p>Any left-to-right locale you have in Framer. Right-to-left languages are not judged, because Framer switches their direction with a per-locale setting the plugin cannot read. Layout QA does not translate anything: you bring text that is already translated — by hand, by Framer's localization, or by a translation service — and the plugin measures how it sits in the layout.</p>
+      </details>
+
+      <details>
+        <summary>Why not just estimate with a text-expansion ratio?</summary>
+        <p>A ratio tells you German is longer. It does not tell you whether <em>this</em> button at <em>this</em> width with <em>this</em> font clips its second line. Layout QA sets the real translation on a clone of the layer and asks Framer's layout engine for the resulting rectangle, then separates findings that were measured that way (<em>confirmed</em>) from those that only font metrics could reach (<em>suspect</em>).</p>
+      </details>
+
+      <details>
+        <summary>Will it change my project?</summary>
+        <p>Only when you press a fix, and only the width, font size or text you chose to apply — and you can undo in Framer as usual. Measurement works on a temporary copy that is deleted after the check.</p>
+      </details>
+
+      <details>
+        <summary>What do I need to run it?</summary>
+        <p>The Framer desktop app, and the scanned page needs text layers and, for the translation check, Framer's localization set up. The plugin runs in Framer's plugin panel; there is nothing else to install.</p>
+      </details>
+
+      <details>
+        <summary>What if the licence does not work, or I want a refund?</summary>
+        <p>Write to <a href="mailto:rh9ak9dnj@gmail.com">rh9ak9dnj@gmail.com</a> with the email you bought with. If a key does not activate or the plugin does not run on your Framer version, we will fix it or arrange a refund through Polar. Digital purchases are supplied immediately, so the EU/UK 14-day right of withdrawal ends once the licence key is delivered and activated — the <a href="terms.html">terms and refund policy</a> set this out.</p>
+      </details>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="footlinks">
+      <a href="privacy.html">Privacy policy</a>
+      <a href="terms.html">Terms &amp; refund policy</a>
+      <a href="mailto:rh9ak9dnj@gmail.com">rh9ak9dnj@gmail.com</a>
+    </div>
+    <p class="small">Layout QA is an independent product. Framer and Polar are trademarks of their respective owners and are not affiliated with this plugin. Prices are shown in EUR; where EUR is not offered, Polar charges the organisation's base currency (USD $32 at the time of writing). Last updated 2026-12-07.</p>
+  </div>
+</footer>
+</body>
+</html>
