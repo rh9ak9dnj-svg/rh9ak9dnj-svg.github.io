@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Layout QA · mobile check frame</title>
+<meta name="robots" content="noindex,nofollow">
+<style>
+  html,body{margin:0;background:#2b2f36}
+  iframe{display:block;margin:0 auto;border:0;background:#fff}
+</style>
+</head>
+<body>
+<!-- Temporary same-origin harness: renders the landing page at iPhone widths so
+     the horizontal-scroll measurement is real, not a CSS guess. Deleted after
+     the check. -->
+<iframe id="w375" src="./index.html" width="375" height="812" title="375px frame"></iframe>
+<script>
+  const f = document.getElementById("w375");
+  f.addEventListener("load", () => {
+    const d = f.contentDocument.documentElement;
+    const out = { inner: f.contentWindow.innerWidth, scroll: d.scrollWidth, overflow: d.scrollWidth - f.contentWindow.innerWidth };
+    document.title = "375px overflow=" + out.overflow + "px";
+    const pre = document.createElement("pre");
+    pre.id = "result";
+    pre.textContent = JSON.stringify(out);
+    pre.style.cssText = "color:#fff;font:12px monospace;padding:6px;text-align:center";
+    document.body.appendChild(pre);
+  });
+</script>
+</body>
+</html>
