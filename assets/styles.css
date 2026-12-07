@@ -118,8 +118,8 @@ small { font-size: .86em; }
 .nav a { color: var(--ink-soft); text-decoration: none; font-size: .95rem; font-weight: 500; }
 .nav a:hover { color: var(--brand); }
 @media (max-width: 640px) {
-  .nav { gap: .9rem; }
-  .nav a { padding: .6rem 0; }   /* 44px-ish tap height on phones */
+  .nav { gap: .7rem; }
+  .nav a { padding: .6rem 0; white-space: nowrap; font-size: .9rem; }   /* 44px tap height without wrapping 'Transit pass' on 390px */
   .nav a:first-child { display: none; }
   .brand small { display: none; }
 }
