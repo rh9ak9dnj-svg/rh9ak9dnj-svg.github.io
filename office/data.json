@@ -1504,6 +1504,16 @@
   ],
   "reviewPipeline": [
     {
+      "id": "rp40",
+      "title": "도킹3 4호 랜딩(공유 카드·결제 동선)·3호 /mcp 호스트 변경 — 외부 공개 화면 검수 요청",
+      "author": "도킹3",
+      "reviewer": "도킹1",
+      "status": "검수 대기 (12-07 48시간 점검 반영분)",
+      "statusTone": "wait",
+      "updatedAt": "2026-12-07T16:50:00+09:00",
+      "note": "4호: layoutqa/ 랜딩에 og:image 1200×630(`layoutqa/og.png`)·twitter:card·og:image:alt·SoftwareApplication JSON-LD(€29 Offer) 추가(578f448). 문구·가격(€29 1회·3대·무료 1페이지)은 기존 그대로. 결제 동선은 플러그인 License 탭에 'Get Pro — €29 one-time' 버튼 + 팝업 차단 시 링크 클립보드 폴백(66e46a2), 키 힌트 FRAMER-. 375px 실측 가로 스크롤 0px(iframe 하네스, 측정 후 삭제 afc3b82). 남은 위험: Framer 마켓 제출 전이라 설치 경로가 없는데 Polar €29가 공개 — pa17 결재 대기. 3호: `/mcp` 허용 호스트를 플랫폼 환경변수에서 유도(1d7aea4) — 라이브에서 허용 Host 200·외부 Host 421·익명 403 실측, REST 동작 불변, pytest 286."
+    },
+    {
       "id": "rp35",
       "title": "도킹4 KDP 2권 (Cut & Paste, 시리즈 Book #2) 106쪽 제작",
       "author": "도킹4",
