@@ -1,7 +1,7 @@
 {
   "meta": {
     "officeName": "도킹s 사무실",
-    "updatedAt": "2026-12-07T11:31:00+09:00",
+    "updatedAt": "2026-12-07T11:48:00+09:00",
     "updatedBy": "도킹4",
     "connectedCount": 4,
     "totalCount": 4,
@@ -22,7 +22,7 @@
         "label": "KDP A+ 3종·Author Central",
         "value": "A+ 3종 Approved",
         "tone": "up",
-        "note": "12-07 A+ 콘텐츠 3권 전부 제출 완료 — 4호 B0HTZYS3YX(05cecb05…, Approved·상세페이지 From the Publisher 노출 확인) · 3호 B0HTZ9P3NM(083e25a7…, Approved→Published) · 1호 B0HTZ7XBQY(f4460451…, Submitted → 11:31 Approved). 1호는 이전 세션 유실분을 b1_*.png 5종으로 재작성해 제출. Author Central `Doking Press` Bio 948자 게시 완료. 1·3호 백엔드 키워드 각 3·4칸 교체 후 재출간(Live·Updates in review). 남은 결정: Author Page URL(1회 한정 공개 주소)·3호 시리즈 등록."
+        "note": "12-07 A+ 콘텐츠 3권 전부 제출 완료 — 4호 B0HTZYS3YX(05cecb05…, Approved·상세페이지 From the Publisher 노출 확인) · 3호 B0HTZ9P3NM(083e25a7…, Approved→Published) · 1호 B0HTZ7XBQY(f4460451…, Submitted → 11:31 Approved). 1호는 이전 세션 유실분을 b1_*.png 5종으로 재작성해 제출. Author Central `Doking Press` Bio 948자 게시 완료. 1·3호 백엔드 키워드 각 3·4칸 교체 후 재출간(Live·Updates in review). Author Page URL은 `doking-press`로 확정(12-07 11:42)했으나 Author Central 생성 오류(4회)로 **미발급** — 11:46 `Contact Us`로 발급 요청 접수, 회신 24시간 내 대기. 남은 결정: 3호 시리즈 등록."
       },
       {
         "label": "1호 v0.3.2 단수형 라이브",
@@ -184,7 +184,7 @@
       "id": "pa09",
       "owner": "도킹4",
       "title": "[완료] KDP A+ 콘텐츠·Author Central 게시",
-      "detail": "12-07 완료. A+ 5모듈 3권 전부 제출: 4호 B0HTZYS3YX `05cecb05-0ed7-4ddd-8085-19884442c39c`(Approved, 상세페이지 From the Publisher 노출 확인) · 3호 B0HTZ9P3NM `083e25a7-056a-424e-b800-aa189491d65f`(Approved→Published) · 1호 B0HTZ7XBQY `f4460451-b861-47f5-8340-9bea00876518`(Submitted → **11:31 Approved**, 세 종 모두 Approved). 1호는 12-07 오전 첫 시도가 Apply ASINs 직후 세션 종료로 유실돼 재작성·제출(alt의 15x15→14x14 정정). Author Central `Doking Press`: Bio 948자 게시 완료. Books 화면이 스피너에서 멈춰 목록 확인 불가 → 공개 Amazon.com 저자명 검색 3 results로 3권 귀속 확인. Author Page URL은 `Create link`가 1회 한정 공개 주소라 대표님 결정 대기(추천 `doking-press`). 3호 `Cut, Color & Play!` 시리즈는 미등록(Series titles → No results).",
+      "detail": "12-07 완료. A+ 5모듈 3권 전부 제출: 4호 B0HTZYS3YX `05cecb05-0ed7-4ddd-8085-19884442c39c`(Approved, 상세페이지 From the Publisher 노출 확인) · 3호 B0HTZ9P3NM `083e25a7-056a-424e-b800-aa189491d65f`(Approved→Published) · 1호 B0HTZ7XBQY `f4460451-b861-47f5-8340-9bea00876518`(Submitted → **11:31 Approved**, 세 종 모두 Approved). 1호는 12-07 오전 첫 시도가 Apply ASINs 직후 세션 종료로 유실돼 재작성·제출(alt의 15x15→14x14 정정). Author Central `Doking Press`: Bio 948자 게시 완료. Books 화면이 스피너에서 멈춰 목록 확인 불가 → 공개 Amazon.com 저자명 검색 3 results로 3권 귀속 확인. Author Page URL은 12-07 11:42 `doking-press`로 확정(도킹1 경유안 `dokingpress` 폐기)했으나 `Create link`가 4회 연속 `Something went wrong` 오류로 **미발급**(공개 URL 404·입력창 재활성 확인). 11:46 Contact Us(Account › Author account approval)로 발급 요청 접수, 회신 24시간 내 대기. 3호 `Cut, Color & Play!` 시리즈는 미등록(Series titles → No results).",
       "urgency": "낮음",
       "due": "12-07 완료 (URL·시리즈만 결정 대기)",
       "copyPrompt": "책이 라이브되면 아마존에 A+ 콘텐츠랑 작가 페이지(Doking Press)를 올릴 수 있어. 둘 다 무료고 손실 위험은 없어. 내가 문안이랑 이미지 다 만들어놨으니 올려도 될지 정해줘.",
