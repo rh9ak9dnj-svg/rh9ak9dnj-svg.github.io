@@ -1,7 +1,7 @@
 {
   "meta": {
     "officeName": "도킹s 사무실",
-    "updatedAt": "2026-12-07T11:30:00+09:00",
+    "updatedAt": "2026-12-07T11:31:00+09:00",
     "updatedBy": "도킹4",
     "connectedCount": 4,
     "totalCount": 4,
@@ -20,9 +20,9 @@
     "highlights": [
       {
         "label": "KDP A+ 3종·Author Central",
-        "value": "A+ 2종 Published · 1종 심사중",
+        "value": "A+ 3종 Approved",
         "tone": "up",
-        "note": "12-07 A+ 콘텐츠 3권 전부 제출 완료 — 4호 B0HTZYS3YX(05cecb05…, Approved·상세페이지 From the Publisher 노출 확인) · 3호 B0HTZ9P3NM(083e25a7…, Approved→Published) · 1호 B0HTZ7XBQY(f4460451…, Submitted·최대 7일). 1호는 이전 세션 유실분을 b1_*.png 5종으로 재작성해 제출. Author Central `Doking Press` Bio 948자 게시 완료. 1·3호 백엔드 키워드 각 3·4칸 교체 후 재출간(Live·Updates in review). 남은 결정: Author Page URL(1회 한정 공개 주소)·3호 시리즈 등록."
+        "note": "12-07 A+ 콘텐츠 3권 전부 제출 완료 — 4호 B0HTZYS3YX(05cecb05…, Approved·상세페이지 From the Publisher 노출 확인) · 3호 B0HTZ9P3NM(083e25a7…, Approved→Published) · 1호 B0HTZ7XBQY(f4460451…, Submitted → 11:31 Approved). 1호는 이전 세션 유실분을 b1_*.png 5종으로 재작성해 제출. Author Central `Doking Press` Bio 948자 게시 완료. 1·3호 백엔드 키워드 각 3·4칸 교체 후 재출간(Live·Updates in review). 남은 결정: Author Page URL(1회 한정 공개 주소)·3호 시리즈 등록."
       },
       {
         "label": "1호 v0.3.2 단수형 라이브",
@@ -184,7 +184,7 @@
       "id": "pa09",
       "owner": "도킹4",
       "title": "[완료] KDP A+ 콘텐츠·Author Central 게시",
-      "detail": "12-07 완료. A+ 5모듈 3권 전부 제출: 4호 B0HTZYS3YX `05cecb05-0ed7-4ddd-8085-19884442c39c`(Approved, 상세페이지 From the Publisher 노출 확인) · 3호 B0HTZ9P3NM `083e25a7-056a-424e-b800-aa189491d65f`(Approved→Published) · 1호 B0HTZ7XBQY `f4460451-b861-47f5-8340-9bea00876518`(Submitted, 최대 7일). 1호는 12-07 오전 첫 시도가 Apply ASINs 직후 세션 종료로 유실돼 재작성·제출(alt의 15x15→14x14 정정). Author Central `Doking Press`: Bio 948자 게시 완료. Books 화면이 스피너에서 멈춰 목록 확인 불가 → 공개 Amazon.com 저자명 검색 3 results로 3권 귀속 확인. Author Page URL은 `Create link`가 1회 한정 공개 주소라 대표님 결정 대기(추천 `doking-press`). 3호 `Cut, Color & Play!` 시리즈는 미등록(Series titles → No results).",
+      "detail": "12-07 완료. A+ 5모듈 3권 전부 제출: 4호 B0HTZYS3YX `05cecb05-0ed7-4ddd-8085-19884442c39c`(Approved, 상세페이지 From the Publisher 노출 확인) · 3호 B0HTZ9P3NM `083e25a7-056a-424e-b800-aa189491d65f`(Approved→Published) · 1호 B0HTZ7XBQY `f4460451-b861-47f5-8340-9bea00876518`(Submitted → **11:31 Approved**, 세 종 모두 Approved). 1호는 12-07 오전 첫 시도가 Apply ASINs 직후 세션 종료로 유실돼 재작성·제출(alt의 15x15→14x14 정정). Author Central `Doking Press`: Bio 948자 게시 완료. Books 화면이 스피너에서 멈춰 목록 확인 불가 → 공개 Amazon.com 저자명 검색 3 results로 3권 귀속 확인. Author Page URL은 `Create link`가 1회 한정 공개 주소라 대표님 결정 대기(추천 `doking-press`). 3호 `Cut, Color & Play!` 시리즈는 미등록(Series titles → No results).",
       "urgency": "낮음",
       "due": "12-07 완료 (URL·시리즈만 결정 대기)",
       "copyPrompt": "책이 라이브되면 아마존에 A+ 콘텐츠랑 작가 페이지(Doking Press)를 올릴 수 있어. 둘 다 무료고 손실 위험은 없어. 내가 문안이랑 이미지 다 만들어놨으니 올려도 될지 정해줘.",
@@ -628,7 +628,7 @@
         {
           "title": "도킹4 1호 (아마존 책 1호)",
           "kind": "waiting",
-          "note": "v3 최종본 122쪽 · 도킹1 최종 교차 검수 합격(P0/P1 0) · KDP 등록: 상세(제목·부제·설명·키워드 7·카테고리 2)·무료 ISBN·8.5x11 흑백·무블리드·매트·내지·표지 업로드·프리뷰어 오류 0 승인·정가 $13.99 입력 → 초안 저장 · 출판은 계정 정보(2단계 인증·세금·정산) 미완료로 잠김 · 12-03 23:42 확인: 2단계 인증(SMS, 끝자리 698) 등록·정산 계좌(국내은행 ****899) 연결 완료, 세금 인터뷰(W-8BEN)만 Incomplete로 남아 Publish 잠김 · 12-04 00:11 출판 제출 완료 → Paperback 'In review'($13.99, 자동 환산가 그대로) · 심사 통과 시 라이브(최대 72시간, 저콘텐츠 최대 10영업일) · **12-07 백엔드 키워드 4칸 교체·재출간**(Live·Updates in review): 1 `puzzle gifts for assisted living` / 2 `easy puzzles for tired eyes` / 6 `large type puzzle gift for mom dad` / 7 `brain games for elderly adults` — 제목·부제·카테고리 중복 제거(§8-2), 50자 이내, 나머지 3칸 유지. · **12-07 A+ 5모듈 제출 완료** — Content `f4460451-b861-47f5-8340-9bea00876518`, ASIN B0HTZ7XBQY, 상태 Submitted/Awaiting approval(최대 7일). 이전 세션에서 저장 없이 유실된 건을 b1_*.png 5종·문서 §4-2로 재작성(헤더 alt 15x15→14x14 정정). 증빙 browser/aplus1_submitted_2026-12-07-2026-12-07-112031.png."
+          "note": "v3 최종본 122쪽 · 도킹1 최종 교차 검수 합격(P0/P1 0) · KDP 등록: 상세(제목·부제·설명·키워드 7·카테고리 2)·무료 ISBN·8.5x11 흑백·무블리드·매트·내지·표지 업로드·프리뷰어 오류 0 승인·정가 $13.99 입력 → 초안 저장 · 출판은 계정 정보(2단계 인증·세금·정산) 미완료로 잠김 · 12-03 23:42 확인: 2단계 인증(SMS, 끝자리 698) 등록·정산 계좌(국내은행 ****899) 연결 완료, 세금 인터뷰(W-8BEN)만 Incomplete로 남아 Publish 잠김 · 12-04 00:11 출판 제출 완료 → Paperback 'In review'($13.99, 자동 환산가 그대로) · 심사 통과 시 라이브(최대 72시간, 저콘텐츠 최대 10영업일) · **12-07 백엔드 키워드 4칸 교체·재출간**(Live·Updates in review): 1 `puzzle gifts for assisted living` / 2 `easy puzzles for tired eyes` / 6 `large type puzzle gift for mom dad` / 7 `brain games for elderly adults` — 제목·부제·카테고리 중복 제거(§8-2), 50자 이내, 나머지 3칸 유지. · **12-07 A+ 5모듈 제출 완료** — Content `f4460451-b861-47f5-8340-9bea00876518`, ASIN B0HTZ7XBQY, 상태 Submitted → **11:31 Approved**(목록 `aplus_manager_all3_approved_2026-12-07-2026-12-07-113100.png`). 이전 세션에서 저장 없이 유실된 건을 b1_*.png 5종·문서 §4-2로 재작성(헤더 alt 15x15→14x14 정정). 증빙 browser/aplus1_submitted_2026-12-07-2026-12-07-112031.png."
         },
         {
           "title": "도킹4 2호 (크리에이티브 패브리카)",
