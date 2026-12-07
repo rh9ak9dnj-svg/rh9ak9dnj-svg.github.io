@@ -85,7 +85,7 @@
     // Verdict
     if (!r.days) {
       els.verdict.textContent = 'Tell us how long you are staying';
-      els.verdictNote.textContent = 'Enter the nights you will spend in Seoul and roughly how many rides a day you will take.';
+      els.verdictNote.textContent = 'Enter the days you will be riding in Seoul and roughly how many rides a day you will take.';
       els.saveLabel.textContent = 'Difference';
       els.saveAmount.textContent = '—';
     } else if (r.verdict === 'pass') {
