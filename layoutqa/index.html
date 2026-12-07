@@ -30,8 +30,7 @@
   "applicationCategory": "DesignApplication",
   "operatingSystem": "macOS, Windows (Framer desktop)",
   "url": "https://rh9ak9dnj-svg.github.io/layoutqa/",
-  "description": "Framer plugin that measures translated text in the real layout, flags overflow, clipping, line-limit and parent-escape breaks, and fixes them in one click.",
-  "offers": { "@type": "Offer", "price": "29", "priceCurrency": "EUR", "availability": "https://schema.org/InStock", "url": "https://buy.polar.sh/polar_cl_zSXmlQOf73MYFxgBH8MQJeXud6hTTq3rfxVgs1ZZDLh" }
+  "description": "Framer plugin that measures translated text in the real layout, flags overflow, clipping, line-limit and parent-escape breaks, and fixes them in one click. In review with the Framer Marketplace; not on sale yet."
 }
 </script>
 <style>
@@ -79,6 +78,11 @@
     font-weight:650;font-size:16px;border:1px solid transparent}
   .btn.primary{background:var(--accent);color:var(--accent-ink)}
   .btn.ghost{border-color:var(--line);color:var(--ink);background:var(--bg)}
+  .btn.soon{border:1px dashed var(--line);color:var(--muted);background:var(--card);cursor:default}
+
+  .notice{border-bottom:1px solid var(--line);background:var(--card);font-size:14px;line-height:1.5;color:var(--body)}
+  .notice .wrap{padding-top:10px;padding-bottom:10px}
+  .notice strong{color:var(--ink)}
   .fine{font-size:13.5px;color:var(--muted);margin:0}
 
   section{padding:52px 0;border-bottom:1px solid var(--line)}
@@ -135,6 +139,9 @@
 </style>
 </head>
 <body>
+<div class="notice" role="status">
+  <div class="wrap"><strong>Not on sale yet.</strong> Layout QA is in review with the Framer Marketplace. No checkout is open, so nothing can be bought here until it is listed — the prices below are what it will cost on release.</div>
+</div>
 <header class="site">
   <div class="wrap head">
     <a class="brand" href="./"><span class="mark" aria-hidden="true">⌗</span> Layout QA</a>
@@ -156,10 +163,10 @@
       <h1>Find the translations that break your Framer layout — before your users do.</h1>
       <p class="lede">Layout QA opens inside Framer, takes the translated text you already have, and measures it against your real page: layer widths, fixed heights, line limits and parent frames. Where a translation would overflow, clip, wrap too far or escape its container, it says so — and fixes it in one click.</p>
       <div class="cta">
-        <a class="btn primary" href="https://buy.polar.sh/polar_cl_zSXmlQOf73MYFxgBH8MQJeXud6hTTq3rfxVgs1ZZDLh" rel="noopener">Get Layout QA Pro — €29</a>
+        <span class="btn soon" aria-disabled="true">Coming soon — pending Framer Marketplace review</span>
         <a class="btn ghost" href="#how">See how it measures</a>
       </div>
-      <p class="fine">One-time payment · licence for 3 devices · free plan for one page per project · nothing about your design leaves your computer.</p>
+      <p class="fine">€29 one-time on release · licence for 3 devices · free plan for one page per project · nothing about your design leaves your computer.</p>
     </div>
   </div>
 
@@ -241,6 +248,7 @@
   <section id="pricing">
     <div class="wrap">
       <h2>Pricing</h2>
+      <p>Planned prices — the plugin is still in review with the Framer Marketplace, so this is what it will cost once it is listed, not something you can buy today.</p>
       <p>A free plan that is useful on a real page, and one price for everything else. No subscription, no seat count to manage, no per-scan metering.</p>
 
       <div class="price">
@@ -267,8 +275,8 @@
             <li>Works offline for 14 days between licence checks</li>
             <li>Manage or release a device from the Licence tab</li>
           </ul>
-          <p style="margin:18px 0 0"><a class="btn primary" href="https://buy.polar.sh/polar_cl_zSXmlQOf73MYFxgBH8MQJeXud6hTTq3rfxVgs1ZZDLh" rel="noopener">Buy Layout QA Pro</a></p>
-          <p class="fine" style="margin-top:10px">Checkout and payment are handled by Polar, the merchant of record. Your licence key arrives by email.</p>
+          <p style="margin:18px 0 0"><span class="btn soon" aria-disabled="true">Coming soon — in Framer Marketplace review</span></p>
+          <p class="fine" style="margin-top:10px"><a href="mailto:rh9ak9dnj@gmail.com?subject=Tell%20me%20when%20Layout%20QA%20is%20live">Email me when it's live</a>. Checkout opens at launch and is handled by Polar, the merchant of record; your licence key arrives by email.</p>
         </div>
       </div>
     </div>
@@ -277,6 +285,11 @@
   <section id="faq">
     <div class="wrap">
       <h2>Questions</h2>
+
+      <details>
+        <summary>Can I buy it now?</summary>
+        <p>Not yet. Layout QA is waiting for the Framer Marketplace review, so there is no checkout and nothing can be purchased — here or anywhere else. Check back, or <a href="mailto:rh9ak9dnj@gmail.com?subject=Tell%20me%20when%20Layout%20QA%20is%20live">email us</a> and we will tell you when it is live. Once it is listed, the free plan is available inside the plugin and Pro (€29 one-time, 3 devices) is bought through Polar, the merchant of record.</p>
+      </details>
 
       <details>
         <summary>Does my design or my translation go anywhere?</summary>
