@@ -78,7 +78,13 @@
   .mock-bar{display:flex;gap:6px;align-items:center;padding:10px 14px;border-bottom:1px solid var(--line);
     background:var(--card);font:600 12.5px/1.4 ui-monospace,SFMono-Regular,Menlo,monospace;color:var(--muted)}
   .dot{width:9px;height:9px;border-radius:50%;background:var(--line)}
-  .mock-body{padding:14px}
+  .mock-body{padding:14px;overflow-x:auto}
+  @media (max-width:560px){
+    th,td{padding:7px 6px;font-size:13px}
+    nav{gap:12px;font-size:13.5px}
+    .hero{padding:44px 0 30px}
+    section{padding:40px 0}
+  }
   table{width:100%;border-collapse:collapse;font-size:14.2px}
   th,td{text-align:left;padding:9px 10px;border-bottom:1px solid var(--line);vertical-align:top}
   th{font-size:12px;text-transform:uppercase;letter-spacing:.04em;color:var(--muted);font-weight:600}
