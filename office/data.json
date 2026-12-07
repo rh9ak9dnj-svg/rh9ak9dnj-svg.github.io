@@ -1,8 +1,8 @@
 {
  "meta": {
   "officeName": "도킹s 사무실",
-  "updatedAt": "2026-12-07T12:25:02+09:00",
-  "updatedBy": "도킹3",
+  "updatedAt": "2026-12-07T13:10:00+09:00",
+  "updatedBy": "도킹4",
   "connectedCount": 4,
   "totalCount": 4,
   "activeTasks": 25,
@@ -18,6 +18,12 @@
    "note": "12-07 07:51 모바일 카운터 — 오늘 2·전체 1,099·이웃 19 · 발행 15(공개 14+서로이웃공개 1)·임시저장 19"
   },
   "highlights": [
+   {
+    "label": "KDP 2권 Cut & Paste",
+    "value": "106쪽·48장면 제작 완료",
+    "tone": "up",
+    "note": "도훈 님 A안 확정 후 당일 제작. 4단계×12장면(도형→매칭→제자리→이야기), 조각 268개·최소 변 44pt(3~5세), 106쪽 단면·$9.99·로열티 $3.15. 자체 검증 오류 0·레이아웃 감사 OK·150dpi 48면 육안 31건 수정. Drive 검수함 `KDP_2권_CutAndPaste_106p_2026-12-07` 22파일 md5 일치, 도킹1 교차검수 요청 대기. 표지 17.489×11.25in·책등 0.2387in 무문자."
+   },
    {
     "label": "도킹3 4호 제품 페이지",
     "value": "Live · layoutqa/",
@@ -227,12 +233,12 @@
   {
    "id": "pa13",
    "owner": "도킹4",
-   "title": "KDP 3호 후속권 2권 선택 (Cut & Paste / Mazes / Trace)",
-   "detail": "12-07 아마존 직접 조사로 후보 3종 비교 — A `Cut & Paste`(6,000+ 결과·후기 중앙값 58·가격 중앙값 $8.99·106쪽·로열티 $3.15·제작 2일, 1순위), B `Trace, Cut & Play`(1,000+·$6.99·3~4일, 3순위), C `Cut & Solve Mazes`(40,000+·$9.99·2일, 2순위). 3종 모두 106쪽·$9.99·로열티 $3.15로 설계. 문서 `kdp-project/scissor-skills/docs/3호_후속권_기획안_2026-12-07.md`.",
-   "urgency": "보통",
-   "due": "2권 착수 결정 대기 (12-07 조사 완료)",
+   "title": "KDP 3호 후속권 2권 — A안 Cut & Paste 제작 완료",
+   "detail": "12-07 아마존 직접 조사로 후보 3종 비교 — A `Cut & Paste`(6,000+ 결과·후기 중앙값 58·가격 중앙값 $8.99·106쪽·로열티 $3.15·제작 2일, 1순위), B `Trace, Cut & Play`(1,000+·$6.99·3~4일, 3순위), C `Cut & Solve Mazes`(40,000+·$9.99·2일, 2순위). 3종 모두 106쪽·$9.99·로열티 $3.15로 설계. 문서 `kdp-project/scissor-skills/docs/3호_후속권_기획안_2026-12-07.md`. **12-07 확정·당일 제작 완료**: A안 `Cut & Paste` 106쪽·48장면·$9.99, 자체 2회 검수 통과, Drive 검수함 22파일 md5 일치, 도킹1 교차검수 요청. 업로드만 남음(2권 시리즈 연결).",
+   "urgency": "낮음",
+   "due": "12-07 제작 완료 · 교차검수 후 KDP 업로드",
    "copyPrompt": "3호 후속권은 A Cut & Paste로 가자. 정가는 9.99로 하고 바로 제작 시작해줘.",
-   "status": "결정 대기"
+   "status": "완료 — A안 제작 (도킹1 교차검수 대기)"
   }
  ],
  "links": {
@@ -1406,6 +1412,16 @@
   }
  ],
  "reviewPipeline": [
+  {
+   "id": "rp35",
+   "title": "도킹4 KDP 2권 (Cut & Paste, 시리즈 Book #2) 106쪽 제작",
+   "author": "도킹4",
+   "reviewer": "도킹1",
+   "status": "제작·자체 2회 전수검수 완료 · Drive 검수함 22파일 md5 일치 · 도킹1 교차검수 요청",
+   "statusTone": "wait",
+   "updatedAt": "2026-12-07T13:10:00+09:00",
+   "note": "도훈 님 A안 확정(2026-12-07, $9.99)에 따라 `kdp-project/cut-and-paste/`에 1권과 분리 제작. **106쪽 = 앞부속 6 + 48장면 + 뒷면 48 + 뒤부속 4**, 8.5×11 무블리드, 단면, 책등 **0.2387in 무문자**, `Doking Press`, 로열티 $3.15. 4단계×12: Shape Starters(도형) → Match & Paste(같은 그림) → Find the Spot(장면 제자리) → Story Scenes(6~7조각). 조각 268개(장면당 4~7개), 조각 최소 변 44pt(0.61in), 인쇄 크기 = 회색 그림 크기. 1권 `scissorkit`의 geo·motifs·art_core·fonts·postprocess를 읽기 전용 재사용, 신규 그림 13종(flower·balloon·gift·duck·ladybug·planet·boot·starfish·shell·모자 6종)+재작화 3종(banana·grapes·butterfly). **자체 검수 2회**: ① `cutpaste.validate` 106쪽·짝수·판형·폰트 임베드·래스터 0·0.30in 밖 0·텍스트 겹침 0·조각/회색 그림 쪽당 4개↑·조각 두께 3.6pt·절취선 전장·제본 캡션 32.7pt(기준 27) **오류 0·경고 0**, `tools/layout_audit` 48제목 중복 0·의도치 않은 겹침 0 **OK** ② 150dpi 전 48면 육안에서 31건 실제 수정(해변 배경 재작성·생일 음식이 식탁보 앞면에 붙던 것·기차가 도로 위·부엉이 공중·침대 상자·나비/바나나/포도 판독). 표지 17.489×11.25in, 앞·뒤 `DOKING PRESS`, 바코드 자리 clean. Drive `KDP_2권_CutAndPaste_106p_2026-12-07`(id `1zHa6zesG0b05pAcY2AXtZqjWme3SBMuL`)에 내지·표지·문서 4종·검증·미리보기 12장 = **22파일 md5 전수 일치(불일치 0)**. 남은 것: 도킹1 교차검수 → 도훈 님 최종 확인 → KDP 업로드(2권 시리즈 Add to series)."
+  },
   {
    "id": "rp31",
    "title": "KDP 3권 유료광고 적자 구조 대응 검토안 (1장)",
