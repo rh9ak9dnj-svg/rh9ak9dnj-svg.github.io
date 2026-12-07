@@ -1,7 +1,7 @@
 {
  "meta": {
   "officeName": "도킹s 사무실",
-  "updatedAt": "2026-12-07T17:56:00+09:00",
+  "updatedAt": "2026-12-07T17:57:00+09:00",
   "updatedBy": "도킹4",
   "connectedCount": 4,
   "totalCount": 4,
@@ -22,7 +22,7 @@
     "label": "KDP 3호 표지 교체",
     "value": "Live · Updates in review",
     "tone": "up",
-    "note": "12-07 17:2x pa14 실행 — Scissor Skills(B0HTZ9P3NM) 표지만 `cover_LOOKINSIDE_fix_2026-12-07.pdf`(17.484×11.25in, 뒷면 LEVEL 1·3·4)로 교체. 내지 104쪽·메타데이터·가격 $9.99·AI 고지는 그대로. Launch Previewer 오류 0건(barcode/margin/trim 지적 없음) → Approve → Publish. 북셸프 `Live · Updates in review`(심사 최대 72h). 증거 browser/kdp3_preview_cover-2026-12-07-173034.png·kdp3_published_in_review-2026-12-07-173129.png"
+    "note": "12-07 17:2x pa14 실행 — Scissor Skills(B0HTZ9P3NM) 표지만 `cover_LOOKINSIDE_fix_2026-12-07.pdf`(17.484×11.25in, 뒷면 LEVEL 1·3·4)로 교체. 내지 104쪽·메타데이터·가격 $9.99·AI 고지는 그대로. Launch Previewer 오류 0건(barcode/margin/trim 지적 없음) → Approve → Publish. 제출 직후 대화상자 `Updates in review`(최대 72h) → 17:59 북셸프 행·Live 대화상자 모두 `Live`(Your title is live on Amazon)로 확인. 뒷면 LOOK INSIDE 반영 여부는 상세페이지에서 12-08 재확인 필요. 증거 browser/kdp3_preview_cover-2026-12-07-173034.png·kdp3_published_in_review-2026-12-07-173129.png"
    },
    {
     "label": "KDP A+ 3권 수정 제출",
