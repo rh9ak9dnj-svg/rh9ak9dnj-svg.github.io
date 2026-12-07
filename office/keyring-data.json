@@ -2,8 +2,8 @@
  "meta": {
   "officeName": "키링 하위부서",
   "dept": "keyring",
-  "updatedAt": "2026-12-06T18:41:00+09:00",
-  "updatedBy": "도킹1",
+  "updatedAt": "2026-12-07T09:58:20+09:00",
+  "updatedBy": "키링4",
   "connectionKeys": [
    "github",
    "google"
@@ -423,7 +423,7 @@
     "y": 840
    },
    "role": "Framer 템플릿 · 유료 플러그인 (계산기 축 폐기)",
-   "mood": "미이행 · 재계산 0 — 브이1 표 인용 + $49 결론으로 대체 지시",
+   "mood": "열일 중 · 12-07 후보 대규모 업그레이드(브이1 표 인용·9 고정·번호표 정리)",
    "areas": [
     "Framer 템플릿 (1순위)",
     "Framer 유료 플러그인 (2단계)",
@@ -435,6 +435,11 @@
     "google": true
    },
    "current": [
+    {
+     "title": "12-07 후보 대규모 업그레이드(브이1 표 인용·9 고정·번호표 정리)",
+     "progress": 10,
+     "note": "진행 중"
+    },
     {
      "title": "키링4 5호 (Framer 템플릿 1호) — 12-06 후보 대규모 업그레이드·4칸 세금 계산",
      "progress": 30,
@@ -451,11 +456,6 @@
      "title": "키링4 2호 (프레이머 유료 플러그인 명세)",
      "kind": "waiting",
      "note": "2단계 · 템플릿 1호 뒤 · 무료 1 + 유료 1 기능 분리 · 결제는 Polar"
-    },
-    {
-     "title": "키링4 6호 (Framer 템플릿 2·3호 고품질 다작)",
-     "kind": "waiting",
-     "note": "1호 검수 통과 후 SaaS·AI 랜딩 등 퀄리티 기준 준수 순차 확장"
     }
    ],
    "completed": [
