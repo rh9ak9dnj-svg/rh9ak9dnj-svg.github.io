@@ -1,8 +1,8 @@
 {
   "meta": {
     "officeName": "도킹s 사무실",
-    "updatedAt": "2026-12-07T10:26:28+09:00",
-    "updatedBy": "도킹1",
+    "updatedAt": "2026-12-07T10:38:00+09:00",
+    "updatedBy": "도킹3",
     "connectedCount": 4,
     "totalCount": 4,
     "activeTasks": 25,
@@ -18,6 +18,12 @@
       "note": "12-07 07:51 모바일 카운터 — 오늘 2·전체 1,099·이웃 19 · 발행 15(공개 14+서로이웃공개 1)·임시저장 19"
     },
     "highlights": [
+      {
+        "label": "1호 v0.3.2 단수형 라이브",
+        "value": "code screenshot 2/50 · screenshot code 1/50",
+        "tone": "up",
+        "note": "12-07 10:30 SnapCode Studio v0.3.2 마켓 라이브. 표시명을 단수형 `Code Screenshot & Code to Image`로 바꾸자 직후 실측에서 두 단수 검색이 100위 밖→2위·1위로 올라옴(복수 `code screenshots`는 50위 밖으로 밀림, `code to image`는 4/50 유지). 설치 직후 워크스루 3단계·지원 주소 포함. 내려받기 83·설치 3·평점 0·결제 0이라 순위가 아니라 수요·전환이 병목. +7d 재측정 12-10, 판정 12-23~12-30."
+      },
       {
         "label": "KDP 유료광고 검토안",
         "value": "3권 미실행 · 결재 3건",
@@ -481,12 +487,12 @@
         "y": 370
       },
       "role": "글로벌 개발 툴 — 1순위 피그마 다국어 검수 · 2순위 프레이머 유료 플러그인",
-      "mood": "3호 무가입 체험 /demo·OpenAPI 게이트웨이 서버 라이브(12-05 16:35) · 4호 다른 상품 키로 €29 잠금 열리던 결함 차단 · 1호 v0.3.2 워크스루 패키징(마켓 업로드 결재 대기) · 2호 체험 한도 침묵 절단 → 안내 추가·개인정보 URL 호스팅",
+      "mood": "1호 v0.3.2 라이브 — 표시명 단수형 `Code Screenshot` 직후 실측 `code screenshot` 2/50·`screenshot code` 1/50(직전 100위 밖) · 3호 무가입 체험 /demo·게이트웨이 서버 라이브 · 4호 다른 상품 키 오사용 차단 · 2호 plugin id 발급 대기",
       "areas": [
         "도킹3 2호 (피그마 다국어 검수) LocaleProof Pro v1.0.0 — 1순위 · Community 게시 대기(plugin id 발급) · 체험 한도(3언어·150레이어) 절단 시 사전 안내로 변경 · 개인정보 URL 호스팅(2026-12-05)",
         "도킹3 4호 (프레이머 유료 플러그인) Layout QA — 무료 1페이지 + €29 1회 · Polar 상품 미생성 → benefit 없이는 키 활성화 거부(조직 스코프 오사용 차단) · G1 실기 진단 대기",
         "도킹3 3호 (인보이스 API) 비EU 크로스보더 인테이크 — RapidAPI Public · 무료 100건/월 · Pro $29 3,000건/월 · 무가입 체험 /demo 11페이지 라이브 · OpenAPI 게이트웨이 서버·키 스킴 정정 · 직판은 초대 전용",
-        "도킹3 1호 (VS코드 스니펫) SnapCode Studio v0.3.1 라이브 · v0.3.2(설치 직후 워크스루·지원 연락처) 로컬 패키징 완료, 마켓 업로드 결재 대기 · 내려받기 74·설치 1·결제 0 · +7d 재측정 12-10"
+        "도킹3 1호 (VS코드 스니펫) SnapCode Studio v0.3.2 라이브 — 표시명 단수형 `Code Screenshot & Code to Image` · 설치 직후 워크스루 3단계·라이선스 창 지원 주소 · 내려받기 83·설치 3·평점 0·결제 0 · +7d 재측정 12-10 · 판정 12-23~12-30"
       ],
       "connections": {
         "github": true,
@@ -513,8 +519,8 @@
         {
           "title": "도킹3 1호 (VS코드 스니펫)",
           "kind": "active",
-          "progress": 60,
-          "note": "v0.3.1 12-03 라이브 · 12-05 실측 내려받기 74(+0)·설치 1·평점 0·결제 0 · v0.3.2 로컬 패키징 완료: 설치 직후 VS Code가 띄우는 워크스루 3단계(각 단계가 실제 명령 연결)·지원 주소 표시·CHANGELOG, 테스트 147/147, vsix 20파일 1.26MB · 마켓 업로드는 결재 대기 · 'code screenshot' 단수 표시명 교체는 도킹1 검토 후 · +7d 재측정 12-10 · 판정 12-23~12-30"
+          "progress": 65,
+          "note": "v0.3.2 라이브(12-07 10:30) — 표시명 `SnapCode Studio — Code Screenshot & Code to Image`(직전 복수형 Screenshots), 설치 직후 워크스루 3단계·지원 주소·CHANGELOG · tsc 0·테스트 147/147·vsix 20파일 1.26MB · 직후 검색 실측 `code screenshot` 2/50·`screenshot code` 1/50(직전 둘 다 100위 밖)·`code to image` 4/50·`code screenshots`(복수) 50위 밖 · 내려받기 83·설치 3·평점 0·결제 0 · +7d 재측정 12-10 · 판정 12-23~12-30"
         },
         {
           "title": "도킹3 상시 (48시간 주기 제품 퀄리티 업데이트)",
@@ -523,6 +529,7 @@
         }
       ],
       "completed": [
+        "12-07 10:30 도킹3 1호 (VS코드 스니펫) v0.3.2 마켓 라이브 — 표시명을 단수형 `SnapCode Studio — Code Screenshot & Code to Image`로 교체(복수형만 있던 v0.3.1 이름이 단수 검색을 놓치던 문제), 설치 직후 워크스루 3단계·라이선스 창 지원 주소 포함 · tsc 0·테스트 147/147·vsix 20파일 1.26MB(SHA-256 d0e00a76…) · GitHub main 9d5334b → 마켓 10:30 Verifying 완료 · 직후 검색 `code screenshot` 2/50·`screenshot code` 1/50·`code to image` 4/50·`code screenshots`(복수) 50위 밖",
         "12-05 16:38 도킹3 3호 (인보이스 API) 무가입 체험·OpenAPI·요금 문구 3건 라이브 — /demo 11페이지(샘플 10종 실제 파싱, IP 60회/시간, 업로드 없음)·sitemap 등재, openapi.json servers[0]=RapidAPI 게이트웨이·X-RapidAPI-Key 스킴·proxy secret 파라미터 제거, 직판(Polar) '초대 전용' 정정 · pytest 260 · fly deploy 성공 · 라이브 200 확인",
         "12-05 16:38 도킹3 4호 (프레이머 유료 플러그인) 라이선스 오사용 차단 + 개인정보 링크 정정 — POLAR_BENEFIT_ID 부재 시 조직 스코프 검증으로 SnapCode $9 등 다른 상품 키가 €29 플러그인을 열던 결함 → productConfigured=false면 호출 전 거부(키 미저장), vitest 125·tsc 0·번들 269.73KB·민감값 0, layoutqa/privacy.html 호스팅·POLICY_URL 교체",
         "12-05 16:38 도킹3 2호 (피그마 다국어 검수) 체험 한도 사전 안내 + 개인정보 URL — planTrial 순수함수(3언어·150레이어 절단을 '3 of 5 languages and 150 of 400 text layers'로 고지), 테스트 5건, 162/162·클레임 41 통과, localeproof/privacy.html 호스팅·리스팅 Privacy policy 채움",
@@ -913,7 +920,7 @@
     ]
   },
   "revenueBoard": {
-    "asOf": "2026-12-07T10:20:17+09:00",
+    "asOf": "2026-12-07T10:38:00+09:00",
     "note": "12-02 총회의 확정판입니다. 확인된 값만 적고 추정 수익은 넣지 않습니다. 접은 트랙은 지우지 않고 재개 조건만 남깁니다. 12-07 08:00 스캔 기준으로 대표님 지표(티스토리·네이버·WonBack)만 갱신했습니다.",
     "summary": {
       "domestic": "0원",
@@ -1062,11 +1069,11 @@
         "state": "유지",
         "value": "$0",
         "valueNote": "결제 0",
-        "exposure": "내려받기 74 · 설치 1 · 평점 0 · 결제 0 (마켓 API 12-05 16:20 실측, 12-04 23:07과 동일)",
-        "metric": "v0.3.1 라이브 · v0.3.2(설치 직후 워크스루·지원 주소) 로컬 패키징 완료·업로드 결재 대기 · $9",
-        "status": "v0.3.1 라이브 · 내려받기 74(설치 1)·결제 0 · v0.3.2 업로드 대기",
+        "exposure": "내려받기 83 · 설치 3 · 평점 0 · 결제 0 (마켓 갤러리 API 12-07 10:30 실측)",
+        "metric": "v0.3.2 라이브 · 표시명 단수형 `Code Screenshot` · 직후 `code screenshot` 2/50·`screenshot code` 1/50 · $9 1회",
+        "status": "v0.3.2 라이브 · 단수형 검색 2위·1위 · 설치 3·결제 0",
         "tone": "wait",
-        "gate": "+24h 'code to image' 4위에도 설치 0 — 3~4주 내(12-23~12-30) 첫 유료 전환 없으면 정리"
+        "gate": "+7d(12-10) 재측정 → 3~4주 내(12-23~12-30) 첫 유료 전환 없으면 정리"
       },
       {
         "id": "rv15",
