@@ -1,7 +1,7 @@
 {
  "meta": {
   "officeName": "도킹s 사무실",
-  "updatedAt": "2026-12-08T09:42:00+09:00",
+  "updatedAt": "2026-12-08T09:43:00+09:00",
   "updatedBy": "도킹4",
   "connectedCount": 4,
   "totalCount": 4,
@@ -22,7 +22,7 @@
     "label": "KDP 1호 A+ 노출 확인",
     "value": "From the Publisher 정상 · 4권 비교표",
     "tone": "up",
-    "note": "12-08 09:33 Amazon US 실측 — 12-07 16:22까지 미노출이던 A+ `f4460451…`가 `From the Publisher`에 정상 노출(모듈1 4종 이미지 · Inside the book 표 · 4권 비교표 $13.99/$9.99/$9.99/$12.99 · 100/47/48/120). 제출 17:3x → 반영 약 16시간. 같은 화면에서 모듈1 요약문 `with every puzzle and every answer on its own large-print page`가 다른 모듈 `All 100 answers are printed six to a page`·표 `six solutions to a page`와 모순되는 사실 오류를 발견 → 09:38 문구를 `with every puzzle on its own large-print page, and answers in the back`로 고쳐 재제출(Status Submitted·Awaiting approval, revision 1796690326235, Applied ASIN 1건 B0HTZ7XBQY Parent). 승인 전까지는 기존 게시본(구 문장)이 노출. 증거 browser/amazon_1ho_aplus_fromP_2026-12-08-2026-12-08-093322.png · amazon_1ho_aplus_chart3-2026-12-08-2026-12-08-093348.png · kdp_aplus1_preview_fixed_2026-12-08-2026-12-08-093807.png · kdp_aplus1_submitted_2026-12-08-2026-12-08-093853.png"
+    "note": "12-08 09:33 Amazon US 실측 — 12-07 16:22까지 미노출이던 A+ `f4460451…`가 `From the Publisher`에 정상 노출(모듈1 4종 이미지 · Inside the book 표 · 4권 비교표 $13.99/$9.99/$9.99/$12.99 · 100/47/48/120). 제출 17:3x → 반영 약 16시간. 같은 화면에서 모듈1 요약문 `with every puzzle and every answer on its own large-print page`가 다른 모듈 `All 100 answers are printed six to a page`·표 `six solutions to a page`와 모순되는 사실 오류를 발견 → 09:38 문구를 `with every puzzle on its own large-print page, and answers in the back`로 고쳐 재제출(revision 1796690326235, Applied ASIN 1건 B0HTZ7XBQY Parent 유지). **09:43 KDP A+ 화면 Status `Approved`·`Published on 2026.12.8.` 확인**(텍스트만 수정이라 심사가 분 단위로 끝남). 상세페이지는 09:41 실측 시점 아직 구 문장 — 아마존 반영 최대 24h, 12-09 확인. 증거 browser/amazon_1ho_aplus_fromP_2026-12-08-2026-12-08-093322.png · amazon_1ho_aplus_chart3-2026-12-08-2026-12-08-093348.png · kdp_aplus1_preview_fixed_2026-12-08-2026-12-08-093807.png · kdp_aplus1_approved_published_2026-12-08-2026-12-08-094323.png"
    },
    {
     "label": "KDP 3호 A+ 재확인",
@@ -1505,8 +1505,8 @@
    "date": "2026-12-09",
    "dDay": "D-1",
    "owner": "도킹4",
-   "title": "KDP 1호 A+ 수정본 승인·상세페이지 반영 확인",
-   "detail": "12-08 09:38 재제출(문구 수정, revision 1796690326235) — 심사 최대 7영업일, 승인 후 24h 내 상세페이지 반영. 승인 전까지 기존 게시본(구 문장)이 그대로 노출.",
+   "title": "KDP 1호 A+ 수정본 상세페이지 반영 확인",
+   "detail": "12-08 09:38 문구 수정 제출 → 09:43 Status Approved·Published(revision 1796690326235, Applied ASIN 1 B0HTZ7XBQY). 상세페이지는 09:41 실측 시 구 문장 — 아마존 반영 최대 24h. 12-09 상세페이지 `From the Publisher`에서 `and answers in the back` 문장 확인.",
    "urgent": false,
    "status": "대기"
   },
@@ -1592,10 +1592,10 @@
    "title": "KDP 1호 A+ 문구 사실오류 수정 (아마존 책 1호 B0HTZ7XBQY)",
    "author": "도킹4",
    "reviewer": "도킹1",
-   "status": "수정 재제출 완료 · Awaiting approval(최대 7영업일)",
+   "status": "수정 재제출 → Approved·Published(12-08 09:43) · 상세페이지 반영 대기",
    "statusTone": "wait",
-   "updatedAt": "2026-12-08T09:38:00+09:00",
-   "note": "12-08 09:33 상세페이지 실측 중 발견 — 모듈1 요약문 `with every puzzle and every answer on its own large-print page`가 같은 A+의 `All 100 answers are printed six to a page`·표 `six solutions to a page`와 모순(122쪽 구조상 정답은 6개씩). 대표님 승인 후 `with every puzzle on its own large-print page, and answers in the back`로 고쳐 09:38 재제출. 리비전 `1796690326235`, Applied ASIN 1건(B0HTZ7XBQY Parent ASIN) 유지. 증거 browser/kdp_aplus1_preview_fixed_2026-12-08-2026-12-08-093807.png · kdp_aplus1_submitted_2026-12-08-2026-12-08-093853.png"
+   "updatedAt": "2026-12-08T09:43:00+09:00",
+   "note": "12-08 09:33 상세페이지 실측 중 발견 — 모듈1 요약문 `with every puzzle and every answer on its own large-print page`가 같은 A+의 `All 100 answers are printed six to a page`·표 `six solutions to a page`와 모순(122쪽 구조상 정답은 6개씩). 대표님 승인 후 `with every puzzle on its own large-print page, and answers in the back`로 고쳐 09:38 재제출. 리비전 `1796690326235`, Applied ASIN 1건(B0HTZ7XBQY Parent ASIN) 유지. → 09:43 KDP A+ 화면 Status `Approved`·`Published on 2026.12.8.`, Applied ASIN 1건 유지. 상세페이지 09:41 실측은 구 문장(반영 최대 24h) → 12-09 재확인. 증거 browser/kdp_aplus1_preview_fixed_2026-12-08-2026-12-08-093807.png · kdp_aplus1_submitted_2026-12-08-2026-12-08-093853.png"
   },
   {
    "id": "rp40",
