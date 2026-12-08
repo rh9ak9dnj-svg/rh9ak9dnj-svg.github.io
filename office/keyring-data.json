@@ -2,7 +2,7 @@
  "meta": {
   "officeName": "키링 하위부서",
   "dept": "keyring",
-  "updatedAt": "2026-12-08T18:05:00+09:00",
+  "updatedAt": "2026-12-08T18:10:00+09:00",
   "updatedBy": "키링1",
   "connectionKeys": [
    "github",
@@ -1706,6 +1706,12 @@
   }
  ],
  "workLog": [
+  {
+   "time": "12-08 18:07",
+   "who": "키링1",
+   "what": "Drive: 2026-12-08-1800-회의록.txt 업로드 완료(13,660B · 도킹-통합본부 > 키링-하위부서). .md는 업로드 형식 거부(FILE_TYPE_NOT_ALLOWED)라 .txt로 변환해 재업로드",
+   "result": "완료"
+  },
   {
    "time": "12-08 18:00~18:05",
    "who": "키링1",
