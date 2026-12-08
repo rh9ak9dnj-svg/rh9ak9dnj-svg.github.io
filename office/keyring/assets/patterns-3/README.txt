@@ -22,7 +22,7 @@ HOW TO USE
   Photo/Designer, or any application that reads PNG.
   Typical uses: scrapbooking, junk journals, planner spreads, card making,
   invitations, packaging mock-ups, printable craft projects, digital
-  backgrounds.
+  backgrounds, and finished products you sell.
 
   To tile a pattern: place copies side by side, or set the image as a
   repeating fill/pattern in your software. Because each edge matches its
@@ -41,8 +41,9 @@ HOW THESE WERE MADE
   by hand in a drawing script. No AI image generation was used.
 
 LICENCE
-  See LICENSE.txt in this folder. Please read it before commercial use.
+  See LICENSE.txt in this folder. Commercial use in finished products is
+  permitted; reselling the original files is not.
 
 QUESTIONS
   If you are unsure whether your intended use is covered, contact the seller
-  through the store where you purchased this set before buying.
+  through the store where you purchased this set.
