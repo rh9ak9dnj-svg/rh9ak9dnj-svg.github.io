@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Retainer Floor Calculator — what an hour costs, and what it has to earn</title>
+<meta name="description" content="A free calculator for agencies and freelancers: turn your cost base into the hourly rate a retainer has to clear, check what an account actually earned, and see what a discount costs your profit. No signup.">
+<link rel="canonical" href="https://rh9ak9dnj-svg.github.io/retainer-floor/">
+<meta property="og:title" content="The Retainer Floor — a free calculator for agencies and freelancers">
+<meta property="og:description" content="Three numbers decide whether a retainer works: the floor, the effective rate, and the gap between them. Calculate all three here.">
+<meta property="og:type" content="website">
+<style>
+  :root{
+    --navy:#0E1B2A; --ink:#1C2430; --grey:#5C6B7A; --rule:#C9D2DB;
+    --cream:#F5F1E8; --orange:#B4451F; --pale:#F7F8F9;
+  }
+  *{box-sizing:border-box}
+  html{-webkit-text-size-adjust:100%}
+  body{
+    margin:0; background:#fff; color:var(--ink);
+    font-family:Georgia,'Times New Roman',serif; font-size:17px; line-height:1.62;
+  }
+  .sans{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif}
+  header{background:var(--navy); color:#fff; padding:22px 0 0}
+  .wrap{width:min(960px,92vw); margin:0 auto}
+  .brand{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;
+    font-size:12px; letter-spacing:.14em; text-transform:uppercase; color:#8FA0B4}
+  .brand b{color:#fff; font-weight:600}
+  .hero{padding:26px 0 34px}
+  h1{font-size:clamp(34px,6vw,58px); line-height:1.06; margin:14px 0 12px; letter-spacing:-.01em}
+  .sub{font-size:clamp(17px,2.4vw,21px); color:#B9C6D4; margin:0; max-width:34ch}
+  .rule{height:3px; width:88px; background:var(--orange); margin:0 0 18px}
+  main{padding:34px 0 10px}
+  h2{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;
+     font-size:13px; letter-spacing:.12em; text-transform:uppercase; color:var(--orange);
+     margin:38px 0 6px; font-weight:700}
+  h3{font-size:25px; line-height:1.25; margin:0 0 8px; letter-spacing:-.01em}
+  p{margin:0 0 14px; max-width:68ch}
+  .lead{font-size:19px; color:var(--navy)}
+  .card{border:1px solid var(--rule); border-radius:10px; padding:22px; margin:14px 0 8px; background:#fff}
+  .grid{display:grid; grid-template-columns:1fr 1fr; gap:18px}
+  @media(max-width:720px){.grid{grid-template-columns:1fr}}
+  label{display:block; font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;
+    font-size:13px; color:var(--grey); margin:0 0 4px}
+  input[type=number]{width:100%; padding:10px 12px; font-size:17px; font-family:inherit;
+    border:1px solid var(--rule); border-radius:7px; background:#fff; color:var(--ink)}
+  input[type=number]:focus{outline:2px solid var(--navy); outline-offset:1px}
+  .out{background:var(--cream); border-left:3px solid var(--orange); border-radius:0 8px 8px 0;
+    padding:16px 18px; margin-top:16px}
+  .out .k{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif; font-size:12px;
+    letter-spacing:.08em; text-transform:uppercase; color:var(--grey)}
+  .big{font-size:40px; line-height:1.1; color:var(--navy); font-family:Georgia,serif}
+  .small{font-size:14px; color:var(--grey)}
+  .rowline{display:flex; justify-content:space-between; gap:12px; padding:7px 0;
+    border-bottom:1px solid #E3E7EB; font-size:15px}
+  .rowline:last-child{border-bottom:0}
+  .rowline span:last-child{font-variant-numeric:tabular-nums; color:var(--navy)}
+  .cta{display:grid; grid-template-columns:1fr 1fr; gap:16px; margin:18px 0 6px}
+  @media(max-width:720px){.cta{grid-template-columns:1fr}}
+  .box{border:1px solid var(--rule); border-radius:10px; padding:20px; background:var(--pale)}
+  .box.free{background:var(--cream); border-color:#E3D8C4}
+  .box h4{margin:0 0 6px; font-size:19px}
+  .box p{font-size:15px; color:var(--grey); margin:0 0 12px}
+  a.btn{display:inline-block; background:var(--navy); color:#fff; text-decoration:none;
+    font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif; font-size:15px;
+    padding:11px 18px; border-radius:7px}
+  a.btn.alt{background:var(--orange)}
+  a{color:#0E1B2A}
+  .price{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif; font-size:13px; color:var(--grey)}
+  code{font-family:ui-monospace,SFMono-Regular,Menlo,monospace; font-size:14px; background:var(--pale);
+    padding:2px 6px; border-radius:4px; border:1px solid #E3E7EB}
+  details{border-top:1px solid var(--rule); padding:14px 0}
+  details summary{cursor:pointer; font-size:18px; color:var(--navy)}
+  details p{margin:10px 0 0; font-size:16px; color:var(--grey)}
+  footer{border-top:1px solid var(--rule); margin-top:44px; padding:22px 0 46px;
+    font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif; font-size:13px; color:var(--grey)}
+  footer a{color:var(--grey)}
+  .note{font-size:13px; color:var(--grey)}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <div class="brand">KingSearch · <b>Free tool</b></div>
+    <div class="hero">
+      <div class="rule"></div>
+      <h1>The Retainer Floor</h1>
+      <p class="sub">What an hour costs, what it has to earn, and which accounts are below the line.</p>
+    </div>
+  </div>
+</header>
+
+<main>
+<div class="wrap">
+
+  <p class="lead">Most rate cards start with a competitor. This one starts with your cost base, because a rate
+  means nothing until you know what an hour costs you to deliver. Three calculations below, in the order that
+  matters: the floor you have to charge, what an account actually earned, and what a discount really costs.</p>
+  <p class="note">Everything runs in your browser. Nothing is sent anywhere, nothing is saved, no account needed.</p>
+
+  <h2>1 · Your floor</h2>
+  <h3>What does an hour have to earn?</h3>
+  <p>Total annual cost — every salary, contractor, tool, rent and subscription — divided by the billable hours you
+  will actually deliver, then divided again by one minus your target margin. A margin is a share of revenue,
+  so it divides; it does not mark up.</p>
+  <div class="card">
+    <div class="grid">
+      <div>
+        <label for="cost">Annual cost base (all of it)</label>
+        <input id="cost" type="number" value="1096200" min="0" step="1000">
+      </div>
+      <div>
+        <label for="hours">Billable hours a year</label>
+        <input id="hours" type="number" value="10476" min="1" step="10">
+      </div>
+      <div>
+        <label for="margin">Target margin on revenue (%)</label>
+        <input id="margin" type="number" value="25" min="0" max="90" step="0.5">
+      </div>
+      <div>
+        <label for="billed">Hours actually billed (optional)</label>
+        <input id="billed" type="number" value="10476" min="0" step="10">
+      </div>
+    </div>
+    <div class="out">
+      <div class="k">Required rate — the floor</div>
+      <div class="big" id="floorOut">$139.51</div>
+      <div class="rowline"><span>Fully loaded cost per billable hour</span><span id="loadedOut">$104.63</span></div>
+      <div class="rowline"><span>Break-even rate (no margin at all)</span><span id="beOut">$104.63</span></div>
+      <div class="rowline"><span>Profit per hour at the floor</span><span id="pphOut">$34.88</span></div>
+      <div class="rowline"><span>Hours not billed</span><span id="unbilledOut">0 h</span></div>
+    </div>
+  </div>
+
+  <h2>2 · An account</h2>
+  <h3>What did it actually earn?</h3>
+  <p>Revenue divided by hours delivered — including the hours nobody invoiced. Then compare that with the floor
+  above. The shortfall, multiplied by the hours, is the number of dollars a year the account is below the line:
+  the only unit a renewal conversation respects.</p>
+  <div class="card">
+    <div class="grid">
+      <div>
+        <label for="acctName">Account (for your own note)</label>
+        <input id="acctName" type="text" placeholder="Meridian Health" style="width:100%;padding:10px 12px;font-size:17px;border:1px solid var(--rule);border-radius:7px;font-family:inherit">
+      </div>
+      <div>
+        <label for="rev">Revenue from this account, per year</label>
+        <input id="rev" type="number" value="197007" min="0" step="100">
+      </div>
+      <div>
+        <label for="delivered">Hours delivered, per year</label>
+        <input id="delivered" type="number" value="1680" min="1" step="10">
+      </div>
+      <div>
+        <label for="floorOverride">Floor to test against</label>
+        <input id="floorOverride" type="number" value="139.51" min="0" step="0.01">
+      </div>
+    </div>
+    <div class="out">
+      <div class="k">Annual gap against the floor</div>
+      <div class="big" id="gapOut">$37,387</div>
+      <div class="rowline"><span>Effective rate (revenue ÷ hours)</span><span id="effOut">$117.26</span></div>
+      <div class="rowline"><span>Short of the floor, per hour</span><span id="shortOut">$22.25</span></div>
+      <div class="rowline"><span>What the hours cost you to deliver</span><span id="costOut">$175,000</span></div>
+      <div class="rowline"><span>What the account keeps</span><span id="keepOut">$22,007</span></div>
+      <div class="rowline"><span>Margin on this account</span><span id="acctMarginOut">11.2%</span></div>
+    </div>
+    <p class="note" style="margin:14px 0 0">Tip: change the revenue to the fee you <em>could</em> charge and watch the
+    gap close. On the sample account above, 1,680 hours at the floor is $234,374 a year.</p>
+  </div>
+
+  <h2>3 · A discount</h2>
+  <h3>What does it cost you, really?</h3>
+  <p>The percentage is not the cost. The cost is the discount divided by the margin: at a 21% margin a 20%
+  discount takes 95% of the profit, because the hours still cost the same.</p>
+  <div class="card">
+    <div class="grid">
+      <div>
+        <label for="dmargin">Your operating margin (%)</label>
+        <input id="dmargin" type="number" value="21.1" min="0.1" max="90" step="0.1">
+      </div>
+      <div>
+        <label for="disc">Discount you are being asked for (%)</label>
+        <input id="disc" type="number" value="20" min="0" max="90" step="0.5">
+      </div>
+    </div>
+    <div class="out">
+      <div class="k">Share of your profit the discount removes</div>
+      <div class="big" id="removedOut">94.8%</div>
+      <div class="rowline"><span>On a $1,000 invoice: profit before</span><span id="pbOut">$211.00</span></div>
+      <div class="rowline"><span>Profit after the discount</span><span id="paOut">$11.00</span></div>
+      <div class="rowline"><span>Verdict</span><span id="verdictOut">95% of the profit, gone</span></div>
+    </div>
+    <p class="note" style="margin:14px 0 0">A discount above your margin is a loss on every hour you deliver. If a
+    client needs a lower number, change the scope, the term or the payment date — not the rate.</p>
+  </div>
+
+  <h2>Take it further</h2>
+  <h3>Two files, if you want the whole model</h3>
+  <p>The free guide is 14 pages and covers the same four numbers on a complete sample agency: the cost base, the
+  floor, the effective rate, and the seven accounts that sit under it with the conversations that fix them.
+  The workbook is the file that recalculates all twelve when you change one number.</p>
+  <div class="cta">
+    <div class="box free">
+      <h4>The Retainer Floor — Free Edition</h4>
+      <p>14-page PDF + the two templates (accounts, time log). $0+, no account needed beyond the download.</p>
+      <a class="btn alt" href="https://kingsearch.gumroad.com/l/retainer-floor-kit">Download the free guide</a>
+    </div>
+    <div class="box">
+      <h4>Agency Retainer Profit OS</h4>
+      <p>14 sheets, 3,256 formulas, a 46-page manual, a Notion pack, and the client P&amp;L that finds the gap
+      in your own accounts. <span class="price">$24</span></p>
+      <p class="price" style="margin:-6px 0 12px">Code <b>FLOOR25</b> takes 25% off while its 25 uses last.</p>
+      <a class="btn" href="https://kingsearch.gumroad.com/l/agency-retainer-profit-os">See the workbook</a>
+    </div>
+  </div>
+  <p class="note">On your own rather than running an agency? <a href="https://kingsearch.gumroad.com/l/freelancer-business-os">Freelancer
+  Business OS</a> ($17) is the one-person version: clients, projects, invoices, cash flow and a rate card built the
+  same way.</p>
+
+  <h2>How the arithmetic works</h2>
+  <div>
+    <details><summary>What is a retainer floor?</summary>
+      <p>The hourly rate a retainer has to clear for the business to hit its target margin. It is total annual
+      cost divided by billable hours, divided by one minus the margin. In the sample used above: $1,096,200 of
+      cost, 10,476 billable hours and a 25% target gives a floor of $139.51 an hour.</p></details>
+    <details><summary>Why divide by one minus the margin instead of adding it?</summary>
+      <p>Because a margin is a share of revenue, not a markup on cost. Cost × 1.25 keeps 20% of revenue, not 25%.
+      On $1.39 million of revenue that difference is roughly $69,000 of margin that never made it into the
+      price.</p></details>
+    <details><summary>What is an effective hourly rate?</summary>
+      <p>Revenue divided by hours delivered, including hours that were never invoiced. It is the only rate that
+      includes the work you gave away, which is why it is usually lower than the rate on the invoice and more
+      useful than it.</p></details>
+    <details><summary>Why use billable hours instead of 2,080 hours per person?</summary>
+      <p>2,080 is a calendar number, not a billable one. The sample agency has a billable capacity of 11,558 hours
+      (46 working weeks × 37.5 hours × each person's billable share) and delivered 10,476. Dividing cost by
+      20,800 instead would make every rate look half as expensive as it is.</p></details>
+    <details><summary>Is this the same arithmetic as the paid workbook?</summary>
+      <p>Yes — the figures on this page and in the free guide are reproduced from the sample file that ships with
+      Agency Retainer Profit OS, evaluated independently so the two cannot disagree.</p></details>
+  </div>
+
+</div>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p style="margin:0 0 6px">KingSearch · <a href="https://kingsearch.gumroad.com">kingsearch.gumroad.com</a> ·
+    <a href="https://kingsearch.gumroad.com/l/retainer-floor-kit">the free 14-page guide</a></p>
+    <p style="margin:0">Free to use. Share the page, quote it with attribution, don't resell it. The figures are a
+    worked sample, not advice for your business.</p>
+  </div>
+</footer>
+
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"WebApplication","name":"Retainer Floor Calculator",
+"url":"https://rh9ak9dnj-svg.github.io/retainer-floor/",
+"applicationCategory":"BusinessApplication","operatingSystem":"Any",
+"description":"Calculate the hourly rate a retainer has to clear, the effective rate an account earned, and the profit a discount removes.",
+"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"}}
+</script>
+<script>
+(function(){
+  var $=function(id){return document.getElementById(id)};
+  var money=function(v){ if(!isFinite(v)) return "—";
+    return "$"+v.toLocaleString("en-US",{minimumFractionDigits:2,maximumFractionDigits:2}); };
+  var num=function(el,d){ var v=parseFloat(el.value); return isFinite(v)?v:d; };
+
+  function calcFloor(){
+    var cost=num($("cost"),0), hrs=num($("hours"),1), m=num($("margin"),0)/100;
+    var loaded=hrs>0?cost/hrs:0;
+    var floor=(m<1&&hrs>0)?loaded/(1-m):0;
+    var billed=num($("billed"),hrs);
+    $("loadedOut").textContent=money(loaded);
+    $("floorOut").textContent=floor?money(floor):"—";
+    $("beOut").textContent=money(loaded);
+    $("pphOut").textContent=money(floor-loaded);
+    $("unbilledOut").textContent=(hrs-billed>0? Math.round(hrs-billed) : 0).toLocaleString("en-US")+" h";
+    return {loaded:loaded, floor:floor};
+  }
+  function calcAccount(){
+    var f=calcFloor();
+    var ov=num($("floorOverride"),f.floor||0);
+    var rev=num($("rev"),0), h=num($("delivered"),0);
+    var eff=h>0?rev/h:0;
+    var short=Math.max(0,ov-eff);
+    var gap=short*h;
+    var costH=h>0?f.loaded:0;
+    $("effOut").textContent=money(eff);
+    $("gapOut").textContent=money(gap);
+    $("shortOut").textContent=money(short);
+    $("costOut").textContent=money(costH*h);
+    $("keepOut").textContent=money(rev-costH*h);
+    $("acctMarginOut").textContent=rev>0?(((rev-costH*h)/rev)*100).toFixed(1)+"%":"—";
+  }
+  function calcDiscount(){
+    var m=num($("dmargin"),1)/100, d=num($("disc"),0)/100;
+    var removed=(d/m)*100;
+    var pb=1000*m, pa=1000*(m-d);
+    $("removedOut").textContent=(isFinite(removed)?removed.toFixed(1)+"%":"—");
+    $("pbOut").textContent=money(pb);
+    $("paOut").textContent=money(pa);
+    $("verdictOut").textContent = removed>=100 ? "the discount is larger than the margin" :
+      (removed>=60? Math.round(removed)+"% of the profit, gone" :
+      (removed>=30? Math.round(removed)+"% of the profit, gone" : Math.round(removed)+"% of the profit"));
+  }
+  ["cost","hours","margin","billed","rev","delivered","floorOverride","dmargin","disc"].forEach(function(id){
+    $(id).addEventListener("input",function(){ calcAccount(); calcDiscount(); });
+  });
+  // keep the account floor following the main floor unless the reader edited it
+  var edited=false;
+  $("floorOverride").addEventListener("input",function(){edited=true});
+  ["cost","hours","margin"].forEach(function(id){
+    $(id).addEventListener("input",function(){ if(!edited){ var f=calcFloor(); $("floorOverride").value=f.floor.toFixed(2);} });
+  });
+  calcAccount(); calcDiscount();
+})();
+</script>
+</body>
+</html>
