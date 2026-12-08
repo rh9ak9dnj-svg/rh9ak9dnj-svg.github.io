@@ -1,8 +1,8 @@
 {
  "meta": {
   "officeName": "도킹s 사무실",
-  "updatedAt": "2026-12-09T00:09:30+09:00",
-  "updatedBy": "도킹4",
+  "updatedAt": "2026-12-09T00:14:00+09:00",
+  "updatedBy": "도킹3",
   "connectedCount": 4,
   "totalCount": 4,
   "activeTasks": 26,
@@ -18,6 +18,12 @@
    "note": "12-07 07:51 모바일 카운터 — 오늘 2·전체 1,099·이웃 19 · 발행 15(공개 14+서로이웃공개 1)·임시저장 19"
   },
   "highlights": [
+   {
+    "label": "2호 LocaleProof plugin id 반영",
+    "value": "id 1712149001529425132 · 재패키징 162/162·클레임 41",
+    "tone": "up",
+    "note": "12-09 00:10~00:15 도킹3 — Figma Desktop에서 발급된 Community plugin id를 manifest.json에 넣고 자리표시자 0건 확인(테스트 목도 동일 값). npm run verify 재실행 162/162 · 영문 0 · 클레임 41 · Polar 5항목 통과, 배포 zip 재생성(downloads/localeproof-pro-v1.0.0.zip · 9파일 · SHA-256 bf7ad17b… · 압축 해제 후 9개 파일 해시 전부 일치). 저장소 커밋·푸시 완료. 게시는 데스크톱 앱에서만 가능(2FA 필요·심사 최대 2주) — 남은 것: 데스크톱 30분 실기·캐러셀 4~6장+20초 GIF·교차검수"
+   },
    {
     "label": "OGQ 1호 심사 제출",
     "value": "심사중 1건 · AI 활용(일부)",
@@ -258,11 +264,11 @@
   {
    "id": "pa06",
    "owner": "도킹3",
-   "title": "도킹3 2호 (피그마 다국어 검수) — plugin id 발급",
-   "detail": "1호 v0.3.0 재배포와 3호 비EU 피벗은 진행 확정. 2호는 데스크톱 Figma에서 plugin id를 발급받아야 게시할 수 있습니다.",
+   "title": "도킹3 2호 (피그마 다국어 검수) — plugin id 발급 완료, 게시 전 데스크톱 실기",
+   "detail": "발급된 id 1712149001529425132를 manifest에 반영하고 zip을 다시 만들었습니다(162/162·클레임 41 통과). 남은 것은 데스크톱 앱에서 zip 설치 후 30분 실기 점검, 캐러셀 4~6장·20초 GIF 캡처, Community 게시입니다(데스크톱에서만 게시 가능·2FA 필요·심사 최대 2주).",
    "urgency": "보통",
    "due": "게시 전",
-   "copyPrompt": "피그마 데스크톱에서 LocaleProof Pro plugin id만 발급해 주면 게시할 수 있어. 발급 화면에서 뭘 눌러야 하는지 순서대로 알려줄게. VS코드랑 인보이스는 내가 진행할게."
+   "copyPrompt": "LocaleProof Pro plugin id 발급해 준 덕분에 manifest 반영·zip 재생성까지 끝났어. 이제 피그마 데스크톱 앱에서 downloads/localeproof-pro-v1.0.0.zip을 import하고 30분 실기(스캔·체험 3언어·라이선스)만 돌려줘. 캐러셀 4~6장과 20초 GIF도 그 화면에서 캡처하고, 게시는 데스크톱 Plugins > Manage plugins에서만 되니 그때 순서 알려줄게."
   },
   {
    "id": "pa07",
@@ -693,7 +699,7 @@
     {
      "title": "도킹3 2호 (피그마 다국어 검수)",
      "kind": "waiting",
-     "note": "1순위 · v1.0.0 162/162·클레임 41 통과 · 리스팅 v1.1 유지 · Figma 무료→유료 실측 대응(무료 티어 유지·체험 후 Pro) · 2026-12-05: 체험(3언어·150레이어)이 조용히 잘려 '고장'으로 보이던 문제 → 실행 전 '3 of 5 languages' 안내 토스트, `planTrial` 순수함수+테스트 5건 · 개인정보 URL 사이트 localeproof/privacy.html 호스팅·리스팅 반영 · plugin id 발급만 대표님 직접 → 교차검수 → Community 게시 · 12-07 GitHub 비공개 저장소 localeproof-pro 생성·푸시(자격증명 0건·162/162)"
+     "note": "1순위 · 12-09 plugin id 1712149001529425132 발급 → manifest 반영·테스트 목 동일 값·zip 재생성(9파일 · SHA-256 bf7ad17b…) · verify 재실행 162/162·영문 0·클레임 41·Polar 5항목 통과 · 저장소 커밋·푸시 · 리스팅 v1.1 유지(검색어·경쟁가 6곳 대조) · Figma 무료→유료 실측 대응(무료 티어·체험 후 Pro)·체험 한도 사전 안내(3언어·150레이어) · 개인정보 URL localeproof/privacy.html 호스팅 · 남은 것: 데스크톱 30분 실기·캐러셀 4~6장+20초 GIF·교차검수 → 데스크톱에서 Publish(2FA 필요·심사 최대 2주·제3자 결제 Polar는 리스팅 명시 조건)"
     },
     {
      "title": "도킹3 4호 (프레이머 유료 플러그인)",
@@ -1285,11 +1291,11 @@
     "state": "유지",
     "value": "$0",
     "valueNote": "게시 전",
-    "exposure": "12-05 · Community 게시 전 · 리스팅 검색어·경쟁가 6곳 대조 · 테스트 162/162(12-07 실제 실행) · 개인정보 URL 호스팅",
-    "metric": "LocaleProof Pro $19/$29 1회 · 체험 한도(3언어·150레이어) 사전 안내로 변경 · plugin id 발급 대기 · GitHub 비공개 localeproof-pro 12-07",
-    "status": "1순위 · 게시 승인 대기",
+    "exposure": "12-09 · Community 게시 전 · plugin id 1712149001529425132 manifest 반영·zip 재생성(SHA-256 bf7ad17b…) · 테스트 162/162 · 리스팅 검색어·경쟁가 6곳 대조 · 개인정보 URL 호스팅",
+    "metric": "LocaleProof Pro $19/$29 1회 · plugin id 발급 완료·재패키징 9파일 · 체험 한도(3언어·150레이어) 사전 안내 · 남은 것: 데스크톱 실기·캐러셀·교차검수",
+    "status": "1순위 · 게시 전 데스크톱 실기 대기",
     "tone": "wait",
-    "gate": "plugin id 발급 → Community 게시 → 게시 후 10일 내 초기 리뷰 → 첫 결제"
+    "gate": "데스크톱 실기 스모크 → 교차검수 → 데스크톱에서 Publish(심사 최대 2주) → 게시 후 10일 내 초기 리뷰 → 첫 결제"
    },
    {
     "id": "rv18",
@@ -1720,10 +1726,10 @@
    "title": "도킹3 2호 (피그마 다국어 검수) 영어 화면 v1.0.0",
    "author": "도킹3",
    "reviewer": "도킹3 자체 2회",
-   "status": "1순위 · 2차 검토 완료",
-   "statusTone": "run",
-   "updatedAt": "2026-12-02T18:55:00+09:00",
-   "note": "157/157 통과 · 팩트·톤 2차 검수 → plugin id 발급 → Community 게시"
+   "status": "1순위 · 2차 검토 통과 · 게시 전 실기 대기",
+   "statusTone": "ok",
+   "updatedAt": "2026-12-09T00:14:00+09:00",
+   "note": "162/162·클레임 41·영문 0·Polar 5항목 통과(12-09 재실행) · plugin id 1712149001529425132 반영·zip 재생성 → 데스크톱 실기·캐러셀 → 교차검수 → 게시"
   },
   {
    "id": "rp04",
