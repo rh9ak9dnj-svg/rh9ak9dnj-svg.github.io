@@ -302,16 +302,17 @@
       (removed>=60? Math.round(removed)+"% of the profit, gone" :
       (removed>=30? Math.round(removed)+"% of the profit, gone" : Math.round(removed)+"% of the profit"));
   }
-  ["cost","hours","margin","billed","rev","delivered","floorOverride","dmargin","disc"].forEach(function(id){
-    $(id).addEventListener("input",function(){ calcAccount(); calcDiscount(); });
-  });
-  // keep the account floor following the main floor unless the reader edited it
+  // The account panel follows the floor unless the reader edits that field,
+  // and every change recalculates in the same pass so no panel lags a keystroke behind.
   var edited=false;
-  $("floorOverride").addEventListener("input",function(){edited=true});
-  ["cost","hours","margin"].forEach(function(id){
-    $(id).addEventListener("input",function(){ if(!edited){ var f=calcFloor(); $("floorOverride").value=f.floor.toFixed(2);} });
+  function syncAll(){
+    if(!edited){ var f=calcFloor(); $("floorOverride").value=f.floor.toFixed(2); }
+    calcAccount(); calcDiscount();
+  }
+  ["cost","hours","margin","billed","rev","delivered","floorOverride","dmargin","disc"].forEach(function(id){
+    $(id).addEventListener("input",function(){ if(id==="floorOverride"){ edited=true; } syncAll(); });
   });
-  calcAccount(); calcDiscount();
+  syncAll();
 })();
 </script>
 </body>
