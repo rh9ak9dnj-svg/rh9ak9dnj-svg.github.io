@@ -153,7 +153,7 @@
       </div>
       <div>
         <label for="floorOverride">Floor to test against</label>
-        <input id="floorOverride" type="number" value="139.51" min="0" step="0.01">
+        <input id="floorOverride" type="number" value="139.52" min="0" step="0.01">
       </div>
     </div>
     <div class="out">
@@ -161,12 +161,11 @@
       <div class="big" id="gapOut">$37,387</div>
       <div class="rowline"><span>Effective rate (revenue ÷ hours)</span><span id="effOut">$117.26</span></div>
       <div class="rowline"><span>Short of the floor, per hour</span><span id="shortOut">$22.25</span></div>
-      <div class="rowline"><span>What the hours cost you to deliver</span><span id="costOut">$175,000</span></div>
-      <div class="rowline"><span>What the account keeps</span><span id="keepOut">$22,007</span></div>
-      <div class="rowline"><span>Margin on this account</span><span id="acctMarginOut">11.2%</span></div>
+      <div class="rowline"><span>Revenue at the floor for these hours</span><span id="floorRevOut">$234,394</span></div>
+      <div class="rowline"><span>Left on the table this year</span><span id="gapPctOut">19.0%</span></div>
     </div>
     <p class="note" style="margin:14px 0 0">Tip: change the revenue to the fee you <em>could</em> charge and watch the
-    gap close. On the sample account above, 1,680 hours at the floor is $234,374 a year.</p>
+    gap close. On the sample account above, 1,680 hours at the floor is about $234,000 a year.</p>
   </div>
 
   <h2>3 · A discount</h2>
@@ -286,13 +285,11 @@
     var eff=h>0?rev/h:0;
     var short=Math.max(0,ov-eff);
     var gap=short*h;
-    var costH=h>0?f.loaded:0;
     $("effOut").textContent=money(eff);
     $("gapOut").textContent=money(gap);
     $("shortOut").textContent=money(short);
-    $("costOut").textContent=money(costH*h);
-    $("keepOut").textContent=money(rev-costH*h);
-    $("acctMarginOut").textContent=rev>0?(((rev-costH*h)/rev)*100).toFixed(1)+"%":"—";
+    $("floorRevOut").textContent=money(ov*h);
+    $("gapPctOut").textContent=rev>0?((gap/rev)*100).toFixed(1)+"%":"—";
   }
   function calcDiscount(){
     var m=num($("dmargin"),1)/100, d=num($("disc"),0)/100;
