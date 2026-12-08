@@ -2,7 +2,7 @@
  "meta": {
   "officeName": "키링 하위부서",
   "dept": "keyring",
-  "updatedAt": "2026-12-08T10:11:50+09:00",
+  "updatedAt": "2026-12-08T10:12:05+09:00",
   "updatedBy": "키링4",
   "connectionKeys": [
    "github",
@@ -455,7 +455,7 @@
     "y": 840
    },
    "role": "Framer 템플릿 · 유료 플러그인 (계산기 축 폐기)",
-   "mood": "완료 · 12-08 §29 — Ko-fi 3건 종결·BMAC 신규·난이도 불일치 자체 정정",
+   "mood": "대기 · 다음 지시 대기",
    "areas": [
     "Framer 템플릿 (1순위)",
     "Framer 유료 플러그인 (2단계)",
