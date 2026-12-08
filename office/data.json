@@ -1,8 +1,8 @@
 {
  "meta": {
   "officeName": "도킹s 사무실",
-  "updatedAt": "2026-12-08T10:22:42+09:00",
-  "updatedBy": "도킹2",
+  "updatedAt": "2026-12-08T11:18:00+09:00",
+  "updatedBy": "도킹3",
   "connectedCount": 4,
   "totalCount": 4,
   "activeTasks": 26,
@@ -18,6 +18,12 @@
    "note": "12-07 07:51 모바일 카운터 — 오늘 2·전체 1,099·이웃 19 · 발행 15(공개 14+서로이웃공개 1)·임시저장 19"
   },
   "highlights": [
+   {
+    "label": "3호 인보이스 API Render 전환",
+    "value": "게이트웨이 200 verified · Fly 12-10 만료 전 0원 유지",
+    "tone": "up",
+    "note": "12-08 11:11~11:16 KST. RapidAPI 「Invoice Core API」의 Base URL·Health Check URL·Long Description MCP 주소 2곳을 Fly에서 Render 무료 서버(https://invoice-core-api.onrender.com)로 교체·저장(새로고침 후 유지, Health Check SUCCESS). 게이트웨이 경유 POST /v1/parse/invoice 실호출 200(1.64초)·validation verified(체크 17건 전부 통과)·payable 2041.8, 응답 헤더 rndr-id·x-render-origin-server로 Render 프록시 확인. 공개 Hub 리스팅에 fly.dev 0건. 유료 구독 0·외부 트래픽 0 상태에서 전환."
+   },
    {
     "label": "KDP 1호 A+ 노출 확인",
     "value": "From the Publisher 정상 · 4권 비교표",
@@ -658,11 +664,11 @@
     "y": 370
    },
    "role": "글로벌 개발 툴 — 1순위 피그마 다국어 검수 · 2순위 프레이머 유료 플러그인",
-   "mood": "12-07 48시간 점검 완료 + 4호 판매 중지(Polar 아카이브·랜딩 'Coming soon' — 오결제 차단) — 1호 `code screenshot` 2/50·`screenshot code` 1/50 유지(내려받기 83~97·설치 3~4·평점 0·결제 0) + v0.3.3 리스팅 147 tests 정정 라이브(12-07 17:38) · 3호 /mcp 허용 호스트 자동 유도(PUBLIC_BASE_URL 등)로 12-08 무료 호스트 이전 대비·라이브 검증 · 4호 저장소 차단 시 빈 화면 방지·무료 한도 결제 버튼·공유 카드(og:image) 반영 · 2호 plugin id 발급 대기",
+   "mood": "12-07 48시간 점검 완료 + 4호 판매 중지(Polar 아카이브·랜딩 'Coming soon' — 오결제 차단) — 1호 `code screenshot` 2/50·`screenshot code` 1/50 유지(내려받기 83~97·설치 3~4·평점 0·결제 0) + v0.3.3 리스팅 147 tests 정정 라이브(12-07 17:38) · 3호 /mcp 허용 호스트 자동 유도(PUBLIC_BASE_URL 등)로 12-08 무료 호스트 이전 대비·라이브 검증 · 4호 저장소 차단 시 빈 화면 방지·무료 한도 결제 버튼·공유 카드(og:image) 반영 · 2호 plugin id 발급 대기 · 12-08 3호 RapidAPI Base URL을 Render 무료 서버로 전환 완료(게이트웨이 실호출 200 verified·Health Check SUCCESS)",
    "areas": [
     "도킹3 2호 (피그마 다국어 검수) LocaleProof Pro v1.0.0 — 1순위 · Community 게시 대기(plugin id 발급) · 체험 한도(3언어·150레이어) 절단 시 사전 안내로 변경 · 개인정보 URL 호스팅(2026-12-05) · GitHub 비공개 localeproof-pro 푸시(12-07)",
     "도킹3 4호 (프레이머 유료 플러그인) Layout QA — 무료 1페이지 + €29 1회 · Polar 상품 연결 완료(12-07): Product 769d090b · Benefit b6cac5ad(`FRAMER-` 3대) · 체크아웃 polar_cl_zSXmlQ… · EU €29/기타 $32(조직 기본 통화 USD라 이중 통화) · G1 실기 진단 대기 · GitHub 비공개 framer-layout-qa 푸시(12-07) · 공개 제품 페이지 layoutqa/ 라이브(12-07 — Polar 심사용, €29·3대·privacy·terms·support 메일) · 12-07 보완: 저장소 차단 프레임에서 빈 화면 방지·무료 한도에서 결제 버튼(팝업 차단 시 링크 복사)·og:image 1200×630 · 12-07 17:30 판매 임시 중지: Polar 상품 Archive(아카이브 후 buy.polar.sh 404 실측·주문 0)·랜딩 CTA 'Coming soon — Framer Marketplace review'로 교체(9fa64a1) · 재개는 Unarchive → 새 체크아웃 링크 → 랜딩·config 반영(POLAR_SALES_STATUS.md)",
-    "도킹3 3호 (인보이스 API) 비EU 크로스보더 인테이크 — RapidAPI Public · 무료 100건/월 · Pro $29 3,000건/월 · 무가입 체험 /demo 11페이지 라이브 · Polar 직판 $29/월 Public 전환(12-07): 결제 시 `INVOICE-` 라이선스 키 자동 발급·서버가 Polar 검증 후 /v1·/mcp 개방 · RapidAPI PRO 구독자 /mcp는 개별 직판 키 발급(리스팅·랜딩 안내 반영) · 12-07 /mcp 허용 호스트를 플랫폼 환경변수에서 자동 유도(이전 시 전 클라이언트 403 방지) · 무료 호스트 비교: Koyeb 1~5초 vs Render 약 60초",
+    "도킹3 3호 (인보이스 API) 비EU 크로스보더 인테이크 — RapidAPI Public · 무료 100건/월 · Pro $29 3,000건/월 · 무가입 체험 /demo 11페이지 라이브 · Polar 직판 $29/월 Public 전환(12-07): 결제 시 `INVOICE-` 라이선스 키 자동 발급·서버가 Polar 검증 후 /v1·/mcp 개방 · RapidAPI PRO 구독자 /mcp는 개별 직판 키 발급(리스팅·랜딩 안내 반영) · 12-07 /mcp 허용 호스트를 플랫폼 환경변수에서 자동 유도(이전 시 전 클라이언트 403 방지) · 12-08 0원 호스트 전환 완료: Fly 무료 크레딧 12-10 만료 전 RapidAPI Base URL·Health Check·MCP 주소를 Render(https://invoice-core-api.onrender.com)로 교체, 게이트웨이 실호출 200 verified(콜드스타트 실측 17.4초·프록시 기본 180초 한도 내)",
     "도킹3 1호 (VS코드 스니펫) SnapCode Studio v0.3.3 라이브(12-07 17:38) — 리스팅 'Building from source' 147 tests 정정 · 표시명 단수형 `Code Screenshot & Code to Image` 유지 · 내려받기 83~97·설치 3~4·평점 0·결제 0 · +7d 재측정 12-10 · 판정 12-23~12-30"
    ],
    "connections": {
@@ -684,7 +690,7 @@
     {
      "title": "도킹3 3호 (인보이스 API)",
      "kind": "active",
-     "note": "RapidAPI 「Invoice Core API」 Public 라이브(12-03) — https://invoice-core-api.fly.dev · BASIC 100건/월·PRO $29/3,000건 · 12-07 Polar 자동 키 발급 연결: `Invoice Core Pro API key` benefit(`INVOICE-` 접두사·Benefit f4a8688f)을 상품에 연결해 결제 시 키 자동 발급, 서버(invoice_core/licenses.py)가 Polar에 키를 검증(15분 캐시·Polar 장애 시 503)해 /v1·/mcp 개방 — 실제 발급 키로 라이브 200 실측 · RapidAPI 게이트웨이는 /mcp를 중계하지 못해 PRO 구독자용 개별 직판 키 발급 절차 마련(INVOICE_API_KEYS), 리스팅·랜딩·OpenAPI 안내 일치 · 「초대 전용」 문구 삭제·랜딩에 Buy Pro directly CTA · pytest 278·crosscheck 28/28 · GitHub main 7aa9572 · Fly 재배포·라이브 실측 완료 · 남은 것: 첫 유료 구독, Polar 직판 문서량 미계측(라이선스 검증만 활성) · 12-07 48시간 점검: MCP DNS-rebinding 허용 호스트를 INVOICE_ALLOWED_HOSTS에만 두던 것을 PUBLIC_BASE_URL·RENDER_EXTERNAL_URL·KOYEB_PUBLIC_DOMAIN·FLY_APP_NAME 유도로 확장(라이브 검증 — 허용 호스트 200·외부 Host 421, pytest 278→286, Fly 재배포) · docs/deploy.md §7에 0원 호스트 이전 사전점검(Koyeb free 정지 후 1~5초 vs Render free 약 60초 → Render는 상품에 부적합) · deploy/render.yaml 대체안",
+     "note": "12-08 11:11 무료 서버(Render) 전환 완료 — RapidAPI Base URL·Health Check·MCP 주소를 https://invoice-core-api.onrender.com으로 교체(새로고침 유지·Health SUCCESS), 게이트웨이 POST 200 verified(payable 2041.8·rndr-id 확인) · RapidAPI 「Invoice Core API」 Public 라이브(12-03, 이전 호스트 Fly https://invoice-core-api.fly.dev) · BASIC 100건/월·PRO $29/3,000건 · 12-07 Polar 자동 키 발급 연결: `Invoice Core Pro API key` benefit(`INVOICE-` 접두사·Benefit f4a8688f)을 상품에 연결해 결제 시 키 자동 발급, 서버(invoice_core/licenses.py)가 Polar에 키를 검증(15분 캐시·Polar 장애 시 503)해 /v1·/mcp 개방 — 실제 발급 키로 라이브 200 실측 · RapidAPI 게이트웨이는 /mcp를 중계하지 못해 PRO 구독자용 개별 직판 키 발급 절차 마련(INVOICE_API_KEYS), 리스팅·랜딩·OpenAPI 안내 일치 · 「초대 전용」 문구 삭제·랜딩에 Buy Pro directly CTA · pytest 278·crosscheck 28/28 · GitHub main 7aa9572 · Fly 재배포·라이브 실측 완료 · 남은 것: 첫 유료 구독, Polar 직판 문서량 미계측(라이선스 검증만 활성) · 12-07 48시간 점검: MCP DNS-rebinding 허용 호스트를 INVOICE_ALLOWED_HOSTS에만 두던 것을 PUBLIC_BASE_URL·RENDER_EXTERNAL_URL·KOYEB_PUBLIC_DOMAIN·FLY_APP_NAME 유도로 확장(라이브 검증 — 허용 호스트 200·외부 Host 421, pytest 278→286, Fly 재배포) · docs/deploy.md §7에 0원 호스트 이전 사전점검(Koyeb free 정지 후 1~5초 vs Render free 약 60초 → Render는 상품에 부적합) · deploy/render.yaml 대체안",
      "progress": 80
     },
     {
@@ -700,6 +706,7 @@
     }
    ],
    "completed": [
+    "12-08 11:16 도킹3 3호 (인보이스 API) 무료 서버 Render 전환·게이트웨이 실호출 검증 — RapidAPI Studio Publish → General에서 Base URL `https://invoice-core-api.fly.dev` → `https://invoice-core-api.onrender.com`, Health Check 같은 호스트·경로 `/health` 유지(저장 후 SUCCESS·11:11:09 실행), Long Description MCP 주소 2곳 교체(fly.dev 0건·onrender.com 2건 실측), 저장·새로고침 후 유지 확인 · 게이트웨이 경유 POST /v1/parse/invoice(UBL 샘플) 200·1.64초·validation verified(17건 전부 통과)·RE-2026-0042/EUR/payable 2041.8·x-rapidapi-request-id 8b93672…d210d1·응답 헤더 rndr-id로 Render 프록시 확인 · 공개 Hub 리스팅 HTML fly.dev 0건·onrender 14건 · GitHub main 커밋·docs/migration-log.md §4 완료 기록",
     "12-07 17:30 도킹3 4호 (프레이머 유료 플러그인) 판매 임시 중지 — Framer 마켓 승인 전 오결제 차단(pa17 승인): Polar `Framer Layout QA Pro`(769d090b)가 Private(직접 링크 구매 가능)였고 buy.polar.sh 링크에서 €29/$32 결제 폼·Pay now를 실측한 뒤 상품을 Archive → 같은 링크가 polar.sh/404로 차단(주문 0건·매출 $0, 체크아웃 링크 레코드도 소멸) · layoutqa/ 전환: 최상단 'Not on sale yet' 안내 바, 히어로·가격 카드 CTA를 'Coming soon — Framer Marketplace review' 비활성 버튼으로, 'Email me when it's live' mailto 추가, JSON-LD offers 제거, FAQ 추가(커밋 9fa64a1) — 라이브 200·결제 링크 0개·375px 가로 스크롤 0px·terms/privacy/og.png 200 실측 · 재개 절차 projects/framer-plugin/POLAR_SALES_STATUS.md(framer-layout-qa 6c1f361)",
     "12-07 16:41 도킹3 48시간 대규모 퀄리티 업데이트(12-07 회차) — 실제 수정 5건: ① 3호 /mcp 허용 호스트 자동 유도(global-invoice-api 1d7aea4, pytest 286·Fly 재배포 후 허용 Host 200/외부 Host 421 라이브 실측) ② 3호 0원 호스트 이전 사전점검(docs/deploy.md §7 — Koyeb 1~5초 vs Render 약 60초, 필수 시크릿 4개·RapidAPI Base URL 절차, deploy/render.yaml) ③ 4호 저장소 차단 시 빈 플러그인 방지(framer-layout-qa 66e46a2, probeStorage+메모리 폴백+안내) ④ 4호 무료 한도 결제 동선(Get Pro 버튼·팝업 차단 시 링크 복사·FRAMER- 힌트) ⑤ 4호 랜딩 og:image 1200×630·twitter card·JSON-LD(578f448, 375px 가로 스크롤 0px 실측, 임시 하네스 삭제 afc3b82) + 리스팅 문구 정정 1호 7e4f8ea·2호 ed84aac · vitest 128→135 · tsc 0 · 민감값 0",
     "12-07 12:22 도킹3 3호 (인보이스 API) Polar $29 자동 키 발급 연결 + RapidAPI PRO 구독자 /mcp 직판 키 제공 — KingSearch `Invoice Core Pro`(e5810cc8)에 `Invoice Core Pro API key` License Keys benefit(`INVOICE-` 접두사·만료/활성화 제한 없음·Benefit f4a8688f) 생성·연결, 테스트 고객 benefit 수동 부여→키 발급→public validate API granted 실측으로 자동 발급 경로 확인 · invoice_core/licenses.py 신설: X-API-Key/Bearer의 INVOICE- 키를 Polar에 검증(organization·benefit 스코프, granted만 통과, granted 15분/거부 60초 캐시, Polar 장애 시 401 대신 503), INVOICE_API_KEYS(쉼표 구분 개별 키) 추가로 PRO 구독자 /mcp용 직판 키 발급 · 랜딩·카탈로그·README·OpenAPI 갱신(「초대 전용」 삭제, Buy Pro directly CTA, Polar 상품 Private→Public 전환) · pytest 278·crosscheck 28/28 · GitHub main 7aa9572 · Fly 재배포 후 라이브 실측: /health 200, 정적 키·Polar 라이선스 키 /v1 200·/mcp 200, 가짜 키 401, 익명 /v1 403·/mcp 403",
