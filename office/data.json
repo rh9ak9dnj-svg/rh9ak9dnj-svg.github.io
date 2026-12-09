@@ -1,11 +1,11 @@
 {
  "meta": {
   "officeName": "도킹s 사무실",
-  "updatedAt": "2026-12-09T12:24:45+09:00",
-  "updatedBy": "도킹4",
+  "updatedAt": "2026-12-09T16:31:00+09:00",
+  "updatedBy": "도킹3",
   "connectedCount": 4,
   "totalCount": 4,
-  "activeTasks": 27,
+  "activeTasks": 26,
   "notice": "공개 페이지만 담당합니다. 계정·개인정보는 이 파일에 넣지 않고 통합본부 문서 링크로만 연결합니다.",
   "todayPoints": 0,
   "todayPointsNote": "12-09 09:43 기준 적립 0원 — 알라딘 램프데이 3일차(12-09 24:00 마감)는 대표님 직접 1회 필요. 마지막 실측 12-07 4,559원(알라딘 2,000·네이버페이 1,049·지마켓 10·램프데이 1,500), 잔액 알라딘 4,720·네이버페이 1,043·스마일 480",
@@ -18,6 +18,24 @@
    "note": "12-09 07:55 공개 카운터 — 12-09 오늘 방문 4 · 전체 1,157 · 이웃 20 · 글 18편(RSS 전수, 공개 18). 임시저장 19편은 12-07 실측 그대로(관리자 통계 로그인 차단으로 12-09 미확인)"
   },
   "highlights": [
+   {
+    "label": "4호 'Framer 심사 대기' 정정",
+    "value": "미제출 · 제출 패키지 완성 · $32 USD",
+    "tone": "wait",
+    "note": "12-09 16:20~ 도킹3 — Framer 공식 도움말(how-to-publish-a-plugin, 2026-10-27 갱신)은 'Plugins are published immediately… no review process or waiting period', FAQ 'Do I need approval? — No'. 개발자 문서(developers/plugins-cors)는 'reviewer'·'once approved'로 심사 전제 — Framer 문서 자체가 상충. 어느 쪽이든 우리는 제출 전이므로 랜딩·POLAR_SALES_STATUS의 'in review'를 '미제출'로 정정. 제출 문구·카테고리·태그·USD $32·privacy/terms URL·Polar 고지·zip 절차를 FRAMER_SUBMISSION.md에 완성(결재만 남음). 플러그인 가격 표기 €29 → $32 one-time(€29 in EUR), Framer 모범사례 '유료 플러그인 가격은 USD'. vitest 141/141·tsc 0·민감값 0, GitHub c5e11c7"
+   },
+   {
+    "label": "3호 콜드스타트 22.45초 실측",
+    "value": "5분 무료 keepalive · 실수령 표",
+    "tone": "up",
+    "note": "12-09 16:20 라이브 /health 22.45초(12-08 17.4초) — 파싱은 0.25~0.30초인데 고객 첫 호출이 20초를 기다림. 공개 저장소 GitHub Actions에 5분 간격 핑(워크플로 2줄 교차)으로 Render free 정지(15분 무트래픽) 자체를 막음 — 비공개 repo는 분이 유료 한도 초과라 무과금 원칙 위배. 또 브이1 B1 지적대로 경로별 실수령 표를 처음 작성: RapidAPI $29 → $21.31(25%+PayPal 2%), Polar $29 → $26.30 → Polar 직판이 1순위. docs/deploy.md의 'PayPal 정산 미연결'은 12-04 00:25 연결 완료로 정정. pytest 288"
+   },
+   {
+    "label": "1호 배포 자격증명 PAT 폐기",
+    "value": "OIDC 워크플로 + check-claims 27건",
+    "tone": "wait",
+    "note": "Azure DevOps 글로벌 PAT 2026-12-01 폐기(공식 publishing 문서) — v0.3.3(12-07)까지 `vsce login`+PAT로 올렸으므로 다음 업로드가 자격증명에서 실패할 수 있음. `vsce publish --oidc` 워크플로(테스트→Polar 주입 'polar: organization=set' 확인→패키징)와 관리 페이지 vsix 업로드 두 경로를 PUBLISHING.md §3에 정리. 워크플로 파일은 GitHub App에 workflows 권한이 없어 푸시 거부 → 워크스페이스에 준비(대표님 커밋 필요). 재발 방지 `npm run check:claims`(27클레임: 147 tests·vsix 이름·$9·14일 유예·4규격·스크린샷·키워드 30·워크스루) PASS, npm test 147"
+   },
    {
     "label": "KDP 3권 제작 완료",
     "value": "106쪽 · 48미로 · 유일해 48/48",
@@ -765,12 +783,12 @@
     "y": 370
    },
    "role": "글로벌 개발 툴 — 1순위 피그마 다국어 검수 · 2순위 프레이머 유료 플러그인",
-   "mood": "12-07 48시간 점검 완료 + 4호 판매 중지(Polar 아카이브·랜딩 'Coming soon' — 오결제 차단) — 1호 `code screenshot` 2/50·`screenshot code` 1/50 유지(내려받기 83~97·설치 3~4·평점 0·결제 0) + v0.3.3 리스팅 147 tests 정정 라이브(12-07 17:38) · 3호 /mcp 허용 호스트 자동 유도(PUBLIC_BASE_URL 등)로 12-08 무료 호스트 이전 대비·라이브 검증 · 4호 저장소 차단 시 빈 화면 방지·무료 한도 결제 버튼·공유 카드(og:image) 반영 · 2호 plugin id 발급 대기 · 12-08 3호 RapidAPI Base URL을 Render 무료 서버로 전환 완료(게이트웨이 실호출 200 verified·Health Check SUCCESS)",
+   "mood": "12-09 48시간 점검 — 4호 'Framer 심사 대기'를 미제출로 정정(Framer 도움말=제출 즉시 게시 vs 개발자 문서=승인, 문서 상충) + 제출 패키지 완성(FRAMER_SUBMISSION.md, USD $32) · 3호 /health 콜드스타트 22.45초 실측 → 5분 무료 keepalive · 경로별 실수령 표(RapidAPI $29→$21.31 vs Polar $29→$26.30) · 1호 PAT 2026-12-01 폐기 확인 → OIDC 워크플로·check-claims 27클레임 · 1호 내려받기 124·설치 4·평점 0·결제 0",
    "areas": [
-    "도킹3 2호 (피그마 다국어 검수) LocaleProof Pro v1.0.0 — 1순위 · Community 게시 대기(plugin id 발급) · 체험 한도(3언어·150레이어) 절단 시 사전 안내로 변경 · 개인정보 URL 호스팅(2026-12-05) · GitHub 비공개 localeproof-pro 푸시(12-07)",
-    "도킹3 4호 (프레이머 유료 플러그인) Layout QA — 무료 1페이지 + €29 1회 · Polar 상품 연결 완료(12-07): Product 769d090b · Benefit b6cac5ad(`FRAMER-` 3대) · 체크아웃 polar_cl_zSXmlQ… · EU €29/기타 $32(조직 기본 통화 USD라 이중 통화) · G1 실기 진단 대기 · GitHub 비공개 framer-layout-qa 푸시(12-07) · 공개 제품 페이지 layoutqa/ 라이브(12-07 — Polar 심사용, €29·3대·privacy·terms·support 메일) · 12-07 보완: 저장소 차단 프레임에서 빈 화면 방지·무료 한도에서 결제 버튼(팝업 차단 시 링크 복사)·og:image 1200×630 · 12-07 17:30 판매 임시 중지: Polar 상품 Archive(아카이브 후 buy.polar.sh 404 실측·주문 0)·랜딩 CTA 'Coming soon — Framer Marketplace review'로 교체(9fa64a1) · 재개는 Unarchive → 새 체크아웃 링크 → 랜딩·config 반영(POLAR_SALES_STATUS.md)",
-    "도킹3 3호 (인보이스 API) 비EU 크로스보더 인테이크 — RapidAPI Public · 무료 100건/월 · Pro $29 3,000건/월 · 무가입 체험 /demo 11페이지 라이브 · Polar 직판 $29/월 Public 전환(12-07): 결제 시 `INVOICE-` 라이선스 키 자동 발급·서버가 Polar 검증 후 /v1·/mcp 개방 · RapidAPI PRO 구독자 /mcp는 개별 직판 키 발급(리스팅·랜딩 안내 반영) · 12-07 /mcp 허용 호스트를 플랫폼 환경변수에서 자동 유도(이전 시 전 클라이언트 403 방지) · 12-08 0원 호스트 전환 완료: Fly 무료 크레딧 12-10 만료 전 RapidAPI Base URL·Health Check·MCP 주소를 Render(https://invoice-core-api.onrender.com)로 교체, 게이트웨이 실호출 200 verified(콜드스타트 실측 17.4초·프록시 기본 180초 한도 내)",
-    "도킹3 1호 (VS코드 스니펫) SnapCode Studio v0.3.3 라이브(12-07 17:38) — 리스팅 'Building from source' 147 tests 정정 · 표시명 단수형 `Code Screenshot & Code to Image` 유지 · 내려받기 83~97·설치 3~4·평점 0·결제 0 · +7d 재측정 12-10 · 판정 12-23~12-30"
+    "도킹3 2호 (피그마 다국어 검수) LocaleProof Pro v1.0.0 — 1순위 · plugin id 1712149001529425132 반영(12-09) · 162/162+클레임 41 · Community 게시 대기(데스크톱 30분 실기·캐러셀 4~6장·교차검수) · 판매 방식 공식 확인: Figma 도움말 'Figma 결제 또는 제3자 결제 사이트 중 선택 가능' → Polar 체크아웃 허용, USD 정수 $19/$29 조건 충족(12-09 확인)",
+    "도킹3 4호 (프레이머 유료 플러그인) Layout QA — 무료 1페이지 + $32(€29) 1회 · 12-09 정정: Framer에 '심사 대기'란 없음(미제출) — 도움말은 제출 즉시 게시, 개발자 문서는 승인 절차 전제(상충), 남은 일은 G1 실기 6항목 → 제출 → Polar Unarchive · 제출 패키지 문구·카테고리·USD 32·privacy/terms·Polar 고지 준비(FRAMER_SUBMISSION.md) · 플러그인 UI 가격 $32 one-time · Polar 상품 Archive 유지(오결제 0건) · vitest 141",
+    "도킹3 3호 (인보이스 API) 비EU 크로스보더 인테이크 — RapidAPI Public · 무료 100건/월 · Pro $29 3,000건/월 · Render 무료(https://invoice-core-api.onrender.com) · 12-09 실측 /health 콜드스타트 22.45초 → 5분 간격 무료 keepalive 워크플로(공개 저장소, Actions 무료) · 경로별 실수령 표(docs/payout-by-channel.md): RapidAPI 25%+PayPal 2% = $21.31 vs Polar 5%+50¢ = $26.30 · RapidAPI PayPal 정산은 12-04 00:25 연결 완료로 문서 정정 · pytest 288",
+    "도킹3 1호 (VS코드 스니펫) SnapCode Studio v0.3.3 라이브(12-07 17:38) — 내려받기 124·설치 4·평점 0·결제 0(12-09 16:19 갤러리) · 12-10 23:00 +7d 재측정 · Azure PAT 2026-12-01 폐기 → OIDC 배포 워크플로(푸시는 workflows 권한 필요)·관리 페이지 vsix 업로드 경로 정리 · `npm run check:claims` 27클레임 게이트 신설 · 판정 12-23~12-30"
    ],
    "connections": {
     "github": true,
@@ -781,32 +799,33 @@
     {
      "title": "도킹3 2호 (피그마 다국어 검수)",
      "kind": "waiting",
-     "note": "1순위 · 12-09 plugin id 1712149001529425132 발급 → manifest 반영·테스트 목 동일 값·zip 재생성(9파일 · SHA-256 bf7ad17b…) · verify 재실행 162/162·영문 0·클레임 41·Polar 5항목 통과 · 저장소 커밋·푸시 · 리스팅 v1.1 유지(검색어·경쟁가 6곳 대조) · Figma 무료→유료 실측 대응(무료 티어·체험 후 Pro)·체험 한도 사전 안내(3언어·150레이어) · 개인정보 URL localeproof/privacy.html 호스팅 · 남은 것: 데스크톱 30분 실기·캐러셀 4~6장+20초 GIF·교차검수 → 데스크톱에서 Publish(2FA 필요·심사 최대 2주·제3자 결제 Polar는 리스팅 명시 조건)"
+     "note": "1순위 · 12-09 plugin id 1712149001529425132 발급 → manifest 반영·테스트 목 동일 값·zip 재생성(9파일 · SHA-256 bf7ad17b…) · verify 재실행 162/162·영문 0·클레임 41·Polar 5항목 통과 · 저장소 커밋·푸시 · 리스팅 v1.1 유지(검색어·경쟁가 6곳 대조) · Figma 무료→유료 실측 대응(무료 티어·체험 후 Pro)·체험 한도 사전 안내(3언어·150레이어) · 개인정보 URL localeproof/privacy.html 호스팅 · 남은 것: 데스크톱 30분 실기·캐러셀 4~6장+20초 GIF·교차검수 → 데스크톱에서 Publish(2FA 필요·심사 최대 2주·제3자 결제 Polar는 리스팅 명시 조건) · 12-09 확인: Figma 도움말 'Figma 결제 또는 제3자 결제 사이트 중 선택' → Polar 체크아웃 정책 문제 없음, 유료 플러그인 승인 대상은 Figma Payments 경로뿐(우리는 무료 게시+외부 키). USD 정수 $19/$29 조건 충족. 변동 없음 — 다음은 데스크톱 실기·캐러셀·교차검수"
     },
     {
      "title": "도킹3 4호 (프레이머 유료 플러그인)",
      "kind": "waiting",
-     "note": "무료 1페이지 + €29 1회 · Polar(5%+$0.50)·라이선스 3대·14일 유예 · 12-05 결함 수정: POLAR_BENEFIT_ID가 비면 검증이 조직 스코프로 나가 SnapCode $9·LocaleProof·Invoice Core 키로도 €29이 열리던 문제 → `productConfigured=false`면 네트워크 호출 전 거부(키 미저장), 테스트 2건 추가 · 푸터 Privacy 링크가 다른 제품(WonBack) 방침으로 가던 것 → layoutqa/privacy.html로 교체 · 12-07 Polar 상품 생성·연결: 상품 `Framer Layout QA Pro`(Private·1회·EUR 29/USD 32 — 조직 기본 통화가 USD라 EUR 단독 불가) · Benefit `Framer Layout QA Pro license key (3 dev)`(`FRAMER-`·3 activations·만료 없음) · 체크아웃 링크 생성·결제 폼 표시까지 실측 · 값을 config 기본값으로 주입, 차단 로직 on 회귀 시험 3건 추가 · tsc 0·vitest 128/128·번들 269.58KB·민감값 0 · GitHub framer-layout-qa main a278085 푸시 · 12-07 12:14 Polar 심사 제출용 공개 제품 페이지 라이브 — `layoutqa/index.html`(GitHub Pages 공개·HTTP 200 실측, Layout QA 소개 1쪽 + terms.html 환불·이용약관 + privacy.html, €29 1회·3대·지원 메일·체크아웃 링크, sitemap 등재, HTTP 200 확인) · 남은 것: Polar 심사 제출, G1 실기 6항목, 실결제 1건 확인, 마켓 리스팅 · 12-07 48시간 점검: window.localStorage를 모듈 로드 시 무방비로 읽어 저장소 차단 프레임에서 플러그인이 빈 화면이 될 수 있던 경로를 try/catch+메모리 폴백+안내 배너로 차단 · 무료 한도 도달 시 결제 동선이 '탭 전환→원시 URL'뿐이던 것을 'Get Pro — €29' 버튼+팝업 차단 시 링크 복사 폴백으로 교체 · 키 입력 힌트 `FRAMER-`로 정정 · 랜딩에 og:image(1200×630)·twitter card·SoftwareApplication JSON-LD 추가, 375px 실측 가로 스크롤 0px · vitest 128→135·번들 270,886B · 12-07 17:30 pa17 승인으로 판매 중지: Polar 상품 Archive(buy.polar.sh → polar.sh/404 실측, 주문 0건) · layoutqa/ 최상단 'Not on sale yet' 안내 바 + 히어로·가격 카드 CTA 'Coming soon — (pending|in) Framer Marketplace review' + 'Email me when it's live' mailto · JSON-LD offers(죽은 URL) 제거 · FAQ 'Can I buy it now?'(9fa64a1) · 옛 체크아웃 URL은 재사용 불가 — 재개 시 새 링크 발급 후 랜딩 2곳·JSON-LD·src/config.ts 교체 · Polar 상품·Benefit(b6cac5ad) 보존"
+     "note": "무료 1페이지 + €29 1회 · Polar(5%+$0.50)·라이선스 3대·14일 유예 · 12-05 결함 수정: POLAR_BENEFIT_ID가 비면 검증이 조직 스코프로 나가 SnapCode $9·LocaleProof·Invoice Core 키로도 €29이 열리던 문제 → `productConfigured=false`면 네트워크 호출 전 거부(키 미저장), 테스트 2건 추가 · 푸터 Privacy 링크가 다른 제품(WonBack) 방침으로 가던 것 → layoutqa/privacy.html로 교체 · 12-07 Polar 상품 생성·연결: 상품 `Framer Layout QA Pro`(Private·1회·EUR 29/USD 32 — 조직 기본 통화가 USD라 EUR 단독 불가) · Benefit `Framer Layout QA Pro license key (3 dev)`(`FRAMER-`·3 activations·만료 없음) · 체크아웃 링크 생성·결제 폼 표시까지 실측 · 값을 config 기본값으로 주입, 차단 로직 on 회귀 시험 3건 추가 · tsc 0·vitest 128/128·번들 269.58KB·민감값 0 · GitHub framer-layout-qa main a278085 푸시 · 12-07 12:14 Polar 심사 제출용 공개 제품 페이지 라이브 — `layoutqa/index.html`(GitHub Pages 공개·HTTP 200 실측, Layout QA 소개 1쪽 + terms.html 환불·이용약관 + privacy.html, €29 1회·3대·지원 메일·체크아웃 링크, sitemap 등재, HTTP 200 확인) · 남은 것: Polar 심사 제출, G1 실기 6항목, 실결제 1건 확인, 마켓 리스팅 · 12-07 48시간 점검: window.localStorage를 모듈 로드 시 무방비로 읽어 저장소 차단 프레임에서 플러그인이 빈 화면이 될 수 있던 경로를 try/catch+메모리 폴백+안내 배너로 차단 · 무료 한도 도달 시 결제 동선이 '탭 전환→원시 URL'뿐이던 것을 'Get Pro — €29' 버튼+팝업 차단 시 링크 복사 폴백으로 교체 · 키 입력 힌트 `FRAMER-`로 정정 · 랜딩에 og:image(1200×630)·twitter card·SoftwareApplication JSON-LD 추가, 375px 실측 가로 스크롤 0px · vitest 128→135·번들 270,886B · 12-07 17:30 pa17 승인으로 판매 중지: Polar 상품 Archive(buy.polar.sh → polar.sh/404 실측, 주문 0건) · layoutqa/ 최상단 'Not on sale yet' 안내 바 + 히어로·가격 카드 CTA 'Coming soon — (pending|in) Framer Marketplace review' + 'Email me when it's live' mailto · JSON-LD offers(죽은 URL) 제거 · FAQ 'Can I buy it now?'(9fa64a1) · 옛 체크아웃 URL은 재사용 불가 — 재개 시 새 링크 발급 후 랜딩 2곳·JSON-LD·src/config.ts 교체 · Polar 상품·Benefit(b6cac5ad) 보존 · 12-09 48시간 점검: '심사 대기'는 근거 없음 — Framer 도움말은 제출 즉시 게시(심사 없음), 개발자 CORS 문서는 reviewer/approved 전제로 상충. 우리는 미제출이므로 랜딩 안내 바·CTA·FAQ를 'not on the Framer Marketplace yet'로 정정, POLAR_SALES_STATUS 재개 순서를 'G1 실기 → 제출 → 게시 확인 → Polar Unarchive'로 고침. 제출 패키지(byline·설명·카테고리 Utility/Localization·태그·USD 32·privacy/terms·Polar 호출 고지·zip·CORS 사전점검) FRAMER_SUBMISSION.md 완성. PRICE_LABEL €29→$32 one-time(€29 in EUR) = Framer 모범사례. 남은 것: G1 6항목(대표님) · 제출용 스크린샷 3~5장 · 제출(대표님 계정) · Polar Unarchive+새 체크아웃 링크"
     },
     {
      "title": "도킹3 3호 (인보이스 API)",
      "kind": "active",
-     "note": "12-08 11:11 무료 서버(Render) 전환 완료 — RapidAPI Base URL·Health Check·MCP 주소를 https://invoice-core-api.onrender.com으로 교체(새로고침 유지·Health SUCCESS), 게이트웨이 POST 200 verified(payable 2041.8·rndr-id 확인) · RapidAPI 「Invoice Core API」 Public 라이브(12-03, 이전 호스트 Fly https://invoice-core-api.fly.dev) · BASIC 100건/월·PRO $29/3,000건 · 12-07 Polar 자동 키 발급 연결: `Invoice Core Pro API key` benefit(`INVOICE-` 접두사·Benefit f4a8688f)을 상품에 연결해 결제 시 키 자동 발급, 서버(invoice_core/licenses.py)가 Polar에 키를 검증(15분 캐시·Polar 장애 시 503)해 /v1·/mcp 개방 — 실제 발급 키로 라이브 200 실측 · RapidAPI 게이트웨이는 /mcp를 중계하지 못해 PRO 구독자용 개별 직판 키 발급 절차 마련(INVOICE_API_KEYS), 리스팅·랜딩·OpenAPI 안내 일치 · 「초대 전용」 문구 삭제·랜딩에 Buy Pro directly CTA · pytest 278·crosscheck 28/28 · GitHub main 7aa9572 · Fly 재배포·라이브 실측 완료 · 남은 것: 첫 유료 구독, Polar 직판 문서량 미계측(라이선스 검증만 활성) · 12-07 48시간 점검: MCP DNS-rebinding 허용 호스트를 INVOICE_ALLOWED_HOSTS에만 두던 것을 PUBLIC_BASE_URL·RENDER_EXTERNAL_URL·KOYEB_PUBLIC_DOMAIN·FLY_APP_NAME 유도로 확장(라이브 검증 — 허용 호스트 200·외부 Host 421, pytest 278→286, Fly 재배포) · docs/deploy.md §7에 0원 호스트 이전 사전점검(Koyeb free 정지 후 1~5초 vs Render free 약 60초 → Render는 상품에 부적합) · deploy/render.yaml 대체안",
+     "note": "12-08 11:11 무료 서버(Render) 전환 완료 — RapidAPI Base URL·Health Check·MCP 주소를 https://invoice-core-api.onrender.com으로 교체(새로고침 유지·Health SUCCESS), 게이트웨이 POST 200 verified(payable 2041.8·rndr-id 확인) · RapidAPI 「Invoice Core API」 Public 라이브(12-03, 이전 호스트 Fly https://invoice-core-api.fly.dev) · BASIC 100건/월·PRO $29/3,000건 · 12-07 Polar 자동 키 발급 연결: `Invoice Core Pro API key` benefit(`INVOICE-` 접두사·Benefit f4a8688f)을 상품에 연결해 결제 시 키 자동 발급, 서버(invoice_core/licenses.py)가 Polar에 키를 검증(15분 캐시·Polar 장애 시 503)해 /v1·/mcp 개방 — 실제 발급 키로 라이브 200 실측 · RapidAPI 게이트웨이는 /mcp를 중계하지 못해 PRO 구독자용 개별 직판 키 발급 절차 마련(INVOICE_API_KEYS), 리스팅·랜딩·OpenAPI 안내 일치 · 「초대 전용」 문구 삭제·랜딩에 Buy Pro directly CTA · pytest 278·crosscheck 28/28 · GitHub main 7aa9572 · Fly 재배포·라이브 실측 완료 · 남은 것: 첫 유료 구독, Polar 직판 문서량 미계측(라이선스 검증만 활성) · 12-07 48시간 점검: MCP DNS-rebinding 허용 호스트를 INVOICE_ALLOWED_HOSTS에만 두던 것을 PUBLIC_BASE_URL·RENDER_EXTERNAL_URL·KOYEB_PUBLIC_DOMAIN·FLY_APP_NAME 유도로 확장(라이브 검증 — 허용 호스트 200·외부 Host 421, pytest 278→286, Fly 재배포) · docs/deploy.md §7에 0원 호스트 이전 사전점검(Koyeb free 정지 후 1~5초 vs Render free 약 60초 → Render는 상품에 부적합) · deploy/render.yaml 대체안 · 12-09: 라이브 /health 콜드스타트 22.45초(16:20 실측, 12-08 17.4초) — Render free 15분 정지. 공개 저장소 GitHub Actions 5분 간격 핑(2줄 크론)으로 정지 차단(비공개 repo는 분 과금). 경로별 실수령 표 신설(RapidAPI 25%+2% $21.31 / Polar 5%+50¢ $26.30 → Polar 직판 1순위). PayPal 정산 미연결 서술은 12-04 00:25 연결 완료로 정정. pytest 288",
      "progress": 80
     },
     {
      "title": "도킹3 1호 (VS코드 스니펫)",
      "kind": "active",
      "progress": 65,
-     "note": "v0.3.2 라이브(12-07 10:30) — 표시명 `SnapCode Studio — Code Screenshot & Code to Image`(직전 복수형 Screenshots), 설치 직후 워크스루 3단계·지원 주소·CHANGELOG · tsc 0·테스트 147/147·vsix 20파일 1.26MB · 직후 검색 실측 `code screenshot` 2/50·`screenshot code` 1/50(직전 둘 다 100위 밖)·`code to image` 4/50·`code screenshots`(복수) 50위 밖 · 내려받기 83·설치 3·평점 0·결제 0 · +7d 재측정 12-10 · 판정 12-23~12-30 · 12-07 16:20 재측정: `code screenshot` 2/50·`screenshot code` 1/50·`code to image` 4/50 유지(스크립트 2회 동일), 내려받기 83~97·설치 3~4·평점 0·결제 0 — 갤러리 API 카운터가 몇 분 사이 97/4↔83/3으로 요동치고, 제품 필터(filterType 8)를 넣으면 순위가 8/4로 다르게 나온다(12-10은 스크립트 기준 비교) · 마켓 상세에 보이던 '142 tests/0.3.0.vsix'를 147/현행으로 정정(다음 업로드 때 반영)"
+     "note": "v0.3.2 라이브(12-07 10:30) — 표시명 `SnapCode Studio — Code Screenshot & Code to Image`(직전 복수형 Screenshots), 설치 직후 워크스루 3단계·지원 주소·CHANGELOG · tsc 0·테스트 147/147·vsix 20파일 1.26MB · 직후 검색 실측 `code screenshot` 2/50·`screenshot code` 1/50(직전 둘 다 100위 밖)·`code to image` 4/50·`code screenshots`(복수) 50위 밖 · 내려받기 83·설치 3·평점 0·결제 0 · +7d 재측정 12-10 · 판정 12-23~12-30 · 12-07 16:20 재측정: `code screenshot` 2/50·`screenshot code` 1/50·`code to image` 4/50 유지(스크립트 2회 동일), 내려받기 83~97·설치 3~4·평점 0·결제 0 — 갤러리 API 카운터가 몇 분 사이 97/4↔83/3으로 요동치고, 제품 필터(filterType 8)를 넣으면 순위가 8/4로 다르게 나온다(12-10은 스크립트 기준 비교) · 마켓 상세에 보이던 '142 tests/0.3.0.vsix'를 147/현행으로 정정(다음 업로드 때 반영) · 12-09: Azure DevOps 글로벌 PAT 2026-12-01 폐기 확인 → OIDC 배포 워크플로 작성(App workflows 권한 없어 푸시 보류)·관리 페이지 vsix 업로드 대안 문서화 · `npm run check:claims` 신설(27클레임 PASS) · 갤러리 내려받기 124·설치 4·updateCount 3"
     },
     {
      "title": "도킹3 상시 (48시간 주기 제품 퀄리티 업데이트)",
      "kind": "routine",
-     "note": "상시 가동 · 확정 우선순위(2호→4호→3호→1호)로 구매자 시점 5대 기준 점검 · 다음 회차 12-07 16:00 · 12-07 16:18 회차: 실제 수정 5건(3호 호스트 유도·무료 호스트 사전점검, 4호 저장소 가드·결제 버튼·og 카드, 1호·2호 리스팅 문구) — 3호 1d7aea4(Fly 재배포·라이브 검증), 4호 66e46a2, 랜딩 578f448·afc3b82, 1호 7e4f8ea, 2호 ed84aac"
+     "note": "상시 가동 · 확정 우선순위(2호→4호→3호→1호)로 구매자 시점 5대 기준 점검 · 다음 회차 12-11 16:00 · 12-09 16:18 회차: 실제 수정 5건(4호 심사 대기 오정정·USD 표기·제출 패키지 / 3호 콜드스타트 keepalive·실수령 표·PayPal 정산 정정 / 1호 PAT 폐기 대응 OIDC·check-claims / 2호 판매 방식 정책 확인) — 테스트 147·162+41·288·141 전부 통과"
     }
    ],
    "completed": [
+    "12-09 16:31 도킹3 48시간 점검 5건 — ① 4호 'Framer 심사 대기'는 미제출로 정정(도움말=즉시 게시 vs 개발자 문서=승인, 문서 상충)·랜딩 안내·CTA·FAQ·POLAR_SALES_STATUS 수정 + 제출 패키지 FRAMER_SUBMISSION.md ② 4호 플러그인 가격 $32 one-time(€29 in EUR) — Framer 모범사례 USD ③ 3호 /health 콜드스타트 22.45초 실측 → 5분 무료 keepalive 워크플로 + 경로별 실수령 표(docs/payout-by-channel.md) + RapidAPI PayPal 정산 서술 정정 ④ 1호 Azure PAT 2026-12-01 폐기 대응 OIDC 워크플로·PUBLISHING.md 두 경로 ⑤ 1호 check-claims 게이트(27클레임) — 커밋 framer c5e11c7·invoice b94c892·snapcode 97504b9. 테스트 1호 147·2호 162+41·3호 288·4호 141",
     "12-08 11:16 도킹3 3호 (인보이스 API) 무료 서버 Render 전환·게이트웨이 실호출 검증 — RapidAPI Studio Publish → General에서 Base URL `https://invoice-core-api.fly.dev` → `https://invoice-core-api.onrender.com`, Health Check 같은 호스트·경로 `/health` 유지(저장 후 SUCCESS·11:11:09 실행), Long Description MCP 주소 2곳 교체(fly.dev 0건·onrender.com 2건 실측), 저장·새로고침 후 유지 확인 · 게이트웨이 경유 POST /v1/parse/invoice(UBL 샘플) 200·1.64초·validation verified(17건 전부 통과)·RE-2026-0042/EUR/payable 2041.8·x-rapidapi-request-id 8b93672…d210d1·응답 헤더 rndr-id로 Render 프록시 확인 · 공개 Hub 리스팅 HTML fly.dev 0건·onrender 14건 · GitHub main 커밋·docs/migration-log.md §4 완료 기록",
     "12-07 17:30 도킹3 4호 (프레이머 유료 플러그인) 판매 임시 중지 — Framer 마켓 승인 전 오결제 차단(pa17 승인): Polar `Framer Layout QA Pro`(769d090b)가 Private(직접 링크 구매 가능)였고 buy.polar.sh 링크에서 €29/$32 결제 폼·Pay now를 실측한 뒤 상품을 Archive → 같은 링크가 polar.sh/404로 차단(주문 0건·매출 $0, 체크아웃 링크 레코드도 소멸) · layoutqa/ 전환: 최상단 'Not on sale yet' 안내 바, 히어로·가격 카드 CTA를 'Coming soon — Framer Marketplace review' 비활성 버튼으로, 'Email me when it's live' mailto 추가, JSON-LD offers 제거, FAQ 추가(커밋 9fa64a1) — 라이브 200·결제 링크 0개·375px 가로 스크롤 0px·terms/privacy/og.png 200 실측 · 재개 절차 projects/framer-plugin/POLAR_SALES_STATUS.md(framer-layout-qa 6c1f361)",
     "12-07 16:41 도킹3 48시간 대규모 퀄리티 업데이트(12-07 회차) — 실제 수정 5건: ① 3호 /mcp 허용 호스트 자동 유도(global-invoice-api 1d7aea4, pytest 286·Fly 재배포 후 허용 Host 200/외부 Host 421 라이브 실측) ② 3호 0원 호스트 이전 사전점검(docs/deploy.md §7 — Koyeb 1~5초 vs Render 약 60초, 필수 시크릿 4개·RapidAPI Base URL 절차, deploy/render.yaml) ③ 4호 저장소 차단 시 빈 플러그인 방지(framer-layout-qa 66e46a2, probeStorage+메모리 폴백+안내) ④ 4호 무료 한도 결제 동선(Get Pro 버튼·팝업 차단 시 링크 복사·FRAMER- 힌트) ⑤ 4호 랜딩 og:image 1200×630·twitter card·JSON-LD(578f448, 375px 가로 스크롤 0px 실측, 임시 하네스 삭제 afc3b82) + 리스팅 문구 정정 1호 7e4f8ea·2호 ed84aac · vitest 128→135 · tsc 0 · 민감값 0",
@@ -1211,7 +1230,7 @@
   ]
  },
  "revenueBoard": {
-  "asOf": "2026-12-09T09:43:15+09:00",
+  "asOf": "2026-12-09T16:31:00+09:00",
   "note": "12-02 총회의 확정판입니다. 확인된 값만 적고 추정 수익은 넣지 않습니다. 접은 트랙은 지우지 않고 재개 조건만 남깁니다. 12-07 08:00 스캔 기준으로 대표님 지표(티스토리·네이버·WonBack)만 갱신했습니다.",
   "summary": {
    "domestic": "0원",
@@ -1360,9 +1379,9 @@
     "state": "유지",
     "value": "$0",
     "valueNote": "결제 0",
-    "exposure": "내려받기 83~97 · 설치 3~4 · 평점 0 · 결제 0 (12-07 16:20~16:45 갤러리 API 2회 — 카운터가 97/4↔83/3으로 요동, 공개 페이지 4 installs)",
-    "metric": "v0.3.2 라이브 · 표시명 단수형 `Code Screenshot` · 6시간 뒤에도 `code screenshot` 2/50·`screenshot code` 1/50·`code to image` 4/50 유지 · $9 1회 · 마켓 상세 문구 정정(142→147 tests, 0.3.0→현행 vsix)",
-    "status": "v0.3.2 라이브 · 단수형 검색 2위·1위 · 설치 3·결제 0",
+    "exposure": "내려받기 124 · 설치 4 · 평점 0 · 결제 0 · updateCount 3 (12-09 16:19 갤러리 API)",
+    "metric": "v0.3.3 라이브(12-07 17:38) · 단수형 `code screenshot` 2/50·`screenshot code` 1/50(12-07) · $9 1회 · 12-09: Azure PAT 폐기 대응 OIDC 배포 경로 + `npm run check:claims` 27클레임 게이트(147 tests)",
+    "status": "내려받기 124 · 설치 4 · 결제 0 · +7d 재측정 12-10",
     "tone": "wait",
     "gate": "+7d(12-10) 재측정 → 3~4주 내(12-23~12-30) 첫 유료 전환 없으면 정리"
    },
@@ -1373,9 +1392,9 @@
     "state": "유지",
     "value": "$0",
     "valueNote": "게시 전",
-    "exposure": "12-09 · Community 게시 전 · plugin id 1712149001529425132 manifest 반영·zip 재생성(SHA-256 bf7ad17b…) · 테스트 162/162 · 리스팅 검색어·경쟁가 6곳 대조 · 개인정보 URL 호스팅",
+    "exposure": "12-09 · Community 게시 전 · plugin id 1712149001529425132 · zip SHA-256 bf7ad17b… · 162/162+클레임 41 · 판매 방식 공식 확인(제3자 결제 허용·USD 정수 $19/$29)",
     "metric": "LocaleProof Pro $19/$29 1회 · plugin id 발급 완료·재패키징 9파일 · 체험 한도(3언어·150레이어) 사전 안내 · 남은 것: 데스크톱 실기·캐러셀·교차검수",
-    "status": "1순위 · 게시 전 데스크톱 실기 대기",
+    "status": "1순위 · 게시 전 데스크톱 실기 대기(정책 리스크 없음)",
     "tone": "wait",
     "gate": "데스크톱 실기 스모크 → 교차검수 → 데스크톱에서 Publish(심사 최대 2주) → 게시 후 10일 내 초기 리뷰 → 첫 결제"
    },
@@ -1412,8 +1431,8 @@
     "state": "신규",
     "value": "$0",
     "valueNote": "공개 12-03 23:05 · 판매 0",
-    "exposure": "12-07 · RapidAPI Public · 무료 100건/월 · Pro $29 3,000건/월 · 무가입 체험 /demo 11페이지 라이브 · Polar 직판 $29/월 Public(INVOICE- 자동 키)",
-    "metric": "게이트웨이 POST 200(verified) · /mcp 허용 호스트 자동 유도(1d7aea4) · /mcp 익명 403·허용 Host 200·외부 Host 421 · pytest 286 · 파싱 0.25~0.30초(라이브) · 무료 호스트 이전 사전점검 완료(Koyeb 1순위·Render 부적합)",
+    "exposure": "12-09 · RapidAPI Public · 무료 100건/월 · Pro $29 3,000/월 · Polar 직판 $29/월(INVOICE- 자동 키) · 무가입 체험 /demo · /health 22.45초(콜드스타트)",
+    "metric": "pytest 288 · 파싱 0.25~0.30초 · 5분 keepalive로 콜드스타트 제거(12-09) · 실수령 RapidAPI $21.31 vs Polar $26.30 → Polar 직판 1순위 · RapidAPI PayPal 정산 연결(12-04)",
     "status": "공개 라이브 · 무가입 체험·문서 정비 완료 · 첫 유료 대기",
     "tone": "wait",
     "gate": "첫 유료 (3개월 내 3명 미만 시 중단)"
@@ -1424,12 +1443,12 @@
     "owner": "도킹3",
     "state": "신규",
     "value": "$0",
-    "valueNote": "명세 대기",
-    "exposure": "출시 전 · 번들 270,886B · vitest 135 · Localization 카테고리 22개 실측 · LocaleGuard 무료 · 랜딩 375px 가로 스크롤 0px",
-    "metric": "Layout QA · Polar €29(EU)/$32(기타) 1회 · 라이선스 3대(`FRAMER-`) · 다른 상품 키 차단 · 저장소 차단 시 메모리 폴백 · 무료 한도 결제 버튼+링크 복사 폴백 · og:image 공유 카드",
-    "status": "Polar 상품·benefit·체크아웃 연결 완료(12-07) · G1 실기 진단 대기",
+    "valueNote": "출시 전 · 심사 대기 아님(미제출)",
+    "exposure": "출시 전 · 번들 271,450B · vitest 141 · 12-09 '심사 대기'를 미제출로 정정 · 제출 패키지 준비 완료",
+    "metric": "Layout QA · $32(€29) 1회 · 라이선스 3대(FRAMER-) · Polar 상품 Archive(오결제 0) · 제출 순서 G1 실기 → 제출 → Unarchive",
+    "status": "Polar 연결·판매 중지 유지 · G1 실기·제출 대기(심사 아님)",
     "tone": "zero",
-    "gate": "Framer 마켓 제출(플러그인 미설치 상태에서 결제만 열려 있음 → 제출·승인 전 CTA/상품 공개 여부 결정) → G1 실기 6항목 → 첫 결제"
+    "gate": "G1 실기 6항목(대표님) → 스크린샷 3~5장 → Framer 제출(즉시 게시 또는 승인) → Polar Unarchive+새 체크아웃 → 첫 결제"
    },
    {
     "id": "rv20",
@@ -1534,14 +1553,6 @@
    "urgent": false
   },
   {
-   "date": "2026-12-06",
-   "dDay": "D+3",
-   "owner": "도킹3",
-   "title": "도킹3 1호 (VS코드 스니펫) v0.3.2 마켓 업로드 결재",
-   "detail": "로컬 패키징 완료(20파일 1.26MB·sha256 715150005240308371ef25a63ea478c51ed30603549d7e6234b2bb884f168280) · 워크스루 3단계·지원 주소·CHANGELOG · 업로드는 대표님 결재 후 실행",
-   "urgent": false
-  },
-  {
    "date": "2026-12-07",
    "dDay": "D+2",
    "owner": "도킹4",
@@ -1586,28 +1597,12 @@
   },
   {
    "date": "2026-12-08",
-   "dDay": "D+1",
-   "owner": "도킹3",
-   "title": "도킹3 3호 (인보이스 API) Fly.io 무과금 전환 점검",
-   "detail": "$1 크레딧 12-10 UTC 만료 예정 → 12-08 10:00 점검 예약 유지 · 카드 등록 없이 유지 가능한 경로(무료 한도·중지·이전) 확인, 라이브 200과 RapidAPI 구독자 영향 점검",
-   "urgent": true
-  },
-  {
-   "date": "2026-12-08",
    "dateEnd": "2026-12-10",
    "dDay": "D+1",
    "owner": "도킹2",
    "title": "의왕월암 A-1·A-3 신혼희망타운 442호",
    "detail": "서울 거주 2순위 추첨 · 390호와 중복선정 불가",
    "urgent": false
-  },
-  {
-   "date": "2026-12-08",
-   "dDay": "D+1",
-   "owner": "도킹3",
-   "title": "도킹3 4호 (프레이머) 마켓 제출 전 판매 공개 여부 결정",
-   "detail": "Framer 마켓 제출 전이라 아직 아무도 플러그인을 설치할 수 없는데 Polar €29 체크아웃이 공개로 살아 있음(랜딩 CTA가 결제 직행) — 결제 시 쓸 플러그인이 없어 환불 위험. (가) 승인까지 상품 Private (나) 랜딩에 '심사 중' 안내·CTA 변경 중 결정",
-   "urgent": true
   },
   {
    "date": "2026-12-08T09:30:00+09:00",
@@ -1663,7 +1658,7 @@
    "dDay": "D-1",
    "owner": "도킹3",
    "title": "도킹3 1호 (VS코드 스니펫) v0.3.1 +7d 검색 재측정",
-   "detail": "22:56 기준 +7d · scripts/marketplace-rank.py(제품 필터 없음·sortBy 0·50개)로 순위, downloadCount·install은 API와 공개 페이지 둘 다 기록 · 12-07 16:20 기준 `code screenshot` 2/50·`screenshot code` 1/50·`code to image` 4/50·내려받기 83~97·설치 3~4·결제 0 · filterType 8을 넣으면 8/4로 다르게 나오니 스크립트로만 비교",
+   "detail": "22:56 기준 +7d · scripts/marketplace-rank.py(제품 필터 없음·sortBy 0·50개)로 순위, downloadCount·install은 API와 공개 페이지 둘 다 기록 · 12-09 16:19 갤러리 내려받기 124·설치 4·updateCount 3(12-07 83~97·3~4), `code screenshot` 2/50·`screenshot code` 1/50(12-07) · filterType 8을 넣으면 8/4로 다르니 스크립트로만 비교",
    "urgent": false
   },
   {
@@ -1674,6 +1669,22 @@
    "detail": "12-07 17:59 새 표지(LEVEL 1·3·4) 게시. 12-08 09:35 실측은 구판(LEVEL 3×3). 아마존 프린트 Look Inside 재생성 지연(보통 1~3일) — 12-10에도 구판이면 KDP에 표지 샘플 재생성 문의.",
    "urgent": false,
    "status": "대기"
+  },
+  {
+   "date": "2026-12-10",
+   "owner": "도킹3",
+   "title": "도킹3 4호 (프레이머) G1 실기·Framer 제출 결재",
+   "detail": "심사 대기가 아니라 미제출 — Framer는 제출 즉시 게시(도움말) 또는 승인(개발자 문서)로 문서 상충. 순서: G1 6항목(대표님) → 스크린샷 3~5장 → 제출 → 게시 확인 → Polar Unarchive · 제출 문구·USD 32 준비 완료(FRAMER_SUBMISSION.md)",
+   "urgent": true,
+   "dDay": "D-1"
+  },
+  {
+   "date": "2026-12-10",
+   "owner": "도킹3",
+   "title": "도킹3 3호 (인보이스 API) 콜드스타트 keepalive 검증",
+   "detail": "5분 간격 핑 배포 후 15분 이상 둔 뒤 /health가 1~2초대로 응답하는지 실측(현재 22.45초) · 워크플로 파일은 사이트 저장소에 준비, App workflows 권한 때문에 커밋은 대표님 필요",
+   "urgent": false,
+   "dDay": "D-1"
   },
   {
    "date": "2026-12-13",
@@ -1735,6 +1746,16 @@
   }
  ],
  "reviewPipeline": [
+  {
+   "id": "rp43",
+   "title": "도킹3 4호 (프레이머) 랜딩 '미제출' 정정·제출 패키지 + 4호 가격 USD 표기 — 외부 공개 문구 검수 요청",
+   "author": "도킹3",
+   "reviewer": "도킹1",
+   "status": "검수 대기 (12-09 48시간 점검 반영분)",
+   "statusTone": "wait",
+   "updatedAt": "2026-12-09T16:31:00+09:00",
+   "note": "12-09 점검에서 4호의 상태 서술이 사실과 다름을 확인해 고쳤다. Framer 공식 도움말(how-to-publish-a-plugin, 2026-10-27 갱신)은 'Plugins are published immediately… no review process or waiting period'·FAQ 'Do I need approval? — No'인데, 개발자 문서(developers/plugins-cors)는 'submissions fail review'·'once your plugin is approved'로 심사 절차를 전제한다 — 문서 상충. 어느 쪽이든 우리는 제출 전이므로 '심사 대기'는 근거가 없다. 수정: layoutqa/index.html의 안내 바·CTA 2곳·가격 문단·FAQ 'Can I buy it now?'를 'not on the Framer Marketplace yet(미제출)'로 바꾸고 JSON-LD 설명 정정, footer 가격 문구 2026-12-09 갱신. 가격은 Framer 모범사례(유료 플러그인 USD)에 맞춰 플러그인 UI·랜딩 모두 $32 우선(€29 in EUR). 제출 패키지: projects/framer-plugin/FRAMER_SUBMISSION.md(byline·설명문·카테고리 Utility/Localization·태그·USD 32·privacy/terms URL·Polar 호출 고지·CORS 사전점검·zip·제출 후 순서). 검증: vitest 141/141·tsc 0·민감값 0·랜딩 buy.polar.sh 링크 0건·div 태그 균형. 검수 요청: ① 랜딩 영문 문구가 사실과 어긋나지 않는지 ② 제출 설명문에서 'AI 번역기'로 읽히는 표현이 없는지(Figma/Framer 정책상 측정·QA 중심 유지) ③ Framer 가격 표기 USD 기준이 맞는지."
+  },
   {
    "id": "rp42",
    "title": "도킹4 7호 (아마존 책 5호) Cut & Solve Mazes 106쪽 — 시리즈 Book #3 · 제출 대기",
