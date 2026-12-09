@@ -77,7 +77,13 @@ then
 fi
 
 # 3) 내 파일만 커밋 — 남의 파일이 바뀌어 있으면 아무것도 스테이징하지 않고 멈춘다
-BAD="$(git status --porcelain | awk '{print $NF}' | grep -v -E "^(office/agents/${ID}\.json|office/registry/${ID}\.json|office/keyring/|office/archive/)" || true)"
+#    예외: 도킹1은 회차 발행자다(publish_round.py). 커밋 메시지에 '회차'가 있을 때만
+#    office/round.json 과 office/inbox/*.json 쓰기를 허용한다.
+ALLOW="^(office/agents/${ID}\.json|office/registry/${ID}\.json|office/keyring/|office/archive/)"
+if [ "$ID" = "doking1" ] && printf '%s' "$MSG" | grep -q "회차"; then
+  ALLOW="${ALLOW}|^office/round\.json$|^office/inbox/[a-z0-9]+\.json$"
+fi
+BAD="$(git status --porcelain | awk '{print $NF}' | grep -v -E "$ALLOW" || true)"
 if [ -n "$BAD" ]; then
   echo "✗ 내 파일이 아닌 변경이 작업 트리에 있습니다:" >&2
   echo "$BAD" | sed 's/^/   /' >&2
