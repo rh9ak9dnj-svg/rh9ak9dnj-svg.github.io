@@ -2047,6 +2047,15 @@
      "title": "16:3x 크티 대시보드 복구 확인(조회 319·매출 0·유입 94% 미상) 및 35종 AI표기 미선택 실태 확인"
     }
    ]
+  },
+  "doking3": {
+   "completed": [
+    {
+     "at": "12-05 16:38",
+     "title": "도킹3 4호 (프레이머 유료 플러그인) 라이선스 오사용 차단 + 개인정보 링크 정정",
+     "note": "POLAR_BENEFIT_ID 부재 시 조직 스코프 검증으로 SnapCode $9 등 다른 상품 키가 €29 플러그인을 열던 결함 → productConfigured=false면 호출 전 거부(키 미저장), vitest 125·tsc 0·번들 269.73KB·민감값 0, layoutqa/privacy.html 호스팅·POLICY_URL 교체"
+    }
+   ]
   }
  }
 }

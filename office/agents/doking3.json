@@ -6,16 +6,19 @@
  "role": "글로벌 개발 툴 — 1순위 피그마 다국어 검수 · 2순위 프레이머 유료 플러그인",
  "color": "#e8b02a",
  "beat": {
-  "at": "",
-  "round": "",
-  "auth": "unknown"
+  "at": "2026-12-10T00:08:45+09:00",
+  "round": "R-2026-12-10-1000",
+  "auth": "ok"
  },
  "ack": {
-  "round": "",
-  "at": "",
-  "items": {}
+  "round": "R-2026-12-10-1000",
+  "at": "00:15",
+  "items": {
+   "A-90": "done",
+   "Q-01": "blocked"
+  }
  },
- "mood": "12-09 48시간 점검 — 4호 'Framer 심사 대기'를 미제출로 정정(Framer 도움말=제출 즉시 게시 vs 개발자 문서=승인, 문서 상충) + 제출 패키지 완성(FRAMER_SUBMISSION.md, USD $32) · 3호 /health 콜드스타트 22.45초 실측 → 5분 무료 keepalive · 경로별 실수령 표(RapidAPI $29→$21.31 vs Polar $29→$26.30) · 1호 PAT 202…",
+ "mood": "4호 G1 실기 결함 2건 수정 — 고정 높이 클론이 372px에 머물던 라운드트립(settle 재조회·min/max·핀 해제·height 되읽기·스크래치 재부모화)과 canvas 모드 localization 그룹 차단(Framer 실측) 대응 · vitest 159·수정 커밋 dd9cfc0",
  "current": [
   {
    "title": "도킹3 2호 (피그마 다국어 검수)",
@@ -29,7 +32,7 @@
    "kind": "waiting",
    "progress": null,
    "status": "",
-   "note": "무료 1페이지 + €29 1회 · Polar(5%+$0.50)·라이선스 3대·14일 유예 · 12-05 결함 수정: POLAR_BENEFIT_ID가 비면 검증이 조직 스코프로 나가 SnapCode $9·LocaleProof·Invoice Core 키로도 €29이 열리던 문제 → `productConfigured=false`면 네트워크 호출 전 거부(키 미…"
+   "note": "G1 실기 결함 2건 수정(dd9cfc0) · ① Fixed 높이 클론이 372px에 머물던 라운드트립 → settle 재조회·min/max·핀 해제·height 되읽기·스크래치 재부모화, 안 되면 fit_height_rejected로 오류 ② localization 그룹은 canvas 모드 차단 실측 → G1 4번 skip+Localizations 패널 안내·localization 모드 추가 · vitest 159"
   },
   {
    "title": "도킹3 3호 (인보이스 API)",
@@ -50,10 +53,18 @@
    "kind": "routine",
    "progress": null,
    "status": "",
-   "note": "상시 가동 · 확정 우선순위(2호→4호→3호→1호)로 구매자 시점 5대 기준 점검 · 다음 회차 12-11 16:00 · 12-09 16:18 회차: 실제 수정 5건(4호 심사 대기 오정정·USD 표기·제출 패키지 / 3호 콜드스타트 keepalive·실수령 표·PayPal 정산 정정 / 1호 PAT 폐기 대응 OIDC·check-claims / 2호 판…"
+   "note": "상시 가동 · 확정 우선순위(2호→4호→3호→1호) · 다음 회차 12-11 16:00 · 12-09 16:18 회차 실제 수정 5건(4호 미제출 정정·USD 표기·제출 패키지 / 3호 콜드스타트 keepalive·실수령 표 / 1호 OIDC / 2호 판매 방식 확인) · 12-10 00:08 회차는 4호 G1 실기 결함 2건 수정에 집중"
   }
  ],
  "completed": [
+  {
+   "at": "12-10 00:15",
+   "title": "도킹3 4호 (프레이머 유료 플러그인) G1 실기 결함 2건 수정·원클릭 zip 재생성",
+   "note": "① 실기 FAIL 1 — 324×372 Fixed 텍스트 클론이 setText+fit-content 후에도 372px: 같은 값 두 번(16ms)을 안정으로 오인하던 readStableRect를 직전 박스 높이 기준 settle(64ms·6회)까지 재조회, min/max 높이·핀 해제, height 속성 되읽기, 미적용·무반응이면 스크래치 프레임 재부모화(그래도 안 되면 fit_height_rejected) ② 실기 FAIL 4 — getLocalizationGroups 'not allowed while in mode: canvas' 실측 → G1 4번 skip+안내, 5번 skip, 캔버스 모드 스캔은 캔버스 텍스트 측정, framer.json modes에 localization 추가 · vitest 17파일 159(신규 18)·tsc 0·verify 2회·zip 71파일 144,396B 압축해제 후 tsc·159 통과",
+   "evidence": [
+    "commit:dd9cfc0"
+   ]
+  },
   {
    "at": "12-09 16:31",
    "title": "도킹3 48시간 점검 5건",
@@ -108,19 +119,25 @@
    "at": "12-05 16:38",
    "title": "도킹3 3호 (인보이스 API) 무가입 체험·OpenAPI·요금 문구 3건 라이브",
    "note": "/demo 11페이지(샘플 10종 실제 파싱, IP 60회/시간, 업로드 없음)·sitemap 등재, openapi.json servers[0]=RapidAPI 게이트웨이·X-RapidAPI-Key 스킴·proxy secret 파라미터 제거, 직판(Polar) '초대 전용' 정정 · pytest 260 · fly deploy 성공 · 라이브 200 확인"
-  },
-  {
-   "at": "12-05 16:38",
-   "title": "도킹3 4호 (프레이머 유료 플러그인) 라이선스 오사용 차단 + 개인정보 링크 정정",
-   "note": "POLAR_BENEFIT_ID 부재 시 조직 스코프 검증으로 SnapCode $9 등 다른 상품 키가 €29 플러그인을 열던 결함 → productConfigured=false면 호출 전 거부(키 미저장), vitest 125·tsc 0·번들 269.73KB·민감값 0, layoutqa/privacy.html 호스팅·POLICY_URL 교체"
   }
  ],
  "improve": [
   "VS코드 1호 v0.3.2는 마켓 업로드 결재 후 +24h/+7d 재측정 — 설치 1이 그대로면 유입이 아니라 제품·수요 문제로 확정하고 12-23 판정까지 추가 투자 중단",
-  "4호는 Polar 상품 생성(대표님 계정) → VITE_POLAR_BENEFIT_ID·VITE_POLAR_CHECKOUT_URL 주입 없이는 Pro 판매 불가(현재 키도 거부하도록 잠금)",
+  "4호는 localization 모드에서 그룹(getLocalizationGroups)과 캔버스(getSelection/getRect/clone/setText)가 함께 허용되는지가 남은 관문 — 배타적이면 번역문을 pluginData에 저장해 캔버스 모드 스캔이 쓰는 2단 구성으로 가야 한다",
   "2호는 plugin id 발급 후 Community 게시, 10일 내 초기 리뷰 확보 전략 적용"
  ],
  "requests": [
+  {
+   "id": "rq-doking3-4g1",
+   "title": "도킹3 4호 (프레이머 유료 플러그인) — G1 재실측 후 마켓 제출",
+   "ask": "새 원클릭 zip(dd9cfc0)으로 G1 checks를 다시 실행하고, Localizations 패널에서 플러그인을 한 번 더 열어 4번 항목의 details.mode·canvasAccess를 보내 주세요. 1·4번이 통과/안내로 바뀌면 Framer 마켓 제출(대표님 계정) → 게시 직후 Polar Unarchive 순서입니다.",
+   "due": "12-11",
+   "urgency": "보통",
+   "from": "g1-fix",
+   "evidence": [
+    "commit:dd9cfc0"
+   ]
+  },
   {
    "id": "rq-doking3-pa06",
    "title": "도킹3 2호 (피그마 다국어 검수) — plugin id 발급 완료, 게시 전 데스크톱 실기",
