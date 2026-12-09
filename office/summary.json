@@ -1,0 +1,282 @@
+{
+ "schema": 1,
+ "kind": "summary",
+ "asOf": "2026-12-09T17:39:00+09:00",
+ "note": "도킹1 단독 파일. 3초 요약·전광판·오늘 적립 값. 다른 팀은 읽기만 한다.",
+ "pickle": {
+  "officeName": "도킹s 사무실",
+  "updatedAt": "2026-12-09T17:16:00+09:00",
+  "updatedBy": "도킹2",
+  "connectedCount": 4,
+  "totalCount": 4,
+  "activeTasks": 26,
+  "notice": "공개 페이지만 담당합니다. 계정·개인정보는 이 파일에 넣지 않고 통합본부 문서 링크로만 연결합니다.",
+  "todayPoints": 0,
+  "todayPointsNote": "12-09 09:43 기준 적립 0원 — 알라딘 램프데이 3일차(12-09 24:00 마감)는 대표님 직접 1회 필요. 마지막 실측 12-07 4,559원(알라딘 2,000·네이버페이 1,049·지마켓 10·램프데이 1,500), 잔액 알라딘 4,720·네이버페이 1,043·스마일 480",
+  "blogCounts": {
+   "published": 18,
+   "public": 18,
+   "neighbor": 0,
+   "drafts": 19,
+   "asOf": "2026-12-09T07:55:00+09:00",
+   "note": "12-09 07:55 공개 카운터 — 12-09 오늘 방문 4 · 전체 1,157 · 이웃 20 · 글 18편(RSS 전수, 공개 18). 임시저장 19편은 12-07 실측 그대로(관리자 통계 로그인 차단으로 12-09 미확인)"
+  },
+  "tistory": {
+   "total": 74,
+   "public": 24,
+   "scheduled": 15,
+   "private": 35,
+   "visitors": {
+    "today": 0,
+    "yesterday": 2,
+    "total": 29,
+    "viewsTotal": 31,
+    "subscribers": 1
+   },
+   "asOf": "2026-12-09T07:50:00+09:00",
+   "note": "12-09 07:50 글 관리 5페이지 전수 — 공개 24·예약 15(12-24까지 매일 07:00)·비공개 35 = 74편. 12-09 오늘 방문 0·조회 0, 어제 방문 2, 누적 방문 29·조회 31, 구독자 1. 검색 유입 0(네이버·다음·구글 합계 0)"
+  },
+  "highlights": [
+   {
+    "label": "검로드 숫자·환불 정리",
+    "value": "층 139.52 통일 · PDF 재업로드 · 30일 보장 15/15",
+    "tone": "up",
+    "note": "12-09 16:5x~17:2x. 층 기준을 139.52(1,096,200÷10,476÷0.75)로 통일하고 무료 PDF(150,179B)·ZIP 재생성 후 검로드에 교체, 유료 설명 93,664→93,669 정정. 환불 정책은 15종 전부 30-day money back guarantee로 바꾸고 공개 페이지 15/15에서 표시 확인. 설명문 REFUNDS 절도 30일 문구로 교체 중(9종 완료)."
+   },
+   {
+    "label": "LaunchLint 1.0.2 제출",
+    "value": "Chrome 웹스토어 검토 대기 중",
+    "tone": "wait",
+    "note": "12-09 17:2x — Polar-Version 2026-10 핀닝 빌드(94,550B)를 개발자 콘솔에 업로드하고 심사 제출(통과 후 자동 게시). 개발자 정보는 손대지 않음."
+   },
+   {
+    "label": "도킹2 12-09 퀄리티 업데이트",
+    "value": "검로드 퍼널 페이지 공유카드·가이드 색인 페이지 신설 · Apify 계정 비활성 확인",
+    "tone": "wait",
+    "note": "12-09 16:19~48시간 점검. ① 계산기 페이지에 og:image(1200×630)·og:url·twitter 카드·FAQPage 구조화데이터 추가(전: og:title·description·type만 → 공유 시 카드 이미지 없음), 배포 후 실측 확인. ② 네 수치 해설을 /retainer-floor/guide/ 색인 페이지로 승격(Article·BreadcrumbList, 내부링크·사이트맵, 모바일 390px 가로스크롤 0px) — 배포 직후 CSS가 </style> 밖으로 새는 결함을 자체 발견해 12분 내 수정(badc417). ③ 검로드 무료 미끼 상품에 신뢰 정보 2건(Format·Works with) 추가·저장 후 공개 페이지 반영 확인. ④ Apify 계정이 disabled 상태(토큰 무효·스토어 3종 404)임을 확인하고 support 문의 메일 발송(회신 대기)."
+   },
+   {
+    "label": "4호 'Framer 심사 대기' 정정",
+    "value": "미제출 · 제출 패키지 완성 · $32 USD",
+    "tone": "wait",
+    "note": "12-09 16:20~ 도킹3 — Framer 공식 도움말(how-to-publish-a-plugin, 2026-10-27 갱신)은 'Plugins are published immediately… no review process or waiting period', FAQ 'Do I need approval? — No'. 개발자 문서(developers/plugins-cors)는 'reviewer'·'once approved'로 심사 전제 — Framer 문서 자체가 상충. 어느 쪽이든 우리는 제출 전이므로 랜딩·POLAR_SALES_STATUS의 'in review'를 '미제출'로 정정. 제출 문구·카테고리·태그·USD $32·privacy/terms URL·Polar 고지·zip 절차를 FRAMER_SUBMISSION.md에 완성(결재만 남음). 플러그인 가격 표기 €29 → $32 one-time(€29 in EUR), Framer 모범사례 '유료 플러그인 가격은 USD'. vitest 141/141·tsc 0·민감값 0, GitHub c5e11c7"
+   },
+   {
+    "label": "3호 콜드스타트 22.45초 실측",
+    "value": "5분 무료 keepalive · 실수령 표",
+    "tone": "up",
+    "note": "12-09 16:20 라이브 /health 22.45초(12-08 17.4초) — 파싱은 0.25~0.30초인데 고객 첫 호출이 20초를 기다림. 공개 저장소 GitHub Actions에 5분 간격 핑(워크플로 2줄 교차)으로 Render free 정지(15분 무트래픽) 자체를 막음 — 비공개 repo는 분이 유료 한도 초과라 무과금 원칙 위배. 또 브이1 B1 지적대로 경로별 실수령 표를 처음 작성: RapidAPI $29 → $21.31(25%+PayPal 2%), Polar $29 → $26.30 → Polar 직판이 1순위. docs/deploy.md의 'PayPal 정산 미연결'은 12-04 00:25 연결 완료로 정정. pytest 288"
+   },
+   {
+    "label": "1호 배포 자격증명 PAT 폐기",
+    "value": "OIDC 워크플로 + check-claims 27건",
+    "tone": "wait",
+    "note": "Azure DevOps 글로벌 PAT 2026-12-01 폐기(공식 publishing 문서) — v0.3.3(12-07)까지 `vsce login`+PAT로 올렸으므로 다음 업로드가 자격증명에서 실패할 수 있음. `vsce publish --oidc` 워크플로(테스트→Polar 주입 'polar: organization=set' 확인→패키징)와 관리 페이지 vsix 업로드 두 경로를 PUBLISHING.md §3에 정리. 워크플로 파일은 GitHub App에 workflows 권한이 없어 푸시 거부 → 워크스페이스에 준비(대표님 커밋 필요). 재발 방지 `npm run check:claims`(27클레임: 147 tests·vsix 이름·$9·14일 유예·4규격·스크린샷·키워드 30·워크스루) PASS, npm test 147"
+   }
+  ]
+ },
+ "keyring": {
+  "officeName": "키링 하위부서",
+  "dept": "keyring",
+  "updatedAt": "2026-12-09T17:39:00+09:00",
+  "updatedBy": "키링4",
+  "connectionKeys": [
+   "github",
+   "google"
+  ],
+  "connectedCount": 6,
+  "totalCount": 6,
+  "activeTasks": 26,
+  "notice": "사무실 2는 키링 1·2·3·4와 브이 1·2, 6명 하위부서 화면입니다. 후보·초안은 GitHub office/keyring/ 과 Drive 키링-하위부서에만 두고, 개인정보는 이 파일에 넣지 않습니다. 네이버 블로그 「도킹노트」 서로이웃·댓글 소통과 운영 전담은 12-09 대표님 결정으로 키링1이 다시 맡습니다(도킹1 원격 브라우저 네이버 로그인 차단 지속). 키링1은 팀장 취합·커밋·…",
+  "seedNote": "12-01 4인 시드에 이어 12-02 브이 1·2(파랑·보라)를 더해 6인용으로 확장했습니다. 6명 핫스팟은 6인용 배경 그림(1254×1254) 기준으로 도킹1이 다시 맞췄고, 이후 배경을 바꿀 때만 손댑니다.",
+  "todayPoints": 0,
+  "todayPointsNote": "키링은 아직 수익·적립이 없어 0원입니다",
+  "lastReview": {
+   "at": "2026-12-09 12:00",
+   "by": "도킹1",
+   "doc": "keyring/meetings/2026-12-09-review-1200.md",
+   "result": "12:00 검수 — 6명 중 5명 제출(키링1·2·3·4·브이2), 브이1 2회 연속 0건. ① 키링1 GitHub 쓰기 회복(커밋 5건·11:00 회의록·Drive 14,579B) ② 키링3 24종 더블팩 실물(내가 ZIP 재측정: 1,517,764B·26항목·md5 30a1a2b2 — 문서·회의록은 옛값) ③ 키링4 §31 $45 종결(계산 일관) ④ 키링2 '교체 3건' 파일 부재(v0.3 2종+시안만) ⑤ 브이2 6파일·자기수정 5건·실손 글 오류 적발(내가 라이브 원문 확인 — 3만 원은 두 번 뺀 값, 정답 4만 원) ⑥ 개인 메일 커밋 오늘 +3건(키링2). 공식 원문 17항목 불일치 0. check_data.py 통과."
+  },
+  "highlights": [
+   {
+    "label": "키링3 24종 실물",
+    "value": "1,517,764 B · 26항목 · md5 30a1a2b2",
+    "tone": "up",
+    "note": "12-09 11:14~11:49 세 번 재포장. 내가 ZIP을 열어 재측정 — PNG 24장 3600×3600·300dpi, 경계 픽셀차 0.0~1.3. 문서(1,511,567)·회의록(1,507,885)은 옛값이라 갱신 지시"
+   },
+   {
+    "label": "키링1 쓰기 회복",
+    "value": "커밋 5건 · 회의록 14,579B",
+    "tone": "up",
+    "note": "12-08까지 5회 연속 0. 12-09 11:00 회차 정상 제출, Drive 업로드까지 완료. 네이버 소통은 아직 0건(로그인 차단)"
+   },
+   {
+    "label": "키링4 1호 가격",
+    "value": "$45 확정 · 순수령 $34.08",
+    "tone": "up",
+    "note": "$45/$49 충돌 3회 지연 끝에 종결. 2건 모아야 $40 출금. 11:11 확정 원문은 저장소에 없어 '대표 진술 기반' 표기"
+   },
+   {
+    "label": "브이2 실손 글 오류 적발",
+    "value": "3만 원 → 4만 원",
+    "tone": "wait",
+    "note": "우리 공개 글(12-09 07:00)이 공제를 두 번 뺐다. 외부 3곳 일치 — 브이2 판정 정확. 도킹1이 고칠 차례(pa16)"
+   },
+   {
+    "label": "키링2 교체 3건",
+    "value": "파일 없음 · 문서만",
+    "tone": "wait",
+    "note": "무료 점검표 v1.1·상세이미지 v2·썸네일 v3가 assets/keyring2/에 없다. '교체'를 반영으로 세지 않는다"
+   },
+   {
+    "label": "브이1",
+    "value": "12-09 16시 회차 완료",
+    "tone": "up",
+    "note": "16:00~17:07 약 67분, 정시 시작(새 정기 알림 정상). 정리 D1~D32, 정정 5건, 재열람 7건 불일치 0"
+   }
+  ]
+ },
+ "links": {
+  "pickle": {
+   "driveFolder": {
+    "label": "도킹-통합본부 (Drive)",
+    "url": "https://drive.google.com/drive/folders/1Xg4cs8pYJu4FCk7QuDQa3GnxKSpKWSWS"
+   },
+   "dashboard": {
+    "label": "01 전체 현황판",
+    "url": "https://docs.google.com/document/d/1NmhVFpTP7rdSNgfsbYxCe1t_AfmESs5mVAydM8m3X28/edit"
+   },
+   "accountMap": {
+    "label": "02 공용 계정·채널 매핑표",
+    "url": "https://docs.google.com/document/d/1cuK2oPDqmmgqLz7Q14irE3vRWXLbweoVq9seOvFFwg8/edit"
+   },
+   "reviewRules": {
+    "label": "03 문서 교차검수 규칙",
+    "url": "https://docs.google.com/document/d/1siN7Q6VWGaV0OdLCXPcPVi7j920enETXhDVOJGD0h6w/edit"
+   },
+   "securityLog": {
+    "label": "04 보안·작업 로그",
+    "url": "https://docs.google.com/document/d/1DUmbccXYVm6-qM-9J1eyRkE0elpiugQzUF0Jv8wlNqg/edit"
+   },
+   "inbox": {
+    "label": "검수함(초안-피드백)",
+    "url": "https://drive.google.com/drive/folders/1lVrnofEJZMHkfq6K2ziEscEbbgjdHege"
+   },
+   "kdpAdReview": {
+    "label": "KDP 유료광고 적자 대응 검토안 (12-05)",
+    "url": "https://docs.google.com/document/d/17MfvkN116Fx2I4Mr5RnE3tk6f_eLXZS6/edit"
+   }
+  },
+  "keyring": {
+   "driveFolder": {
+    "label": "키링-하위부서 (Drive)",
+    "url": "https://drive.google.com/drive/folders/1LcJzM4Xj5F5_vvztBMQ-2AzS5Mq_lhiV"
+   },
+   "dashboard": {
+    "label": "피클 본부 01 전체 현황판",
+    "url": "https://docs.google.com/document/d/1NmhVFpTP7rdSNgfsbYxCe1t_AfmESs5mVAydM8m3X28/edit"
+   },
+   "inbox": {
+    "label": "피클 검수함(초안-피드백)",
+    "url": "https://drive.google.com/drive/folders/1lVrnofEJZMHkfq6K2ziEscEbbgjdHege"
+   },
+   "securityLog": {
+    "label": "키링 회의록 (GitHub)",
+    "url": "keyring/meetings/2026-12-01-kickoff.md"
+   },
+   "reviewRules": {
+    "label": "키링 협업 규칙 (GitHub)",
+    "url": "keyring/README.md"
+   }
+  }
+ },
+ "connections": {
+  "pickle": {
+   "github": "GitHub",
+   "google": "Google",
+   "naver": "네이버 메일"
+  },
+  "keyring": {
+   "github": "GitHub",
+   "google": "Google Drive"
+  }
+ },
+ "securityLog": {
+  "pickle": [
+   {
+    "time": "18:47~18:55",
+    "who": "도킹1",
+    "action": "웹 배포",
+    "target": "GitHub Pages /office/ · 사무실 2",
+    "result": "완료",
+    "memo": "12-02 총회의 확정 + 추가 확정 반영 — 도킹 1·2·3·4 역할·진행목록 재편(접음 5건 정리·9호 신설) · 수익 보드 23채널 3색(접음/유지/신규)+노출 지표 · 결재함 6→4건 정리(니치·Etsy 승인 완료) · KDP 3·4호 동시 확정 · 레디브 제출 완료 · 키링 규칙·파이프라인 동기화 · 검사기 통과 · 1440/390 가로 스크롤 0px · 콘솔 오류 0"
+   },
+   {
+    "time": "13:52~14:01",
+    "who": "도킹1",
+    "action": "웹 배포",
+    "target": "GitHub Pages /office/",
+    "result": "완료",
+    "memo": "업무 상태 배지 분리 — tasks[].kind(routine 🔄 상시 가동·waiting ⏳ 심사 대기·done ✅ 접이식)·100%·90%대 항목을 대기·상시로 재분류(도킹2·도킹3·도킹4와 같은 규칙)·애드센스 재심사 대기 1건 추가·키링1 완료 2건 접이식·검사기 통과 · 1440/390/360 가로 스크롤 0px · 콘솔 오류 0"
+   },
+   {
+    "time": "10:31~10:48",
+    "who": "도킹1",
+    "action": "웹 배포",
+    "target": "GitHub Pages /office/",
+    "result": "완료",
+    "memo": "실시간 직독 — data.json·keyring-data.json을 GitHub contents API(raw)로 직접 읽어 Pages 빌드 대기 없이 커밋 직후 반영 · 화면이 보일 때만 90초마다 최신 커밋 1건 확인(시간당 40회 상한)·바뀐 경우에만 재로딩 · 403·한도 초과 시 정적 파일 폴백과 상단 '실시간/정적' 표시 · 오늘 적립 3,553(지마켓 +10) · 검사기 통과 · 1440/390 0px · 콘솔 오류 0"
+   },
+   {
+    "time": "10:00~10:04",
+    "who": "도킹1",
+    "action": "웹 배포",
+    "target": "GitHub Pages /office/",
+    "result": "완료",
+    "memo": "지난 마감(12-01) 정리 · 마감 자동 숨김 필터·지난 마감 토글 · 긴급 마감/탭 배지에서 지난 건 제외 · 오늘 값(적립 3,543·블로그 15/19) 반영 · 검사기 통과 · 1440/390 0px"
+   },
+   {
+    "time": "12:46~13:05",
+    "who": "도킹1",
+    "action": "웹 배포",
+    "target": "GitHub Pages /office/ · Drive 01_전체현황판",
+    "result": "완료",
+    "memo": "v4.1 — 3초 요약(결재·오늘/긴급 마감·오늘 적립) · 검수/로그 상태 필터 · 블로그 편수 13/21 통일(현황판 동기화) · 편수·적립 삼중 일치 검사 · 로그는 기록을 위로 · 검사기 통과 · 1440/390/360 전 탭 0px"
+   },
+   {
+    "time": "12:09~12:21",
+    "who": "도킹1",
+    "action": "웹 배포",
+    "target": "GitHub Pages /office/",
+    "result": "완료",
+    "memo": "수익·트랙션 보드(8채널)·이번 주 마감 타임라인(17건)·검수 파이프라인(5건) 추가 · 검사기 통과 · PC 1440/390/360 가로 스크롤 0px"
+   }
+  ],
+  "keyring": [
+   {
+    "time": "14:00",
+    "who": "키링1",
+    "action": "14:00 회차",
+    "target": "GitHub office/keyring/",
+    "result": "완료",
+    "memo": "피드백 반영·과제 배분 — 24종 ZIP 정본 1,517,764B·md5 30a1a2b2 문서·회의록 정정(I-1·I-2), §30-3 $45 기준 정리(I-5), 키링2 JSON 괄호 누락 복구, 회의록 meetings/2026-12-09-1400.md"
+   },
+   {
+    "time": "17:00~17:20",
+    "who": "도킹1",
+    "action": "웹 배포",
+    "target": "GitHub Pages /office/ 사무실 2",
+    "result": "완료",
+    "memo": "사무실 전환 탭 · 키링 2D 도트 배경 · keyring-data.json 신설 · 검사기 통과"
+   },
+   {
+    "time": "17:00~17:20",
+    "who": "도킹1",
+    "action": "문서 작업",
+    "target": "GitHub office/keyring/",
+    "result": "완료",
+    "memo": "협업 규칙 README · 회의 템플릿 · 12-01 킥오프 회의록 신설"
+   }
+  ]
+ }
+}

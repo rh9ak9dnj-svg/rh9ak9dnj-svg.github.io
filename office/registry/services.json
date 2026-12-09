@@ -1,0 +1,198 @@
+{
+ "schema": 1,
+ "kind": "services-merged",
+ "asOf": "2026-12-09T17:51:41+09:00",
+ "note": "registry/{id}.json 10개를 도킹1이 합친 읽기용 사본. 손으로 고치지 않는다(다음 생성 때 덮인다).",
+ "services": [
+  {
+   "key": "naver-blog",
+   "name": "네이버 블로그",
+   "status": "차단",
+   "owner": "도킹1",
+   "lastCheck": "12-09 10:38",
+   "issue": "nidlogin 리다이렉트(read-only 좌석)",
+   "note": "",
+   "id": "doking1"
+  },
+  {
+   "key": "tistory",
+   "name": "티스토리",
+   "status": "운영",
+   "owner": "도킹1",
+   "lastCheck": "12-09 09:40",
+   "issue": "애드센스 재심사 대기",
+   "note": "",
+   "id": "doking1"
+  },
+  {
+   "key": "threads",
+   "name": "스레드",
+   "status": "운영",
+   "owner": "도킹1",
+   "lastCheck": "12-09 15:00",
+   "issue": "",
+   "note": "",
+   "id": "doking1"
+  },
+  {
+   "key": "payoneer",
+   "name": "Payoneer",
+   "status": "승인",
+   "owner": "도킹1",
+   "lastCheck": "12-09 10:15",
+   "issue": "",
+   "note": "정산 게이트 해제",
+   "id": "doking1"
+  },
+  {
+   "key": "apify",
+   "name": "Apify",
+   "status": "비활성",
+   "owner": "도킹2",
+   "lastCheck": "12-09 16:38",
+   "issue": "support 문의 발송",
+   "note": "",
+   "id": "doking2"
+  },
+  {
+   "key": "notion",
+   "name": "노션 마켓",
+   "status": "6종 게시",
+   "owner": "도킹2",
+   "lastCheck": "12-09 17:00",
+   "issue": "7호 승인 대기",
+   "note": "",
+   "id": "doking2"
+  },
+  {
+   "key": "gumroad",
+   "name": "검로드",
+   "status": "판매 중",
+   "owner": "도킹2",
+   "lastCheck": "12-09 17:20",
+   "issue": "",
+   "note": "",
+   "id": "doking2"
+  },
+  {
+   "key": "figma",
+   "name": "Figma",
+   "status": "plugin id 발급",
+   "owner": "도킹3",
+   "lastCheck": "12-09 16:31",
+   "issue": "심사 제출",
+   "note": "",
+   "id": "doking3"
+  },
+  {
+   "key": "framer",
+   "name": "Framer",
+   "status": "게시 준비",
+   "owner": "도킹3",
+   "lastCheck": "12-09 16:31",
+   "issue": "심사 대기",
+   "note": "",
+   "id": "doking3"
+  },
+  {
+   "key": "kdp",
+   "name": "Amazon KDP",
+   "status": "4권 Live",
+   "owner": "도킹4",
+   "lastCheck": "12-09 09:30",
+   "issue": "Author Page URL 미발급",
+   "note": "",
+   "id": "doking4"
+  },
+  {
+   "key": "creative-fabrica",
+   "name": "Creative Fabrica",
+   "status": "심사 대기",
+   "owner": "도킹4",
+   "lastCheck": "12-09 10:00",
+   "issue": "입점 심사",
+   "note": "",
+   "id": "doking4"
+  },
+  {
+   "key": "ogq",
+   "name": "OGQ 마켓",
+   "status": "등록 대기",
+   "owner": "도킹4",
+   "lastCheck": "12-08 10:14",
+   "issue": "드래그앤드랍 전용 — PC 필요",
+   "note": "",
+   "id": "doking4"
+  },
+  {
+   "key": "naver-blog",
+   "name": "네이버 블로그 「도킹노트」",
+   "status": "운영",
+   "owner": "키링1",
+   "lastCheck": "12-09 16:00",
+   "issue": "12-09 대표님 재이관",
+   "note": "",
+   "id": "keyring1"
+  },
+  {
+   "key": "tumblbug",
+   "name": "텀블벅",
+   "status": "조사",
+   "owner": "키링2",
+   "lastCheck": "12-09 13:45",
+   "issue": "",
+   "note": "",
+   "id": "keyring2"
+  },
+  {
+   "key": "etsy",
+   "name": "Etsy",
+   "status": "게시 준비",
+   "owner": "키링3",
+   "lastCheck": "12-09 11:49",
+   "issue": "실물 컷·AI 문구",
+   "note": "",
+   "id": "keyring3"
+  },
+  {
+   "key": "adobe-stock",
+   "name": "Adobe Stock",
+   "status": "명의·세금 서식",
+   "owner": "키링3",
+   "lastCheck": "12-09 10:00",
+   "issue": "",
+   "note": "",
+   "id": "keyring3"
+  },
+  {
+   "key": "polar",
+   "name": "Polar",
+   "status": "가입·인증",
+   "owner": "키링4",
+   "lastCheck": "12-09 11:11",
+   "issue": "1호 $45 확정 · 게시 대기",
+   "note": "",
+   "id": "keyring4"
+  },
+  {
+   "key": "affiliate",
+   "name": "해외 어필리에이트(Awin 등)",
+   "status": "조사",
+   "owner": "브이1",
+   "lastCheck": "12-09 17:07",
+   "issue": "",
+   "note": "",
+   "id": "vooy1"
+  },
+  {
+   "key": "drive",
+   "name": "Google Drive (후보 문서)",
+   "status": "쓰기 중단",
+   "owner": "브이2",
+   "lastCheck": "12-09 16:09",
+   "issue": "팀장 경유 대기",
+   "note": "",
+   "id": "vooy2"
+  }
+ ]
+}

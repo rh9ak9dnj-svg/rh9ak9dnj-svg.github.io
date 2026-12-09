@@ -1,0 +1,39 @@
+{
+ "schema": 1,
+ "id": "doking1",
+ "name": "도킹1",
+ "round": "R-2026-12-10-1000",
+ "issuedAt": "2026-12-09T17:51:41+09:00",
+ "from": "도킹1",
+ "items": [
+  {
+   "id": "A-90",
+   "kind": "rule",
+   "title": "새 기록 방식으로 전환 — 내 파일은 office/agents/doking1.json 하나",
+   "body": "12-09 대표님 승인. 시작할 때 `python3 office/round_sync.py --id doking1` 를 먼저 돌리고, beat·ack 를 남긴 뒤 작업한다. data.json·keyring-data.json 은 동결이라 쓰지 않는다.",
+   "due": "12-10 11:00",
+   "state": "open",
+   "evidence": [
+    "commit:REL-12-09-hq-d0"
+   ]
+  },
+  {
+   "id": "Q-01",
+   "kind": "request",
+   "title": "Payoneer 계정 거절 문의(#261203-022698) 답변 대기",
+   "body": "12-03 거절 후 12-04 한국어 고객센터 문의 접수(#261203-022698). 현재 답변 대기 중(재신청 금지). KDP·CF·마플샵·TpT는 Payoneer 없이 진행 중.",
+   "due": "고객센터 회신 대기",
+   "state": "open",
+   "origin": "rq-doking1-pa01"
+  },
+  {
+   "id": "Q-02",
+   "kind": "request",
+   "title": "Zentor 콜라보(Jessica) 회신 — 4항목 결정",
+   "body": "12-07 10:12:31 도킹2가 KingSearch 명의로 회신 발송 완료(스레드 1a237d22cd6a879d). 노션 템플릿 내부 연동 형태로 ① 커미션 비율 ② 쿠키/귀속 기간 ③ 정산 수단·최소 출금 ④ 트래킹 링크를 문의 — Jessica 답신 대기.",
+   "due": "회신 전",
+   "state": "open",
+   "origin": "rq-doking1-pa12"
+  }
+ ]
+}

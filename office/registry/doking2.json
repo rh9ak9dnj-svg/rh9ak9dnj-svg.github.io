@@ -1,0 +1,36 @@
+{
+ "schema": 1,
+ "id": "doking2",
+ "name": "도킹2",
+ "asOf": "2026-12-09T17:51:41+09:00",
+ "note": "각자 자기 서비스의 상태만 적는다. 'owner'는 업무 담당이며 로그인·세션을 누가 맡는지 정하는 값이 아니다(로그인은 각자). 아이디·비밀번호·정산 계좌는 여기 쓰지 않는다 — Drive 02_공용_계정_채널_매핑표에만.",
+ "services": [
+  {
+   "key": "apify",
+   "name": "Apify",
+   "status": "비활성",
+   "owner": "도킹2",
+   "lastCheck": "12-09 16:38",
+   "issue": "support 문의 발송",
+   "note": ""
+  },
+  {
+   "key": "notion",
+   "name": "노션 마켓",
+   "status": "6종 게시",
+   "owner": "도킹2",
+   "lastCheck": "12-09 17:00",
+   "issue": "7호 승인 대기",
+   "note": ""
+  },
+  {
+   "key": "gumroad",
+   "name": "검로드",
+   "status": "판매 중",
+   "owner": "도킹2",
+   "lastCheck": "12-09 17:20",
+   "issue": "",
+   "note": ""
+  }
+ ]
+}

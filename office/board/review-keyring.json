@@ -1,0 +1,129 @@
+{
+ "schema": 1,
+ "kind": "review",
+ "dept": "keyring",
+ "asOf": "2026-12-09T17:39:00+09:00",
+ "note": "검수 파이프라인 — 최근 12건만 화면에 두고 나머지는 archive/2026-12.json.",
+ "items": [
+  {
+   "id": "rp01",
+   "title": "키링1 팀장 의무(회의록·동기화)",
+   "author": "키링1",
+   "reviewer": "도킹1",
+   "status": "부분 · Drive 취합 2건 / 커밋 0 · GitHub 쓰기 막힘",
+   "statusTone": "wait",
+   "updatedAt": "2026-12-06T18:41:00+09:00",
+   "note": "18:03 취합·인계 문서 신규 확인(4,589자). 커밋은 12-04 11:47 이후 0(54시간 46분)"
+  },
+  {
+   "id": "rp02",
+   "title": "키링2 스마트스토어 엑셀 서식",
+   "author": "키링2",
+   "reviewer": "도킹1",
+   "status": "탈락 · 채널 중복",
+   "statusTone": "wait",
+   "updatedAt": "2026-12-02T12:11:00+09:00",
+   "note": "본부 디지털 템플릿 73건이 매출 0. 첫 판매 후 재상정"
+  },
+  {
+   "id": "rp03",
+   "title": "키링2 위버딩 굿노트 서식",
+   "author": "키링2",
+   "reviewer": "도킹1",
+   "status": "보류 · 마진·중복",
+   "statusTone": "run",
+   "updatedAt": "2026-12-02T12:11:00+09:00",
+   "note": "수수료 20%·크티와 상품 유형 겹침. 태블릿 서식 1건 필요"
+  },
+  {
+   "id": "rp04",
+   "title": "키링2 마플샵 POD 굿즈",
+   "author": "키링2",
+   "reviewer": "도킹1",
+   "status": "미이행(6회) · 두 단어 답 0",
+   "statusTone": "wait",
+   "updatedAt": "2026-12-05T18:44:00+09:00",
+   "note": "58시간 커밋 0 · 12-05 18:34까지 '준비 완료/접기' 답 없음. 문서 무변경"
+  },
+  {
+   "id": "rp05",
+   "title": "키링2 OGQ 스티커·컬러링",
+   "author": "키링2",
+   "reviewer": "도킹1",
+   "status": "탈락 · 문서 정리 완료",
+   "statusTone": "wait",
+   "updatedAt": "2026-12-03T12:08:00+09:00",
+   "note": "문서에서 OGQ 권고 삭제·완전 폐기 명시(12-03 08:31). 재상정 금지 유지"
+  },
+  {
+   "id": "rp06",
+   "title": "키링2 공공데이터 공모전",
+   "author": "키링2",
+   "reviewer": "도킹1",
+   "status": "탈락 · 업무 중복",
+   "statusTone": "wait",
+   "updatedAt": "2026-12-02T12:11:00+09:00",
+   "note": "본부 공모전·경품 업무와 범위 겹침"
+  },
+  {
+   "id": "rp07",
+   "title": "키링3 Adobe Stock",
+   "author": "키링3",
+   "reviewer": "도킹1",
+   "status": "보류 · Adobe 벡터는 패턴지로(12-05 재확인)",
+   "statusTone": "run",
+   "updatedAt": "2026-12-05T12:11:00+09:00",
+   "note": "12-05 Adobe 지급 요건(한국 Payoneer 필수)·AI 벡터 3유형 재확인, 변동 없음. Etsy 패턴지가 Adobe에도 그대로 통과"
+  },
+  {
+   "id": "rp08",
+   "title": "키링3 Etsy 디지털 다운로드",
+   "author": "키링3",
+   "reviewer": "도킹1",
+   "status": "게이트 해제 · Payoneer 승인 / 게시 요건 남음",
+   "statusTone": "run",
+   "updatedAt": "2026-12-09T12:05:00+09:00",
+   "note": "Payoneer 12-08 18:00 연결 메일·12-09 10:15 승인. 남은 것: Etsy 패턴 실물 컷·디지털 이미지 요건·AI 문구 제거(I-4)"
+  },
+  {
+   "id": "rp09",
+   "title": "키링3 Magnific",
+   "author": "키링3",
+   "reviewer": "도킹1",
+   "status": "보류 · Adobe와 중복",
+   "statusTone": "run",
+   "updatedAt": "2026-12-02T12:11:00+09:00",
+   "note": "첫 지급 2개월+한 달 스킵. 지금은 Adobe 1곳만"
+  },
+  {
+   "id": "rp10",
+   "title": "키링3 Gumroad",
+   "author": "키링3",
+   "reviewer": "도킹1",
+   "status": "탈락 · 신규 아님",
+   "statusTone": "wait",
+   "updatedAt": "2026-12-02T12:11:00+09:00",
+   "note": "기존 14종 매출 $0. 개선 대상으로만"
+  },
+  {
+   "id": "rp11",
+   "title": "키링3 어필리에이트 3종",
+   "author": "키링3",
+   "reviewer": "도킹1",
+   "status": "보류 · 가입만",
+   "statusTone": "run",
+   "updatedAt": "2026-12-02T12:11:00+09:00",
+   "note": "Awin·CJ 한국 적격 확인. 트래픽 생긴 뒤 본격화"
+  },
+  {
+   "id": "rp12",
+   "title": "키링4 계산기 위젯 빌더 + Creem",
+   "author": "키링4",
+   "reviewer": "도킹1",
+   "status": "탈락 · 축 폐기",
+   "statusTone": "wait",
+   "updatedAt": "2026-12-02T18:55:00+09:00",
+   "note": "계산기 위젯 축 폐기 확정(12-02) · $29 평생 4개·무료 1개"
+  }
+ ]
+}

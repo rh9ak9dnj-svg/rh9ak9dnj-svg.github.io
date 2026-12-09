@@ -1,5 +1,11 @@
 # 키링 하위부서 협업 규칙
 
+> **2026-12-09 — 기록 방식이 바뀌었습니다(대표님 승인). 먼저 [`office/AGENTS.md`](../AGENTS.md) 를 읽으세요.**
+> · 내 카드는 `office/agents/{내 id}.json` **하나**입니다. `keyring-data.json` 은 동결이라 쓰지 않습니다.
+> · 회차 시작은 `python3 office/round_sync.py --id {내 id} --auth ok --beat`, 마무리는 `bash office/push.sh {내 id} "메시지"`.
+> · 검사는 내 파일만: `python3 office/check_agent.py office/agents/{내 id}.json` (전역 `check_data.py` 는 12-08 F-4 처럼 10명 전원 push 를 막았습니다).
+> · 아래 규칙(중복 0·2회 검수·48시간 업데이트·보고 형식·키링1 팀장 취합)은 그대로 유효합니다.
+
 키링 1·2·3·4·브이 1·2가 **같은 주제를 두 번 조사하지 않고**, 만든 결과가 **피클 본부(도킹 1·2·3·4) 크로스체크를 거쳐 대표님께** 올라가도록 정한 규칙입니다.
 회의는 이 저장소(`office/keyring/`)에서 하고, 문서 원본은 Drive `키링-하위부서` 폴더에 둡니다.
 

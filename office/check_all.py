@@ -1,0 +1,116 @@
+#!/usr/bin/env python3
+# -*- coding: utf-8 -*-
+"""전체 검사 — 경고만 낸다. 누구의 push 도 막지 않는다(12-08 F-4 재발 방지).
+
+  python3 office/check_all.py           # 10명 카드 + 보드·인박스·결정 + 크기
+  python3 office/check_all.py --strict  # 경고가 있으면 exit 1 (도킹1 검수용, 남의 push 와 무관)
+
+검사 항목
+ · 10명 카드 존재·구조·상한·미래 시각·개인정보(check_agent 와 같은 규칙)
+ · 파일 크기(80% 경고) — 192KB 상한에 다시 접근하는지
+ · 인박스 지시 id 와 ack id 대조, 인박스가 가리키는 요청이 카드에 있는지
+ · 보드·요약의 미래 시각, 회차 id 일치
+"""
+import glob
+import json
+import os
+import sys
+
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import check_agent  # noqa: E402
+
+OFFICE = os.path.dirname(os.path.abspath(__file__))
+IDS = ["doking1", "doking2", "doking3", "doking4",
+       "keyring1", "keyring2", "keyring3", "keyring4", "vooy1", "vooy2"]
+
+
+def p(*parts):
+    return os.path.join(OFFICE, *parts)
+
+
+def jload(path, default=None):
+    try:
+        with open(path, "r", encoding="utf-8") as f:
+            return json.load(f)
+    except Exception:
+        return default
+
+
+def size_check(warns, rows):
+    for path in rows:
+        if not os.path.exists(path):
+            continue
+        n = os.path.getsize(path)
+        if n > 150 * 1024:
+            warns.append("%s %.0fKB — 192KB 상한의 80%%. 컴팩션 필요(office/compact.py)" % (os.path.basename(path), n / 1024))
+
+
+def main():
+    strict = "--strict" in sys.argv
+    warns, fails = [], []
+
+    for aid in IDS:
+        path = p("agents", aid + ".json")
+        if not os.path.exists(path):
+            fails.append("카드 없음: office/agents/%s.json" % aid)
+            continue
+        f, w = check_agent.check(path)
+        fails += ["%s: %s" % (aid, x) for x in f]
+        warns += ["%s: %s" % (aid, x) for x in w]
+
+    # 인박스 ↔ ack ↔ requests
+    rnd = jload(p("round.json"), {}) or {}
+    for aid in IDS:
+        inbox = jload(p("inbox", aid + ".json"), {}) or {}
+        card = jload(p("agents", aid + ".json"), {}) or {}
+        if inbox.get("round") and rnd.get("id") and inbox.get("round") != rnd.get("id"):
+            warns.append("%s: 인박스 회차(%s)가 round.json(%s)과 다름" % (aid, inbox.get("round"), rnd.get("id")))
+        req_ids = {r.get("id") for r in (card.get("requests") or []) if isinstance(r, dict)}
+        for it in inbox.get("items") or []:
+            o = it.get("origin")
+            if o and o not in req_ids:
+                warns.append("%s: 인박스 %s 가 가리키는 요청 %s 가 카드에 없음" % (aid, it.get("id"), o))
+        ack = ((card.get("ack") or {}).get("items") or {})
+        ids = {i.get("id") for i in (inbox.get("items") or [])}
+        for k in ack:
+            if k not in ids:
+                warns.append("%s: ack '%s' 가 인박스에 없음" % (aid, k))
+
+    # 보드·요약·회차의 미래 시각
+    now = check_agent.datetime.now(check_agent.KST)
+    for name in ("summary.json", "round.json", "board/deadlines.json", "board/review.json",
+                 "board/revenue.json", "board/deadlines-keyring.json", "board/review-keyring.json"):
+        obj = jload(p(name), None)
+        if obj is None:
+            continue
+        for path, s in check_agent._walk_strings(obj):
+            if path.endswith((".updatedAt", ".at", ".asOf")) and isinstance(s, str):
+                dt = check_agent.parse_at(s)
+                if dt and dt > now + check_agent.timedelta(minutes=30):
+                    warns.append("%s%s 가 미래 시각: %s" % (name, path, s))
+
+    # 크기
+    rows = [p("summary.json"), p("round.json"), p("data.json"), p("keyring-data.json")]
+    rows += glob.glob(p("board", "*.json")) + glob.glob(p("agents", "*.json"))
+    size_check(warns, rows)
+    total = sum(os.path.getsize(x) for x in glob.glob(p("agents", "*.json")))
+    if total > 120 * 1024:
+        warns.append("agents 합계 %.0fKB — 60KB 권장 초과" % (total / 1024))
+
+    print("== 전체 검사 ==")
+    print("  카드 %d/10 · 실패 %d · 경고 %d · agents 합계 %.0fKB" % (
+        len(glob.glob(p("agents", "*.json"))), len(fails), len(warns), total / 1024))
+    for x in fails:
+        print("  ✗ " + x)
+    for x in warns[:40]:
+        print("  경고 · " + x)
+    if len(warns) > 40:
+        print("  경고 … %d건 더" % (len(warns) - 40))
+    print("  ※ 이 검사는 아무의 push 도 막지 않습니다(경고 전용). 커밋 전 검사는 check_agent.py 가 합니다.")
+    if strict and (fails or warns):
+        return 1
+    return 1 if fails else 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())

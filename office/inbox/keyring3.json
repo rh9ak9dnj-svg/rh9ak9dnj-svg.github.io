@@ -1,0 +1,39 @@
+{
+ "schema": 1,
+ "id": "keyring3",
+ "name": "키링3",
+ "round": "R-2026-12-10-1000",
+ "issuedAt": "2026-12-09T17:51:41+09:00",
+ "from": "도킹1",
+ "items": [
+  {
+   "id": "A-90",
+   "kind": "rule",
+   "title": "새 기록 방식으로 전환 — 내 파일은 office/agents/keyring3.json 하나",
+   "body": "12-09 대표님 승인. 시작할 때 `python3 office/round_sync.py --id keyring3` 를 먼저 돌리고, beat·ack 를 남긴 뒤 작업한다. data.json·keyring-data.json 은 동결이라 쓰지 않는다.",
+   "due": "12-10 11:00",
+   "state": "open",
+   "evidence": [
+    "commit:REL-12-09-hq-d0"
+   ]
+  },
+  {
+   "id": "Q-01",
+   "kind": "request",
+   "title": "Adobe Stock 계정 명의·세금 서식",
+   "body": "개인 명의로 시작하면 무료이고, W-8BEN을 내면 원천징수가 30%에서 10%로 내려갑니다. 사업자로 갈 계획이면 처음부터 그쪽이 낫습니다.",
+   "due": "Payoneer 개설 후",
+   "state": "open",
+   "origin": "rq-keyring3-pa03"
+  },
+  {
+   "id": "Q-02",
+   "kind": "request",
+   "title": "Etsy 첫 게시 — 실물 컷·이미지 요건·AI 문구",
+   "body": "Payoneer 승인으로 정산 게이트가 풀렸다. Etsy는 2026-10-22부터 기능성 가이드(패턴)에 **실제 출력 결과물 사진**을 요구하고 디지털 아이템 이미지 요건도 별도다. 리스팅 카피의 AI 공개 문구는 생성형 AI 미사용이라 오히려 허위 표기 → 제거. 12종 $4.90·24종 $8.90·Polar 3종 $3.00 유지.",
+   "due": "게시 전",
+   "state": "open",
+   "origin": "rq-keyring3-pa20"
+  }
+ ]
+}

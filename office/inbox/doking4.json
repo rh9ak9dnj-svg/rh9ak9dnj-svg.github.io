@@ -1,0 +1,39 @@
+{
+ "schema": 1,
+ "id": "doking4",
+ "name": "도킹4",
+ "round": "R-2026-12-10-1000",
+ "issuedAt": "2026-12-09T17:51:41+09:00",
+ "from": "도킹1",
+ "items": [
+  {
+   "id": "A-90",
+   "kind": "rule",
+   "title": "새 기록 방식으로 전환 — 내 파일은 office/agents/doking4.json 하나",
+   "body": "12-09 대표님 승인. 시작할 때 `python3 office/round_sync.py --id doking4` 를 먼저 돌리고, beat·ack 를 남긴 뒤 작업한다. data.json·keyring-data.json 은 동결이라 쓰지 않는다.",
+   "due": "12-10 11:00",
+   "state": "open",
+   "evidence": [
+    "commit:REL-12-09-hq-d0"
+   ]
+  },
+  {
+   "id": "Q-01",
+   "kind": "request",
+   "title": "Creative Fabrica 입점 심사 대기 (KDP 3권 Live 완료)",
+   "body": "KDP 1·3·4호 전부 Live 출간 완료. CF 입점 심사(12-03 접수) 결과만 대기 중입니다.",
+   "due": "CF 입점 심사 대기",
+   "state": "open",
+   "origin": "rq-doking4-pa02"
+  },
+  {
+   "id": "Q-02",
+   "kind": "request",
+   "title": "Creative Fabrica 계정 인증 (신분증·휴대폰 OTP)",
+   "body": "스토어 승인 후 verified 배지용 Sum&Substance 신원 확인입니다. 여권·신분증 사진과 본인 정보, 휴대폰 OTP가 필요해 직접 하셔야 합니다(CF는 수동 인증 불가). 승인 뒤에 하셔도 됩니다.",
+   "due": "승인 후",
+   "state": "open",
+   "origin": "rq-doking4-pa07"
+  }
+ ]
+}

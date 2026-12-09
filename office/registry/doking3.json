@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "id": "doking3",
+ "name": "도킹3",
+ "asOf": "2026-12-09T17:51:41+09:00",
+ "note": "각자 자기 서비스의 상태만 적는다. 'owner'는 업무 담당이며 로그인·세션을 누가 맡는지 정하는 값이 아니다(로그인은 각자). 아이디·비밀번호·정산 계좌는 여기 쓰지 않는다 — Drive 02_공용_계정_채널_매핑표에만.",
+ "services": [
+  {
+   "key": "figma",
+   "name": "Figma",
+   "status": "plugin id 발급",
+   "owner": "도킹3",
+   "lastCheck": "12-09 16:31",
+   "issue": "심사 제출",
+   "note": ""
+  },
+  {
+   "key": "framer",
+   "name": "Framer",
+   "status": "게시 준비",
+   "owner": "도킹3",
+   "lastCheck": "12-09 16:31",
+   "issue": "심사 대기",
+   "note": ""
+  }
+ ]
+}

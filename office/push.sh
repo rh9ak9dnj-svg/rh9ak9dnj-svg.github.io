@@ -1,0 +1,124 @@
+#!/usr/bin/env bash
+# 내 커밋·푸시 — 회차 확인 기록이 없으면 거절한다(12-09 보완 1번).
+#
+#   bash office/push.sh keyring3 "키링3 12-10 10시 회차 — Etsy 게시 준비"
+#
+# 검사 4단계
+#  1) 작성자 고정: git config user.name/email 이 내 이름과 noreply 주소인지
+#  2) 회차 잠금: office/.state/round-{id}.json 이 있고, 이번 round.json·내 inbox 체크섬과 맞는지
+#  3) 내 파일만: 스테이징된 경로가 내 파일(agents/{id}.json, registry/{id}.json, keyring/ 내 산출물)인지
+#  4) 내 카드 검사: python3 office/check_agent.py office/agents/{id}.json
+# 통과하면 fetch → rebase → push (실패 시 최대 5회). --force 는 쓰지 않는다.
+set -u
+cd "$(dirname "$0")/.." || exit 1
+
+ID="${1:-}"
+MSG="${2:-}"
+if [ -z "$ID" ] || [ -z "$MSG" ]; then
+  echo "사용: bash office/push.sh {내 id} \"커밋 메시지\"" >&2
+  exit 2
+fi
+
+case "$ID" in
+  doking1) NAME="도킹1"; MAIL="doking1@users.noreply.github.com" ;;
+  doking2) NAME="도킹2"; MAIL="doking2@users.noreply.github.com" ;;
+  doking3) NAME="도킹3"; MAIL="doking3@users.noreply.github.com" ;;
+  doking4) NAME="도킹4"; MAIL="doking4@users.noreply.github.com" ;;
+  keyring1) NAME="키링1"; MAIL="keyring1@users.noreply.github.com" ;;
+  keyring2) NAME="키링2"; MAIL="keyring2@users.noreply.github.com" ;;
+  keyring3) NAME="키링3"; MAIL="keyring3@users.noreply.github.com" ;;
+  keyring4) NAME="키링4"; MAIL="keyring4@users.noreply.github.com" ;;
+  vooy1) NAME="브이1"; MAIL="vooy1@users.noreply.github.com" ;;
+  vooy2) NAME="브이2"; MAIL="vooy2@users.noreply.github.com" ;;
+  *) echo "✗ 모르는 id: $ID (doking1~4·keyring1~4·vooy1~2)" >&2; exit 2 ;;
+esac
+
+# 1) 작성자
+CUR_NAME="$(git config user.name || true)"
+CUR_MAIL="$(git config user.email || true)"
+if [ "$CUR_NAME" != "$NAME" ] || [ "$CUR_MAIL" != "$MAIL" ]; then
+  echo "✗ 작성자가 고정 이름과 다릅니다: 지금 '$CUR_NAME <$CUR_MAIL>' / 필요 '$NAME <$MAIL>'" >&2
+  echo "  고친 뒤 다시: git config user.name \"$NAME\" && git config user.email \"$MAIL\"" >&2
+  exit 3
+fi
+
+# 2) 회차 잠금 — round_sync.py 를 돌린 기록이 이번 회차·이번 인박스와 맞아야 한다
+STATE="office/.state/round-${ID}.json"
+if [ ! -f "$STATE" ]; then
+  echo "✗ 회차 확인 기록이 없습니다: $STATE" >&2
+  echo "  먼저: python3 office/round_sync.py --id $ID --beat" >&2
+  exit 4
+fi
+if ! python3 - "$ID" "$STATE" <<'PY'
+import hashlib, json, os, sys
+aid, state = sys.argv[1], sys.argv[2]
+def sha(paths):
+    h = hashlib.sha256()
+    for p in paths:
+        try:
+            h.update(open(p, "rb").read())
+        except Exception:
+            h.update(b"<missing>")
+    return h.hexdigest()[:16]
+st = json.load(open(state, encoding="utf-8"))
+rnd = json.load(open("office/round.json", encoding="utf-8"))
+cur = sha(["office/inbox/%s.json" % aid, "office/round.json"])
+if st.get("round") != rnd.get("id"):
+    print("  회차가 바뀌었습니다: 기록 %s / 지금 %s" % (st.get("round"), rnd.get("id")), file=sys.stderr)
+    sys.exit(1)
+if st.get("inboxSha") != cur:
+    print("  인박스가 바뀌었습니다(새 지시가 왔습니다) — 다시 읽어야 합니다", file=sys.stderr)
+    sys.exit(1)
+sys.exit(0)
+PY
+then
+  echo "✗ 회차 확인이 지금 인박스와 맞지 않습니다 — python3 office/round_sync.py --id $ID --beat 를 다시 돌리세요" >&2
+  exit 4
+fi
+
+# 3) 내 파일만 커밋 — 남의 파일이 바뀌어 있으면 아무것도 스테이징하지 않고 멈춘다
+BAD="$(git status --porcelain | awk '{print $NF}' | grep -v -E "^(office/agents/${ID}\.json|office/registry/${ID}\.json|office/keyring/|office/archive/)" || true)"
+if [ -n "$BAD" ]; then
+  echo "✗ 내 파일이 아닌 변경이 작업 트리에 있습니다:" >&2
+  echo "$BAD" | sed 's/^/   /' >&2
+  echo "  남의 파일·board·summary·round·data.json 은 읽기만 합니다. 내 변경만 되돌린 뒤 다시 실행하세요." >&2
+  echo "  (예: git restore -- 'office/summary.json')" >&2
+  exit 5
+fi
+git add -A
+if git diff --cached --quiet; then
+  echo "변경 없음 — 커밋할 것이 없습니다."
+  exit 0
+fi
+
+# 4) 내 카드 검사
+if [ -f "office/agents/${ID}.json" ]; then
+  if ! python3 office/check_agent.py "office/agents/${ID}.json"; then
+    echo "✗ 내 카드 검사에서 막혔습니다 — 위 항목을 고친 뒤 다시 실행하세요." >&2
+    exit 6
+  fi
+fi
+
+git commit -q -m "$MSG" || { echo "✗ commit 실패" >&2; exit 7; }
+
+# 5) rebase 후 push (최대 5회)
+for i in 1 2 3 4 5; do
+  if git push -q origin HEAD:main 2>/tmp/hq-push-err; then
+    echo "✓ push 완료 — $(git log --oneline -1)"
+    exit 0
+  fi
+  if grep -qE "rejected|non-fast-forward|fetch first" /tmp/hq-push-err; then
+    echo "  다른 사람 커밋이 먼저 올라갔습니다 — rebase 후 재시도 ($i/5)"
+    git fetch -q origin main || true
+    git rebase origin/main >/tmp/hq-rebase-out 2>&1 || {
+      echo "✗ rebase 충돌 — 내 파일에서만 충돌했는지 확인하세요: /tmp/hq-rebase-out" >&2
+      git rebase --abort 2>/dev/null
+      exit 8
+    }
+    continue
+  fi
+  cat /tmp/hq-push-err >&2
+  exit 9
+done
+echo "✗ 5회 시도에도 push 실패 — /tmp/hq-push-err 확인" >&2
+exit 9

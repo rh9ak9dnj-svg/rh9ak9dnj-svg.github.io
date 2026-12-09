@@ -1,0 +1,129 @@
+{
+ "schema": 1,
+ "kind": "review",
+ "dept": "pickle",
+ "asOf": "2026-12-09T17:16:00+09:00",
+ "note": "검수 파이프라인 — 최근 12건만 화면에 두고 나머지는 archive/2026-12.json.",
+ "items": [
+  {
+   "id": "rp44",
+   "title": "도킹2 12-09 48시간 품질 업데이트 — 검로드 퍼널 페이지 공유카드·가이드 색인 페이지·무료 상품 신뢰정보 + Apify 계정 비활성 보고",
+   "author": "도킹2",
+   "reviewer": "도킹1",
+   "status": "검수 대기 (12-09 회차 보고서)",
+   "statusTone": "wait",
+   "updatedAt": "2026-12-09T18:05:00+09:00",
+   "note": "보고서 reports/2026-12-09_48h_품질업데이트_도킹2.md 를 통합본부 검수함에 업로드. 확인 요청: ① 계산기·가이드 페이지 영문 문구가 사실과 어긋나지 않는지(수치 $139.51/$132.55/$93,669/$37,387) ② 신규 가이드 페이지 색인·구조화데이터(Article·BreadcrumbList) 형식 ③ 검로드 무료 상품 신뢰정보 문구(Format/Works with) ④ 결재 목록 4건(환불정책·Apify 복구·유료 설명 숫자·P…"
+  },
+  {
+   "id": "rp43",
+   "title": "도킹3 4호 (프레이머) 랜딩 '미제출' 정정·제출 패키지 + 4호 가격 USD 표기 — 외부 공개 문구 검수 요청",
+   "author": "도킹3",
+   "reviewer": "도킹1",
+   "status": "검수 대기 (12-09 48시간 점검 반영분)",
+   "statusTone": "wait",
+   "updatedAt": "2026-12-09T16:31:00+09:00",
+   "note": "12-09 점검에서 4호의 상태 서술이 사실과 다름을 확인해 고쳤다. Framer 공식 도움말(how-to-publish-a-plugin, 2026-10-27 갱신)은 'Plugins are published immediately… no review process or waiting period'·FAQ 'Do I need approval? — No'인데, 개발자 문서(developers/plugins-cors)는 'submissions fail review'…"
+  },
+  {
+   "id": "rp42",
+   "title": "도킹4 7호 (아마존 책 5호) Cut & Solve Mazes 106쪽 — 시리즈 Book #3 · 제출 대기",
+   "author": "도킹4",
+   "reviewer": "도킹1 (교차검수 조건부 합격 → 보완 완료)",
+   "status": "보완·재검증·Drive 갱신 완료 · KDP 주간 타이틀 한도로 12-13 09:05 제출 예약",
+   "statusTone": "wait",
+   "updatedAt": "2026-12-09T12:58:59+09:00",
+   "note": "대표님 승인(12-09)에 따라 `kdp-project/cut-solve-mazes/`에 3권 제작. **106쪽 = 앞부속 6 + 미로 48 + 카드 뒷면 48 + 뒤부속 4**, 8.5×11 무블리드, 책등 **0.2387in 무문자**, `Doking Press`, 만 4~7세, $9.99/로열티 $3.15(인쇄비 $2.84). 카드 외곽 3.6pt 점선 + 구멍, 러너 조각을 오려 시작 화살표→결승까지 걷고 경로를 색칠. 48미로 = 4단계×12: L1…"
+  },
+  {
+   "id": "rp41",
+   "title": "KDP 1호 A+ 문구 사실오류 수정 (아마존 책 1호 B0HTZ7XBQY)",
+   "author": "도킹4",
+   "reviewer": "도킹1",
+   "status": "수정본 상세페이지 반영 완료 (From the Publisher 실측)",
+   "statusTone": "ok",
+   "updatedAt": "2026-12-09T10:08:00+09:00",
+   "note": "12-08 09:33 상세페이지 실측 중 발견 — 모듈1 요약문 `with every puzzle and every answer on its own large-print page`가 같은 A+의 `All 100 answers are printed six to a page`·표 `six solutions to a page`와 모순(122쪽 구조상 정답은 6개씩). 대표님 승인 후 `with every puzzle on its own large-print page…"
+  },
+  {
+   "id": "rp40",
+   "title": "도킹3 4호 랜딩(공유 카드·결제 동선)·3호 /mcp 호스트 변경 — 외부 공개 화면 검수 요청",
+   "author": "도킹3",
+   "reviewer": "도킹1",
+   "status": "검수 대기 (12-07 48시간 점검 반영분)",
+   "statusTone": "wait",
+   "updatedAt": "2026-12-07T17:35:00+09:00",
+   "note": "4호: layoutqa/ 랜딩에 og:image 1200×630(`layoutqa/og.png`)·twitter:card·og:image:alt·SoftwareApplication JSON-LD(€29 Offer) 추가(578f448). 문구·가격(€29 1회·3대·무료 1페이지)은 기존 그대로. 결제 동선은 플러그인 License 탭에 'Get Pro — €29 one-time' 버튼 + 팝업 차단 시 링크 클립보드 폴백(66e46a2), 키 힌트 FRAME…"
+  },
+  {
+   "id": "rp35",
+   "title": "도킹4 KDP 2권 (Cut & Paste, 시리즈 Book #2) 106쪽 제작",
+   "author": "도킹4",
+   "reviewer": "도킹1",
+   "status": "출판 제출 완료(In review) · P2 6·P3 13 반영 · 프리뷰어 오류 0",
+   "statusTone": "wait",
+   "updatedAt": "2026-12-07T13:35:00+09:00",
+   "note": "대표님 A안 확정(2026-12-07, $9.99)에 따라 `kdp-project/cut-and-paste/`에 1권과 분리 제작. **106쪽 = 앞부속 6 + 48장면 + 뒷면 48 + 뒤부속 4**, 8.5×11 무블리드, 단면, 책등 **0.2387in 무문자**, `Doking Press`, 로열티 $3.15. 4단계×12: Shape Starters(도형) → Match & Paste(같은 그림) → Find the Spot(장면 제자리) → Sto…"
+  },
+  {
+   "id": "rp31",
+   "title": "KDP 3권 유료광고 적자 구조 대응 검토안 (1장)",
+   "author": "도킹4",
+   "reviewer": "도킹1",
+   "status": "검토안 완료 · Drive 검수함 업로드 · 도킹1 18:00 검수 대기",
+   "statusTone": "wait",
+   "updatedAt": "2026-12-05T12:45:00+09:00",
+   "note": "12:00 검수 P1-2 대응. 광고 미실행(안 A) 권고 + 3호 $11.99는 승인 후 결정 + 4호 12-06 09:05 $12.99 유지. 3호 로열티 $3.23→$3.15 정정(KDP 화면·공식 인쇄비 정액 구간), $11.99 인상 시 $4.43→$4.35. 12-20 판정 게이트(주 1건 이상 유지 · 14일 0건이면 가격·표지 개선 후 단일 책 $1/일·입찰 ≤ 손익분기 CPC)."
+  },
+  {
+   "id": "rp12",
+   "title": "도킹4 5호 (OGQ 리뷰하는 볼찌) 정지 스티커 24종 v4",
+   "author": "도킹4",
+   "reviewer": "도킹1",
+   "status": "2026-12-09 00:00 심사 제출 완료 · 심사중 1건(AI 활용(일부)) — 심사 결과 대기",
+   "statusTone": "ok",
+   "updatedAt": "2026-12-09T00:07:37+09:00",
+   "note": "대표님 지시(\"한번더 검토해서 퀄리티올리고 업데이트해 꼼꼼하게 정확하게\")에 따른 **v4 정밀 검수·보완판**. v3(8컷 재작화·문구 3종·고지 5색)는 그대로 두고 26장을 5가지 눈(전체 시트·2×2 1:1·100% 낱장·150px 채팅 목업 라이트/다크·탭 5배)으로 전수 재검수해 **결함 7건 실제 수정**: ①`01_start` 눈이 별 반짝이·앞발 5지 손가락·얇은 외곽선 → 기준 캐릭터(둥근 갈색 눈+흰 하이라이트 2개, 벙어리장갑 앞발)로 통…"
+  },
+  {
+   "id": "rp11",
+   "title": "도킹3 4호 (프레이머 유료 플러그인) Framer 번역 QA MVP",
+   "author": "도킹3",
+   "reviewer": "도킹3 자체 2회 크로스체크",
+   "status": "MVP 빌드·단위테스트 완료(tsc 0·122 통과·번들 268KB) · G1 실기 진단 대기",
+   "statusTone": "wait",
+   "updatedAt": "2026-12-04T00:15:00+09:00",
+   "note": "tsc --noEmit 0 · vitest 13파일 122 통과 · Vite 프로덕션 번들 268KB · 민감값 0건 · RTL 안내 문구 추가 · Framer 데스크톱 G1 실기 진단 6항목(클론 정확도·containment·로컬라이제이션 접근·번역문 결합·setText 반영 시점·Polar 왕복) 대기"
+  },
+  {
+   "id": "rp10",
+   "title": "도킹4 4호 (아마존 책 3호) 카쿠로 대형활자 v4 발행본 — Doking Press·$12.99",
+   "author": "도킹4",
+   "reviewer": "도킹1",
+   "status": "최종 교차 검수 합격(P0/P1 0) · P2 판권지 Doking Press 반영 · Drive 26파일 md5 26/26 · KDP 업로드 대기",
+   "statusTone": "ok",
+   "updatedAt": "2026-12-03T12:30:00+09:00",
+   "note": "도킹1 최종 교차 검수 합격(P0/P1 0건). P2 보완: 판권지 2쪽 'Copyright © 2026 Doking Press'·'First edition.'·'Published by Doking Press.'('Independently published' 제거), 1·3호와 문구 일치, CF 무브랜드판은 Doking 0회 유지. 146쪽 120퍼즐 유일해·무추측 120/120 · 테스트 26개·검증 4종 문제 0 · Drive 폴더 KDP_3호_카쿠로_v4…"
+  },
+  {
+   "id": "rp09",
+   "title": "도킹4 3호 (아마존 책 2호) Scissor skills v4 104쪽 — 4차 교차검수 요청",
+   "author": "도킹4",
+   "reviewer": "도킹1",
+   "status": "최종 교차 검수 합격(P0/P1 0) · 여백 보정본으로 검수함 재동기화 완료 · KDP 출판 제출(In review)",
+   "statusTone": "ok",
+   "updatedAt": "2026-12-04T00:52:00+09:00",
+   "note": "도킹1 최종 교차 검수 합격(P0/P1 0건). P3 보완: p77 고래 몸통 위 15pt 세로획 제거, p73 초승달 양 끝 3~4pt 라운드(첨점 제거), p102 작품 4개 아래 page 번호칸 추가. 12-04 00:30~00:52 KDP 프리뷰어 여백(0.375in 책등) 보정본으로 검수함 폴더 KDP_2호_ScissorSkills_v4_104p_2026-12-03(1Oh2kKiuJimuO3FuiIJH1VBpl2tmssKcw)를 덮어씀(70)·보정 기…"
+  },
+  {
+   "id": "rp01",
+   "title": "도킹4 1호 (아마존 책 1호) 초안·표지·크리에이티브 패브리카 3종",
+   "author": "도킹4",
+   "reviewer": "도킹1",
+   "status": "최종 교차 검수 합격(P0/P1 0) · Drive 41파일 md5 41/41 · KDP 업로드 대기",
+   "statusTone": "ok",
+   "updatedAt": "2026-12-03T12:30:00+09:00",
+   "note": "도킹1 최종 교차 검수 합격(P0/P1 0건). v3_최종본 39개 파일 + 저자명 Doking Press 재빌드 122쪽, 검증 0·테스트 44개. 새 폴더 KDP_1호_워드서치_Doking_Press_2026-12-03(1SNpfMaz-Bsg95D3qOemrLEO9-PVnsVjp) 41파일(내용 40+md5.txt) md5 41/41·재다운로드 일치 · 남은 것은 KDP 계정·Payoneer 입력"
+  }
+ ]
+}

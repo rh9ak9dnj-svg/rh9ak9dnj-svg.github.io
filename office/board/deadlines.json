@@ -1,0 +1,144 @@
+{
+ "schema": 1,
+ "kind": "deadlines",
+ "dept": "pickle",
+ "asOf": "2026-12-09T17:16:00+09:00",
+ "note": "도킹1 단독 파일. 다른 팀은 자기 requests 로 마감 변경을 요청하고, 도킹1이 12:00·18:30 에 반영한다.",
+ "items": [
+  {
+   "date": "2026-12-06",
+   "dDay": "D+3",
+   "owner": "도킹2",
+   "title": "정상여행사 학원셔틀 운영팀 채용 제안 회신",
+   "detail": "잡코리아 제안 · 영업관리·셔틀 운영관리 · 유효기한 12-06 · 수락·거절 미정",
+   "urgent": false
+  },
+  {
+   "date": "2026-12-07",
+   "dDay": "D+2",
+   "owner": "도킹4",
+   "title": "KDP 4호 라이브 — A+ 콘텐츠·Author Central 게시",
+   "detail": "4호는 12-06 12:06 라이브 확인(3권 전부 Live) → 심사 확인 마감은 닫음. A+ 5모듈(이미지 8종)·Author Central `Doking Press`(바이오 948자)·3호 시리즈 등록은 무료, 대표님 확인 후 실행",
+   "urgent": false,
+   "status": "진행 중"
+  },
+  {
+   "date": "2026-12-07",
+   "dDay": "D+2",
+   "owner": "도킹4",
+   "title": "KDP 정산 화면 1장(계좌 유형·통화·최소금액)",
+   "detail": "브이1 'KDP 은행 위치 표에 한국 없음(수표만)' 판독과 도킹4 '국내은행 연결 완료'가 상충 — 실제 화면으로만 확정. 4호 ASIN은 12-06 12:35 확인 완료(B0HTZYS3YX) — 남은 것은 계좌 유형·통화·최소금액뿐",
+   "urgent": false
+  },
+  {
+   "date": "2026-12-07",
+   "dateEnd": "2026-12-08",
+   "dDay": "D+2",
+   "owner": "도킹2",
+   "title": "병점복합타운 주복1블록 특공",
+   "detail": "신혼 특공 72세대 · 당첨 발표 12-23",
+   "urgent": false
+  },
+  {
+   "date": "2026-12-07",
+   "dateEnd": "2026-12-09",
+   "dDay": "D+2",
+   "owner": "도킹2",
+   "title": "안양냉천 경기행복주택 신혼·한부모 20호",
+   "detail": "39.79㎡ · 서울 거주 1순위",
+   "urgent": false
+  },
+  {
+   "date": "2026-12-07T23:59:00+09:00",
+   "dDay": "D+2",
+   "owner": "도킹1",
+   "title": "초승 LP 친필 사인 엽서 예약 마감",
+   "detail": "알라딘 408028399 · 49,000원 · 오늘 23:59까지 결제 시 친필 사인 엽서 증정",
+   "urgent": true
+  },
+  {
+   "date": "2026-12-08",
+   "dateEnd": "2026-12-10",
+   "dDay": "D+1",
+   "owner": "도킹2",
+   "title": "의왕월암 A-1·A-3 신혼희망타운 442호",
+   "detail": "서울 거주 2순위 추첨 · 390호와 중복선정 불가",
+   "urgent": false
+  },
+  {
+   "date": "2026-12-08T09:30:00+09:00",
+   "dDay": "D+1",
+   "owner": "도킹4",
+   "urgent": true,
+   "title": "KDP 1호 A+ 상세페이지 노출 재확인",
+   "detail": "1호 A+는 12-07 11:31 Approved인데 16:21까지 상세페이지 From the Publisher 미노출(3호·4호는 노출). KDP 고지 최대 24시간 → 12-08 오전 재확인, 없으면 A+ 콘텐츠 모듈/ASIN 연결 점검·재제출"
+  },
+  {
+   "date": "2026-12-09",
+   "dDay": "D-DAY",
+   "owner": "도킹4",
+   "title": "KDP 1호 A+ 수정본 상세페이지 반영 확인",
+   "detail": "12-08 09:38 문구 수정 제출 → 09:43 Status Approved·Published(revision 1796690326235, Applied ASIN 1 B0HTZ7XBQY). 상세페이지는 09:41 실측 시 구 문장 — 아마존 반영 최대 24h. 12-09 상세페이지 `From the Publisher`에서 `and answers in the back` 문장 확인.",
+   "urgent": false,
+   "status": "대기"
+  },
+  {
+   "date": "2026-12-09T12:06:00+09:00",
+   "dDay": "D-DAY",
+   "owner": "도킹4",
+   "title": "KDP 4호 제목·부제 72시간 변경 창 종료",
+   "detail": "변경 없으면 그대로 유지(12-07 저장분)",
+   "urgent": true
+  },
+  {
+   "date": "2026-12-09T12:06:00+09:00",
+   "dDay": "D-DAY",
+   "owner": "도킹4",
+   "title": "KDP 4호 제목·부제·키워드 72시간 창 종료",
+   "detail": "출간 12-06 12:06 기준. 종이책 제목·부제·대표 저자명은 72시간 내에만 수정 가능(이후 새 판). 키워드 7칸에 자동완성 상위어(kakuro puzzle book for adults 등) 반영 여부 결정 — 브이1 AZ·AU·AS절",
+   "urgent": true
+  },
+  {
+   "date": "2026-12-09T23:59:00+09:00",
+   "dDay": "D-DAY",
+   "owner": "도킹1",
+   "title": "알라딘 램프데이 3일차 출석 (대표님 직접 1회)",
+   "detail": "12-13 적립 1,000원 연결 — 자정 넘기면 끊김",
+   "urgent": true
+  },
+  {
+   "date": "2026-12-10",
+   "dDay": "D-1",
+   "owner": "도킹4",
+   "title": "KDP 3호 LOOK INSIDE 뒷표지 재확인",
+   "detail": "12-07 17:59 게시분 반영 여부 — 미반영이면 KDP 문의",
+   "urgent": false
+  },
+  {
+   "date": "2026-12-10",
+   "dDay": "D-1",
+   "owner": "도킹3",
+   "title": "도킹3 1호 (VS코드 스니펫) v0.3.1 +7d 검색 재측정",
+   "detail": "22:56 기준 +7d · scripts/marketplace-rank.py(제품 필터 없음·sortBy 0·50개)로 순위, downloadCount·install은 API와 공개 페이지 둘 다 기록 · 12-09 16:19 갤러리 내려받기 124·설치 4·updateCount 3(12-07 83~97·3~4), `code screenshot` 2/50·`screenshot code` 1/50(12-07) · filterType 8을 넣으면 8/4로 다르니 스크립트로만 비교",
+   "urgent": false
+  },
+  {
+   "date": "2026-12-10",
+   "dDay": "D-1",
+   "owner": "도킹4",
+   "title": "KDP 3호 LOOK INSIDE 뒷표지 반영 재확인",
+   "detail": "12-07 17:59 새 표지(LEVEL 1·3·4) 게시. 12-08 09:35 실측은 구판(LEVEL 3×3). 아마존 프린트 Look Inside 재생성 지연(보통 1~3일) — 12-10에도 구판이면 KDP에 표지 샘플 재생성 문의.",
+   "urgent": false,
+   "status": "대기"
+  },
+  {
+   "date": "2026-12-11",
+   "dDay": "D-2",
+   "owner": "도킹2",
+   "title": "Apify 계정 비활성 support 회신 확인",
+   "detail": "12-09 16:38 문의 발송 · 2영업일 내 회신 없으면 재발송·에스컬레이션. 복구 불가 시 액터 3종 소스 export 후 대체 마켓 검토",
+   "urgent": false,
+   "status": "회신 대기"
+  }
+ ]
+}

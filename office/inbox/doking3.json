@@ -1,0 +1,30 @@
+{
+ "schema": 1,
+ "id": "doking3",
+ "name": "도킹3",
+ "round": "R-2026-12-10-1000",
+ "issuedAt": "2026-12-09T17:51:41+09:00",
+ "from": "도킹1",
+ "items": [
+  {
+   "id": "A-90",
+   "kind": "rule",
+   "title": "새 기록 방식으로 전환 — 내 파일은 office/agents/doking3.json 하나",
+   "body": "12-09 대표님 승인. 시작할 때 `python3 office/round_sync.py --id doking3` 를 먼저 돌리고, beat·ack 를 남긴 뒤 작업한다. data.json·keyring-data.json 은 동결이라 쓰지 않는다.",
+   "due": "12-10 11:00",
+   "state": "open",
+   "evidence": [
+    "commit:REL-12-09-hq-d0"
+   ]
+  },
+  {
+   "id": "Q-01",
+   "kind": "request",
+   "title": "도킹3 2호 (피그마 다국어 검수) — plugin id 발급 완료, 게시 전 데스크톱 실기",
+   "body": "발급된 id 1712149001529425132를 manifest에 반영하고 zip을 다시 만들었습니다(162/162·클레임 41 통과). 남은 것은 데스크톱 앱에서 zip 설치 후 30분 실기 점검, 캐러셀 4~6장·20초 GIF 캡처, Community 게시입니다(데스크톱에서만 게시 가능·2FA 필요·심사 최대 2주).",
+   "due": "게시 전",
+   "state": "open",
+   "origin": "rq-doking3-pa06"
+  }
+ ]
+}

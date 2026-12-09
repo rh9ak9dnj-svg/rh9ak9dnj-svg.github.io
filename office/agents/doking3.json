@@ -1,0 +1,168 @@
+{
+ "schema": 1,
+ "id": "doking3",
+ "name": "도킹3",
+ "dept": "pickle",
+ "role": "글로벌 개발 툴 — 1순위 피그마 다국어 검수 · 2순위 프레이머 유료 플러그인",
+ "color": "#e8b02a",
+ "beat": {
+  "at": "",
+  "round": "",
+  "auth": "unknown"
+ },
+ "ack": {
+  "round": "",
+  "at": "",
+  "items": {}
+ },
+ "mood": "12-09 48시간 점검 — 4호 'Framer 심사 대기'를 미제출로 정정(Framer 도움말=제출 즉시 게시 vs 개발자 문서=승인, 문서 상충) + 제출 패키지 완성(FRAMER_SUBMISSION.md, USD $32) · 3호 /health 콜드스타트 22.45초 실측 → 5분 무료 keepalive · 경로별 실수령 표(RapidAPI $29→$21.31 vs Polar $29→$26.30) · 1호 PAT 202…",
+ "current": [
+  {
+   "title": "도킹3 2호 (피그마 다국어 검수)",
+   "kind": "waiting",
+   "progress": null,
+   "status": "",
+   "note": "1순위 · 12-09 plugin id 1712149001529425132 발급 → manifest 반영·테스트 목 동일 값·zip 재생성(9파일 · SHA-256 bf7ad17b…) · verify 재실행 162/162·영문 0·클레임 41·Polar 5항목 통과 · 저장소 커밋·푸시 · 리스팅 v1.1 유지(검색어·경쟁가 6곳 대조) · Figma 무…"
+  },
+  {
+   "title": "도킹3 4호 (프레이머 유료 플러그인)",
+   "kind": "waiting",
+   "progress": null,
+   "status": "",
+   "note": "무료 1페이지 + €29 1회 · Polar(5%+$0.50)·라이선스 3대·14일 유예 · 12-05 결함 수정: POLAR_BENEFIT_ID가 비면 검증이 조직 스코프로 나가 SnapCode $9·LocaleProof·Invoice Core 키로도 €29이 열리던 문제 → `productConfigured=false`면 네트워크 호출 전 거부(키 미…"
+  },
+  {
+   "title": "도킹3 3호 (인보이스 API)",
+   "kind": "active",
+   "progress": 80,
+   "status": "",
+   "note": "12-08 11:11 무료 서버(Render) 전환 완료 — RapidAPI Base URL·Health Check·MCP 주소를 https://invoice-core-api.onrender.com으로 교체(새로고침 유지·Health SUCCESS), 게이트웨이 POST 200 verified(payable 2041.8·rndr-id 확인) · Rapid…"
+  },
+  {
+   "title": "도킹3 1호 (VS코드 스니펫)",
+   "kind": "active",
+   "progress": 65,
+   "status": "",
+   "note": "v0.3.2 라이브(12-07 10:30) — 표시명 `SnapCode Studio — Code Screenshot & Code to Image`(직전 복수형 Screenshots), 설치 직후 워크스루 3단계·지원 주소·CHANGELOG · tsc 0·테스트 147/147·vsix 20파일 1.26MB · 직후 검색 실측 `code screenshot`…"
+  },
+  {
+   "title": "도킹3 상시 (48시간 주기 제품 퀄리티 업데이트)",
+   "kind": "routine",
+   "progress": null,
+   "status": "",
+   "note": "상시 가동 · 확정 우선순위(2호→4호→3호→1호)로 구매자 시점 5대 기준 점검 · 다음 회차 12-11 16:00 · 12-09 16:18 회차: 실제 수정 5건(4호 심사 대기 오정정·USD 표기·제출 패키지 / 3호 콜드스타트 keepalive·실수령 표·PayPal 정산 정정 / 1호 PAT 폐기 대응 OIDC·check-claims / 2호 판…"
+  }
+ ],
+ "completed": [
+  {
+   "at": "12-09 16:31",
+   "title": "도킹3 48시간 점검 5건",
+   "note": "① 4호 'Framer 심사 대기'는 미제출로 정정(도움말=즉시 게시 vs 개발자 문서=승인, 문서 상충)·랜딩 안내·CTA·FAQ·POLAR_SALES_STATUS 수정 + 제출 패키지 FRAMER_SUBMISSION.md ② 4호 플러그인 가격 $32 one-time(€29 in EUR) — Framer 모범사례 USD ③ 3호 /health 콜드스타트 22.45초 실측 → 5분 무료 keepalive 워크플로 + 경로별…"
+  },
+  {
+   "at": "12-08 11:16",
+   "title": "도킹3 3호 (인보이스 API) 무료 서버 Render 전환·게이트웨이 실호출 검증",
+   "note": "RapidAPI Studio Publish → General에서 Base URL `https://invoice-core-api.fly.dev` → `https://invoice-core-api.onrender.com`, Health Check 같은 호스트·경로 `/health` 유지(저장 후 SUCCESS·11:11:09 실행), Long Description MCP 주소 2곳 교체(fly.dev 0건·onrender.com…"
+  },
+  {
+   "at": "12-07 17:30",
+   "title": "도킹3 4호 (프레이머 유료 플러그인) 판매 임시 중지",
+   "note": "Framer 마켓 승인 전 오결제 차단(pa17 승인): Polar `Framer Layout QA Pro`(769d090b)가 Private(직접 링크 구매 가능)였고 buy.polar.sh 링크에서 €29/$32 결제 폼·Pay now를 실측한 뒤 상품을 Archive → 같은 링크가 polar.sh/404로 차단(주문 0건·매출 $0, 체크아웃 링크 레코드도 소멸) · layoutqa/ 전환: 최상단 'Not on sa…"
+  },
+  {
+   "at": "12-07 16:41",
+   "title": "도킹3 48시간 대규모 퀄리티 업데이트(12-07 회차)",
+   "note": "실제 수정 5건: ① 3호 /mcp 허용 호스트 자동 유도(global-invoice-api 1d7aea4, pytest 286·Fly 재배포 후 허용 Host 200/외부 Host 421 라이브 실측) ② 3호 0원 호스트 이전 사전점검(docs/deploy.md §7 — Koyeb 1~5초 vs Render 약 60초, 필수 시크릿 4개·RapidAPI Base URL 절차, deploy/render.yaml) ③ 4호 …"
+  },
+  {
+   "at": "12-07 12:22",
+   "title": "도킹3 3호 (인보이스 API) Polar $29 자동 키 발급 연결 + RapidAPI PRO 구독자 /mcp 직판 키 제공",
+   "note": "KingSearch `Invoice Core Pro`(e5810cc8)에 `Invoice Core Pro API key` License Keys benefit(`INVOICE-` 접두사·만료/활성화 제한 없음·Benefit f4a8688f) 생성·연결, 테스트 고객 benefit 수동 부여→키 발급→public validate API granted 실측으로 자동 발급 경로 확인 · invoice_core/licenses.py…"
+  },
+  {
+   "at": "12-07 12:14",
+   "title": "도킹3 4호 (프레이머 유료 플러그인) Polar 심사 제출용 공개 제품 페이지 1쪽 라이브",
+   "note": "layoutqa/index.html(제품명 Layout QA·번역 QA 소개·확정/의심/통과 3판정·무료 1페이지 vs Pro €29 1회·3대·14일 오프라인 유예·Polar 체크아웃 연결·지원 메일) + layoutqa/terms.html(이용약관·환불·EU 14일 철회권) 신규, privacy.html과 상호 링크·sitemap 3 URL 등재 · GitHub Pages HTTP 200 실측"
+  },
+  {
+   "at": "12-07 11:57",
+   "title": "도킹3 4호 (프레이머 유료 플러그인) Polar 상품·benefit·체크아웃 생성·연결",
+   "note": "KingSearch에 `Framer Layout QA Pro`(Private·1회·EUR 29/USD 32·Product 769d090b-76d5-4f19-813f-ea76bd30d321), `Framer Layout QA Pro license key (3 dev)`(`FRAMER-`·3 activations·만료 없음·Benefit b6cac5ad-a4ac-409a-b03c-fdcb0d3b581d), 체크아웃 https:/…"
+  },
+  {
+   "at": "12-07 11:49",
+   "title": "도킹3 4호 (프레이머 유료 플러그인) GitHub 비공개 저장소(framer-layout-qa) 생성·첫 푸시",
+   "note": ".gitignore 신규(node_modules·dist·.env·로그 차단), 자격증명 0건 2중 점검 · tsc 0 · vitest 125/125 · 번들 269.73KB · main a6edfc6"
+  },
+  {
+   "at": "12-07 11:49",
+   "title": "도킹3 2호 (피그마 다국어 검수) GitHub 비공개 저장소(localeproof-pro) 생성·첫 푸시",
+   "note": "자격증명 0건 2중 점검(.env·dist·node_modules는 원격 트리에서도 없음) · npm test가 빠뜨리고 있던 체험(trial) 시험 5건을 포함해 157→162/162 · tsc 0 · 클레임 41 통과 · main 0b75566"
+  },
+  {
+   "at": "12-07 10:30",
+   "title": "도킹3 1호 (VS코드 스니펫) v0.3.2 마켓 라이브",
+   "note": "표시명을 단수형 `SnapCode Studio — Code Screenshot & Code to Image`로 교체(복수형만 있던 v0.3.1 이름이 단수 검색을 놓치던 문제), 설치 직후 워크스루 3단계·라이선스 창 지원 주소 포함 · tsc 0·테스트 147/147·vsix 20파일 1.26MB(SHA-256 d0e00a76…) · GitHub main 9d5334b → 마켓 10:30 Verifying 완료 · 직후 검…"
+  },
+  {
+   "at": "12-05 16:38",
+   "title": "도킹3 3호 (인보이스 API) 무가입 체험·OpenAPI·요금 문구 3건 라이브",
+   "note": "/demo 11페이지(샘플 10종 실제 파싱, IP 60회/시간, 업로드 없음)·sitemap 등재, openapi.json servers[0]=RapidAPI 게이트웨이·X-RapidAPI-Key 스킴·proxy secret 파라미터 제거, 직판(Polar) '초대 전용' 정정 · pytest 260 · fly deploy 성공 · 라이브 200 확인"
+  },
+  {
+   "at": "12-05 16:38",
+   "title": "도킹3 4호 (프레이머 유료 플러그인) 라이선스 오사용 차단 + 개인정보 링크 정정",
+   "note": "POLAR_BENEFIT_ID 부재 시 조직 스코프 검증으로 SnapCode $9 등 다른 상품 키가 €29 플러그인을 열던 결함 → productConfigured=false면 호출 전 거부(키 미저장), vitest 125·tsc 0·번들 269.73KB·민감값 0, layoutqa/privacy.html 호스팅·POLICY_URL 교체"
+  }
+ ],
+ "improve": [
+  "VS코드 1호 v0.3.2는 마켓 업로드 결재 후 +24h/+7d 재측정 — 설치 1이 그대로면 유입이 아니라 제품·수요 문제로 확정하고 12-23 판정까지 추가 투자 중단",
+  "4호는 Polar 상품 생성(대표님 계정) → VITE_POLAR_BENEFIT_ID·VITE_POLAR_CHECKOUT_URL 주입 없이는 Pro 판매 불가(현재 키도 거부하도록 잠금)",
+  "2호는 plugin id 발급 후 Community 게시, 10일 내 초기 리뷰 확보 전략 적용"
+ ],
+ "requests": [
+  {
+   "id": "rq-doking3-pa06",
+   "title": "도킹3 2호 (피그마 다국어 검수) — plugin id 발급 완료, 게시 전 데스크톱 실기",
+   "ask": "발급된 id 1712149001529425132를 manifest에 반영하고 zip을 다시 만들었습니다(162/162·클레임 41 통과). 남은 것은 데스크톱 앱에서 zip 설치 후 30분 실기 점검, 캐러셀 4~6장·20초 GIF 캡처, Community 게시입니다(데스크톱에서만 게시 가능·2FA 필요·심사 최대 2주).",
+   "due": "게시 전",
+   "urgency": "보통",
+   "from": "legacy:pa06",
+   "evidence": [
+    "legacy:office/data.json#pa06"
+   ]
+  }
+ ],
+ "delivered": [],
+ "ui": {
+  "short": "D3",
+  "color": "#e8b02a",
+  "colorDark": "#8f6806",
+  "sprite": "cube",
+  "desk": {
+   "x": 270,
+   "y": 370
+  },
+  "hotspot": {
+   "x": 27.6,
+   "y": 56.3,
+   "w": 12.9,
+   "h": 20.5
+  },
+  "badge": {
+   "x": 27.3,
+   "y": 62.5,
+   "align": "right"
+  },
+  "bub": {
+   "x": 34.0,
+   "y": 56.0
+  },
+  "pos": {
+   "col": 1,
+   "row": 2,
+   "label": "좌하"
+  }
+ },
+ "seedNote": "12-09 신규 구조 시드 — 원본 data.json/data.json 에서 옮겼다. 첫 회차(12-10 10:00)부터 beat·ack 를 직접 남긴다."
+}

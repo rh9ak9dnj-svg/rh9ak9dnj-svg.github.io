@@ -1,0 +1,30 @@
+{
+ "schema": 1,
+ "id": "keyring4",
+ "name": "키링4",
+ "round": "R-2026-12-10-1000",
+ "issuedAt": "2026-12-09T17:51:41+09:00",
+ "from": "도킹1",
+ "items": [
+  {
+   "id": "A-90",
+   "kind": "rule",
+   "title": "새 기록 방식으로 전환 — 내 파일은 office/agents/keyring4.json 하나",
+   "body": "12-09 대표님 승인. 시작할 때 `python3 office/round_sync.py --id keyring4` 를 먼저 돌리고, beat·ack 를 남긴 뒤 작업한다. data.json·keyring-data.json 은 동결이라 쓰지 않는다.",
+   "due": "12-10 11:00",
+   "state": "open",
+   "evidence": [
+    "commit:REL-12-09-hq-d0"
+   ]
+  },
+  {
+   "id": "Q-01",
+   "kind": "request",
+   "title": "Framer 1호 결제 — Polar 가입·본인인증 + 제품 웹사이트·지원 이메일",
+   "body": "Polar 검토 제출 7항목(브이1 Y절 원문): 제품 1개·결제 링크·Stripe Identity 본인인증·지급 계정·설명 30자·제품 웹사이트 로드·지원 이메일 인증. ②③이 없으면 제출 버튼이 비활성입니다. 지원 이메일은 공개 페이지 노출이라 보안규칙과 충돌 → 별도 주소 결정이 먼저입니다. 가격은 $49 시작 권고(포함가 순 $37.14, $40까지 2건).",
+   "due": "12-06 18:30 재확인 · 웹사이트·이메일 결정 대기",
+   "state": "open",
+   "origin": "rq-keyring4-pa04"
+  }
+ ]
+}

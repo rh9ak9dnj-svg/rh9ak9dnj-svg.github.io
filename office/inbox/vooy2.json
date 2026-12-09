@@ -1,0 +1,30 @@
+{
+ "schema": 1,
+ "id": "vooy2",
+ "name": "브이2",
+ "round": "R-2026-12-10-1000",
+ "issuedAt": "2026-12-09T17:51:41+09:00",
+ "from": "도킹1",
+ "items": [
+  {
+   "id": "A-90",
+   "kind": "rule",
+   "title": "새 기록 방식으로 전환 — 내 파일은 office/agents/vooy2.json 하나",
+   "body": "12-09 대표님 승인. 시작할 때 `python3 office/round_sync.py --id vooy2` 를 먼저 돌리고, beat·ack 를 남긴 뒤 작업한다. data.json·keyring-data.json 은 동결이라 쓰지 않는다.",
+   "due": "12-10 11:00",
+   "state": "open",
+   "evidence": [
+    "commit:REL-12-09-hq-d0"
+   ]
+  },
+  {
+   "id": "Q-01",
+   "kind": "request",
+   "title": "브이2 축소 여부 — 10시 산출물 0(2회 연속)",
+   "body": "어제 16시 4~5분 회차에 이어 오늘 10시는 시작 커밋만 남기고 2시간 무산출입니다. 실적이 있는 축은 줍줍(경품 발굴)뿐이고, 수준판정·상위패턴은 본부가 GSC 실측(90일 노출 83·클릭 1)과 티스토리 구조 실측(19편 하단블록 없음→적용)으로 이미 대체했습니다.",
+   "due": "12-07 16:00 회차 후",
+   "state": "open",
+   "origin": "rq-vooy2-pa12"
+  }
+ ]
+}

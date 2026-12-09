@@ -1,0 +1,71 @@
+{
+ "schema": 1,
+ "kind": "revenue",
+ "dept": "keyring",
+ "asOf": "2026-12-09T09:43:00+09:00",
+ "note": "채널 값은 소유자가 requests 로 제안하고 도킹1이 반영한다.",
+ "summary": {
+  "domestic": "0원",
+  "global": "$0",
+  "line": "국내는 마플샵 단독, 해외는 Adobe·Etsy와 Framer로 좁혔습니다. 첫 수익이 확인되면 카드에 금액을 적습니다.",
+  "domesticNote": "국내 디지털 상품 — 마플샵 재신청 판단",
+  "globalNote": "해외 — Adobe·Etsy · Framer"
+ },
+ "domestic": [
+  {
+   "id": "kr01",
+   "name": "국내 디지털 상품 (마플샵 — 12-04 신청 미선정)",
+   "owner": "키링2",
+   "state": "신규",
+   "value": "0원",
+   "valueNote": "재상정",
+   "exposure": "마플샵 수수료 13.75%+3.52% · 노출 계측 전(등록 전)",
+   "metric": "신청 미선정(12-04) · 상품 등록 0건 · 재신청 포트폴리오 준비 전",
+   "status": "마플샵 신청 미선정 · 등록 0",
+   "tone": "zero",
+   "gate": "포트폴리오 보강 → 재신청 승인 → 상품 1건 등록 → 첫 판매"
+  },
+  {
+   "id": "kr02",
+   "name": "정부지원·공모전",
+   "owner": "키링2",
+   "state": "접음",
+   "value": "0원",
+   "valueNote": "축 폐기",
+   "exposure": "접수 0건 · 본부 공모전과 중복",
+   "metric": "본부 경품·공모전 파이프라인으로 흡수",
+   "status": "접음",
+   "tone": "neutral",
+   "gate": "재개 없음 — 본부 파이프라인으로 일원화"
+  }
+ ],
+ "global": [
+  {
+   "id": "gl01",
+   "name": "해외 상품 — Adobe·Etsy",
+   "owner": "키링3",
+   "state": "신규",
+   "value": "$0",
+   "valueNote": "Etsy 12종 $5.40 확정(대역 $4.90~$5.90) · 실수령 $4.11(인출 2%·월 1회 묶음)",
+   "exposure": "Adobe 30장·Etsy 12종($5.40) 준비 · TpT Basic $29 검증 · 게시 전",
+   "metric": "경쟁 40개 중앙값 $2.78 · 실수령 $3.76/건($4.90 기준)",
+   "status": "보류 · Payoneer 차단(12-03) · 12-09 Etsy 12종 $4.90 확정",
+   "tone": "zero",
+   "gate": "Payoneer 차단 해소 → Etsy 1종 게시 → 2주 관찰 → 12종 (그동안은 패턴 12종 제작만)",
+   "note": "12-09 대표님 확정 — Etsy 12종 $4.90(12-07 12:14 $5.40 승인분 폐기), Polar 3종 $3.00. 12-08 경쟁 40개 실측 중앙값 $2.78·$5 이하 28개라 $4.90이 상위 30% 안팎"
+  },
+  {
+   "id": "gl02",
+   "name": "마이크로 툴 — Framer",
+   "owner": "키링4",
+   "state": "신규",
+   "value": "$0",
+   "valueNote": "템플릿 1호 준비",
+   "exposure": "출시 전 · 첫 6개월 매출 0 전제",
+   "metric": "주제 Portfolio · $45 · Agent Template · Polar 5%+$0.50(도메인 0원·Payoneer 불필요)",
+   "status": "통과 · Polar 체크리스트 3항목 보완 중",
+   "tone": "zero",
+   "gate": "Polar 가입·본인인증 → support email·체크아웃 benefit → 무료1+유료1 게시 → 2주 리믹스 측정"
+  }
+ ]
+}

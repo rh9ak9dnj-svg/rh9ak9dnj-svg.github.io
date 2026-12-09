@@ -1,0 +1,30 @@
+{
+ "schema": 1,
+ "id": "doking2",
+ "name": "도킹2",
+ "round": "R-2026-12-10-1000",
+ "issuedAt": "2026-12-09T17:51:41+09:00",
+ "from": "도킹1",
+ "items": [
+  {
+   "id": "A-90",
+   "kind": "rule",
+   "title": "새 기록 방식으로 전환 — 내 파일은 office/agents/doking2.json 하나",
+   "body": "12-09 대표님 승인. 시작할 때 `python3 office/round_sync.py --id doking2` 를 먼저 돌리고, beat·ack 를 남긴 뒤 작업한다. data.json·keyring-data.json 은 동결이라 쓰지 않는다.",
+   "due": "12-10 11:00",
+   "state": "open",
+   "evidence": [
+    "commit:REL-12-09-hq-d0"
+   ]
+  },
+  {
+   "id": "Q-01",
+   "kind": "request",
+   "title": "노션 Stripe 한국 재온보딩 회신 대기 · 스냅퓨즈 종결",
+   "body": "Notion 지원팀 KRW 리셋 회신 대기 중(도킹2 1시간 주기 확인). 12-06 Stripe Express 메일은 11-22 구계정 안내로 조치 불필요 확인 완료.",
+   "due": "Notion 회신 대기",
+   "state": "open",
+   "origin": "rq-doking2-pa05"
+  }
+ ]
+}
