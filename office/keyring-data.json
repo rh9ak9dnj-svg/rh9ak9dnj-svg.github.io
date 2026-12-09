@@ -2,8 +2,8 @@
  "meta": {
   "officeName": "키링 하위부서",
   "dept": "keyring",
-  "updatedAt": "2026-12-09T09:58:12+09:00",
-  "updatedBy": "키링4",
+  "updatedAt": "2026-12-09T09:59:32+09:00",
+  "updatedBy": "키링3",
   "connectionKeys": [
    "github",
    "google"
@@ -372,7 +372,7 @@
     "y": 820
    },
    "role": "해외 디지털 상품 — Adobe · Etsy",
-   "mood": "라이선스 B 확정 · Etsy 12종 $4.90 확정(12-09) · 게시 대기(Payoneer)",
+   "mood": "열일 중 · 키링3 12-09 10:00 회차",
    "areas": [
     "Adobe Stock 사진 (30장 중 20장 재활용)",
     "Etsy 디지털 다운로드 (12종 세트)",
@@ -384,6 +384,11 @@
     "google": true
    },
    "current": [
+    {
+     "title": "키링3 12-09 10:00 회차",
+     "progress": 10,
+     "note": "회의록·플랫폼 정책 재확인, 후보 문서 갱신"
+    },
     {
      "title": "키링3 6호 (Polar 세트 첫 판매 준비)",
      "kind": "waiting",
