@@ -14,7 +14,7 @@ No signup, no tracking, no network calls. Everything is computed in the browser 
 
 - `index.html` — the whole site: markup, styles and the calculator script in one file. No build step.
 - Worked numbers are reproduced from the sample agency in **Agency Retainer Profit OS** (Northlane Studio,
-  ten people, 2026): $1,096,200 of cost, 10,476 billable hours, a 25% target margin, a floor of $139.51 an hour,
+  ten people, 2026): $1,096,200 of cost, 10,476 billable hours, a 25% target margin, a floor of $139.52 an hour,
   an effective rate of $132.55, and $93,669 of annual gap across seven of twelve accounts.
 
 ## The free companion

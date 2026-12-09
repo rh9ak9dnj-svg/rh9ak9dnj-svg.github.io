@@ -6,15 +6,15 @@ Most rate cards start with a competitor's price. A rate only means something aga
 
 **1. Fully loaded cost per billable hour** — total annual cost (salaries, contractors, tools, rent, everything) divided by billable hours actually delivered.
 
-Northlane Studio, a ten-person agency, 2026: $1,096,200 of cost, 10,476 billable hours → **$104.63 an hour**.
+Northlane Studio, a ten-person agency, 2026: $1,096,200 of cost, 10,476 billable hours → **$104.64 an hour**.
 
 Not headcount × 2,080. That would be 20,800 hours, and every rate would look half as expensive as it is.
 
 **2. The floor** — cost per hour divided by one minus the target margin:
 
-$104.63 ÷ (1 − 0.25) = **$139.51**
+$104.64 ÷ (1 − 0.25) = **$139.52**
 
-A margin is a share of revenue, so it divides; it does not mark up. Cost × 1.25 is $130.79, which keeps 20% of revenue, not 25%.
+A margin is a share of revenue, so it divides; it does not mark up. Cost × 1.25 is $130.80, which keeps 20% of revenue, not 25%.
 
 **3. The effective rate** — revenue ÷ hours delivered, including the hours nobody invoiced:
 
@@ -26,7 +26,7 @@ $1,388,638 ÷ 10,476 = **$132.55**
 
 The company-level gap looks like $73,000. The account-level gap is $93,700, because five accounts above the floor cover the difference — and the ones below it are the ones with a renewal date you can act on.
 
-Meridian Health: 1,680 hours, $197,007, an effective $117.26 against a $139.51 floor. That is $37,387 in a year, and one conversation.
+Meridian Health: 1,680 hours, $197,007, an effective $117.26 against a $139.52 floor. That is $37,387 in a year, and one conversation.
 
 ## What a discount costs
 
