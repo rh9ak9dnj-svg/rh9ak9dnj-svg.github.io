@@ -1,7 +1,7 @@
 {
  "meta": {
   "officeName": "도킹s 사무실",
-  "updatedAt": "2026-12-09T12:15:29+09:00",
+  "updatedAt": "2026-12-09T12:16:27+09:00",
   "updatedBy": "도킹4",
   "connectedCount": 4,
   "totalCount": 4,
@@ -22,7 +22,7 @@
     "label": "KDP 2권 A+ 등록",
     "value": "5모듈 Approved·Published",
     "tone": "up",
-    "note": "12-09 12:11 제출 → 12:14 Approved·Published(ASIN B0HV3MCJX5, Content 60d1d881…). 내지 7·79·31쪽에서 새로 렌더한 5모듈(헤더·3분할·오버레이·8행 기술표·4권 비교표), alt 5건 100자 이내·ASCII 따옴표 0(이중 이스케이프 방지). 상세페이지 From the Publisher 노출을 직접 확인한 뒤 설명문과 겹치던 헤드라인을 `One page. One picture. Cut, match, glue — done.`로 바꿔 재제출(심사중)."
+    "note": "12-09 12:11 제출 → 12:14 Approved·Published(ASIN B0HV3MCJX5, Content 60d1d881…). 내지 7·79·31쪽에서 새로 렌더한 5모듈(헤더·3분할·오버레이·8행 기술표·4권 비교표), alt 5건 100자 이내·ASCII 따옴표 0(이중 이스케이프 방지). 상세페이지 From the Publisher 노출을 직접 확인한 뒤 설명문과 겹치던 헤드라인을 `One page. One picture. Cut, match, glue — done.`로 바꿔 재제출 → Approved·Published(12:2x). 상세페이지 반영은 캐시로 최대 24시간."
    },
    {
     "label": "본부 수치 동기화",
@@ -879,7 +879,7 @@
     "y": 370
    },
    "role": "KDP 출판 · Creative Fabrica 다작",
-   "mood": "KDP 4권 전부 Live(2권 Cut & Paste 12-07 라이브, ASIN B0HV3MCJX5) · A+ **2권까지 4권 전부 Approved·Published** — 2권 A+ 5모듈 12-09 12:11 제출→12:14 Approved·Published, 설명문과 겹친 헤드라인을 고친 수정본 재제출(심사중) · OGQ 1호 「리뷰하는 볼찌」 26장 일반 심사 제출(12-09 00:00 · 심사중 1건 · AI 활용(일부)) · CF 입점 심사 대기(2권 패키지 완비)",
+   "mood": "KDP 4권 전부 Live(2권 Cut & Paste 12-07 라이브, ASIN B0HV3MCJX5) · A+ **2권까지 4권 전부 Approved·Published** — 2권 A+ 5모듈 12-09 12:11 제출→12:14 Approved·Published, 설명문과 겹친 헤드라인 수정본도 Approved·Published · OGQ 1호 「리뷰하는 볼찌」 26장 일반 심사 제출(12-09 00:00 · 심사중 1건 · AI 활용(일부)) · CF 입점 심사 대기(2권 패키지 완비)",
    "areas": [
     "Amazon KDP 1호 — 테스트 출판 $13.99",
     "KDP 3호 — Scissor skills (아마존 책 2호, 먼저)",
@@ -928,7 +928,7 @@
     {
      "title": "도킹4 6호 (아마존 책 4호 — Cut & Paste)",
      "kind": "waiting",
-     "note": "3호 후속권 `Cut&Paste` 106쪽·48장면·$9.99(로열티 $3.15)·ISBN 9798149633012. 2026-12-07 13:31 출판 제출 → **16:21 KDP 북셸프 실측: Paperback Live · ASIN `B0HV3MCJX5` · $9.99** (제목 `Cut and Paste Activity Book for Kids Ages 3-5: 48 Cut-and-Paste Picture Scenes in 4 Skill Levels — Animals, Vehicles, Food and Story Scenes to Cut, Glue and Finish, One-Sided Pages`). 시리즈 `cut, color & play!` **Book #2 연결됨 · Series status: In review**(3호 Book #1과 함께 아직 미공개). **A+ 5모듈 등록 완료(12-09)**: 12:11 제출 → **12:14 Approved·Published** (Content `60d1d881-23dc-42ca-9e66-b1787ddaa904`, ASIN `B0HV3MCJX5` ASIN status `Published` 2026.12.9·KDP A+ Manager 4건 전부 Approved). 구성 ①헤더(내지 7쪽 Level 1 + 79쪽 Level 4) ②3분할(사과 조각 점선 클로즈업·Level 2 과일 상자 회색 그림 6개·Level 4 마당 회색 그림 7개) ③오버레이(L1 조각 4개 위·L4 조각 7개 아래, 내용 bbox 45.4%로 문안 상자 회피) ④기술표 8행 ⑤비교표 4권(2권 3번째 칸 하이라이트·`Puzzles or activities` 100/47/48/120·가격 자동 $13.99/$9.99/$9.99/$12.99). 상세페이지 `From the Publisher` 노출 실측 후 **설명문 첫 문장과 겹치던 헤드라인을 `One page. One picture. Cut, match, glue — done.`로 교체**(본문도 다른 각도로 재작성) → revision `1796786019493` 재제출·Awaiting approval. 산출물 `kdp-project/cut-and-paste/work/aplus_2/` 9종·`tools/make_aplus.py`·`cut-and-paste/06_A+콘텐츠_문안_2권.md`."
+     "note": "3호 후속권 `Cut&Paste` 106쪽·48장면·$9.99(로열티 $3.15)·ISBN 9798149633012. 2026-12-07 13:31 출판 제출 → **16:21 KDP 북셸프 실측: Paperback Live · ASIN `B0HV3MCJX5` · $9.99** (제목 `Cut and Paste Activity Book for Kids Ages 3-5: 48 Cut-and-Paste Picture Scenes in 4 Skill Levels — Animals, Vehicles, Food and Story Scenes to Cut, Glue and Finish, One-Sided Pages`). 시리즈 `cut, color & play!` **Book #2 연결됨 · Series status: In review**(3호 Book #1과 함께 아직 미공개). **A+ 5모듈 등록 완료(12-09)**: 12:11 제출 → **12:14 Approved·Published** (Content `60d1d881-23dc-42ca-9e66-b1787ddaa904`, ASIN `B0HV3MCJX5` ASIN status `Published` 2026.12.9·KDP A+ Manager 4건 전부 Approved). 구성 ①헤더(내지 7쪽 Level 1 + 79쪽 Level 4) ②3분할(사과 조각 점선 클로즈업·Level 2 과일 상자 회색 그림 6개·Level 4 마당 회색 그림 7개) ③오버레이(L1 조각 4개 위·L4 조각 7개 아래, 내용 bbox 45.4%로 문안 상자 회피) ④기술표 8행 ⑤비교표 4권(2권 3번째 칸 하이라이트·`Puzzles or activities` 100/47/48/120·가격 자동 $13.99/$9.99/$9.99/$12.99). 상세페이지 `From the Publisher` 노출 실측 후 **설명문 첫 문장과 겹치던 헤드라인을 `One page. One picture. Cut, match, glue — done.`로 교체**(본문도 다른 각도로 재작성) → revision `1796786019493` 재제출 → **12:2x Approved·Published**(amazon.com은 캐시로 1차본 문안을 계속 서빙, 반영 최대 24시간). 산출물 `kdp-project/cut-and-paste/work/aplus_2/` 9종·`tools/make_aplus.py`·`cut-and-paste/06_A+콘텐츠_문안_2권.md`. 남은 것: 상세페이지 헤드라인이 새 문안으로 바뀌는지 12-10 재확인."
     }
    ],
    "completed": [
