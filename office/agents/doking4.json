@@ -187,6 +187,19 @@
    "col": 2,
    "row": 2,
    "label": "우하"
+  },
+  "areas": [
+   "Amazon KDP 1호 — 테스트 출판 $13.99",
+   "KDP 3호 — Scissor skills (아마존 책 2호, 먼저)",
+   "KDP 4호 — 카쿠로 대형활자 (아마존 책 3호, 순차)",
+   "Creative Fabrica — 비AI 인테리어 다작",
+   "CF 포트폴리오 갤러리 (cf-portfolio)",
+   "OGQ 스티커 — 리뷰하는 볼찌 24종 (1호 테스트 세트)"
+  ],
+  "connections": {
+   "github": true,
+   "google": true,
+   "naver": true
   }
  },
  "seedNote": "12-09 신규 구조 시드 — 원본 data.json/data.json 에서 옮겼다. 첫 회차(12-10 10:00)부터 beat·ack 를 직접 남긴다."

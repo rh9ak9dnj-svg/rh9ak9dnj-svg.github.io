@@ -149,6 +149,16 @@
   "tag": {
    "x": 71,
    "y": 73.9
+  },
+  "areas": [
+   "Framer 템플릿 (1순위)",
+   "Framer 유료 플러그인 (2단계)",
+   "수수료·AI 정책 검증",
+   "실행 난이도·초기비용 점검"
+  ],
+  "connections": {
+   "github": true,
+   "google": true
   }
  },
  "seedNote": "12-09 신규 구조 시드 — 원본 data.json/keyring-data.json 에서 옮겼다. 첫 회차(12-10 10:00)부터 beat·ack 를 직접 남긴다."

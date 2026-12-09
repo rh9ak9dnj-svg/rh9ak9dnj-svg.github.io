@@ -161,6 +161,16 @@
   "tag": {
    "x": 23.6,
    "y": 70.3
+  },
+  "areas": [
+   "Adobe Stock 사진 (30장 중 20장 재활용)",
+   "Etsy 디지털 다운로드 (12종 세트)",
+   "해외 정산 (Payoneer 선행)",
+   "영문 리스팅 문구"
+  ],
+  "connections": {
+   "github": true,
+   "google": true
   }
  },
  "seedNote": "12-09 신규 구조 시드 — 원본 data.json/keyring-data.json 에서 옮겼다. 첫 회차(12-10 10:00)부터 beat·ack 를 직접 남긴다."

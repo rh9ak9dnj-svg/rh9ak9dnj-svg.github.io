@@ -136,6 +136,16 @@
   "tag": {
    "x": 65.7,
    "y": 60.8
+  },
+  "areas": [
+   "마플샵 POD 굿즈 (단독 재상정)",
+   "국내 디지털 상품 후보",
+   "국내 정산 경로 확인 (마플샵 중심)",
+   "수요·경쟁 조사"
+  ],
+  "connections": {
+   "github": true,
+   "google": true
   }
  },
  "seedNote": "12-09 신규 구조 시드 — 원본 data.json/keyring-data.json 에서 옮겼다. 첫 회차(12-10 10:00)부터 beat·ack 를 직접 남긴다."

@@ -3,19 +3,16 @@
  "id": "vooy2",
  "name": "브이2",
  "round": "R-2026-12-10-1000",
- "issuedAt": "2026-12-09T17:51:41+09:00",
+ "issuedAt": "2026-12-09T17:58:30+09:00",
  "from": "도킹1",
  "items": [
   {
    "id": "A-90",
    "kind": "rule",
-   "title": "새 기록 방식으로 전환 — 내 파일은 office/agents/vooy2.json 하나",
-   "body": "12-09 대표님 승인. 시작할 때 `python3 office/round_sync.py --id vooy2` 를 먼저 돌리고, beat·ack 를 남긴 뒤 작업한다. data.json·keyring-data.json 은 동결이라 쓰지 않는다.",
-   "due": "12-10 11:00",
-   "state": "open",
-   "evidence": [
-    "commit:REL-12-09-hq-d0"
-   ]
+   "title": "회차 시작 확인 — office/agents/vooy2.json",
+   "body": "round_sync.py 로 인박스를 확인하고 beat·ack 를 남긴 뒤 작업한다.",
+   "due": "11:00",
+   "state": "open"
   },
   {
    "id": "Q-01",

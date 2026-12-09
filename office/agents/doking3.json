@@ -162,6 +162,17 @@
    "col": 1,
    "row": 2,
    "label": "좌하"
+  },
+  "areas": [
+   "도킹3 2호 (피그마 다국어 검수) LocaleProof Pro v1.0.0 — 1순위 · plugin id 1712149001529425132 반영(12-09) · 162/162+클레임 41 · Community 게시 대기(데스크톱 30분 실기·캐러셀 4~6장·교차검수) · 판매 방식 공식 확인: Figma 도움말 'Figma 결제 또는 제3자 결제 사이트 중 선택 가능' → Polar 체크아웃 허용, USD 정수 $19/$29 조건 충족(12-09 확인)",
+   "도킹3 4호 (프레이머 유료 플러그인) Layout QA — 무료 1페이지 + $32(€29) 1회 · 12-09 정정: Framer에 '심사 대기'란 없음(미제출) — 도움말은 제출 즉시 게시, 개발자 문서는 승인 절차 전제(상충), 남은 일은 G1 실기 6항목 → 제출 → Polar Unarchive · 제출 패키지 문구·카테고리·USD 32·privacy/terms·Polar 고지 준비(FRAMER_SUBMISSION.md) · 플러그인 UI 가격 $32 one-time · Polar 상품 Archive 유지(오결제 0건) · vitest 141",
+   "도킹3 3호 (인보이스 API) 비EU 크로스보더 인테이크 — RapidAPI Public · 무료 100건/월 · Pro $29 3,000건/월 · Render 무료(https://invoice-core-api.onrender.com) · 12-09 실측 /health 콜드스타트 22.45초 → 5분 간격 무료 keepalive 워크플로(공개 저장소, Actions 무료) · 경로별 실수령 표(docs/payout-by-channel.md): RapidAPI 25%+PayPal 2% = $21.31 vs Polar 5%+50¢ = $26.30 · RapidAPI PayPal 정산은 12-04 00:25 연결 완료로 문서 정정 · pytest 288",
+   "도킹3 1호 (VS코드 스니펫) SnapCode Studio v0.3.3 라이브(12-07 17:38) — 내려받기 124·설치 4·평점 0·결제 0(12-09 16:19 갤러리) · 12-10 23:00 +7d 재측정 · Azure PAT 2026-12-01 폐기 → OIDC 배포 워크플로(푸시는 workflows 권한 필요)·관리 페이지 vsix 업로드 경로 정리 · `npm run check:claims` 27클레임 게이트 신설 · 판정 12-23~12-30"
+  ],
+  "connections": {
+   "github": true,
+   "google": true,
+   "naver": true
   }
  },
  "seedNote": "12-09 신규 구조 시드 — 원본 data.json/data.json 에서 옮겼다. 첫 회차(12-10 10:00)부터 beat·ack 를 직접 남긴다."

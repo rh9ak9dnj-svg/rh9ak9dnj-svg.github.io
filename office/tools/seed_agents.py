@@ -42,7 +42,8 @@ OWNER_TO_ID = {"도킹1": "doking1", "도킹2": "doking2", "도킹3": "doking3",
                "브이1": "vooy1", "브이2": "vooy2"}
 ALL_IDS = list(DEPT_OF.keys())
 
-UI_KEYS = ("short", "color", "colorDark", "sprite", "desk", "hotspot", "badge", "bub", "tag", "pos")
+UI_KEYS = ("short", "color", "colorDark", "sprite", "desk", "hotspot", "badge", "bub", "tag", "pos",
+           "areas", "connections")
 
 
 def p(*parts):

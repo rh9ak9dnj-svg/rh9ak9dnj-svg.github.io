@@ -16,6 +16,7 @@ import hashlib
 import json
 import os
 import sys
+import urllib.request
 from datetime import datetime, timezone, timedelta
 
 KST = timezone(timedelta(hours=9))
@@ -47,16 +48,37 @@ def sha(paths):
     return h.hexdigest()[:16]
 
 
+def selftest():
+    """토큰 셀프테스트 — 회차 시작에 GET /user 로 401 을 즉시 구분한다.
+    (12-08: 401 과 '실행 안 함'을 12시간 동안 구분하지 못했다. 토큰이 없으면 'none'.)"""
+    tok = os.environ.get("HQ_TOKEN") or os.environ.get("GITHUB_TOKEN") or os.environ.get("GH_TOKEN") or ""
+    if not tok:
+        return "none"
+    try:
+        req = urllib.request.Request("https://api.github.com/user", headers={
+            "Authorization": "Bearer " + tok, "User-Agent": "doking-office-round-sync",
+            "Accept": "application/vnd.github+json"})
+        with urllib.request.urlopen(req, timeout=8) as res:
+            ok = res.status == 200
+        return "ok" if ok else "401"
+    except urllib.error.HTTPError as e:
+        return "401" if e.code in (401, 403) else "error:%s" % e.code
+    except Exception:
+        return "error"
+
+
 def main():
     argv = sys.argv[1:]
     aid = ""
     beat = "--beat" in argv
-    auth = "unknown"
+    auth = ""
     for i, a in enumerate(argv):
         if a == "--id" and i + 1 < len(argv):
             aid = argv[i + 1]
         if a == "--auth" and i + 1 < len(argv):
             auth = argv[i + 1]
+    if not auth:
+        auth = selftest()
     if aid not in AGENT_IDS:
         print("사용: python3 office/round_sync.py --id %s [--auth ok|401|none] [--beat]" % (aid or "{내 id}"))
         print("  id: " + ", ".join(AGENT_IDS))

@@ -171,6 +171,16 @@
   "tag": {
    "x": 24.32,
    "y": 87.8
+  },
+  "areas": [
+   "해외 마켓 니치 대량 발굴",
+   "KDP·Creative Fabrica 판매 주제 전수 조사",
+   "해외 SaaS 어필리에이트 정책·수수료 수집",
+   "한도 없이 백 단위 후보 리스트업"
+  ],
+  "connections": {
+   "github": true,
+   "google": true
   }
  },
  "seedNote": "12-09 신규 구조 시드 — 원본 data.json/keyring-data.json 에서 옮겼다. 첫 회차(12-10 10:00)부터 beat·ack 를 직접 남긴다."
