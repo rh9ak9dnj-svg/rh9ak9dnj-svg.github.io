@@ -3,7 +3,7 @@
  "id": "doking3",
  "name": "도킹3",
  "round": "R-2026-12-10-1000",
- "issuedAt": "2026-12-09T17:58:30+09:00",
+ "issuedAt": "2026-12-10T08:04:38+09:00",
  "from": "도킹1",
  "items": [
   {
@@ -16,6 +16,15 @@
   },
   {
    "id": "Q-01",
+   "kind": "request",
+   "title": "도킹3 4호 (프레이머 유료 플러그인) — G1 재실측 후 마켓 제출",
+   "body": "새 원클릭 zip(dd9cfc0)으로 G1 checks를 다시 실행하고, Localizations 패널에서 플러그인을 한 번 더 열어 4번 항목의 details.mode·canvasAccess를 보내 주세요. 1·4번이 통과/안내로 바뀌면 Framer 마켓 제출(대표님 계정) → 게시 직후 Polar Unarchive 순서입니다.",
+   "due": "12-11",
+   "state": "open",
+   "origin": "rq-doking3-4g1"
+  },
+  {
+   "id": "Q-02",
    "kind": "request",
    "title": "도킹3 2호 (피그마 다국어 검수) — plugin id 발급 완료, 게시 전 데스크톱 실기",
    "body": "발급된 id 1712149001529425132를 manifest에 반영하고 zip을 다시 만들었습니다(162/162·클레임 41 통과). 남은 것은 데스크톱 앱에서 zip 설치 후 30분 실기 점검, 캐러셀 4~6장·20초 GIF 캡처, Community 게시입니다(데스크톱에서만 게시 가능·2FA 필요·심사 최대 2주).",
