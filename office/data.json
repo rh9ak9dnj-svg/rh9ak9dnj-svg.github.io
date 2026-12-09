@@ -1,7 +1,7 @@
 {
  "meta": {
   "officeName": "도킹s 사무실",
-  "updatedAt": "2026-12-09T09:43:15+09:00",
+  "updatedAt": "2026-12-09T10:08:00+09:00",
   "updatedBy": "도킹1",
   "connectedCount": 4,
   "totalCount": 4,
@@ -86,9 +86,9 @@
    },
    {
     "label": "KDP 1호 A+ 노출 확인",
-    "value": "From the Publisher 정상 · 4권 비교표",
+    "value": "수정본 상세페이지 반영 완료 · 4권 비교표",
     "tone": "up",
-    "note": "12-08 09:33 Amazon US 실측 — 12-07 16:22까지 미노출이던 A+ `f4460451…`가 `From the Publisher`에 정상 노출(모듈1 4종 이미지 · Inside the book 표 · 4권 비교표 $13.99/$9.99/$9.99/$12.99 · 100/47/48/120). 제출 17:3x → 반영 약 16시간. 같은 화면에서 모듈1 요약문 `with every puzzle and every answer on its own large-print page`가 다른 모듈 `All 100 answers are printed six to a page`·표 `six solutions to a page`와 모순되는 사실 오류를 발견 → 09:38 문구를 `with every puzzle on its own large-print page, and answers in the back`로 고쳐 재제출(revision 1796690326235, Applied ASIN 1건 B0HTZ7XBQY Parent 유지). **09:43 KDP A+ 화면 Status `Approved`·`Published on 2026.12.8.` 확인**(텍스트만 수정이라 심사가 분 단위로 끝남). 상세페이지는 09:41 실측 시점 아직 구 문장 — 아마존 반영 최대 24h, 12-09 확인. 증거 browser/amazon_1ho_aplus_fromP_2026-12-08-2026-12-08-093322.png · amazon_1ho_aplus_chart3-2026-12-08-2026-12-08-093348.png · kdp_aplus1_preview_fixed_2026-12-08-2026-12-08-093807.png · kdp_aplus1_approved_published_2026-12-08-2026-12-08-094323.png"
+    "note": "12-08 09:33 Amazon US 실측 — 12-07 16:22까지 미노출이던 A+ `f4460451…`가 `From the Publisher`에 정상 노출(모듈1 4종 이미지 · Inside the book 표 · 4권 비교표 $13.99/$9.99/$9.99/$12.99 · 100/47/48/120). 제출 17:3x → 반영 약 16시간. 같은 화면에서 모듈1 요약문 `with every puzzle and every answer on its own large-print page`가 다른 모듈 `All 100 answers are printed six to a page`·표 `six solutions to a page`와 모순되는 사실 오류를 발견 → 09:38 문구를 `with every puzzle on its own large-print page, and answers in the back`로 고쳐 재제출(revision 1796690326235, Applied ASIN 1건 B0HTZ7XBQY Parent 유지). **09:43 KDP A+ 화면 Status `Approved`·`Published on 2026.12.8.` 확인**(텍스트만 수정이라 심사가 분 단위로 끝남). 상세페이지는 09:41 실측 시점 아직 구 문장 — 아마존 반영 최대 24h, 12-09 확인. 증거 browser/amazon_1ho_aplus_fromP_2026-12-08-2026-12-08-093322.png · amazon_1ho_aplus_chart3-2026-12-08-2026-12-08-093348.png · kdp_aplus1_preview_fixed_2026-12-08-2026-12-08-093807.png · kdp_aplus1_approved_published_2026-12-08-2026-12-08-094323.png || 12-09 10:07 상세페이지 실측: `and answers in the back` 수정본 정상 반영 확인 완료(증거 browser/kdp1_aplus_live_verified-2026-12-09-100724.png)."
    },
    {
     "label": "KDP 3호 A+ 재확인",
@@ -1728,10 +1728,10 @@
    "title": "KDP 1호 A+ 문구 사실오류 수정 (아마존 책 1호 B0HTZ7XBQY)",
    "author": "도킹4",
    "reviewer": "도킹1",
-   "status": "수정 재제출 → Approved·Published(12-08 09:43) · 상세페이지 반영 대기",
-   "statusTone": "wait",
-   "updatedAt": "2026-12-08T09:43:00+09:00",
-   "note": "12-08 09:33 상세페이지 실측 중 발견 — 모듈1 요약문 `with every puzzle and every answer on its own large-print page`가 같은 A+의 `All 100 answers are printed six to a page`·표 `six solutions to a page`와 모순(122쪽 구조상 정답은 6개씩). 대표님 승인 후 `with every puzzle on its own large-print page, and answers in the back`로 고쳐 09:38 재제출. 리비전 `1796690326235`, Applied ASIN 1건(B0HTZ7XBQY Parent ASIN) 유지. → 09:43 KDP A+ 화면 Status `Approved`·`Published on 2026.12.8.`, Applied ASIN 1건 유지. 상세페이지 09:41 실측은 구 문장(반영 최대 24h) → 12-09 재확인. 증거 browser/kdp_aplus1_preview_fixed_2026-12-08-2026-12-08-093807.png · kdp_aplus1_submitted_2026-12-08-2026-12-08-093853.png"
+   "status": "수정본 상세페이지 반영 완료 (From the Publisher 실측)",
+   "statusTone": "ok",
+   "updatedAt": "2026-12-09T10:08:00+09:00",
+   "note": "12-08 09:33 상세페이지 실측 중 발견 — 모듈1 요약문 `with every puzzle and every answer on its own large-print page`가 같은 A+의 `All 100 answers are printed six to a page`·표 `six solutions to a page`와 모순(122쪽 구조상 정답은 6개씩). 대표님 승인 후 `with every puzzle on its own large-print page, and answers in the back`로 고쳐 09:38 재제출. 리비전 `1796690326235`, Applied ASIN 1건(B0HTZ7XBQY Parent ASIN) 유지. → 09:43 KDP A+ 화면 Status `Approved`·`Published on 2026.12.8.`, Applied ASIN 1건 유지. 상세페이지 09:41 실측은 구 문장(반영 최대 24h) → 12-09 재확인. 증거 browser/kdp_aplus1_preview_fixed_2026-12-08-2026-12-08-093807.png · kdp_aplus1_submitted_2026-12-08-2026-12-08-093853.png || 12-09 10:07 Amazon US 상세페이지(amazon.com/dp/B0HTZ7XBQY) 실측: 모듈1 요약문 `100 themed word searches, 122 pages, with every puzzle on its own large-print page, and answers in the back.` 정상 노출 확인 완료. 사실 오류 해소. 증거 browser/kdp1_aplus_live_verified-2026-12-09-100724.png."
   },
   {
    "id": "rp40",
