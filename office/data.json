@@ -1,7 +1,7 @@
 {
   "meta": {
     "officeName": "도킹s 사무실",
-    "updatedAt": "2026-12-09T17:13:00+09:00",
+    "updatedAt": "2026-12-09T17:16:00+09:00",
     "updatedBy": "도킹2",
     "connectedCount": 4,
     "totalCount": 4,
@@ -514,7 +514,7 @@
       "id": "pa22",
       "owner": "도킹2",
       "title": "[완료] 검로드 30일 환불 보장 적용 — 15종 전부",
-      "detail": "2026-12-09 17:0x 대표님 승인(30일로 변경). 검로드 상품 15종(유료 14·무료 미끼 1)의 환불 정책을 No refunds allowed → 30-day money back guarantee로 변경·저장. 공개 상품 페이지 15/15에서 30-day money back guarantee 표시를 실측 확인. 각 상품 설명문의 REFUNDS 절도 30일 보장 문구로 교체 — Agency Retainer Profit OS·Tech Interview·OKR·B2B·Creator·Debt-Free·STR·Restaurant·FBA 9종 완료, SaaS·Paid Ads·Seller·AI Workflow·Freelancer 5종은 문구 교체 이어서 진행.",
+      "detail": "2026-12-09 17:0x 대표님 승인(30일로 변경). 검로드 상품 15종(유료 14·무료 미끼 1)의 환불 정책을 No refunds allowed → 30-day money back guarantee로 변경·저장. 공개 상품 페이지 15/15에서 30-day money back guarantee 표시를 실측 확인(HTTP 200·배지 1건씩). 상품 설명문의 REFUNDS/환불 문구도 15종 전부 30일 보장으로 교체 — 이전 'non-refundable' 문구는 공개 페이지 15/15에서 0건. 체크아웃 화면(무료 상품 1건, 결제 전 단계)에서는 환불 문구가 표시되지 않음(‘refund’ 텍스트 0건) — Gumroad가 상품 페이지 배지와 영수증 쪽에 표시하는 구조. 결제는 하지 않음.",
       "urgency": "낮음",
       "due": "완료 2026-12-09 17:0x",
       "status": "완료 — 15/15 적용·공개 표시 확인",
