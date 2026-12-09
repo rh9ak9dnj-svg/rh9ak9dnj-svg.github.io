@@ -326,8 +326,25 @@ label.field-label {
 .article > section > h2 + p { font-size: 1.02rem; }
 
 .table-wrap { overflow-x: auto; border: 1px solid var(--line); border-radius: var(--radius-sm); background: var(--surface); }
+/* Only when a table is still wider than its box (very narrow phones) does the
+   right-edge shade appear, so nobody has to guess that a column is cut off. */
+.table-wrap[data-scroll="1"] { box-shadow: inset -18px 0 16px -16px rgba(14, 32, 28, .45); }
 table { width: 100%; border-collapse: collapse; font-size: .92rem; }
 th, td { text-align: left; padding: .68rem .8rem; border-bottom: 1px solid var(--line); vertical-align: top; }
+/* 390px phones: the 4- and 5-column tables used to run 26-44px past the box and
+   cut the last column mid-word. Tighter gutters and a slightly smaller face let
+   every table on both tools fit without a sideways scroll. */
+@media (max-width: 560px) {
+  .table-wrap { border-radius: var(--radius-sm); }
+  table { font-size: .86rem; }
+  th, td { padding: .5rem .45rem; }
+  th { font-size: .78rem; }
+}
+@media (max-width: 380px) {
+  table { font-size: .82rem; }
+  th, td { padding: .45rem .38rem; }
+  th { font-size: .74rem; }
+}
 th { background: var(--surface-2); font-weight: 650; font-size: .82rem; letter-spacing: .02em; color: var(--ink-soft); }
 tbody tr:last-child td { border-bottom: 0; }
 td.num, th.num { text-align: right; font-variant-numeric: tabular-nums; }

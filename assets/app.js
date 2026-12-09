@@ -287,4 +287,16 @@
   fxEl.value = state.fx;
   state.receipts.forEach(addRow);
   update();
+  // Tables: mark one that still overflows its box so the CSS edge shade shows.
+  (function () {
+    var wraps = [].slice.call(document.querySelectorAll('.table-wrap'));
+    function sync() {
+      wraps.forEach(function (w) {
+        w.setAttribute('data-scroll', w.scrollWidth > w.clientWidth + 1 ? '1' : '0');
+      });
+    }
+    sync();
+    window.addEventListener('resize', sync);
+    window.addEventListener('load', sync);
+  })();
 })();

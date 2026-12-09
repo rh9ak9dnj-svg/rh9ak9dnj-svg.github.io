@@ -23,8 +23,7 @@
 <meta name="twitter:description" content="Is the unlimited Seoul transit pass cheaper than tapping per ride? Enter your days and rides and see the cheaper way to pay.">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%230c6b5d'/%3E%3Ctext x='16' y='23' font-family='system-ui,sans-serif' font-size='19' font-weight='700' fill='white' text-anchor='middle'%3E%E2%82%A9%3C/text%3E%3C/svg%3E">
 <link rel="stylesheet" href="assets/styles.css">
-<script type="application/ld+json">
-{
+<script type="application/ld+json">{
   "@context": "https://schema.org",
   "@graph": [
     {
@@ -35,7 +34,11 @@
       "operatingSystem": "Any",
       "browserRequirements": "Requires JavaScript",
       "description": "Compares the Seoul Climate Card short-term pass with pay-as-you-go T-money fares for a stay of a given length and daily ride count, including multi-pass combinations and the airport rail leg.",
-      "offers": { "@type": "Offer", "price": "0", "priceCurrency": "KRW" },
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "KRW"
+      },
       "featureList": [
         "Pass or pay-per-ride verdict for any stay length",
         "Cheapest mix of 1, 2, 3, 5 and 7-day passes",
@@ -49,49 +52,80 @@
       "mainEntity": [
         {
           "@type": "Question",
-          "name": "Is the Seoul Climate Card still available in 2026?",
-          "acceptedAnswer": { "@type": "Answer", "text": "Only the short-term version. The 30-day Climate Card stopped on 30 September 2026, replaced for Seoul residents by the government's All-in Card scheme. Visitors can still buy 1, 2, 3, 5 and 7-day passes, and those remain the cheapest unlimited option for a short stay." }
+          "name": "Is the Climate Card still available in 2026?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Only the short-term version. The 30-day card ended on 30 September 2026 and Seoul residents moved to the All-in Card scheme. The 1, 2, 3, 5 and 7-day passes are still sold and are still the cheapest unlimited option for a short visit."
+          }
         },
         {
           "@type": "Question",
           "name": "How much is a Climate Card for tourists?",
-          "acceptedAnswer": { "@type": "Answer", "text": "5,000 won for 1 day, 8,000 for 2 days, 10,000 for 3 days, 15,000 for 5 days and 20,000 for 7 days. A physical card costs 3,000 won once; the mobile version is free but needs an Android 12 or newer phone." }
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "₩5,000 for 1 day, ₩8,000 for 2, ₩10,000 for 3, ₩15,000 for 5 and ₩20,000 for 7. A physical card is ₩3,000 once; the mobile card is free on Android 12 or newer."
+          }
         },
         {
           "@type": "Question",
           "name": "Is the Climate Card cheaper than T-money?",
-          "acceptedAnswer": { "@type": "Answer", "text": "It depends on rides per day. A 1-day pass needs about 3.2 subway rides to pay for itself, a 3-day pass about 2.2 a day and a 7-day pass about 1.8. Below those numbers, tapping T-money is cheaper." }
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Above roughly 3.2 subway rides a day for a 1-day pass, 2.2 for a 3-day pass and 1.8 for a 7-day pass. Below that, paying per ride is cheaper — and with transfers included in the fare, a \"ride\" is often cheaper than it looks."
+          }
         },
         {
           "@type": "Question",
-          "name": "Can I use the Climate Card from Incheon Airport?",
-          "acceptedAnswer": { "@type": "Answer", "text": "Not to board at Incheon Airport Terminal 1 or 2, so your first ride into Seoul is paid separately. Going the other way, the pass can be used on a journey that starts inside Seoul and ends at either airport terminal, as long as it is a day the pass covers." }
+          "name": "Can I use it from Incheon Airport?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Not to board at Terminal 1 or 2. Your first ride into Seoul is paid separately (₩4,750 on the all-stop train, ₩13,000 on the express). Leaving, the pass can cover the all-stop train when the journey starts inside Seoul."
+          }
         },
         {
           "@type": "Question",
-          "name": "Does the pass cover the AREX express train or the airport limousine bus?",
-          "acceptedAnswer": { "@type": "Answer", "text": "No. The express train is a separate reserved ticket and airport limousine buses do not accept the pass. The all-stop AREX train is covered only for a journey that ends at Incheon Airport T1 or T2." }
+          "name": "Does it work on the Shinbundang Line or GTX?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. Both are excluded, along with subway stations outside Seoul, wide-area buses and buses licensed by other cities."
+          }
         },
         {
           "@type": "Question",
-          "name": "Does the Climate Card work on the Shinbundang Line or GTX?",
-          "acceptedAnswer": { "@type": "Answer", "text": "No. The pass covers Seoul-area subway stations and Seoul-licensed buses. The Shinbundang Line, GTX, subway outside Seoul, wide-area buses and buses licensed by other cities are excluded, and you pay a separate fare if you get off outside the covered area." }
+          "name": "What happens if I get off outside the covered area?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The pass does not apply to that journey. Staff at the exit charge the fare from your boarding station to that station."
+          }
         },
         {
           "@type": "Question",
-          "name": "Where do I buy a short-term Climate Card?",
-          "acceptedAnswer": { "@type": "Answer", "text": "From the card vending machines inside Lines 1 to 8 stations, or convenience stores near Line 9, the Ui-Sinseol Line and the Sillim Line. On Android you can issue it in Mobile T-money or Samsung Wallet instead; iPhone users take the physical card." }
+          "name": "Can I share one pass with my partner?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. One card, one person, and there is no group pass. Two travellers need two passes, so compare the doubled pass cost with the doubled ride cost."
+          }
         },
         {
           "@type": "Question",
-          "name": "Can I get my money back for an unused pass?",
-          "acceptedAnswer": { "@type": "Answer", "text": "Yes, but only during the pass period: the refund is what you paid minus what you used and a 500 won fee. After the period ends there is no refund. Visitors without a Korean bank account collect cash at the T-money head office." }
+          "name": "What if I buy the wrong number of days?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "You cannot extend a pass mid-period, and it cannot be loaded in advance. Within the period you can refund it — paid amount minus used amount minus ₩500 — and buy the right one."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do children need a pass?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Under 6, up to three children ride free with an adult. Teenagers 13–18 get a youth 7-day pass at ₩13,000, which needs youth registration on the T-money site."
+          }
         }
       ]
     }
   ]
-}
-</script>
+}</script>
 </head>
 <body>
 <a class="skip" href="#calc">Skip to the calculator</a>

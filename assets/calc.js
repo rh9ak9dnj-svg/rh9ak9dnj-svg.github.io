@@ -2,14 +2,14 @@
  * WonBack — Korea tax refund calculation core
  * Pure functions only: no DOM, no network. Safe to unit test in Node.
  *
- * Rule sources (checked 27 Nov 2026):
+ * Rule sources (re-checked 9 Dec 2026):
  *  - VAT included in a Korean retail price = 10/110 = 1/11 of the price (VAT Act art. 30)
  *  - Minimum purchase per receipt: KRW 15,000
  *  - Immediate (in-store) refund: each purchase under KRW 1,000,000;
  *    all immediate refunds in one trip KRW 5,000,000 or less
  *  - Refund through an agent (downtown counter): KRW 6,000,000 or less per receipt
  *  - Goods must leave Korea within 3 months of purchase
- *  - Refund amounts per price tier: Global Tax Free (GTF) published table, checked Oct 2026.
+ *  - Refund amounts per price tier: Global Tax Free (GTF) published table, checked 9 Dec 2026.
  *    Other operators (Global Blue, CubeRefund, Easy Tax Refund, NICE) publish their own
  *    tables, so the paid amount can differ by a few percent.
  */
@@ -110,7 +110,9 @@
   ];
 
   var VAT_RATE_INCLUDED = 10 / 110; // 1/11
-  var BIG_PURCHASE_SHARE = 0.9;     // 6,000,000 and up: 90% of the VAT
+  // GTF's table note: 6,000,000 and up = 90% of the VAT, rounded down to the
+  // nearest 100 won ("계산시 백원단위 이하는 절사"). Backed out on 9 Dec 2026.
+  var BIG_PURCHASE_SHARE = 0.9;
 
   function toWon(value) {
     var s = String(value == null ? '' : value).trim();
@@ -132,7 +134,7 @@
   function estimateRefund(amount) {
     var won = toWon(amount);
     if (won < MIN_PURCHASE) return 0;
-    if (won >= 6000000) return Math.floor(vatOf(won) * BIG_PURCHASE_SHARE);
+    if (won >= 6000000) return Math.floor(vatOf(won) * BIG_PURCHASE_SHARE / 100) * 100;
     for (var i = 0; i < GTF_TIERS.length; i++) {
       var t = GTF_TIERS[i];
       if (won >= t[0] && won <= t[1]) return t[2];

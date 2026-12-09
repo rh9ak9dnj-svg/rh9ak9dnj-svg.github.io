@@ -23,8 +23,7 @@
 <meta name="twitter:description" content="Enter each receipt and see the refund you actually get in Korea, with the in-store caps and tier jumps applied.">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%230c6b5d'/%3E%3Ctext x='16' y='23' font-family='system-ui,sans-serif' font-size='19' font-weight='700' fill='white' text-anchor='middle'%3E%E2%82%A9%3C/text%3E%3C/svg%3E">
 <link rel="stylesheet" href="assets/styles.css">
-<script type="application/ld+json">
-{
+<script type="application/ld+json">{
   "@context": "https://schema.org",
   "@graph": [
     {
@@ -35,7 +34,11 @@
       "operatingSystem": "Any",
       "browserRequirements": "Requires JavaScript",
       "description": "Estimates the VAT refund on Korean purchases for foreign tourists, applying the per-receipt minimum, the instant-refund limits and the operator refund tiers.",
-      "offers": { "@type": "Offer", "price": "0", "priceCurrency": "KRW" },
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "KRW"
+      },
       "featureList": [
         "Refund estimate per receipt",
         "Instant refund limit tracking",
@@ -49,49 +52,80 @@
       "mainEntity": [
         {
           "@type": "Question",
-          "name": "How much of my purchase do I get back in Korea?",
-          "acceptedAnswer": { "@type": "Answer", "text": "The VAT inside a Korean price is 1/11 of what you paid, about 9.1%. After the refund operator's fee you receive roughly 3% to 8% of the price, depending on the receipt total and the operator. Larger receipts sit at the higher end because operators pay by price tier, not by a flat percentage." }
+          "name": "How much of my purchase do I get back?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "About 3% to 8% of the price. The VAT itself is 9.1% of what you paid, and the operator's fee comes out of that. Bigger receipts sit at the higher end."
+          }
         },
         {
           "@type": "Question",
-          "name": "What is the minimum purchase for a Korea tax refund?",
-          "acceptedAnswer": { "@type": "Answer", "text": "KRW 15,000 in a single transaction at one store. Receipts cannot be combined, so two KRW 9,000 purchases do not qualify even though the total is over the minimum." }
+          "name": "What is the minimum purchase?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "₩15,000 in a single transaction at one store. Two receipts of ₩9,000 do not add up to a qualifying purchase."
+          }
         },
         {
           "@type": "Question",
-          "name": "What are the instant refund limits in Korea?",
-          "acceptedAnswer": { "@type": "Answer", "text": "A purchase refunded at the till must be under KRW 1,000,000, and all instant refunds during one trip must stay at or below KRW 5,000,000. Anything above those limits is refunded at a downtown counter or at the airport." }
+          "name": "What are the instant refund limits?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Under ₩1,000,000 per purchase at the till, and no more than ₩5,000,000 across all instant refunds in one trip. Both limits doubled on 1 January 2024."
+          }
         },
         {
           "@type": "Question",
-          "name": "Do I need my passport to claim the refund?",
-          "acceptedAnswer": { "@type": "Answer", "text": "Yes. Show it when you pay, because a passport cannot be added to a completed sale. The shop needs it to issue the refund receipt or apply the in-store discount." }
+          "name": "Do I need my passport?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes, at the moment you pay. A completed sale cannot be given a refund receipt afterwards."
+          }
         },
         {
           "@type": "Question",
           "name": "How long do I have to leave Korea with the goods?",
-          "acceptedAnswer": { "@type": "Answer", "text": "Three months from the purchase date, and the goods must be unused and unopened. Keep the items and receipts with you at departure in case customs asks to see them." }
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Three months from the purchase date, unused and unopened."
+          }
         },
         {
           "@type": "Question",
-          "name": "Why is my refund lower than 9.1%?",
-          "acceptedAnswer": { "@type": "Answer", "text": "The 9.1% figure is the VAT itself. Refunds are paid by price tier and the operator deducts a handling fee approved by the National Tax Service, so the amount you receive is lower. Each operator publishes its own refund table." }
+          "name": "Why is my refund less than 9.1%?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "9.1% is the tax, not the payout. Operators pay fixed amounts per price tier and keep an approved handling fee, so the money you receive is 3–8% of the price."
+          }
         },
         {
           "@type": "Question",
-          "name": "Do restaurants, hotels and services get a tax refund?",
-          "acceptedAnswer": { "@type": "Answer", "text": "No. The tourist refund covers goods you take out of the country, not restaurant meals, accommodation, transport or other services." }
+          "name": "Do restaurants and hotels count?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. The scheme covers goods you export, not meals, accommodation or transport."
+          }
         },
         {
           "@type": "Question",
           "name": "Is this the same as duty free?",
-          "acceptedAnswer": { "@type": "Answer", "text": "No. Duty-free shops never charge the VAT, so there is nothing to claim. Tax refund shops charge the tax-included price and you claim it back before you leave." }
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. Duty-free shops sell without VAT, so there is nothing to claim. Tax refund shops charge the tax and you claim it back."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I use this for online orders shipped to me?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. This calculator covers in-store purchases. Orders exported by a shop follow different export rules, and the shop usually handles them for you."
+          }
         }
       ]
     }
   ]
-}
-</script>
+}</script>
 </head>
 <body>
 <a class="skip" href="#calc">Skip to the calculator</a>
@@ -115,7 +149,7 @@
 <main>
   <section class="hero">
     <div class="wrap">
-      <p class="eyebrow">Korea tax refund · rules re-checked 7 Dec 2026</p>
+      <p class="eyebrow">Korea tax refund · rules re-checked 9 Dec 2026</p>
       <h1>Korea tax refund calculator: what you actually get back</h1>
       <p class="lede">Add each receipt from your shopping day. The calculator applies the ₩15,000 minimum, the in-store refund caps and the refund tiers, then shows what you would actually receive — not just the VAT.</p>
       <ul class="trust">
@@ -271,7 +305,7 @@
           </tbody>
         </table>
       </div>
-      <p class="updated">Refund column: Global Tax Free's published table, checked October 2026. Other operators differ slightly.</p>
+      <p class="updated">Refund column: Global Tax Free's published table, checked 9 December 2026. Other operators differ slightly.</p>
     </section>
 
     <section>
@@ -419,7 +453,7 @@
 
     <section class="sources">
       <h2>Sources and how this page is checked</h2>
-      <p class="updated">Rules and tables re-checked 7 December 2026. Every figure is re-checked when the decree, VisitKorea's guidance or an operator's table changes.</p>
+      <p class="updated">Rules and tables re-checked 9 December 2026. Every figure is re-checked when the decree, VisitKorea's guidance or an operator's table changes.</p>
       <ul>
         <li>VisitKorea, <a href="https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=248765" rel="nofollow noopener" target="_blank">Comprehensive Tax Refund Guide</a> — eligibility, ₩15,000 minimum, instant-refund limits.</li>
         <li>National Tax Service, Regulations on Special Cases Concerning VAT and Individual Consumption Tax for Foreign Tourists (외국인관광객 등에 대한 부가가치세 및 개별소비세 특례규정) — the decree behind the limits.</li>
