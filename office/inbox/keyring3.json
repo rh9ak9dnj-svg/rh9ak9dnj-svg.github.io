@@ -2,8 +2,8 @@
  "schema": 1,
  "id": "keyring3",
  "name": "키링3",
- "round": "R-2026-12-10-1000",
- "issuedAt": "2026-12-10T08:04:38+09:00",
+ "round": "R-2026-12-10-1600",
+ "issuedAt": "2026-12-10T12:05:51+09:00",
  "from": "도킹1",
  "items": [
   {
@@ -11,7 +11,7 @@
    "kind": "rule",
    "title": "회차 시작 확인 — office/agents/keyring3.json",
    "body": "round_sync.py 로 인박스를 확인하고 beat·ack 를 남긴 뒤 작업한다.",
-   "due": "11:00",
+   "due": "17:00",
    "state": "open"
   },
   {
@@ -31,6 +31,22 @@
    "due": "게시 전",
    "state": "open",
    "origin": "rq-keyring3-pa20"
+  },
+  {
+   "id": "T-127",
+   "kind": "task",
+   "title": "24종 $8.90 '상위 1.9% 빈 구간' 근거를 다시 세워라 (브이1 12-10 표본과 충돌)",
+   "body": "브이1 12-10 측정: Etsy 이음새 39건 중 USD 28건 **중앙값 $3.93**, 12장 안팎 9건 $3.71, **$4.90보다 낮은 17건**. 이 표본에서 24종 $8.90은 '상위 1.9% 빈 구간'이 아니라 상위 구간이다. ①24종·20장 이상 세트만 20건 이상 모아 **장당 가격**으로 다시 재고 ②$8.90 유지/조정 중 하나를 근거와 함께 제시 ③12종 $4.90(대표님 확정)은 건드리지 않는다. 표본 URL·측정일·중앙값을 표로.",
+   "due": "17:00",
+   "state": "open"
+  },
+  {
+   "id": "T-128",
+   "kind": "task",
+   "title": "카피 잔재 점검 — 리스팅 패키지 md·ZIP README에 'I write the prompts myself' 남았는지",
+   "body": "키링1이 `candidates/해외디지털-키링3.md` §2의 모순 문장(생성형 AI 전제 ↔ Made without generative AI)을 대행 정정했다. **같은 문장이 다른 산출물에 남아 있으면 그대로 Etsy 허위 표기가 된다.** `office/keyring/assets/listing-12|24/`·배포 ZIP 내 README·리스팅 카피 md를 전수 grep해 0건으로 만들고, 결과를 한 줄로 남겨라. 아울러 A-115용 인쇄 실물 컷 1장(자기 몫)을 준비해 두라(게시는 결재 후).",
+   "due": "17:00",
+   "state": "open"
   }
  ]
 }

@@ -55,20 +55,40 @@ def parse_at(s):
 
 
 def today_commits():
-    """오늘 커밋의 작성자별 건수(있으면) — 산출물 도착 판정에 쓴다."""
+    """오늘 커밋의 작성자별 건수(있으면) — 산출물 도착 판정에 쓴다.
+
+    1차: 작성자 이름·noreply 주소로 귀속.
+    2차: 1차에서 못 붙은 커밋(예: 저장소 소유 계정으로 올라온 키링2 커밋)은
+         제목 앞머리(`keyring2:`·`키링2:`)로 귀속한다 — 12-10 실측에서 키링2가
+         개인 주소로 9건을 올려 '커밋 0'으로 잘못 집계됐다.
+    """
     out = {}
     try:
-        log = subprocess.run(["git", "log", "--since=midnight", "--format=%an|%ae"],
+        log = subprocess.run(["git", "log", "--since=midnight", "--format=%an|%ae|%s"],
                              cwd=os.path.dirname(OFFICE), capture_output=True, text=True, timeout=15).stdout
     except Exception:
         return out
+    rest = []
     for line in log.splitlines():
-        if "|" not in line:
+        parts = line.split("|", 2)
+        if len(parts) < 2:
             continue
-        an, ae = line.split("|", 1)
+        an, ae = parts[0], parts[1]
+        subj = parts[2] if len(parts) > 2 else ""
+        hit = None
         for aid, name in NAME.items():
             if an.strip() == name or ae.strip().startswith(aid + "@"):
+                hit = aid
+                break
+        if hit:
+            out[hit] = out.get(hit, 0) + 1
+        else:
+            rest.append(subj.strip())
+    for subj in rest:
+        for aid, name in NAME.items():
+            if subj.startswith(aid + ":") or subj.startswith(name + ":"):
                 out[aid] = out.get(aid, 0) + 1
+                break
     return out
 
 
@@ -103,7 +123,10 @@ def main():
             "items": len(items), "done": done_n, "blocked": blocked_n, "open": open_n,
             "requests": len(card.get("requests") or []), "delivered": delivered,
             "commits": commits.get(aid, 0),
-            "inboxRead": os.path.exists(p(".state", "round-%s.json" % aid)),
+            # 읽음 판정 — .state 는 실행 환경마다 따로라(gitignore) 검수자에게 오지 않는다.
+            # 그래서 카드에 커밋되는 ack.round 도 함께 본다(12-10: 9/10이 '안읽음'으로 잘못 잡혔다).
+            "inboxRead": (os.path.exists(p(".state", "round-%s.json" % aid))
+                          or (card.get("ack") or {}).get("round") == (rnd.get("id") or "")),
         })
         for i in items:
             k = i.get("id")

@@ -106,7 +106,7 @@ def main():
         for d in decisions_of(aid):
             if d.get("at", "") and d.get("at", "") >= (prev.get("start") or ""):
                 items.append({"id": "D-%s" % (d.get("id") or "")[-6:], "kind": "decision",
-                              "title": "대표님 결정: " + (d.get("decision") or ""),
+                              "title": "%s 결정: " % (d.get("by") or "대표님") + (d.get("decision") or ""),
                               "body": (d.get("note") or "")[:200], "due": "확인", "state": "open",
                               "origin": d.get("target")})
         jdump(p("inbox", aid + ".json"), {

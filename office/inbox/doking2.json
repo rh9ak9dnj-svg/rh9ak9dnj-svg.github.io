@@ -2,8 +2,8 @@
  "schema": 1,
  "id": "doking2",
  "name": "도킹2",
- "round": "R-2026-12-10-1000",
- "issuedAt": "2026-12-10T08:04:38+09:00",
+ "round": "R-2026-12-10-1600",
+ "issuedAt": "2026-12-10T12:05:51+09:00",
  "from": "도킹1",
  "items": [
   {
@@ -11,7 +11,7 @@
    "kind": "rule",
    "title": "회차 시작 확인 — office/agents/doking2.json",
    "body": "round_sync.py 로 인박스를 확인하고 beat·ack 를 남긴 뒤 작업한다.",
-   "due": "11:00",
+   "due": "17:00",
    "state": "open"
   },
   {
@@ -22,6 +22,14 @@
    "due": "Notion 회신 대기",
    "state": "open",
    "origin": "rq-doking2-pa05"
+  },
+  {
+   "id": "T-133",
+   "kind": "task",
+   "title": "회차 시작 기록(어제 17:56 이후 없음) + Apify 복구 절차 확인",
+   "body": "beat가 12-09 17:56이라 이번 회차에 시작 기록이 없다. `python3 office/round_sync.py --id doking2 --beat`로 남기고 오늘 회차를 시작하라. Apify는 12-09 16:39 자동 회신이 왔다(모니터링 시스템이 비활성화, 복구 절차 안내) — 메일 본문의 절차대로 재신청 1회, 2영업일 내 회신 없으면 재발송. 검로드 퍼널은 30일 조회 61·체크아웃 5·구매 0이므로 새 페이지 추가보다 **구매 전환 1건**에 집중(가격·보증·환불 문구 A/B 1건).",
+   "due": "17:00",
+   "state": "open"
   }
  ]
 }

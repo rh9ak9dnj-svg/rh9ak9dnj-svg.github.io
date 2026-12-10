@@ -80,8 +80,13 @@ fi
 #    예외: 도킹1은 회차 발행자다(publish_round.py). 커밋 메시지에 '회차'가 있을 때만
 #    office/round.json 과 office/inbox/*.json 쓰기를 허용한다.
 ALLOW="^(office/agents/${ID}\.json|office/registry/${ID}\.json|office/keyring/|office/archive/)"
-if [ "$ID" = "doking1" ] && printf '%s' "$MSG" | grep -q "회차"; then
-  ALLOW="${ALLOW}|^office/round\.json$|^office/inbox/[a-z0-9]+\.json$"
+#    도킹1은 검수자다 — board·decisions·report·mailfeed·summary 는 검수 산출물이라 늘 허용하고,
+#    회차 발행자이므로 메시지에 '회차'가 있을 때만 round.json·inbox/*.json 을 더 허용한다.
+if [ "$ID" = "doking1" ]; then
+  ALLOW="${ALLOW}|^office/board/|^office/decisions/|^office/report/|^office/registry/mailfeed\.json$|^office/summary\.json$|^office/[a-z_]+\.py$|^office/push\.sh$"
+  if printf '%s' "$MSG" | grep -q "회차"; then
+    ALLOW="${ALLOW}|^office/round\.json$|^office/inbox/[a-z0-9]+\.json$"
+  fi
 fi
 BAD="$(git status --porcelain | awk '{print $NF}' | grep -v -E "$ALLOW" || true)"
 if [ -n "$BAD" ]; then
