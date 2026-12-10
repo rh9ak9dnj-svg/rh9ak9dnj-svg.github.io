@@ -6,19 +6,22 @@
  "role": "글로벌 개발 툴 — 1순위 피그마 다국어 검수 · 2순위 프레이머 유료 플러그인",
  "color": "#e8b02a",
  "beat": {
-  "at": "2026-12-10T00:08:45+09:00",
-  "round": "R-2026-12-10-1000",
+  "at": "2026-12-10T23:07:17+09:00",
+  "round": "R-2026-12-11-1000",
   "auth": "ok"
  },
  "ack": {
-  "round": "R-2026-12-10-1000",
-  "at": "00:15",
+  "round": "R-2026-12-11-1000",
+  "at": "23:09",
   "items": {
    "A-90": "done",
-   "Q-01": "blocked"
+   "T-147": "done",
+   "Q-01": "blocked",
+   "Q-02": "blocked",
+   "T-134": "blocked"
   }
  },
- "mood": "4호 G1 실기 결함 2건 수정 — 고정 높이 클론이 372px에 머물던 라운드트립(settle 재조회·min/max·핀 해제·height 되읽기·스크래치 재부모화)과 canvas 모드 localization 그룹 차단(Framer 실측) 대응 · vitest 159·수정 커밋 dd9cfc0",
+ "mood": "1호 +7일 재측정 — 내려받기 127~128·설치 5(4→5)·평점 0·결제 0 · 순위는 12-07 값 유지(code screenshot 2/50·screenshot code 1/50·code to image 4/50) · 판정 12-23~12-30은 정리 쪽",
  "current": [
   {
    "title": "도킹3 2호 (피그마 다국어 검수)",
@@ -44,9 +47,9 @@
   {
    "title": "도킹3 1호 (VS코드 스니펫)",
    "kind": "active",
-   "progress": 65,
+   "progress": 70,
    "status": "",
-   "note": "v0.3.2 라이브(12-07 10:30) — 표시명 `SnapCode Studio — Code Screenshot & Code to Image`(직전 복수형 Screenshots), 설치 직후 워크스루 3단계·지원 주소·CHANGELOG · tsc 0·테스트 147/147·vsix 20파일 1.26MB · 직후 검색 실측 `code screenshot`…"
+   "note": "v0.3.3 라이브(12-07 17:38) · +7d 재측정(12-10 23:05): 내려받기 127~128·설치 5·평점 0·결제 0 · 순위 8일째 유지 code screenshot 2/50·screenshot code 1/50·code to image 4/50·code image 40/50, 복수형은 100위 밖 · 일주일 1페이지 노출에 설치 5 — 12-23~12-30 판정 정리(무료 유지·마케팅 중단) 쪽"
   },
   {
    "title": "도킹3 상시 (48시간 주기 제품 퀄리티 업데이트)",
@@ -57,6 +60,14 @@
   }
  ],
  "completed": [
+  {
+   "at": "12-10 23:09",
+   "title": "도킹3 1호 (VS코드 스니펫) +7일 검색순위·설치 재측정",
+   "note": "scripts/marketplace-rank.py 2회 완전 동일 — code screenshot 2/50·screenshot code 1/50·code to image 4/50·code image 40/50·code screenshot generator 6/50·beautiful code screenshot 12/50·code image generator 20/50·code snippet image 15/50·snapcode studio 1/50·snapcode 5/9, 복수형 code screenshots·code snapshot·snippet image는 100위 안에도 없음 · 갤러리 3회 읽기 내려받기 127~128·설치 5·v0.3.3(12-07 17:38)·평점 0·공개 페이지 \"5 installs\" 일치 · 12-09 16:19(124/4) 대비 내려받기 +3~4·설치 +1",
+   "evidence": [
+    "commit:9ae1398"
+   ]
+  },
   {
    "at": "12-10 00:15",
    "title": "도킹3 4호 (프레이머 유료 플러그인) G1 실기 결함 2건 수정·원클릭 zip 재생성",
@@ -115,15 +126,10 @@
    "at": "12-07 10:30",
    "title": "도킹3 1호 (VS코드 스니펫) v0.3.2 마켓 라이브",
    "note": "표시명을 단수형 `SnapCode Studio — Code Screenshot & Code to Image`로 교체(복수형만 있던 v0.3.1 이름이 단수 검색을 놓치던 문제), 설치 직후 워크스루 3단계·라이선스 창 지원 주소 포함 · tsc 0·테스트 147/147·vsix 20파일 1.26MB(SHA-256 d0e00a76…) · GitHub main 9d5334b → 마켓 10:30 Verifying 완료 · 직후 검…"
-  },
-  {
-   "at": "12-05 16:38",
-   "title": "도킹3 3호 (인보이스 API) 무가입 체험·OpenAPI·요금 문구 3건 라이브",
-   "note": "/demo 11페이지(샘플 10종 실제 파싱, IP 60회/시간, 업로드 없음)·sitemap 등재, openapi.json servers[0]=RapidAPI 게이트웨이·X-RapidAPI-Key 스킴·proxy secret 파라미터 제거, 직판(Polar) '초대 전용' 정정 · pytest 260 · fly deploy 성공 · 라이브 200 확인"
   }
  ],
  "improve": [
-  "VS코드 1호 v0.3.2는 마켓 업로드 결재 후 +24h/+7d 재측정 — 설치 1이 그대로면 유입이 아니라 제품·수요 문제로 확정하고 12-23 판정까지 추가 투자 중단",
+  "1호 v0.3.3 +7d 재측정: 순위는 8일 유지(2/50·1/50·4/50)인데 설치 5·평점 0 — 12-23~12-30 판정은 무료 유지·마케팅 중단(정리) 쪽, Open VSX는 계속 접기",
   "4호는 localization 모드에서 그룹(getLocalizationGroups)과 캔버스(getSelection/getRect/clone/setText)가 함께 허용되는지가 남은 관문 — 배타적이면 번역문을 pluginData에 저장해 캔버스 모드 스캔이 쓰는 2단 구성으로 가야 한다",
   "2호는 plugin id 발급 후 Community 게시, 10일 내 초기 리뷰 확보 전략 적용"
  ],
