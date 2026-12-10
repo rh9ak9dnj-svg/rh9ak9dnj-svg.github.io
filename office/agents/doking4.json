@@ -6,9 +6,9 @@
  "role": "KDP 출판 · Creative Fabrica 다작",
  "color": "#62a02c",
  "beat": {
-  "at": "2026-12-10T16:16:53+09:00",
-  "round": "R-2026-12-10-1600",
-  "auth": "ok"
+  "at": "2026-12-10T22:11:44+09:00",
+  "round": "R-2026-12-11-1000",
+  "auth": "401"
  },
  "ack": {
   "round": "R-2026-12-10-1600",
@@ -18,7 +18,7 @@
    "T-135": "done"
   }
  },
- "mood": "12-10 16:15 KDP 정산·세금 화면 실측 완료 — 원천징수 10%('United States 10% Withholding · Complete'), EFT 최소지급 $0, 지급 통화 KRW·PLN·SEK, 저콘텐츠 체크 4권 모두 해제 · 다음은 12-13 09:05 시리즈 3권 자동 제출",
+ "mood": "12-10 19:49 Author Central URL(amazon.com/author/doking-press) 발급·노출 확인 · 16:15 KDP 정산·세금 실측(원천징수 10%, EFT $0) 완료 · 다음은 12-11 T-148 및 12-13 09:05 시리즈 3권 자동 제출",
  "current": [
   {
    "title": "도킹4 5호 (OGQ 리뷰하는 볼찌 24종)",
