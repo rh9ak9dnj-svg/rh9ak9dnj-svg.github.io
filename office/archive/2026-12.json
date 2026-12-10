@@ -2070,6 +2070,15 @@
      "note": "사무실 3D 미니어처 디오라마 리뉴얼 · 모바일 가로 스크롤 0px"
     }
    ]
+  },
+  "doking4": {
+   "completed": [
+    {
+     "at": "12-03 22:52",
+     "title": "도킹4 2호 (크리에이티브 패브리카) 판매자 입점 신청 접수",
+     "note": "CF Google 로그인(2단계 인증 대표님 승인)·판매자 아님 확인 후 Open Shop 폼 제출(Dohoon Kim·Tessellate Studio·포트폴리오 cf-portfolio·소개 영문 1,070자·약관 동의) · CF 요구 '포트폴리오에 이메일 또는 계정 ID 마지막 2자리 표기' 대응해 cf-portfolio 푸터에 계정 ID 마지막 2자리 표기 추가·푸시·배포 확인(curl) · 접수 메일 'Next step…"
+    }
+   ]
   }
  },
  "board": {

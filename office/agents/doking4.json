@@ -6,18 +6,19 @@
  "role": "KDP 출판 · Creative Fabrica 다작",
  "color": "#62a02c",
  "beat": {
-  "at": "2026-12-10T12:36:25+09:00",
+  "at": "2026-12-10T16:16:53+09:00",
   "round": "R-2026-12-10-1600",
-  "auth": "401"
+  "auth": "ok"
  },
  "ack": {
   "round": "R-2026-12-10-1600",
-  "at": "2026-12-10T12:36:40+09:00",
+  "at": "2026-12-10T16:18:00+09:00",
   "items": {
-   "A-90": "done"
+   "A-90": "done",
+   "T-135": "done"
   }
  },
- "mood": "KDP 4권 전부 Live · 12-10 12:35 실측: 3호 LOOK INSIDE 새 뒷표지(LEVEL 1·3·4) 반영·Cut, Color & Play!(B0HV4DL76Z) 1·2권 시리즈 공개·2권 A+ 수정본 헤드라인('One page. One picture. Cut, match, glue — done.') 캐시 반영 확인 · 시리즈 3권(Cut & Solve Mazes) 12-13 09:05 제출 예약 · OGQ 1호 「리뷰하는 볼찌」 심사중",
+ "mood": "12-10 16:15 KDP 정산·세금 화면 실측 완료 — 원천징수 10%('United States 10% Withholding · Complete'), EFT 최소지급 $0, 지급 통화 KRW·PLN·SEK, 저콘텐츠 체크 4권 모두 해제 · 다음은 12-13 09:05 시리즈 3권 자동 제출",
  "current": [
   {
    "title": "도킹4 5호 (OGQ 리뷰하는 볼찌 24종)",
@@ -70,6 +71,15 @@
   }
  ],
  "completed": [
+  {
+   "at": "12-10 16:18",
+   "title": "KDP 정산·세금 화면 실측 — 원천징수 10%·EFT 최소지급 $0·저콘텐츠 4권 모두 해제",
+   "note": "Getting Paid: 'You are setup to receive payments for sales across all Amazon marketplaces' · 지급 통화 multiple currencies(KRW·PLN·SEK) · 계좌 Korea ****899(Individual, DOHOON KIM) · PSP 없음. 14개 마켓 중 Amazon.se=SEK·Amazon.pl=PLN만 ⚠(wire·수수료·임계값). Payment Thresholds 원문 'EFT Payments do not have a threshold' → EFT $0. Tax Information 'United States / 10% Withholding / Complete' + Tax dashboard Royalty·Unblocked·Tax profile complete and validated. 저콘텐츠 체크 1·3·4·6호 모두 미체크(게시 후 변경 불가). 증거 스크린샷 11장 kdp-project/evidence/2026-12-10_t135(+README).",
+   "evidence": [
+    "url:https://account.kdp.amazon.com/tax-info",
+    "url:https://kdp.amazon.com/en_US/help/topic/G201207800"
+   ]
+  },
   {
    "at": "12-06 12:35",
    "title": "KDP 4호 카쿠로 라이브 확인(ASIN B0HTZYS3YX)",
@@ -124,11 +134,6 @@
    "at": "12-03 23:30",
    "title": "도킹4 1·3호 KDP 초안 완료 + 3호 내지 KDP 규격 보정",
    "note": "amazon.com 계정 로그인 후 KDP에 3호 Scissor skills(104쪽, ISBN 979-81-48413-17-2, $9.99)·1호 Large Print Word Search(122쪽, ISBN 979-81-48413-94-7, $13.99) 등록: 메타데이터·KDP 무료 ISBN·8.5x11 흑백 백색지·무블리드·매트 표지·내지/표지 PDF 업로드·AI 고지(텍스트/이미지 구분)·프리뷰어 승인·리전 가격 자…"
-  },
-  {
-   "at": "12-03 22:52",
-   "title": "도킹4 2호 (크리에이티브 패브리카) 판매자 입점 신청 접수",
-   "note": "CF Google 로그인(2단계 인증 대표님 승인)·판매자 아님 확인 후 Open Shop 폼 제출(Dohoon Kim·Tessellate Studio·포트폴리오 cf-portfolio·소개 영문 1,070자·약관 동의) · CF 요구 '포트폴리오에 이메일 또는 계정 ID 마지막 2자리 표기' 대응해 cf-portfolio 푸터에 계정 ID 마지막 2자리 표기 추가·푸시·배포 확인(curl) · 접수 메일 'Next step…"
   }
  ],
  "improve": [
