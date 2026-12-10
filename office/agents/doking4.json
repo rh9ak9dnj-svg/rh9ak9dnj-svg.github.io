@@ -6,14 +6,16 @@
  "role": "KDP 출판 · Creative Fabrica 다작",
  "color": "#62a02c",
  "beat": {
-  "at": "",
-  "round": "",
-  "auth": "unknown"
+  "at": "2026-12-10T10:13:59+09:00",
+  "round": "R-2026-12-10-1000",
+  "auth": "401"
  },
  "ack": {
-  "round": "",
-  "at": "",
-  "items": {}
+  "round": "R-2026-12-10-1000",
+  "at": "2026-12-10T10:14:30+09:00",
+  "items": {
+   "A-90": "done"
+  }
  },
  "mood": "KDP 4권 전부 Live(2권 Cut & Paste 12-07 라이브, ASIN B0HV3MCJX5) · A+ **2권까지 4권 전부 Approved·Published** — 2권 A+ 5모듈 12-09 12:11 제출→12:14 Approved·Published, 설명문과 겹친 헤드라인 수정본도 Approved·Published · OGQ 1호 「리뷰하는 볼찌」 26장 일반 심사 제출(12-09 00:00 · 심사중 1건…",
  "current": [
