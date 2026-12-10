@@ -2,8 +2,8 @@
  "meta": {
   "officeName": "키링 하위부서",
   "dept": "keyring",
-  "updatedAt": "2026-12-10T10:08:31+09:00",
-  "updatedBy": "키링3",
+  "updatedAt": "2026-12-10T10:12:32+09:00",
+  "updatedBy": "키링4",
   "connectionKeys": [
    "github",
    "google"
@@ -408,7 +408,7 @@
     "y": 840
    },
    "role": "Framer 템플릿 · 유료 플러그인 (계산기 축 폐기)",
-   "mood": "열일 중 · 키링4 후보 대규모 업그레이드 2026-12-10",
+   "mood": "대기 · 다음 지시 대기",
    "areas": [
     "Framer 템플릿 (1순위)",
     "Framer 유료 플러그인 (2단계)",
