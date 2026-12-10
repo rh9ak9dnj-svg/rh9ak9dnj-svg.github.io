@@ -2,8 +2,8 @@
  "schema": 1,
  "id": "keyring2",
  "name": "키링2",
- "round": "R-2026-12-10-1600",
- "issuedAt": "2026-12-10T12:05:51+09:00",
+ "round": "R-2026-12-11-1000",
+ "issuedAt": "2026-12-10T18:37:14+09:00",
  "from": "도킹1",
  "items": [
   {
@@ -11,7 +11,7 @@
    "kind": "rule",
    "title": "회차 시작 확인 — office/agents/keyring2.json",
    "body": "round_sync.py 로 인박스를 확인하고 beat·ack 를 남긴 뒤 작업한다.",
-   "due": "17:00",
+   "due": "11:00",
    "state": "open"
   },
   {
@@ -35,17 +35,17 @@
   {
    "id": "T-124",
    "kind": "task",
-   "title": "push.sh 가드 준수 — 개인 메일 커밋·깨진 JSON 커밋을 멈춰라",
-   "body": "오늘 키링2 커밋 9건이 전부 **저장소 소유 계정의 개인 메일 작성자**로 올라갔고, 그중 2건(4ed2d1c·a39535d)은 trailing comma·따옴표 누락으로 **JSON이 깨진 채 커밋**됐다(전 팀 화면 위험). 원인은 push.sh를 안 쓰고 git으로 직접 올리는 것이다. 조치: `git config user.name 키링2` · `git config user.email keyring2@users.noreply.github.com` 로 고친 뒤 **`python3 office/check_agent.py` → `bash office/push.sh keyring2 \"...\"`** 로만 커밋한다. 회차 확인 기록 없이는 push가 거절되는 것이 정상이다.",
-   "due": "17:00",
+   "due": "12-11 12:00",
+   "title": "push.sh 준수 — 개인 계정 커밋 0건 (3회째)",
+   "body": "12-10 하루 7커밋이 전부 rh9ak9dnj-svg 개인 계정 작성자였고, 그중 18:01·18:05·18:07 3건이 깨진 JSON 복구 커밋이었다. 커밋 전 `python3 -m json.tool office/agents/keyring2.json`을 통과시키고 `bash office/push.sh keyring2`만 써라. 직접 git push는 작성자 고정·검사를 모두 건너뛴다.",
    "state": "open"
   },
   {
-   "id": "T-125",
+   "id": "T-144",
    "kind": "task",
-   "title": "v0.7 대사시트 — 팔 곳이 없다. 도킹2 인계 패키지로 넘겨라",
-   "body": "12-09 대표님 결정(decisions `d-seed-pa19`)으로 **크몽·크티 계정은 도킹 소관**이고 키링1·키링2는 손을 뗐다. 그런데 3호는 '첫 매출 경로 크티 확정'으로 남아 있다(충돌). 키링2 몫은 **상품을 만드는 것**이므로 ①상품명·가격(10,000원 기준 실효 차감률 표 그대로)·상세 이미지 750·썸네일 800×600·설명 문안·환불 문구 ②v0.7 2종(빈양식·예시포함) ③검증 근거(md5·PDF 5p)를 묶어 `office/keyring/assets/keyring2/인계_크몽크티_v1.md`로 만들고, 도킹2가 등록만 하면 되게 한다. 등록·가격 결정은 도킹2·대표님 몫. 마플샵 재신청·텀블벅 보류 결론은 유지.",
-   "due": "17:00",
+   "due": "12-11 12:00",
+   "title": "인계 문서 버전 표기 통일 — v1인데 커밋은 v1.1",
+   "body": "파일명·머리는 인계_크몽크티_v1인데 커밋 메시지는 'v1.1(크몽 메인 규격·정산 조건)'이다. 인계받는 도킹2가 어느 판인지 헷갈린다. 파일명·머리·커밋을 같은 번호로 맞추고, 인계 시 '이 파일이 최종판' 한 줄을 남겨라.",
    "state": "open"
   }
  ]

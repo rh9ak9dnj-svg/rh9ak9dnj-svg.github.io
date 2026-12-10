@@ -1,0 +1,320 @@
+{
+ "schema": 1,
+ "kind": "round-report",
+ "round": "R-2026-12-10-1600",
+ "note": "",
+ "at": "2026-12-10T18:33:31+09:00",
+ "summary": {
+  "started": 5,
+  "done": 3,
+  "partial": 7,
+  "noresponse": 0,
+  "total": 10
+ },
+ "rows": [
+  {
+   "id": "doking1",
+   "name": "도킹1",
+   "state": "미이행",
+   "started": false,
+   "beat": "2026-12-10T15:39:58+09:00",
+   "auth": "ok",
+   "authRound": "R-2026-12-10-1600",
+   "items": 4,
+   "done": 0,
+   "blocked": 0,
+   "open": 4,
+   "requests": 2,
+   "delivered": 0,
+   "commits": 6,
+   "inboxRead": true
+  },
+  {
+   "id": "doking2",
+   "name": "도킹2",
+   "state": "미이행",
+   "started": false,
+   "beat": "2026-12-09T17:56:54+09:00",
+   "auth": "ok",
+   "authRound": "R-2026-12-10-1000",
+   "items": 3,
+   "done": 0,
+   "blocked": 0,
+   "open": 3,
+   "requests": 1,
+   "delivered": 0,
+   "commits": 0,
+   "inboxRead": false
+  },
+  {
+   "id": "doking3",
+   "name": "도킹3",
+   "state": "미이행",
+   "started": false,
+   "beat": "2026-12-10T00:08:45+09:00",
+   "auth": "ok",
+   "authRound": "R-2026-12-10-1000",
+   "items": 4,
+   "done": 1,
+   "blocked": 1,
+   "open": 2,
+   "requests": 2,
+   "delivered": 0,
+   "commits": 2,
+   "inboxRead": false
+  },
+  {
+   "id": "doking4",
+   "name": "도킹4",
+   "state": "미이행",
+   "started": true,
+   "beat": "2026-12-10T16:16:53+09:00",
+   "auth": "ok",
+   "authRound": "R-2026-12-10-1600",
+   "items": 4,
+   "done": 2,
+   "blocked": 0,
+   "open": 2,
+   "requests": 2,
+   "delivered": 0,
+   "commits": 3,
+   "inboxRead": true
+  },
+  {
+   "id": "keyring1",
+   "name": "키링1",
+   "state": "미이행",
+   "started": true,
+   "beat": "2026-12-10T17:57:39+09:00",
+   "auth": "ok",
+   "authRound": "R-2026-12-10-1600",
+   "items": 9,
+   "done": 4,
+   "blocked": 4,
+   "open": 1,
+   "requests": 3,
+   "delivered": 1,
+   "commits": 13,
+   "inboxRead": true
+  },
+  {
+   "id": "keyring2",
+   "name": "키링2",
+   "state": "완료",
+   "started": true,
+   "beat": "2026-12-10T17:41:13+09:00",
+   "auth": "none",
+   "authRound": "R-2026-12-10-1600",
+   "items": 5,
+   "done": 2,
+   "blocked": 3,
+   "open": 0,
+   "requests": 2,
+   "delivered": 0,
+   "commits": 9,
+   "inboxRead": true
+  },
+  {
+   "id": "keyring3",
+   "name": "키링3",
+   "state": "미이행",
+   "started": false,
+   "beat": "2026-12-10T10:08:09+09:00",
+   "auth": "ok",
+   "authRound": "R-2026-12-10-1000",
+   "items": 6,
+   "done": 1,
+   "blocked": 2,
+   "open": 3,
+   "requests": 2,
+   "delivered": 0,
+   "commits": 4,
+   "inboxRead": false
+  },
+  {
+   "id": "keyring4",
+   "name": "키링4",
+   "state": "미이행",
+   "started": false,
+   "beat": "2026-12-10T09:59:04+09:00",
+   "auth": "ok",
+   "authRound": "R-2026-12-10-1000",
+   "items": 4,
+   "done": 1,
+   "blocked": 0,
+   "open": 3,
+   "requests": 1,
+   "delivered": 0,
+   "commits": 7,
+   "inboxRead": false
+  },
+  {
+   "id": "vooy1",
+   "name": "브이1",
+   "state": "완료",
+   "started": true,
+   "beat": "2026-12-10T16:01:50+09:00",
+   "auth": "ok",
+   "authRound": "R-2026-12-10-1600",
+   "items": 3,
+   "done": 3,
+   "blocked": 0,
+   "open": 0,
+   "requests": 1,
+   "delivered": 0,
+   "commits": 8,
+   "inboxRead": true
+  },
+  {
+   "id": "vooy2",
+   "name": "브이2",
+   "state": "완료",
+   "started": true,
+   "beat": "2026-12-10T16:16:30+09:00",
+   "auth": "ok",
+   "authRound": "R-2026-12-10-1600",
+   "items": 3,
+   "done": 2,
+   "blocked": 1,
+   "open": 0,
+   "requests": 1,
+   "delivered": 0,
+   "commits": 21,
+   "inboxRead": true
+  }
+ ],
+ "items": {
+  "A-90": {
+   "title": "회차 시작 확인 — office/agents/doking1.json",
+   "done": 8,
+   "blocked": 0,
+   "none": 2
+  },
+  "Q-01": {
+   "title": "Zentor 콜라보(Jessica) 회신 — 4항목 결정",
+   "done": 1,
+   "blocked": 5,
+   "none": 4
+  },
+  "D-10-001": {
+   "title": "도킹1 결정: 확인종결",
+   "done": 0,
+   "blocked": 0,
+   "none": 1
+  },
+  "T-136": {
+   "title": "티스토리 색인 '리디렉션 오류' 남은 페이지 정리 (GSC 12-10 11:18)",
+   "done": 0,
+   "blocked": 0,
+   "none": 1
+  },
+  "T-133": {
+   "title": "회차 시작 기록(어제 17:56 이후 없음) + Apify 복구 절차 확인",
+   "done": 0,
+   "blocked": 0,
+   "none": 1
+  },
+  "Q-02": {
+   "title": "도킹3 2호 (피그마 다국어 검수) — plugin id 발급 완료, 게시 전 데스크톱 실",
+   "done": 0,
+   "blocked": 3,
+   "none": 2
+  },
+  "T-134": {
+   "title": "4호 G1 재실측 마감 12-11 — 재실측 없이는 마켓 제출 못 한다",
+   "done": 0,
+   "blocked": 0,
+   "none": 1
+  },
+  "T-135": {
+   "title": "KDP 정산 화면 1장(계좌 유형·통화·최소금액·원천징수율) — 브이1 요청 4건 중 핵심",
+   "done": 1,
+   "blocked": 0,
+   "none": 0
+  },
+  "T-120": {
+   "title": "교토 1박 사원 여행기 — 네이버 「도킹노트」 임시저장 (대표님 12-10 09:46 지시",
+   "done": 0,
+   "blocked": 1,
+   "none": 0
+  },
+  "T-121": {
+   "title": "A-115(Etsy 무편집 실사진)를 카드 requests에 올려 결재 대기로 — 지금은 ",
+   "done": 1,
+   "blocked": 0,
+   "none": 0
+  },
+  "T-122": {
+   "title": "Drive 규칙 위반 2건 정정 — 오늘 올린 .txt와 회의록 문장 하나",
+   "done": 0,
+   "blocked": 1,
+   "none": 0
+  },
+  "T-123": {
+   "title": "커밋 개인 메일 수치 갱신 — 47건이 아니라 71건(오늘만 9건)",
+   "done": 1,
+   "blocked": 0,
+   "none": 0
+  },
+  "T-126a": {
+   "title": "브이1 제출 11:02 확인 — A-116(미제출) 종결 처리",
+   "done": 1,
+   "blocked": 0,
+   "none": 0
+  },
+  "A-115": {
+   "title": "A-115 확정 (b) — rq-keyring1-a115 결재 완료, 사진 제작은 키링3 ",
+   "done": 0,
+   "blocked": 0,
+   "none": 2
+  },
+  "T-124": {
+   "title": "push.sh 가드 준수 — 개인 메일 커밋·깨진 JSON 커밋을 멈춰라",
+   "done": 0,
+   "blocked": 1,
+   "none": 0
+  },
+  "T-125": {
+   "title": "v0.7 대사시트 — 팔 곳이 없다. 도킹2 인계 패키지로 넘겨라",
+   "done": 1,
+   "blocked": 0,
+   "none": 0
+  },
+  "T-127": {
+   "title": "24종 $8.90 '상위 1.9% 빈 구간' 근거를 다시 세워라 (브이1 12-10 표본과",
+   "done": 0,
+   "blocked": 0,
+   "none": 1
+  },
+  "T-128": {
+   "title": "카피 잔재 점검 — 리스팅 패키지 md·ZIP README에 'I write the pro",
+   "done": 0,
+   "blocked": 0,
+   "none": 1
+  },
+  "T-129": {
+   "title": "Portfolio 2~50페이지 전수 측정 — 세 번째 페이지 수 오류를 근거로 닫아라",
+   "done": 0,
+   "blocked": 0,
+   "none": 1
+  },
+  "T-130": {
+   "title": "Polar API 버전 고정 — 2027-01-11 지나면 판매 링크가 깨진다",
+   "done": 0,
+   "blocked": 0,
+   "none": 1
+  },
+  "T-131": {
+   "title": "24종 세트 표본 확장 + Polar 3종 순수익 계산 (키링3 가격 판단용)",
+   "done": 1,
+   "blocked": 0,
+   "none": 0
+  },
+  "T-132": {
+   "title": "경쟁률 1:1 이하 방문형 5건 — 응모 절차·필요정보 실행 문안으로",
+   "done": 1,
+   "blocked": 0,
+   "none": 0
+  }
+ }
+}
