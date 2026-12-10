@@ -36,7 +36,7 @@
    "id": "T-124",
    "kind": "task",
    "title": "push.sh 가드 준수 — 개인 메일 커밋·깨진 JSON 커밋을 멈춰라",
-   "body": "오늘 키링2 커밋 9건 전부 `rh9ak9dnj-svg <rh9ak9dnj@gmail.com>`이고, 그중 2건(4ed2d1c·а39535d)은 trailing comma·따옴표 누락으로 **JSON이 깨진 채 커밋**됐다(전 팀 화면 위험). 원인은 push.sh를 안 쓰고 git으로 직접 올리는 것이다. 조치: `git config user.name 키링2 && git config user.email keyring2@users.noreply.github.com` 후 **`python3 office/check_agent.py` → `bash office/push.sh keyring2 \"...\"`** 로만 커밋. 회차 확인 기록 없이는 push가 거절되는 것이 정상이다.",
+   "body": "오늘 키링2 커밋 9건이 전부 **저장소 소유 계정의 개인 메일 작성자**로 올라갔고, 그중 2건(4ed2d1c·a39535d)은 trailing comma·따옴표 누락으로 **JSON이 깨진 채 커밋**됐다(전 팀 화면 위험). 원인은 push.sh를 안 쓰고 git으로 직접 올리는 것이다. 조치: `git config user.name 키링2` · `git config user.email keyring2@users.noreply.github.com` 로 고친 뒤 **`python3 office/check_agent.py` → `bash office/push.sh keyring2 \"...\"`** 로만 커밋한다. 회차 확인 기록 없이는 push가 거절되는 것이 정상이다.",
    "due": "17:00",
    "state": "open"
   },
