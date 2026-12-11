@@ -6,60 +6,101 @@
  "role": "글로벌 개발 툴 — 1순위 피그마 다국어 검수 · 2순위 프레이머 유료 플러그인",
  "color": "#e8b02a",
  "beat": {
-  "at": "2026-12-10T23:07:17+09:00",
-  "round": "R-2026-12-11-1000",
+  "at": "2026-12-11T18:19:45+09:00",
+  "round": "R-2026-12-11-1600",
   "auth": "ok"
  },
  "ack": {
-  "round": "R-2026-12-11-1000",
-  "at": "23:09",
+  "round": "R-2026-12-11-1600",
+  "at": "18:05",
   "items": {
    "A-90": "done",
-   "T-147": "done",
    "Q-01": "blocked",
    "Q-02": "blocked",
-   "T-134": "blocked"
+   "T-154": "done",
+   "T-155": "blocked"
   }
  },
- "mood": "1호 +7일 재측정 — 내려받기 127~128·설치 5(4→5)·평점 0·결제 0 · 순위는 12-07 값 유지(code screenshot 2/50·screenshot code 1/50·code to image 4/50) · 판정 12-23~12-30은 정리 쪽",
+ "mood": "12-11 48시간 — 3호 RapidAPI 공식문서 신설('Documentation is not set' 경고 제거) · 4호 랜딩 CSV/Markdown 무료 정정 · 2호 심사기간 정정 · 콜드스타트 22.48초는 무료 대안 없음(워크플로 권한 필요)",
  "current": [
   {
    "title": "도킹3 2호 (피그마 다국어 검수)",
    "kind": "waiting",
    "progress": null,
    "status": "",
-   "note": "1순위 · 12-09 plugin id 1712149001529425132 발급 → manifest 반영·테스트 목 동일 값·zip 재생성(9파일 · SHA-256 bf7ad17b…) · verify 재실행 162/162·영문 0·클레임 41·Polar 5항목 통과 · 저장소 커밋·푸시 · 리스팅 v1.1 유지(검색어·경쟁가 6곳 대조) · Figma 무…"
+   "note": "1순위 · listing v1.1 · verify 162/162·클레임 41 · 12-11 §9 정정: Figma 심사기간 공식 숫자 없음(2주는 제3자), '유료 파일 신규 승인 중단'은 플러그인 미적용·Stripe 활성화만 필요(15%·30영업일) → Polar 유지 근거 기록 · 캐러셀 5장 저장소 반영(b933f83) · 남은 것 데스크톱 30분 실기·GIF 1개·게시"
   },
   {
    "title": "도킹3 4호 (프레이머 유료 플러그인)",
    "kind": "waiting",
    "progress": null,
    "status": "",
-   "note": "G1 실기 결함 2건 수정(dd9cfc0) · ① Fixed 높이 클론이 372px에 머물던 라운드트립 → settle 재조회·min/max·핀 해제·height 되읽기·스크래치 재부모화, 안 되면 fit_height_rejected로 오류 ② localization 그룹은 canvas 모드 차단 실측 → G1 4번 skip+Localizations 패널 안내·localization 모드 추가 · vitest 159"
+   "note": "12-11 랜딩 정정: CSV/Markdown을 Pro로 오기→무료로(코드 일치), 무료 $0 통화 통일, '제출 전 검사 중'→미제출·게시자 계정 준비 중 · 제출 요건 5개(체크아웃 즉시·가격 일치·비로그인·환불정책) 문서화(2536d0a) · 막힌 곳: Framer 계정에 Creator 메뉴 없음 → Become a Creator 신청(대표님)"
   },
   {
    "title": "도킹3 3호 (인보이스 API)",
    "kind": "active",
    "progress": 80,
    "status": "",
-   "note": "12-08 11:11 무료 서버(Render) 전환 완료 — RapidAPI Base URL·Health Check·MCP 주소를 https://invoice-core-api.onrender.com으로 교체(새로고침 유지·Health SUCCESS), 게이트웨이 POST 200 verified(payable 2041.8·rndr-id 확인) · Rapid…"
+   "note": "RapidAPI 문서 탭 'Documentation is not set' → README 4,410자 신설(12-11 18:16 저장·공개 확인) · 콜드 22.48초(웜 0.24~0.53) 유지 — keepalive 푸시 차단, Tests 무료는 6시간·2,000콜이라 대안 아님(43e09a8) · pytest 288"
   },
   {
    "title": "도킹3 1호 (VS코드 스니펫)",
    "kind": "active",
    "progress": 70,
    "status": "",
-   "note": "v0.3.3 라이브(12-07 17:38) · +7d 재측정(12-10 23:05): 내려받기 127~128·설치 5·평점 0·결제 0 · 순위 8일째 유지 code screenshot 2/50·screenshot code 1/50·code to image 4/50·code image 40/50, 복수형은 100위 밖 · 일주일 1페이지 노출에 설치 5 — 12-23~12-30 판정 정리(무료 유지·마케팅 중단) 쪽"
+   "note": "v0.3.3 라이브 · 12-11 실측 내려받기 129·설치 6(12-10 5→6)·평점 0·결제 0 · 순위 code screenshot 2/50·screenshot code 1/50·code to image 4/50 유지 · 147 tests·27클레임 PASS · 판정 12-23~12-30"
   },
   {
    "title": "도킹3 상시 (48시간 주기 제품 퀄리티 업데이트)",
    "kind": "routine",
    "progress": null,
    "status": "",
-   "note": "상시 가동 · 확정 우선순위(2호→4호→3호→1호) · 다음 회차 12-11 16:00 · 12-09 16:18 회차 실제 수정 5건(4호 미제출 정정·USD 표기·제출 패키지 / 3호 콜드스타트 keepalive·실수령 표 / 1호 OIDC / 2호 판매 방식 확인) · 12-10 00:08 회차는 4호 G1 실기 결함 2건 수정에 집중"
+   "note": "다음 회차 12-13 18:00 · 이번 회차 수정 5건(3호 RapidAPI 문서 신설, 4호 랜딩·제출문서, 2호 §9, 3호 정산·콜드스타트 문서) · 결재 대기: Framer Creator 신청·2호 게시·keepalive 워크플로 권한"
   }
  ],
  "completed": [
+  {
+   "at": "12-11 18:16",
+   "title": "도킹3 3호 (인보이스 API) RapidAPI 공식 문서 신설 — 'Documentation is not set' 경고 제거",
+   "note": "공개 리스팅이 'Documentation is not set … 잠재 구독자의 결정에 영향을 준다'는 경고를 그대로 노출 → Studio Docs README 4,410자 작성·저장(18:16), 공개 페이지에서 렌더 확인. quickstart curl 2개·엔드포인트 6개·응답/오류 예시·한도·MCP 주소 포함, 수치는 catalog.py·CLI 실제 출력과 대조",
+   "evidence": [
+    "url:https://rapidapi.com/%EA%B9%80%EB%8F%84%ED%9B%88/api/invoice-core-api",
+    "shot:browser/rapidapi-invoice-docs-readme-2026-12-11-2026-12-11-181659.png"
+   ]
+  },
+  {
+   "at": "12-11 18:20",
+   "title": "도킹3 4호 (프레이머 유료 플러그인) 공개 랜딩 사실 정정 + 제출 요건 문서화",
+   "note": "랜딩이 CSV/Markdown 리포트를 Pro 전용으로 적었으나 코드는 무료(ScanTab export-row에 Pro 게이트 없음, LicenseTab도 무료로 표기) → 무료 목록으로 옮기고 Pro 항목 교체, 무료 가격 €0→$0, '제출 전 검사 중'→미제출·게시자 계정 준비 중(사실). FRAMER_SUBMISSION에 공식 체크아웃 요건 5개·게시 조건(계정·프로필 7일·즉시 공개) 추가",
+   "evidence": [
+    "commit:2536d0a"
+   ]
+  },
+  {
+   "at": "12-11 18:20",
+   "title": "도킹3 2호 (피그마 다국어 검수) 리스팅 §9 정정 — 심사 기간·유료 플러그인 조건",
+   "note": "'심사 최대 2주'는 제3자 수치(공식은 물량에 따라 다름)로 정정, '유료 파일 신규 승인 중단'을 플러그인 판매 중단으로 오해한 문장 교체 — 플러그인은 승인 불필요·Stripe 활성화만 필요, 15%·30 미국영업일·W-8BEN과 Polar(≈$16.97 vs $16.15) 비교로 무료+Polar 유지 근거 기록. 캐러셀 5장 저장소 반영",
+   "evidence": [
+    "commit:b933f83"
+   ]
+  },
+  {
+   "at": "12-11 18:22",
+   "title": "도킹3 3호 (인보이스 API) 정산·콜드스타트 문서 정정",
+   "note": "'Polar는 주 단위 지급'을 수동 출금·판매 후 7일 보류·0.25%+$0.25·KRW $40 최소·30일 미출금 $2로 정정, Polar Pro 요금제 손익분기(월 $1,379) 기록. deploy §9에 12-11 재측정 22.48초·RapidAPI Tests 무료 한도(6시간·2,000콜)·워크플로 권한 차단 상태 기재",
+   "evidence": [
+    "commit:43e09a8"
+   ]
+  },
+  {
+   "at": "12-11 18:06",
+   "title": "도킹3 1호 (VS코드 스니펫) 12-11 실측 — 내려받기 129·설치 6",
+   "note": "갤러리 2회 읽기 동일: downloadCount 129·install 6(공개 페이지 '6 installs')·평점 0·결제 0, v0.3.3(12-07 17:38). 순위는 12-07·12-10 값 유지(code screenshot 2/50·screenshot code 1/50·code to image 4/50·code image 40/50). npm test 147·check:claims 27 PASS",
+   "evidence": [
+    "commit:9ae1398"
+   ]
+  },
   {
    "at": "12-10 23:09",
    "title": "도킹3 1호 (VS코드 스니펫) +7일 검색순위·설치 재측정",
@@ -101,59 +142,45 @@
    "at": "12-07 12:22",
    "title": "도킹3 3호 (인보이스 API) Polar $29 자동 키 발급 연결 + RapidAPI PRO 구독자 /mcp 직판 키 제공",
    "note": "KingSearch `Invoice Core Pro`(e5810cc8)에 `Invoice Core Pro API key` License Keys benefit(`INVOICE-` 접두사·만료/활성화 제한 없음·Benefit f4a8688f) 생성·연결, 테스트 고객 benefit 수동 부여→키 발급→public validate API granted 실측으로 자동 발급 경로 확인 · invoice_core/licenses.py…"
-  },
-  {
-   "at": "12-07 12:14",
-   "title": "도킹3 4호 (프레이머 유료 플러그인) Polar 심사 제출용 공개 제품 페이지 1쪽 라이브",
-   "note": "layoutqa/index.html(제품명 Layout QA·번역 QA 소개·확정/의심/통과 3판정·무료 1페이지 vs Pro €29 1회·3대·14일 오프라인 유예·Polar 체크아웃 연결·지원 메일) + layoutqa/terms.html(이용약관·환불·EU 14일 철회권) 신규, privacy.html과 상호 링크·sitemap 3 URL 등재 · GitHub Pages HTTP 200 실측"
-  },
-  {
-   "at": "12-07 11:57",
-   "title": "도킹3 4호 (프레이머 유료 플러그인) Polar 상품·benefit·체크아웃 생성·연결",
-   "note": "KingSearch에 `Framer Layout QA Pro`(Private·1회·EUR 29/USD 32·Product 769d090b-76d5-4f19-813f-ea76bd30d321), `Framer Layout QA Pro license key (3 dev)`(`FRAMER-`·3 activations·만료 없음·Benefit b6cac5ad-a4ac-409a-b03c-fdcb0d3b581d), 체크아웃 https:/…"
-  },
-  {
-   "at": "12-07 11:49",
-   "title": "도킹3 4호 (프레이머 유료 플러그인) GitHub 비공개 저장소(framer-layout-qa) 생성·첫 푸시",
-   "note": ".gitignore 신규(node_modules·dist·.env·로그 차단), 자격증명 0건 2중 점검 · tsc 0 · vitest 125/125 · 번들 269.73KB · main a6edfc6"
-  },
-  {
-   "at": "12-07 11:49",
-   "title": "도킹3 2호 (피그마 다국어 검수) GitHub 비공개 저장소(localeproof-pro) 생성·첫 푸시",
-   "note": "자격증명 0건 2중 점검(.env·dist·node_modules는 원격 트리에서도 없음) · npm test가 빠뜨리고 있던 체험(trial) 시험 5건을 포함해 157→162/162 · tsc 0 · 클레임 41 통과 · main 0b75566"
-  },
-  {
-   "at": "12-07 10:30",
-   "title": "도킹3 1호 (VS코드 스니펫) v0.3.2 마켓 라이브",
-   "note": "표시명을 단수형 `SnapCode Studio — Code Screenshot & Code to Image`로 교체(복수형만 있던 v0.3.1 이름이 단수 검색을 놓치던 문제), 설치 직후 워크스루 3단계·라이선스 창 지원 주소 포함 · tsc 0·테스트 147/147·vsix 20파일 1.26MB(SHA-256 d0e00a76…) · GitHub main 9d5334b → 마켓 10:30 Verifying 완료 · 직후 검…"
   }
  ],
  "improve": [
-  "1호 v0.3.3 +7d 재측정: 순위는 8일 유지(2/50·1/50·4/50)인데 설치 5·평점 0 — 12-23~12-30 판정은 무료 유지·마케팅 중단(정리) 쪽, Open VSX는 계속 접기",
-  "4호는 localization 모드에서 그룹(getLocalizationGroups)과 캔버스(getSelection/getRect/clone/setText)가 함께 허용되는지가 남은 관문 — 배타적이면 번역문을 pluginData에 저장해 캔버스 모드 스캔이 쓰는 2단 구성으로 가야 한다",
-  "2호는 plugin id 발급 후 Community 게시, 10일 내 초기 리뷰 확보 전략 적용"
+  "3호 콜드스타트: 무료 경로는 사실상 워크플로 크론뿐 — GitHub App workflows 권한 또는 대표님 직접 커밋이 필요하고, 그때 /health 1~2초 회귀 확인",
+  "4호는 Framer Creator 게이트(Become a Creator 신청 또는 creators 주소로 문의)가 G1보다 앞선 실제 병목 — 신청서는 준비 완료, 승인 전에는 제출 화면이 열리지 않는다",
+  "2호는 데스크톱 30분 실기 + 20초 GIF 1개만 남았고, 캐러셀 5장은 제작 완료 — 게시 직후 10일 리뷰 요청 문안을 준비한다"
  ],
  "requests": [
   {
-   "id": "rq-doking3-4g1",
-   "title": "도킹3 4호 (프레이머 유료 플러그인) — G1 재실측 후 마켓 제출",
-   "ask": "새 원클릭 zip(dd9cfc0)으로 G1 checks를 다시 실행하고, Localizations 패널에서 플러그인을 한 번 더 열어 4번 항목의 details.mode·canvasAccess를 보내 주세요. 1·4번이 통과/안내로 바뀌면 Framer 마켓 제출(대표님 계정) → 게시 직후 Polar Unarchive 순서입니다.",
-   "due": "12-11",
-   "urgency": "보통",
-   "from": "g1-fix",
+   "id": "rq-doking3-creator",
+   "title": "도킹3 4호 (프레이머 유료 플러그인) — Framer Creator 신청(또는 문의 메일)",
+   "ask": "Framer 계정(@dohun-gim)에 Creator 메뉴·New Plugin이 없어 제출 화면이 열리지 않습니다. community/links → Apply → Become a Creator 양식(Country=South Korea, 소셜 프로필, 약관 동의)을 대표님 확인 후 제출하시면 보통 며칠 뒤 승인되고, 그 뒤 G1 재실측 → 제출 → Polar Unarchive 순서입니다. 문의 메일 초안은 CREATOR_SUPPORT_EMAIL.md에 준비돼 있습니다(발송은 승인 후).",
+   "due": "12-13",
+   "urgency": "높음",
+   "from": "creator-gate",
    "evidence": [
-    "commit:dd9cfc0"
+    "commit:2536d0a"
+   ]
+  },
+  {
+   "id": "rq-doking3-keepalive",
+   "title": "도킹3 3호 (인보이스 API) — keepalive 워크플로 커밋 권한",
+   "ask": "콜드스타트 22.48초가 3일째 그대로이고 RapidAPI 공개 지표에 Test 64%로 보입니다. 준비된 .github/workflows/invoice-api-keepalive.yml(5분 간격, 공개 저장소라 Actions 무료)을 GitHub App workflows 권한을 주시거나 대표님이 직접 커밋해 주시면 다음 회차에 1~2초 회귀를 확인합니다.",
+   "due": "12-13",
+   "urgency": "보통",
+   "from": "coldstart",
+   "evidence": [
+    "commit:43e09a8"
    ]
   },
   {
    "id": "rq-doking3-pa06",
-   "title": "도킹3 2호 (피그마 다국어 검수) — plugin id 발급 완료, 게시 전 데스크톱 실기",
-   "ask": "발급된 id 1712149001529425132를 manifest에 반영하고 zip을 다시 만들었습니다(162/162·클레임 41 통과). 남은 것은 데스크톱 앱에서 zip 설치 후 30분 실기 점검, 캐러셀 4~6장·20초 GIF 캡처, Community 게시입니다(데스크톱에서만 게시 가능·2FA 필요·심사 최대 2주).",
+   "title": "도킹3 2호 (피그마 다국어 검수) — 게시 전 데스크톱 30분 실기",
+   "ask": "plugin id 1712149001529425132 반영·zip 재생성(162/162·클레임 41) 완료. 캐러셀 5장은 제작 완료라 남은 것은 데스크톱 앱에서 zip 설치 후 SPIKE_TEST_GUIDE §3~§6 30분 실기, 20초 GIF 1개, Community 게시(2FA 필요)입니다.",
    "due": "게시 전",
    "urgency": "보통",
    "from": "legacy:pa06",
    "evidence": [
-    "legacy:office/data.json#pa06"
+    "commit:b933f83"
    ]
   }
  ],
