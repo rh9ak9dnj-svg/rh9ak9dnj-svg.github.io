@@ -1,0 +1,254 @@
+{
+ "schema": 1,
+ "kind": "round-report",
+ "round": "R-2026-12-11-1600",
+ "note": "",
+ "at": "2026-12-11T18:37:33+09:00",
+ "summary": {
+  "started": 7,
+  "done": 4,
+  "partial": 6,
+  "noresponse": 0,
+  "total": 10
+ },
+ "rows": [
+  {
+   "id": "doking1",
+   "name": "도킹1",
+   "state": "미이행",
+   "started": false,
+   "beat": "2026-12-11T12:11:23+09:00",
+   "auth": "ok",
+   "authRound": "R-2026-12-11-1000",
+   "items": 4,
+   "done": 1,
+   "blocked": 1,
+   "open": 2,
+   "requests": 2,
+   "delivered": 0,
+   "commits": 6,
+   "inboxRead": true
+  },
+  {
+   "id": "doking2",
+   "name": "도킹2",
+   "state": "미이행",
+   "started": true,
+   "beat": "2026-12-11T16:37:41+09:00",
+   "auth": "401",
+   "authRound": "R-2026-12-11-1600",
+   "items": 4,
+   "done": 0,
+   "blocked": 0,
+   "open": 4,
+   "requests": 4,
+   "delivered": 0,
+   "commits": 3,
+   "inboxRead": false
+  },
+  {
+   "id": "doking3",
+   "name": "도킹3",
+   "state": "완료",
+   "started": true,
+   "beat": "2026-12-11T18:23:51+09:00",
+   "auth": "ok",
+   "authRound": "R-2026-12-11-1600",
+   "items": 5,
+   "done": 2,
+   "blocked": 3,
+   "open": 0,
+   "requests": 3,
+   "delivered": 0,
+   "commits": 5,
+   "inboxRead": true
+  },
+  {
+   "id": "doking4",
+   "name": "도킹4",
+   "state": "미이행",
+   "started": true,
+   "beat": "2026-12-11T18:22:00+09:00",
+   "auth": "ok",
+   "authRound": "R-2026-12-11-1600",
+   "items": 5,
+   "done": 3,
+   "blocked": 0,
+   "open": 2,
+   "requests": 4,
+   "delivered": 0,
+   "commits": 8,
+   "inboxRead": true
+  },
+  {
+   "id": "keyring1",
+   "name": "키링1",
+   "state": "완료",
+   "started": true,
+   "beat": "2026-12-11T18:01:42+09:00",
+   "auth": "ok",
+   "authRound": "R-2026-12-11-1600",
+   "items": 7,
+   "done": 4,
+   "blocked": 3,
+   "open": 0,
+   "requests": 3,
+   "delivered": 1,
+   "commits": 18,
+   "inboxRead": true
+  },
+  {
+   "id": "keyring2",
+   "name": "키링2",
+   "state": "완료",
+   "started": true,
+   "beat": "2026-12-11T17:47:00+09:00",
+   "auth": "none",
+   "authRound": "R-2026-12-11-1600",
+   "items": 5,
+   "done": 2,
+   "blocked": 3,
+   "open": 0,
+   "requests": 2,
+   "delivered": 0,
+   "commits": 0,
+   "inboxRead": true
+  },
+  {
+   "id": "keyring3",
+   "name": "키링3",
+   "state": "미이행",
+   "started": false,
+   "beat": "2026-12-11T10:00:03+09:00",
+   "auth": "ok",
+   "authRound": "R-2026-12-11-1000",
+   "items": 8,
+   "done": 1,
+   "blocked": 1,
+   "open": 6,
+   "requests": 4,
+   "delivered": 0,
+   "commits": 3,
+   "inboxRead": false
+  },
+  {
+   "id": "keyring4",
+   "name": "키링4",
+   "state": "미이행",
+   "started": false,
+   "beat": "2026-12-11T09:58:23+09:00",
+   "auth": "ok",
+   "authRound": "R-2026-12-11-1000",
+   "items": 5,
+   "done": 1,
+   "blocked": 0,
+   "open": 4,
+   "requests": 2,
+   "delivered": 0,
+   "commits": 4,
+   "inboxRead": false
+  },
+  {
+   "id": "vooy1",
+   "name": "브이1",
+   "state": "미이행",
+   "started": true,
+   "beat": "2026-12-11T16:01:50+09:00",
+   "auth": "ok",
+   "authRound": "R-2026-12-11-1600",
+   "items": 5,
+   "done": 4,
+   "blocked": 0,
+   "open": 1,
+   "requests": 2,
+   "delivered": 0,
+   "commits": 8,
+   "inboxRead": true
+  },
+  {
+   "id": "vooy2",
+   "name": "브이2",
+   "state": "완료",
+   "started": true,
+   "beat": "2026-12-11T16:15:54+09:00",
+   "auth": "ok",
+   "authRound": "R-2026-12-11-1600",
+   "items": 4,
+   "done": 4,
+   "blocked": 0,
+   "open": 0,
+   "requests": 0,
+   "delivered": 0,
+   "commits": 19,
+   "inboxRead": true
+  }
+ ],
+ "items": {
+  "A-90": {
+   "title": "회차 시작 확인 — office/agents/doking1.json",
+   "done": 9,
+   "blocked": 0,
+   "none": 1
+  },
+  "Q-01": {
+   "title": "Zentor 콜라보(Jessica) 회신 — 4항목 결정",
+   "done": 0,
+   "blocked": 5,
+   "none": 3
+  },
+  "T-154": {
+   "title": "GSC 색인 '리디렉션 오류' 6페이지 — URL 확보·재검증 요청",
+   "done": 6,
+   "blocked": 0,
+   "none": 4
+  },
+  "T-155": {
+   "title": "R-1 사무실 화면 복구 — 시안 승인 전 적용 금지",
+   "done": 3,
+   "blocked": 3,
+   "none": 4
+  },
+  "Q-02": {
+   "title": "도킹3 2호 (피그마 다국어 검수) — plugin id 발급 완료, 게시 전 데스크톱 실",
+   "done": 0,
+   "blocked": 3,
+   "none": 2
+  },
+  "T-156": {
+   "title": "24종 가격 권고가 둘로 갈렸다 — 한 줄로 합쳐라",
+   "done": 2,
+   "blocked": 0,
+   "none": 1
+  },
+  "D-1211-004": {
+   "title": "도킹1 결정: 확인종결",
+   "done": 1,
+   "blocked": 0,
+   "none": 0
+  },
+  "Q-03": {
+   "title": "인쇄 실물 컷 1장 — 대표님 출력 필요",
+   "done": 0,
+   "blocked": 0,
+   "none": 1
+  },
+  "T-157": {
+   "title": "Etsy 자동 갱신 0.20달러 중복 부과 확인 — 마진표가 흔들린다",
+   "done": 0,
+   "blocked": 0,
+   "none": 1
+  },
+  "D-1211-002": {
+   "title": "도킹1 결정: 이관",
+   "done": 0,
+   "blocked": 0,
+   "none": 1
+  },
+  "D-1211-001": {
+   "title": "도킹1 결정: 확인종결",
+   "done": 1,
+   "blocked": 0,
+   "none": 1
+  }
+ }
+}

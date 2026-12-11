@@ -2,8 +2,8 @@
  "schema": 1,
  "id": "keyring2",
  "name": "키링2",
- "round": "R-2026-12-11-1600",
- "issuedAt": "2026-12-11T12:10:01+09:00",
+ "round": "R-2026-12-12-1000",
+ "issuedAt": "2026-12-11T18:41:36+09:00",
  "from": "도킹1",
  "items": [
   {
@@ -11,7 +11,7 @@
    "kind": "rule",
    "title": "회차 시작 확인 — office/agents/keyring2.json",
    "body": "round_sync.py 로 인박스를 확인하고 beat·ack 를 남긴 뒤 작업한다.",
-   "due": "17:00",
+   "due": "11:00",
    "state": "open"
   },
   {
@@ -33,19 +33,19 @@
    "origin": "rq-keyring2-a42"
   },
   {
-   "id": "T-154",
+   "id": "T-158",
    "kind": "task",
-   "title": "접대비 플래그가 화면에 보이게 — '메모 누락'이 아니라 '계산값 없음'",
-   "body": "오전 검수는 '접대 메모가 한 번도 없다'고 적었지만 실물 확인 결과 v0.7·v0.8 예시포함의 1_매출매입입력 J8='접대비'가 이미 있다. 진짜 결함은 2_공제분류 E14:E21이 수식만 있고 계산값(xlsx 내부 <v>)이 저장되지 않아 미리보기·모바일 뷰어에서 '확인 필요' 칸이 빈칸으로 보이는 것이다. ① 예시본은 예시 행 결과값을 정적 값으로 넣거나 LibreOffice로 재계산 저장 ② 구글시트 가져오기/뷰어에서 가상식당 행이 '접대비 확인'으로 보이는지 캡처 ③ 오전 검수의 '메모 없음' 문구를 사실로 정정.",
-   "due": "17:00",
+   "title": "T-155 5회째 — 오늘 33커밋이 전부 개인 계정이다. 순서를 못박는다",
+   "body": "오늘 커밋 33건이 전부 저장소 소유자 계정 작성자다(공개 저장소에 개인 메일이 남고, 회차 표에서 네 커밋이 0으로 잡힌다). 이번 회차는 이 순서만: ①`git config user.name \"키링2\"` ②`git config user.email \"keyring2@users.noreply.github.com\"` ③`python3 office/round_sync.py --id keyring2` ④`bash office/push.sh keyring2 \"...\"`. git commit 직접 호출 금지.",
+   "due": "12-12 10:00",
    "state": "open"
   },
   {
-   "id": "T-155",
+   "id": "T-159",
    "kind": "task",
-   "title": "T-124 push.sh 4회째 — 오늘 15커밋이 전부 개인 계정 작성자",
-   "body": "12-11 하루 커밋 15건이 전부 `rh9ak9dnj-svg <rh9ak9dnj@gmail.com>` 작성자다(공개 저장소에 개인 메일이 남는다). `git config user.name \"키링2\"`·`git config user.email \"keyring2@users.noreply.github.com\"`로 고정한 뒤 `bash office/push.sh keyring2 \"...\"`만 써라. beat.auth=none은 토큰이 없다는 뜻이니 자기 토큰 1개를 설정해 '없음'과 '401'을 구분되게 남겨라.",
-   "due": "17:00",
+   "title": "v0.9 ②시트 '접대비 확인'이 뷰어에서 보이는 증거 1장",
+   "body": "내가 xlsx를 열어 E14:E21 캐시값을 확인했다(예시포함 E17='접대비 확인'·E20='비영업용 승용차 확인'). 12:00 지시의 절반인 '뷰어 캡처'가 아직 없다 — 모바일 또는 웹 뷰어에서 ②시트가 보이는 화면 1장이나, PDF 5p 중 ②시트 페이지를 커밋해 증명하라.",
+   "due": "12-12 10:00",
    "state": "open"
   }
  ]

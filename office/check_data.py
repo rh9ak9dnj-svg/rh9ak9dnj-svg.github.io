@@ -14,6 +14,7 @@ from __future__ import annotations
 
 import json
 import re
+import subprocess
 import sys
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
@@ -50,6 +51,10 @@ FORBIDDEN = [
     (re.compile(r"\b01[016789][-.\s]?\d{3,4}[-.\s]?\d{4}\b"), "휴대폰 번호"),
     (re.compile(r"\b\d{6}[-]?[1-4]\d{6}\b"), "주민등록번호 형태"),
     (re.compile(r"rh9ak9dnj|kimdoking|doking50|doking23|doking39|doking46"), "계정 식별자"),
+# ↑ 계정 식별자 검사는 '맨 문자열'을 잡는다. 아래 SELF_URL_RE 안의 것은 예외다 —
+#   저장소 자기 주소(공개 저장소 github.com/{owner}/…, {owner}.github.io/…)에 들어가는 계정 이름은
+#   이미 공개돼 있고, evidence 에 출처 주소를 남기는 것이 규칙이기도 하다(12-11 18:30 검수).
+#   개인 메일·휴대폰·실명은 그대로 실패다 — 이 예외는 주소 안의 계정 이름에만 적용된다.
     (re.compile(r"도훈|지혜"), "실명"),
     (re.compile(r"(?i)password\s*[:=]|비밀번호\s*[:=]"), "비밀번호 표기"),
 ]
@@ -530,6 +535,16 @@ def check_meetings() -> None:
                 warnings.append(f"keyring/meetings/{path.name}: '{need}' 절이 없습니다 (회의록 형식 확인)")
 
 
+def _self_url_spans(text: str) -> list:
+    """저장소 자기 공개 주소가 차지하는 구간 — 이 안의 계정 이름은 개인정보로 보지 않는다."""
+    spans = []
+    for m in re.finditer(r"github\.com[:/]+([A-Za-z0-9._-]+)/", text):
+        spans.append((m.start(), m.end() + 200))
+    for m in re.finditer(r"([A-Za-z0-9._-]+)\.github\.io", text):
+        spans.append((m.start(), m.end()))
+    return spans
+
+
 def check_secrets() -> None:
     """office/ 아래 텍스트 파일 전체에서 개인정보 패턴을 찾는다 (keyring/ 하위 포함)."""
     for path in sorted(ROOT.rglob("*")):
@@ -542,11 +557,14 @@ def check_secrets() -> None:
         except OSError:
             continue
         rel = path.relative_to(ROOT)
+        spans = _self_url_spans(text)
         for pattern, label in FORBIDDEN:
             for hit in pattern.finditer(text):
                 # GitHub가 커밋 작성자용으로 주는 noreply 주소는 개인 메일이 아니라
                 # 오히려 개인 메일 노출을 막는 값이다(키링2가 이 주소로 교정).
                 if label == "이메일 주소" and hit.group(0).endswith("@users.noreply.github.com"):
+                    continue
+                if label == "계정 식별자" and any(a <= hit.start() and hit.end() <= b for a, b in spans):
                     continue
                 line = text[: hit.start()].count("\n") + 1
                 errors.append(f"{rel}:{line} 에 {label}로 보이는 문자열이 있습니다 → '{hit.group(0)}'")

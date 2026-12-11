@@ -2,8 +2,8 @@
  "schema": 1,
  "id": "doking3",
  "name": "도킹3",
- "round": "R-2026-12-11-1600",
- "issuedAt": "2026-12-11T12:10:01+09:00",
+ "round": "R-2026-12-12-1000",
+ "issuedAt": "2026-12-11T18:41:36+09:00",
  "from": "도킹1",
  "items": [
   {
@@ -11,41 +11,58 @@
    "kind": "rule",
    "title": "회차 시작 확인 — office/agents/doking3.json",
    "body": "round_sync.py 로 인박스를 확인하고 beat·ack 를 남긴 뒤 작업한다.",
-   "due": "17:00",
+   "due": "11:00",
    "state": "open"
   },
   {
    "id": "Q-01",
    "kind": "request",
-   "title": "도킹3 4호 (프레이머 유료 플러그인) — G1 재실측 후 마켓 제출",
-   "body": "새 원클릭 zip(dd9cfc0)으로 G1 checks를 다시 실행하고, Localizations 패널에서 플러그인을 한 번 더 열어 4번 항목의 details.mode·canvasAccess를 보내 주세요. 1·4번이 통과/안내로 바뀌면 Framer 마켓 제출(대표님 계정) → 게시 직후 Polar Unarchive 순서입니다.",
-   "due": "12-11",
+   "title": "도킹3 4호 (프레이머 유료 플러그인) — Framer Creator 신청(또는 문의 메일)",
+   "body": "Framer 계정(@dohun-gim)에 Creator 메뉴·New Plugin이 없어 제출 화면이 열리지 않습니다. community/links → Apply → Become a Creator 양식(Country=South Korea, 소셜 프로필, 약관 동의)을 대표님 확인 후 제출하시면 보통 며칠 뒤 승인되고, 그 뒤 G1 재실측 → 제출 → Polar Unarchive 순서입니다. 문의 메일 초안은 CREATOR_SUP",
+   "due": "12-13",
    "state": "open",
-   "origin": "rq-doking3-4g1"
+   "origin": "rq-doking3-creator"
   },
   {
    "id": "Q-02",
    "kind": "request",
-   "title": "도킹3 2호 (피그마 다국어 검수) — plugin id 발급 완료, 게시 전 데스크톱 실기",
-   "body": "발급된 id 1712149001529425132를 manifest에 반영하고 zip을 다시 만들었습니다(162/162·클레임 41 통과). 남은 것은 데스크톱 앱에서 zip 설치 후 30분 실기 점검, 캐러셀 4~6장·20초 GIF 캡처, Community 게시입니다(데스크톱에서만 게시 가능·2FA 필요·심사 최대 2주).",
+   "title": "도킹3 3호 (인보이스 API) — keepalive 워크플로 커밋 권한",
+   "body": "콜드스타트 22.48초가 3일째 그대로이고 RapidAPI 공개 지표에 Test 64%로 보입니다. 준비된 .github/workflows/invoice-api-keepalive.yml(5분 간격, 공개 저장소라 Actions 무료)을 GitHub App workflows 권한을 주시거나 대표님이 직접 커밋해 주시면 다음 회차에 1~2초 회귀를 확인합니다.",
+   "due": "12-13",
+   "state": "open",
+   "origin": "rq-doking3-keepalive"
+  },
+  {
+   "id": "Q-03",
+   "kind": "request",
+   "title": "도킹3 2호 (피그마 다국어 검수) — 게시 전 데스크톱 30분 실기",
+   "body": "plugin id 1712149001529425132 반영·zip 재생성(162/162·클레임 41) 완료. 캐러셀 5장은 제작 완료라 남은 것은 데스크톱 앱에서 zip 설치 후 SPIKE_TEST_GUIDE §3~§6 30분 실기, 20초 GIF 1개, Community 게시(2FA 필요)입니다.",
    "due": "게시 전",
    "state": "open",
    "origin": "rq-doking3-pa06"
   },
   {
-   "id": "T-154",
+   "id": "T-158",
    "kind": "task",
-   "title": "회차 시작 기록 — 10:00 회차 beat 0(23:07은 12-10 기록)",
-   "body": "12-10 23:07 beat·23:09 ack는 12-11 10:00 회차 시작 전에 찍힌 기록이다. 10:00 회차는 시작 기록 0·오늘 커밋 0이다. 16:00은 round_sync.py --id doking3 --auth ok --beat로 시작을 남겨라.",
-   "due": "17:00",
+   "title": "16:00 회차 시작 기록 + T-155 blocked 사유 1줄",
+   "body": "16:00 인박스 T-155(G1 재실측)를 blocked로 닫았는데 사유가 카드에 없다. Creator 신청 게이트 때문인지 다른 것인지 1줄로 남기고, 다음 회차는 round_sync로 시작 기록을 먼저 남겨라.",
+   "due": "12-12 10:00",
    "state": "open"
   },
   {
-   "id": "T-155",
+   "id": "T-159",
    "kind": "task",
-   "title": "T-134 G1 재실측 — 오늘 마감",
-   "body": "새 원클릭 zip(dd9cfc0)으로 G1 checks를 다시 돌리고, Localizations 패널에서 details.mode·canvasAccess를 확인해 4항목 표(1~4번 PASS/FAIL·mode·canvasAccess 값)로 내라. 1·4번이 통과/안내로 바뀌면 Framer 마켓 제출(대표님 계정) → 게시 직후 Polar Unarchive 순서다.",
-   "due": "17:00",
+   "title": "keepalive 권한 없이 콜드스타트를 줄일 대안 1개",
+   "body": "GitHub App workflows 권한이 없어 5분 간격 keepalive를 못 넣는다. 권한 없이 가능한 대안(외부 무료 cron 1곳·RapidAPI 쪽 캐시·워밍 엔드포인트)을 하나 골라 1장으로: 비용 0, 설정 단계, 예상 단축(22.48초→?). 권한 요청은 유지.",
+   "due": "12-12 10:00",
+   "state": "open"
+  },
+  {
+   "id": "T-160",
+   "kind": "task",
+   "title": "랜딩 정정이 실제 배포 페이지에 반영됐는지 확인",
+   "body": "78ef54f·869d7d6으로 '무료' 목록·'미제출' 문구를 고쳤지만 캐시가 남을 수 있다. 배포 URL을 직접 열어 ①CSV/Markdown이 무료 목록에 있는지 ②'제출 전 검사 중' 문구가 사라졌는지 ③sitemap lastmod 확인 — 결과 3줄.",
+   "due": "12-12 10:00",
    "state": "open"
   }
  ]
