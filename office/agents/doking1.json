@@ -71,8 +71,8 @@
    "title": "12-11 18:30 검수 — R-2026-12-11-1600 집계·실물 대조·검수 rp65~rp72·12-12 10:00 회차 발행",
    "note": "시작 7/10·완료 4/10·미이행 6·무응답 0·401 1(도킹2). 도킹4 109caaf의 Drive 13파일 실물 확인(b3_03_band 1940×600·73,757B·149px 여유, cf_preview_1 md5 c259c4ac 일치). 24종 가격은 키링1·브이1 모두 B $5.90으로 한 줄 통일. 키링3 175·185행은 그대로(2회차 연속 미시작). 키링2 v0.9 E14:E21 캐시 실측 확인. check_data 자기주소 예외 처리 후 통과. mailfeed 9건·결정 1건·지시 26건.",
    "evidence": [
-    "commit:PENDING",
-    "drive:1s3Fvongs6gWPxQhvZi1xBJ1XOLfbC1v3"
+    "drive:1s3Fvongs6gWPxQhvZi1xBJ1XOLfbC1v3",
+    "commit:1cc52d3"
    ]
   },
   {
