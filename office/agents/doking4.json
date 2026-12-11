@@ -1,274 +1,298 @@
 {
-  "schema": 1,
-  "id": "doking4",
-  "name": "도킹4",
-  "dept": "pickle",
-  "role": "KDP 출판 · Creative Fabrica 다작",
+ "schema": 1,
+ "id": "doking4",
+ "name": "도킹4",
+ "dept": "pickle",
+ "role": "KDP 출판 · Creative Fabrica 다작",
+ "color": "#62a02c",
+ "beat": {
+  "at": "2026-12-11T22:11:10+09:00",
+  "round": "R-2026-12-12-1000",
+  "auth": "ok"
+ },
+ "ack": {
+  "round": "R-2026-12-12-1000",
+  "at": "22:17",
+  "items": {
+   "A-90": "done",
+   "T-158": "done",
+   "T-159": "done",
+   "T-160": "done"
+  }
+ },
+ "mood": "12-11 22시 — T-158 T-155 증거 커밋(핵심 3장+라벨 보강 1장)·Drive 검수함 16개 md5 일치 · T-159 전후 비교표(3호 오버레이 bbox 57.9%·비교표 라벨 통일안·CF 프리뷰 5장) · T-160 CF 상태확인 메일 초안(미발송·승인 대기) · 22:14 4호 라벨 재실측은 아직 문장형",
+ "current": [
+  {
+   "title": "도킹4 5호 (OGQ 리뷰하는 볼찌 24종)",
+   "kind": "done",
+   "progress": null,
+   "status": "",
+   "note": "네이버 OGQ 정지 스티커 1세트(24종) v4. **12-11 18:17 크리에이터 스튜디오 실측: 심사중 1건 · 심사 등록일 2026-12-09 · 판매중 0 · 심사반려 0** (증거 browser/ogq_review_2026-12-11-*.png). 일반 심사 영업일 15일이면 12-30 전후가 현실적 — 12-16 10:00 확인은 중간 점검. 승인 시 판매가 1,500원 설정, 반려 시 'AI 생성' 전환 플랜B."
+  },
+  {
+   "title": "도킹4 1호 (아마존 책 1호)",
+   "kind": "waiting",
+   "progress": null,
+   "status": "",
+   "note": "v3 최종본 122쪽 · 도킹1 최종 교차 검수 합격(P0/P1 0) · KDP 등록: 상세(제목·부제·설명·키워드 7·카테고리 2)·무료 ISBN·8.5x11 흑백·무블리드·매트·내지·표지 업로드·프리뷰어 오류 0 승인·정가 $13.99 입력 → 초안 저장 · 출판은 계정 정보(2단계 인증·세금·정산) 미완료로 잠김 · 12-03 23:42 확인: 2단…"
+  },
+  {
+   "title": "도킹4 2호 (크리에이티브 패브리카)",
+   "kind": "active",
+   "progress": 60,
+   "status": "",
+   "note": "CF 입점 신청 접수(2026-12-03) 심사 대기 — 12-11 22:17 상태 확인 메일 초안 작성(미발송, 대표님 승인 대기). 프리뷰 v2 5장(L1~L4·Certificate)·L1+L4 2단 대표이미지·200px 썸네일 판독 가능, ZIP testzip 통과, 승인 즉시 업로드. 계정 인증(verified 배지) 필요 시점은 CF에 질의 중."
+  },
+  {
+   "title": "도킹4 3호 (아마존 책 2호 — Scissor skills)",
+   "kind": "waiting",
+   "progress": null,
+   "status": "",
+   "note": "104쪽(47활동) v4 · 정가 $9.99·책등 무문자 확정 반영 · 도킹1 최종 교차 검수 합격(P0/P1 0) · KDP 등록: 상세·카테고리 2(어린이 활동북 Cut & Assemble, 공작 Papercrafts)·무료 ISBN 979-81-48413-17-2·8.5x11 흑백·무블리드·매트·내지·표지 업로드·프리뷰어 오류 0 승인·정가 $9.9…"
+  },
+  {
+   "title": "도킹4 4호 (아마존 책 3호 — 카쿠로 대형활자)",
+   "kind": "waiting",
+   "progress": null,
+   "status": "",
+   "note": "Doking Press·$12.99 확정 · 146쪽 · 도킹1 최종 교차 검수 합격(P0/P1 0) · KDP 상세는 주간 제목 생성 한도로 12-06 09:05 생성 대기. **12-05 출판 직전 최종 점검 완료**: ①여백 재검증 — 146쪽 기준 안쪽 0.375in(27pt)·바깥/상하 0.25in(18pt)에 텍스트·벡터 도형 모두 위반 0쪽,…"
+  },
+  {
+   "title": "도킹4 상시 (48시간 책·디자인 품질 점검)",
+   "kind": "routine",
+   "progress": null,
+   "status": "",
+   "note": "상시 가동 · 구매자 시점 냉정 검증. 12-11 18:05~18:45: ①3호 A+ 오버레이 재렌더(왼쪽 58%·2타일) ②A+ 비교표 라벨 통일 패키지 ③Large-print 16pt 전수 실측 ④CF 2권 프리뷰 5장 ⑤CF md5 정정 ⑥Author URL 발급 반영 ⑦3권 런북 md5 대조. 결재 2건 대기(A+ 재제출·Large-print 체크)."
+  },
+  {
+   "title": "도킹4 6호 (아마존 책 4호 — Cut & Paste)",
+   "kind": "waiting",
+   "progress": null,
+   "status": "",
+   "note": "3호 후속권 `Cut&Paste` 106쪽·48장면·$9.99(로열티 $3.15)·ISBN 9798149633012. 2026-12-07 13:31 출판 제출 → **16:21 KDP 북셸프 실측: Paperback Live · ASIN `B0HV3MCJX5` · $9.99** (제목 `Cut and Paste Activity Book for Kids A…"
+  },
+  {
+   "title": "A+ 비교표 라벨 통일 · Large-print 16pt 결재",
+   "kind": "waiting",
+   "progress": null,
+   "status": "",
+   "note": "3호·4호 A+ 재제출(3호 모듈3 이미지+alt, 모듈5 라벨 'Puzzles or activities' 100/47/48/120)과 1·4호 Large-print 체크(안 A 체크+설명문 / 안 B 설명문만) 대기. 근거·값은 docs/A+_비교표_라벨_통일·3호_오버레이_수정_2026-12-11.md·evidence/2026-12-11_fonts_16pt/README.md."
+  }
+ ],
+ "completed": [
+  {
+   "at": "12-11 22:14",
+   "title": "T-158 T-155 실측 증거를 저장소에 커밋 + Drive 검수함 업로드(16개 md5 일치)",
+   "note": "T-155 스크린샷 중 핵심 3장(6호 5/5 노출 amazon_6ho_aplus_start.png · 3호 오버레이 가림 amazon_3ho_aplus_m2_m3.png · 4호 비교표 amazon_4ho_aplus_m4_m5.png)을 office/keyring/assets/kdp/에 커밋. 4호 라벨 행이 그 컷에서 화면 아래로 잘려 12-11 22:14 같은 상세페이지를 스크롤해 'Inside each book' 문장형 라벨이 보이는 보강본 amazon_4ho_chart_label_2214.png를 추가 촬영(총 4장). 나머지 14장+실측 md는 Drive 도킹-통합본부>검수함>T-155_실측증거_2026-12-11에 올려 16개 전부 Drive md5Checksum=로컬 md5 일치 확인. 파일별 증명 내용·ID 표는 README.md. 7b8693c의 '14장'은 보강 1장 포함 15장으로 대조.",
+   "evidence": [
+    "data:office/keyring/assets/kdp/README.md",
+    "drive:1CC8irr2sD1BTRrHNWAnk-eLdS7_FSoJE",
+    "drive:1X9u9iuxWjBVPMM1MNmQ0UBIbndoZ4fPI"
+   ]
+  },
+  {
+   "at": "12-11 22:16",
+   "title": "T-159 2일 주기 전후 비교표 1장 — 3호 bbox 57.9%·라벨 통일·CF 프리뷰 5장",
+   "note": "12-09 대비 3행 표(문제→수정→실측값). ①3호 A+ 오버레이: 옛 그림이 문안 상자 구간 x 65.6~92.8%와 484px 겹쳐 고양이 머리 가림 → band_left()로 왼쪽 58% 안전영역·2타일 재렌더, 내용 bbox 57.9%(1,124/1,940px)·상자까지 149px 여유·겹침 0. ②비교표 지표 행: 3·4호 문장형 'Inside each book' → 'Puzzles or activities' 100/47/48/120 통일(aplus_chart_spec.py --check 통과) — 라이브 반영은 재제출 대기, 22:14 4호 실측은 아직 문장형. ③CF 2권 프리뷰: 3장(흰 배경) → 5장 1,500×1,000(L1~L4·Certificate)+L1+L4 2단 대표이미지+썸네일 17,870B, ZIP 5ed47f93 testzip 통과. 다음 2일 1개: 1호 밴드 상자 좌표 실측.",
+   "evidence": [
+    "data:office/keyring/assets/kdp/2일주기_전후비교_2026-12-11.md"
+   ]
+  },
+  {
+   "at": "12-11 22:17",
+   "title": "T-160 CF 입점 심사 상태 확인 메일 초안 작성 — 발송하지 않음",
+   "note": "지시 본문의 12-09 표기는 실제 신청 이력과 달라 실제 접수일 2026-12-03 22:52 KST 기준으로 작성. 본문 ①신청일·스토어명·포트폴리오(계정 끝자리 53을 페이지 하단에 표시한 상태) ②계정 인증(verified 배지)이 승인 전 필수인지, 승인 후 가능한지 ③프리뷰 5장+2단 대표이미지 준비 완료. 영문 본문+국문 대조, 사실 근거 표, 수신은 CF 안내 메일 발신 주소. Gmail 임시보관함에도 넣지 않아 발송 경로를 만들지 않음 — 발송은 대표님 승인 뒤 requests rq-doking4-pa19로.",
+   "evidence": [
+    "data:kdp-project/docs/CF_입점심사_상태확인_메일초안_2026-12-11.md",
+    "data:office/keyring/assets/kdp/CF_입점심사_상태확인_메일초안_2026-12-11.md"
+   ]
+  },
+  {
+   "at": "12-11 18:22",
+   "title": "12-11 2일 주기 퀄리티 업데이트 — 3호 A+ 오버레이 v2·비교표 라벨 통일·Large-print 실측·CF 프리뷰 v2",
+   "note": "7건 중 실제 수정 5건+기록 1건: ①3호 A+ 오버레이를 왼쪽 58% 안전영역·2타일로 재렌더(bbox 57.9%·상자 경계까지 149px·72KB) ②비교표 라벨 'Puzzles or activities' 100/47/48/120 통일안+재제출 패키지 ③Large-print 16pt 전수 실측(1호 24.0/16.0pt·정답 9.0pt 49.2%<16pt, 4호 단서 17.9~23.8pt·안내 10.5pt 80.4%<16pt) ④CF 2권 프리뷰 5장+200px 썸네일 ⑤CF md5 오기·ZIP 행 누락 정정. 회차 기록 scheduled-actions/…/notes.md 상단.",
+   "evidence": [
+    "drive:1s3Fvongs6gWPxQhvZi1xBJ1XOLfbC1v3",
+    "drive:16uM5WWp-CJoRVnieldk4vpqbQdhv0JEZ"
+   ]
+  },
+  {
+   "at": "12-11 18:22",
+   "title": "3호 A+ 오버레이 v2 재렌더 — 고양이 조각 가림 제거(Drive md5 일치)",
+   "note": "T-155에서 문안 상자가 3번째 타일(고양이 조각)을 가림. make_aplus_books13.py에 band_left() 추가, Level 1 첫 자르기+Level 4 고양이 조립 2타일을 왼쪽 58%(x 35~1,124)에 배치. 970×300 표시 크기 육안 확인, 옛 파일 archive 보존, alt 95자 확정.",
+   "evidence": [
+    "drive:16uM5WWp-CJoRVnieldk4vpqbQdhv0JEZ"
+   ]
+  },
+  {
+   "at": "12-11 18:22",
+   "title": "CF 2권 프리뷰 v2 5장·200px 썸네일 — 3호 스타일로 통일, 문서 md5 정정",
+   "note": "흰 배경 단일 페이지 3장 → 크림·도트·캡션 5장(L1~L4·Certificate), 대표 이미지 L1+L4 2단. ZIP md5 문서 오기(596c44cd→5ed47f93)와 md5.txt ZIP 행 누락 정정해 8행 재생성. Drive 교체 md5 일치, 옛 프리뷰는 archive 보존.",
+   "evidence": [
+    "drive:1iZ9NrdQ0OKItno7uX8TdJQdxDjwwFSTN"
+   ]
+  },
+  {
+   "at": "12-11 18:22",
+   "title": "Author Page URL 발급 완료 기록 — amazon.com/author/doking-press",
+   "note": "12-07 Contact Us(A2C Case #53398995)로 요청한 작가 페이지 주소가 12-10 19:49 회신으로 발급됨을 메일 원문으로 확인. docs/A+콘텐츠·AuthorCentral_문안_2026-12-05.md의 '미발급' 표를 발급 완료로 정정.",
+   "evidence": [
+    "url:https://www.amazon.com/author/doking-press"
+   ]
+  },
+  {
+   "at": "12-11 18:22",
+   "title": "3권(12-13 제출) 런북 파일 md5 대조 — 내지·표지 최신 보완본 일치",
+   "note": "interior 96386a21ec0d87c18d6c6dfd2c06bc2e, cover ca65bd6521024ea1c4f495d2b899de23 — 런북 기재값과 일치, 106쪽·8.5x11in·표지 17.489x11.25in, validation 오류 0·경고 0. 재빌드 불필요.",
+   "evidence": [
+    "drive:1FWs5-UYCUnHj_Q3Y01-5q9uQZR3y4LrR"
+   ]
+  },
+  {
+   "at": "12-11 16:17",
+   "title": "T-155 A+ 노출 실측 — 4권×5모듈 20/20 전부 노출·6호 수정 헤드라인 반영 확인",
+   "note": "amazon.com 직접 접속(16:11~16:37 KST)으로 From the Publisher 모듈 전수 확인 → 4권 20/20 노출, 미노출 0건. 6호 B0HV3MCJX5 5/5 — 헤드라인 'One page. One picture. Cut, match, glue — done.'(2차 수정본, 1차본 아님: 캐시 위험 해소)·3분할·오버레이·사양 8행·비교표($13.99/$9.99/$9.99/$12.99·100/47/48/120). 1호 B0HTZ7XBQY 5/5 'One puzzle a page, in print you can read' · 3호 B0HTZ9P3NM 5/5 'Cutting practice that grows with the child' · 4호 B0HTZYS3YX 5/5 'Large print that keeps the puzzle hard'. 이미지 전부 렌더·alt 게시. 중간에 amazon.com 'I am human' 확인 페이지가 3번 끼어들었고(딥링크·검색·모바일·세션 재개 모두 같은 응답, 체크박스는 누르지 않음) 권당 1회·5~7분 간격 재시도로 전부 통과 — 차단은 속도 제한 성질. 관찰: 3·4호 비교표 지표 행은 'Inside each book'(문장형)으로 1·6호의 'Puzzles or activities'(숫자)와 다름, 3호만 오버레이 박스가 그림을 일부 가림. 미노출 0건이라 KDP 문의 불필요(초안만 §4 예비). 문서·스크린샷 14장 kdp-project/evidence/2026-12-11_t155/.",
+   "evidence": [
+    "url:https://www.amazon.com/dp/B0HV3MCJX5",
+    "url:https://www.amazon.com/dp/B0HTZ7XBQY",
+    "url:https://www.amazon.com/dp/B0HTZ9P3NM",
+    "url:https://www.amazon.com/dp/B0HTZYS3YX"
+   ]
+  },
+  {
+   "at": "12-11 16:17",
+   "title": "T-154 T-148 표기 사슬 교정 — $2.8386=₩3,763 재현식·환율 출처·Amazon.se 상향 차액표",
+   "note": "$9.99×0.60=5.994 → −2.84=3.154 → ×0.9=2.8386(표시 $2.84, 종전 $2.835는 표시값 3.15×0.9에서 온 오차) → ×1,325.5492=₩3,762.70 → ₩3,763. 환율 출처 exchangerate-api.com open.er-api.com/v6/latest/USD, 기준 2026-12-11 00:02:31 UTC=09:02:31 KST(16:14 KST 재조회 동일값). §2-1 재현식·§3 정확값 표·§4 정밀도 주석 추가. Amazon.se 103.14→110.00 SEK: 60% 문턱 110.00, ①요율 50→60% ②51.57→66.00 SEK ③−27.67 → 23.90→38.33 SEK(+14.43) ④×126.8300 = ₩3,031→₩4,861 = +₩1,830/권(+60.4%) ⑤$2.287→$3.667 ⑥소비자가 109.33→116.60 kr(+6.6%). 문턱 여유 0이라 111 SEK 대안 병기. 문서 kdp-project/evidence/2026-12-11_t148/T-148_KDP_실수령표_및_SEK_PLN_판단.md",
+   "evidence": [
+    "url:https://kdp.amazon.com/en_US/help/topic/G201834330",
+    "url:https://open.er-api.com/v6/latest/USD"
+   ]
+  },
+  {
+   "at": "12-11 10:20",
+   "title": "T-148 KDP $9.99 실수령표·Amazon.se(SEK)/pl(PLN) 지급 판단 완료",
+   "note": "$9.99 페이퍼백(104쪽·8.5×11 흑백·인쇄비 $2.84) = 로열티 $3.15 → 미국 원천징수 10%(미국 마켓만) 후 $2.835 = ₩3,763/권(1,325.55원/$) · EFT 최소지급 $0 · 영국·EU는 원천징수 0(€3.51=₩5,028) · KDP Rights & Pricing 실측(3호): PL 40.80 PLN/60%/12.87 zł, SE 103.14 SEK/50%/23.90 kr(60% 문턱 110 SEK) · 판단=가격 보정(SE 110.00 SEK 상향, PL 현행 유지), 비활성은 territories EU·영국 all-or-none으로 불가 · .se/.pl은 원화 EFT 불가(SEK/PLN·USD만), wire 고정비 $22~33로 1회 $300 이상 모여야 지급 경제성 · 문서 kdp-project/evidence/2026-12-11_t148/",
+   "evidence": [
+    "url:https://kdp.amazon.com/en_US/help/topic/G201834340",
+    "url:https://kdp.amazon.com/en_US/help/topic/G201207800",
+    "commit:36600d0"
+   ]
+  },
+  {
+   "at": "12-10 16:18",
+   "title": "KDP 정산·세금 화면 실측 — 원천징수 10%·EFT 최소지급 $0·저콘텐츠 4권 모두 해제",
+   "note": "Getting Paid: 'You are setup to receive payments for sales across all Amazon marketplaces' · 지급 통화 multiple currencies(KRW·PLN·SEK) · 계좌 Korea ****899(Individual, DOHOON KIM) · PSP 없음. 14개 마켓 중 Amazon.se=SEK·Amazon.pl=PLN만 ⚠(wire·수수료·임계값). Payment Thresholds 원문 'EFT Payments do not have a threshold' → EFT $0. Tax Information 'United States / 10% Withholding / Complete' + Tax dashboard Royalty·Unblocked·Tax profile complete and validated. 저콘텐츠 체크 1·3·4·6호 모두 미체크(게시 후 변경 불가). 증거 스크린샷 11장 kdp-project/evidence/2026-12-10_t135(+README).",
+   "evidence": [
+    "url:https://account.kdp.amazon.com/tax-info",
+    "url:https://kdp.amazon.com/en_US/help/topic/G201207800"
+   ]
+  }
+ ],
+ "improve": [
+  "3호 Scissor skills를 먼저 끝내고 4호 카쿠로로 넘어간다 (동시 착수 금지)",
+  "CF는 비AI 인테리어 다작으로만 넓힌다",
+  "KDP 계정·정산은 Payoneer 하나로 연결"
+ ],
+ "requests": [
+  {
+   "id": "rq-doking4-pa02",
+   "title": "Creative Fabrica 입점 심사 대기 (KDP 3권 Live 완료)",
+   "ask": "KDP 1·3·4호 전부 Live 출간 완료. CF 입점 심사(12-03 접수) 결과만 대기 중입니다.",
+   "due": "CF 입점 심사 대기",
+   "urgency": "보통",
+   "from": "legacy:pa02",
+   "evidence": [
+    "legacy:office/data.json#pa02"
+   ]
+  },
+  {
+   "id": "rq-doking4-pa07",
+   "title": "Creative Fabrica 계정 인증 (신분증·휴대폰 OTP)",
+   "ask": "스토어 승인 후 verified 배지용 Sum&Substance 신원 확인입니다. 여권·신분증 사진과 본인 정보, 휴대폰 OTP가 필요해 직접 하셔야 합니다(CF는 수동 인증 불가). 승인 뒤에 하셔도 됩니다.",
+   "due": "승인 후",
+   "urgency": "보통",
+   "from": "legacy:pa07",
+   "evidence": [
+    "legacy:office/data.json#pa07"
+   ]
+  },
+  {
+   "id": "rq-doking4-pa17",
+   "title": "A+ 3호·4호 재제출 (오버레이 이미지·비교표 라벨 통일)",
+   "ask": "3호 모듈3 이미지·alt 교체 + 3호·4호 모듈5 지표 라벨을 'Puzzles or activities'(100/47/48/120)로 통일. 비용 0원·공개 콘텐츠 변경이라 승인 후 제출.",
+   "due": "18:45",
+   "urgency": "보통",
+   "from": "handoff:2일주기-12-11",
+   "evidence": [
+    "drive:1s3Fvongs6gWPxQhvZi1xBJ1XOLfbC1v3"
+   ]
+  },
+  {
+   "id": "rq-doking4-pa18",
+   "title": "Large-print 체크 여부 결정 (1호·4호)",
+   "ask": "1호 격자 24pt·단어 16pt/정답지 9pt, 4호 단서 17.9~23.8pt/안내 10.5pt. 안 A(체크+설명문 1줄) 권고, 안 B(설명문만) 대안.",
+   "due": "12-13",
+   "urgency": "보통",
+   "from": "handoff:2일주기-12-11",
+   "evidence": [
+    "drive:1qJc9ed6OW_5lUVPt9bLEf0jJBoMZXvix"
+   ]
+  },
+  {
+   "id": "rq-doking4-pa19",
+   "title": "CF 입점 심사 상태 확인 메일 발송 승인",
+   "ask": "CF에 보낼 상태 확인 메일 1통 초안 완료. 실제 신청일 2026-12-03 기준으로 ①신청일 ②계정 인증이 승인 전 필요한지 ③프리뷰 5장+2단 대표이미지 준비 완료를 담았습니다. 승인하시면 그대로 발송하고 답장을 반영합니다.",
+   "due": "12-12 10:00",
+   "urgency": "보통",
+   "from": "handoff:T-160",
+   "evidence": [
+    "data:office/keyring/assets/kdp/CF_입점심사_상태확인_메일초안_2026-12-11.md"
+   ]
+  }
+ ],
+ "delivered": [],
+ "ui": {
+  "short": "D4",
   "color": "#62a02c",
-  "beat": {
-    "at": "2026-12-11T18:22:00+09:00",
-    "round": "R-2026-12-11-1600",
-    "auth": "ok"
+  "colorDark": "#3f6d18",
+  "sprite": "sprout",
+  "desk": {
+   "x": 420,
+   "y": 370
   },
-  "ack": {
-    "round": "R-2026-12-11-1600",
-    "at": "16:17",
-    "items": {
-      "A-90": "done",
-      "T-154": "done",
-      "T-155": "done"
-    }
+  "hotspot": {
+   "x": 59.9,
+   "y": 55.9,
+   "w": 10.0,
+   "h": 22.9
   },
-  "mood": "12-11 18시 — 2일 주기 업데이트: 3호 A+ 오버레이 v2(왼쪽 58%·2타일, bbox 57.9%·149px 여유, Drive md5 일치) · 비교표 라벨 'Puzzles or activities' 통일안·재제출 패키지 문서화 · Large-print 16pt 전수 실측(1호 24/16pt·정답 9pt, 4호 17.9~23.8pt) · CF 2권 프리뷰 5장+2단 대표이미지·md5 오기 정정 · Author URL 발급 확인 · OGQ 심사중 1건",
-  "current": [
-    {
-      "title": "도킹4 5호 (OGQ 리뷰하는 볼찌 24종)",
-      "kind": "done",
-      "progress": null,
-      "status": "",
-      "note": "네이버 OGQ 정지 스티커 1세트(24종) v4. **12-11 18:17 크리에이터 스튜디오 실측: 심사중 1건 · 심사 등록일 2026-12-09 · 판매중 0 · 심사반려 0** (증거 browser/ogq_review_2026-12-11-*.png). 일반 심사 영업일 15일이면 12-30 전후가 현실적 — 12-16 10:00 확인은 중간 점검. 승인 시 판매가 1,500원 설정, 반려 시 'AI 생성' 전환 플랜B."
-    },
-    {
-      "title": "도킹4 1호 (아마존 책 1호)",
-      "kind": "waiting",
-      "progress": null,
-      "status": "",
-      "note": "v3 최종본 122쪽 · 도킹1 최종 교차 검수 합격(P0/P1 0) · KDP 등록: 상세(제목·부제·설명·키워드 7·카테고리 2)·무료 ISBN·8.5x11 흑백·무블리드·매트·내지·표지 업로드·프리뷰어 오류 0 승인·정가 $13.99 입력 → 초안 저장 · 출판은 계정 정보(2단계 인증·세금·정산) 미완료로 잠김 · 12-03 23:42 확인: 2단…"
-    },
-    {
-      "title": "도킹4 2호 (크리에이티브 패브리카)",
-      "kind": "active",
-      "progress": 60,
-      "status": "",
-      "note": "CF 입점 신청 접수(12-03, 심사 대기). **12-11 프리뷰 v2**: 3호 스타일 5장(L1~L4·Certificate)·대표 이미지 L1+L4 2단·200px 썸네일 판독 가능, 옛 3장 archive 보존. 문서 md5 오기(596c44cd→5ed47f93)·md5.txt ZIP 행 누락 정정, §3-1 지급 구조 신설(PayPal 3건이면 수수료 0). ZIP testzip 통과, 승인 즉시 업로드."
-    },
-    {
-      "title": "도킹4 3호 (아마존 책 2호 — Scissor skills)",
-      "kind": "waiting",
-      "progress": null,
-      "status": "",
-      "note": "104쪽(47활동) v4 · 정가 $9.99·책등 무문자 확정 반영 · 도킹1 최종 교차 검수 합격(P0/P1 0) · KDP 등록: 상세·카테고리 2(어린이 활동북 Cut & Assemble, 공작 Papercrafts)·무료 ISBN 979-81-48413-17-2·8.5x11 흑백·무블리드·매트·내지·표지 업로드·프리뷰어 오류 0 승인·정가 $9.9…"
-    },
-    {
-      "title": "도킹4 4호 (아마존 책 3호 — 카쿠로 대형활자)",
-      "kind": "waiting",
-      "progress": null,
-      "status": "",
-      "note": "Doking Press·$12.99 확정 · 146쪽 · 도킹1 최종 교차 검수 합격(P0/P1 0) · KDP 상세는 주간 제목 생성 한도로 12-06 09:05 생성 대기. **12-05 출판 직전 최종 점검 완료**: ①여백 재검증 — 146쪽 기준 안쪽 0.375in(27pt)·바깥/상하 0.25in(18pt)에 텍스트·벡터 도형 모두 위반 0쪽,…"
-    },
-    {
-      "title": "도킹4 상시 (48시간 책·디자인 품질 점검)",
-      "kind": "routine",
-      "progress": null,
-      "status": "",
-      "note": "상시 가동 · 구매자 시점 냉정 검증. 12-11 18:05~18:45: ①3호 A+ 오버레이 재렌더(왼쪽 58%·2타일) ②A+ 비교표 라벨 통일 패키지 ③Large-print 16pt 전수 실측 ④CF 2권 프리뷰 5장 ⑤CF md5 정정 ⑥Author URL 발급 반영 ⑦3권 런북 md5 대조. 결재 2건 대기(A+ 재제출·Large-print 체크)."
-    },
-    {
-      "title": "도킹4 6호 (아마존 책 4호 — Cut & Paste)",
-      "kind": "waiting",
-      "progress": null,
-      "status": "",
-      "note": "3호 후속권 `Cut&Paste` 106쪽·48장면·$9.99(로열티 $3.15)·ISBN 9798149633012. 2026-12-07 13:31 출판 제출 → **16:21 KDP 북셸프 실측: Paperback Live · ASIN `B0HV3MCJX5` · $9.99** (제목 `Cut and Paste Activity Book for Kids A…"
-    },
-    {
-      "title": "A+ 비교표 라벨 통일 · Large-print 16pt 결재",
-      "kind": "waiting",
-      "progress": null,
-      "status": "",
-      "note": "3호·4호 A+ 재제출(3호 모듈3 이미지+alt, 모듈5 라벨 'Puzzles or activities' 100/47/48/120)과 1·4호 Large-print 체크(안 A 체크+설명문 / 안 B 설명문만) 대기. 근거·값은 docs/A+_비교표_라벨_통일·3호_오버레이_수정_2026-12-11.md·evidence/2026-12-11_fonts_16pt/README.md."
-    }
-  ],
-  "completed": [
-    {
-      "at": "12-11 18:22",
-      "title": "12-11 2일 주기 퀄리티 업데이트 — 3호 A+ 오버레이 v2·비교표 라벨 통일·Large-print 실측·CF 프리뷰 v2",
-      "note": "7건 중 실제 수정 5건+기록 1건: ①3호 A+ 오버레이를 왼쪽 58% 안전영역·2타일로 재렌더(bbox 57.9%·상자 경계까지 149px·72KB) ②비교표 라벨 'Puzzles or activities' 100/47/48/120 통일안+재제출 패키지 ③Large-print 16pt 전수 실측(1호 24.0/16.0pt·정답 9.0pt 49.2%<16pt, 4호 단서 17.9~23.8pt·안내 10.5pt 80.4%<16pt) ④CF 2권 프리뷰 5장+200px 썸네일 ⑤CF md5 오기·ZIP 행 누락 정정. 회차 기록 scheduled-actions/…/notes.md 상단.",
-      "evidence": [
-        "drive:1s3Fvongs6gWPxQhvZi1xBJ1XOLfbC1v3",
-        "drive:16uM5WWp-CJoRVnieldk4vpqbQdhv0JEZ"
-      ]
-    },
-    {
-      "at": "12-11 18:22",
-      "title": "3호 A+ 오버레이 v2 재렌더 — 고양이 조각 가림 제거(Drive md5 일치)",
-      "note": "T-155에서 문안 상자가 3번째 타일(고양이 조각)을 가림. make_aplus_books13.py에 band_left() 추가, Level 1 첫 자르기+Level 4 고양이 조립 2타일을 왼쪽 58%(x 35~1,124)에 배치. 970×300 표시 크기 육안 확인, 옛 파일 archive 보존, alt 95자 확정.",
-      "evidence": [
-        "drive:16uM5WWp-CJoRVnieldk4vpqbQdhv0JEZ"
-      ]
-    },
-    {
-      "at": "12-11 18:22",
-      "title": "CF 2권 프리뷰 v2 5장·200px 썸네일 — 3호 스타일로 통일, 문서 md5 정정",
-      "note": "흰 배경 단일 페이지 3장 → 크림·도트·캡션 5장(L1~L4·Certificate), 대표 이미지 L1+L4 2단. ZIP md5 문서 오기(596c44cd→5ed47f93)와 md5.txt ZIP 행 누락 정정해 8행 재생성. Drive 교체 md5 일치, 옛 프리뷰는 archive 보존.",
-      "evidence": [
-        "drive:1iZ9NrdQ0OKItno7uX8TdJQdxDjwwFSTN"
-      ]
-    },
-    {
-      "at": "12-11 18:22",
-      "title": "Author Page URL 발급 완료 기록 — amazon.com/author/doking-press",
-      "note": "12-07 Contact Us(A2C Case #53398995)로 요청한 작가 페이지 주소가 12-10 19:49 회신으로 발급됨을 메일 원문으로 확인. docs/A+콘텐츠·AuthorCentral_문안_2026-12-05.md의 '미발급' 표를 발급 완료로 정정.",
-      "evidence": [
-        "url:https://www.amazon.com/author/doking-press"
-      ]
-    },
-    {
-      "at": "12-11 18:22",
-      "title": "3권(12-13 제출) 런북 파일 md5 대조 — 내지·표지 최신 보완본 일치",
-      "note": "interior 96386a21ec0d87c18d6c6dfd2c06bc2e, cover ca65bd6521024ea1c4f495d2b899de23 — 런북 기재값과 일치, 106쪽·8.5x11in·표지 17.489x11.25in, validation 오류 0·경고 0. 재빌드 불필요.",
-      "evidence": [
-        "drive:1FWs5-UYCUnHj_Q3Y01-5q9uQZR3y4LrR"
-      ]
-    },
-    {
-      "at": "12-11 16:17",
-      "title": "T-155 A+ 노출 실측 — 4권×5모듈 20/20 전부 노출·6호 수정 헤드라인 반영 확인",
-      "note": "amazon.com 직접 접속(16:11~16:37 KST)으로 From the Publisher 모듈 전수 확인 → 4권 20/20 노출, 미노출 0건. 6호 B0HV3MCJX5 5/5 — 헤드라인 'One page. One picture. Cut, match, glue — done.'(2차 수정본, 1차본 아님: 캐시 위험 해소)·3분할·오버레이·사양 8행·비교표($13.99/$9.99/$9.99/$12.99·100/47/48/120). 1호 B0HTZ7XBQY 5/5 'One puzzle a page, in print you can read' · 3호 B0HTZ9P3NM 5/5 'Cutting practice that grows with the child' · 4호 B0HTZYS3YX 5/5 'Large print that keeps the puzzle hard'. 이미지 전부 렌더·alt 게시. 중간에 amazon.com 'I am human' 확인 페이지가 3번 끼어들었고(딥링크·검색·모바일·세션 재개 모두 같은 응답, 체크박스는 누르지 않음) 권당 1회·5~7분 간격 재시도로 전부 통과 — 차단은 속도 제한 성질. 관찰: 3·4호 비교표 지표 행은 'Inside each book'(문장형)으로 1·6호의 'Puzzles or activities'(숫자)와 다름, 3호만 오버레이 박스가 그림을 일부 가림. 미노출 0건이라 KDP 문의 불필요(초안만 §4 예비). 문서·스크린샷 14장 kdp-project/evidence/2026-12-11_t155/.",
-      "evidence": [
-        "url:https://www.amazon.com/dp/B0HV3MCJX5",
-        "url:https://www.amazon.com/dp/B0HTZ7XBQY",
-        "url:https://www.amazon.com/dp/B0HTZ9P3NM",
-        "url:https://www.amazon.com/dp/B0HTZYS3YX"
-      ]
-    },
-    {
-      "at": "12-11 16:17",
-      "title": "T-154 T-148 표기 사슬 교정 — $2.8386=₩3,763 재현식·환율 출처·Amazon.se 상향 차액표",
-      "note": "$9.99×0.60=5.994 → −2.84=3.154 → ×0.9=2.8386(표시 $2.84, 종전 $2.835는 표시값 3.15×0.9에서 온 오차) → ×1,325.5492=₩3,762.70 → ₩3,763. 환율 출처 exchangerate-api.com open.er-api.com/v6/latest/USD, 기준 2026-12-11 00:02:31 UTC=09:02:31 KST(16:14 KST 재조회 동일값). §2-1 재현식·§3 정확값 표·§4 정밀도 주석 추가. Amazon.se 103.14→110.00 SEK: 60% 문턱 110.00, ①요율 50→60% ②51.57→66.00 SEK ③−27.67 → 23.90→38.33 SEK(+14.43) ④×126.8300 = ₩3,031→₩4,861 = +₩1,830/권(+60.4%) ⑤$2.287→$3.667 ⑥소비자가 109.33→116.60 kr(+6.6%). 문턱 여유 0이라 111 SEK 대안 병기. 문서 kdp-project/evidence/2026-12-11_t148/T-148_KDP_실수령표_및_SEK_PLN_판단.md",
-      "evidence": [
-        "url:https://kdp.amazon.com/en_US/help/topic/G201834330",
-        "url:https://open.er-api.com/v6/latest/USD"
-      ]
-    },
-    {
-      "at": "12-11 10:20",
-      "title": "T-148 KDP $9.99 실수령표·Amazon.se(SEK)/pl(PLN) 지급 판단 완료",
-      "note": "$9.99 페이퍼백(104쪽·8.5×11 흑백·인쇄비 $2.84) = 로열티 $3.15 → 미국 원천징수 10%(미국 마켓만) 후 $2.835 = ₩3,763/권(1,325.55원/$) · EFT 최소지급 $0 · 영국·EU는 원천징수 0(€3.51=₩5,028) · KDP Rights & Pricing 실측(3호): PL 40.80 PLN/60%/12.87 zł, SE 103.14 SEK/50%/23.90 kr(60% 문턱 110 SEK) · 판단=가격 보정(SE 110.00 SEK 상향, PL 현행 유지), 비활성은 territories EU·영국 all-or-none으로 불가 · .se/.pl은 원화 EFT 불가(SEK/PLN·USD만), wire 고정비 $22~33로 1회 $300 이상 모여야 지급 경제성 · 문서 kdp-project/evidence/2026-12-11_t148/",
-      "evidence": [
-        "url:https://kdp.amazon.com/en_US/help/topic/G201834340",
-        "url:https://kdp.amazon.com/en_US/help/topic/G201207800",
-        "commit:36600d0"
-      ]
-    },
-    {
-      "at": "12-10 16:18",
-      "title": "KDP 정산·세금 화면 실측 — 원천징수 10%·EFT 최소지급 $0·저콘텐츠 4권 모두 해제",
-      "note": "Getting Paid: 'You are setup to receive payments for sales across all Amazon marketplaces' · 지급 통화 multiple currencies(KRW·PLN·SEK) · 계좌 Korea ****899(Individual, DOHOON KIM) · PSP 없음. 14개 마켓 중 Amazon.se=SEK·Amazon.pl=PLN만 ⚠(wire·수수료·임계값). Payment Thresholds 원문 'EFT Payments do not have a threshold' → EFT $0. Tax Information 'United States / 10% Withholding / Complete' + Tax dashboard Royalty·Unblocked·Tax profile complete and validated. 저콘텐츠 체크 1·3·4·6호 모두 미체크(게시 후 변경 불가). 증거 스크린샷 11장 kdp-project/evidence/2026-12-10_t135(+README).",
-      "evidence": [
-        "url:https://account.kdp.amazon.com/tax-info",
-        "url:https://kdp.amazon.com/en_US/help/topic/G201207800"
-      ]
-    },
-    {
-      "at": "12-06 12:35",
-      "title": "KDP 4호 카쿠로 라이브 확인(ASIN B0HTZYS3YX)",
-      "note": "KDP 북셸프 Paperback Live·Submitted on December 6, 2026, US 상세페이지 amazon.com/dp/B0HTZYS3YX 실측(Paperback from $12.99·146 pages·ISBN-13 979-8149075454). 1호 B0HTZ7XBQY·3호 B0HTZ9P3NM과 함께 3권 전부 Live. rv23·rp33·rp34에 ASIN 반영. 증빙 browser/kdp_bookshe…"
-    },
-    {
-      "at": "12-05 12:45",
-      "title": "KDP 3권 유료광고 적자 대응 검토안 1장 작성",
-      "note": "12:00 검수 P1-2 지시 반영. ① 수치표: 로열티 1호 $5.32(122쪽·$13.99)·3호 $3.15(104쪽·$9.99)·4호 $4.31(146쪽·$12.99), CPA $7.31 기준 판매 1건당 -$1.99/-$4.16/-$3.00, 손익분기 ACOS 38.0/31.5/33.2%, 손익분기 CPC $0.47/$0.28/$0.38, 광고로 본전 되는 정가 $17.30/$16.91/$17.98. ② 정정: 3호 …"
-    },
-    {
-      "at": "12-04 17:05",
-      "title": "OGQ 1호 v4 정밀 검수·보완",
-      "note": "26장 전수 재검수(시트·1:1 분할·100% 낱장·150px 목업·탭 5배) 후 결함 7건 실제 수정: ①01 눈이 별 반짝이·앞발 5지 → 기준 캐릭터 눈(둥근 갈색+흰 하이라이트 2개)·벙어리장갑 앞발로 통일(메인·탭 원본이라 첫인상 교정) ②03 몸통 전체 주황(크림 배·가슴 없음)→3/4 뷰+꼬리 ③06 엉덩이 진갈색 원(구멍 오독)→크림 꼬리 ④11 작은 고리(열쇠고리 오독)→큰 체인 링크 ⑤12 떠 있는 금별→가…"
-    }
-  ],
-  "improve": [
-    "3호 Scissor skills를 먼저 끝내고 4호 카쿠로로 넘어간다 (동시 착수 금지)",
-    "CF는 비AI 인테리어 다작으로만 넓힌다",
-    "KDP 계정·정산은 Payoneer 하나로 연결"
-  ],
-  "requests": [
-    {
-      "id": "rq-doking4-pa02",
-      "title": "Creative Fabrica 입점 심사 대기 (KDP 3권 Live 완료)",
-      "ask": "KDP 1·3·4호 전부 Live 출간 완료. CF 입점 심사(12-03 접수) 결과만 대기 중입니다.",
-      "due": "CF 입점 심사 대기",
-      "urgency": "보통",
-      "from": "legacy:pa02",
-      "evidence": [
-        "legacy:office/data.json#pa02"
-      ]
-    },
-    {
-      "id": "rq-doking4-pa07",
-      "title": "Creative Fabrica 계정 인증 (신분증·휴대폰 OTP)",
-      "ask": "스토어 승인 후 verified 배지용 Sum&Substance 신원 확인입니다. 여권·신분증 사진과 본인 정보, 휴대폰 OTP가 필요해 직접 하셔야 합니다(CF는 수동 인증 불가). 승인 뒤에 하셔도 됩니다.",
-      "due": "승인 후",
-      "urgency": "보통",
-      "from": "legacy:pa07",
-      "evidence": [
-        "legacy:office/data.json#pa07"
-      ]
-    },
-    {
-      "id": "rq-doking4-pa17",
-      "title": "A+ 3호·4호 재제출 (오버레이 이미지·비교표 라벨 통일)",
-      "ask": "3호 모듈3 이미지·alt 교체 + 3호·4호 모듈5 지표 라벨을 'Puzzles or activities'(100/47/48/120)로 통일. 비용 0원·공개 콘텐츠 변경이라 승인 후 제출.",
-      "due": "18:45",
-      "urgency": "보통",
-      "from": "handoff:2일주기-12-11",
-      "evidence": [
-        "drive:1s3Fvongs6gWPxQhvZi1xBJ1XOLfbC1v3"
-      ]
-    },
-    {
-      "id": "rq-doking4-pa18",
-      "title": "Large-print 체크 여부 결정 (1호·4호)",
-      "ask": "1호 격자 24pt·단어 16pt/정답지 9pt, 4호 단서 17.9~23.8pt/안내 10.5pt. 안 A(체크+설명문 1줄) 권고, 안 B(설명문만) 대안.",
-      "due": "12-13",
-      "urgency": "보통",
-      "from": "handoff:2일주기-12-11",
-      "evidence": [
-        "drive:1qJc9ed6OW_5lUVPt9bLEf0jJBoMZXvix"
-      ]
-    }
-  ],
-  "delivered": [],
-  "ui": {
-    "short": "D4",
-    "color": "#62a02c",
-    "colorDark": "#3f6d18",
-    "sprite": "sprout",
-    "desk": {
-      "x": 420,
-      "y": 370
-    },
-    "hotspot": {
-      "x": 59.9,
-      "y": 55.9,
-      "w": 10.0,
-      "h": 22.9
-    },
-    "badge": {
-      "x": 70.2,
-      "y": 62.8,
-      "align": "left"
-    },
-    "bub": {
-      "x": 65.0,
-      "y": 55.7
-    },
-    "pos": {
-      "col": 2,
-      "row": 2,
-      "label": "우하"
-    },
-    "areas": [
-      "Amazon KDP 1호 — 테스트 출판 $13.99",
-      "KDP 3호 — Scissor skills (아마존 책 2호, 먼저)",
-      "KDP 4호 — 카쿠로 대형활자 (아마존 책 3호, 순차)",
-      "Creative Fabrica — 비AI 인테리어 다작",
-      "CF 포트폴리오 갤러리 (cf-portfolio)",
-      "OGQ 스티커 — 리뷰하는 볼찌 24종 (1호 테스트 세트)"
-    ],
-    "connections": {
-      "github": true,
-      "google": true,
-      "naver": true
-    }
+  "badge": {
+   "x": 70.2,
+   "y": 62.8,
+   "align": "left"
   },
-  "seedNote": "12-09 신규 구조 시드 — 원본 data.json/data.json 에서 옮겼다. 첫 회차(12-10 10:00)부터 beat·ack 를 직접 남긴다."
+  "bub": {
+   "x": 65.0,
+   "y": 55.7
+  },
+  "pos": {
+   "col": 2,
+   "row": 2,
+   "label": "우하"
+  },
+  "areas": [
+   "Amazon KDP 1호 — 테스트 출판 $13.99",
+   "KDP 3호 — Scissor skills (아마존 책 2호, 먼저)",
+   "KDP 4호 — 카쿠로 대형활자 (아마존 책 3호, 순차)",
+   "Creative Fabrica — 비AI 인테리어 다작",
+   "CF 포트폴리오 갤러리 (cf-portfolio)",
+   "OGQ 스티커 — 리뷰하는 볼찌 24종 (1호 테스트 세트)"
+  ],
+  "connections": {
+   "github": true,
+   "google": true,
+   "naver": true
+  }
+ },
+ "seedNote": "12-09 신규 구조 시드 — 원본 data.json/data.json 에서 옮겼다. 첫 회차(12-10 10:00)부터 beat·ack 를 직접 남긴다."
 }

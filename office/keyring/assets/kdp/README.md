@@ -1,0 +1,53 @@
+# KDP A+ 노출 실측 증거 (T-155, 2026-12-11)
+
+지시 `T-158`(회차 `R-2026-12-12-1000`)에 따라, `T-155` A+ 노출 실측(2026-12-11 16:11~16:37 KST, Amazon US 상세페이지, 계정 `A2V7YQJS36R880`, 로그인 `DOHOON`)의 스크린샷 중 **핵심 3장**을 이 폴더에 커밋했다. 1장(`amazon_4ho_chart_label_2214.png`)은 3장 중 ③의 라벨 행이 기존 파일에서 화면 아래로 잘려 보이지 않아, 같은 페이지에서 12-11 22:14 KST에 라벨 행이 보이도록 추가 촬영한 보강본이다.
+
+전체 15장 + `T-155_A+_노출_실측.md`는 Google Drive에 있다(아래 §2). 로컬 원본: `kdp-project/evidence/2026-12-11_t155/`.
+
+## 1. 이 저장소에 커밋한 파일 (4장)
+
+| 파일 | 무엇을 증명하는가 | 도서(ASIN) | 촬영 시각(KST) | 크기 | md5 |
+|---|---|---|---|---|---|
+| `amazon_6ho_aplus_start.png` | **① 6호 5/5 노출** — `From the Publisher` 헤더 + 모듈1 헤드라인 `One page. One picture. Cut, match, glue — done.`(2차 수정본) + 내지 2쪽 이미지가 실제로 렌더됨 | 6호 Cut & Paste (`B0HV3MCJX5`) | 2026-12-11 16:15 | 331,889 B · 1920×945 | `41158c96f2448d437bdedbc992fa18c3` |
+| `amazon_3ho_aplus_m2_m3.png` | **② 3호 오버레이 가림** — 모듈2 3특징(`First snips` / `Curves and corners` / `Cut and play`)과 모듈3 문안 상자 `Three to five, four levels, no tears`가 세 번째 그림(고양이 조각)의 머리 위에 놓인 장면. 노출은 정상, 가림이 결함 | 3호 Scissor Skills (`B0HTZ9P3NM`) | 2026-12-11 16:31 | 132,612 B · 1920×945 | `a402a420f21c1509ca67b0651f015410` |
+| `amazon_4ho_aplus_m4_m5.png` | **③ 4호 비교표(모듈4+5)** — `Inside the book` 8행 사양표와 4권 비교표 표지·제목·`Add to Cart`·`Price $13.99/9.99/9.99/12.99`까지. 라벨 행은 이 컷에서는 화면 아래로 잘렸다(→ 다음 파일) | 4호 Kakuro (`B0HTZYS3YX`) | 2026-12-11 16:36 | 259,524 B · 1920×945 | `9965d53b6f3edac4c270628f46b34d43` |
+| `amazon_4ho_chart_label_2214.png` | **③ 보강 — 4호 비교표 라벨 행** — 같은 페이지를 스크롤해 `Price` 아래 지표 행 라벨이 **`Inside each book`**(문장형: `100 themed puzzles, 122 pages, one puzzle per page.` / `47 cutting activities in four levels, 104 pages.` / `48 picture scenes in four levels, 106 pages, one-sided.` / `120 cross sums in four levels, cells up to 1.2 in.`)임을 그대로 보여준다 | 4호 Kakuro (`B0HTZYS3YX`) | 2026-12-11 22:14 | 193,717 B · 1920×945 | `1a3c8ebbfa482b501ab87f0a8fd583a1` |
+
+- 6호·1호의 비교표는 같은 자리에 숫자형 `Puzzles or activities`(100/47/48/120)가 들어 있다(6호: `amazon_6ho_aplus_m5_chart.png`, Drive §2). 같은 4권을 비교하는 표가 페이지마다 다르게 보이는 것이 ②와 함께 이번 2일 주기에서 고친 두 결함이다.
+- 봇 확인(`I am human`) 창은 체크박스를 누르지 않았고, 권당 1회 접속·5~7분 간격 재시도로 통과했다(경위: `T-155_A+_노출_실측.md` §3).
+
+## 2. 나머지 — Google Drive (검수함)
+
+- 위치: `도킹-통합본부 > 검수함(초안-피드백) > T-155_실측증거_2026-12-11`
+- 폴더 ID: `1CC8irr2sD1BTRrHNWAnk-eLdS7_FSoJE`
+- 폴더 URL: https://drive.google.com/drive/folders/1CC8irr2sD1BTRrHNWAnk-eLdS7_FSoJE
+- 내용: 스크린샷 15장 전체 + `T-155_A+_노출_실측.md` = 16개 파일. **16개 전부 업로드 후 Drive `md5Checksum` = 로컬 md5 일치 확인**(2026-12-11 22:05~22:15 KST).
+
+| 파일 | Drive 파일 ID | 크기 | md5 |
+|---|---|---|---|
+| `T-155_A+_노출_실측.md` | `1fzoy-j4Oo7LLFqxn0S1bGCYFg_OpetRJ` | 17,704 | `86ddd2197c23…` |
+| `amazon_1ho_aplus_m2_m4.png` | `1rwTITDYe4TVxwFTzdmCMakB_2a9odwBY` | 330,550 | `8c0c47cd5ade…` |
+| `amazon_1ho_aplus_m4_m5.png` | `1TIiaymoqJ1t4jRFTK3XrrD-ugyxg7tpH` | 263,842 | `ad8f28219b73…` |
+| `amazon_1ho_aplus_start.png` | `1R73EHhJLk744G5r6IfnhVeRExJvTGtt8` | 512,609 | `ca71e470a726…` |
+| `amazon_3ho_aplus_m2_m3.png` | `1mfdMWbEi7HAK5bxVWX-OSQG87oCng6Uv` | 132,612 | `a402a420f21c…` |
+| `amazon_3ho_aplus_m4_m5.png` | `1I7g3hflRYMYnaKmvSUQdvRQI7Vr-lRck` | 257,407 | `57258ef56639…` |
+| `amazon_3ho_aplus_start.png` | `1watpWVLuKvK2MQ3QkYmmHuXZh2DSYlqv` | 363,178 | `991d17987d37…` |
+| `amazon_4ho_aplus_m2_m3.png` | `1tWcP8S6UvuitVSrpvckyggn03CWur7rb` | 279,276 | `ad04903eeee3…` |
+| `amazon_4ho_aplus_m4_m5.png` | `10eXm9Fu4s6_RByNTE1EiBiMYxoIZFWHK` | 259,524 | `9965d53b6f3e…` |
+| `amazon_4ho_aplus_start.png` | `1MDboS1Esxo51GsdM4BUbf7IzmAWkRYTw` | 372,425 | `1d02b6899991…` |
+| `amazon_4ho_chart_label_2214.png` | `1X9u9iuxWjBVPMM1MNmQ0UBIbndoZ4fPI` | 193,717 | `1a3c8ebbfa48…` |
+| `amazon_6ho_aplus_chart_tops.png` | `1kzvPVtFUu7AZMMbArM6tp5toOGxcS2D4` | 255,051 | `c16ef099cefa…` |
+| `amazon_6ho_aplus_m2.png` | `1L7bbJuVIiVHyHlY81KR7CV4XhyKuZ1QY` | 222,569 | `b60642e0873e…` |
+| `amazon_6ho_aplus_m3_m4.png` | `1qVE9PM7GPYT6_lr1TuaJMD-ifFQENd7M` | 286,602 | `9c21e0db632e…` |
+| `amazon_6ho_aplus_m5_chart.png` | `1HWmKdOM4x5KNvpMoeXKB9fH9lYFrYoq4` | 227,592 | `1de43c76d855…` |
+| `amazon_6ho_aplus_start.png` | `1rNMTPSZ1abcMNTQIAofeCroJAKO5W8Re` | 331,889 | `41158c96f244…` |
+
+- md5 전체값은 로컬 `kdp-project/evidence/2026-12-11_t155/`에서 `md5sum *.png`으로 재확인할 수 있다. Drive 값과 16개 모두 일치했다.
+
+## 3. 7b8693c의 '14장' 대조
+
+`7b8693c`(`T-155 스크린샷 수 정정(14장)`, 2026-12-11 16:37)는 카드 문구만 14장으로 고친 커밋이라 그 자체로는 검증할 수 없었다. 지금은 이렇게 대조한다.
+
+1. 원본 폴더 스크린샷은 **14장**(6호 5 + 1호 3 + 3호 3 + 4호 3) — 7b8693c의 숫자와 일치.
+2. 이 폴더에 커밋한 핵심 3장의 md5가 Drive의 같은 이름 파일 md5와 일치한다(위 §1·§2 표).
+3. 12-11 22:14 보강 1장을 더해 Drive 폴더에는 스크린샷 **15장** + `T-155_A+_노출_실측.md` = **16개**가 있다. Drive 폴더 목록의 파일 수·크기와 §2 표가 1:1로 맞으므로, 14장 전체가 실제로 존재하고 그중 3장이 이 저장소의 3장과 같은 파일임을 확인할 수 있다.
