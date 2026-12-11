@@ -6,19 +6,20 @@
  "role": "KDP 출판 · Creative Fabrica 다작",
  "color": "#62a02c",
  "beat": {
-  "at": "2026-12-11T10:24:11+09:00",
-  "round": "R-2026-12-11-1000",
+  "at": "2026-12-11T16:09:22+09:00",
+  "round": "R-2026-12-11-1600",
   "auth": "ok"
  },
  "ack": {
-  "round": "R-2026-12-11-1000",
-  "at": "10:20",
+  "round": "R-2026-12-11-1600",
+  "at": "16:17",
   "items": {
    "A-90": "done",
-   "T-148": "done"
+   "T-154": "done",
+   "T-155": "done"
   }
  },
- "mood": "12-11 10:20 T-148 완료 — $9.99 페이퍼백 실수령 $3.15(10% 후 $2.835=₩3,763/권), Amazon.se 110 SEK 상향·Amazon.pl 현행 유지 권고 · 12-10 19:49 Author Central URL(amazon.com/author/doking-press) 발급·노출 확인 · 다음은 12-13 09:05 시리즈 3권 자동 제출",
+ "mood": "12-11 16시 회차 — T-154 표기 사슬 교정(계산은 $2.8386, 표시만 $2.84 → ₩3,763 재현) · Amazon.se 110 SEK 상향 시 권당 +₩1,830(+60.4%) 표 확정 · T-155 6호 A+ 5/5 모듈 노출·수정 헤드라인 반영 확인, 1·3·4호는 Amazon 봇 확인(I am human)으로 오늘 실측 불가 → 내일 재측정",
  "current": [
   {
    "title": "도킹4 5호 (OGQ 리뷰하는 볼찌 24종)",
@@ -71,6 +72,25 @@
   }
  ],
  "completed": [
+  {
+   "at": "12-11 16:17",
+   "title": "T-155 A+ 노출 실측 — 6호 5모듈 전부 노출·수정 헤드라인 반영 확인 (1·3·4호는 봇 확인으로 차단)",
+   "note": "amazon.com/dp/B0HV3MCJX5(6호 Cut & Paste) 'From the Publisher' 5모듈 전부 노출: 헤더+텍스트 'One page. One picture. Cut, match, glue — done.'(2차 수정본, 1차본 아님) → 3분할 'What makes the cutting easy'(A line little hands can follow/Every piece has a home/Seven shapes, one story) → 오버레이 'It grows with the child'(겹침 0) → 사양 8행 표 → 4권 비교표($13.99/$9.99/$9.99/$12.99 · 100/47/48/120). 이미지 9장 전부 렌더·alt 게시. 1호 B0HTZ7XBQY·3호 B0HTZ9P3NM·4호 B0HTZYS3YX는 16:13부터 amazon.com 'Check the box to continue(I am human)' 확인 페이지로 리다이렉트 — 딥링크·사이트 내 검색·모바일 /gp/aw/d/ 3경로 모두 차단, 체크박스는 누르지 않음(봇 확인 대리 통과 금지). 미노출 확인 0건이라 KDP 문의는 보내지 않고 초안만 준비. 문서 kdp-project/evidence/2026-12-11_t155/T-155_A+_노출_실측.md + 스크린샷 5장.",
+   "evidence": [
+    "url:https://www.amazon.com/dp/B0HV3MCJX5",
+    "url:https://www.amazon.com/dp/B0HTZ7XBQY",
+    "url:https://www.amazon.com/dp/B0HTZ9P3NM"
+   ]
+  },
+  {
+   "at": "12-11 16:17",
+   "title": "T-154 T-148 표기 사슬 교정 — $2.8386=₩3,763 재현식·환율 출처·Amazon.se 상향 차액표",
+   "note": "$9.99×0.60=5.994 → −2.84=3.154 → ×0.9=2.8386(표시 $2.84, 종전 $2.835는 표시값 3.15×0.9에서 온 오차) → ×1,325.5492=₩3,762.70 → ₩3,763. 환율 출처 exchangerate-api.com open.er-api.com/v6/latest/USD, 기준 2026-12-11 00:02:31 UTC=09:02:31 KST(16:14 KST 재조회 동일값). §2-1 재현식·§3 정확값 표·§4 정밀도 주석 추가. Amazon.se 103.14→110.00 SEK: 60% 문턱 110.00, ①요율 50→60% ②51.57→66.00 SEK ③−27.67 → 23.90→38.33 SEK(+14.43) ④×126.8300 = ₩3,031→₩4,861 = +₩1,830/권(+60.4%) ⑤$2.287→$3.667 ⑥소비자가 109.33→116.60 kr(+6.6%). 문턱 여유 0이라 111 SEK 대안 병기. 문서 kdp-project/evidence/2026-12-11_t148/T-148_KDP_실수령표_및_SEK_PLN_판단.md",
+   "evidence": [
+    "url:https://kdp.amazon.com/en_US/help/topic/G201834330",
+    "url:https://open.er-api.com/v6/latest/USD"
+   ]
+  },
   {
    "at": "12-11 10:20",
    "title": "T-148 KDP $9.99 실수령표·Amazon.se(SEK)/pl(PLN) 지급 판단 완료",
@@ -129,16 +149,6 @@
    "at": "12-04 14:00",
    "title": "도킹4 5호 (OGQ 리뷰하는 볼찌 24종) 제작·2회 검수 완료",
    "note": "네이버 OGQ 정지 스티커 1세트 26장(740x640 24 + 240x240 메인 + 96x74 탭) 완성. 자동 검수 26/26 통과(실패 0): 크기 정확 일치·투명 19.4~71.3%·콘텐츠 bbox 94.8~96.7%·알파 프린지 0.0%(초기 48~53% → 합성·리사이즈 방식 교정)·컷 중복 없음(지각 해시 최소거리 25). 육안 2차에서 6건 재작업 후 결함 0. Drive 29파일 md5 29/29. 검수 기…"
-  },
-  {
-   "at": "12-04 00:11",
-   "title": "KDP 1호·3호 출판 제출 완료(In review)",
-   "note": "계정 잠금이 모두 풀린 것을 확인한 뒤 제출했습니다. ① 세금: Tax Information의 United States가 '10% Withholding · Complete'로 완료(대표님이 W-8BEN 인터뷰 제출). ② 신분 인증: 계정 페이지의 'Identity Verification Required'가 사라지고 Your Identity가 읽기 전용(검증됨) 상태 — 대표님이 휴대폰에서 Persona/KCB 인증을 마침.…"
-  },
-  {
-   "at": "12-03 23:42",
-   "title": "KDP 계정 상태 확인 + 3호 영국·유럽 가격 반영",
-   "note": "KDP 로그인 후 Your Account 확인: 2단계 인증(2SV)은 휴대전화 SMS(끝자리 698)로 등록 완료(로그인 중 코드 1회 통과), Getting Paid는 'You're all set! We added your bank account'(국내은행 ****899, 검증 최대 3일)로 완료. 그러나 Tax Information의 United States가 Incomplete — 세금 인터뷰를 열면 첫 화면(Indi…"
   }
  ],
  "improve": [
