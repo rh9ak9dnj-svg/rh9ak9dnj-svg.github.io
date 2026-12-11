@@ -60,17 +60,31 @@ def main():
 
     # 인박스 ↔ ack ↔ requests
     rnd = jload(p("round.json"), {}) or {}
+    # 지난 회차 보고의 지시 id — 인박스 item 의 origin 은 이번 회차 요청뿐 아니라
+    # 직전 회차 지시(T-xxx)·결정(D-xx-xxx)을 가리킬 수도 있다. (12-11: D-10-003 → T-120)
+    report_ids = set()
+    for rp in glob.glob(p("report", "*.json")):
+        obj = jload(rp, {}) or {}
+        for k in (obj.get("items") or {}):
+            report_ids.add(k)
     for aid in IDS:
         inbox = jload(p("inbox", aid + ".json"), {}) or {}
         card = jload(p("agents", aid + ".json"), {}) or {}
         if inbox.get("round") and rnd.get("id") and inbox.get("round") != rnd.get("id"):
             warns.append("%s: 인박스 회차(%s)가 round.json(%s)과 다름" % (aid, inbox.get("round"), rnd.get("id")))
         req_ids = {r.get("id") for r in (card.get("requests") or []) if isinstance(r, dict)}
+        known = req_ids | report_ids
         for it in inbox.get("items") or []:
             o = it.get("origin")
-            if o and o not in req_ids:
-                warns.append("%s: 인박스 %s 가 가리키는 요청 %s 가 카드에 없음" % (aid, it.get("id"), o))
-        ack = ((card.get("ack") or {}).get("items") or {})
+            if o and o not in known:
+                warns.append("%s: 인박스 %s 가 가리키는 요청 %s 가 카드에도 지난 보고에도 없음" % (aid, it.get("id"), o))
+        ack_obj = card.get("ack") or {}
+        ack = ack_obj.get("items") or {}
+        # ack 는 자기 회차의 기록이다 — 회차가 넘어가면 지난 회차 ack 가 남는 것이 정상이라
+        # (round_report.py 와 같은 규칙) 회차가 같을 때만 인박스와 대조한다.
+        ack_round = str(ack_obj.get("round") or "").strip()
+        if ack_round and ack_round != str(inbox.get("round") or "").strip():
+            continue
         ids = {i.get("id") for i in (inbox.get("items") or [])}
         for k in ack:
             if k not in ids:

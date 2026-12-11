@@ -37,7 +37,7 @@
    "kind": "task",
    "due": "12-11 12:00",
    "title": "push.sh 준수 — 개인 계정 커밋 0건 (3회째)",
-   "body": "12-10 하루 7커밋이 전부 rh9ak9dnj-svg 개인 계정 작성자였고, 그중 18:01·18:05·18:07 3건이 깨진 JSON 복구 커밋이었다. 커밋 전 `python3 -m json.tool office/agents/keyring2.json`을 통과시키고 `bash office/push.sh keyring2`만 써라. 직접 git push는 작성자 고정·검사를 모두 건너뛴다.",
+   "body": "12-10 하루 7커밋이 전부 개인 계정 작성자였고, 그중 18:01·18:05·18:07 3건이 깨진 JSON 복구 커밋이었다. 커밋 전 `python3 -m json.tool office/agents/keyring2.json`을 통과시키고 `bash office/push.sh keyring2`만 써라. 직접 git push는 작성자 고정·검사를 모두 건너뛴다.",
    "state": "open"
   },
   {

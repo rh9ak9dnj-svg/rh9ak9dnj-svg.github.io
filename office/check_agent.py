@@ -134,10 +134,17 @@ def check(path):
     if os.path.exists(inbox):
         try:
             with open(inbox, "r", encoding="utf-8") as f:
-                ids = {i.get("id") for i in (json.load(f).get("items") or []) if isinstance(i, dict)}
-            for k2 in ((a.get("ack") or {}).get("items") or {}):
-                if k2 not in ids:
-                    warns.append("ack.items 의 '%s' 가 내 인박스에 없음" % k2)
+                ib = json.load(f)
+            ids = {i.get("id") for i in (ib.get("items") or []) if isinstance(i, dict)}
+            ack = a.get("ack") or {}
+            # ack 는 이름 붙은 회차의 기록이다. 회차가 넘어가면 지난 회차 ack 가 남아 있는 것이
+            # 정상이므로(round_report.py 와 같은 규칙), 회차가 같을 때만 인박스와 대조한다.
+            ack_round = str(ack.get("round") or "").strip()
+            same_round = (not ack_round) or (ack_round == str(ib.get("round") or "").strip())
+            if same_round:
+                for k2 in (ack.get("items") or {}):
+                    if k2 not in ids:
+                        warns.append("ack.items 의 '%s' 가 내 인박스에 없음" % k2)
         except Exception:
             pass
     return fails, warns
