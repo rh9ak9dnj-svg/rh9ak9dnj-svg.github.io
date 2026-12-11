@@ -2,7 +2,7 @@
  "meta": {
   "officeName": "키링 하위부서",
   "dept": "keyring",
-  "updatedAt": "2026-12-10T10:12:32+09:00",
+  "updatedAt": "2026-12-11T09:58:10+09:00",
   "updatedBy": "키링4",
   "connectionKeys": [
    "github",
@@ -408,7 +408,7 @@
     "y": 840
    },
    "role": "Framer 템플릿 · 유료 플러그인 (계산기 축 폐기)",
-   "mood": "대기 · 다음 지시 대기",
+   "mood": "열일 중 · 12-11 10시 회차 — 마이크로툴 후보 대규모 갱신",
    "areas": [
     "Framer 템플릿 (1순위)",
     "Framer 유료 플러그인 (2단계)",
@@ -420,6 +420,11 @@
     "google": true
    },
    "current": [
+    {
+     "title": "12-11 10시 회차 — 마이크로툴 후보 대규모 갱신",
+     "progress": 10,
+     "note": "진행 중"
+    },
     {
      "title": "키링4 후보 대규모 업그레이드 2026-12-10",
      "progress": 10,
@@ -435,12 +440,6 @@
      "progress": 90,
      "note": "가격 확정 완료 · 게시 대기",
      "kind": "waiting"
-    },
-    {
-     "title": "키링4 5호 (Framer 템플릿 1호) — 12-09 후보 대규모 업그레이드·가격 충돌 규명·Polar 요금제 확정",
-     "note": "§30 — ① **가격 $45/$49 충돌 규명**: 검수는 \"대표 확정 $45(12-07 17:31)\"라 3회 적었으나 **그 확정 원문이 저장소·대화에 없고 검수자도 \"내 기록에 없다\"고 자인**. 대표 승인 기록은 **12-08 $49**. → $49를 현행으로 두고 **$45 기준 계산도 함께 실어 결재 요청** ② **Polar Starter(5%+$0.50) 확정** — 원문 \"Organizations created on or after May 27, 2026 start on Starter\", 조직 12-08 생성이라 Early Member 아님. Early Member는 구독 +0.5%라 구독 상품이면 Starter 유리. $49 1건 차이 $0.59 ③ **반올림 규칙 위반 1센트 자체 적발…",
-     "kind": "waiting",
-     "status": "대표 결재 대기"
     }
    ],
    "completed": [
