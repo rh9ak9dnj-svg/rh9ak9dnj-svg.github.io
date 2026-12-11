@@ -103,6 +103,26 @@ def main():
                 if dt and dt > now + check_agent.timedelta(minutes=30):
                     warns.append("%s%s 가 미래 시각: %s" % (name, path, s))
 
+    # 문서 사본(data.json·keyring-data.json)이 개인 카드보다 오래됐는지
+    # 12-10 R-1: 화면이 이 사본만 읽어 12-09에 멈췄다. 카드가 더 새로우면 사본 합치기가 빠진 것이다.
+    for for_dept, ids, dfile in (("pickle", ["doking1", "doking2", "doking3", "doking4"], "data.json"),
+                                 ("keyring", ["keyring1", "keyring2", "keyring3", "keyring4", "vooy1", "vooy2"], "keyring-data.json")):
+        doc = jload(p(dfile), {}) or {}
+        doc_at = (doc.get("meta") or {}).get("updatedAt") or ""
+        ddt = check_agent.parse_at(doc_at) if doc_at else None
+        if not ddt:
+            continue
+        newest, newest_id = None, ""
+        for aid in ids:
+            card = jload(p("agents", aid + ".json"), {}) or {}
+            at = (card.get("beat") or {}).get("at") or ""
+            cdt = check_agent.parse_at(at) if at else None
+            if cdt and (newest is None or cdt > newest):
+                newest, newest_id = cdt, aid
+        if newest and (newest - ddt) > check_agent.timedelta(hours=12):
+            hours = int((newest - ddt).total_seconds() // 3600)
+            warns.append("%s 가 개인 카드(%s)보다 %d시간 오래됨 — 사본 합치기 누락(R-1)" % (dfile, newest_id, hours))
+
     # 크기
     rows = [p("summary.json"), p("round.json"), p("data.json"), p("keyring-data.json")]
     rows += glob.glob(p("board", "*.json")) + glob.glob(p("agents", "*.json"))
