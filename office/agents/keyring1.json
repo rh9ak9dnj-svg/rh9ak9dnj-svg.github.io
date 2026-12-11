@@ -61,7 +61,7 @@
    "title": "11:00 후보 취합 및 2차 검증",
    "note": "키링2 v0.8(md5 실측 일치)·키링3 T-127/128·키링4 T-129~150·브이1 G1~G46·브이2 5파일 취합 — 통과 9·조건부 4·인계 3·배제 4. 공식 원문 9곳 직접 열람, 바뀐 값 0건·새 사실 3건(Etsy USD·월요일 지급, Etsy가 적은 Payoneer 상한 3%, PayPal 디지털 소액 5.50%). A-115 실물 컷은 원문상 차단 요건 아님으로 정정(D-39). T-132 방문형 배제 철회(D-40). 회의록 meetings/2026-12-11-1100.md",
    "evidence": [
-    "commit:PENDING"
+    "commit:5fb97a2"
    ]
   },
   {
@@ -159,7 +159,7 @@
    "urgency": "긴급",
    "from": "T-151",
    "evidence": [
-    "commit:44a016a"
+    "commit:5fb97a2"
    ]
   },
   {
@@ -170,7 +170,7 @@
    "urgency": "긴급",
    "from": "R-8",
    "evidence": [
-    "commit:44a016a"
+    "commit:5fb97a2"
    ]
   },
   {
