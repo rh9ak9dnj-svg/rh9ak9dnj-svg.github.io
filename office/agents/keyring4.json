@@ -17,17 +17,17 @@
    "A-90": "done",
    "T-130": "done",
    "T-150": "done",
-   "T-129": "blocked"
+   "T-129": "partial"
   }
  },
- "mood": "§35 완료 · T-130 전제 정정·T-150 초안, T-129는 주소 404로 미완",
+ "mood": "§35·§36 완료 · Portfolio 카드 수 3,166→900 정정, 41/50페이지 실측",
  "current": [
   {
    "title": "키링4 5호 (Framer 템플릿 1호) — Portfolio 카테고리 전수 표",
    "kind": "active",
-   "progress": 20,
+   "progress": 70,
    "status": "",
-   "note": "기존 주소 templates/portfolio/ 404. 카테고리 이동 확인, page/31까지 추적 후 마감 — 다음 회차 두 구간으로 분할"
+   "note": "주소 templates/categories/portfolio/ 확정, 50페이지·18장/페이지·총 900건. 41페이지 유료 186건 실측, page 2~11 162장 남음"
   },
   {
    "title": "키링4 5호 (Framer 템플릿 1호) — 제품 페이지 1쪽 작성(GitHub Pages 공개 승인 대기)",
