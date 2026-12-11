@@ -19,7 +19,7 @@
    "T-155": "done"
   }
  },
- "mood": "12-11 16시 — T-154 표기 사슬 교정($2.8386 계산·표시 $2.84로 ₩3,763 재현, Amazon.se 110 SEK +₩1,830/권) · T-155 A+ 실측: 6호·1호·3호 5모듈 전부 노출·6호 수정 헤드라인 반영, 4호만 Amazon 봇 확인으로 차단(내일 재측정)",
+ "mood": "12-11 16시 — T-154 표기 교정($2.8386로 ₩3,763 재현·Amazon.se 110 SEK +₩1,830/권) · T-155 A+ 4권×5모듈 20/20 전부 노출 확인(6호 수정 헤드라인 반영) · 미노출 0건 → KDP 문의 불필요",
  "current": [
   {
    "title": "도킹4 5호 (OGQ 리뷰하는 볼찌 24종)",
@@ -74,12 +74,13 @@
  "completed": [
   {
    "at": "12-11 16:17",
-   "title": "T-155 A+ 노출 실측 — 6호·1호·3호 5모듈 전부 노출·6호 수정 헤드라인 반영 확인 (4호만 봇 확인으로 차단)",
-   "note": "amazon.com 직접 접속(16:11~16:31 KST)으로 From the Publisher 모듈 전수 확인. 6호 B0HV3MCJX5 5/5 — 헤드라인 'One page. One picture. Cut, match, glue — done.'(2차 수정본, 1차본 아님)·3분할·오버레이·사양 8행·4권 비교표($13.99/$9.99/$9.99/$12.99·100/47/48/120). 1호 B0HTZ7XBQY 5/5 — 'One puzzle a page, in print you can read'. 3호 B0HTZ9P3NM 5/5 — 'Cutting practice that grows with the child'(비교표 지표 행만 'Inside each book' 문장형으로 6호·1호와 다름). 이미지 9장 전부 렌더·alt 게시. 4호 B0HTZYS3YX만 미측정: 같은 세션에서 4권 연속 접속 시 amazon.com 'I am human' 확인 페이지로 전환(딥링크·검색·모바일·세션 재개 모두 차단, 체크박스는 누르지 않음). 차단은 성공 1~2회마다 닫히고 5~7분 뒤 풀림 → 권당 1회·5~7분 간격이 상한. 미노출 0건이라 KDP 문의는 보내지 않고 초안만 §4에 준비. 문서·스크린샷 kdp-project/evidence/2026-12-11_t155/.",
+   "title": "T-155 A+ 노출 실측 — 4권×5모듈 20/20 전부 노출·6호 수정 헤드라인 반영 확인",
+   "note": "amazon.com 직접 접속(16:11~16:37 KST)으로 From the Publisher 모듈 전수 확인 → 4권 20/20 노출, 미노출 0건. 6호 B0HV3MCJX5 5/5 — 헤드라인 'One page. One picture. Cut, match, glue — done.'(2차 수정본, 1차본 아님: 캐시 위험 해소)·3분할·오버레이·사양 8행·비교표($13.99/$9.99/$9.99/$12.99·100/47/48/120). 1호 B0HTZ7XBQY 5/5 'One puzzle a page, in print you can read' · 3호 B0HTZ9P3NM 5/5 'Cutting practice that grows with the child' · 4호 B0HTZYS3YX 5/5 'Large print that keeps the puzzle hard'. 이미지 전부 렌더·alt 게시. 중간에 amazon.com 'I am human' 확인 페이지가 3번 끼어들었고(딥링크·검색·모바일·세션 재개 모두 같은 응답, 체크박스는 누르지 않음) 권당 1회·5~7분 간격 재시도로 전부 통과 — 차단은 속도 제한 성질. 관찰: 3·4호 비교표 지표 행은 'Inside each book'(문장형)으로 1·6호의 'Puzzles or activities'(숫자)와 다름, 3호만 오버레이 박스가 그림을 일부 가림. 미노출 0건이라 KDP 문의 불필요(초안만 §4 예비). 문서·스크린샷 15장 kdp-project/evidence/2026-12-11_t155/.",
    "evidence": [
     "url:https://www.amazon.com/dp/B0HV3MCJX5",
     "url:https://www.amazon.com/dp/B0HTZ7XBQY",
-    "url:https://www.amazon.com/dp/B0HTZ9P3NM"
+    "url:https://www.amazon.com/dp/B0HTZ9P3NM",
+    "url:https://www.amazon.com/dp/B0HTZYS3YX"
    ]
   },
   {
