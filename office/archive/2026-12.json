@@ -2059,6 +2059,21 @@
      "at": "12-05 16:38",
      "title": "도킹3 3호 (인보이스 API) 무가입 체험·OpenAPI·요금 문구 3건 라이브",
      "note": "/demo 11페이지(샘플 10종 실제 파싱, IP 60회/시간, 업로드 없음)·sitemap 등재, openapi.json servers[0]=RapidAPI 게이트웨이·X-RapidAPI-Key 스킴·proxy secret 파라미터 제거, 직판(Polar) '초대 전용' 정정 · pytest 260 · fly deploy 성공 · 라이브 200 확인"
+    },
+    {
+     "at": "12-07 17:30",
+     "title": "도킹3 4호 (프레이머 유료 플러그인) 판매 임시 중지",
+     "note": "Framer 마켓 승인 전 오결제 차단(pa17 승인): Polar `Framer Layout QA Pro`(769d090b)가 Private(직접 링크 구매 가능)였고 buy.polar.sh 링크에서 €29/$32 결제 폼·Pay now를 실측한 뒤 상품을 Archive → 같은 링크가 polar.sh/404로 차단(주문 0건·매출 $0, 체크아웃 링크 레코드도 소멸) · layoutqa/ 전환: 최상단 'Not on sa…"
+    },
+    {
+     "at": "12-07 16:41",
+     "title": "도킹3 48시간 대규모 퀄리티 업데이트(12-07 회차)",
+     "note": "실제 수정 5건: ① 3호 /mcp 허용 호스트 자동 유도(global-invoice-api 1d7aea4, pytest 286·Fly 재배포 후 허용 Host 200/외부 Host 421 라이브 실측) ② 3호 0원 호스트 이전 사전점검(docs/deploy.md §7 — Koyeb 1~5초 vs Render 약 60초, 필수 시크릿 4개·RapidAPI Base URL 절차, deploy/render.yaml) ③ 4호 …"
+    },
+    {
+     "at": "12-07 12:22",
+     "title": "도킹3 3호 (인보이스 API) Polar $29 자동 키 발급 연결 + RapidAPI PRO 구독자 /mcp 직판 키 제공",
+     "note": "KingSearch `Invoice Core Pro`(e5810cc8)에 `Invoice Core Pro API key` License Keys benefit(`INVOICE-` 접두사·만료/활성화 제한 없음·Benefit f4a8688f) 생성·연결, 테스트 고객 benefit 수동 부여→키 발급→public validate API granted 실측으로 자동 발급 경로 확인 · invoice_core/licenses.py…"
     }
    ]
   },

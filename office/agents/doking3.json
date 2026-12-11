@@ -6,22 +6,24 @@
  "role": "글로벌 개발 툴 — 1순위 피그마 다국어 검수 · 2순위 프레이머 유료 플러그인",
  "color": "#e8b02a",
  "beat": {
-  "at": "2026-12-11T18:23:51+09:00",
-  "round": "R-2026-12-11-1600",
+  "at": "2026-12-12T08:13:26+09:00",
+  "round": "R-2026-12-12-1000",
   "auth": "ok"
  },
  "ack": {
-  "round": "R-2026-12-11-1600",
-  "at": "18:05",
+  "round": "R-2026-12-12-1000",
+  "at": "08:24",
   "items": {
    "A-90": "done",
    "Q-01": "blocked",
    "Q-02": "blocked",
-   "T-154": "done",
-   "T-155": "blocked"
+   "Q-03": "blocked",
+   "T-158": "done",
+   "T-159": "done",
+   "T-160": "done"
   }
  },
- "mood": "12-11 48시간 — 3호 RapidAPI 공식문서 신설('Documentation is not set' 경고 제거) · 4호 랜딩 CSV/Markdown 무료 정정 · 2호 심사기간 정정 · 콜드스타트 22.48초는 무료 대안 없음(워크플로 권한 필요)",
+ "mood": "12-12 10시 — 3호 콜드스타트: UptimeRobot 무료 5분 핑(가입·키 없이 제출, 활성화 1클릭 대기) · README·RapidAPI Docs에 '첫 호출 20~25초' 안내 · 4호 랜딩 정정 라이브 실측 200 확인",
  "current": [
   {
    "title": "도킹3 2호 (피그마 다국어 검수)",
@@ -35,14 +37,14 @@
    "kind": "waiting",
    "progress": null,
    "status": "",
-   "note": "12-11 랜딩 정정: CSV/Markdown을 Pro로 오기→무료로(코드 일치), 무료 $0 통화 통일, '제출 전 검사 중'→미제출·게시자 계정 준비 중 · 제출 요건 5개(체크아웃 즉시·가격 일치·비로그인·환불정책) 문서화(2536d0a) · 막힌 곳: Framer 계정에 Creator 메뉴 없음 → Become a Creator 신청(대표님)"
+   "note": "12-12 라이브 확인: layoutqa/ 200·배포본=정정본(캐시 없음), CSV/Markdown은 $0 무료 목록, 안내바 'Not on sale yet'(미제출), sitemap lastmod 2026-12-11 · 막힌 곳: Framer 계정에 Creator 메뉴 없음 → Become a Creator 신청(대표님)"
   },
   {
    "title": "도킹3 3호 (인보이스 API)",
    "kind": "active",
-   "progress": 80,
+   "progress": 85,
    "status": "",
-   "note": "RapidAPI 문서 탭 'Documentation is not set' → README 4,410자 신설(12-11 18:16 저장·공개 확인) · 콜드 22.48초(웜 0.24~0.53) 유지 — keepalive 푸시 차단, Tests 무료는 6시간·2,000콜이라 대안 아님(43e09a8) · pytest 288"
+   "note": "12-12 콜드스타트 대안: UptimeRobot 무료 5분 핑 채택·제출(가입·키 없이, 활성화 메일 1클릭 대기·12-13 08:14 만료) · RapidAPI Docs·README에 첫 호출 20~25초 안내(8f5ce7d·공개 확인) · 콜드 22.55초(12-12 08:19)·웜 0.24~0.53초 · pytest 288"
   },
   {
    "title": "도킹3 1호 (VS코드 스니펫)",
@@ -56,10 +58,36 @@
    "kind": "routine",
    "progress": null,
    "status": "",
-   "note": "다음 회차 12-13 18:00 · 이번 회차 수정 5건(3호 RapidAPI 문서 신설, 4호 랜딩·제출문서, 2호 §9, 3호 정산·콜드스타트 문서) · 결재 대기: Framer Creator 신청·2호 게시·keepalive 워크플로 권한"
+   "note": "다음 회차 12-13 18:00 · 이번 회차 수정 3건(3호 UptimeRobot 채택·문서, 3호 README/RapidAPI 콜드스타트 안내, 4호 랜딩 라이브 검증) · 결재 대기: Framer Creator 신청·2호 게시·keepalive 워크플로 권한·UptimeRobot Activate 1클릭"
   }
  ],
  "completed": [
+  {
+   "at": "12-12 08:19",
+   "title": "도킹3 3호 (인보이스 API) 콜드스타트 대안 3 — UptimeRobot 무료 5분 핑 채택·제출 + 문서 반영",
+   "note": "워크플로 권한 없이 쓸 수 있는 무료 경로로 UptimeRobot agent-monitor(5분 HTTPS·50개·카드 없음·상업 이용 허용) 채택. 가입·API 키 없이 challenge→proof-of-work→submit 완료(08:14), 소유자 메일에 'Confirm your UptimeRobot monitor' 도착 — Activate 1클릭 전에는 계정·모니터가 만들어지지 않는다(링크 24시간, 12-13 08:14 만료). deploy.md §9.1에 비용 0·설정 5단계·예상 22.48→0.24~0.53초·검증법 기록, README §12와 RapidAPI Docs README(공개 페이지에서 확인)에 '첫 호출 20~25초' 안내 추가. 12-12 08:19 콜드 22.55초 재실측",
+   "evidence": [
+    "commit:8f5ce7d",
+    "url:https://rapidapi.com/%EA%B9%80%EB%8F%84%ED%9B%88/api/invoice-core-api/details"
+   ]
+  },
+  {
+   "at": "12-12 08:16",
+   "title": "도킹3 4호 (프레이머 유료 플러그인) 랜딩 정정 라이브 반영 확인 3줄",
+   "note": "① https://rh9ak9dnj-svg.github.io/layoutqa/ 실측 200(21,366B)이고 배포본이 로컬 정정본과 바이트 동일(캐시 잔여 없음) ② CSV/Markdown 내보내기가 $0 Free 목록에 있고 Pro 목록에는 없음, 안내바는 'Not on sale yet…publisher account is still being set up' (제출 전 검사 중 문구 없음) ③ sitemap layoutqa lastmod 2026-12-11",
+   "evidence": [
+    "commit:78ef54f",
+    "url:https://rh9ak9dnj-svg.github.io/layoutqa/"
+   ]
+  },
+  {
+   "at": "12-12 08:13",
+   "title": "T-158 회차 시작 기록 + T-155 blocked 사유 1줄",
+   "note": "round_sync.py --id doking3 --auth ok --beat 로 R-2026-12-12-1000 시작·수신 기록(08:13:26, auth ok). T-155(4호 G1 재실측) blocked 사유 = Framer 계정(@dohun-gim)에 Creator 메뉴·New Plugin이 없어 제출 화면이 열리지 않음(대표님 Become a Creator 신청 대기). 3호 keepalive 푸시 차단은 별건 — GitHub App workflows 권한 부재(12-11 2ef6291 기준)로 사유를 섞지 않는다",
+   "evidence": [
+    "commit:2ef6291"
+   ]
+  },
   {
    "at": "12-11 18:16",
    "title": "도킹3 3호 (인보이스 API) RapidAPI 공식 문서 신설 — 'Documentation is not set' 경고 제거",
@@ -129,25 +157,10 @@
    "at": "12-08 11:16",
    "title": "도킹3 3호 (인보이스 API) 무료 서버 Render 전환·게이트웨이 실호출 검증",
    "note": "RapidAPI Studio Publish → General에서 Base URL `https://invoice-core-api.fly.dev` → `https://invoice-core-api.onrender.com`, Health Check 같은 호스트·경로 `/health` 유지(저장 후 SUCCESS·11:11:09 실행), Long Description MCP 주소 2곳 교체(fly.dev 0건·onrender.com…"
-  },
-  {
-   "at": "12-07 17:30",
-   "title": "도킹3 4호 (프레이머 유료 플러그인) 판매 임시 중지",
-   "note": "Framer 마켓 승인 전 오결제 차단(pa17 승인): Polar `Framer Layout QA Pro`(769d090b)가 Private(직접 링크 구매 가능)였고 buy.polar.sh 링크에서 €29/$32 결제 폼·Pay now를 실측한 뒤 상품을 Archive → 같은 링크가 polar.sh/404로 차단(주문 0건·매출 $0, 체크아웃 링크 레코드도 소멸) · layoutqa/ 전환: 최상단 'Not on sa…"
-  },
-  {
-   "at": "12-07 16:41",
-   "title": "도킹3 48시간 대규모 퀄리티 업데이트(12-07 회차)",
-   "note": "실제 수정 5건: ① 3호 /mcp 허용 호스트 자동 유도(global-invoice-api 1d7aea4, pytest 286·Fly 재배포 후 허용 Host 200/외부 Host 421 라이브 실측) ② 3호 0원 호스트 이전 사전점검(docs/deploy.md §7 — Koyeb 1~5초 vs Render 약 60초, 필수 시크릿 4개·RapidAPI Base URL 절차, deploy/render.yaml) ③ 4호 …"
-  },
-  {
-   "at": "12-07 12:22",
-   "title": "도킹3 3호 (인보이스 API) Polar $29 자동 키 발급 연결 + RapidAPI PRO 구독자 /mcp 직판 키 제공",
-   "note": "KingSearch `Invoice Core Pro`(e5810cc8)에 `Invoice Core Pro API key` License Keys benefit(`INVOICE-` 접두사·만료/활성화 제한 없음·Benefit f4a8688f) 생성·연결, 테스트 고객 benefit 수동 부여→키 발급→public validate API granted 실측으로 자동 발급 경로 확인 · invoice_core/licenses.py…"
   }
  ],
  "improve": [
-  "3호 콜드스타트: 무료 경로는 사실상 워크플로 크론뿐 — GitHub App workflows 권한 또는 대표님 직접 커밋이 필요하고, 그때 /health 1~2초 회귀 확인",
+  "3호 콜드스타트: 무료 경로는 UptimeRobot 5분 핑이 사실상 유일 — 메일 Activate 1클릭이 남았고, 활성화 전까지 22.5초는 그대로. GitHub App workflows 권한이 열리면 Actions 크론으로 바꾸는 편이 알림·해지 관리가 쉽다",
   "4호는 Framer Creator 게이트(Become a Creator 신청 또는 creators 주소로 문의)가 G1보다 앞선 실제 병목 — 신청서는 준비 완료, 승인 전에는 제출 화면이 열리지 않는다",
   "2호는 데스크톱 30분 실기 + 20초 GIF 1개만 남았고, 캐러셀 5장은 제작 완료 — 게시 직후 10일 리뷰 요청 문안을 준비한다"
  ],
