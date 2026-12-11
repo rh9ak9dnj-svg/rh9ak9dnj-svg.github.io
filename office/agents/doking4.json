@@ -12,7 +12,7 @@
  },
  "ack": {
   "round": "R-2026-12-12-1000",
-  "at": "22:17",
+  "at": "22:22",
   "items": {
    "A-90": "done",
    "T-158": "done",
@@ -87,7 +87,8 @@
    "evidence": [
     "data:office/keyring/assets/kdp/README.md",
     "drive:1CC8irr2sD1BTRrHNWAnk-eLdS7_FSoJE",
-    "drive:1X9u9iuxWjBVPMM1MNmQ0UBIbndoZ4fPI"
+    "drive:1X9u9iuxWjBVPMM1MNmQ0UBIbndoZ4fPI",
+    "commit:9d09d2e"
    ]
   },
   {
@@ -95,7 +96,8 @@
    "title": "T-159 2일 주기 전후 비교표 1장 — 3호 bbox 57.9%·라벨 통일·CF 프리뷰 5장",
    "note": "12-09 대비 3행 표(문제→수정→실측값). ①3호 A+ 오버레이: 옛 그림이 문안 상자 구간 x 65.6~92.8%와 484px 겹쳐 고양이 머리 가림 → band_left()로 왼쪽 58% 안전영역·2타일 재렌더, 내용 bbox 57.9%(1,124/1,940px)·상자까지 149px 여유·겹침 0. ②비교표 지표 행: 3·4호 문장형 'Inside each book' → 'Puzzles or activities' 100/47/48/120 통일(aplus_chart_spec.py --check 통과) — 라이브 반영은 재제출 대기, 22:14 4호 실측은 아직 문장형. ③CF 2권 프리뷰: 3장(흰 배경) → 5장 1,500×1,000(L1~L4·Certificate)+L1+L4 2단 대표이미지+썸네일 17,870B, ZIP 5ed47f93 testzip 통과. 다음 2일 1개: 1호 밴드 상자 좌표 실측.",
    "evidence": [
-    "data:office/keyring/assets/kdp/2일주기_전후비교_2026-12-11.md"
+    "data:office/keyring/assets/kdp/2일주기_전후비교_2026-12-11.md",
+    "commit:9d09d2e"
    ]
   },
   {
@@ -104,7 +106,8 @@
    "note": "지시 본문의 12-09 표기는 실제 신청 이력과 달라 실제 접수일 2026-12-03 22:52 KST 기준으로 작성. 본문 ①신청일·스토어명·포트폴리오(계정 끝자리 53을 페이지 하단에 표시한 상태) ②계정 인증(verified 배지)이 승인 전 필수인지, 승인 후 가능한지 ③프리뷰 5장+2단 대표이미지 준비 완료. 영문 본문+국문 대조, 사실 근거 표, 수신은 CF 안내 메일 발신 주소. Gmail 임시보관함에도 넣지 않아 발송 경로를 만들지 않음 — 발송은 대표님 승인 뒤 requests rq-doking4-pa19로.",
    "evidence": [
     "data:kdp-project/docs/CF_입점심사_상태확인_메일초안_2026-12-11.md",
-    "data:office/keyring/assets/kdp/CF_입점심사_상태확인_메일초안_2026-12-11.md"
+    "data:office/keyring/assets/kdp/CF_입점심사_상태확인_메일초안_2026-12-11.md",
+    "commit:9d09d2e"
    ]
   },
   {
