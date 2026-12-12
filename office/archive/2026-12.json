@@ -2074,6 +2074,16 @@
      "at": "12-07 12:22",
      "title": "도킹3 3호 (인보이스 API) Polar $29 자동 키 발급 연결 + RapidAPI PRO 구독자 /mcp 직판 키 제공",
      "note": "KingSearch `Invoice Core Pro`(e5810cc8)에 `Invoice Core Pro API key` License Keys benefit(`INVOICE-` 접두사·만료/활성화 제한 없음·Benefit f4a8688f) 생성·연결, 테스트 고객 benefit 수동 부여→키 발급→public validate API granted 실측으로 자동 발급 경로 확인 · invoice_core/licenses.py…"
+    },
+    {
+     "at": "12-09 16:31",
+     "title": "도킹3 48시간 점검 5건",
+     "note": "① 4호 'Framer 심사 대기'는 미제출로 정정(도움말=즉시 게시 vs 개발자 문서=승인, 문서 상충)·랜딩 안내·CTA·FAQ·POLAR_SALES_STATUS 수정 + 제출 패키지 FRAMER_SUBMISSION.md ② 4호 플러그인 가격 $32 one-time(€29 in EUR) — Framer 모범사례 USD ③ 3호 /health 콜드스타트 22.45초 실측 → 5분 무료 keepalive 워크플로 + 경로별…"
+    },
+    {
+     "at": "12-08 11:16",
+     "title": "도킹3 3호 (인보이스 API) 무료 서버 Render 전환·게이트웨이 실호출 검증",
+     "note": "RapidAPI Studio Publish → General에서 Base URL `https://invoice-core-api.fly.dev` → `https://invoice-core-api.onrender.com`, Health Check 같은 호스트·경로 `/health` 유지(저장 후 SUCCESS·11:11:09 실행), Long Description MCP 주소 2곳 교체(fly.dev 0건·onrender.com…"
     }
    ]
   },

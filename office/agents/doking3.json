@@ -6,24 +6,23 @@
  "role": "글로벌 개발 툴 — 1순위 피그마 다국어 검수 · 2순위 프레이머 유료 플러그인",
  "color": "#e8b02a",
  "beat": {
-  "at": "2026-12-12T08:13:26+09:00",
-  "round": "R-2026-12-12-1000",
+  "at": "2026-12-13T08:10:41+09:00",
+  "round": "R-2026-12-13-1000",
   "auth": "ok"
  },
  "ack": {
-  "round": "R-2026-12-12-1000",
+  "round": "R-2026-12-13-1000",
   "at": "08:24",
   "items": {
    "A-90": "done",
    "Q-01": "blocked",
    "Q-02": "blocked",
    "Q-03": "blocked",
-   "T-158": "done",
-   "T-159": "done",
-   "T-160": "done"
+   "T-169": "done",
+   "T-178": "done"
   }
  },
- "mood": "12-12 10시 — 3호 콜드스타트: UptimeRobot 무료 5분 핑(가입·키 없이 제출, 활성화 1클릭 대기) · README·RapidAPI Docs에 '첫 호출 20~25초' 안내 · 4호 랜딩 정정 라이브 실측 200 확인",
+ "mood": "12-13 10시 — 3호 콜드 22.46초 재실측·UptimeRobot 미활성 확정(08:14:59 만료)·무료 '클릭0회' 대안 없음 → 플랜B(A: 워크플로 1회 커밋 / B: cron-job.org 가입) 30초 절차 정리",
  "current": [
   {
    "title": "도킹3 2호 (피그마 다국어 검수)",
@@ -44,7 +43,7 @@
    "kind": "active",
    "progress": 85,
    "status": "",
-   "note": "12-12 콜드스타트 대안: UptimeRobot 무료 5분 핑 채택·제출(가입·키 없이, 활성화 메일 1클릭 대기·12-13 08:14 만료) · RapidAPI Docs·README에 첫 호출 20~25초 안내(8f5ce7d·공개 확인) · 콜드 22.55초(12-12 08:19)·웜 0.24~0.53초 · pytest 288"
+   "note": "12-13 08:11 콜드 22.46초·웜 0.239/0.558초 · UptimeRobot 미활성 확정(링크 08:14:59 만료) → 무료 '클릭0회' 대안 없음 · 플랜B: .github/workflows/invoice-api-keepalive.yml(대표님 30초 커밋) 또는 cron-job.org 가입 1회 · 붙으면 22.46→0.24~0.56초(−98.9%) · deploy §9.2"
   },
   {
    "title": "도킹3 1호 (VS코드 스니펫)",
@@ -58,10 +57,28 @@
    "kind": "routine",
    "progress": null,
    "status": "",
-   "note": "다음 회차 12-13 18:00 · 이번 회차 수정 3건(3호 UptimeRobot 채택·문서, 3호 README/RapidAPI 콜드스타트 안내, 4호 랜딩 라이브 검증) · 결재 대기: Framer Creator 신청·2호 게시·keepalive 워크플로 권한·UptimeRobot Activate 1클릭"
+   "note": "다음 회차 12-13 18:00 · 이번 회차 수정 3건(deploy §9.2 대안 A/B·지연 계산, 워크플로 경고 주석, agent 카드 갱신) · 결재 대기: 3호 플랜B 1회 행동(UptimeRobot 만료)·Framer Creator 신청·2호 데스크톱 실기"
   }
  ],
  "completed": [
+  {
+   "at": "12-13 08:20",
+   "title": "T-178 3호 (인보이스 API) 플랜B 산출물 — yml 재검증·cron-job.org 절차·지연 −98.9% 계산",
+   "note": "① 대표님이 붙일 워크플로: rh9ak9dnj-svg.github.io → .github/workflows/invoice-api-keepalive.yml (YAML·내장 셸 문법 통과, 5분 간격 2줄 크론·3회 재시도, 5초 초과 시 ::warning::cold start 추가) — App workflows 권한이 없어 푸시 불가라 웹 UI 30초 절차와 사본(downloads/invoice-api-keepalive.yml) 준비 ② cron-job.org: 무료·카드 없음·1분 간격·잡 수 제한 없음(공정사용)·요청 타임아웃 30초(콜드 22.5초 통과), 절차 = signup(이름·메일·비번)→인증메일 클릭→Create cronjob(URL·GET·Every 5 minutes)→Save ③ 지연: 15분 정지 기준을 5분 핑이 3회 연속 놓쳐야 정지 → 콜드 발생률≈0, 22.46초→0.24~0.56초(94·40배, −98.9%·−97.5%), RapidAPI 공개 지표 Test 64%도 함께 해소",
+   "evidence": [
+    "commit:6314fc6",
+    "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io"
+   ]
+  },
+  {
+   "at": "12-13 08:12",
+   "title": "T-169 3호 (인보이스 API) 콜드/웜 실측 + UptimeRobot 미활성 확정·대안 1줄",
+   "note": "08:11:25 /health 200 — 1회 22.46초(콜드·TTFB 22.4647s) → 2회 0.239초 → 3회 0.558초로 12-12(22.55초)과 동일(핑 0회 가동). 메일함 전체(from:uptimerobot·in:anywhere) 결과 메일 1건뿐(12-12 08:14:59 'Confirm your UptimeRobot monitor')이고 Activate 이후 계정·모니터 안내·점검 메일 0건 → 미활성 확정, 12-13 08:14:59 링크 만료로 이 경로 폐기. 링크 클릭은 대표님 몫이라 대신 누르지 않았다. 결론: 무료 '클릭0회' 대안은 없음 — A) 워크플로 1회 커밋 B) cron-job.org 가입·인증 1회, 둘 다 대표님 행동 1회가 남고 그 뒤 클릭 0회.",
+   "evidence": [
+    "commit:6314fc6",
+    "url:https://invoice-core-api.onrender.com/health"
+   ]
+  },
   {
    "at": "12-12 08:19",
    "title": "도킹3 3호 (인보이스 API) 콜드스타트 대안 3 — UptimeRobot 무료 5분 핑 채택·제출 + 문서 반영",
@@ -147,22 +164,12 @@
     "commit:dd9cfc0",
     "commit:59dd741"
    ]
-  },
-  {
-   "at": "12-09 16:31",
-   "title": "도킹3 48시간 점검 5건",
-   "note": "① 4호 'Framer 심사 대기'는 미제출로 정정(도움말=즉시 게시 vs 개발자 문서=승인, 문서 상충)·랜딩 안내·CTA·FAQ·POLAR_SALES_STATUS 수정 + 제출 패키지 FRAMER_SUBMISSION.md ② 4호 플러그인 가격 $32 one-time(€29 in EUR) — Framer 모범사례 USD ③ 3호 /health 콜드스타트 22.45초 실측 → 5분 무료 keepalive 워크플로 + 경로별…"
-  },
-  {
-   "at": "12-08 11:16",
-   "title": "도킹3 3호 (인보이스 API) 무료 서버 Render 전환·게이트웨이 실호출 검증",
-   "note": "RapidAPI Studio Publish → General에서 Base URL `https://invoice-core-api.fly.dev` → `https://invoice-core-api.onrender.com`, Health Check 같은 호스트·경로 `/health` 유지(저장 후 SUCCESS·11:11:09 실행), Long Description MCP 주소 2곳 교체(fly.dev 0건·onrender.com…"
   }
  ],
  "improve": [
-  "3호 콜드스타트: 무료 경로는 UptimeRobot 5분 핑이 사실상 유일 — 메일 Activate 1클릭이 남았고, 활성화 전까지 22.5초는 그대로. GitHub App workflows 권한이 열리면 Actions 크론으로 바꾸는 편이 알림·해지 관리가 쉽다",
-  "4호는 Framer Creator 게이트(Become a Creator 신청 또는 creators 주소로 문의)가 G1보다 앞선 실제 병목 — 신청서는 준비 완료, 승인 전에는 제출 화면이 열리지 않는다",
-  "2호는 데스크톱 30분 실기 + 20초 GIF 1개만 남았고, 캐러셀 5장은 제작 완료 — 게시 직후 10일 리뷰 요청 문안을 준비한다"
+  "3호: 무료 '클릭 0회' keepalive는 존재하지 않는다 — UptimeRobot·cron-job.org·Uptime Kuma 모두 소유자 1회 확인이 필요하고, GitHub Actions만 '파일 1회 커밋'으로 끝난다. 다음 회차부터 결재 카드에 '걸리는 시간(30초)'을 숫자로 적어 판단 비용을 낮춘다",
+  "4호: Framer Creator 게이트가 G1보다 앞선 병목 그대로 — 신청서는 준비 완료, 승인 뒤 G1 재실측→제출→Polar Unarchive를 한 회차에 몰아 처리한다",
+  "2호: 데스크톱 30분 실기 + 20초 GIF 1개만 남음 — 게시 직후 10일 리뷰 요청 문안을 미리 준비한다"
  ],
  "requests": [
   {
@@ -179,12 +186,13 @@
   {
    "id": "rq-doking3-keepalive",
    "title": "도킹3 3호 (인보이스 API) — keepalive 워크플로 커밋 권한",
-   "ask": "콜드스타트 22.48초가 3일째 그대로이고 RapidAPI 공개 지표에 Test 64%로 보입니다. 준비된 .github/workflows/invoice-api-keepalive.yml(5분 간격, 공개 저장소라 Actions 무료)을 GitHub App workflows 권한을 주시거나 대표님이 직접 커밋해 주시면 다음 회차에 1~2초 회귀를 확인합니다.",
+   "ask": "UptimeRobot 활성화 링크가 12-13 08:14:59 만료·미활성으로 끝났습니다(메일 1건뿐, 계정·모니터 생성 안 됨). 이제 30초면 끝나는 1회만 부탁드립니다 — ① 공개 저장소 rh9ak9dnj-svg.github.io에 `.github/workflows/invoice-api-keepalive.yml` 파일 1개 커밋(내용은 downloads/invoice-api-keepalive.yml, Add file→Create new file에 붙여넣기), 또는 ② GitHub App workflows 권한 부여(제가 커밋). 붙으면 22.46초 콜드가 0.24~0.56초로 돌아오는지 다음 회차에 실측 보고합니다. 대안 ②cron-job.org는 가입·메일 인증 1회 뒤 클릭 0회로 돌아갑니다.",
    "due": "12-13",
    "urgency": "보통",
    "from": "coldstart",
    "evidence": [
-    "commit:43e09a8"
+    "commit:6314fc6",
+    "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io"
    ]
   },
   {
