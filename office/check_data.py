@@ -545,6 +545,26 @@ def _self_url_spans(text: str) -> list:
     return spans
 
 
+def _url_spans(text: str):
+    """링크(URL) 안쪽 구간 — 숫자 ID·경로를 개인정보로 오인하지 않기 위한 예외 범위.
+
+    12-12: Etsy 정책 주소의 문서 ID(`…/legal/policy/ai/1698401410485`)가
+    주민등록번호 형태(13자리)로 잡혀 회의록 2행이 영구히 '검사 실패'가 됐다.
+    URL 안의 숫자는 개인 식별번호가 아니므로 이 구간만 예외로 둔다.
+    이메일 주소·전화번호·실명 검사는 그대로다.
+    """
+    spans = []
+    for m in re.finditer(r"https?://[^\s)\]>'\"`]+|www\.[^\s)\]>'\"`]+", text):
+        spans.append((m.start(), m.end()))
+    # 스키마 없이 적은 주소(`etsy.com/legal/policy/ai/1698401410485`)도 같은 예외다.
+    for m in re.finditer(r"\b(?:[A-Za-z0-9-]+\.)+[A-Za-z]{2,}/[^\s)\]>'\"`]+", text):
+        spans.append((m.start(), m.end()))
+    return spans
+
+
+URL_EXEMPT_LABELS = ("주민등록번호 형태", "휴대폰 번호")
+
+
 def check_secrets() -> None:
     """office/ 아래 텍스트 파일 전체에서 개인정보 패턴을 찾는다 (keyring/ 하위 포함)."""
     for path in sorted(ROOT.rglob("*")):
@@ -558,8 +578,16 @@ def check_secrets() -> None:
             continue
         rel = path.relative_to(ROOT)
         spans = _self_url_spans(text)
+        url_spans = _url_spans(text)
         for pattern, label in FORBIDDEN:
             for hit in pattern.finditer(text):
+                if label in URL_EXEMPT_LABELS and any(a <= hit.start() and hit.end() <= b for a, b in url_spans):
+                    continue
+                # 도메인 없이 경로만 적은 인용(`/legal/policy/ai/1698401410485`)도 같은 예외다.
+                # 경로 한 칸(‘/’ 뒤)의 긴 숫자는 문서 ID이지 개인 식별번호가 아니다.
+                if (label in URL_EXEMPT_LABELS and hit.start() > 0 and text[hit.start() - 1] == "/"
+                        and len(hit.group(0)) >= 10):
+                    continue
                 # GitHub가 커밋 작성자용으로 주는 noreply 주소는 개인 메일이 아니라
                 # 오히려 개인 메일 노출을 막는 값이다(키링2가 이 주소로 교정).
                 if label == "이메일 주소" and hit.group(0).endswith("@users.noreply.github.com"):

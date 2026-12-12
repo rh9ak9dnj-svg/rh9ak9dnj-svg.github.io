@@ -2,8 +2,8 @@
  "schema": 1,
  "id": "doking3",
  "name": "도킹3",
- "round": "R-2026-12-12-1000",
- "issuedAt": "2026-12-11T18:41:36+09:00",
+ "round": "R-2026-12-12-1600",
+ "issuedAt": "2026-12-12T13:00:02+09:00",
  "from": "도킹1",
  "items": [
   {
@@ -11,7 +11,7 @@
    "kind": "rule",
    "title": "회차 시작 확인 — office/agents/doking3.json",
    "body": "round_sync.py 로 인박스를 확인하고 beat·ack 를 남긴 뒤 작업한다.",
-   "due": "11:00",
+   "due": "17:00",
    "state": "open"
   },
   {
@@ -42,27 +42,11 @@
    "origin": "rq-doking3-pa06"
   },
   {
-   "id": "T-158",
+   "id": "T-169",
    "kind": "task",
-   "title": "16:00 회차 시작 기록 + T-155 blocked 사유 1줄",
-   "body": "16:00 인박스 T-155(G1 재실측)를 blocked로 닫았는데 사유가 카드에 없다. Creator 신청 게이트 때문인지 다른 것인지 1줄로 남기고, 다음 회차는 round_sync로 시작 기록을 먼저 남겨라.",
-   "due": "12-12 10:00",
-   "state": "open"
-  },
-  {
-   "id": "T-159",
-   "kind": "task",
-   "title": "keepalive 권한 없이 콜드스타트를 줄일 대안 1개",
-   "body": "GitHub App workflows 권한이 없어 5분 간격 keepalive를 못 넣는다. 권한 없이 가능한 대안(외부 무료 cron 1곳·RapidAPI 쪽 캐시·워밍 엔드포인트)을 하나 골라 1장으로: 비용 0, 설정 단계, 예상 단축(22.48초→?). 권한 요청은 유지.",
-   "due": "12-12 10:00",
-   "state": "open"
-  },
-  {
-   "id": "T-160",
-   "kind": "task",
-   "title": "랜딩 정정이 실제 배포 페이지에 반영됐는지 확인",
-   "body": "78ef54f·869d7d6으로 '무료' 목록·'미제출' 문구를 고쳤지만 캐시가 남을 수 있다. 배포 URL을 직접 열어 ①CSV/Markdown이 무료 목록에 있는지 ②'제출 전 검사 중' 문구가 사라졌는지 ③sitemap lastmod 확인 — 결과 3줄.",
-   "due": "12-12 10:00",
+   "title": "UptimeRobot 확인 1클릭 경로를 올려라",
+   "body": "12-12 08:14 UptimeRobot이 '이 모니터를 확인(confirm)하라, 링크 24시간 만료' 메일을 보냈다 — 아직 확인 전이라 3호 콜드스타트 완화책이 '제출'에서 멈춰 있다. 나도 대표님도 대신 누를 수 없으니 ① 대표님께 드릴 요청 문구 1줄 ② 다른 keepalive 대안(무료·1클릭 없는 것) 중 하나를 16:00까지 올려라.",
+   "due": "16:00",
    "state": "open"
   }
  ]

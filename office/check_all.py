@@ -14,6 +14,7 @@
 import glob
 import json
 import os
+import subprocess
 import sys
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
@@ -122,6 +123,22 @@ def main():
         if newest and (newest - ddt) > check_agent.timedelta(hours=12):
             hours = int((newest - ddt).total_seconds() // 3600)
             warns.append("%s 가 개인 카드(%s)보다 %d시간 오래됨 — 사본 합치기 누락(R-1)" % (dfile, newest_id, hours))
+
+    # check_data.py 의 '검사 실패' 를 경고로 끌어온다.
+    # 12-12: check_all 은 '실패 0'인데 check_data 는 6건 실패였다 — 개인정보 검사가
+    # 이 화면에 안 떠서 12:00·18:30 검수에서 놓친다(공개 저장소에 개인 메일).
+    # 경고 전용 원칙은 그대로다 — push 는 막지 않는다.
+    try:
+        out = subprocess.run([sys.executable, p("check_data.py")], cwd=OFFICE,
+                             capture_output=True, text=True, timeout=120).stdout
+        if "검사 실패:" in out:
+            tail = out.split("검사 실패:", 1)[1]
+            for line in tail.splitlines():
+                line = line.strip()
+                if line.startswith("- "):
+                    warns.append("check_data " + line[2:])
+    except Exception as e:  # 검사기 자체가 깨져도 이 검사는 계속 돈다
+        warns.append("check_data 를 돌리지 못함: %s" % e)
 
     # 크기
     rows = [p("summary.json"), p("round.json"), p("data.json"), p("keyring-data.json")]

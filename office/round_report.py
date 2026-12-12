@@ -86,9 +86,16 @@ def today_commits():
             rest.append(subj.strip())
     for subj in rest:
         for aid, name in NAME.items():
-            if subj.startswith(aid + ":") or subj.startswith(name + ":"):
-                out[aid] = out.get(aid, 0) + 1
-                break
+            # 12-12: `keyring2: …`·`키링2: …` 만 보던 탓에 `키링2 12-12 10:45 회차 — …`
+            # (이름 + 공백) 형식 7건이 또 '커밋 0'으로 잡혔다. 이름 뒤에 오는 구분자
+            # (:·공백···—)까지 인정한다. 이름이 다른 낱말의 앞부분인 경우는 막는다.
+            for head in (aid + ":", name + ":", name + " ", name + "·", name + "—", name + "-"):
+                if subj.startswith(head):
+                    out[aid] = out.get(aid, 0) + 1
+                    break
+            else:
+                continue
+            break
     return out
 
 

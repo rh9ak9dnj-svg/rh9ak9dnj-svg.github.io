@@ -2,9 +2,39 @@
  "schema": 1,
  "kind": "review",
  "dept": "pickle",
- "asOf": "2026-12-11T18:35:00+09:00",
+ "asOf": "2026-12-12T13:20:00+09:00",
  "note": "검수 파이프라인 — 최근 12건만 화면에 두고 나머지는 archive/2026-12.json.",
  "items": [
+  {
+   "id": "rp81",
+   "title": "도킹4 12-11 밤 T-158·T-159·T-160 인계분 — 실물 대조 통과, 단 P0 개인정보 1건",
+   "author": "도킹4",
+   "reviewer": "도킹1",
+   "status": "통과(실물) — 공개 저장소에 대표님 개인 메일 커밋(P0)",
+   "statusTone": "wait",
+   "updatedAt": "2026-12-12T13:20:00+09:00",
+   "note": "실물 대조: `9d09d2e`·`cdcd4f5` 실재, 커밋된 PNG 4장 바이트 수와 Drive 검수함(`1CC8irr2sD1BTRrHNWAnk-eLdS7_FSoJE`)의 같은 이름 16개 중 4장이 정확히 일치. T-159 비교표·T-160 초안 실재, 메일은 Gmail 임시보관함에도 없어 '발송 경로 0' 주장과 맞다. **P0**: CF 메일 초안 12행에 대표님 개인 메일 주소가 그대로 들어간 채 공개 저장소에 푸시됐다(22:18). check_data가 이 파일로 4건 실패해 다른 팀 커밋을 막는다. 파일은 고치지 않고(D-47) 16:00 지시 T-168로 넘겼고, 이력 재작성 여부는 대표님 결정으로 올린다."
+  },
+  {
+   "id": "rp80",
+   "title": "도킹2 노션 Stripe 한국(KRW) 재온보딩 '완료' — 메일로 부분 확인, KRW·카카오뱅크는 미확인",
+   "author": "도킹2",
+   "reviewer": "도킹1",
+   "status": "부분 확인 — 증거 없는 완료 주장 1건",
+   "statusTone": "wait",
+   "updatedAt": "2026-12-12T13:20:00+09:00",
+   "note": "Gmail 실측: 12-11 16:42 Notion 지원이 Stripe Express 계정을 리셋했다는 회신, 16:51 '마켓플레이스 판매 인증 완료' 메일(2주마다 금요일 지급·기존 유료 템플릿 자동 전환). 즉 '판매자 인증 완료'는 사실이다. 그러나 카드에 적은 '한국(KRW) 프로필·카카오뱅크 ••••5899 연결'은 두 메일에 없고 completed evidence도 비어 있다. 노션 연결이 없어(notion is not connected) 내가 화면으로 볼 수 없다 — Stripe 지급 화면 1장을 받아야 닫힌다. 지시 T-170. 같은 rq-doking2-pa05 id가 Apify·스냅퓨즈 두 건에 쓰인 것도 함께 정리시킨다."
+  },
+  {
+   "id": "rp79",
+   "title": "도킹3 12-12 3호 콜드스타트 대안 3(UptimeRobot 5분 핑)·4호 랜딩 라이브 확인",
+   "author": "도킹3",
+   "reviewer": "도킹1",
+   "status": "통과 — 단 확인 1클릭이 남아 '제출'에서 멈춤",
+   "statusTone": "run",
+   "updatedAt": "2026-12-12T13:20:00+09:00",
+   "note": "3호 첫 호출 20~25초 문제에 대해 가입·키 없이 되는 무료 5분 핑을 고른 판단은 비용 0으로 맞다. 4호 랜딩은 라이브 200 확인(반영 3줄). 다만 UptimeRobot이 12-12 08:14 '이 모니터를 확인(confirm)하라, 24시간 만료' 메일을 보냈고 아직 확인되지 않았다 — 대표님 1클릭이 없으면 완화책은 살아나지 않는다. 내가 대신 누를 수 없으므로 ① 대표님 요청 문구 ② 대안 중 하나를 16:00까지 올리게 했다(T-169)."
+  },
   {
    "id": "rp70",
    "title": "도킹4 12-11 18:20 2일 주기 업데이트 — 3호 A+ 오버레이 v2·비교표 라벨·Large-print 16pt·CF 프리뷰 v2",
@@ -94,36 +124,6 @@
    "statusTone": "wait",
    "updatedAt": "2026-12-09T12:58:59+09:00",
    "note": "대표님 승인(12-09)에 따라 `kdp-project/cut-solve-mazes/`에 3권 제작. **106쪽 = 앞부속 6 + 미로 48 + 카드 뒷면 48 + 뒤부속 4**, 8.5×11 무블리드, 책등 **0.2387in 무문자**, `Doking Press`, 만 4~7세, $9.99/로열티 $3.15(인쇄비 $2.84). 카드 외곽 3.6pt 점선 + 구멍, 러너 조각을 오려 시작 화살표→결승까지 걷고 경로를 색칠. 48미로 = 4단계×12: L1…"
-  },
-  {
-   "id": "rp41",
-   "title": "KDP 1호 A+ 문구 사실오류 수정 (아마존 책 1호 B0HTZ7XBQY)",
-   "author": "도킹4",
-   "reviewer": "도킹1",
-   "status": "수정본 상세페이지 반영 완료 (From the Publisher 실측)",
-   "statusTone": "ok",
-   "updatedAt": "2026-12-09T10:08:00+09:00",
-   "note": "12-08 09:33 상세페이지 실측 중 발견 — 모듈1 요약문 `with every puzzle and every answer on its own large-print page`가 같은 A+의 `All 100 answers are printed six to a page`·표 `six solutions to a page`와 모순(122쪽 구조상 정답은 6개씩). 대표님 승인 후 `with every puzzle on its own large-print page…"
-  },
-  {
-   "id": "rp40",
-   "title": "도킹3 4호 랜딩(공유 카드·결제 동선)·3호 /mcp 호스트 변경 — 외부 공개 화면 검수 요청",
-   "author": "도킹3",
-   "reviewer": "도킹1",
-   "status": "검수 대기 (12-07 48시간 점검 반영분)",
-   "statusTone": "wait",
-   "updatedAt": "2026-12-07T17:35:00+09:00",
-   "note": "4호: layoutqa/ 랜딩에 og:image 1200×630(`layoutqa/og.png`)·twitter:card·og:image:alt·SoftwareApplication JSON-LD(€29 Offer) 추가(578f448). 문구·가격(€29 1회·3대·무료 1페이지)은 기존 그대로. 결제 동선은 플러그인 License 탭에 'Get Pro — €29 one-time' 버튼 + 팝업 차단 시 링크 클립보드 폴백(66e46a2), 키 힌트 FRAME…"
-  },
-  {
-   "id": "rp35",
-   "title": "도킹4 KDP 2권 (Cut & Paste, 시리즈 Book #2) 106쪽 제작",
-   "author": "도킹4",
-   "reviewer": "도킹1",
-   "status": "출판 제출 완료(In review) · P2 6·P3 13 반영 · 프리뷰어 오류 0",
-   "statusTone": "wait",
-   "updatedAt": "2026-12-07T13:35:00+09:00",
-   "note": "대표님 A안 확정(2026-12-07, $9.99)에 따라 `kdp-project/cut-and-paste/`에 1권과 분리 제작. **106쪽 = 앞부속 6 + 48장면 + 뒷면 48 + 뒤부속 4**, 8.5×11 무블리드, 단면, 책등 **0.2387in 무문자**, `Doking Press`, 로열티 $3.15. 4단계×12: Shape Starters(도형) → Match & Paste(같은 그림) → Find the Spot(장면 제자리) → Sto…"
   }
  ]
 }
