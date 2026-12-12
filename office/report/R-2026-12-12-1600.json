@@ -1,0 +1,290 @@
+{
+ "schema": 1,
+ "kind": "round-report",
+ "round": "R-2026-12-12-1600",
+ "note": "",
+ "at": "2026-12-12T18:34:56+09:00",
+ "summary": {
+  "started": 5,
+  "done": 3,
+  "partial": 7,
+  "noresponse": 0,
+  "total": 10
+ },
+ "rows": [
+  {
+   "id": "doking1",
+   "name": "도킹1",
+   "state": "완료",
+   "started": false,
+   "beat": "2026-12-12T13:00:43+09:00",
+   "auth": "401",
+   "authRound": "R-2026-12-12-1600",
+   "items": 2,
+   "done": 1,
+   "blocked": 1,
+   "open": 0,
+   "requests": 2,
+   "delivered": 0,
+   "commits": 2,
+   "inboxRead": true
+  },
+  {
+   "id": "doking2",
+   "name": "도킹2",
+   "state": "미이행",
+   "started": false,
+   "beat": "2026-12-11T16:37:41+09:00",
+   "auth": "401",
+   "authRound": "R-2026-12-11-1600",
+   "items": 4,
+   "done": 0,
+   "blocked": 0,
+   "open": 4,
+   "requests": 4,
+   "delivered": 0,
+   "commits": 0,
+   "inboxRead": false
+  },
+  {
+   "id": "doking3",
+   "name": "도킹3",
+   "state": "미이행",
+   "started": false,
+   "beat": "2026-12-12T08:13:26+09:00",
+   "auth": "ok",
+   "authRound": "R-2026-12-12-1000",
+   "items": 5,
+   "done": 1,
+   "blocked": 3,
+   "open": 1,
+   "requests": 3,
+   "delivered": 0,
+   "commits": 1,
+   "inboxRead": false
+  },
+  {
+   "id": "doking4",
+   "name": "도킹4",
+   "state": "미이행",
+   "started": true,
+   "beat": "2026-12-12T16:09:21+09:00",
+   "auth": "ok",
+   "authRound": "R-2026-12-12-1600",
+   "items": 7,
+   "done": 2,
+   "blocked": 0,
+   "open": 5,
+   "requests": 5,
+   "delivered": 0,
+   "commits": 3,
+   "inboxRead": true
+  },
+  {
+   "id": "keyring1",
+   "name": "키링1",
+   "state": "미이행",
+   "started": true,
+   "beat": "2026-12-12T18:12:00+09:00",
+   "auth": "ok",
+   "authRound": "R-2026-12-12-1600",
+   "items": 6,
+   "done": 3,
+   "blocked": 0,
+   "open": 3,
+   "requests": 4,
+   "delivered": 1,
+   "commits": 9,
+   "inboxRead": true
+  },
+  {
+   "id": "keyring2",
+   "name": "키링2",
+   "state": "완료",
+   "started": true,
+   "beat": "2026-12-12T17:52:00+09:00",
+   "auth": "none",
+   "authRound": "R-2026-12-12-1600",
+   "items": 5,
+   "done": 3,
+   "blocked": 2,
+   "open": 0,
+   "requests": 3,
+   "delivered": 0,
+   "commits": 14,
+   "inboxRead": true
+  },
+  {
+   "id": "keyring3",
+   "name": "키링3",
+   "state": "미이행",
+   "started": false,
+   "beat": "2026-12-12T10:00:20+09:00",
+   "auth": "ok",
+   "authRound": "R-2026-12-12-1000",
+   "items": 5,
+   "done": 1,
+   "blocked": 3,
+   "open": 1,
+   "requests": 3,
+   "delivered": 0,
+   "commits": 1,
+   "inboxRead": false
+  },
+  {
+   "id": "keyring4",
+   "name": "키링4",
+   "state": "미이행",
+   "started": false,
+   "beat": "2026-12-12T10:05:33+09:00",
+   "auth": "ok",
+   "authRound": "R-2026-12-12-1000",
+   "items": 4,
+   "done": 1,
+   "blocked": 1,
+   "open": 2,
+   "requests": 2,
+   "delivered": 0,
+   "commits": 6,
+   "inboxRead": false
+  },
+  {
+   "id": "vooy1",
+   "name": "브이1",
+   "state": "미이행",
+   "started": true,
+   "beat": "2026-12-12T16:01:09+09:00",
+   "auth": "ok",
+   "authRound": "R-2026-12-12-1600",
+   "items": 3,
+   "done": 2,
+   "blocked": 0,
+   "open": 1,
+   "requests": 2,
+   "delivered": 3,
+   "commits": 7,
+   "inboxRead": true
+  },
+  {
+   "id": "vooy2",
+   "name": "브이2",
+   "state": "완료",
+   "started": true,
+   "beat": "2026-12-12T16:14:23+09:00",
+   "auth": "ok",
+   "authRound": "R-2026-12-12-1600",
+   "items": 2,
+   "done": 2,
+   "blocked": 0,
+   "open": 0,
+   "requests": 0,
+   "delivered": 0,
+   "commits": 14,
+   "inboxRead": true
+  }
+ ],
+ "items": {
+  "A-90": {
+   "title": "회차 시작 확인 — office/agents/doking1.json",
+   "done": 9,
+   "blocked": 0,
+   "none": 1
+  },
+  "Q-01": {
+   "title": "Zentor 콜라보(Jessica) 회신 — 4항목 결정",
+   "done": 1,
+   "blocked": 4,
+   "none": 4
+  },
+  "Q-02": {
+   "title": "검로드 첫 판매용 외부 채널 1건(Dev.to/Indie Hackers)",
+   "done": 0,
+   "blocked": 3,
+   "none": 3
+  },
+  "T-170": {
+   "title": "Stripe 지급 화면 1장 + 중복 request id 정리",
+   "done": 0,
+   "blocked": 0,
+   "none": 1
+  },
+  "Q-03": {
+   "title": "도킹3 2호 (피그마 다국어 검수) — 게시 전 데스크톱 30분 실기",
+   "done": 0,
+   "blocked": 3,
+   "none": 2
+  },
+  "T-169": {
+   "title": "UptimeRobot 확인 1클릭 경로를 올려라",
+   "done": 0,
+   "blocked": 0,
+   "none": 1
+  },
+  "Q-04": {
+   "title": "Large-print 체크 여부 결정 (1호·4호)",
+   "done": 0,
+   "blocked": 0,
+   "none": 1
+  },
+  "Q-05": {
+   "title": "CF 입점 심사 상태 확인 메일 발송 승인",
+   "done": 0,
+   "blocked": 0,
+   "none": 1
+  },
+  "T-168": {
+   "title": "(P0) CF 메일 초안의 개인 메일·계정 식별자를 자리표시자로 바꿔라",
+   "done": 1,
+   "blocked": 0,
+   "none": 0
+  },
+  "D-12-005": {
+   "title": "도킹1 결정: 확인종결",
+   "done": 1,
+   "blocked": 0,
+   "none": 0
+  },
+  "T-162": {
+   "title": "도킹노트 실적을 숫자로 고정 + Drive 업로드는 도킹1이 맡는다",
+   "done": 1,
+   "blocked": 0,
+   "none": 0
+  },
+  "T-163": {
+   "title": "커밋 제목을 `키링2 …` 또는 `키링2: …`로 고정하라 (귀속 5회째)",
+   "done": 1,
+   "blocked": 0,
+   "none": 0
+  },
+  "T-164": {
+   "title": "evidence 해시 정정(137f483→b7caf2b) + 리스팅 패키지 md 위치",
+   "done": 0,
+   "blocked": 0,
+   "none": 1
+  },
+  "D-12-003": {
+   "title": "도킹1 결정: 이관",
+   "done": 0,
+   "blocked": 0,
+   "none": 1
+  },
+  "T-165": {
+   "title": "게시 한도 7일 1건은 원문 문장으로 박고, 49건 원시값은 종결하라",
+   "done": 0,
+   "blocked": 0,
+   "none": 1
+  },
+  "T-166": {
+   "title": "환전 3.00% 출처를 대라 / J23 표에 겹침 단서",
+   "done": 1,
+   "blocked": 0,
+   "none": 0
+  },
+  "T-167": {
+   "title": "조사 14분 이유 1줄 + 오늘 밤 마감 3건은 '확인 대기'로 분리",
+   "done": 1,
+   "blocked": 0,
+   "none": 0
+  }
+ }
+}
