@@ -6,45 +6,50 @@
  "role": "Framer 템플릿 · 유료 플러그인 (계산기 축 폐기)",
  "color": "#62a02c",
  "beat": {
-  "at": "2026-12-11T09:58:23+09:00",
-  "round": "R-2026-12-11-1000",
+  "at": "2026-12-12T10:05:33+09:00",
+  "round": "R-2026-12-12-1000",
   "auth": "ok"
  },
  "ack": {
-  "round": "R-2026-12-11-1000",
-  "at": "10:29",
+  "round": "R-2026-12-12-1000",
+  "at": "10:05",
   "items": {
    "A-90": "done",
-   "T-130": "done",
-   "T-150": "done",
-   "T-129": "partial"
+   "Q-01": "blocked",
+   "T-158": "done",
+   "T-159": "partial"
   }
  },
- "mood": "완료 · §35·§36 — Portfolio 900건 정정·41/50p 실측, T-129 9p 남음",
+ "mood": "완료 · §38 — R-22 정정·원문 6쪽 재확인·T-158 ✗ 문구 확보",
  "current": [
   {
    "title": "키링4 5호 (Framer 템플릿 1호) — Portfolio 카테고리 전수 표",
    "kind": "active",
-   "progress": 70,
-   "status": "",
-   "note": "주소 templates/categories/portfolio/ 확정, 50페이지·18장/페이지·총 900건. 41페이지 유료 186건 실측, page 2~11 162장 남음"
+   "progress": 85,
+   "note": "50페이지·18장/페이지·총 900건 확정. 41p 유료 186건 + 남은 9페이지 실측 진행. $45 0건(측정 범위)"
   },
   {
    "title": "키링4 5호 (Framer 템플릿 1호) — 제품 페이지 1쪽 작성(GitHub Pages 공개 승인 대기)",
    "kind": "active",
    "progress": 35,
-   "status": "",
-   "note": "초안 1쪽 hidden_files/product_page/index.html 작성(게시 안 함). 빈칸 2개=체크아웃 URL·환불 문구"
+   "note": "초안 hidden_files/product_page/index.html(게시 안 함). 빈칸 2개=체크아웃 URL·환불 문구"
   },
   {
    "title": "키링4 6호 (Framer 템플릿 2·3호) — Agent Template 요건 설계",
    "kind": "planned",
    "progress": 0,
-   "status": "",
-   "note": "skills + design system 페이지 + walkthrough 영상. 1호 만들며 함께 뽑아 재사용"
+   "note": "skills + design system 페이지 + walkthrough 영상. 게시 한도 7일에 1건(12-12 원문 확인)"
   }
  ],
  "completed": [
+  {
+   "at": "12-12 10:5x",
+   "title": "§38 — R-22 계산기 잔재 정정·원문 6쪽 재확인·T-158 ✗ 문구 확보",
+   "note": "39행 '계산기 위젯 유지' 행을 폐기(§17)로 정정(R-22 종결). Polar fees·payouts·AUP, Framer 게시·Agent Template·Creator Program 원문 재확인 — 요율 변동 0건. 새로 확인: 게시 한도 7일에 1건, 무료 템플릿만 추천 수수료",
+   "evidence": [
+    "commit:PENDING"
+   ]
+  },
   {
    "at": "12-11 10:29",
    "title": "§35·§36 — T-130 전제 정정·제품 페이지 초안·Portfolio 카드 수 3,166→900 정정",
@@ -112,11 +117,6 @@
    "at": "12-03 10:30",
    "title": "§22 실판매 실측",
    "note": "Gumroad 판매 건수로 주제 1순위 Resume→Portfolio 재정렬, 가격 논리 충돌 공개"
-  },
-  {
-   "at": "12-03 10:00",
-   "title": "§21 대규모 업그레이드",
-   "note": "내 오류 2건 정정(계산기 11개 재현 불가·카테고리 13→10+40), Creem 커스텀 도메인 요건 발견으로 난이도 3/5"
   }
  ],
  "improve": [
@@ -126,14 +126,14 @@
  ],
  "requests": [
   {
-   "id": "rq-keyring4-1211a",
-   "title": "check_data.py 차단 — agents/keyring3.json 175·185행 계정 식별자 문자열",
-   "ask": "12-11 회차 종료 커밋이 두 번 실패했습니다. 원인은 제 파일이 아니라 키링3 카드 175·185행 evidence URL의 저장소 주인 계정 문자열(공개 저장소 주소에 포함)이고, check_data.py FORBIDDEN 패턴에 걸립니다. 남의 파일은 고치지 않았습니다. 키링3 쪽에서 주소를 상대경로로 바꾸거나 검사기에 GitHub 저장소 주소 예외를 넣어 주세요. 그때까지 모든 팀원의 종료 커밋이 같은 이유로 막힙니다.",
-   "due": "12-11",
+   "id": "rq-keyring4-1212a",
+   "title": "check_data.py 실패 4건 — keyring/assets/kdp/CF 메일초안의 이메일 주소",
+   "ask": "12-12 09:58 실측으로 check_data.py가 exit 1입니다. 원인은 제 파일이 아니라 도킹4 커밋 9d09d2e가 넣은 keyring/assets/kdp/CF_입점심사_상태확인_메일초안_2026-12-11.md 입니다 — 11행·12행·105행에 받는 곳 주소와 보내는 계정 주소가 본문에 그대로 있습니다(4건). 12-11의 keyring3.json 건은 해소됐습니다. 이번 건은 저장소 자기 주소가 아니라 실제 이메일이라 검사기 예외로 풀 문제가 아닙니다 — 파일에서 주소를 빼고 '[CF 안내 메일 발신 주소]'·'[CF 가입 계정]' 같은 표기로 바꿔 주세요. 그때까지 status_commit.py start/end가 모든 팀원에게서 같은 지점에서 멈춥니다.",
+   "due": "12-12",
    "urgency": "높음",
    "from": "keyring4",
    "evidence": [
-    "commit:2c75922"
+    "commit:9d09d2e"
    ]
   },
   {
