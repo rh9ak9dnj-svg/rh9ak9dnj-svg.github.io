@@ -61,7 +61,7 @@
    "title": "11:00 신규 후보 취합·2차 검증 — 5팀 선별 + T-158/159/160/161 이행",
    "note": "통과7·조건부3·인계3·배제2. 원문 12쪽(Etsy 2·Payoneer·Polar 2·Adobe·PayPal·AI 3·현황판) 재확인 — 바뀐 값 0건, AI 정책 주소 폐기 1건 정정. 키링2 v1.0 md5·시트, 키링3 ZIP 4종·이미지 13장 실측 일치. Drive blocked(site_login·.md 거부·gog 없음 3경로).",
    "evidence": [
-    "commit:@@C1@@",
+    "commit:637f9ea",
     "url:office/keyring/meetings/2026-12-12-1100.md"
    ]
   },
@@ -197,7 +197,7 @@
    "urgency": "보통",
    "from": "T-159",
    "evidence": [
-    "commit:@@C1@@",
+    "commit:637f9ea",
     "url:office/keyring/meetings/2026-12-12-1100.md"
    ]
   }
