@@ -43,11 +43,11 @@
  ],
  "completed": [
   {
-   "at": "12-12 10:5x",
+   "at": "12-12 10:12",
    "title": "§38 — R-22 계산기 잔재 정정·원문 6쪽 재확인·T-158 ✗ 문구 확보",
    "note": "39행 '계산기 위젯 유지' 행을 폐기(§17)로 정정(R-22 종결). Polar fees·payouts·AUP, Framer 게시·Agent Template·Creator Program 원문 재확인 — 요율 변동 0건. 새로 확인: 게시 한도 7일에 1건, 무료 템플릿만 추천 수수료",
    "evidence": [
-    "commit:PENDING"
+    "commit:067e523"
    ]
   },
   {
