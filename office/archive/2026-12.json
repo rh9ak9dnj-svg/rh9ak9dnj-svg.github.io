@@ -2119,6 +2119,16 @@
      "note": "KDP 로그인 후 Your Account 확인: 2단계 인증(2SV)은 휴대전화 SMS(끝자리 698)로 등록 완료(로그인 중 코드 1회 통과), Getting Paid는 'You're all set! We added your bank account'(국내은행 ****899, 검증 최대 3일)로 완료. 그러나 Tax Information의 United States가 Incomplete — 세금 인터뷰를 열면 첫 화면(Indi…"
     }
    ]
+  },
+  "keyring1": {
+   "completed": [
+    {
+     "at": "12-09 14:00",
+     "title": "피드백 반영·과제 배분",
+     "note": "24종 ZIP 정본(1,517,764B·26항목·md5 30a1a2b2)을 문서·11:00 회의록에 정정(I-1·I-2), 마이크로툴 §30-3 필요 판매 수 $45 기준·§31 '대표 진술 기반 원문 없음' 표기(I-5), 키링2 13:55 커밋 keyring-data.json 괄호 누락(전 팀 push 차단) 복구, 12-10 과제 배분 회의록 meetings/2026-12-09-1400.md",
+     "evidence": []
+    }
+   ]
   }
  },
  "board": {
