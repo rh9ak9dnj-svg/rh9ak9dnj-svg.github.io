@@ -2127,6 +2127,15 @@
      "at": "12-03 23:42",
      "title": "KDP 계정 상태 확인 + 3호 영국·유럽 가격 반영",
      "note": "KDP 로그인 후 Your Account 확인: 2단계 인증(2SV)은 휴대전화 SMS(끝자리 698)로 등록 완료(로그인 중 코드 1회 통과), Getting Paid는 'You're all set! We added your bank account'(국내은행 ****899, 검증 최대 3일)로 완료. 그러나 Tax Information의 United States가 Incomplete — 세금 인터뷰를 열면 첫 화면(Indi…"
+    },
+    {
+     "at": "12-10 16:18",
+     "title": "KDP 정산·세금 화면 실측 — 원천징수 10%·EFT 최소지급 $0·저콘텐츠 4권 모두 해제",
+     "note": "Getting Paid: 'You are setup to receive payments for sales across all Amazon marketplaces' · 지급 통화 multiple currencies(KRW·PLN·SEK) · 계좌 Korea ****899(Individual, DOHOON KIM) · PSP 없음. 14개 마켓 중 Amazon.se=SEK·Amazon.pl=PLN만 ⚠(wire·수수료·임계값). Payment Thresholds 원문 'EFT Payments do not have a threshold' → EFT $0. Tax Information 'United States / 10% Withholding / Complete' + Tax dashboard Royalty·Unblocked·Tax profile complete and validated. 저콘텐츠 체크 1·3·4·6호 모두 미체크(게시 후 변경 불가). 증거 스크린샷 11장 kdp-project/evidence/2026-12-10_t135(+README).",
+     "evidence": [
+      "url:https://account.kdp.amazon.com/tax-info",
+      "url:https://kdp.amazon.com/en_US/help/topic/G201207800"
+     ]
     }
    ]
   },

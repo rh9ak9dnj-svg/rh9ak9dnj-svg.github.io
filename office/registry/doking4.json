@@ -2,17 +2,17 @@
  "schema": 1,
  "id": "doking4",
  "name": "도킹4",
- "asOf": "2026-12-09T17:51:41+09:00",
+ "asOf": "2026-12-13T09:22:20+09:00",
  "note": "각자 자기 서비스의 상태만 적는다. 'owner'는 업무 담당이며 로그인·세션을 누가 맡는지 정하는 값이 아니다(로그인은 각자). 아이디·비밀번호·정산 계좌는 여기 쓰지 않는다 — Drive 02_공용_계정_채널_매핑표에만.",
  "services": [
   {
    "key": "kdp",
    "name": "Amazon KDP",
-   "status": "4권 Live",
+   "status": "4권 Live · KDP 3권 In review",
    "owner": "도킹4",
-   "lastCheck": "12-09 09:30",
-   "issue": "Author Page URL 미발급",
-   "note": ""
+   "lastCheck": "12-13 09:21",
+   "issue": "",
+   "note": "2026-12-13 09:21 `Cut and Solve Mazes`(시리즈 Book #3) 제출 → In review · ISBN 979-81-51639-77-4 · $9.99/$3.15. Author Page URL 발급 완료(amazon.com/author/doking-press)."
   },
   {
    "key": "creative-fabrica",

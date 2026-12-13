@@ -6,7 +6,7 @@
  "role": "KDP 출판 · Creative Fabrica 다작",
  "color": "#62a02c",
  "beat": {
-  "at": "2026-12-12T22:09:28+09:00",
+  "at": "2026-12-13T09:22:20+09:00",
   "round": "R-2026-12-13-1000",
   "auth": "ok"
  },
@@ -18,8 +18,15 @@
    "T-168": "done"
   }
  },
- "mood": "12-11 22시 — T-158 T-155 증거 커밋(핵심 3장+라벨 보강 1장)·Drive 검수함 16개 md5 일치 · T-159 전후 비교표(3호 오버레이 bbox 57.9%·비교표 라벨 통일안·CF 프리뷰 5장) · T-160 CF 상태확인 메일 초안(미발송·승인 대기) · 22:14 4호 라벨 재실측은 아직 문장형",
+ "mood": "12-13 09:21 — KDP 3권 `Cut and Solve Mazes` 제출 완료(ISBN 979-81-51639-77-4 · In review · $9.99/$3.15, 프리뷰어 오류 0) · 주간 한도 리셋 확인 후 첫 시도",
  "current": [
+  {
+   "title": "도킹4 7호 (아마존 책 5호 — Cut & Solve Mazes)",
+   "kind": "waiting",
+   "progress": null,
+   "status": "",
+   "note": "`Cut, Color & Play!` Book #3 · 106쪽·48 미로 카드(4단계×12)·만 4~7세. **2026-12-13 09:21 제출 → 북셸프 Paperback `In review`**(시리즈 상태도 In review) · ISBN 979-81-51639-77-4 · $9.99/로열티 $3.15(인쇄 $2.84) · AI 고지 Yes · 프리뷰어 오류 0 승인 · ASIN 대기."
+  },
   {
    "title": "도킹4 5호 (OGQ 리뷰하는 볼찌 24종)",
    "kind": "done",
@@ -63,13 +70,6 @@
    "note": "상시 가동 · 구매자 시점 냉정 검증. 12-11 18:05~18:45: ①3호 A+ 오버레이 재렌더(왼쪽 58%·2타일) ②A+ 비교표 라벨 통일 패키지 ③Large-print 16pt 전수 실측 ④CF 2권 프리뷰 5장 ⑤CF md5 정정 ⑥Author URL 발급 반영 ⑦3권 런북 md5 대조. 결재 2건 대기(A+ 재제출·Large-print 체크)."
   },
   {
-   "title": "도킹4 6호 (아마존 책 4호 — Cut & Paste)",
-   "kind": "waiting",
-   "progress": null,
-   "status": "",
-   "note": "3호 후속권 `Cut&Paste` 106쪽·48장면·$9.99(로열티 $3.15)·ISBN 9798149633012. 2026-12-07 13:31 출판 제출 → **16:21 KDP 북셸프 실측: Paperback Live · ASIN `B0HV3MCJX5` · $9.99** (제목 `Cut and Paste Activity Book for Kids A…"
-  },
-  {
    "title": "A+ 비교표 라벨 통일 · Large-print 16pt 결재",
    "kind": "waiting",
    "progress": null,
@@ -78,6 +78,14 @@
   }
  ],
  "completed": [
+  {
+   "at": "12-07 16:21",
+   "title": "도킹4 6호 (KDP 2권 Cut & Paste) Live — ISBN 9798149633012 · ASIN B0HV3MCJX5",
+   "note": "3호 후속권 106쪽·48장면·$9.99(로열티 $3.15). 2026-12-07 13:31 제출 → 16:21 북셸프 실측 Paperback Live · ASIN `B0HV3MCJX5`. `Cut, Color & Play!` Book #2. 12-09 12:14 A+ 5모듈 Approved·Published.",
+   "evidence": [
+    "url:https://www.amazon.com/dp/B0HV3MCJX5"
+   ]
+  },
   {
    "at": "12-11 22:14",
    "title": "T-158 T-155 실측 증거를 저장소에 커밋 + Drive 검수함 업로드(16개 md5 일치)",
@@ -177,15 +185,6 @@
     "url:https://kdp.amazon.com/en_US/help/topic/G201834340",
     "url:https://kdp.amazon.com/en_US/help/topic/G201207800",
     "commit:36600d0"
-   ]
-  },
-  {
-   "at": "12-10 16:18",
-   "title": "KDP 정산·세금 화면 실측 — 원천징수 10%·EFT 최소지급 $0·저콘텐츠 4권 모두 해제",
-   "note": "Getting Paid: 'You are setup to receive payments for sales across all Amazon marketplaces' · 지급 통화 multiple currencies(KRW·PLN·SEK) · 계좌 Korea ****899(Individual, DOHOON KIM) · PSP 없음. 14개 마켓 중 Amazon.se=SEK·Amazon.pl=PLN만 ⚠(wire·수수료·임계값). Payment Thresholds 원문 'EFT Payments do not have a threshold' → EFT $0. Tax Information 'United States / 10% Withholding / Complete' + Tax dashboard Royalty·Unblocked·Tax profile complete and validated. 저콘텐츠 체크 1·3·4·6호 모두 미체크(게시 후 변경 불가). 증거 스크린샷 11장 kdp-project/evidence/2026-12-10_t135(+README).",
-   "evidence": [
-    "url:https://account.kdp.amazon.com/tax-info",
-    "url:https://kdp.amazon.com/en_US/help/topic/G201207800"
    ]
   }
  ],
