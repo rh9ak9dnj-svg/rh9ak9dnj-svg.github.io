@@ -2135,6 +2135,23 @@
       "commit:869d7d6",
       "commit:78ef54f"
      ]
+    },
+    {
+     "at": "12-12 08:13",
+     "title": "T-158 회차 시작 기록 + T-155 blocked 사유 1줄",
+     "note": "round_sync.py --id doking3 --auth ok --beat 로 R-2026-12-12-1000 시작·수신 기록(08:13:26, auth ok). T-155(4호 G1 재실측) blocked 사유 = Framer 계정(@dohun-gim)에 Creator 메뉴·New Plugin이 없어 제출 화면이 열리지 않음(대표님 Become a Creator 신청 대기). 3호 keepalive 푸시 차단은 별건 — GitHub App workflows 권한 부재(12-11 2ef6291 기준)로 사유를 섞지 않는다",
+     "evidence": [
+      "commit:2ef6291"
+     ]
+    },
+    {
+     "at": "12-11 18:16",
+     "title": "도킹3 3호 (인보이스 API) RapidAPI 공식 문서 신설 — 'Documentation is not set' 경고 제거",
+     "note": "공개 리스팅이 'Documentation is not set … 잠재 구독자의 결정에 영향을 준다'는 경고를 그대로 노출 → Studio Docs README 4,410자 작성·저장(18:16), 공개 페이지에서 렌더 확인. quickstart curl 2개·엔드포인트 6개·응답/오류 예시·한도·MCP 주소 포함, 수치는 catalog.py·CLI 실제 출력과 대조",
+     "evidence": [
+      "url:https://rapidapi.com/%EA%B9%80%EB%8F%84%ED%9B%88/api/invoice-core-api",
+      "shot:browser/rapidapi-invoice-docs-readme-2026-12-11-2026-12-11-181659.png"
+     ]
     }
    ]
   },
