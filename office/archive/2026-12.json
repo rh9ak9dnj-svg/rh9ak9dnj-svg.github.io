@@ -2154,6 +2154,15 @@
      "evidence": []
     }
    ]
+  },
+  "keyring4": {
+   "completed": [
+    {
+     "at": "12-03 10:30",
+     "title": "§22 실판매 실측",
+     "note": "Gumroad 판매 건수로 주제 1순위 Resume→Portfolio 재정렬, 가격 논리 충돌 공개"
+    }
+   ]
   }
  },
  "board": {
