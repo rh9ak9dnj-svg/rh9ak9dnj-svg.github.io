@@ -6,26 +6,39 @@
  "role": "KDP 출판 · Creative Fabrica 다작",
  "color": "#62a02c",
  "beat": {
-  "at": "2026-12-13T10:09:13+09:00",
-  "round": "R-2026-12-13-1000",
+  "at": "2026-12-13T16:12:13+09:00",
+  "round": "R-2026-12-13-1600",
   "auth": "ok"
  },
+ "mood": "12-13 16:11 — KDP 3권 `Cut and Solve Mazes` Live 전환 확인(ASIN B0HVWBVF1F · Book 3 of 3 · $9.99) · 3·4호 A+ 비교표 라벨 라이브 재확인 및 ack 정리",
  "ack": {
-  "round": "R-2026-12-13-1000",
-  "at": "10:10",
+  "round": "R-2026-12-13-1600",
+  "at": "16:28",
   "items": {
    "A-90": "done",
-   "T-177": "done"
+   "T-183": "done",
+   "T-184": "done",
+   "Q-01": "blocked",
+   "Q-02": "blocked",
+   "Q-03": "blocked",
+   "Q-04": "blocked",
+   "Q-05": "blocked"
+  },
+  "blockedBy": {
+   "Q-01": "CF심사",
+   "Q-02": "대표님",
+   "Q-03": "대표님",
+   "Q-04": "대표님",
+   "Q-05": "대표님"
   }
  },
- "mood": "12-13 09:21 — KDP 3권 `Cut and Solve Mazes` 제출 완료(ISBN 979-81-51639-77-4 · In review · $9.99/$3.15, 프리뷰어 오류 0) · 주간 한도 리셋 확인 후 첫 시도",
  "current": [
   {
-   "title": "도킹4 7호 (아마존 책 5호 — Cut & Solve Mazes)",
-   "kind": "waiting",
+   "title": "도킹4 7호 (아마존 책 5호 — Cut & Solve Mazes) Live — ASIN B0HVWBVF1F",
+   "kind": "done",
    "progress": null,
    "status": "",
-   "note": "`Cut, Color & Play!` Book #3 · 106쪽·48 미로 카드(4단계×12)·만 4~7세. **2026-12-13 09:21 제출 → 북셸프 Paperback `In review`**(시리즈 상태도 In review) · ISBN 979-81-51639-77-4 · $9.99/로열티 $3.15(인쇄 $2.84) · AI 고지 Yes · 프리뷰어 오류 0 승인 · ASIN 대기."
+   "note": "`Cut, Color & Play!` Book #3 · 106쪽·48 미로 카드·ISBN 979-81-51639-77-4 · $9.99/$3.15. **12-13 16:11 Live 실측** — 북셸프 Live(12-13 제출)·Series Live·**ASIN B0HVWBVF1F** → amazon.com/dp/B0HVWBVF1F 정상(Book 3 of 3·106p·In Stock·리뷰 0). A+ 없음(차기 후보)."
   },
   {
    "title": "도킹4 5호 (OGQ 리뷰하는 볼찌 24종)",
