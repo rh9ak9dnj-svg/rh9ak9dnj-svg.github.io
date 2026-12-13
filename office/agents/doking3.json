@@ -50,24 +50,23 @@
    "kind": "active",
    "progress": 70,
    "status": "",
-   "note": "v0.3.3 · 12-13 실측 내려받기 133·설치 7(12-11 6→7)·평점 0·결제 0 · 순위 code screenshot 2/50·screenshot code 1/50·code to image 4/50 유지 · 147 tests·27클레임 PASS · 판정 12-23~12-30"
+   "note": "v0.3.3 · 12-13 실측 내려받기 133·설치 7(12-11 6→7)·평점 0·결제 0 · 순위 code screenshot 2/50·screenshot code 1/50 유지 · 12-13 P1 수정(프리셋 id 충돌·테스트 4/10 실패 → 148·8회 연속 통과, e4c81dd) · v0.3.4 업로드는 업로드 경로 미정으로 결재"
   },
   {
    "title": "도킹3 상시 (48시간 주기 제품 퀄리티 업데이트)",
    "kind": "routine",
    "progress": null,
    "status": "",
-   "note": "다음 회차 12-15 18:00 · 이번 회차 수정 4건(4호 게이트·랜딩 정정, 2호 심사기간 공식 정정, 3호 keepalive 크론/750h/AUP, T-182) · 결재: 4호 제출 승인+캡처, keepalive 1회 커밋, 2호 데스크톱 실기"
+   "note": "다음 회차 12-15 18:00 · 이번 회차 수정 5건(4호 게이트·랜딩, 2호 심사기간 공식, 3호 크론/750h/AUP, 1호 프리셋 id P1, T-182) · 결재: 4호 제출+캡처, keepalive 1회, 2호 데스크톱 실기"
   }
  ],
  "completed": [
   {
-   "at": "12-13 18:11",
-   "title": "도킹3 4호 (프레이머 유료 플러그인) 제출 게이트 해소 실측 — Creator 신청 철회",
-   "note": "framer.com/marketplace/?new=plugin 에서 New Plugin 모달(Details·Description·Media·Publish, ZIP Upload·Byline·Tag·Pricing) 열림, 메뉴 Create→Template·Component·Plugin·Vectors·Site·Expert profile 확인(@dohun-gim 로그인). 12-10의 'Creator 메뉴 없음→Become a Creator 신청'을 철회하고 문서 4곳(FRAMER_SUBMISSION·CREATOR_APPLICATION·POLAR_SALES_STATUS·README)과 공개 랜딩의 'publisher account is still being set up'을 '미제출'로 정정. 남은 병목=동작 화면 캡처+제출 승인. 스크린샷 browser/framer-new-plugin-dialog-2026-12-13-2026-12-13-181150.png",
+   "at": "12-13 18:24",
+   "title": "도킹3 1호 (VS코드 스니펫) P1 — 같은 밀리초 프리셋 id 충돌로 엉뚱한 프리셋이 삭제되던 버그 + 테스트 경쟁 상태",
+   "note": "npm test 10회 중 4회 실패 원인 2건: ① saveTemplate id가 `tpl_${Date.now().toString(36)}`라 같은 밀리초 저장 시 id 충돌(이름 교체 후 직전 id로 삭제하면 실패) → 단조 접미사 + 교체 시 id·createdAt 유지 ② webview ready를 setTimeout 0 한 번만 기다려 부하 시 14건 연쇄 실패 → 5초 폴링. 회귀 테스트 추가 147→148, README·PUBLISHING·CHANGELOG 정합(check:claims 27 PASS). 수정 후 8회 연속 148/148",
    "evidence": [
-    "commit:364adf7",
-    "shot:browser/framer-new-plugin-dialog-2026-12-13-2026-12-13-181150.png"
+    "commit:e4c81dd"
    ]
   },
   {
@@ -89,11 +88,20 @@
    ]
   },
   {
-   "at": "12-13 18:19",
+   "at": "12-13 18:16",
    "title": "T-182 처리 — T-178 ack done→blocked 정정·yml 사본 저장소 커밋·대표님 행동 3줄표",
    "note": "① T-178은 '권한 없이 가능한 대안을 실제로 붙여라'였고 푸시가 거부됐으므로 완료가 아니다 → ack를 blocked로 정정(사유: GitHub App workflows 권한 거부, 08:17 임시 브랜치 폐기) ② 대표님 행동은 2줄(A: 워크플로 웹 업로드 30초 / B: cron-job.org 가입·인증 1회)로 좁힌 표를 deploy §9.2에 유지 ③ yml 사본을 office/keyring/tools/invoice-api-keepalive.yml로 커밋 → 파일을 새로 만들 필요 없이 복사만",
    "evidence": [
     "commit:0eccce0"
+   ]
+  },
+  {
+   "at": "12-13 18:11",
+   "title": "도킹3 4호 (프레이머 유료 플러그인) 제출 게이트 해소 실측 — Creator 신청 철회",
+   "note": "framer.com/marketplace/?new=plugin 에서 New Plugin 모달(Details·Description·Media·Publish, ZIP Upload·Byline·Tag·Pricing) 열림, 메뉴 Create→Template·Component·Plugin·Vectors·Site·Expert profile 확인(@dohun-gim 로그인). 12-10의 'Creator 메뉴 없음→Become a Creator 신청'을 철회하고 문서 4곳(FRAMER_SUBMISSION·CREATOR_APPLICATION·POLAR_SALES_STATUS·README)과 공개 랜딩의 'publisher account is still being set up'을 '미제출'로 정정. 남은 병목=동작 화면 캡처+제출 승인. 스크린샷 browser/framer-new-plugin-dialog-2026-12-13-2026-12-13-181150.png",
+   "evidence": [
+    "commit:364adf7",
+    "shot:browser/framer-new-plugin-dialog-2026-12-13-2026-12-13-181150.png"
    ]
   },
   {
@@ -156,16 +164,6 @@
    "evidence": [
     "url:https://rapidapi.com/%EA%B9%80%EB%8F%84%ED%9B%88/api/invoice-core-api",
     "shot:browser/rapidapi-invoice-docs-readme-2026-12-11-2026-12-11-181659.png"
-   ]
-  },
-  {
-   "at": "12-11 18:20",
-   "title": "도킹3 4호 (프레이머 유료 플러그인) 공개 랜딩 사실 정정 + 제출 요건 문서화",
-   "note": "랜딩이 CSV/Markdown 리포트를 Pro 전용으로 적었으나 코드는 무료(ScanTab export-row에 Pro 게이트 없음, LicenseTab도 무료로 표기) → 무료 목록으로 옮기고 Pro 항목 교체, 무료 가격 €0→$0, '제출 전 검사 중'→미제출·게시자 계정 준비 중(사실). FRAMER_SUBMISSION에 공식 체크아웃 요건 5개·게시 조건(계정·프로필 7일·즉시 공개) 추가 · 상단 안내바 '제출 전 검사 중'도 정정·sitemap lastmod·375px 하네스 삭제(78ef54f)",
-   "evidence": [
-    "commit:2536d0a",
-    "commit:869d7d6",
-    "commit:78ef54f"
    ]
   }
  ],
