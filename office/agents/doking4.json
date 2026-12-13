@@ -98,7 +98,8 @@
     "data:office/keyring/assets/kdp/band_gate.py",
     "data:office/keyring/assets/kdp/A+밴드_안전영역_측정_2026-12-14.md",
     "drive:1ppXlKi__rENjHlmnVVbxIadFX6VFbLaM",
-    "drive:1rKd3BeNUCfIxRhrLWFdht5NmuePMQWSB"
+    "drive:1rKd3BeNUCfIxRhrLWFdht5NmuePMQWSB",
+    "commit:2e1ba8e"
    ]
   },
   {
@@ -108,7 +109,8 @@
    "evidence": [
     "data:office/keyring/assets/kdp/호수_표기_통일_2026-12-14.md",
     "data:kdp-project/cut-solve-mazes/06_A+콘텐츠_문안_3권.md",
-    "drive:1Viyw3QffvojXDnIzFD9GXXznPWn-AWji"
+    "drive:1Viyw3QffvojXDnIzFD9GXXznPWn-AWji",
+    "commit:2e1ba8e"
    ]
   },
   {
@@ -117,7 +119,8 @@
    "note": "12-13 정정본이 Drive에 없어 12-07 판본이 남아 있었다. `KDP_2권_CutAndPaste_106p_2026-12-07`에 같은 파일 ID로 반영. ZIP 1,208,985B·md5 fbaf899c·항목 2(PDF 1,259,121B+FILE_LIST 2,482B)·FILE_LIST md5 afdc61ee. 내려받아 testzip·md5 재확인.",
    "evidence": [
     "drive:1GK8khdmDRz8TG2g6oiByHf9hROhNQAmv",
-    "drive:145M656dg1HCc0t84GfVEJwP5DQesCfTG"
+    "drive:145M656dg1HCc0t84GfVEJwP5DQesCfTG",
+    "commit:2e1ba8e"
    ]
   },
   {
