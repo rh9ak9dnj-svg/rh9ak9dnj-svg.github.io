@@ -3,7 +3,7 @@
  "month": "2026-12",
  "kind": "archive",
  "note": "12-09 신규 구조 전환 때 상한을 넘은 항목을 원문 그대로 옮겨 두었다. 화면은 읽지 않고, 12:00 컴팩션 때만 채운다. 원본 파일은 브랜치 archive/legacy-2026-12-09 와 git 이력에 그대로 있다.",
- "movedAt": "2026-12-13T18:45:00+09:00",
+ "movedAt": "2026-12-14T08:06:00+09:00",
  "pickle": {
   "highlights": [
    {
@@ -2186,6 +2186,22 @@
      "evidence": [
       "url:https://account.kdp.amazon.com/tax-info",
       "url:https://kdp.amazon.com/en_US/help/topic/G201207800"
+     ]
+    },
+    {
+     "at": "12-11 18:22",
+     "title": "3호 A+ 오버레이 v2 재렌더 — 고양이 조각 가림 제거(Drive md5 일치)",
+     "note": "T-155에서 문안 상자가 3번째 타일(고양이 조각)을 가림. make_aplus_books13.py에 band_left() 추가, Level 1 첫 자르기+Level 4 고양이 조립 2타일을 왼쪽 58%(x 35~1,124)에 배치. 970×300 표시 크기 육안 확인, 옛 파일 archive 보존, alt 95자 확정.",
+     "evidence": [
+      "drive:16uM5WWp-CJoRVnieldk4vpqbQdhv0JEZ"
+     ]
+    },
+    {
+     "at": "12-11 18:22",
+     "title": "CF 2권 프리뷰 v2 5장·200px 썸네일 — 3호 스타일로 통일, 문서 md5 정정",
+     "note": "흰 배경 단일 페이지 3장 → 크림·도트·캡션 5장(L1~L4·Certificate), 대표 이미지 L1+L4 2단. ZIP md5 문서 오기(596c44cd→5ed47f93)와 md5.txt ZIP 행 누락 정정해 8행 재생성. Drive 교체 md5 일치, 옛 프리뷰는 archive 보존.",
+     "evidence": [
+      "drive:1iZ9NrdQ0OKItno7uX8TdJQdxDjwwFSTN"
      ]
     }
    ]

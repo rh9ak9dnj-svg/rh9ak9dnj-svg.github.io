@@ -65,3 +65,17 @@
 
 - 두 페이지 모두 봇 확인 창 없이 1회 접속으로 통과했다(권당 5~7분 간격).
 - 두 비교표에는 새 3권 `Cut and Solve Mazes`(`B0HVWBVF1F`) 칸이 아직 없다 — Q-03 재제출은 라벨 통일만이고, 5권으로 늘리는 것은 별도 판단.
+
+## 3. A+ 밴드 안전영역 검사기 · 호수 표기 통일 (T-196·T-197, 2026-12-14)
+
+2026-12-14 회차(`R-2026-12-14-1000`)에 추가한 검수용 사본이다. 원본은 `kdp-project/tools/`·`kdp-project/docs/` 에 있고, 아래 Drive `검수함 > T-196_197_밴드검사기·표기통일_2026-12-14`(폴더 ID `1R2AeirD-vJTawGNNwEwNL_j88vJo4QW7`)에도 같은 내용을 올렸다.
+
+| 파일 | 무엇인가 | Drive 파일 ID |
+|---|---|---|
+| `aplus_band_check.py` | 밴드 PNG를 열어 내용 bbox x 최대 비율을 재고 **60% 초과면 exit 2** 로 멈추는 검사기(`--safe`·`--tol`·`--md`·`--json`) | `1ppXlKi__rENjHlmnVVbxIadFX6VFbLaM` |
+| `band_gate.py` | 제작 스크립트가 부르는 두 줄짜리 문 — `assert_band_safe(png)` 가 60% 초과 시 `SystemExit(2)` | `1T0GZc8qcLjJygCXJh0JBEkb1aTSlrrvr` |
+| `A+밴드_안전영역_측정_2026-12-14.md` | 밴드 PNG 23개 전수 측정표(제작분 10 통과 · 보관본·초안 13 초과) | `1rKd3BeNUCfIxRhrLWFdht5NmuePMQWSB` |
+| `호수_표기_통일_2026-12-14.md` | 구매자 표기 `Book #n` 기준표(5권 ASIN·쪽·활동·내부번호)와 쓰지 않는 표기 예 | `1Viyw3QffvojXDnIzFD9GXXznPWn-AWji` |
+
+- 측정 결과(tol 12 재현): Word Search A+ 밴드 v2 **57.1%**, Book #3 **57.9%**, Book #1 **57.9%**, Book #2 **37.4%**, Kakuro **59.8%**(한계까지 4px — 재렌더 후보), 1호 구 전폭 **96.8%**.
+- 게이트 연결: `tools/make_aplus_books13.py`, `kakuro/tools/make_aplus.py`, `cut-and-paste/tools/make_aplus.py`, `cut-solve-mazes/tools/make_aplus.py` — 밴드 저장 직후 호출.

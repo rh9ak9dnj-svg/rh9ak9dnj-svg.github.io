@@ -6,103 +6,132 @@
  "role": "KDP 출판 · Creative Fabrica 다작",
  "color": "#62a02c",
  "beat": {
-  "at": "2026-12-13T22:10:03+09:00",
+  "at": "2026-12-14T07:50:45+09:00",
   "round": "R-2026-12-14-1000",
-  "auth": "ok"
+  "auth": "401"
  },
- "mood": "12-13 18:2x — 1호 A+ 오버레이가 실제로 정답 격자를 가리고 있던 것을 상세페이지 실측으로 확정(문안 상자 x 69.1~94.8%)해 왼쪽 57.1%로 재렌더 · 3권 A+ 5모듈 11종·CF KDP Interior 패키지 신규 · 2권 CF ZIP FILE_LIST 불일치 정정 · CF 입점 10일째 무응답의 원인 후보(포트폴리오 소유 증명 미표기) 발견",
+ "mood": "12-14 08:0x — Book #2 CF 정정 ZIP을 Drive 2권 폴더에 실제 반영(md5 fbaf899c 일치) · A+ 밴드 안전영역 검사기 신설(60% 초과 시 exit 2, 렌더 스크립트 4곳 게이트) · 호수 표기를 구매자 기준 Book #n으로 통일",
  "ack": {
-  "round": "R-2026-12-13-1600",
-  "at": "16:28",
+  "round": "R-2026-12-14-1000",
+  "at": "08:06",
   "items": {
    "A-90": "done",
-   "T-183": "done",
-   "T-184": "done",
+   "T-195": "done",
+   "T-196": "done",
+   "T-197": "done",
    "Q-01": "blocked",
    "Q-02": "blocked",
    "Q-03": "blocked",
    "Q-04": "blocked",
-   "Q-05": "blocked"
+   "Q-05": "blocked",
+   "Q-06": "blocked",
+   "Q-07": "blocked"
   },
   "blockedBy": {
    "Q-01": "CF심사",
    "Q-02": "대표님",
    "Q-03": "대표님",
    "Q-04": "대표님",
-   "Q-05": "대표님"
+   "Q-05": "CF 표기 후",
+   "Q-06": "대표님",
+   "Q-07": "대표님"
   }
  },
  "current": [
   {
-   "title": "도킹4 7호 (아마존 책 5호 — Cut & Solve Mazes) Live — ASIN B0HVWBVF1F",
+   "title": "Book #3 — Cut and Solve Mazes (내부 7호) Live — ASIN B0HVWBVF1F",
    "kind": "waiting",
    "progress": null,
    "status": "",
-   "note": "`Cut, Color & Play!` Book #3 · 106쪽·48 미로 카드 · $9.99/$3.15 · **12-13 16:11 Live 실측**(ASIN B0HVWBVF1F). 12-13 18:1x A+ 5모듈 패키지 완료(이미지 11종 work/aplus_5, 문안 06_A+콘텐츠_문안_3권.md, 밴드 bbox 57.9%) — **KDP 제출은 대표님 결재 대기**."
+   "note": "`Cut, Color & Play!` Book #3 · 106쪽·48미로·$9.99/$3.15 · 12-13 16:11 Live. A+ 5모듈 11종·문안·spec 9행 준비 완료(밴드 57.9%) — KDP 제출은 대표님 결재(Q-07)."
   },
   {
    "title": "도킹4 5호 (OGQ 리뷰하는 볼찌 24종)",
    "kind": "done",
    "progress": null,
    "status": "",
-   "note": "네이버 OGQ 정지 스티커 1세트(24종) v4. **12-13 18:20 크리에이터 스튜디오 실측: 심사중 1건 · 심사 등록일 2026-12-09 · 판매중 0 · 심사반려 0**(12-11과 변동 없음, 증거 browser/ogq_review_2026-12-13-*.png). 일반 심사 영업일 15일이면 12-30 전후. 승인 시 판매가 1,500원, 반려 시 'AI 생성' 전환 플랜B."
+   "note": "스티커 24종 v4. 12-13 18:20 실측: 심사중 1건·판매 0·반려 0(12-11과 동일). 심사 영업일 15일이면 12-30 전후. 승인 시 1,500원, 반려 시 'AI 생성' 전환."
   },
   {
-   "title": "도킹4 1호 (아마존 책 1호)",
+   "title": "Large Print Word Search (내부 1호) Live — ASIN B0HTZ7XBQY",
    "kind": "waiting",
    "progress": null,
    "status": "",
-   "note": "122쪽·100퍼즐 · $13.99/$5.32 · ASIN B0HTZ7XBQY(Live 12-05). 12-13 18:13 A+ 모듈3 실측: 문안 상자가 정답 격자를 덮고 있었다 → 밴드 v2(내용 57.1%·md5 617c8b25) 재렌더, **교체 제출 결재 대기**. 1·4호 Large-print 체크 안 A/B도 대기."
+   "note": "122쪽·100퍼즐·$13.99/$5.32(12-05 Live). A+ 모듈3 밴드 v2(내용 57.1%·md5 617c8b25) 교체 제출 결재 대기(Q-03). Large-print 표기 안 A/B도 대기(Q-04)."
   },
   {
    "title": "도킹4 2호 (크리에이티브 패브리카)",
    "kind": "active",
    "progress": 60,
    "status": "",
-   "note": "CF 입점 신청 접수(2026-12-03) **10일째 심사 중**(12-13 회신 0건). 신청 확인 메일의 '다음 단계' 중 ①포트폴리오에 이메일 또는 사용자 ID 끝 2자리(53) 표시가 **아직 안 되어 있음**(18:2x 공개 페이지 전문 확인) — 심사 지연 원인 후보. 패키지: 3호·2권·3권 KDP Interior 3종 완비(12-13 3권 신규, 2권 FILE_LIST 정정 → ZIP fbaf899c)."
+   "note": "CF 입점 신청 12-03 접수, 12-14 회신 0. 포트폴리오 소유 증명(ID 끝 2자리 53) 미표기가 지연 원인 후보(Q-06 → Q-05). 패키지 3종(Book #1·#2·#3) 완비."
   },
   {
-   "title": "도킹4 3호 (아마존 책 2호 — Scissor skills)",
+   "title": "Book #1 — Scissor Skills (내부 3호) Live — ASIN B0HTZ9P3NM",
    "kind": "waiting",
    "progress": null,
    "status": "",
-   "note": "104쪽(47활동) v4 · 정가 $9.99·책등 무문자 확정 반영 · 도킹1 최종 교차 검수 합격(P0/P1 0) · KDP 등록: 상세·카테고리 2(어린이 활동북 Cut & Assemble, 공작 Papercrafts)·무료 ISBN 979-81-48413-17-2·8.5x11 흑백·무블리드·매트·내지·표지 업로드·프리뷰어 오류 0 승인·정가 $9.9…"
+   "note": "104쪽·47활동·$9.99/$3.15(12-05 Live) · 도킹1 교차검수 P0/P1 0. A+ 재제출(밴드 v2·라벨 통일)은 Q-03 묶음."
   },
   {
-   "title": "도킹4 4호 (아마존 책 3호 — 카쿠로 대형활자)",
+   "title": "Kakuro Extra Large Print (내부 4호) Live — ASIN B0HTZYS3YX",
    "kind": "waiting",
    "progress": null,
    "status": "",
-   "note": "Doking Press·$12.99 확정 · 146쪽 · 도킹1 최종 교차 검수 합격(P0/P1 0) · KDP 상세는 주간 제목 생성 한도로 12-06 09:05 생성 대기. **12-05 출판 직전 최종 점검 완료**: ①여백 재검증 — 146쪽 기준 안쪽 0.375in(27pt)·바깥/상하 0.25in(18pt)에 텍스트·벡터 도형 모두 위반 0쪽,…"
+   "note": "146쪽·120퍼즐·$12.99/$4.31(12-06 Live). A+ 밴드 59.8% — 한계 60%까지 4px(T-196 측정). band_left(0.58) 재렌더가 다음 후보."
   },
   {
    "title": "도킹4 상시 (48시간 책·디자인 품질 점검)",
    "kind": "routine",
    "progress": null,
    "status": "",
-   "note": "상시 가동 · 구매자 시점 검증. 12-13 회차: ①1호 A+ 밴드 v2(내용 57.1%) ②3권 A+ 11종+문안 ③3권 CF 패키지(ZIP a38b5cc2·프리뷰 5) ④2권 CF FILE_LIST 정정(fbaf899c) ⑤비교표 5칸 확장 ⑥CF ZIP 3종 내부파일 0건. 검증기 kakuro 28·scissor 60 통과·오류 0."
-  },
-  {
-   "title": "A+ 재제출 4건 + 비교표 5칸 확장 결재",
-   "kind": "waiting",
-   "progress": null,
-   "status": "",
-   "note": "①1호 밴드 v2 교체 ②3권 A+ 신규 ③3호·4호 12-11 재제출 ④모듈5 5칸 확장(1·3·6·7·4호, 100/47/48/48/120). ②③④는 묶음 제출 권고. 별도 1·4호 Large-print 안 A/B."
+   "note": "12-13: Word Search 밴드 v2(57.1%)·Book #3 A+ 11종·CF 패키지 3종·Book #2 FILE_LIST 정정. 12-14: CF 정정본 Drive 반영(T-195)·밴드 검사기(T-196)·표기 통일(T-197)."
   }
  ],
  "completed": [
   {
+   "at": "12-14 08:06",
+   "title": "T-196 A+ 밴드 안전영역 검사기 신설 — 60% 초과면 exit 2, 렌더 스크립트 4곳 게이트",
+   "note": "`tools/aplus_band_check.py`: 내용 bbox x(픽셀+1)/폭이 60%를 넘으면 exit 2. 배경 자동 판정(tol 12)로 Word Search 57.1%·Book #3 57.9%·구 전폭 96.8% 재현. 밴드 PNG 23개 전수 측정표. `band_gate.py`로 A+ 렌더 스크립트 4곳에 게이트 연결.",
+   "evidence": [
+    "data:office/keyring/assets/kdp/aplus_band_check.py",
+    "data:office/keyring/assets/kdp/band_gate.py",
+    "data:office/keyring/assets/kdp/A+밴드_안전영역_측정_2026-12-14.md",
+    "drive:1ppXlKi__rENjHlmnVVbxIadFX6VFbLaM",
+    "drive:1rKd3BeNUCfIxRhrLWFdht5NmuePMQWSB"
+   ]
+  },
+  {
+   "at": "12-14 08:04",
+   "title": "T-197 호수 표기 통일 — 구매자 표기 Book #n 1순위, 내부 번호는 괄호",
+   "note": "한 책이 `7호`·`아마존 책 5호`·`KDP 3권`·`Book 3 of 3`으로 불리던 것을 기준표로 통일(`docs/호수_표기_통일_2026-12-14.md`: 5권 ASIN·쪽·활동·내부번호). 카드·Book #3 A+ 문안·CF 초안 적용. Book #3 문안에 다른 권 페이지 수 0건.",
+   "evidence": [
+    "data:office/keyring/assets/kdp/호수_표기_통일_2026-12-14.md",
+    "data:kdp-project/cut-solve-mazes/06_A+콘텐츠_문안_3권.md",
+    "drive:1Viyw3QffvojXDnIzFD9GXXznPWn-AWji"
+   ]
+  },
+  {
+   "at": "12-14 07:55",
+   "title": "T-195 Book #2 CF ZIP 정정본을 Drive 2권 폴더에 실제 업로드 — ZIP fbaf899c",
+   "note": "12-13 정정본이 Drive에 없어 12-07 판본이 남아 있었다. `KDP_2권_CutAndPaste_106p_2026-12-07`에 같은 파일 ID로 반영. ZIP 1,208,985B·md5 fbaf899c·항목 2(PDF 1,259,121B+FILE_LIST 2,482B)·FILE_LIST md5 afdc61ee. 내려받아 testzip·md5 재확인.",
+   "evidence": [
+    "drive:1GK8khdmDRz8TG2g6oiByHf9hROhNQAmv",
+    "drive:145M656dg1HCc0t84GfVEJwP5DQesCfTG"
+   ]
+  },
+  {
    "at": "12-13 18:2x",
-   "title": "1호 A+ 모듈3 오버레이 가림 확정·재렌더 — 96.8% → 57.1%",
-   "note": "12-13 18:13 amazon.com/dp/B0HTZ7XBQY 실측: 그림 970×300, 문안 상자 x 69.1~94.8%·y 29.3~71.0%. 원본 밴드 3타일 전폭(내용 96.8%)이라 상자가 정답 격자 '1. Paper Route' 글자를 덮음(스크린샷 browser/amazon_1ho_overlay_band_2026-12-13-*.png). band_left()로 격자+정답 2타일 재렌더 → 내용 57.1%·상자 좌측까지 116px 여유·245KB. 옛 파일 archive 보존, 970×300 육안 확인.",
+   "title": "Word Search A+ 모듈3 오버레이 가림 확정·재렌더 — 96.8% → 57.1%",
+   "note": "B0HTZ7XBQY 실측: 문안 상자 x 69.1~94.8%·y 29.3~71.0%. 원본 밴드가 정답 격자 글자를 덮음 → band_left() 재렌더로 내용 57.1%·상자 좌측까지 116px 여유. 옛 파일 archive 보존.",
    "evidence": [
     "drive:1MI8b6FcQnNv6h2TJCnM71nwgEIzcMmG5"
    ]
   },
   {
    "at": "12-13 18:1x",
-   "title": "3권 A+ 5모듈 이미지 11종 + 문안 신규 (ASIN B0HVWBVF1F)",
-   "note": "내지·표지 PDF에서 직접 렌더: 헤더 1940×1200(7·79쪽), 3분할 600×600(격자·러너 띠·카드 뒷면), 오버레이 1940×600(L1·L4, 내용 57.9%), 비교표 타일 5장. 문안·alt 5건(81~96자)·spec 9행·팩트 대조표 포함. 전부 2MB 이하 RGB. KDP 제출은 결재 대기.",
+   "title": "Book #3 A+ 5모듈 이미지 11종 + 문안 신규 (ASIN B0HVWBVF1F)",
+   "note": "내지·표지 PDF에서 직접 렌더: 헤더 1940×1200, 3분할 600×600, 오버레이 1940×600(내용 57.9%), 비교표 타일 5장. 문안·alt 5건(81~96자)·spec 9행·팩트 대조표. 전부 2MB 이하 RGB. 제출은 Q-07 결재 대기.",
    "evidence": [
     "drive:1hgOy5vnwRMUoD7r6eWihnQJDNcF_3RFd",
     "drive:19_NhRZ_W7t9R8MKbpj6L2r9sX8Q-9-re"
@@ -110,25 +139,17 @@
   },
   {
    "at": "12-13 18:16",
-   "title": "3권 Creative Fabrica KDP Interior 패키지 신규 — ZIP a38b5cc2·프리뷰 5장",
-   "note": "build(cf=True) 무브랜드 106쪽(Doking/Amazon/KDP/ISBN/© 0건, Author 빈 값) → 단일 ZIP 795,149B(testzip 통과·항목 2·내부 PDF md5 일치), 1500×1000 프리뷰 5장(L1+L4 대표 2단)·200×133 썸네일, FILE_LIST에 48카드 목록 자동, md5.txt 8행. 등록 초안 05_CF_등록초안_3권.md($7.99/$5.59 제안, H29 수수료).",
+   "title": "Book #3 CF KDP Interior 패키지 신규 — ZIP a38b5cc2·프리뷰 5장",
+   "note": "build(cf=True) 무브랜드 106쪽(브랜드 문구 0건) → 단일 ZIP 795,149B(testzip·항목 2·내부 PDF md5 일치), 1500×1000 프리뷰 5장·썸네일, FILE_LIST 48카드 자동, md5.txt 8행. 등록 초안 $7.99/$5.59.",
    "evidence": [
     "drive:1WfSUaBFj-DlHJUjNsVWo5FiPzDSHbRi0",
     "drive:19b7ArrIM4QhSW51N27V0IOuZt0rU7wD9"
    ]
   },
   {
-   "at": "12-13 18:16",
-   "title": "2권 CF ZIP FILE_LIST 불일치 정정 — ZIP fbaf899c(프리뷰 5장 기준)",
-   "note": "ZIP 안 목록이 12-07 프리뷰 3장을 설명해 실제 상품(5장)과 어긋났다. 재현 스크립트 tools/make_cf_entry.py 신규 → FILE_LIST 정정·ZIP 재생성·md5.txt 8행. PDF·프리뷰·썸네일 md5 불변, 옛 ZIP archive_2026-12-13 보존, 문서 §1·§3·README 동시 갱신. 함께 CF ZIP 3종 내부파일 전수 점검(검수용 컨택트시트·내부문서 0건).",
-   "evidence": [
-    "drive:1FWs5-UYCUnHj_Q3Y01-5q9uQZR3y4LrR"
-   ]
-  },
-  {
    "at": "12-07 16:21",
-   "title": "도킹4 6호 (KDP 2권 Cut & Paste) Live — ISBN 9798149633012 · ASIN B0HV3MCJX5",
-   "note": "3호 후속권 106쪽·48장면·$9.99(로열티 $3.15). 2026-12-07 13:31 제출 → 16:21 북셸프 실측 Paperback Live · ASIN `B0HV3MCJX5`. `Cut, Color & Play!` Book #2. 12-09 12:14 A+ 5모듈 Approved·Published.",
+   "title": "Book #2 — Cut & Paste Live — ISBN 9798149633012 · ASIN B0HV3MCJX5",
+   "note": "106쪽·48장면·$9.99(로열티 $3.15). 12-07 13:31 제출 → 16:21 Live. 12-09 12:14 A+ 5모듈 Approved·Published.",
    "evidence": [
     "url:https://www.amazon.com/dp/B0HV3MCJX5"
    ]
@@ -136,18 +157,17 @@
   {
    "at": "12-11 22:14",
    "title": "T-158 T-155 실측 증거를 저장소에 커밋 + Drive 검수함 업로드(16개 md5 일치)",
-   "note": "T-155 스크린샷 중 핵심 3장(6호 5/5 노출 amazon_6ho_aplus_start.png · 3호 오버레이 가림 amazon_3ho_aplus_m2_m3.png · 4호 비교표 amazon_4ho_aplus_m4_m5.png)을 office/keyring/assets/kdp/에 커밋. 4호 라벨 행이 그 컷에서 화면 아래로 잘려 12-11 22:14 같은 상세페이지를 스크롤해 'Inside each book' 문장형 라벨이 보이는 보강본 amazon_4ho_chart_label_2214.png를 추가 촬영(총 4장). 나머지 14장+실측 md는 Drive 도킹-통합본부>검수함>T-155_실측증거_2026-12-11에 올려 16개 전부 Drive md5Checksum=로컬 md5 일치 확인. 파일별 증명 내용·ID 표는 README.md. 7b8693c의 '14장'은 보강 1장 포함 15장으로 대조.",
+   "note": "핵심 3장 스크린샷을 저장소에 커밋, 보강 1장 추가, 나머지 14장+실측 md를 Drive 검수함에 올려 16개 전부 원격 md5 = 로컬 md5 확인. 파일별 ID·증명 내용 표는 README.",
    "evidence": [
     "data:office/keyring/assets/kdp/README.md",
     "drive:1CC8irr2sD1BTRrHNWAnk-eLdS7_FSoJE",
-    "drive:1X9u9iuxWjBVPMM1MNmQ0UBIbndoZ4fPI",
     "commit:9d09d2e"
    ]
   },
   {
    "at": "12-11 22:16",
-   "title": "T-159 2일 주기 전후 비교표 1장 — 3호 bbox 57.9%·라벨 통일·CF 프리뷰 5장",
-   "note": "12-09 대비 3행 표(문제→수정→실측값). ①3호 A+ 오버레이: 옛 그림이 문안 상자 구간 x 65.6~92.8%와 484px 겹쳐 고양이 머리 가림 → band_left()로 왼쪽 58% 안전영역·2타일 재렌더, 내용 bbox 57.9%(1,124/1,940px)·상자까지 149px 여유·겹침 0. ②비교표 지표 행: 3·4호 문장형 'Inside each book' → 'Puzzles or activities' 100/47/48/120 통일(aplus_chart_spec.py --check 통과) — 라이브 반영은 재제출 대기, 22:14 4호 실측은 아직 문장형. ③CF 2권 프리뷰: 3장(흰 배경) → 5장 1,500×1,000(L1~L4·Certificate)+L1+L4 2단 대표이미지+썸네일 17,870B, ZIP 5ed47f93 testzip 통과. 다음 2일 1개: 1호 밴드 상자 좌표 실측.",
+   "title": "T-159 2일 주기 전후 비교표 1장 — Book #3 bbox 57.9%·라벨 통일·CF 프리뷰 5장",
+   "note": "12-09 대비 3행 표(문제→수정→실측값): ①Book #3 A+ 오버레이 57.9%·겹침 0 ②비교표 지표 라벨 통일(라이브 반영은 재제출 대기) ③CF Book #2 프리뷰 5장·ZIP 5ed47f93.",
    "evidence": [
     "data:office/keyring/assets/kdp/2일주기_전후비교_2026-12-11.md",
     "commit:9d09d2e"
@@ -156,57 +176,41 @@
   {
    "at": "12-11 22:17",
    "title": "T-160 CF 입점 심사 상태 확인 메일 초안 작성 — 발송하지 않음",
-   "note": "지시 본문의 12-09 표기는 실제 신청 이력과 달라 실제 접수일 2026-12-03 22:52 KST 기준으로 작성. 본문 ①신청일·스토어명·포트폴리오(계정 끝자리 53을 페이지 하단에 표시한 상태) ②계정 인증(verified 배지)이 승인 전 필수인지, 승인 후 가능한지 ③프리뷰 5장+2단 대표이미지 준비 완료. 영문 본문+국문 대조, 사실 근거 표, 수신은 CF 안내 메일 발신 주소. Gmail 임시보관함에도 넣지 않아 발송 경로를 만들지 않음 — 발송은 대표님 승인 뒤 requests rq-doking4-pa19로.",
+   "note": "실제 접수일 2026-12-03 기준으로 신청일·계정 인증 필요 여부·프리뷰 5장 준비를 담은 영문 초안+국문 대조. 임시보관함에도 넣지 않아 발송 경로 없음 — 발송은 대표님 승인 뒤 rq-doking4-pa19.",
    "evidence": [
-    "data:kdp-project/docs/CF_입점심사_상태확인_메일초안_2026-12-11.md",
     "data:office/keyring/assets/kdp/CF_입점심사_상태확인_메일초안_2026-12-11.md",
     "commit:9d09d2e"
    ]
   },
   {
    "at": "12-11 18:22",
-   "title": "12-11 2일 주기 퀄리티 업데이트 — 3호 A+ 오버레이 v2·비교표 라벨 통일·Large-print 실측·CF 프리뷰 v2",
-   "note": "7건 중 실제 수정 5건+기록 1건: ①3호 A+ 오버레이를 왼쪽 58% 안전영역·2타일로 재렌더(bbox 57.9%·상자 경계까지 149px·72KB) ②비교표 라벨 'Puzzles or activities' 100/47/48/120 통일안+재제출 패키지 ③Large-print 16pt 전수 실측(1호 24.0/16.0pt·정답 9.0pt 49.2%<16pt, 4호 단서 17.9~23.8pt·안내 10.5pt 80.4%<16pt) ④CF 2권 프리뷰 5장+200px 썸네일 ⑤CF md5 오기·ZIP 행 누락 정정. 회차 기록 scheduled-actions/…/notes.md 상단.",
+   "title": "12-11 2일 주기 퀄리티 업데이트 — 밴드 v2·비교표 라벨·CF 프리뷰 v2·Large-print 실측",
+   "note": "수정 5건: ①Book #1 A+ 오버레이 v2(내용 57.9%·여유 149px) ②비교표 'Puzzles or activities' 100/47/48/120 통일 ③Large-print 16pt 전수 실측 ④CF Book #2 프리뷰 5장+썸네일 ⑤CF md5 오기·ZIP 행 정정. 상세 2건(오버레이 재렌더·프리뷰 v2)은 archive 에 원문 보관.",
    "evidence": [
     "drive:1s3Fvongs6gWPxQhvZi1xBJ1XOLfbC1v3",
-    "drive:16uM5WWp-CJoRVnieldk4vpqbQdhv0JEZ"
-   ]
-  },
-  {
-   "at": "12-11 18:22",
-   "title": "3호 A+ 오버레이 v2 재렌더 — 고양이 조각 가림 제거(Drive md5 일치)",
-   "note": "T-155에서 문안 상자가 3번째 타일(고양이 조각)을 가림. make_aplus_books13.py에 band_left() 추가, Level 1 첫 자르기+Level 4 고양이 조립 2타일을 왼쪽 58%(x 35~1,124)에 배치. 970×300 표시 크기 육안 확인, 옛 파일 archive 보존, alt 95자 확정.",
-   "evidence": [
-    "drive:16uM5WWp-CJoRVnieldk4vpqbQdhv0JEZ"
-   ]
-  },
-  {
-   "at": "12-11 18:22",
-   "title": "CF 2권 프리뷰 v2 5장·200px 썸네일 — 3호 스타일로 통일, 문서 md5 정정",
-   "note": "흰 배경 단일 페이지 3장 → 크림·도트·캡션 5장(L1~L4·Certificate), 대표 이미지 L1+L4 2단. ZIP md5 문서 오기(596c44cd→5ed47f93)와 md5.txt ZIP 행 누락 정정해 8행 재생성. Drive 교체 md5 일치, 옛 프리뷰는 archive 보존.",
-   "evidence": [
+    "drive:16uM5WWp-CJoRVnieldk4vpqbQdhv0JEZ",
     "drive:1iZ9NrdQ0OKItno7uX8TdJQdxDjwwFSTN"
    ]
   },
   {
    "at": "12-11 18:22",
-   "title": "Author Page URL 발급 완료 기록 — amazon.com/author/doking-press",
-   "note": "12-07 Contact Us(A2C Case #53398995)로 요청한 작가 페이지 주소가 12-10 19:49 회신으로 발급됨을 메일 원문으로 확인. docs/A+콘텐츠·AuthorCentral_문안_2026-12-05.md의 '미발급' 표를 발급 완료로 정정.",
+   "title": "Author Page URL 발급 완료 — amazon.com/author/doking-press",
+   "note": "12-07 Contact Us(A2C Case #53398995) 요청이 12-10 19:49 회신으로 발급됨을 메일 원문으로 확인. 문안 문서의 '미발급' 표를 발급 완료로 정정.",
    "evidence": [
     "url:https://www.amazon.com/author/doking-press"
    ]
   }
  ],
  "improve": [
-  "3호 Scissor skills를 먼저 끝내고 4호 카쿠로로 넘어간다 (동시 착수 금지)",
-  "CF는 비AI 인테리어 다작으로만 넓힌다",
-  "KDP 계정·정산은 Payoneer 하나로 연결"
+  "같은 책은 구매자 표기(Book #n)로 부르고 내부 호수는 괄호로만 (2026-12-14 기준표)",
+  "A+ 밴드는 렌더 게이트로 60% 자동 차단 (aplus_band_check exit 2)",
+  "CF는 비AI 인테리어 다작으로만 넓힌다"
  ],
  "requests": [
   {
    "id": "rq-doking4-pa02",
-   "title": "Creative Fabrica 입점 심사 대기 (KDP 3권 Live 완료)",
-   "ask": "KDP 1·3·4·6·7호 전부 Live. CF 입점 심사(12-03 접수)는 **10일째 회신 없음**. 신청 확인 메일이 요구한 '포트폴리오에 이메일 또는 사용자 ID 끝 2자리(53) 표시'가 아직 없어(12-13 18:2x 공개 페이지 확인) 우리 쪽 미이행이 원인일 수 있습니다. 표기 후 상태 확인 메일을 보낼지 결정 필요.",
+   "title": "Creative Fabrica 입점 심사 대기 (5권 모두 Live)",
+   "ask": "5권(Word Search·Book #1·#2·#3·Kakuro) 모두 Live. CF 입점 심사(12-03 접수)는 **11일째 회신 없음**. 신청 확인 메일이 요구한 '포트폴리오에 이메일 또는 사용자 ID 끝 2자리(53) 표시'가 아직 없어(12-13 확인) 우리 쪽 미이행이 원인일 수 있습니다. 표기 후 상태 확인 메일을 보낼지 결정 필요.",
    "due": "CF 입점 심사 대기",
    "urgency": "보통",
    "from": "legacy:pa02",
@@ -227,8 +231,8 @@
   },
   {
    "id": "rq-doking4-pa17",
-   "title": "A+ 재제출 4건 (1호 밴드 v2 · 3권 신규 · 3·4호 · 5칸 확장)",
-   "ask": "①1호 모듈3 밴드 v2 교체 ②3권 5모듈 신규 ③3호·4호 12-11 준비분 재제출 ④1·3·6·4호 모듈5를 5칸(100/47/48/48/120)으로 확장. ②③④는 한 번에 묶어 제출하면 재제출 횟수가 줄어듭니다. 비용 0원·공개 콘텐츠 변경.",
+   "title": "A+ 재제출 4건 (Word Search 밴드 v2 · Book #3 신규 · Book #1·Kakuro · 5칸 확장)",
+   "ask": "①Word Search 모듈3 밴드 v2 교체(내부 1호) ②Book #3 5모듈 신규(내부 7호) ③Book #1·Kakuro 12-11 준비분 재제출 ④워드서치·Book #1·#2·#3·Kakuro 모듈5를 5칸(100/47/48/48/120)으로 확장. ②③④는 한 번에 묶어 제출하면 재제출 횟수가 줄어듭니다. 비용 0원·공개 콘텐츠 변경.",
    "due": "12-14",
    "urgency": "보통",
    "from": "handoff:2일주기-12-11",
@@ -238,8 +242,8 @@
   },
   {
    "id": "rq-doking4-pa18",
-   "title": "Large-print 체크 여부 결정 (1호·4호)",
-   "ask": "1호 격자 24pt·단어 16pt/정답지 9pt, 4호 단서 17.9~23.8pt/안내 10.5pt. 안 A(체크+설명문 1줄) 권고, 안 B(설명문만) 대안.",
+   "title": "Large-print 체크 여부 결정 (Word Search·Kakuro)",
+   "ask": "Word Search 격자 24pt·단어 16pt/정답지 9pt, Kakuro 단서 17.9~23.8pt/안내 10.5pt. 안 A(체크+설명문 1줄) 권고, 안 B(설명문만) 대안.",
    "due": "12-14",
    "urgency": "보통",
    "from": "handoff:2일주기-12-11",
@@ -271,8 +275,8 @@
   },
   {
    "id": "rq-doking4-pa21",
-   "title": "3권 A+ 5모듈 신규 제출 (7호 상세페이지 A+ 없음)",
-   "ask": "7호(ASIN B0HVWBVF1F)는 12-13 16:11 Live인데 From the Publisher가 없습니다. 이미지 11종·문안·spec 9행·비교표 4칸으로 제출 준비 완료(비용 0원, 공개 콘텐츠 추가). 승인 시 제출하고 다음 회차에 노출을 실측합니다.",
+   "title": "Book #3 A+ 5모듈 신규 제출 (내부 7호 상세페이지 A+ 없음)",
+   "ask": "Book #3(ASIN B0HVWBVF1F)는 12-13 16:11 Live인데 From the Publisher가 없습니다. 이미지 11종·문안·spec 9행·비교표 4칸으로 제출 준비 완료(비용 0원, 공개 콘텐츠 추가). 승인 시 제출하고 다음 회차에 노출을 실측합니다.",
    "due": "12-14",
    "urgency": "보통",
    "from": "12-13 회차",
@@ -312,12 +316,13 @@
    "label": "우하"
   },
   "areas": [
-   "Amazon KDP 1호 — 테스트 출판 $13.99",
-   "KDP 3호 — Scissor skills (아마존 책 2호, 먼저)",
-   "KDP 4호 — 카쿠로 대형활자 (아마존 책 3호, 순차)",
+   "Word Search — 대형활자 100퍼즐 $13.99",
+   "Book #1 — Scissor Skills $9.99",
+   "Book #2 — Cut & Paste $9.99",
+   "Book #3 — Cut and Solve Mazes $9.99",
+   "Kakuro — 대형활자 120퍼즐 $12.99",
    "Creative Fabrica — 비AI 인테리어 다작",
-   "CF 포트폴리오 갤러리 (cf-portfolio)",
-   "OGQ 스티커 — 리뷰하는 볼찌 24종 (1호 테스트 세트)"
+   "OGQ 스티커 — 리뷰하는 볼찌 24종"
   ],
   "connections": {
    "github": true,
