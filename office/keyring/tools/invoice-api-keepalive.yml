@@ -1,6 +1,6 @@
 # Invoice Core API — keep the Render free instance awake (무료)
 #
-# 왜 이 파일이 이 저장소에 있나: 실제 서비스 저장소(rh9ak9dnj-svg/global-invoice-api)는
+# 왜 이 파일이 이 저장소에 있나: 실제 서비스 저장소({owner}/global-invoice-api)는
 # 비공개라 GitHub Actions 분(minute)이 유료 한도(2,000/월)를 쓰고, 5~10분 주기 크론은
 # 하루 300회 안팎이라 한도를 훌쩍 넘긴다(과금). 이 저장소는 공개라 Actions 분이 무료이고,
 # 사이트 배포는 브랜치에서 바로 나가므로 이 워크플로가 Pages에 영향을 주지 않는다.
