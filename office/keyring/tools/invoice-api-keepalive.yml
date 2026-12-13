@@ -1,0 +1,57 @@
+# Invoice Core API — keep the Render free instance awake (무료)
+#
+# 왜 이 파일이 이 저장소에 있나: 실제 서비스 저장소(rh9ak9dnj-svg/global-invoice-api)는
+# 비공개라 GitHub Actions 분(minute)이 유료 한도(2,000/월)를 쓰고, 5~10분 주기 크론은
+# 하루 300회 안팎이라 한도를 훌쩍 넘긴다(과금). 이 저장소는 공개라 Actions 분이 무료이고,
+# 사이트 배포는 브랜치에서 바로 나가므로 이 워크플로가 Pages에 영향을 주지 않는다.
+#
+# 왜 필요한가(2026-12-09 실측): Render free는 15분 무트래픽에 정지하고 첫 요청이
+# /health 22.45초, 이전 실측 17.4초였다. 우리가 파는 API는 파싱 0.25~0.30초를 내세우는데
+# 고객의 첫 호출이 20초를 기다리는 상태였다. 5분 간격 핑으로 정지 자체를 막는다.
+# 2026-12-13 08:11 재실측: 콜드 22.46초 → 웜 0.239·0.558초(핑이 없으면 그대로 콜드).
+name: invoice-api-keepalive
+
+on:
+  schedule:
+    # 두 줄을 겹쳐 실제 간격을 ~5분으로 만든다(GitHub 크론은 지연될 수 있다).
+    # 2026-12-13: 정각(:00)을 피해 분을 3·8로 어긋나게 뒀다 — GitHub 공식 문서가
+    # "부하가 높을 때 지연되고, 정각에 특히 몰린다"고 적는다(브이1 12-12 16시 K21).
+    - cron: "3,13,23,33,43,53 * * * *"
+    - cron: "8,18,28,38,48,58 * * * *"
+  workflow_dispatch:
+
+permissions: {}
+
+concurrency:
+  group: invoice-api-keepalive
+  cancel-in-progress: false
+
+jobs:
+  ping:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: GET /health and report latency
+        env:
+          URL: https://invoice-core-api.onrender.com/health
+        run: |
+          # 정지는 첫 요청이 느릴 뿐 실패하지 않으므로, 느리면 한 번 더 재서
+          # 콜드스타트(>5s)와 진짜 장애(비200)를 로그에서 구분한다.
+          for attempt in 1 2 3; do
+            out=$(curl -sS -o /tmp/health.json -w '%{http_code} %{time_total}' --max-time 90 "$URL" || echo "000 0")
+            code=${out%% *}; secs=${out##* }
+            echo "attempt ${attempt}: HTTP ${code} in ${secs}s"
+            if [ "$code" = "200" ]; then
+              head -c 300 /tmp/health.json; echo
+              # 5초를 넘겼다면 인스턴스가 잠들어 있었다는 뜻 — Actions 탭에 노란 경고로 남겨
+              # '핑이 실제로는 돌지 않았다'를 다음에 바로 알아보게 한다.
+              case "$secs" in
+                [0-4].*|[0-4]) : ;;
+                *) echo "::warning::cold start ${secs}s — keepalive gap (check previous runs)" ;;
+              esac
+              exit 0
+            fi
+            sleep 10
+          done
+          echo "::error::invoice-core-api /health did not return 200 after 3 attempts"
+          exit 1

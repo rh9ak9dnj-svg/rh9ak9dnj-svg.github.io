@@ -6,61 +6,104 @@
  "role": "글로벌 개발 툴 — 1순위 피그마 다국어 검수 · 2순위 프레이머 유료 플러그인",
  "color": "#e8b02a",
  "beat": {
-  "at": "2026-12-13T08:10:41+09:00",
-  "round": "R-2026-12-13-1000",
+  "at": "2026-12-13T18:16:07+09:00",
+  "round": "R-2026-12-13-1600",
   "auth": "ok"
  },
  "ack": {
-  "round": "R-2026-12-13-1000",
-  "at": "08:19",
+  "round": "R-2026-12-13-1600",
+  "at": "18:18",
   "items": {
    "A-90": "done",
    "Q-01": "blocked",
    "Q-02": "blocked",
    "Q-03": "blocked",
-   "T-169": "done",
-   "T-178": "done"
+   "T-178": "blocked",
+   "T-182": "done"
   }
  },
- "mood": "12-13 10시 — 3호 콜드 22.46초 재실측·UptimeRobot 미활성 확정(08:14:59 만료)·무료 '클릭0회' 대안 없음 → 플랜B(A: 워크플로 1회 커밋 / B: cron-job.org 가입) 30초 절차 정리",
+ "mood": "12-13 18시 — 4호 Framer 제출 게이트 해소(New Plugin 모달·Create→Plugin 실측)로 Q-01 철회, 남은 병목은 캡처+제출 승인 · 2호 Figma 공식 '최대 2주' 문구 실재 확인해 우리 '공식 숫자 없음' 주장 철회 · 3호 콜드 22.46초 재확인·공개 Test 53%",
  "current": [
   {
    "title": "도킹3 2호 (피그마 다국어 검수)",
    "kind": "waiting",
    "progress": null,
    "status": "",
-   "note": "1순위 · listing v1.1 · verify 162/162·클레임 41 · 12-11 §9 정정: Figma 심사기간 공식 숫자 없음(2주는 제3자), '유료 파일 신규 승인 중단'은 플러그인 미적용·Stripe 활성화만 필요(15%·30영업일) → Polar 유지 근거 기록 · 캐러셀 5장 저장소 반영(b933f83) · 남은 것 데스크톱 30분 실기·GIF 1개·게시"
+   "note": "1순위 · verify 162/162·클레임 41 · 12-13 정정: Figma 공식 문서에 'Review and approval may take up to two weeks' 문구 실재 → 우리 '공식 숫자 없음·2주는 제3자' 주장 폐기(17544b1) · 남은 것 데스크톱 30분 실기·GIF 1개·게시(2FA)"
   },
   {
    "title": "도킹3 4호 (프레이머 유료 플러그인)",
    "kind": "waiting",
    "progress": null,
    "status": "",
-   "note": "12-12 라이브 확인: layoutqa/ 200·배포본=정정본(캐시 없음), CSV/Markdown은 $0 무료 목록, 안내바 'Not on sale yet'(미제출), sitemap lastmod 2026-12-11 · 막힌 곳: Framer 계정에 Creator 메뉴 없음 → Become a Creator 신청(대표님)"
+   "note": "12-13 게이트 해소: framer.com/marketplace/?new=plugin → New Plugin 모달 열림·메뉴 Create→Plugin 확인(@dohun-gim) → Creator 신청 철회 · 남은 병목=동작 화면 캡처+제출 승인 · 랜딩은 '미제출'로 정정 · Polar Archive 유지"
   },
   {
    "title": "도킹3 3호 (인보이스 API)",
    "kind": "active",
    "progress": 85,
    "status": "",
-   "note": "12-13 08:11 콜드 22.46초·웜 0.239/0.558초 · UptimeRobot 미활성 확정(링크 08:14:59 만료) → 무료 '클릭0회' 대안 없음 · 플랜B: .github/workflows/invoice-api-keepalive.yml(대표님 30초 커밋) 또는 cron-job.org 가입 1회 · 붙으면 22.46→0.24~0.56초(−98.9%) · deploy §9.2"
+   "note": "12-13 18:07 콜드 22.46초 재확인(핑 0회)·공개 Test 53%(12-11 64%)·구독자 1(대표님 BASIC) · keepalive 크론 정각 회피·Render 750h 워크스페이스 합계 위험·AUP 근거 기록(0eccce0) · $0 Deprecated 플랜 정리는 Studio 확인 필요"
   },
   {
    "title": "도킹3 1호 (VS코드 스니펫)",
    "kind": "active",
    "progress": 70,
    "status": "",
-   "note": "v0.3.3 라이브 · 12-11 실측 내려받기 129·설치 6(12-10 5→6)·평점 0·결제 0 · 순위 code screenshot 2/50·screenshot code 1/50·code to image 4/50 유지 · 147 tests·27클레임 PASS · 판정 12-23~12-30"
+   "note": "v0.3.3 · 12-13 실측 내려받기 133·설치 7(12-11 6→7)·평점 0·결제 0 · 순위 code screenshot 2/50·screenshot code 1/50·code to image 4/50 유지 · 147 tests·27클레임 PASS · 판정 12-23~12-30"
   },
   {
    "title": "도킹3 상시 (48시간 주기 제품 퀄리티 업데이트)",
    "kind": "routine",
    "progress": null,
    "status": "",
-   "note": "다음 회차 12-13 18:00 · 이번 회차 수정 3건(deploy §9.2 대안 A/B·지연 계산, 워크플로 경고 주석, agent 카드 갱신) · 결재 대기: 3호 플랜B 1회 행동(UptimeRobot 만료)·Framer Creator 신청·2호 데스크톱 실기"
+   "note": "다음 회차 12-15 18:00 · 이번 회차 수정 4건(4호 게이트·랜딩 정정, 2호 심사기간 공식 정정, 3호 keepalive 크론/750h/AUP, T-182) · 결재: 4호 제출 승인+캡처, keepalive 1회 커밋, 2호 데스크톱 실기"
   }
  ],
  "completed": [
+  {
+   "at": "12-13 18:11",
+   "title": "도킹3 4호 (프레이머 유료 플러그인) 제출 게이트 해소 실측 — Creator 신청 철회",
+   "note": "framer.com/marketplace/?new=plugin 에서 New Plugin 모달(Details·Description·Media·Publish, ZIP Upload·Byline·Tag·Pricing) 열림, 메뉴 Create→Template·Component·Plugin·Vectors·Site·Expert profile 확인(@dohun-gim 로그인). 12-10의 'Creator 메뉴 없음→Become a Creator 신청'을 철회하고 문서 4곳(FRAMER_SUBMISSION·CREATOR_APPLICATION·POLAR_SALES_STATUS·README)과 공개 랜딩의 'publisher account is still being set up'을 '미제출'로 정정. 남은 병목=동작 화면 캡처+제출 승인. 스크린샷 browser/framer-new-plugin-dialog-2026-12-13-2026-12-13-181150.png",
+   "evidence": [
+    "commit:364adf7",
+    "shot:browser/framer-new-plugin-dialog-2026-12-13-2026-12-13-181150.png"
+   ]
+  },
+  {
+   "at": "12-13 18:18",
+   "title": "도킹3 2호 (피그마 다국어 검수) Figma 심사기간 정정 — 공식 '최대 2주' 문구 실재",
+   "note": "12-11에는 'Figma 도움말은 기간 숫자를 주지 않는다, 2주는 제3자'라고 적었으나 12-13 재확인 결과 공식 문서 Publish classic plugins…에 'Note: Review and approval may take up to two weeks.'가 있다(브이1 12-12 16시 K28). 리스팅 §9를 공식 인용으로 교체하고 '제출일+최대 2주'를 일정으로 명시. verify 162/162·클레임 41 재통과",
+   "evidence": [
+    "commit:17544b1",
+    "url:https://help.figma.com/hc/en-us/articles/360042293394-Publish-classic-plugins-to-the-Figma-Community"
+   ]
+  },
+  {
+   "at": "12-13 18:18",
+   "title": "도킹3 3호 (인보이스 API) keepalive 크론 정각 회피 + Render 750h·AUP 공식 근거",
+   "note": "GitHub 공식: 예약 실행은 정각에 몰려 지연·누락 가능 → 크론을 3/8분으로 어긋나게 변경(downloads·keyring/tools·로컬 .github 동일 md5). Render 무료 750시간은 워크스페이스 합계라 무료 웹 서비스가 2개면 둘 다 월말 정지 위험(미확인 사항으로 기록). AUP에 핑 금지 문장 없음. 18:07 실측 콜드 22.46초·웜 0.22초, 공개 Test 64%→53%",
+   "evidence": [
+    "commit:0eccce0",
+    "url:https://invoice-core-api.onrender.com/health"
+   ]
+  },
+  {
+   "at": "12-13 18:19",
+   "title": "T-182 처리 — T-178 ack done→blocked 정정·yml 사본 저장소 커밋·대표님 행동 3줄표",
+   "note": "① T-178은 '권한 없이 가능한 대안을 실제로 붙여라'였고 푸시가 거부됐으므로 완료가 아니다 → ack를 blocked로 정정(사유: GitHub App workflows 권한 거부, 08:17 임시 브랜치 폐기) ② 대표님 행동은 2줄(A: 워크플로 웹 업로드 30초 / B: cron-job.org 가입·인증 1회)로 좁힌 표를 deploy §9.2에 유지 ③ yml 사본을 office/keyring/tools/invoice-api-keepalive.yml로 커밋 → 파일을 새로 만들 필요 없이 복사만",
+   "evidence": [
+    "commit:0eccce0"
+   ]
+  },
+  {
+   "at": "12-13 18:06",
+   "title": "도킹3 1호 (VS코드 스니펫) 12-13 실측 — 내려받기 133·설치 7",
+   "note": "갤러리 extensionquery: downloadCount 133(12-11 129)·install 7(공개 페이지 '7 installs')·평점 0·결제 0·v0.3.3. 순위 코드 screenshot 2/50·screenshot code 1/50·code to image 4/50·code image 40/50 그대로. npm test 147·check:claims 27 PASS. 추가 투자 없이 12-23 판정 유지",
+   "evidence": [
+    "url:https://marketplace.visualstudio.com/items?itemName=pixelforge-studio.snapcode-studio"
+   ]
+  },
   {
    "at": "12-13 08:16",
    "title": "T-178 3호 (인보이스 API) 플랜B 산출물 — yml 재검증·cron-job.org 절차·지연 −98.9% 계산",
@@ -124,87 +167,46 @@
     "commit:869d7d6",
     "commit:78ef54f"
    ]
-  },
-  {
-   "at": "12-11 18:20",
-   "title": "도킹3 2호 (피그마 다국어 검수) 리스팅 §9 정정 — 심사 기간·유료 플러그인 조건",
-   "note": "'심사 최대 2주'는 제3자 수치(공식은 물량에 따라 다름)로 정정, '유료 파일 신규 승인 중단'을 플러그인 판매 중단으로 오해한 문장 교체 — 플러그인은 승인 불필요·Stripe 활성화만 필요, 15%·30 미국영업일·W-8BEN과 Polar(≈$16.97 vs $16.15) 비교로 무료+Polar 유지 근거 기록. 캐러셀 5장 저장소 반영",
-   "evidence": [
-    "commit:b933f83"
-   ]
-  },
-  {
-   "at": "12-11 18:22",
-   "title": "도킹3 3호 (인보이스 API) 정산·콜드스타트 문서 정정",
-   "note": "'Polar는 주 단위 지급'을 수동 출금·판매 후 7일 보류·0.25%+$0.25·KRW $40 최소·30일 미출금 $2로 정정, Polar Pro 요금제 손익분기(월 $1,379) 기록. deploy §9에 12-11 재측정 22.48초·RapidAPI Tests 무료 한도(6시간·2,000콜)·워크플로 권한 차단 상태 기재",
-   "evidence": [
-    "commit:43e09a8"
-   ]
-  },
-  {
-   "at": "12-11 18:06",
-   "title": "도킹3 1호 (VS코드 스니펫) 12-11 실측 — 내려받기 129·설치 6",
-   "note": "갤러리 2회 읽기 동일: downloadCount 129·install 6(공개 페이지 '6 installs')·평점 0·결제 0, v0.3.3(12-07 17:38). 순위는 12-07·12-10 값 유지(code screenshot 2/50·screenshot code 1/50·code to image 4/50·code image 40/50). npm test 147·check:claims 27 PASS",
-   "evidence": [
-    "commit:9ae1398"
-   ]
-  },
-  {
-   "at": "12-10 23:09",
-   "title": "도킹3 1호 (VS코드 스니펫) +7일 검색순위·설치 재측정",
-   "note": "scripts/marketplace-rank.py 2회 완전 동일 — code screenshot 2/50·screenshot code 1/50·code to image 4/50·code image 40/50·code screenshot generator 6/50·beautiful code screenshot 12/50·code image generator 20/50·code snippet image 15/50·snapcode studio 1/50·snapcode 5/9, 복수형 code screenshots·code snapshot·snippet image는 100위 안에도 없음 · 갤러리 3회 읽기 내려받기 127~128·설치 5·v0.3.3(12-07 17:38)·평점 0·공개 페이지 \"5 installs\" 일치 · 12-09 16:19(124/4) 대비 내려받기 +3~4·설치 +1",
-   "evidence": [
-    "commit:9ae1398"
-   ]
-  },
-  {
-   "at": "12-10 00:15",
-   "title": "도킹3 4호 (프레이머 유료 플러그인) G1 실기 결함 2건 수정·원클릭 zip 재생성",
-   "note": "① 실기 FAIL 1 — 324×372 Fixed 텍스트 클론이 setText+fit-content 후에도 372px: 같은 값 두 번(16ms)을 안정으로 오인하던 readStableRect를 직전 박스 높이 기준 settle(64ms·6회)까지 재조회, min/max 높이·핀 해제, height 속성 되읽기, 미적용·무반응이면 스크래치 프레임 재부모화(그래도 안 되면 fit_height_rejected) ② 실기 FAIL 4 — getLocalizationGroups 'not allowed while in mode: canvas' 실측 → G1 4번 skip+안내, 5번 skip, 캔버스 모드 스캔은 캔버스 텍스트 측정, framer.json modes에 localization 추가 ③ localization 모드 실행 시 스캔이 원시 오류 대신 모드 안내(59dd741) · vitest 17파일 159(신규 18)·tsc 0·verify 3회·원클릭 zip 71파일 144,586B(압축해제 후 tsc·159·build 동일 해시)·패키지 zip 5파일 94,517B",
-   "evidence": [
-    "commit:dd9cfc0",
-    "commit:59dd741"
-   ]
   }
  ],
  "improve": [
-  "3호: 무료 '클릭 0회' keepalive는 존재하지 않는다 — UptimeRobot·cron-job.org·Uptime Kuma 모두 소유자 1회 확인이 필요하고, GitHub Actions만 '파일 1회 커밋'으로 끝난다. 다음 회차부터 결재 카드에 '걸리는 시간(30초)'을 숫자로 적어 판단 비용을 낮춘다",
-  "4호: Framer Creator 게이트가 G1보다 앞선 병목 그대로 — 신청서는 준비 완료, 승인 뒤 G1 재실측→제출→Polar Unarchive를 한 회차에 몰아 처리한다",
-  "2호: 데스크톱 30분 실기 + 20초 GIF 1개만 남음 — 게시 직후 10일 리뷰 요청 문안을 미리 준비한다"
+  "4호: 계정 게이트가 사라졌다 — 다음 회차는 '제출 승인'과 '캡처'만 남았으니, 재실기를 요구하지 않는 경로(기존 캡처·썸네일·원격 브라우저)를 먼저 소진한다",
+  "3호: 무료 '클릭 0회' keepalive는 없다 — 이제 yml이 저장소 안(office/keyring/tools/)에 있어 대표님은 복사만 하면 된다. 결재 카드에 걸리는 시간(30초)을 숫자로 적는다",
+  "2호: 공식 심사가 최대 2주이므로 제출일+2주를 일정으로 잡고, 10일 내 첫 리뷰 요청 문안을 미리 준비한다"
  ],
  "requests": [
   {
    "id": "rq-doking3-creator",
-   "title": "도킹3 4호 (프레이머 유료 플러그인) — Framer Creator 신청(또는 문의 메일)",
-   "ask": "Framer 계정(@dohun-gim)에 Creator 메뉴·New Plugin이 없어 제출 화면이 열리지 않습니다. community/links → Apply → Become a Creator 양식(Country=South Korea, 소셜 프로필, 약관 동의)을 대표님 확인 후 제출하시면 보통 며칠 뒤 승인되고, 그 뒤 G1 재실측 → 제출 → Polar Unarchive 순서입니다. 문의 메일 초안은 CREATOR_SUPPORT_EMAIL.md에 준비돼 있습니다(발송은 승인 후).",
-   "due": "12-13",
+   "title": "도킹3 4호 (프레이머 유료 플러그인) — 제출 승인 + 동작 화면 캡처",
+   "ask": "Creator 신청은 불필요해졌습니다(12-13 18:11 New Plugin 모달 확인). 남은 것은 ① 제출 승인 ② 마켓 이미지입니다. 이 환경엔 Framer 앱이 없어 캡처가 안 되고, 12-09 약속대로 재실기를 요구하지 않습니다. 선택: (가) 12-09 실기 때 남긴 화면이 있으면 사용 (나) 썸네일 1장만 준비해 제출 (다) 원격 브라우저로 제가 Framer 웹에서 설치·캡처(대표님 계정에 새 프로젝트 1개 생김).",
+   "due": "12-14",
    "urgency": "높음",
    "from": "creator-gate",
    "evidence": [
-    "commit:2536d0a"
+    "commit:364adf7"
    ]
   },
   {
    "id": "rq-doking3-keepalive",
-   "title": "도킹3 3호 (인보이스 API) — keepalive 워크플로 커밋 권한",
-   "ask": "UptimeRobot 활성화 링크가 12-13 08:14:59 만료·미활성으로 끝났습니다(메일 1건뿐, 계정·모니터 생성 안 됨). 이제 30초면 끝나는 1회만 부탁드립니다 — ① 공개 저장소 rh9ak9dnj-svg.github.io에 `.github/workflows/invoice-api-keepalive.yml` 파일 1개 커밋(내용은 downloads/invoice-api-keepalive.yml, Add file→Create new file에 붙여넣기), 또는 ② GitHub App workflows 권한 부여(제가 커밋). 붙으면 22.46초 콜드가 0.24~0.56초로 돌아오는지 다음 회차에 실측 보고합니다. 대안 ②cron-job.org는 가입·메일 인증 1회 뒤 클릭 0회로 돌아갑니다.",
-   "due": "12-13",
+   "title": "도킹3 3호 (인보이스 API) — keepalive 커밋 1회",
+   "ask": "30초 1회만 부탁드립니다. ① 공개 저장소 rh9ak9dnj-svg.github.io 의 office/keyring/tools/invoice-api-keepalive.yml 내용을 복사해 .github/workflows/invoice-api-keepalive.yml 로 커밋(Add file→Create new file), 또는 ② GitHub App workflows 권한 부여. UptimeRobot 링크는 08:14 만료로 폐기. 붙으면 22.46초 콜드가 0.24~0.56초로 돌아오는지 다음 회차에 실측 보고합니다.",
+   "due": "12-14",
    "urgency": "보통",
    "from": "coldstart",
    "evidence": [
-    "commit:6314fc6",
+    "commit:0eccce0",
     "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io"
    ]
   },
   {
    "id": "rq-doking3-pa06",
    "title": "도킹3 2호 (피그마 다국어 검수) — 게시 전 데스크톱 30분 실기",
-   "ask": "plugin id 1712149001529425132 반영·zip 재생성(162/162·클레임 41) 완료. 캐러셀 5장은 제작 완료라 남은 것은 데스크톱 앱에서 zip 설치 후 SPIKE_TEST_GUIDE §3~§6 30분 실기, 20초 GIF 1개, Community 게시(2FA 필요)입니다.",
+   "ask": "plugin id 1712149001529425132 반영·zip 재생성(162/162·클레임 41) 완료. 남은 것은 데스크톱 앱에서 zip 설치 후 SPIKE_TEST_GUIDE §3~§6 30분 실기, 20초 GIF 1개, Community 게시(2FA)입니다. 공식 심사는 최대 2주라 제출일+2주를 일정으로 잡습니다.",
    "due": "게시 전",
    "urgency": "보통",
    "from": "legacy:pa06",
    "evidence": [
-    "commit:b933f83"
+    "commit:17544b1"
    ]
   }
  ],
