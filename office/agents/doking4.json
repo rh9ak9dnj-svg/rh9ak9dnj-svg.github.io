@@ -116,9 +116,10 @@
   {
    "at": "12-14 07:55",
    "title": "T-195 Book #2 CF ZIP 정정본을 Drive 2권 폴더에 실제 업로드 — ZIP fbaf899c",
-   "note": "12-13 정정본이 Drive에 없어 12-07 판본이 남아 있었다. `KDP_2권_CutAndPaste_106p_2026-12-07`에 같은 파일 ID로 반영. ZIP 1,208,985B·md5 fbaf899c·항목 2(PDF 1,259,121B+FILE_LIST 2,482B)·FILE_LIST md5 afdc61ee. 내려받아 testzip·md5 재확인.",
+   "note": "12-13 정정본이 Drive에 없어 12-07 판본이 남아 있었다. `KDP_2권_CutAndPaste_106p_2026-12-07`에 같은 파일 ID로 반영. ZIP 1,208,985B·md5 fbaf899c·항목 2(PDF 1,259,121B+FILE_LIST 2,482B)·FILE_LIST md5 afdc61ee·md5.txt 76ee3374로 정정. 내려받아 testzip·md5 재확인.",
    "evidence": [
     "drive:1GK8khdmDRz8TG2g6oiByHf9hROhNQAmv",
+    "drive:1063hvImSmK4ajsFrrhIoDS4yoNWrGp1f",
     "drive:145M656dg1HCc0t84GfVEJwP5DQesCfTG",
     "commit:2e1ba8e"
    ]
