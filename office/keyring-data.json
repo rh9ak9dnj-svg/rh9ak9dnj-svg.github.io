@@ -2,7 +2,7 @@
  "meta": {
   "officeName": "키링 하위부서",
   "dept": "keyring",
-  "updatedAt": "2026-12-13T09:57:58+09:00",
+  "updatedAt": "2026-12-13T10:10:38+09:00",
   "updatedBy": "키링4",
   "connectionKeys": [
    "github",
@@ -408,7 +408,7 @@
     "y": 840
    },
    "role": "Framer 템플릿 · 유료 플러그인 (계산기 축 폐기)",
-   "mood": "열일 중 · 12-13 마이크로툴 후보 갱신·R-22 정정",
+   "mood": "대기 · 다음 지시 대기",
    "areas": [
     "Framer 템플릿 (1순위)",
     "Framer 유료 플러그인 (2단계)",
