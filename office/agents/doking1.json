@@ -74,10 +74,9 @@
    "title": "12-13 18:30 검수 — 집계 8/5/3/2, 실물 대조 10건(실물 없음 2건 적발), 지시 18건, 12-14 10:00 발행",
    "note": "도킹4 1호 A+ 밴드 v2 를 Drive에서 내려받아 251,210B·md5 617c8b25…·1940×600·내용 57.1% 확인, T-184 증거 2장(ffd08db9…·6615c73c…)을 열어 'Inside each book'·ASIN B0HTZ9P3NM·B0HTZYS3YX 육안 확인. 브이1 16시 248,046B·md5 일치, 도킹3 4커밋은 GitHub API로 각 저장소 확인. 실물 없음 2건: 2권 CF ZIP 정정 evidence 가 3권 폴더(1FWs5…)를 가리킴, 키링2 v1.3 은 저장소·Drive에 없음. 구조 결함 3건(오전 전담자에게 오후 인박스·결재 중복 2쌍·로컬 검증 완료)을 지시로 전환. KDP 3권 Live 를 12:22 출판 메일로 교차 확인. 검수록은 Drive 키링-하위부서에 업로드(1WQ6FgkTSr1y8qvAaGyR06FYUfSdbf-f4·15,583B).",
    "evidence": [
-    "drive:1BSiS4fQBGb46MTYRvA-K99-A0r4naVNU",
-    "commit:9ab8f08",
-    "gmail:1a26d6c02956e0bc",
-    "drive:1WQ6FgkTSr1y8qvAaGyR06FYUfSdbf-f4"
+    "drive:1WQ6FgkTSr1y8qvAaGyR06FYUfSdbf-f4",
+    "commit:7a65b42",
+    "gmail:1a26d6c02956e0bc"
    ]
   },
   {
