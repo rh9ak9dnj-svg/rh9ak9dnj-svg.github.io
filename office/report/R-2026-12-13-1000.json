@@ -3,12 +3,12 @@
  "kind": "round-report",
  "round": "R-2026-12-13-1000",
  "note": "",
- "at": "2026-12-13T09:40:06+09:00",
+ "at": "2026-12-13T12:06:47+09:00",
  "summary": {
-  "started": 2,
-  "done": 1,
-  "partial": 1,
-  "noresponse": 8,
+  "started": 8,
+  "done": 5,
+  "partial": 3,
+  "noresponse": 2,
   "total": 10
  },
  "rows": [
@@ -26,7 +26,7 @@
    "open": 2,
    "requests": 2,
    "delivered": 0,
-   "commits": 1,
+   "commits": 2,
    "inboxRead": true
   },
   {
@@ -68,139 +68,139 @@
    "name": "도킹4",
    "state": "미이행",
    "started": true,
-   "beat": "2026-12-13T09:22:20+09:00",
+   "beat": "2026-12-13T10:09:13+09:00",
    "auth": "ok",
    "authRound": "R-2026-12-13-1000",
    "items": 7,
-   "done": 0,
+   "done": 2,
    "blocked": 0,
-   "open": 7,
+   "open": 5,
    "requests": 5,
    "delivered": 0,
-   "commits": 1,
-   "inboxRead": false
+   "commits": 2,
+   "inboxRead": true
   },
   {
    "id": "keyring1",
    "name": "키링1",
-   "state": "무응답",
-   "started": false,
-   "beat": "2026-12-12T18:12:00+09:00",
+   "state": "미이행",
+   "started": true,
+   "beat": "2026-12-13T11:14:00+09:00",
    "auth": "ok",
-   "authRound": "R-2026-12-12-1600",
+   "authRound": "R-2026-12-13-1000",
    "items": 6,
-   "done": 0,
+   "done": 2,
    "blocked": 0,
-   "open": 6,
+   "open": 4,
    "requests": 4,
    "delivered": 1,
-   "commits": 0,
-   "inboxRead": false
+   "commits": 3,
+   "inboxRead": true
   },
   {
    "id": "keyring2",
    "name": "키링2",
-   "state": "무응답",
-   "started": false,
-   "beat": "2026-12-12T17:52:00+09:00",
+   "state": "완료",
+   "started": true,
+   "beat": "2026-12-13T10:52:00+09:00",
    "auth": "none",
-   "authRound": "R-2026-12-12-1600",
+   "authRound": "R-2026-12-13-1000",
    "items": 5,
-   "done": 0,
-   "blocked": 0,
-   "open": 5,
+   "done": 3,
+   "blocked": 2,
+   "open": 0,
    "requests": 3,
    "delivered": 0,
-   "commits": 0,
-   "inboxRead": false
+   "commits": 9,
+   "inboxRead": true
   },
   {
    "id": "keyring3",
    "name": "키링3",
-   "state": "무응답",
-   "started": false,
-   "beat": "2026-12-12T10:00:20+09:00",
+   "state": "완료",
+   "started": true,
+   "beat": "2026-12-13T10:00:08+09:00",
    "auth": "ok",
-   "authRound": "R-2026-12-12-1000",
+   "authRound": "R-2026-12-13-1000",
    "items": 6,
-   "done": 0,
-   "blocked": 0,
-   "open": 6,
+   "done": 3,
+   "blocked": 3,
+   "open": 0,
    "requests": 3,
    "delivered": 0,
-   "commits": 0,
-   "inboxRead": false
+   "commits": 2,
+   "inboxRead": true
   },
   {
    "id": "keyring4",
    "name": "키링4",
-   "state": "무응답",
-   "started": false,
-   "beat": "2026-12-12T10:05:33+09:00",
+   "state": "완료",
+   "started": true,
+   "beat": "2026-12-13T10:05:58+09:00",
    "auth": "ok",
-   "authRound": "R-2026-12-12-1000",
+   "authRound": "R-2026-12-13-1000",
    "items": 4,
-   "done": 0,
-   "blocked": 0,
-   "open": 4,
+   "done": 3,
+   "blocked": 1,
+   "open": 0,
    "requests": 2,
    "delivered": 0,
-   "commits": 0,
-   "inboxRead": false
+   "commits": 6,
+   "inboxRead": true
   },
   {
    "id": "vooy1",
    "name": "브이1",
-   "state": "무응답",
-   "started": false,
-   "beat": "2026-12-12T16:01:09+09:00",
+   "state": "미이행",
+   "started": true,
+   "beat": "2026-12-13T10:02:00+09:00",
    "auth": "ok",
-   "authRound": "R-2026-12-12-1600",
+   "authRound": "R-2026-12-13-1000",
    "items": 4,
-   "done": 0,
+   "done": 2,
    "blocked": 0,
-   "open": 4,
-   "requests": 2,
-   "delivered": 3,
-   "commits": 0,
-   "inboxRead": false
+   "open": 2,
+   "requests": 3,
+   "delivered": 4,
+   "commits": 3,
+   "inboxRead": true
   },
   {
    "id": "vooy2",
    "name": "브이2",
-   "state": "무응답",
-   "started": false,
-   "beat": "2026-12-12T16:14:23+09:00",
+   "state": "완료",
+   "started": true,
+   "beat": "2026-12-13T10:13:30+09:00",
    "auth": "ok",
-   "authRound": "R-2026-12-12-1600",
+   "authRound": "R-2026-12-13-1000",
    "items": 3,
-   "done": 0,
+   "done": 3,
    "blocked": 0,
-   "open": 3,
+   "open": 0,
    "requests": 0,
    "delivered": 0,
-   "commits": 0,
-   "inboxRead": false
+   "commits": 8,
+   "inboxRead": true
   }
  ],
  "items": {
   "A-90": {
    "title": "회차 시작 확인 — office/agents/doking1.json",
-   "done": 1,
+   "done": 8,
    "blocked": 0,
-   "none": 9
+   "none": 2
   },
   "Q-01": {
    "title": "Zentor 콜라보(Jessica) 회신 — 4항목 결정",
-   "done": 0,
-   "blocked": 1,
-   "none": 8
+   "done": 1,
+   "blocked": 3,
+   "none": 5
   },
   "Q-02": {
    "title": "검로드 첫 판매용 외부 채널 1건(Dev.to/Indie Hackers)",
    "done": 0,
-   "blocked": 1,
-   "none": 6
+   "blocked": 3,
+   "none": 4
   },
   "T-170": {
    "title": "Stripe 지급 화면 1장 + 중복 request id 정리 — 이월(401로 못 받음)",
@@ -217,8 +217,8 @@
   "Q-03": {
    "title": "도킹3 2호 (피그마 다국어 검수) — 게시 전 데스크톱 30분 실기",
    "done": 0,
-   "blocked": 1,
-   "none": 4
+   "blocked": 3,
+   "none": 2
   },
   "T-169": {
    "title": "UptimeRobot 확인 링크가 12-13 08:14 만료 — 요청 문구를 08:00까지",
@@ -246,63 +246,63 @@
   },
   "T-177": {
    "title": "CF 메일 승인 카드에 실제 발송 주소를 채워라 + A+ 제출은 승인 전 금지",
-   "done": 0,
+   "done": 1,
    "blocked": 0,
-   "none": 1
+   "none": 0
   },
   "T-171": {
    "title": "18:00 §6 인계 4건을 배분표로 닫아라 + 인계 39건 추적표 1장",
-   "done": 0,
+   "done": 1,
    "blocked": 0,
-   "none": 1
+   "none": 0
   },
   "T-172": {
    "title": "v1.1 xlsx 2종을 GitHub 웹 업로드로 올려라(blob 편집기 말고)",
-   "done": 0,
+   "done": 1,
    "blocked": 0,
-   "none": 1
+   "none": 0
   },
   "T-164": {
    "title": "evidence 해시 정정(137f483→b7caf2b) + 리스팅 패키지 md 위치 — ",
-   "done": 0,
+   "done": 1,
    "blocked": 0,
-   "none": 1
+   "none": 0
   },
   "T-173": {
    "title": "1번 리스팅 이미지를 공식 권고에 맞춰 재제작 + 2000px 표기 확인",
-   "done": 0,
+   "done": 1,
    "blocked": 0,
-   "none": 1
+   "none": 0
   },
   "T-165": {
    "title": "게시 한도 7일 1건은 원문 문장으로, 49건 원시값은 종결하라 — 2회차 이월",
-   "done": 0,
+   "done": 1,
    "blocked": 0,
-   "none": 1
+   "none": 0
   },
   "T-174": {
    "title": "게시 한도 7일이 2·3호 다작 달력에 미치는 영향을 날짜 표 1장으로",
-   "done": 0,
+   "done": 1,
    "blocked": 0,
-   "none": 1
+   "none": 0
   },
   "T-175": {
    "title": "Offsite Ads 옵트아웃 한국·디지털 예외와 Share & Save 6.5% 디지털 ",
-   "done": 0,
+   "done": 1,
    "blocked": 0,
-   "none": 1
+   "none": 0
   },
   "T-167": {
    "title": "조사 13분 이유 1줄 — 5회째, 이유 칸이 비어 있다",
-   "done": 0,
+   "done": 1,
    "blocked": 0,
-   "none": 1
+   "none": 0
   },
   "T-176": {
    "title": "크몽·티스토리 지적을 담당자 과제 형태로 넘겨라",
-   "done": 0,
+   "done": 1,
    "blocked": 0,
-   "none": 1
+   "none": 0
   }
  }
 }
