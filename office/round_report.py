@@ -110,13 +110,22 @@ def main():
         inbox = jload(p("inbox", aid + ".json"), {}) or {}
         beat = card.get("beat") or {}
         beat_at = parse_at(beat.get("at"))
-        ack = ((card.get("ack") or {}).get("items") or {})
+        ack_block = card.get("ack") or {}
+        # 12-13 결함 수정: ack 는 '회차'에 딸린 기록이다. 이전 회차의 ack 를 그대로 쓰면
+        # 인박스 지시 ID 가 우연히 같을 때(A-90·Q-01 등 매 회차 반복) 지난 회차의 done 이
+        # 이번 회차 완료로 둔갑한다 — 12-13 09:27 실측에서 도킹1이 beat 12-12 13:00·
+        # ack.round R-2026-12-11-1600 인데도 '완료 1/1/0'으로 집계됐다.
+        # 그래서 ack.round 가 이번 회차와 같을 때만 지시 완료로 센다.
+        ack = (ack_block.get("items") or {}) if ack_block.get("round") == (rnd.get("id") or "") else {}
         items = [i for i in (inbox.get("items") or []) if isinstance(i, dict)]
-        started = bool(beat_at and beat_at >= start)
+        # 시작 판정: 회차가 10:00 에 열려도 08:10·09:22 처럼 먼저 처리하는 사람이 있다.
+        # beat 가 이번 회차 ID 를 달고 있으면 시작으로 본다(시작 0/10·완료 2/10 모순 방지).
+        started = bool((beat.get("round") == (rnd.get("id") or "") and beat_at) or (beat_at and beat_at >= start))
         done_n = sum(1 for i in items if ack.get(i.get("id")) == "done")
         blocked_n = sum(1 for i in items if ack.get(i.get("id")) == "blocked")
         open_n = len(items) - done_n - blocked_n
-        if not beat_at:
+        if not started:
+            # started 가 거짓이면 beat 가 이전 회차 것이거나 아예 없다 → 이번 회차 무응답.
             state = "무응답"
         elif items and open_n == 0:
             state = "완료"
@@ -133,7 +142,7 @@ def main():
             # 읽음 판정 — .state 는 실행 환경마다 따로라(gitignore) 검수자에게 오지 않는다.
             # 그래서 카드에 커밋되는 ack.round 도 함께 본다(12-10: 9/10이 '안읽음'으로 잘못 잡혔다).
             "inboxRead": (os.path.exists(p(".state", "round-%s.json" % aid))
-                          or (card.get("ack") or {}).get("round") == (rnd.get("id") or "")),
+                          or ack_block.get("round") == (rnd.get("id") or "")),
         })
         for i in items:
             k = i.get("id")
