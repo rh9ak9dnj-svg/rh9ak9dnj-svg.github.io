@@ -1,0 +1,194 @@
+{
+ "schema": 1,
+ "kind": "round-report",
+ "round": "R-2026-12-14-1000",
+ "note": "",
+ "at": "2026-12-14T12:04:17+09:00",
+ "summary": {
+  "started": 2,
+  "done": 2,
+  "partial": 0,
+  "noresponse": 2,
+  "total": 4
+ },
+ "rows": [
+  {
+   "id": "doking1",
+   "name": "도킹1",
+   "state": "무응답",
+   "started": false,
+   "beat": "2026-12-13T18:46:00+09:00",
+   "auth": "ok",
+   "authRound": "R-2026-12-13-1600",
+   "items": 5,
+   "done": 0,
+   "blocked": 0,
+   "open": 5,
+   "requests": 2,
+   "delivered": 0,
+   "commits": 2,
+   "inboxRead": true
+  },
+  {
+   "id": "doking2",
+   "name": "도킹2",
+   "state": "무응답",
+   "started": false,
+   "beat": "2026-12-13T16:20:28+09:00",
+   "auth": "none",
+   "authRound": "R-2026-12-13-1600",
+   "items": 9,
+   "done": 0,
+   "blocked": 0,
+   "open": 9,
+   "requests": 6,
+   "delivered": 0,
+   "commits": 0,
+   "inboxRead": false
+  },
+  {
+   "id": "doking3",
+   "name": "도킹3",
+   "state": "완료",
+   "started": true,
+   "beat": "2026-12-14T08:11:10+09:00",
+   "auth": "ok",
+   "authRound": "R-2026-12-14-1000",
+   "items": 6,
+   "done": 3,
+   "blocked": 3,
+   "open": 0,
+   "requests": 3,
+   "delivered": 0,
+   "commits": 1,
+   "inboxRead": true
+  },
+  {
+   "id": "doking4",
+   "name": "도킹4",
+   "state": "완료",
+   "started": true,
+   "beat": "2026-12-14T07:50:45+09:00",
+   "auth": "401",
+   "authRound": "R-2026-12-14-1000",
+   "items": 11,
+   "done": 4,
+   "blocked": 7,
+   "open": 0,
+   "requests": 7,
+   "delivered": 0,
+   "commits": 3,
+   "inboxRead": true
+  }
+ ],
+ "items": {
+  "A-90": {
+   "title": "회차 시작 확인 — office/agents/doking1.json",
+   "done": 2,
+   "blocked": 0,
+   "none": 2
+  },
+  "Q-01": {
+   "title": "Zentor 콜라보(Jessica) 회신 — 4항목 결정",
+   "done": 0,
+   "blocked": 2,
+   "none": 2
+  },
+  "T-211": {
+   "title": "애드센스 반려 사유를 '사이트' 화면에서 확정 — 3회차 이월(T-180)",
+   "done": 0,
+   "blocked": 0,
+   "none": 1
+  },
+  "T-212": {
+   "title": "T-193 실행 — 티스토리 5편에 링크 문단 삽입(브이2 표 도착 후)",
+   "done": 0,
+   "blocked": 0,
+   "none": 1
+  },
+  "T-213": {
+   "title": "애드센스 '가치가 별로 없는 콘텐츠' 대응 — 공개 24편을 재고 비공개·통합 시안까지",
+   "done": 0,
+   "blocked": 0,
+   "none": 1
+  },
+  "Q-02": {
+   "title": "Apify 이의제기 여부 (LinkedIn URL·셀카·오탐 사유)",
+   "done": 0,
+   "blocked": 2,
+   "none": 1
+  },
+  "Q-03": {
+   "title": "검로드 첫 판매용 외부 채널 1건(Dev.to/Indie Hackers)",
+   "done": 0,
+   "blocked": 2,
+   "none": 1
+  },
+  "Q-04": {
+   "title": "스냅퓨즈 종결 방식 확인 (노션 Stripe KRW 연결은 12-11 완료)",
+   "done": 0,
+   "blocked": 1,
+   "none": 1
+  },
+  "Q-05": {
+   "title": "크몽 상품 6건 이미지 19→26장 보강 (T-179) — 재심사 7일 감수 여부",
+   "done": 0,
+   "blocked": 1,
+   "none": 1
+  },
+  "Q-06": {
+   "title": "검로드 소셜 계정 연결 + 프로필 체크리스트 완료(risk review 실마리)",
+   "done": 0,
+   "blocked": 1,
+   "none": 1
+  },
+  "T-200": {
+   "title": "round_sync를 먼저 — 인박스 안읽음·ack 0으로 요청 7건이 검수 없이 쌓였다 ",
+   "done": 0,
+   "blocked": 0,
+   "none": 1
+  },
+  "T-201": {
+   "title": "노션 6종 문구 수정이 공개에 반영됐는지 확인해 1장 — '캐시로 미확인'은 완료가 아니다",
+   "done": 0,
+   "blocked": 0,
+   "none": 1
+  },
+  "T-198": {
+   "title": "ack에 인박스에 없는 지시(T-178)를 남겨 경고 2건이 났다 — 정리하고 사유는 카드",
+   "done": 1,
+   "blocked": 0,
+   "none": 0
+  },
+  "T-199": {
+   "title": "3호 keepalive를 '워크플로 1개'로 줄여라 — Render 750h는 워크스페이스",
+   "done": 1,
+   "blocked": 0,
+   "none": 0
+  },
+  "Q-07": {
+   "title": "3권 A+ 5모듈 신규 제출 (7호 상세페이지 A+ 없음)",
+   "done": 0,
+   "blocked": 1,
+   "none": 0
+  },
+  "T-195": {
+   "title": "2권 CF ZIP 정정의 근거를 실물로 붙여라 — 지금 근거가 3권 폴더를 가리킨다 (P0",
+   "done": 1,
+   "blocked": 0,
+   "none": 0
+  },
+  "T-196": {
+   "title": "A+ 밴드 안전영역을 눈이 아니라 검사기로 재라 — 96.8% 가림이 눈으로만 확인됐다",
+   "done": 1,
+   "blocked": 0,
+   "none": 0
+  },
+  "T-197": {
+   "title": "한 책을 세 이름으로 부르고 있다 — 구매자 표기 기준으로 통일하라",
+   "done": 1,
+   "blocked": 0,
+   "none": 0
+  }
+ }
+}

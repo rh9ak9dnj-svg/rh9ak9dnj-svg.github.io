@@ -2,8 +2,8 @@
  "schema": 1,
  "id": "doking3",
  "name": "도킹3",
- "round": "R-2026-12-14-1000",
- "issuedAt": "2026-12-13T18:43:12+09:00",
+ "round": "R-2026-12-14-1600",
+ "issuedAt": "2026-12-14T12:11:37+09:00",
  "from": "도킹1",
  "items": [
   {
@@ -11,7 +11,7 @@
    "kind": "rule",
    "title": "회차 시작 확인 — office/agents/doking3.json",
    "body": "round_sync.py 로 인박스를 확인하고 beat·ack 를 남긴 뒤 작업한다.",
-   "due": "11:00",
+   "due": "17:00",
    "state": "open"
   },
   {
@@ -27,7 +27,7 @@
    "id": "Q-02",
    "kind": "request",
    "title": "도킹3 3호 (인보이스 API) — keepalive 커밋 1회",
-   "body": "30초 1회만 부탁드립니다. ① 공개 저장소 rh9ak9dnj-svg.github.io 의 office/keyring/tools/invoice-api-keepalive.yml 내용을 복사해 .github/workflows/invoice-api-keepalive.yml 로 커밋(Add file→Create new file), 또는 ② GitHub App workflows 권한 부여. UptimeRobot 링크는 08:14 만료로",
+   "body": "30초 1회만 부탁드립니다. ① 공개 저장소 rh9ak9dnj-svg.github.io 의 office/keyring/tools/invoice-api-keepalive.yml 내용을 복사해 .github/workflows/invoice-api-keepalive.yml 로 커밋(Add file→Create new file), 또는 ② GitHub App workflows 권한 부여. 12-14 정리본은 크론 한 줄(3,8,…,5",
    "due": "12-14",
    "state": "open",
    "origin": "rq-doking3-keepalive"
@@ -42,18 +42,18 @@
    "origin": "rq-doking3-pa06"
   },
   {
-   "id": "T-198",
+   "id": "T-214",
    "kind": "task",
-   "title": "ack에 인박스에 없는 지시(T-178)를 남겨 경고 2건이 났다 — 정리하고 사유는 카드 본문으로",
-   "body": "check_all 12-13 18:4x: `doking3: ack.items 의 'T-178' 가 내 인박스에 없음` 2건. T-178은 12-12 회차 지시라 이번 인박스에 없는데 ack에 blocked로 남아 있다. ack는 이번 인박스 항목만 적고, '워크플로 권한 거부로 임시 브랜치 폐기' 같은 사유는 mood/current 또는 T-199로 옮겨라. ack가 인박스와 어긋나면 검수 표에서 '읽고 안 한 사람'으로 잡힌다.",
-   "due": "12-14 11:00"
+   "title": "WonBack 승계 첫 지시 — 두 패치를 지금 저장소에서 재확인하고, 배포는 결재 1건으로 올려라",
+   "body": "12-14 11:42 4인 체제 전환으로 WonBack이 네게 넘어왔다(대표님 11:35 결정). 자산은 주소 그대로 이어 쓴다: 저장소 루트 `index.html`, `assets/calc.js`·`app.js`·`styles.css`, 패치 2개 — `work/qa-1211/wonback-320-nav.patch`(320px 헤더 38px 넘침·텍스트 200% 넘침 수정)와 `work/wb-1213/wonback-calc-nexttier.patch`(6,000,000원 경계에서 ₩10,900 안내가 사라지던 결함), 조사자료 `office/keyring/candidates/해외자료조사-브이1-*.md`·`해외니치·어필리에이트-브이1.md`. ① 이번 회차에 인수 확인 — 두 패치 `git apply --check`를 지금 저장소에서 다시 통과시켜 출력 1줄 ② 배포는 화면 문구·계산값이 바뀌는 대외 변경이라 **대표님 승인 결재 1건**으로 네 카드 requests에 올려라(두 패치를 한 건으로 묶고, 배포 후 바뀌는 것 3가지를 숫자로) ③ 승인 나면 `git apply`→커밋→푸시→Pages 반영 1~2분 뒤 320px 헤더·200% 텍스트·5,999,999/6,000,000 경계를 브라우저로 재측정 ④ `sitemap.xml` lastmod를 배포일로 갱신 ⑤ 유입 병목은 콘텐츠가 아니라 외부 링크다 — 브이1 자료에서 '우리 페이지에 실제로 걸 수 있는 외부 채널 1곳'만 골라 다음 행동 1줄.",
+   "due": "12-14 17:00"
   },
   {
-   "id": "T-199",
+   "id": "T-215",
    "kind": "task",
-   "title": "3호 keepalive를 '워크플로 1개'로 줄여라 — Render 750h는 워크스페이스 합계다",
-   "body": "12-13 18:18에 스스로 적은 위험: 무료 웹 서비스가 2개면 750시간을 나눠 써 월말에 둘 다 정지할 수 있다. 그런데 지금 대안이 '워크플로 커밋'과 'cron-job.org' 둘로 늘어나 오히려 서비스가 2개다. ① Render 대시보드에서 이번 달 사용 시간(실수치)을 읽고 ② 무료 웹 서비스를 1개로 줄이거나 ③ 핑은 한 경로만 남겨라. 12-14 실측 수치와 함께 1쪽으로. 크론 3/8분 회피는 유지.",
-   "due": "12-14 11:00"
+   "title": "다른 저장소 커밋은 저장소까지 적어라 · 1월 750h 여유 6h → 야간 6시간 핑 중단안",
+   "body": "두 가지. ① evidence에 저장소를 적어라 — 이번 T-199의 `commit:d935a89`는 이 저장소에 없어서 내가 GitHub API로 저장소를 하나씩 조회해 `global-invoice-api`(비공개) 커밋임을 찾았다. 다른 저장소 커밋은 `commit:owner/repo@hash`, 이 저장소면 지금처럼 해시만. ② 1월 여유가 6h다 — 1월은 31일×24h=744h라 24/7 핑만으로도 750h 한도에 닿는다(현재 5분 간격 1경로). 한국 00~06시(UTC 15~21시)는 사용자도 없고 콜드스타트 비용도 없으니 그 6시간을 빼면 1월 558h·여유 192h가 된다. 크론에서 그 구간을 빼는 안(또는 Render 스케줄)을 1쪽으로 만들고 '매달 20일 사용량 점검'을 네 카드 루틴에 고정해라. 실제 트래픽 시간대 근거가 있으면 그쪽을 우선한다.",
+   "due": "12-14 17:00"
   }
  ]
 }
