@@ -519,18 +519,30 @@ def check_number_labels(name: str, data: dict) -> None:
 
 
 def check_meetings() -> None:
-    """키링 회의 문서가 있는지, 회의록에 필수 절이 있는지 본다."""
+    """보존 회의록 자리와 템플릿이 있는지 본다.
+
+    2026-12-14: 키링 하위부서 종료로 keyring/ 전체가 승계 자산·기록 보관소가 됐다.
+    옛 회의록(12-14 이전)은 그때 쓴 형식 그대로 보존하는 것이 원칙이라 절 이름 검사는
+    하지 않는다 — 지금도 쓰는 검수 회의록(12-14 이후)만 '안건·결정·피클 검수' 절을 본다.
+    """
     meetings = ROOT / "keyring" / "meetings"
     readme = ROOT / "keyring" / "README.md"
     if not readme.exists():
-        errors.append("keyring/README.md 가 없습니다 (키링 협업 규칙 문서)")
+        errors.append("keyring/README.md 가 없습니다 (승계 자산·기록 보관 안내 문서)")
     if not meetings.is_dir():
-        errors.append("keyring/meetings/ 폴더가 없습니다 (키링 회의록 자리)")
+        errors.append("keyring/meetings/ 폴더가 없습니다 (회의록 자리)")
         return
     template = meetings / "00-template.md"
     if not template.exists():
         errors.append("keyring/meetings/00-template.md 가 없습니다 (회의록 템플릿)")
     for path in sorted(meetings.glob("*.md")):
+        head = path.name[:10]
+        try:
+            day = datetime.strptime(head, "%Y-%m-%d").date()
+        except ValueError:
+            continue
+        if day < datetime(2026, 12, 14).date():
+            continue          # 12-14 이전 회의록은 보존 기록 — 형식 그대로 둔다
         text = path.read_text(encoding="utf-8")
         for need in ("안건", "결정", "피클 검수"):
             if need not in text:

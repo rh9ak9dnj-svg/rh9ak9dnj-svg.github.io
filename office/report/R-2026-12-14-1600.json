@@ -1,0 +1,182 @@
+{
+ "schema": 1,
+ "kind": "round-report",
+ "round": "R-2026-12-14-1600",
+ "note": "",
+ "at": "2026-12-14T12:37:52+09:00",
+ "summary": {
+  "started": 2,
+  "done": 1,
+  "partial": 1,
+  "noresponse": 2,
+  "total": 4
+ },
+ "rows": [
+  {
+   "id": "doking1",
+   "name": "도킹1",
+   "state": "미이행",
+   "started": true,
+   "beat": "2026-12-14T12:14:24+09:00",
+   "auth": "ok",
+   "authRound": "R-2026-12-14-1600",
+   "items": 4,
+   "done": 1,
+   "blocked": 2,
+   "open": 1,
+   "requests": 2,
+   "delivered": 0,
+   "commits": 7,
+   "inboxRead": true
+  },
+  {
+   "id": "doking2",
+   "name": "도킹2",
+   "state": "완료",
+   "started": true,
+   "beat": "2026-12-14T12:16:24+09:00",
+   "auth": "ok",
+   "authRound": "R-2026-12-14-1600",
+   "items": 9,
+   "done": 3,
+   "blocked": 6,
+   "open": 0,
+   "requests": 6,
+   "delivered": 1,
+   "commits": 1,
+   "inboxRead": true
+  },
+  {
+   "id": "doking3",
+   "name": "도킹3",
+   "state": "무응답",
+   "started": false,
+   "beat": "2026-12-14T08:11:10+09:00",
+   "auth": "ok",
+   "authRound": "R-2026-12-14-1000",
+   "items": 6,
+   "done": 0,
+   "blocked": 0,
+   "open": 6,
+   "requests": 3,
+   "delivered": 0,
+   "commits": 1,
+   "inboxRead": false
+  },
+  {
+   "id": "doking4",
+   "name": "도킹4",
+   "state": "무응답",
+   "started": false,
+   "beat": "2026-12-14T07:50:45+09:00",
+   "auth": "401",
+   "authRound": "R-2026-12-14-1000",
+   "items": 10,
+   "done": 0,
+   "blocked": 0,
+   "open": 10,
+   "requests": 7,
+   "delivered": 0,
+   "commits": 3,
+   "inboxRead": false
+  }
+ ],
+ "items": {
+  "A-90": {
+   "title": "회차 시작 확인 — office/agents/doking1.json",
+   "done": 2,
+   "blocked": 0,
+   "none": 2
+  },
+  "Q-01": {
+   "title": "Zentor 콜라보(Jessica) 회신 — 4항목 결정",
+   "done": 0,
+   "blocked": 2,
+   "none": 2
+  },
+  "T-220": {
+   "title": "네이버 「도킹노트」 승계 — 로그인 없이 잴 수 있는 것부터 1표, 캡차는 1회만 요청",
+   "done": 0,
+   "blocked": 1,
+   "none": 0
+  },
+  "T-221": {
+   "title": "애드센스 T-213 — 공개 24편 재고표와 얇은 글 처리안, 재신청은 승인 후 1회",
+   "done": 0,
+   "blocked": 0,
+   "none": 1
+  },
+  "Q-02": {
+   "title": "Apify 이의제기 여부 (LinkedIn URL·셀카·오탐 사유)",
+   "done": 0,
+   "blocked": 1,
+   "none": 2
+  },
+  "Q-03": {
+   "title": "검로드 첫 판매용 외부 채널 1건(Dev.to/Indie Hackers)",
+   "done": 0,
+   "blocked": 1,
+   "none": 2
+  },
+  "Q-04": {
+   "title": "스냅퓨즈 종결 방식 확인 (노션 Stripe KRW 연결은 12-11 완료)",
+   "done": 0,
+   "blocked": 1,
+   "none": 1
+  },
+  "Q-05": {
+   "title": "크몽 상품 6건 이미지 19→26장 보강 (T-179) — 재심사 7일 감수 여부",
+   "done": 0,
+   "blocked": 1,
+   "none": 1
+  },
+  "Q-06": {
+   "title": "검로드 소셜 계정 연결 + 프로필 체크리스트 완료(risk review 실마리)",
+   "done": 0,
+   "blocked": 1,
+   "none": 1
+  },
+  "T-218": {
+   "title": "round_sync 이월(P0) — 두 회차 연속 인박스를 열지 않았다 · 16:30까지 ",
+   "done": 1,
+   "blocked": 0,
+   "none": 0
+  },
+  "T-219": {
+   "title": "도킹4와 겹친 자원 1장 — Payoneer·결제 카드·각 마켓 계정을 누가 쓰는지",
+   "done": 1,
+   "blocked": 0,
+   "none": 0
+  },
+  "T-214": {
+   "title": "WonBack 승계 첫 지시 — 두 패치를 지금 저장소에서 재확인하고, 배포는 결재 1건으",
+   "done": 0,
+   "blocked": 0,
+   "none": 1
+  },
+  "T-215": {
+   "title": "다른 저장소 커밋은 저장소까지 적어라 · 1월 750h 여유 6h → 야간 6시간 핑 중단",
+   "done": 0,
+   "blocked": 0,
+   "none": 1
+  },
+  "Q-07": {
+   "title": "Book #3 A+ 5모듈 신규 제출 (내부 7호 상세페이지 A+ 없음)",
+   "done": 0,
+   "blocked": 0,
+   "none": 1
+  },
+  "T-216": {
+   "title": "Etsy 24종 승계 첫 지시 — 최신 실물값으로 인수, 수수료 재계산, Payoneer로",
+   "done": 0,
+   "blocked": 0,
+   "none": 1
+  },
+  "T-217": {
+   "title": "delivered[]를 채워라 · evidence에 저장소와 Drive를 구분 · 새 문서",
+   "done": 0,
+   "blocked": 0,
+   "none": 1
+  }
+ }
+}

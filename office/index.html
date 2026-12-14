@@ -72,19 +72,6 @@
   }
   .brand em{font-style:normal;font-size:11px;font-weight:700;color:var(--ink3);letter-spacing:0;padding-top:2px}
 
-  .depts{display:inline-flex;padding:3px;gap:2px;background:#efe8db;border:1px solid #e5dccc;border-radius:13px}
-  .depts button{
-    display:inline-flex;align-items:center;gap:6px;border:0;background:transparent;border-radius:10px;
-    padding:7px 12px;cursor:pointer;font-size:12.5px;font-weight:700;color:#7d7264;white-space:nowrap;
-    transition:background .15s,color .15s,box-shadow .15s;
-  }
-  .depts button .em{font-size:13px;line-height:1}
-  .depts button:hover{color:#5f544a}
-  .depts button[aria-pressed="true"]{
-    background:#fff;color:var(--brand);
-    box-shadow:0 1px 2px rgba(90,70,45,.12), 0 0 0 1px rgba(190,160,130,.28);
-  }
-  .depts button[data-dept="keyring"][aria-pressed="true"]{color:#2c7150}
   .top-right{margin-left:auto;display:flex;align-items:center;gap:10px}
   .top-right .upd{font-size:11.5px;font-weight:600;color:var(--ink3);white-space:nowrap}
   .top-right .upd b{font-weight:800;color:var(--ink2);font-variant-numeric:tabular-nums}
@@ -164,8 +151,6 @@
   .stage[data-tod="night"] .bg-city[data-tod="night"]{opacity:1}
   /* 아침은 낮 그림에 은은한 아침빛 필터 */
   .stage[data-tod="morning"] .bg-city[data-tod="day"]{filter:brightness(1.035) saturate(.92) sepia(.10)}
-  html[data-dept="keyring"] .bglayer{display:none}
-  html[data-dept="pickle"] #bgimg{display:none}
 
   /* 말풍선 토글 */
   .tg{
@@ -353,13 +338,6 @@
     background:var(--card);border:1px solid var(--line);border-radius:var(--r-lg);
     box-shadow:var(--sh);
   }
-  /* 사무실 2 정방형 그림 — PC에서도 답답하지 않게 폭을 넓게 쓴다(6인용이라 캐릭터가 작아 보이지 않도록) */
-  @media (min-width:901px){
-    html[data-dept="keyring"] .stagecard{max-width:1000px;margin-left:auto;margin-right:auto}
-  }
-  @media (min-width:1280px){
-    html[data-dept="keyring"] .stagecard{max-width:1040px}
-  }
   .phead{padding:14px 2px 8px;border-bottom:1px solid var(--line2)}
   .phead h2{font-size:14.6px;font-weight:800;letter-spacing:-.02em;line-height:1.35}
   .phead p{font-size:11.6px;font-weight:500;color:var(--ink3);line-height:1.55;margin-top:2px}
@@ -542,10 +520,8 @@
   .stage[data-tod="day"] .wsh.d{opacity:1}
   .stage[data-tod="sunset"] .wsh.s{opacity:.95}
   .stage[data-tod="night"] .wsh.n{opacity:.85}
-  /* 온실(사무실 2)은 유리창이 밝아 밤을 조금 더 깊게 */
-  html[data-dept="keyring"] .stage[data-tod="night"] .wsh.n{opacity:.97}
   .stage[data-tod="night"] .wsh.nw{opacity:1}
-  /* 도심 사진은 자체 조명이 이미 있어 워시를 옅게 — 사무실 2(온실)는 그대로 */
+  /* 도심 사진은 자체 조명이 이미 있어 워시를 옅게 */
   html[data-dept="pickle"] .stage[data-tod="morning"] .wsh.m{opacity:.50}
   html[data-dept="pickle"] .stage[data-tod="day"] .wsh.d{opacity:.42}
   html[data-dept="pickle"] .stage[data-tod="sunset"] .wsh.s{opacity:.38}
@@ -745,8 +721,6 @@
     .top .wrap{gap:10px;padding-block:9px;min-height:0}
     .brand{font-size:15.5px}
     .brand em{display:none}
-    .depts{flex:1 1 100%;order:3;padding:3px}
-    .depts button{flex:1 1 0;justify-content:center;font-size:12px;padding:7px 6px;gap:5px}
     .top-right{gap:6px}
     .top-right .btn{padding:5px 9px;font-size:11.2px}
 
@@ -842,10 +816,6 @@
 <header class="top">
   <div class="wrap">
     <div class="brand"><span class="lg" id="bicon" aria-hidden="true">🧸</span><span id="bname">도킹s 사무실</span><em id="bsub">통합 본부</em></div>
-    <div class="depts" id="depts" role="group" aria-label="사무실 전환">
-      <button type="button" data-dept="pickle" aria-pressed="true"><span class="em" aria-hidden="true">🏢</span>사무실 1 · 피클 본부</button>
-      <button type="button" data-dept="keyring" aria-pressed="false"><span class="em" aria-hidden="true">🌾</span>사무실 2 · 키링 하위부서</button>
-    </div>
     <div class="top-right">
       <span class="live" id="live" data-s="idle" role="status" aria-live="polite" title="GitHub에서 직접 읽는 중"><span class="dot" aria-hidden="true"></span><span class="lt">실시간</span><span class="ts" id="livets">—</span></span>
       <span class="upd" id="upd"></span>
@@ -865,7 +835,6 @@
         <img class="bgimg bg-city" data-tod="sunset" src="office-bg-city-sunset.webp" alt="" width="1672" height="941" loading="lazy" decoding="async">
         <img class="bgimg bg-city" data-tod="night" src="office-bg-city-night.webp" alt="" width="1672" height="941" loading="lazy" decoding="async">
       </div>
-      <img class="bgimg" id="bgimg" src="office-bg-keyring6.webp" alt="" width="1254" height="1254" decoding="async">
       <div class="fx" id="fx" aria-hidden="true">
         <div class="wsh m"></div><div class="wsh d"></div><div class="wsh s"></div><div class="wsh n"></div><div class="wsh nw"></div>
         <div class="fxset" id="fxset"></div>
@@ -920,19 +889,8 @@ const DEPTS = {
     title: "도킹s 사무실 · 통합 본부",
     hint: "캐릭터나 이름표를 눌러 상세 카드 열기",
     footNote: "이 페이지에는 실명·연락처·주소·이메일·비밀번호를 담지 않습니다. 계정 정보와 문서는 접근 권한이 있는 Google Drive 통합본부 링크로만 연결합니다."
-  },
-  keyring: {
-    data: "./keyring-data.json",
-    hash: "keyring",
-    bg: "office-bg-keyring6.webp",
-    w: 1254, h: 1254, ratio: "1 / 1",
-    bgAlt: "빨강·주황·노랑·초록·파랑·보라 키링 1·2·3·4와 브이 1·2가 유리 온실 사무실에서 각자 책상에 앉아 일하는 모습",
-    icon: "🌾", name: "키링 하위부서", sub: "사무실 2",
-    title: "키링 하위부서 · 사무실 2",
-    hint: "키링 이름표를 눌러 상세 카드 열기",
-    footNote: "사무실 2에는 실명·연락처·주소·이메일·계좌를 담지 않습니다. 회의와 제출물은 GitHub office/keyring/ 문서와 Drive 키링-하위부서 폴더로만 연결합니다."
   }
-};
+};   /* 2026-12-14: 도킹 1·2·3·4 4인 단일 사무실. 사무실 전환(하위부서) 화면은 없앴다. */
 
 const S = { dept: "pickle", sel: null, bubbles: false, tab: "appr", tod: "auto" };
 let DATA = null;
@@ -940,7 +898,7 @@ const dept = () => DEPTS[S.dept];
 
 /* ---------------- 실시간 연동 (GitHub API 직독) ----------------
    Pages 빌드(약 1분)를 기다리지 않고 커밋 직후 수 초 내에 최신 JSON을 읽는다.
-   · 불러오기: contents API raw 로 data.json/keyring-data.json 직독 (Pages 캐시 우회)
+   · 불러오기: contents API raw 로 office/data.json 직독 (Pages 캐시 우회)
    · 실패·403 Rate Limit: 같은 폴더의 정적 파일로 자동 폴백
    · 자동 갱신: 화면이 보일 때만 90초마다 최신 커밋 1회 조회(시간당 40회 상한),
      커밋 SHA가 바뀰을 때만 JSON을 다시 읽는다 (비인증 한도 IP당 시간당 60회 보호) */
@@ -1161,9 +1119,7 @@ function membersHTML() {
 /* ---------------- 슬림 멤버 상세 카드 ---------------- */
 function docLinksHTML(m) {
   const L = (DATA && DATA.links) || {};
-  const keys = S.dept === "keyring"
-    ? ["reviewRules", "securityLog", "driveFolder"]
-    : ["dashboard", "securityLog", "driveFolder"];
+  const keys = ["dashboard", "securityLog", "driveFolder"];
   const icon = { driveFolder: "📁", securityLog: "🗂️", dashboard: "📄", reviewRules: "📄", inbox: "📥" };
   return keys.filter((k) => L[k]).map((k) =>
     '<a class="doc" href="' + esc(L[k].url) + '" target="_blank" rel="noopener">' +
@@ -1738,94 +1694,6 @@ function fxPickle() {
     '<div class="tw tod-n">' + night.join("") + "</div>";
 }
 
-/* ── 사무실 2 · 키링 하위부서(온실) ── */
-function fxKeyring() {
-  const alw = [
-    /* 유리창·천장 너머로 살랑이는 햇살 그림자 */
-    fxGlow(30, 22, 26, 22, .12, "255,236,170", 15, 0, "fx-sway"),
-    fxGlow(52, 34, 24, 20, .10, "255,240,186", 17, 1.6, "fx-sway"),
-    fxGlow(20, 46, 22, 18, .09, "255,232,168", 13, 2.6, "fx-sway"),
-    fxGlow(16, 11, 18, 14, .10, "255,238,178", 16, 1.2, "fx-sway"),
-    /* 창으로 들어오는 빛줄기 */
-    fxBeam(38, 24, 3.6, 44, -14, .18, 13, 0),
-    fxBeam(52, 26, 2.8, 40, -10, .14, 15, 1.5),
-    /* 턴테이블 LP — 뒤쪽 선반 위 플래터 중심 — 회전 + 음표 */
-    fxLP(39.79, 40.99, 5.26, .57, -4),
-    fxNote(36.9, 37.2, "♪", 7.0, 0, 2.4),
-    fxNote(42.3, 38.1, "♫", 8.0, 2.4, 2.2),
-    /* 모니터 화면 빛 깜빡임 */
-    fxScreen(31.0, 54.6, 6.2, 5.0, .26, 6.8, 0),
-    fxScreen(63.0, 60.0, 5.8, 4.6, .24, 7.4, 1.2),
-    fxScreen(27.5, 74.6, 6.0, 4.8, .25, 6.4, .6),
-    fxScreen(67.0, 78.0, 5.8, 4.6, .24, 7.0, 2.2),
-    /* 커피·차 김 모락모락 */
-    fxSteam(19.1, 79.2, 3.2, 6.4, 0, .8, -4),
-    fxSteam(72.9, 61.4, 3.0, 7.0, 1.4, .7, -3.6),
-    fxSteam(78.6, 84.0, 3.2, 6.8, 2.6, .9, -4.2),
-    fxSteam(66.0, 43.0, 3.8, 8.0, .8, 1.2, -4.6),
-    /* 펜던트 조명 글로우 + 스파클 */
-    fxGlow(48.7, 19.4, 17, 15, .22, "255,214,150", 8, 0),
-    fxSpark(48.7, 18.2, 2.2, 6.0, .4),
-    fxSpark(16.6, 21.6, 1.9, 6.8, 2.4),
-    fxSpark(27.0, 16.4, 1.7, 7.4, 1.2),
-    /* 바 — 조명과 병 반짝임 */
-    fxGlow(78, 34, 34, 24, .16, "255,196,126", 8.6, .6),
-    fxGlow(62, 39.6, 13, 11, .28, "255,198,130", 7.2, .3),
-    fxSpark(66.0, 29.0, 1.8, 6.6, .8),
-    fxSpark(72.0, 27.6, 1.6, 7.4, 2.6),
-    fxSpark(78.0, 30.2, 1.9, 6.2, 1.6),
-    fxSpark(84.0, 32.4, 1.6, 7.8, 3.4),
-    fxSpark(90.0, 28.0, 1.5, 6.8, .4)
-  ];
-  const morning = [
-    fxBeam(34, 26, 4.2, 46, -16, .22, 13, 0),
-    fxBeam(48, 28, 3.0, 42, -12, .16, 15, 1.4),
-    fxGlow(44, 26, 34, 30, .14, "255,226,170", 10, .4, "fx-drift")
-  ];
-  const day = [
-    fxGlow(44, 26, 36, 32, .14, "255,252,232", 10, 0, "fx-drift"),
-    fxSpark(30.5, 44.2, 1.6, 9, 0),
-    fxSpark(52.0, 46.5, 1.5, 10, 3.4)
-  ];
-  const sunset = [
-    fxGlow(44, 26, 40, 36, .40, "255,150,84", 8, 0),
-    fxGlow(30, 20, 20, 18, .26, "255,176,112", 6.4, 1.2),
-    fxGlow(46, 52, 34, 30, .12, "255,150,90", 11, .6, "fx-drift")
-  ];
-  const night = [
-    /* 창밖 별빛 */
-    fxStar(31, 16, .9, 3.8, .2),
-    fxStar(38, 13.5, .8, 4.6, 1.4),
-    fxStar(45, 18, 1.0, 4.0, 2.2),
-    fxStar(52, 15, .9, 4.9, .8),
-    fxStar(57, 22, .8, 4.2, 3.0),
-    fxStar(34, 26, .9, 5.2, 1.8),
-    fxStar(47, 28, .8, 4.4, 2.6),
-    fxStar(56, 34, .9, 5.0, 1.0),
-    /* 온실 안 반딧불이 */
-    fxFly(18, 60, 9, 0, 2.6, -2.2),
-    fxFly(28, 48, 11, 1.2, -2.2, -2.6),
-    fxFly(40, 66, 10, 2.4, 2.2, -1.8),
-    fxFly(55, 58, 12, .6, -2.4, -2.4),
-    fxFly(66, 70, 9.6, 1.8, 2.4, -2.0),
-    fxFly(75, 52, 11.4, 3.0, -2.0, -2.6),
-    fxFly(84, 64, 10.2, 2.1, 2.2, -2.2),
-    fxFly(48, 80, 11, 1.0, -2.4, -2.0),
-    /* 벽난로 온기와 펜던트 램프 */
-    fxGlow(10.5, 54, 15, 13, .34, "255,176,96", 7.2, 0),
-    fxGlow(48.7, 19.8, 24, 20, .30, "255,196,126", 7.6, .4),
-    fxGlow(16.6, 21.8, 9, 8, .22, "255,190,120", 6.8, 1.1),
-    fxGlow(62, 39.6, 13, 11, .30, "255,198,130", 7.0, .2),
-    /* 달빛 그림자 */
-    fxGlow(42, 30, 32, 28, .10, "176,206,255", 16, 0, "fx-sway")
-  ];
-  return alw.join("") +
-    '<div class="tw tod-m">' + morning.join("") + "</div>" +
-    '<div class="tw tod-d">' + day.join("") + "</div>" +
-    '<div class="tw tod-s">' + sunset.join("") + "</div>" +
-    '<div class="tw tod-n">' + night.join("") + "</div>";
-}
-
 function setUnits() {
   const s = $("#stage");
   if (!s) return;
@@ -1847,7 +1715,7 @@ function buildFX() {
   const key = S.dept + "|" + members.map((m) => m.id + ":" + (m.hotspot ? m.hotspot.x + "," + m.hotspot.y + "," + m.hotspot.w + "," + m.hotspot.h : "-")).join("|");
   if (key === fxKey) { setUnits(); return; }
   fxKey = key;
-  set.innerHTML = S.dept === "keyring" ? fxKeyring() : fxPickle();
+  set.innerHTML = fxPickle();
   ch.innerHTML = members.map((m, i) => {
     const h = m.hotspot || { x: 50, y: 50, w: 10, h: 10 };
     const cx = h.x + h.w / 2;
@@ -1901,15 +1769,7 @@ function applyDept() {
   $("#bname").textContent = d.name;
   $("#bsub").textContent = d.sub;
   $("#foothint").textContent = d.hint;
-  const img = $("#bgimg");
-  if (S.dept !== "pickle") {          /* 피클 본부는 도심 뷰 3장 레이어가 그린다 */
-    img.src = d.bg;
-    img.alt = d.bgAlt;
-    img.width = d.w;
-    img.height = d.h;
-  }
   $("#stage").style.aspectRatio = d.ratio;
-  $$("#depts button").forEach((b) => b.setAttribute("aria-pressed", String(b.dataset.dept === S.dept)));
   applyTod();
   requestAnimationFrame(setUnits);
 }
@@ -2056,8 +1916,6 @@ document.addEventListener("click", (e) => {
     return;
   }
 
-  const dep = e.target.closest("#depts button[data-dept]");
-  if (dep && dep.dataset.dept !== S.dept) { showDept(dep.dataset.dept); }
 });
 
 function doCopy(key) {
@@ -2138,7 +1996,7 @@ function setLive(state, note) {
   );
 }
 function dataPath() {
-  return S.dept === "keyring" ? "office/keyring-data.json" : "office/data.json";
+  return "office/data.json";
 }
 function takeRemaining(res) {
   const v = parseInt(res.headers.get("x-ratelimit-remaining"), 10);
@@ -2263,30 +2121,8 @@ function startLiveLoop() {
   clearInterval(LIVE.timer);
   LIVE.timer = setInterval(() => { checkCommits(true); }, LIVE.checkMs);
 }
-function showDept(name) {
-  S.dept = DEPTS[name] ? name : "pickle";
-  S.sel = null;
-  DATA = null;
-  applyDept();
-  buildFX();
-  $("#kpis").innerHTML = "";
-  $("#ticker").innerHTML = "";
-  renderScene();
-  renderTabs();
-  $("#databar").innerHTML = "";
-  $("#foot").innerHTML = footerHTML();
-  const h = "#" + dept().hash;
-  if (location.hash !== h) history.replaceState(null, "", h);
-  window.scrollTo({ top: 0, behavior: "auto" });
-  loadData(false);
-}
-window.addEventListener("hashchange", () => {
-  const want = location.hash.replace(/^#/, "") === DEPTS.keyring.hash ? "keyring" : "pickle";
-  if (want !== S.dept) showDept(want);
-});
-
-/* 시작 */
-S.dept = location.hash.replace(/^#/, "") === DEPTS.keyring.hash ? "keyring" : "pickle";
+/* 시작 — 사무실은 하나(도킹 4인)다 */
+S.dept = "pickle";
 try {
   const saved = localStorage.getItem("office-tod");
   if (saved && (saved === "auto" || ["morning", "day", "sunset", "night"].indexOf(saved) >= 0)) S.tod = saved;
