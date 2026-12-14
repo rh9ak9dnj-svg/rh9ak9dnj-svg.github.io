@@ -66,6 +66,9 @@ h1, h2, h3, h4 {
   letter-spacing: -0.015em;
   margin: 0 0 .5em;
   text-wrap: balance;
+  /* 200% text: at 320px a single long word ("calculator:") is wider than the
+     column, and that overflow pushed the whole page sideways. */
+  overflow-wrap: break-word;
 }
 
 h1 { font-size: clamp(2rem, 1.3rem + 3vw, 3.2rem); }
@@ -278,9 +281,16 @@ label.field-label {
 .result-usd { margin: .1rem 0 1rem; color: var(--muted); font-size: .95rem; font-variant-numeric: tabular-nums; }
 
 .stat-grid {
-  display: grid; grid-template-columns: repeat(3, 1fr); gap: .5rem;
+  display: grid;
+  /* Three across at normal text; auto-fit so that at 200% text the boxes
+     stack instead of pushing the page sideways (the 3x1fr tracks could not
+     shrink below their content, which left 86px of sideways scroll at
+     320px). 4.3rem keeps three columns on a 320px phone at normal text. */
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 4.3rem), 1fr));
+  gap: .5rem;
   margin: 0 0 1.1rem; padding: 0;
 }
+.stat-grid > * { min-width: 0; }
 .stat {
   background: var(--surface-2); border-radius: var(--radius-sm);
   padding: .6rem .65rem; border: 1px solid var(--line);
@@ -464,13 +474,14 @@ details[open] { padding-bottom: 1rem; }
 .partner-strip.three { grid-template-columns: repeat(3, minmax(0, 1fr)); }
 @media (max-width: 860px) { .partner-strip.three { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 @media (max-width: 720px) {
-  .partner-strip, .partner-strip.three { grid-template-columns: 1fr; }
+  .partner-strip, .partner-strip.three { grid-template-columns: minmax(0, 1fr); }
 }
 .partner-card {
   display: flex; flex-direction: column; text-decoration: none; color: inherit;
   background: var(--surface); border: 1px solid var(--line);
   border-radius: var(--radius); box-shadow: var(--shadow); padding: 1.05rem 1.15rem;
   transition: border-color .15s;
+  min-width: 0;
 }
 .partner-card:hover { border-color: var(--brand); }
 .partner-card .kicker {
