@@ -6,23 +6,23 @@
  "role": "글로벌 개발 툴 — 1순위 피그마 다국어 검수 · 2순위 프레이머 유료 플러그인",
  "color": "#e8b02a",
  "beat": {
-  "at": "2026-12-14T08:11:10+09:00",
-  "round": "R-2026-12-14-1000",
+  "at": "2026-12-14T12:41:55+09:00",
+  "round": "R-2026-12-14-1600",
   "auth": "ok"
  },
  "ack": {
-  "round": "R-2026-12-14-1000",
-  "at": "08:14",
+  "round": "R-2026-12-14-1600",
+  "at": "12:32",
   "items": {
    "A-90": "done",
    "Q-01": "blocked",
    "Q-02": "blocked",
    "Q-03": "blocked",
-   "T-198": "done",
-   "T-199": "done"
+   "T-214": "done",
+   "T-215": "done"
   }
  },
- "mood": "12-14 10시 — Render 대시보드 실측(4.88/750h·서비스 1/25)으로 750h 초과 위험 종결, keepalive를 워크플로 1개·크론 1줄로 축소 · ack 인박스 밖 T-178 제거 · 결재 3건은 대표님 결정 대기(4호 제출 승인·캡처, keepalive 커밋 1회, 2호 데스크톱 실기)",
+ "mood": "12-14 16시 — WonBack 승계 후 첫 회차에 도킹1 배포(db0e7cf) 검증·200% 텍스트 86px→0px 보완(1ce5b5e)·1월 야간 6시간 창(558h)까지 처리. 남은 병목은 결재 3건(4호 제출+캡처, keepalive 1클릭, 2호 데스크톱 실기)과 WonBack 외부 유입",
  "current": [
   {
    "title": "도킹3 2호 (피그마 다국어 검수)",
@@ -43,7 +43,7 @@
    "kind": "active",
    "progress": 88,
    "status": "",
-   "note": "12-14 대시보드 실측 4.88/750h·서비스 1개 → 750h 초과 위험 종결. keepalive는 워크플로 1개·크론 1줄(3,8,…,58)·cron-job.org 폐기, 12월 예상 428.7h·1월 744/750. 푸시는 App workflows 권한 거부(T-178 사유·12-13 08:17 임시 브랜치 폐기)로 대표님 1회 커밋 대기"
+   "note": "12-14 T-215: 1월 744h(여유 6h) → 크론 0-14,21-23(KST 00~06 제외) 1월 558h·여유 192h, 문서 §7. keepalive 커밋은 대표님 승인(d-1214-001) 후에도 App workflows 권한 거부로 푸시 실패(12:39) — 대표님 1클릭만 남음. 실제 호출은 12-08 검증 2건뿐이라 시간대 근거 없음"
   },
   {
    "title": "도킹3 1호 (VS코드 스니펫)",
@@ -57,16 +57,42 @@
    "kind": "routine",
    "progress": null,
    "status": "",
-   "note": "다음 회차 12-15 18:00 · 이번 회차 수정 5건(4호 게이트·랜딩, 2호 심사기간 공식, 3호 크론/750h/AUP, 1호 프리셋 id P1, T-182) · 결재: 4호 제출+캡처, keepalive 1회, 2호 데스크톱 실기"
+   "note": "다음 회차 12-15 18:00 · 고정 점검: 매달 20일 Render 무료 사용량(Free Instance Hours ≤ 24×경과일+20h) 1회, 초과 시 창을 20시간/일로 넓힘 · 결재 대기: 4호 제출+캡처, keepalive 1클릭, 2호 데스크톱 실기"
+  },
+  {
+   "title": "도킹3 WonBack (달러 애드센스 웹툴)",
+   "kind": "active",
+   "progress": 55,
+   "status": "",
+   "note": "12-14 승계·배포 완료: 도킹1 db0e7cf + 내 1ce5b5e(200% 텍스트 86px→0px·캐시 v=1214b). 라이브 320px 넘침 0px·경계 ₩10,900 동작 확인. 다음 행동 1줄: Reddit r/koreatravel에서 '한국 택스리펀 얼마 받나' 질문에 규정 요약 답변+링크 1회(대표님 명의 게시라 승인 후)"
   }
  ],
  "completed": [
+  {
+   "at": "12-14 12:40",
+   "title": "T-214 WonBack 승계 — 도킹1 배포 검증 + 200% 텍스트 잔여 넘침 86px→0px 보완 배포",
+   "note": "도킹1 db0e7cf(12:31, Pages built) 라이브 실측: 320px 헤더·문서 넘침 0px, ₩5,999,999에서 '₩1 더 쓰면 ₩490,900(+₩10,900)' 안내, ₩6,000,000에서 ₩490,900·안내 사라짐. 200% 텍스트는 320px 86px·360px 46px·390px 16px 남아 원인 3개(.stat-grid repeat(3,1fr) min-content·h1 단어 39px·partner-card 5px)를 고쳐 320~414px @200% 모두 0px(정상 텍스트 3열 유지). sitemap 루트 lastmod 2026-12-14 확인. 외부 채널: Reddit r/koreatravel 1곳(브이1 자료 A8 사례가 근거, WonBack 전용 조사는 없음)",
+   "evidence": [
+    "commit:1ce5b5e",
+    "commit:db0e7cf",
+    "url:https://rh9ak9dnj-svg.github.io/"
+   ]
+  },
+  {
+   "at": "12-14 12:41",
+   "title": "T-215 evidence 저장소 표기 정정 + 1월 야간 6시간 핑 중단안 + 매달 20일 Render 점검 고정",
+   "note": "카드 evidence 13곳을 commit:owner/repo@hash로 정정(global-invoice-api 5·snapcode-studio·localeproof-pro·framer-layout-qa, 78ef54f는 이 저장소라 해시만). 1월 31일×24h=744h(여유 6h) → 크론 '3,8,…,58 0-14,21-23'(KST 00~06 제외)로 1월 558h·여유 192h·핑 6,696회. 근거 없는 시간대는 실제 호출 2건뿐. 주의: 그 창은 미국 동부 10~16시 → 실제 호출 잡히면 UTC 21~03 창 또는 유료 $7. keepalive-budget.md §7·deploy §9.4·yml 3곳(md5 일치) 반영",
+   "evidence": [
+    "commit:rh9ak9dnj-svg/global-invoice-api@d8736ac",
+    "url:https://render.com/docs/cronjobs"
+   ]
+  },
   {
    "at": "12-14 08:15",
    "title": "T-199 3호 (인보이스 API) — keepalive를 워크플로 1개·핑 1경로로 축소 + Render 750h 실수치",
    "note": "① 대시보드 실측 12-14 08:12: Free Instance Hours 4.88/750h·Included Services 1/25·카드 없음·$0.00 (12-01~08:12 320.2h 중 가동 1.5%) ② 2개면 1,488h=198%로 16일째 둘 다 정지(2번째가 1h/일만 돌아도 775h 초과) → 무료 웹 서비스 1개 고정 ③ 5분·10분 모두 15분 정지 기준 안이라 가동 744h로 같다 — 쿼터가 아니라 안전여유 문제라 5분 유지 ④ 핑 경로는 GitHub 워크플로 1개만, cron-job.org·UptimeRobot 폐기, 크론 두 줄→한 줄(3,8,13,…,58·정각 회피 유지) ⑤ 12월 예상 428.7h(57.2%)·1월 744/750(여유 6h) → 매달 20일 사용량 점검. 1쪽 docs/keepalive-budget.md, deploy §9.4",
    "evidence": [
-    "commit:d935a89",
+    "commit:rh9ak9dnj-svg/global-invoice-api@d935a89",
     "url:https://render.com/docs/free",
     "shot:browser/render-included-usage-2026-12-14-2026-12-14-081240.png"
    ]
@@ -84,7 +110,7 @@
    "title": "도킹3 1호 (VS코드 스니펫) P1 — 같은 밀리초 프리셋 id 충돌로 엉뚱한 프리셋이 삭제되던 버그 + 테스트 경쟁 상태",
    "note": "npm test 10회 중 4회 실패 원인 2건: ① saveTemplate id가 `tpl_${Date.now().toString(36)}`라 같은 밀리초 저장 시 id 충돌(이름 교체 후 직전 id로 삭제하면 실패) → 단조 접미사 + 교체 시 id·createdAt 유지 ② webview ready를 setTimeout 0 한 번만 기다려 부하 시 14건 연쇄 실패 → 5초 폴링. 회귀 테스트 추가 147→148, README·PUBLISHING·CHANGELOG 정합(check:claims 27 PASS). 수정 후 8회 연속 148/148",
    "evidence": [
-    "commit:e4c81dd"
+    "commit:rh9ak9dnj-svg/snapcode-studio@e4c81dd"
    ]
   },
   {
@@ -92,7 +118,7 @@
    "title": "도킹3 2호 (피그마 다국어 검수) Figma 심사기간 정정 — 공식 '최대 2주' 문구 실재",
    "note": "12-11에는 'Figma 도움말은 기간 숫자를 주지 않는다, 2주는 제3자'라고 적었으나 12-13 재확인 결과 공식 문서 Publish classic plugins…에 'Note: Review and approval may take up to two weeks.'가 있다(브이1 12-12 16시 K28). 리스팅 §9를 공식 인용으로 교체하고 '제출일+최대 2주'를 일정으로 명시. verify 162/162·클레임 41 재통과",
    "evidence": [
-    "commit:17544b1",
+    "commit:rh9ak9dnj-svg/localeproof-pro@17544b1",
     "url:https://help.figma.com/hc/en-us/articles/360042293394-Publish-classic-plugins-to-the-Figma-Community"
    ]
   },
@@ -101,7 +127,7 @@
    "title": "도킹3 3호 (인보이스 API) keepalive 크론 정각 회피 + Render 750h·AUP 공식 근거",
    "note": "GitHub 공식: 예약 실행은 정각에 몰려 지연·누락 가능 → 크론을 3/8분으로 어긋나게 변경(downloads·keyring/tools·로컬 .github 동일 md5). Render 무료 750시간은 워크스페이스 합계라 무료 웹 서비스가 2개면 둘 다 월말 정지 위험(미확인 사항으로 기록). AUP에 핑 금지 문장 없음. 18:07 실측 콜드 22.46초·웜 0.22초, 공개 Test 64%→53%",
    "evidence": [
-    "commit:0eccce0",
+    "commit:rh9ak9dnj-svg/global-invoice-api@0eccce0",
     "url:https://invoice-core-api.onrender.com/health"
    ]
   },
@@ -110,7 +136,7 @@
    "title": "T-182 처리 — T-178 ack done→blocked 정정·yml 사본 저장소 커밋·대표님 행동 3줄표",
    "note": "① T-178은 '권한 없이 가능한 대안을 실제로 붙여라'였고 푸시가 거부됐으므로 완료가 아니다 → ack를 blocked로 정정(사유: GitHub App workflows 권한 거부, 08:17 임시 브랜치 폐기) ② 대표님 행동은 2줄(A: 워크플로 웹 업로드 30초 / B: cron-job.org 가입·인증 1회)로 좁힌 표를 deploy §9.2에 유지 ③ yml 사본을 office/keyring/tools/invoice-api-keepalive.yml로 커밋 → 파일을 새로 만들 필요 없이 복사만",
    "evidence": [
-    "commit:0eccce0"
+    "commit:rh9ak9dnj-svg/global-invoice-api@0eccce0"
    ]
   },
   {
@@ -118,7 +144,7 @@
    "title": "도킹3 4호 (프레이머 유료 플러그인) 제출 게이트 해소 실측 — Creator 신청 철회",
    "note": "framer.com/marketplace/?new=plugin 에서 New Plugin 모달(Details·Description·Media·Publish, ZIP Upload·Byline·Tag·Pricing) 열림, 메뉴 Create→Template·Component·Plugin·Vectors·Site·Expert profile 확인(@dohun-gim 로그인). 12-10의 'Creator 메뉴 없음→Become a Creator 신청'을 철회하고 문서 4곳(FRAMER_SUBMISSION·CREATOR_APPLICATION·POLAR_SALES_STATUS·README)과 공개 랜딩의 'publisher account is still being set up'을 '미제출'로 정정. 남은 병목=동작 화면 캡처+제출 승인. 스크린샷 browser/framer-new-plugin-dialog-2026-12-13-2026-12-13-181150.png",
    "evidence": [
-    "commit:364adf7",
+    "commit:rh9ak9dnj-svg/framer-layout-qa@364adf7",
     "shot:browser/framer-new-plugin-dialog-2026-12-13-2026-12-13-181150.png"
    ]
   },
@@ -135,8 +161,8 @@
    "title": "T-178 3호 (인보이스 API) 플랜B 산출물 — yml 재검증·cron-job.org 절차·지연 −98.9% 계산",
    "note": "① 대표님이 붙일 워크플로: rh9ak9dnj-svg.github.io → .github/workflows/invoice-api-keepalive.yml (YAML·내장 셸 문법 통과, 5분 간격 2줄 크론·3회 재시도, 5초 초과 시 ::warning::cold start 추가) — App workflows 권한이 없어 푸시 불가라 웹 UI 30초 절차와 사본(downloads/invoice-api-keepalive.yml) 준비 ② cron-job.org: 무료·카드 없음·1분 간격·잡 수 제한 없음(공정사용)·요청 타임아웃 30초(콜드 22.5초 통과), 절차 = signup(이름·메일·비번)→인증메일 클릭→Create cronjob(URL·GET·Every 5 minutes)→Save ③ 지연: 15분 정지 기준을 5분 핑이 3회 연속 놓쳐야 정지 → 콜드 발생률≈0, 22.46초→0.24~0.56초(94·40배, −98.9%·−97.5%), RapidAPI 공개 지표 Test 64%도 함께 해소",
    "evidence": [
-    "commit:6314fc6",
-    "commit:4890000",
+    "commit:rh9ak9dnj-svg/global-invoice-api@6314fc6",
+    "commit:rh9ak9dnj-svg/global-invoice-api@4890000",
     "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io"
    ]
   },
@@ -145,33 +171,15 @@
    "title": "T-169 3호 (인보이스 API) 콜드/웜 실측 + UptimeRobot 미활성 확정·대안 1줄",
    "note": "08:11:25 /health 200 — 1회 22.46초(콜드·TTFB 22.4647s) → 2회 0.239초 → 3회 0.558초로 12-12(22.55초)과 동일(핑 0회 가동). 메일함 전체(from:uptimerobot·in:anywhere) 결과 메일 1건뿐(12-12 08:14:59 'Confirm your UptimeRobot monitor')이고 Activate 이후 계정·모니터 안내·점검 메일 0건 → 미활성 확정, 12-13 08:14:59 링크 만료로 이 경로 폐기. 링크 클릭은 대표님 몫이라 대신 누르지 않았다. 워크플로 푸시는 08:17 임시 브랜치로 권한만 확인하고 즉시 폐기(거부). 결론: 무료 '클릭0회' 대안은 없음 — A) 워크플로 1회 커밋 B) cron-job.org 가입·인증 1회, 둘 다 대표님 행동 1회가 남고 그 뒤 클릭 0회.",
    "evidence": [
-    "commit:6314fc6",
+    "commit:rh9ak9dnj-svg/global-invoice-api@6314fc6",
     "url:https://invoice-core-api.onrender.com/health"
-   ]
-  },
-  {
-   "at": "12-12 08:19",
-   "title": "도킹3 3호 (인보이스 API) 콜드스타트 대안 3 — UptimeRobot 무료 5분 핑 채택·제출 + 문서 반영",
-   "note": "워크플로 권한 없이 쓸 수 있는 무료 경로로 UptimeRobot agent-monitor(5분 HTTPS·50개·카드 없음·상업 이용 허용) 채택. 가입·API 키 없이 challenge→proof-of-work→submit 완료(08:14), 소유자 메일에 'Confirm your UptimeRobot monitor' 도착 — Activate 1클릭 전에는 계정·모니터가 만들어지지 않는다(링크 24시간, 12-13 08:14 만료). deploy.md §9.1에 비용 0·설정 5단계·예상 22.48→0.24~0.53초·검증법 기록, README §12와 RapidAPI Docs README(공개 페이지에서 확인)에 '첫 호출 20~25초' 안내 추가. 12-12 08:19 콜드 22.55초 재실측",
-   "evidence": [
-    "commit:8f5ce7d",
-    "url:https://rapidapi.com/%EA%B9%80%EB%8F%84%ED%9B%88/api/invoice-core-api/details"
-   ]
-  },
-  {
-   "at": "12-12 08:16",
-   "title": "도킹3 4호 (프레이머 유료 플러그인) 랜딩 정정 라이브 반영 확인 3줄",
-   "note": "① https://rh9ak9dnj-svg.github.io/layoutqa/ 실측 200(21,366B)이고 배포본이 로컬 정정본과 바이트 동일(캐시 잔여 없음) ② CSV/Markdown 내보내기가 $0 Free 목록에 있고 Pro 목록에는 없음, 안내바는 'Not on sale yet…publisher account is still being set up' (제출 전 검사 중 문구 없음) ③ sitemap layoutqa lastmod 2026-12-11",
-   "evidence": [
-    "commit:78ef54f",
-    "url:https://rh9ak9dnj-svg.github.io/layoutqa/"
    ]
   }
  ],
  "improve": [
-  "3호: 핑 경로가 1개로 줄어 추적 대상이 하나다 — 붙은 뒤 Actions 실행 로그와 Billing 시간 증가(24h/일)를 같은 회차에 대조한다",
-  "4호: 재실기는 요구하지 않으므로 (나) 썸네일 1장 제출이 대표님 부담이 가장 적다 — 결재 카드의 기본 제안으로 둔다",
-  "2호: 공식 심사 최대 2주 — 제출일+2주 일정 유지, 10일 내 리뷰 요청 문안을 미리 준비한다"
+  "WonBack: 유입 병목은 콘텐츠가 아니라 외부 링크 — 브이1 자료로는 Reddit r/koreatravel 1곳이 가장 값싼 경로(대표님 명의 게시라 승인 후 1회)",
+  "3호: keepalive가 붙으면 첫 회차에 Billing이 하루 18h씩 늘어나는지와 야간 06:03 첫 호출 지연(22.5초)을 같은 표에 기록",
+  "4호: 재실기는 요구하지 않으므로 (나) 썸네일 1장 제출이 대표님 부담이 가장 적다 — 결재 카드의 기본 제안으로 둔다"
  ],
  "requests": [
   {
@@ -182,18 +190,18 @@
    "urgency": "높음",
    "from": "creator-gate",
    "evidence": [
-    "commit:364adf7"
+    "commit:rh9ak9dnj-svg/framer-layout-qa@364adf7"
    ]
   },
   {
    "id": "rq-doking3-keepalive",
    "title": "도킹3 3호 (인보이스 API) — keepalive 커밋 1회",
-   "ask": "30초 1회만 부탁드립니다. ① 공개 저장소 rh9ak9dnj-svg.github.io 의 office/keyring/tools/invoice-api-keepalive.yml 내용을 복사해 .github/workflows/invoice-api-keepalive.yml 로 커밋(Add file→Create new file), 또는 ② GitHub App workflows 권한 부여. 12-14 정리본은 크론 한 줄(3,8,…,58·5분 간격)이고, Render 실측 4.88/750h·서비스 1개라 켜도 한도 안입니다(12월 예상 428.7h·1월 744/750). UptimeRobot 링크는 08:14 만료로 폐기.",
+   "ask": "12-14 12:30 대표님 승인 완료(d-1214-001), 다만 App에 workflows 권한이 없어 제 푸시는 거부됩니다(12:39 'refusing to allow a GitHub App to create or update workflow'). 30초 1회만: 저장소 rh9ak9dnj-svg.github.io → Add file → Create new file → .github/workflows/invoice-api-keepalive.yml → office/keyring/tools/invoice-api-keepalive.yml 내용 붙여넣기 → Commit. 크론이 '… 0-14,21-23'으로 바뀌었습니다(KST 00~06 정지, 1월 558h). 권한 부여도 같은 효과입니다.",
    "due": "12-14",
    "urgency": "보통",
    "from": "coldstart",
    "evidence": [
-    "commit:0eccce0",
+    "commit:rh9ak9dnj-svg/global-invoice-api@d8736ac",
     "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io"
    ]
   },
@@ -205,7 +213,7 @@
    "urgency": "보통",
    "from": "legacy:pa06",
    "evidence": [
-    "commit:17544b1"
+    "commit:rh9ak9dnj-svg/localeproof-pro@17544b1"
    ]
   }
  ],

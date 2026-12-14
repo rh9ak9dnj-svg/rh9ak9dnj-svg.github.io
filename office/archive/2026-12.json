@@ -3,7 +3,7 @@
  "month": "2026-12",
  "kind": "archive",
  "note": "12-09 신규 구조 전환 때 상한을 넘은 항목을 원문 그대로 옮겨 두었다. 화면은 읽지 않고, 12:00 컴팩션 때만 채운다. 원본 파일은 브랜치 archive/legacy-2026-12-09 와 git 이력에 그대로 있다.",
- "movedAt": "2026-12-14T08:06:00+09:00",
+ "movedAt": "2026-12-14T12:58:00+09:00",
  "pickle": {
   "highlights": [
    {
@@ -2151,6 +2151,24 @@
      "evidence": [
       "url:https://rapidapi.com/%EA%B9%80%EB%8F%84%ED%9B%88/api/invoice-core-api",
       "shot:browser/rapidapi-invoice-docs-readme-2026-12-11-2026-12-11-181659.png"
+     ]
+    },
+    {
+     "at": "12-12 08:19",
+     "title": "도킹3 3호 (인보이스 API) 콜드스타트 대안 3 — UptimeRobot 무료 5분 핑 채택·제출 + 문서 반영",
+     "note": "워크플로 권한 없이 쓸 수 있는 무료 경로로 UptimeRobot agent-monitor(5분 HTTPS·50개·카드 없음·상업 이용 허용) 채택. 가입·API 키 없이 challenge→proof-of-work→submit 완료(08:14), 소유자 메일에 'Confirm your UptimeRobot monitor' 도착 — Activate 1클릭 전에는 계정·모니터가 만들어지지 않는다(링크 24시간, 12-13 08:14 만료). deploy.md §9.1에 비용 0·설정 5단계·예상 22.48→0.24~0.53초·검증법 기록, README §12와 RapidAPI Docs README(공개 페이지에서 확인)에 '첫 호출 20~25초' 안내 추가. 12-12 08:19 콜드 22.55초 재실측",
+     "evidence": [
+      "commit:rh9ak9dnj-svg/global-invoice-api@8f5ce7d",
+      "url:https://rapidapi.com/%EA%B9%80%EB%8F%84%ED%9B%88/api/invoice-core-api/details"
+     ]
+    },
+    {
+     "at": "12-12 08:16",
+     "title": "도킹3 4호 (프레이머 유료 플러그인) 랜딩 정정 라이브 반영 확인 3줄",
+     "note": "① https://rh9ak9dnj-svg.github.io/layoutqa/ 실측 200(21,366B)이고 배포본이 로컬 정정본과 바이트 동일(캐시 잔여 없음) ② CSV/Markdown 내보내기가 $0 Free 목록에 있고 Pro 목록에는 없음, 안내바는 'Not on sale yet…publisher account is still being set up' (제출 전 검사 중 문구 없음) ③ sitemap layoutqa lastmod 2026-12-11",
+     "evidence": [
+      "commit:78ef54f",
+      "url:https://rh9ak9dnj-svg.github.io/layoutqa/"
      ]
     }
    ]
