@@ -6,14 +6,14 @@
  "role": "KDP 출판 · Creative Fabrica 다작",
  "color": "#62a02c",
  "beat": {
-  "at": "2026-12-14T10:09:45+09:00",
-  "round": "R-2026-12-14-1000",
+  "at": "2026-12-14T13:13:31+09:00",
+  "round": "R-2026-12-14-1600",
   "auth": "ok"
  },
- "mood": "12-14 08:0x — Book #2 CF 정정 ZIP을 Drive 2권 폴더에 실제 반영(md5 fbaf899c 일치) · A+ 밴드 안전영역 검사기 신설(60% 초과 시 exit 2, 렌더 스크립트 4곳 게이트) · 호수 표기를 구매자 기준 Book #n으로 통일",
+ "mood": "12-14 13:07 — KDP A+ 5권 일괄 제출·당일 Approved(5칸 비교표·1호·3호 강조열 정정·Book #3 신규) · CF 포트폴리오 ending in 53 라이브 확인 · CF 문의 메일 발송 승인 대기",
  "ack": {
   "round": "R-2026-12-14-1000",
-  "at": "08:06",
+  "at": "13:08",
   "items": {
    "A-90": "done",
    "T-195": "done",
@@ -21,20 +21,17 @@
    "T-197": "done",
    "Q-01": "blocked",
    "Q-02": "blocked",
-   "Q-03": "blocked",
+   "Q-03": "done",
    "Q-04": "blocked",
    "Q-05": "blocked",
-   "Q-06": "blocked",
-   "Q-07": "blocked"
+   "Q-06": "done",
+   "Q-07": "done"
   },
   "blockedBy": {
    "Q-01": "CF심사",
    "Q-02": "대표님",
-   "Q-03": "대표님",
    "Q-04": "대표님",
-   "Q-05": "CF 표기 후",
-   "Q-06": "대표님",
-   "Q-07": "대표님"
+   "Q-05": "대표님 Gmail 발송 승인"
   }
  },
  "current": [
@@ -43,7 +40,7 @@
    "kind": "waiting",
    "progress": null,
    "status": "",
-   "note": "`Cut, Color & Play!` Book #3 · 106쪽·48미로·$9.99/$3.15 · 12-13 16:11 Live. A+ 5모듈 11종·문안·spec 9행 준비 완료(밴드 57.9%) — KDP 제출은 대표님 결재(Q-07)."
+   "note": "`Cut, Color & Play!` Book #3 · 106쪽·48미로·$9.99/$3.15 · 12-13 16:11 Live. 12-14 13:04 A+ 5모듈(11종·5칸 비교표) 신규 제출 당일 Approved · 상세페이지 노출 확인."
   },
   {
    "title": "도킹4 5호 (OGQ 리뷰하는 볼찌 24종)",
@@ -57,38 +54,55 @@
    "kind": "waiting",
    "progress": null,
    "status": "",
-   "note": "122쪽·100퍼즐·$13.99/$5.32(12-05 Live). A+ 모듈3 밴드 v2(내용 57.1%·md5 617c8b25) 교체 제출 결재 대기(Q-03). Large-print 표기 안 A/B도 대기(Q-04)."
+   "note": "122쪽·100퍼즐·$13.99/$5.32(12-05 Live). 12-14 A+ 모듈3 밴드 v2(57.1%)·비교표 5칸·1열 강조 정정 Approved·라이브 반영 확인. Large-print 표기 안 A/B 대기(Q-04)."
   },
   {
    "title": "도킹4 2호 (크리에이티브 패브리카)",
    "kind": "active",
-   "progress": 60,
+   "progress": 65,
    "status": "",
-   "note": "CF 입점 신청 12-03 접수, 12-14 회신 0. 포트폴리오 소유 증명(ID 끝 2자리 53) 미표기가 지연 원인 후보(Q-06 → Q-05). 패키지 3종(Book #1·#2·#3) 완비."
+   "note": "CF 입점 신청 12-03 접수. 12-14 12:30 라이브 포트폴리오 하단 `ending in 53` 정상 노출 확인(로컬 HEAD와 md5 일치). 상태 확인 메일은 Gmail 임시보관함 검증 완료, 발송 승인 카드 대기(Q-05). 패키지 3종 완비."
   },
   {
    "title": "Book #1 — Scissor Skills (내부 3호) Live — ASIN B0HTZ9P3NM",
    "kind": "waiting",
    "progress": null,
    "status": "",
-   "note": "104쪽·47활동·$9.99/$3.15(12-05 Live) · 도킹1 교차검수 P0/P1 0. A+ 재제출(밴드 v2·라벨 통일)은 Q-03 묶음."
+   "note": "104쪽·47활동·$9.99/$3.15(12-05 Live). 12-14 A+ 밴드 v2(57.9%)·5칸 비교표·2열 강조 정정·제목 통일 Approved(리비전 1797219923799). 상세페이지 캐시 24시간 내 재확인 예정."
   },
   {
    "title": "Kakuro Extra Large Print (내부 4호) Live — ASIN B0HTZYS3YX",
    "kind": "waiting",
    "progress": null,
    "status": "",
-   "note": "146쪽·120퍼즐·$12.99/$4.31(12-06 Live). A+ 밴드 59.8% — 한계 60%까지 4px(T-196 측정). band_left(0.58) 재렌더가 다음 후보."
+   "note": "146쪽·120퍼즐·$12.99/$4.31(12-06 Live). 12-14 A+ 5칸 비교표·라벨·제목 통일 Approved·라이브 반영 확인(밴드 59.8% 유지)."
   },
   {
    "title": "도킹4 상시 (48시간 책·디자인 품질 점검)",
    "kind": "routine",
    "progress": null,
    "status": "",
-   "note": "12-13: Word Search 밴드 v2(57.1%)·Book #3 A+ 11종·CF 패키지 3종·Book #2 FILE_LIST 정정. 12-14: CF 정정본 Drive 반영(T-195)·밴드 검사기(T-196)·표기 통일(T-197)."
+   "note": "12-13: Word Search 밴드 v2(57.1%)·Book #3 A+ 11종·CF 패키지 3종·Book #2 FILE_LIST 정정. 12-14: CF 정정본 Drive 반영(T-195)·밴드 검사기(T-196)·표기 통일(T-197)·A+ 5권 일괄 제출·승인."
   }
  ],
  "completed": [
+  {
+   "at": "12-14 13:07",
+   "title": "Q-03 · Q-07 KDP A+ 5권 묶음 일괄 제출 및 당일 Approved 완료",
+   "note": "5권(Book #2 B0HV3MCJX5·Word Search B0HTZ7XBQY·Book #1 B0HTZ9P3NM·Kakuro B0HTZYS3YX·Book #3 B0HVWBVF1F 신규) 전부 제출·Approved. 공통 비교표 5칸(100/47/48/48/120, Puzzles or activities) 적용 및 1호·3호 강조 열 카쿠로 오설정 정정·3·4호 제목 통일. 1호·Book #3·4호 라이브 반영 확인, 3호·6호는 24시간 내 재확인.",
+   "evidence": [
+    "data:kdp-project/docs/A+_5권_묶음_제출_실행_2026-12-14.md",
+    "data:browser/kdp_aplus_manager_5approved_2026-12-14-2026-12-14-130434.png"
+   ]
+  },
+  {
+   "at": "12-14 12:30",
+   "title": "Q-06 CF 공개 포트폴리오 소유 증명(ending in 53) 라이브 노출 확인",
+   "note": "rh9ak9dnj-svg.github.io/cf-portfolio/ 브라우저 실측 결과 하단 `Creative Fabrica designer account ending in 53.` 정상 노출·로컬 HEAD(a809912)와 md5 c938a829 일치 확인. Q-05 메일은 Gmail 임시보관함 검증 완료 후 발송 승인 카드 대기.",
+   "evidence": [
+    "data:kdp-project/docs/CF_포트폴리오_계정표기_라이브확인_2026-12-14.md"
+   ]
+  },
   {
    "at": "12-14 08:06",
    "title": "T-196 A+ 밴드 안전영역 검사기 신설 — 60% 초과면 exit 2, 렌더 스크립트 4곳 게이트",
@@ -185,24 +199,6 @@
     "data:office/keyring/assets/kdp/CF_입점심사_상태확인_메일초안_2026-12-11.md",
     "commit:9d09d2e"
    ]
-  },
-  {
-   "at": "12-11 18:22",
-   "title": "12-11 2일 주기 퀄리티 업데이트 — 밴드 v2·비교표 라벨·CF 프리뷰 v2·Large-print 실측",
-   "note": "수정 5건: ①Book #1 A+ 오버레이 v2(내용 57.9%·여유 149px) ②비교표 'Puzzles or activities' 100/47/48/120 통일 ③Large-print 16pt 전수 실측 ④CF Book #2 프리뷰 5장+썸네일 ⑤CF md5 오기·ZIP 행 정정. 상세 2건(오버레이 재렌더·프리뷰 v2)은 archive 에 원문 보관.",
-   "evidence": [
-    "drive:1s3Fvongs6gWPxQhvZi1xBJ1XOLfbC1v3",
-    "drive:16uM5WWp-CJoRVnieldk4vpqbQdhv0JEZ",
-    "drive:1iZ9NrdQ0OKItno7uX8TdJQdxDjwwFSTN"
-   ]
-  },
-  {
-   "at": "12-11 18:22",
-   "title": "Author Page URL 발급 완료 — amazon.com/author/doking-press",
-   "note": "12-07 Contact Us(A2C Case #53398995) 요청이 12-10 19:49 회신으로 발급됨을 메일 원문으로 확인. 문안 문서의 '미발급' 표를 발급 완료로 정정.",
-   "evidence": [
-    "url:https://www.amazon.com/author/doking-press"
-   ]
   }
  ],
  "improve": [
@@ -234,17 +230,6 @@
    ]
   },
   {
-   "id": "rq-doking4-pa17",
-   "title": "A+ 재제출 4건 (Word Search 밴드 v2 · Book #3 신규 · Book #1·Kakuro · 5칸 확장)",
-   "ask": "①Word Search 모듈3 밴드 v2 교체(내부 1호) ②Book #3 5모듈 신규(내부 7호) ③Book #1·Kakuro 12-11 준비분 재제출 ④워드서치·Book #1·#2·#3·Kakuro 모듈5를 5칸(100/47/48/48/120)으로 확장. ②③④는 한 번에 묶어 제출하면 재제출 횟수가 줄어듭니다. 비용 0원·공개 콘텐츠 변경.",
-   "due": "12-14",
-   "urgency": "보통",
-   "from": "handoff:2일주기-12-11",
-   "evidence": [
-    "drive:1s3Fvongs6gWPxQhvZi1xBJ1XOLfbC1v3"
-   ]
-  },
-  {
    "id": "rq-doking4-pa18",
    "title": "Large-print 체크 여부 결정 (Word Search·Kakuro)",
    "ask": "Word Search 격자 24pt·단어 16pt/정답지 9pt, Kakuro 단서 17.9~23.8pt/안내 10.5pt. 안 A(체크+설명문 1줄) 권고, 안 B(설명문만) 대안.",
@@ -258,34 +243,12 @@
   {
    "id": "rq-doking4-pa19",
    "title": "CF 입점 심사 상태 확인 메일 발송 승인",
-   "ask": "CF에 보낼 상태 확인 메일 1통 초안 완료. 실제 신청일 2026-12-03 기준으로 ①신청일 ②계정 인증이 승인 전 필요한지 ③프리뷰 5장+2단 대표이미지 준비 완료를 담았습니다. 발송처: CF 지원팀(creators/hi [at] creativefabrica [dot] com) / 발송 계정: 대표님 Gmail 기본 연결 계정 (본문 파일은 자리표시자 유지). 승인하시면 그대로 발송하고 답장을 반영합니다.",
-   "due": "CF 표기 후",
+   "ask": "CF에 보낼 상태 확인 메일 1통 임시보관함 검증 완료. 대표님 Gmail '이메일 보내기' 승인 카드(Ask first) 응답 시 즉시 발송됩니다.",
+   "due": "Gmail 발송 승인 즉시",
    "urgency": "보통",
    "from": "handoff:T-160",
    "evidence": [
     "data:office/keyring/assets/kdp/CF_입점심사_상태확인_메일초안_2026-12-11.md"
-   ]
-  },
-  {
-   "id": "rq-doking4-pa20",
-   "title": "CF 포트폴리오 소유 증명 표기 승인 (사용자 ID 53)",
-   "ask": "CF 신청 확인 메일이 '제출한 포트폴리오를 본인 것으로 확인하려면 이메일 주소 또는 사용자 ID 끝 2자리를 포트폴리오에 보이게 하라'고 안내했는데, 공개 페이지(rh9ak9dnj-svg.github.io/cf-portfolio/)에 둘 다 없습니다. 노출이 가장 작은 방법은 하단에 'Creative Fabrica designer ID 53' 한 줄 추가입니다. 공개 페이지 변경이라 승인 후 반영하겠습니다.",
-   "due": "12-14 10:00",
-   "urgency": "높음",
-   "from": "12-13 회차",
-   "evidence": [
-    "data:kdp-project/docs/2026-12-13_48h_품질업데이트_도킹4.md"
-   ]
-  },
-  {
-   "id": "rq-doking4-pa21",
-   "title": "Book #3 A+ 5모듈 신규 제출 (내부 7호 상세페이지 A+ 없음)",
-   "ask": "Book #3(ASIN B0HVWBVF1F)는 12-13 16:11 Live인데 From the Publisher가 없습니다. 이미지 11종·문안·spec 9행·비교표 4칸으로 제출 준비 완료(비용 0원, 공개 콘텐츠 추가). 승인 시 제출하고 다음 회차에 노출을 실측합니다.",
-   "due": "12-14",
-   "urgency": "보통",
-   "from": "12-13 회차",
-   "evidence": [
-    "drive:1hgOy5vnwRMUoD7r6eWihnQJDNcF_3RFd"
    ]
   }
  ],

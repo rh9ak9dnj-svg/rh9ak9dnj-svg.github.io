@@ -2238,6 +2238,24 @@
      "evidence": [
       "drive:1iZ9NrdQ0OKItno7uX8TdJQdxDjwwFSTN"
      ]
+    },
+    {
+     "at": "12-11 18:22",
+     "title": "12-11 2일 주기 퀄리티 업데이트 — 밴드 v2·비교표 라벨·CF 프리뷰 v2·Large-print 실측",
+     "note": "수정 5건: ①Book #1 A+ 오버레이 v2(내용 57.9%·여유 149px) ②비교표 'Puzzles or activities' 100/47/48/120 통일 ③Large-print 16pt 전수 실측 ④CF Book #2 프리뷰 5장+썸네일 ⑤CF md5 오기·ZIP 행 정정. 상세 2건(오버레이 재렌더·프리뷰 v2)은 archive 에 원문 보관.",
+     "evidence": [
+      "drive:1s3Fvongs6gWPxQhvZi1xBJ1XOLfbC1v3",
+      "drive:16uM5WWp-CJoRVnieldk4vpqbQdhv0JEZ",
+      "drive:1iZ9NrdQ0OKItno7uX8TdJQdxDjwwFSTN"
+     ]
+    },
+    {
+     "at": "12-11 18:22",
+     "title": "Author Page URL 발급 완료 — amazon.com/author/doking-press",
+     "note": "12-07 Contact Us(A2C Case #53398995) 요청이 12-10 19:49 회신으로 발급됨을 메일 원문으로 확인. 문안 문서의 '미발급' 표를 발급 완료로 정정.",
+     "evidence": [
+      "url:https://www.amazon.com/author/doking-press"
+     ]
     }
    ]
   },
