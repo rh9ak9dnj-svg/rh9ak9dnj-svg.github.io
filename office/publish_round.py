@@ -7,8 +7,10 @@
 
 하는 일
  1) office/round.json 을 새 회차로 바꾼다(공통 안건 포함)
- 2) 10명 inbox 를 다시 만든다 — 내 카드의 열린 requests(결정이 붙지 않은 것) + 새 규칙 + 지난 회차 미이행
+ 2) 4명 inbox 를 다시 만든다 — 내 카드의 열린 requests(결정이 붙지 않은 것) + 새 규칙 + 지난 회차 미이행
  3) 인박스가 바뀌므로 각자의 round_sync 확인 기록은 자동으로 무효가 된다(그게 목적이다)
+
+2026-12-14: 키링 1~4·브이 1~2 6명 정리 → 도킹 1·2·3·4 4명에게만 인박스를 발행한다.
 """
 import json
 import os
@@ -17,8 +19,7 @@ from datetime import datetime, timedelta, timezone
 
 KST = timezone(timedelta(hours=9))
 OFFICE = os.path.dirname(os.path.abspath(__file__))
-IDS = ["doking1", "doking2", "doking3", "doking4",
-       "keyring1", "keyring2", "keyring3", "keyring4", "vooy1", "vooy2"]
+IDS = ["doking1", "doking2", "doking3", "doking4"]
 
 
 def p(*parts):
@@ -71,7 +72,7 @@ def main():
         "label": "%s 회차" % start.strftime("%m-%d %H:%M"),
         "start": start.strftime("%Y-%m-%dT%H:%M:%S+09:00"),
         "due": (start + timedelta(hours=1)).strftime("%Y-%m-%dT%H:%M:%S+09:00"),
-        "close": "다음 검수에서 10명 시작/완료/미이행을 집계한다",
+        "close": "다음 검수에서 4명 시작/완료/미이행을 집계한다",
         "status": "진행", "from": "도킹1",
         "common": [
             {"id": "A-90", "title": "회차 시작은 round_sync.py 한 줄",

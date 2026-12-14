@@ -7,8 +7,8 @@
 
 대상
  · agents/{id}.json : current 8 · completed 12 · requests 8 · improve 3 · delivered 20
- · data.json / keyring-data.json : 끝난 결재·오래된 검수·성과 칩(legacy 동결 파일, 3일 뒤 폐기)
- · board/review*.json : 최근 12건
+ · data.json : 끝난 결재·오래된 검수·성과 칩(legacy 동결 파일)
+ · board/review.json : 최근 12건
 도킹1이 12:00·18:30 에 돌린다.
 """
 import glob
@@ -66,7 +66,7 @@ def main():
         if cut_any:
             jdump(path, a)
 
-    for name in ("board/review.json", "board/review-keyring.json"):
+    for name in ("board/review.json",):
         path = p(name)
         b = jload(path, None)
         if not isinstance(b, dict):

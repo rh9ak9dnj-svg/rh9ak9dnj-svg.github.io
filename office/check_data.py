@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
 """office/ 자료 검사기.
 
-도킹 1·2·3·4와 키링 1·2·3·4, 브이 1·2 누구나 커밋할 때 이 검사를 돌린다.
-- data.json(사무실 1 · 피클 본부)과 keyring-data.json(사무실 2 · 키링 하위부서)의
+도킹 1·2·3·4 4명이 커밋할 때 이 검사를 돌린다.
+- data.json(사무실 1 · 피클 본부)과 keyring-data.json(사무실 2 · 12-14 정리 뒤 기록물)의
   JSON 형식과 필수 항목이 맞는지
 - 대표님 결재 대기함(pendingApprovals)·오늘의 성과(meta.highlights) 모양이 맞는지
 - 공개 페이지에 실명·연락처·이메일 같은 개인정보가 들어가지 않았는지
@@ -40,10 +40,12 @@ DEFAULT_CONNECTION_KEYS = ["github", "google", "naver"]
 # 업무 상태(members[].current[].kind) — 없으면 active 로 본다(기존 자료 호환)
 TASK_KINDS = ("active", "routine", "waiting", "done")
 
-# 사무실 2(키링 하위부서)는 6명 이름이 키링1~4·브이1~2로 고정이다.
-KEYRING_NAMES = ("키링1", "키링2", "키링3", "키링4", "브이1", "브이2")
-# 사무실별 인원 (data.json 4명 · keyring-data.json 6명)
-EXPECTED_MEMBERS = {DATA: 4, KEYRING: 6}
+# 사무실 2(키링 하위부서)는 2026-12-14 대표님 결정으로 키링1~4·브이1~2 6명을 정리했다.
+# 그 파일은 이제 '12-14 이전 기록'이고 현행 인원은 0명이다(members 빈 배열).
+# meta.archived 가 true 인 기록물 파일은 멤버 수·빈 수익 보드를 봐주고, 구조·개인정보 검사는 그대로 한다.
+ARCHIVE_FLAG = "archived"
+# 사무실별 인원 (data.json 4명· keyring-data.json 0명=정리됨)
+EXPECTED_MEMBERS = {DATA: 4, KEYRING: 0}
 
 # 공개 페이지에 있으면 안 되는 것들
 FORBIDDEN = [
@@ -121,9 +123,11 @@ def check_file(path: Path) -> None:
 
     members = data.get("members", [])
     names: set[str] = set()
+    archived = bool((data.get("meta") or {}).get(ARCHIVE_FLAG))
     want_count = EXPECTED_MEMBERS.get(path, 4)
     if not isinstance(members, list) or len(members) != want_count:
-        errors.append(f"{name}: members 는 {want_count}명이어야 합니다 (현재 {len(members) if isinstance(members, list) else '형식 오류'})")
+        errors.append(f"{name}: members 는 {want_count}명이어야 합니다 (현재 {len(members) if isinstance(members, list) else '형식 오류'})" + (
+            " — 12-14 정리 뒤 이 파일은 기록물이라 members 는 빈 배열 [] 입니다" if path == KEYRING else ""))
     conn_keys = connection_keys(data)
     task_live = 0
     for m in members if isinstance(members, list) else []:
@@ -187,11 +191,9 @@ def check_file(path: Path) -> None:
             if spot["x"] + spot["w"] > 101 or spot["y"] + spot["h"] > 101:
                 warnings.append(f"{name}: {mid}: hotspot 이 배경 밖으로 나갑니다")
 
-    if path == KEYRING:
-        if names and tuple(sorted(names)) != tuple(sorted(KEYRING_NAMES)):
-            errors.append(
-                f"{name}: members 이름은 {', '.join(KEYRING_NAMES)} {len(KEYRING_NAMES)}명이어야 합니다 (현재 {', '.join(sorted(names))})"
-            )
+    if path == KEYRING and members:
+        # 12-14: 6명 정리 뒤에는 이 파일에 현행 인원을 다시 채우지 않는다(사무실 2는 기록 화면이다).
+        errors.append(f"{name}: 12-14 키링·브이 6명 정리 뒤 이 파일은 기록물입니다 — members 는 빈 배열이어야 합니다")
 
     meta = data.get("meta", {})
     meta_active = meta.get("activeTasks")
@@ -248,7 +250,7 @@ def check_file(path: Path) -> None:
         if names and str(a.get("owner", "")) not in names:
             warnings.append(f"{name}: pendingApprovals[{i}]({aid}): owner '{a.get('owner')}' 가 members 의 이름과 다릅니다 (색 점이 기본색으로 나옴)")
 
-    check_revenue_board(name, data, names)
+    check_revenue_board(name, data, names, allow_empty=archived)
     check_deadlines(name, data, names)
     check_review_pipeline(name, data, names)
     check_number_labels(name, data)
@@ -381,7 +383,7 @@ def check_summary_numbers(name: str, data: dict, meta: dict, highlights: list) -
             )
 
 
-def check_revenue_board(name: str, data: dict, names: set[str]) -> None:
+def check_revenue_board(name: str, data: dict, names: set[str], allow_empty: bool = False) -> None:
     """수익·트랙션 보드: 국내·해외 두 그룹과 채널 한 건의 모양을 검사한다."""
     board = data.get("revenueBoard")
     if not isinstance(board, dict):
@@ -394,7 +396,7 @@ def check_revenue_board(name: str, data: dict, names: set[str]) -> None:
     seen: set[str] = set()
     for group in ("domestic", "global"):
         channels = board.get(group)
-        if not isinstance(channels, list) or not channels:
+        if not isinstance(channels, list) or (not channels and not allow_empty):
             errors.append(f"{name}: revenueBoard.{group} 는 채널을 1건 이상 담은 배열이어야 합니다")
             continue
         for i, c in enumerate(channels):

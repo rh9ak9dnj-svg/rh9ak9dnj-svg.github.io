@@ -1,6 +1,9 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
-"""회차 결과 — 12:00·18:30 검수가 '10명 중 몇 명 시작/완료/미이행, 지시별 done/blocked/무응답'을 표로 낸다.
+"""회차 결과 — 12:00·18:30 검수가 '4명 중 몇 명 시작/완료/미이행, 지시별 done/blocked/무응답'을 표로 낸다.
+
+2026-12-14: 키링 1~4·브이 1~2 6명을 정리하고 도킹 1·2·3·4 4인 체제로 바꿨다(대표님 결정).
+집계 대상은 아래 IDS 4명뿐이며, 6명의 카드·인박스는 office/archive/키링브이-2026-12-14/ 로 옮겼다.
 
   python3 office/round_report.py                 # 표로 출력
   python3 office/round_report.py --write         # office/report/R-{회차}.json 로 저장
@@ -23,11 +26,8 @@ from datetime import datetime, timezone, timedelta
 
 KST = timezone(timedelta(hours=9))
 OFFICE = os.path.dirname(os.path.abspath(__file__))
-IDS = ["doking1", "doking2", "doking3", "doking4",
-       "keyring1", "keyring2", "keyring3", "keyring4", "vooy1", "vooy2"]
-NAME = {"doking1": "도킹1", "doking2": "도킹2", "doking3": "도킹3", "doking4": "도킹4",
-        "keyring1": "키링1", "keyring2": "키링2", "keyring3": "키링3", "keyring4": "키링4",
-        "vooy1": "브이1", "vooy2": "브이2"}
+IDS = ["doking1", "doking2", "doking3", "doking4"]
+NAME = {"doking1": "도킹1", "doking2": "도킹2", "doking3": "도킹3", "doking4": "도킹4"}
 
 
 def p(*parts):
@@ -157,7 +157,8 @@ def main():
 
     print("┌ 회차 %s · %s" % (rnd.get("id") or "-", rnd.get("label") or ""))
     print("│ 시작 %s · 마감 %s" % (rnd.get("start") or "-", rnd.get("due") or "-"))
-    print("│ 시작 %d/10 · 완료 %d/10 · 미이행 %d · 무응답 %d" % (n_start, n_done, n_part, n_none))
+    print("│ 시작 %d/%d · 완료 %d/%d · 미이행 %d · 무응답 %d" % (
+        n_start, len(IDS), n_done, len(IDS), n_part, n_none))
     print("├ %-9s %-6s %-6s %-10s %s" % ("이름", "상태", "인박스", "beat", "지시(done/blocked/남음) · 요청 · 커밋"))
     for r in rows:
         print("│ %-9s %-6s %-6s %-10s %d/%d/%d · %d · %d%s" % (
@@ -176,10 +177,10 @@ def main():
         rid = ("baseline-" + datetime.now(KST).strftime("%Y-%m-%d")) if base else (
             rnd.get("id") or datetime.now(KST).strftime("R-%Y-%m-%d-%H%M"))
         out = {"schema": 1, "kind": "baseline" if base else "round-report", "round": rnd.get("id") or "",
-               "note": ("신규 구조 도입 직전 기준선 — 10명 모두 beat·ack 가 없어 무응답으로 잡히는 것이 정상이다. "
+               "note": ("신규 구조 도입 직전 기준선 — 그때 인원 모두 beat·ack 가 없어 무응답으로 잡히는 것이 정상이다. "
                         "12-10 10:00 첫 회차부터 이 표가 실제 시작/완료를 센다." if base else ""),
                "at": datetime.now(KST).strftime("%Y-%m-%dT%H:%M:%S+09:00"),
-               "summary": {"started": n_start, "done": n_done, "partial": n_part, "noresponse": n_none, "total": 10},
+               "summary": {"started": n_start, "done": n_done, "partial": n_part, "noresponse": n_none, "total": len(IDS)},
                "rows": rows, "items": item_stats}
         path = p("report", rid + ".json")
         os.makedirs(os.path.dirname(path), exist_ok=True)

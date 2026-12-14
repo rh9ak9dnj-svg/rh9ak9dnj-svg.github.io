@@ -2,11 +2,12 @@
 # -*- coding: utf-8 -*-
 """내 카드 한 개만 검사한다 — 남의 파일 오류로 내 push 가 막히지 않게.
 
-  python3 office/check_agent.py office/agents/keyring3.json
+  python3 office/check_agent.py office/agents/doking3.json
 
 실패(exit 1)는 구조가 깨져 화면이 못 읽는 경우만이다.
 상한 초과·미래 시각·개인정보 패턴은 실패(커밋 차단), 문장 길이·근거 누락은 경고.
 전체 검사는 도킹1이 12:00·18:30 에 check_all.py 로 한다.
+(2026-12-14부터 검사 대상은 도킹 1~4 4명이다. 키링·브이 카드는 office/archive/키링브이-2026-12-14/ 에 기록으로 남아 있다.)
 """
 import json
 import os
@@ -85,8 +86,8 @@ def check(path):
     for k in ("schema", "id", "name", "beat", "ack"):
         if k not in a:
             fails.append("필수 키 없음: %s" % k)
-    if not re.match(r"^(doking[1-4]|keyring[1-4]|vooy[12])$", str(a.get("id") or "")):
-        fails.append("id 형식 오류: %s (doking1~4·keyring1~4·vooy1~2)" % a.get("id"))
+    if not re.match(r"^doking[1-4]$", str(a.get("id") or "")):
+        fails.append("id 형식 오류: %s (doking1~4 — 12-14부터 키링·브이 6명은 정리됨)" % a.get("id"))
     if str(a.get("schema")) != "1":
         fails.append("schema 는 1 이어야 함")
 

@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 # 내 커밋·푸시 — 회차 확인 기록이 없으면 거절한다(12-09 보완 1번).
 #
-#   bash office/push.sh keyring3 "키링3 12-10 10시 회차 — Etsy 게시 준비"
+#   bash office/push.sh doking3 "도킹3 12-10 10시 회차 — WonBack FAQ 수정"
 #
 # 검사 4단계
 #  1) 작성자 고정: git config user.name/email 이 내 이름과 noreply 주소인지
@@ -24,13 +24,8 @@ case "$ID" in
   doking2) NAME="도킹2"; MAIL="doking2@users.noreply.github.com" ;;
   doking3) NAME="도킹3"; MAIL="doking3@users.noreply.github.com" ;;
   doking4) NAME="도킹4"; MAIL="doking4@users.noreply.github.com" ;;
-  keyring1) NAME="키링1"; MAIL="keyring1@users.noreply.github.com" ;;
-  keyring2) NAME="키링2"; MAIL="keyring2@users.noreply.github.com" ;;
-  keyring3) NAME="키링3"; MAIL="keyring3@users.noreply.github.com" ;;
-  keyring4) NAME="키링4"; MAIL="keyring4@users.noreply.github.com" ;;
-  vooy1) NAME="브이1"; MAIL="vooy1@users.noreply.github.com" ;;
-  vooy2) NAME="브이2"; MAIL="vooy2@users.noreply.github.com" ;;
-  *) echo "✗ 모르는 id: $ID (doking1~4·keyring1~4·vooy1~2)" >&2; exit 2 ;;
+  # 12-14: 키링 1~4·브이 1~2 6명은 정리됐다(도킹 4인 체제). 그 카드는 office/archive/키링브이-2026-12-14/ 에 있다.
+  *) echo "✗ 모르는 id: $ID (doking1~4 — 12-14부터 4명만)" >&2; exit 2 ;;
 esac
 
 # 1) 작성자
@@ -80,6 +75,7 @@ fi
 #    예외: 도킹1은 회차 발행자다(publish_round.py). 커밋 메시지에 '회차'가 있을 때만
 #    office/round.json 과 office/inbox/*.json 쓰기를 허용한다.
 ALLOW="^(office/agents/${ID}\.json|office/registry/${ID}\.json|office/keyring/|office/archive/)"
+#    office/keyring/ 은 12-14부터 승계 자산 보관소다 — 도킹3(WonBack)·도킹4(Etsy 24종)가 자기 산출물을 여기에 쓴다.
 #    도킹1은 검수자다 — board·decisions·report·mailfeed·summary 는 검수 산출물이라 늘 허용하고,
 #    회차 발행자이므로 메시지에 '회차'가 있을 때만 round.json·inbox/*.json 을 더 허용한다.
 if [ "$ID" = "doking1" ]; then

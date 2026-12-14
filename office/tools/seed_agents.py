@@ -2,6 +2,9 @@
 # -*- coding: utf-8 -*-
 """D0 시드 — 동결 전 data.json·keyring-data.json 에서 새 구조 파일을 만든다.
 
+※ 2026-12-14 이후에는 실행하지 않는다. 키링 1~4·브이 1~2 6명을 정리해 4인 체제가 됐고,
+   이 시드는 keyring-data.json(빈 기록물)에서 멤버를 읽으므로 빈 카드만 만든다. 기록 보관용.
+
   office/agents/{id}.json          10명 각자 카드 (그 사람만 쓴다)
   office/board/{deadlines,revenue,review}[-keyring].json   도킹1 단독
   office/summary.json              전광판·오늘 값 (도킹1 단독)

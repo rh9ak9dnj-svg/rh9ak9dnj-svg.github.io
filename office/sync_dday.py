@@ -3,7 +3,7 @@
 """마감(dDay) 저장값을 오늘 날짜 기준으로 다시 계산한다.
 
   python3 office/sync_dday.py           # 무엇이 바뀌는지 미리보기
-  python3 office/sync_dday.py --write   # data.json·keyring-data.json 에 반영
+  python3 office/sync_dday.py --write   # data.json 에 반영
 
 왜 필요한가
  · 화면(index.html)은 date 로 D-Day 를 다시 계산하지만, JSON 을 읽는 사람·에이전트는
@@ -19,7 +19,7 @@ from datetime import datetime, timezone, timedelta
 
 KST = timezone(timedelta(hours=9))
 OFFICE = os.path.dirname(os.path.abspath(__file__))
-FILES = ["data.json", "keyring-data.json"]
+FILES = ["data.json"]   # 12-14: keyring-data.json 은 6명 정리 뒤 기록물이라 대상에서 뻐다.
 
 
 def parse_day(value):

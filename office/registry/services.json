@@ -1,17 +1,17 @@
 {
  "schema": 1,
  "kind": "services-merged",
- "asOf": "2026-12-09T17:51:41+09:00",
- "note": "registry/{id}.json 10개를 도킹1이 합친 읽기용 사본. 손으로 고치지 않는다(다음 생성 때 덮인다).",
+ "asOf": "2026-12-14T11:52:00+09:00",
+ "note": "registry/{id}.json 4개를 도킹1이 합친 읽기용 사본. 손으로 고치지 않는다(다음 생성 때 덮인다). 12-14 키링·브이 6명 정리로 4명 것만 싣고, 승계 서비스(Etsy→도킹4·어필리에이트→도킹3·네이버 도킹노트→도킹1)를 담당으로 옮겼다.",
  "services": [
   {
    "key": "naver-blog",
-   "name": "네이버 블로그",
+   "name": "네이버 블로그 「도킹노트」",
    "status": "차단",
    "owner": "도킹1",
-   "lastCheck": "12-09 10:38",
-   "issue": "nidlogin 리다이렉트(read-only 좌석)",
-   "note": "",
+   "lastCheck": "12-14 11:35",
+   "issue": "nidlogin 리다이렉트(read-only 좌석) — 12-14 승계받음",
+   "note": "12-09까지 키링1이 맡던 운영·서로이웃·댓글 소통을 12-14 승계. 로그인 차단은 그대로",
    "id": "doking1"
   },
   {
@@ -95,6 +95,16 @@
    "id": "doking3"
   },
   {
+   "key": "affiliate",
+   "name": "해외 어필리에이트(Awin 등)",
+   "status": "조사",
+   "owner": "도킹3",
+   "lastCheck": "12-14 11:35",
+   "issue": "",
+   "note": "12-14 승계 — 브이1 조사자료는 office/keyring/candidates/해외* 문서에 있음. WonBack 달러 수익 경로와 함께 본다",
+   "id": "doking3"
+  },
+  {
    "key": "kdp",
    "name": "Amazon KDP",
    "status": "4권 Live",
@@ -125,74 +135,37 @@
    "id": "doking4"
   },
   {
-   "key": "naver-blog",
-   "name": "네이버 블로그 「도킹노트」",
-   "status": "운영",
-   "owner": "키링1",
-   "lastCheck": "12-09 16:00",
-   "issue": "12-09 대표님 재이관",
-   "note": "",
-   "id": "keyring1"
-  },
-  {
-   "key": "tumblbug",
-   "name": "텀블벅",
-   "status": "조사",
-   "owner": "키링2",
-   "lastCheck": "12-09 13:45",
-   "issue": "",
-   "note": "",
-   "id": "keyring2"
-  },
-  {
    "key": "etsy",
    "name": "Etsy",
    "status": "게시 준비",
-   "owner": "키링3",
-   "lastCheck": "12-09 11:49",
-   "issue": "실물 컷·AI 문구",
-   "note": "",
-   "id": "keyring3"
-  },
+   "owner": "도킹4",
+   "lastCheck": "12-14 11:35",
+   "issue": "실물 컷·AI 문구 — 24종 자산 승계",
+   "note": "12-14 승계 — 키링3의 Etsy 24종 패턴·리스팅 이미지(office/keyring/assets/patterns-24·listing-24)를 이어받는다",
+   "id": "doking4"
+  }
+ ],
+ "closed": [
   {
    "key": "adobe-stock",
    "name": "Adobe Stock",
-   "status": "명의·세금 서식",
-   "owner": "키링3",
-   "lastCheck": "12-09 10:00",
-   "issue": "",
-   "note": "",
-   "id": "keyring3"
+   "status": "정리",
+   "owner": null,
+   "note": "12-14 — 키링3 축 종료, 승계 지시 없음(자료만 보존)"
   },
   {
    "key": "polar",
    "name": "Polar",
-   "status": "가입·인증",
-   "owner": "키링4",
-   "lastCheck": "12-09 11:11",
-   "issue": "1호 $45 확정 · 게시 대기",
-   "note": "",
-   "id": "keyring4"
+   "status": "정리",
+   "owner": null,
+   "note": "12-14 — 키링4 Framer 템플릿 축 종료, 승계 지시 없음"
   },
   {
-   "key": "affiliate",
-   "name": "해외 어필리에이트(Awin 등)",
-   "status": "조사",
-   "owner": "브이1",
-   "lastCheck": "12-09 17:07",
-   "issue": "",
-   "note": "",
-   "id": "vooy1"
-  },
-  {
-   "key": "drive",
-   "name": "Google Drive (후보 문서)",
-   "status": "쓰기 중단",
-   "owner": "브이2",
-   "lastCheck": "12-09 16:09",
-   "issue": "팀장 경유 대기",
-   "note": "",
-   "id": "vooy2"
+   "key": "tumblbug",
+   "name": "텀블벅",
+   "status": "정리",
+   "owner": null,
+   "note": "12-14 — 키링2 국내 펀딩 축 종료, 승계 지시 없음"
   }
  ]
 }

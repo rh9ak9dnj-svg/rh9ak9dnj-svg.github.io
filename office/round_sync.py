@@ -2,7 +2,7 @@
 # -*- coding: utf-8 -*-
 """회차 시작 1커맨드 — 이걸 돌려야 내 커밋·푸시가 열린다.
 
-  python3 office/round_sync.py --id keyring3
+  python3 office/round_sync.py --id doking3
 
 하는 일
  1) 이번 회차(round.json) · 내 지시(inbox/{id}.json) · 계정 상태(registry) · 메일 요약(mailfeed) · 내 카드 요약을 30줄 안으로 출력
@@ -21,8 +21,7 @@ from datetime import datetime, timezone, timedelta
 
 KST = timezone(timedelta(hours=9))
 OFFICE = os.path.dirname(os.path.abspath(__file__))
-AGENT_IDS = ["doking1", "doking2", "doking3", "doking4",
-             "keyring1", "keyring2", "keyring3", "keyring4", "vooy1", "vooy2"]
+AGENT_IDS = ["doking1", "doking2", "doking3", "doking4"]
 
 
 def path(*p):

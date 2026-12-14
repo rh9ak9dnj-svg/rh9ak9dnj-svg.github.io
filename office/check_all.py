@@ -2,11 +2,11 @@
 # -*- coding: utf-8 -*-
 """전체 검사 — 경고만 낸다. 누구의 push 도 막지 않는다(12-08 F-4 재발 방지).
 
-  python3 office/check_all.py           # 10명 카드 + 보드·인박스·결정 + 크기
+  python3 office/check_all.py           # 4명 카드 + 보드·인박스·결정 + 크기
   python3 office/check_all.py --strict  # 경고가 있으면 exit 1 (도킹1 검수용, 남의 push 와 무관)
 
 검사 항목
- · 10명 카드 존재·구조·상한·미래 시각·개인정보(check_agent 와 같은 규칙)
+ · 4명(도킹1~4) 카드 존재·구조·상한·미래 시각·개인정보(check_agent 와 같은 규칙)
  · 파일 크기(80% 경고) — 192KB 상한에 다시 접근하는지
  · 인박스 지시 id 와 ack id 대조, 인박스가 가리키는 요청이 카드에 있는지
  · 보드·요약의 미래 시각, 회차 id 일치
@@ -21,8 +21,7 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import check_agent  # noqa: E402
 
 OFFICE = os.path.dirname(os.path.abspath(__file__))
-IDS = ["doking1", "doking2", "doking3", "doking4",
-       "keyring1", "keyring2", "keyring3", "keyring4", "vooy1", "vooy2"]
+IDS = ["doking1", "doking2", "doking3", "doking4"]
 
 
 def p(*parts):
@@ -91,10 +90,10 @@ def main():
             if k not in ids:
                 warns.append("%s: ack '%s' 가 인박스에 없음" % (aid, k))
 
-    # 보드·요약·회차의 미래 시각
+    # 보드·요약·회차의 미래 시각 (키링 전용 보드는 12-14 archive 로 옮겼다)
     now = check_agent.datetime.now(check_agent.KST)
     for name in ("summary.json", "round.json", "board/deadlines.json", "board/review.json",
-                 "board/revenue.json", "board/deadlines-keyring.json", "board/review-keyring.json"):
+                 "board/revenue.json"):
         obj = jload(p(name), None)
         if obj is None:
             continue
@@ -104,10 +103,10 @@ def main():
                 if dt and dt > now + check_agent.timedelta(minutes=30):
                     warns.append("%s%s 가 미래 시각: %s" % (name, path, s))
 
-    # 문서 사본(data.json·keyring-data.json)이 개인 카드보다 오래됐는지
+    # 문서 사본(data.json)이 개인 카드보다 오래됐는지
     # 12-10 R-1: 화면이 이 사본만 읽어 12-09에 멈췄다. 카드가 더 새로우면 사본 합치기가 빠진 것이다.
-    for for_dept, ids, dfile in (("pickle", ["doking1", "doking2", "doking3", "doking4"], "data.json"),
-                                 ("keyring", ["keyring1", "keyring2", "keyring3", "keyring4", "vooy1", "vooy2"], "keyring-data.json")):
+    # 12-14: keyring-data.json 은 6명 정리 뒤 기록물(현행 인원 아님)이 되어 검사 대상에서 뺐다.
+    for for_dept, ids, dfile in (("pickle", ["doking1", "doking2", "doking3", "doking4"], "data.json"),):
         doc = jload(p(dfile), {}) or {}
         doc_at = (doc.get("meta") or {}).get("updatedAt") or ""
         ddt = check_agent.parse_at(doc_at) if doc_at else None
@@ -149,8 +148,8 @@ def main():
         warns.append("agents 합계 %.0fKB — 60KB 권장 초과" % (total / 1024))
 
     print("== 전체 검사 ==")
-    print("  카드 %d/10 · 실패 %d · 경고 %d · agents 합계 %.0fKB" % (
-        len(glob.glob(p("agents", "*.json"))), len(fails), len(warns), total / 1024))
+    print("  카드 %d/%d · 실패 %d · 경고 %d · agents 합계 %.0fKB" % (
+        len(glob.glob(p("agents", "*.json"))), len(IDS), len(fails), len(warns), total / 1024))
     for x in fails:
         print("  ✗ " + x)
     for x in warns[:40]:

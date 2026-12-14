@@ -2,7 +2,7 @@
 # -*- coding: utf-8 -*-
 """대표님 결정 한 줄 추가 — 파일을 고치는 게 아니라 decisions/{id}.jsonl 에 append 한다.
 
-  python3 office/decide.py --agent keyring4 --target rq-keyring4-pa08 \
+  python3 office/decide.py --agent doking4 --target rq-doking4-pa08 \
       --decision 확정 --note "1호 가격 $45" --evidence commit:90c5a8a
 
 화면의 '결재 대기'는 requests − decisions 로 계산되므로, 결정을 넣으면 그 건은 저절로 빠지고
@@ -16,8 +16,7 @@ from datetime import datetime, timezone, timedelta
 
 KST = timezone(timedelta(hours=9))
 OFFICE = os.path.dirname(os.path.abspath(__file__))
-IDS = ["doking1", "doking2", "doking3", "doking4",
-       "keyring1", "keyring2", "keyring3", "keyring4", "vooy1", "vooy2"]
+IDS = ["doking1", "doking2", "doking3", "doking4"]
 
 
 def main():
