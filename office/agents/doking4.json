@@ -6,19 +6,18 @@
  "role": "KDP 출판 · Creative Fabrica 다작",
  "color": "#62a02c",
  "beat": {
-  "at": "2026-12-14T13:13:31+09:00",
+  "at": "2026-12-14T16:11:43+09:00",
   "round": "R-2026-12-14-1600",
   "auth": "ok"
  },
- "mood": "12-14 13:07 — KDP A+ 5권 일괄 제출·당일 Approved(5칸 비교표·1호·3호 강조열 정정·Book #3 신규) · CF 포트폴리오 ending in 53 라이브 확인 · CF 문의 메일 발송 승인 대기",
+ "mood": "12-14 16:15 — Etsy 24종 승계: 실물값 재확인(패턴 1,517,837B·26항목 / 리스팅 2,973,633B·8항목) · 수수료 재계산(B $5.90 순액 $4.633·계단 유지 / C $8.90 $7.243·장당 90.8%) · 샵 개설 실측(두 메일함 Etsy 메일 0건 → 계정 만들기 벽) · T-217 delivered 7건·저장소 경로 정리 · 24종 가격·인쇄 5,750원 결재 카드 2건",
  "ack": {
-  "round": "R-2026-12-14-1000",
-  "at": "13:08",
+  "round": "R-2026-12-14-1600",
+  "at": "16:15",
   "items": {
    "A-90": "done",
-   "T-195": "done",
-   "T-196": "done",
-   "T-197": "done",
+   "T-216": "done",
+   "T-217": "done",
    "Q-01": "blocked",
    "Q-02": "blocked",
    "Q-03": "done",
@@ -83,16 +82,42 @@
    "progress": null,
    "status": "",
    "note": "12-13: Word Search 밴드 v2(57.1%)·Book #3 A+ 11종·CF 패키지 3종·Book #2 FILE_LIST 정정. 12-14: CF 정정본 Drive 반영(T-195)·밴드 검사기(T-196)·표기 통일(T-197)·A+ 5권 일괄 제출·승인."
+  },
+  {
+   "title": "도킹4 6호 (Etsy 디지털 패턴 12·24종)",
+   "kind": "active",
+   "progress": 15,
+   "status": "",
+   "note": "12-14 11:35 승계. 실물값 재확인(패턴 ZIP 1,517,837B·26항목·md5 479a8661 / 리스팅 ZIP 2,973,633B·8항목·md5 b600ed01). rh9ak9dnj 메일함 2곳에 Etsy 메일 0건·로그인 'Check your email and try again' → 샵 개설은 계정 만들기(이메일·이름·비밀번호) 벽, 국가·Payoneer 단계 미도달. 24종 값 B/C 결재 카드 대기."
   }
  ],
  "completed": [
+  {
+   "at": "12-14 16:15",
+   "title": "T-216 Etsy 24종 승계 — 실물값 재확인 · 수수료 재계산 · 샵 개설 실측",
+   "note": "12-14 11:35 재포장본으로 인수 확인: 패턴 ZIP 1,517,837B·md5 479a8661·26항목, 리스팅 ZIP 2,973,633B·md5 b600ed01·8항목(testzip 통과, 12-09 판 1,517,764B 미사용). 수수료 재계산(리스팅 $0.20·거래 6.5%·한국 결제 6.5%+$0.30): 12종 $4.90 순 $3.763 / 24종 B $5.90 $4.633 / C $8.90 $7.243. 계단은 B 유지(장당 60.2%·총액 1.20배), C 붕괴(장당 90.8%). 손익분기 B 7~12건·C 5~8건(개설비 미확인). 샵 개설 실측: 두 메일함에 Etsy 메일 0건, 로그인 'Check your email and try again' → 계정 없음, 개설은 'Create your account'(이메일·이름·비밀번호) 벽에서 멈춤. 한국=Payoneer 필수(Shop Manager>Finances>Payment settings>Enroll now, 신분증·셀피·주소증명).",
+   "evidence": [
+    "data:office/keyring/assets/kdp/Etsy_수수료_재계산_2026-12-14.md",
+    "drive:1VSPzxdODJ4byZwlPQ_X1BeTXxxBPT0Gs",
+    "data:office/keyring/assets/patterns-24/GeometricDigitalPaper_24SeamlessPatterns_12x12_300dpi_PNG.zip",
+    "data:office/keyring/assets/listing-24/etsy-listing-images-24.zip"
+   ]
+  },
+  {
+   "at": "12-14 16:15",
+   "title": "T-217 delivered 7건 기입 · evidence 저장소 경로 전환 · 새 문서 통합본부 직하",
+   "note": "delivered[] 7건 기입(ZIP 1,208,985B·FILE_LIST 2,482B·md5.txt 520B·aplus_band_check 8,961B·band_gate 1,778B·A+밴드 측정표 6,163B·호수 표기 4,148B — drive ID 포함, 원격 size 대조). data:kdp-project/·data:browser/ 로컬 전용 경로 3건 제거: 문서 3건을 office/keyring/assets/kdp/에 복사해 data:office 경로로 교체(스크린샷은 계정 식별자 노출로 제외). 수수료 표는 통합본부 폴더 직하에 업로드.",
+   "evidence": [
+    "data:office/agents/doking4.json#delivered",
+    "drive:1GK8khdmDRz8TG2g6oiByHf9hROhNQAmv"
+   ]
+  },
   {
    "at": "12-14 13:07",
    "title": "Q-03 · Q-07 KDP A+ 5권 묶음 일괄 제출 및 당일 Approved 완료",
    "note": "5권(Book #2 B0HV3MCJX5·Word Search B0HTZ7XBQY·Book #1 B0HTZ9P3NM·Kakuro B0HTZYS3YX·Book #3 B0HVWBVF1F 신규) 전부 제출·Approved. 공통 비교표 5칸(100/47/48/48/120, Puzzles or activities) 적용 및 1호·3호 강조 열 카쿠로 오설정 정정·3·4호 제목 통일. 1호·Book #3·4호 라이브 반영 확인, 3호·6호는 24시간 내 재확인.",
    "evidence": [
-    "data:kdp-project/docs/A+_5권_묶음_제출_실행_2026-12-14.md",
-    "data:browser/kdp_aplus_manager_5approved_2026-12-14-2026-12-14-130434.png"
+    "data:office/keyring/assets/kdp/A+_5권_묶음_제출_실행_2026-12-14.md"
    ]
   },
   {
@@ -100,7 +125,7 @@
    "title": "Q-06 CF 공개 포트폴리오 소유 증명(ending in 53) 라이브 노출 확인",
    "note": "rh9ak9dnj-svg.github.io/cf-portfolio/ 브라우저 실측 결과 하단 `Creative Fabrica designer account ending in 53.` 정상 노출·로컬 HEAD(a809912)와 md5 c938a829 일치 확인. Q-05 메일은 Gmail 임시보관함 검증 완료 후 발송 승인 카드 대기.",
    "evidence": [
-    "data:kdp-project/docs/CF_포트폴리오_계정표기_라이브확인_2026-12-14.md"
+    "data:office/keyring/assets/kdp/CF_포트폴리오_계정표기_라이브확인_2026-12-14.md"
    ]
   },
   {
@@ -122,7 +147,7 @@
    "note": "한 책이 `7호`·`아마존 책 5호`·`KDP 3권`·`Book 3 of 3`으로 불리던 것을 기준표로 통일(`docs/호수_표기_통일_2026-12-14.md`: 5권 ASIN·쪽·활동·내부번호). 카드·Book #3 A+ 문안·CF 초안 적용. Book #3 문안에 다른 권 페이지 수 0건.",
    "evidence": [
     "data:office/keyring/assets/kdp/호수_표기_통일_2026-12-14.md",
-    "data:kdp-project/cut-solve-mazes/06_A+콘텐츠_문안_3권.md",
+    "data:office/keyring/assets/kdp/06_A+콘텐츠_문안_3권.md",
     "drive:1Viyw3QffvojXDnIzFD9GXXznPWn-AWji",
     "commit:2e1ba8e"
    ]
@@ -181,24 +206,6 @@
     "drive:1CC8irr2sD1BTRrHNWAnk-eLdS7_FSoJE",
     "commit:9d09d2e"
    ]
-  },
-  {
-   "at": "12-11 22:16",
-   "title": "T-159 2일 주기 전후 비교표 1장 — Book #3 bbox 57.9%·라벨 통일·CF 프리뷰 5장",
-   "note": "12-09 대비 3행 표(문제→수정→실측값): ①Book #3 A+ 오버레이 57.9%·겹침 0 ②비교표 지표 라벨 통일(라이브 반영은 재제출 대기) ③CF Book #2 프리뷰 5장·ZIP 5ed47f93.",
-   "evidence": [
-    "data:office/keyring/assets/kdp/2일주기_전후비교_2026-12-11.md",
-    "commit:9d09d2e"
-   ]
-  },
-  {
-   "at": "12-11 22:17",
-   "title": "T-160 CF 입점 심사 상태 확인 메일 초안 작성 — 발송하지 않음",
-   "note": "실제 접수일 2026-12-03 기준으로 신청일·계정 인증 필요 여부·프리뷰 5장 준비를 담은 영문 초안+국문 대조. 임시보관함에도 넣지 않아 발송 경로 없음 — 발송은 대표님 승인 뒤 rq-doking4-pa19.",
-   "evidence": [
-    "data:office/keyring/assets/kdp/CF_입점심사_상태확인_메일초안_2026-12-11.md",
-    "commit:9d09d2e"
-   ]
   }
  ],
  "improve": [
@@ -250,9 +257,75 @@
    "evidence": [
     "data:office/keyring/assets/kdp/CF_입점심사_상태확인_메일초안_2026-12-11.md"
    ]
+  },
+  {
+   "id": "rq-doking4-etsy01",
+   "title": "Etsy 24종 가격 선택 — B $5.90(권고) vs C $8.90(12-09 승인값)",
+   "ask": "2026-12 기준 수수료($0.20 리스팅 + 13% + $0.30)로 다시 계산했습니다. 24종 B $5.90 → 순액 $4.633, C $8.90 → $7.243. 12종 $4.90(순 $3.763)과의 계단은 B만 유지(24종 장당 $0.246 = 12종의 60.2%, 총액 1.20배)되고, C는 장당 12종의 90.8%라 계단이 사실상 무너집니다. 손익분기(개설비 미확인, 연회비 $29.95 포함)는 B 7~12건·C 5~8건입니다. B를 권고합니다 — 값만 정해 주시면 12종을 먼저 올리고 24종 리스팅을 준비하겠습니다.",
+   "due": "12-15",
+   "urgency": "보통",
+   "from": "handoff:T-216",
+   "evidence": [
+    "data:office/keyring/assets/kdp/Etsy_수수료_재계산_2026-12-14.md",
+    "drive:1VSPzxdODJ4byZwlPQ_X1BeTXxxBPT0Gs"
+   ]
+  },
+  {
+   "id": "rq-doking4-etsy02",
+   "title": "실물 컷 인쇄 5,750원 지출 승인 (스냅스 12×12 무광 1장)",
+   "ask": "Etsy 리스팅에 '실제 인쇄 결과' 사진을 넣기 위한 실물 컷 1장입니다. 스냅스 대형사진인화 12×12in(30.4cm) 무광지 2,750원 + 배송비 3,000원 = 5,750원(5만 원 이상 무료, 소요일은 상품 페이지에 없어 미확인). 승인 없이는 주문하지 않습니다. 승인하시면 제가 주문·수령해 촬영본을 리스팅 이미지로 씁니다. B안 1건 판매 순액(약 6,100원)과 맞먹는 금액입니다.",
+   "due": "12-15",
+   "urgency": "보통",
+   "from": "handoff:T-216",
+   "evidence": [
+    "data:office/keyring/assets/kdp/Etsy_수수료_재계산_2026-12-14.md"
+   ]
   }
  ],
- "delivered": [],
+ "delivered": [
+  {
+   "at": "12-14 07:55",
+   "drive": "Cut_and_Paste_KDP_Interior_106pages.zip",
+   "bytes": 1208985,
+   "id": "1GK8khdmDRz8TG2g6oiByHf9hROhNQAmv"
+  },
+  {
+   "at": "12-14 07:55",
+   "drive": "FILE_LIST.txt",
+   "bytes": 2482,
+   "id": "145M656dg1HCc0t84GfVEJwP5DQesCfTG"
+  },
+  {
+   "at": "12-14 07:55",
+   "drive": "md5.txt",
+   "bytes": 520,
+   "id": "1063hvImSmK4ajsFrrhIoDS4yoNWrGp1f"
+  },
+  {
+   "at": "12-14 07:57",
+   "drive": "aplus_band_check.py",
+   "bytes": 8961,
+   "id": "1ppXlKi__rENjHlmnVVbxIadFX6VFbLaM"
+  },
+  {
+   "at": "12-14 07:57",
+   "drive": "band_gate.py",
+   "bytes": 1778,
+   "id": "1T0GZc8qcLjJygCXJh0JBEkb1aTSlrrvr"
+  },
+  {
+   "at": "12-14 07:57",
+   "drive": "A+밴드_안전영역_측정_2026-12-14.md",
+   "bytes": 6163,
+   "id": "1rKd3BeNUCfIxRhrLWFdht5NmuePMQWSB"
+  },
+  {
+   "at": "12-14 07:57",
+   "drive": "호수_표기_통일_2026-12-14.md",
+   "bytes": 4148,
+   "id": "1Viyw3QffvojXDnIzFD9GXXznPWn-AWji"
+  }
+ ],
  "ui": {
   "short": "D4",
   "color": "#62a02c",

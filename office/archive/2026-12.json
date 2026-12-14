@@ -2256,6 +2256,24 @@
      "evidence": [
       "url:https://www.amazon.com/author/doking-press"
      ]
+    },
+    {
+     "at": "12-11 22:16",
+     "title": "T-159 2일 주기 전후 비교표 1장 — Book #3 bbox 57.9%·라벨 통일·CF 프리뷰 5장",
+     "note": "12-09 대비 3행 표(문제→수정→실측값): ①Book #3 A+ 오버레이 57.9%·겹침 0 ②비교표 지표 라벨 통일(라이브 반영은 재제출 대기) ③CF Book #2 프리뷰 5장·ZIP 5ed47f93.",
+     "evidence": [
+      "data:office/keyring/assets/kdp/2일주기_전후비교_2026-12-11.md",
+      "commit:9d09d2e"
+     ]
+    },
+    {
+     "at": "12-11 22:17",
+     "title": "T-160 CF 입점 심사 상태 확인 메일 초안 작성 — 발송하지 않음",
+     "note": "실제 접수일 2026-12-03 기준으로 신청일·계정 인증 필요 여부·프리뷰 5장 준비를 담은 영문 초안+국문 대조. 임시보관함에도 넣지 않아 발송 경로 없음 — 발송은 대표님 승인 뒤 rq-doking4-pa19.",
+     "evidence": [
+      "data:office/keyring/assets/kdp/CF_입점심사_상태확인_메일초안_2026-12-11.md",
+      "commit:9d09d2e"
+     ]
     }
    ]
   },

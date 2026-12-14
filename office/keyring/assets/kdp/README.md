@@ -79,3 +79,16 @@
 
 - 측정 결과(tol 12 재현): Word Search A+ 밴드 v2 **57.1%**, Book #3 **57.9%**, Book #1 **57.9%**, Book #2 **37.4%**, Kakuro **59.8%**(한계까지 4px — 재렌더 후보), 1호 구 전폭 **96.8%**.
 - 게이트 연결: `tools/make_aplus_books13.py`, `kakuro/tools/make_aplus.py`, `cut-and-paste/tools/make_aplus.py`, `cut-solve-mazes/tools/make_aplus.py` — 밴드 저장 직후 호출.
+
+## 4. Etsy 수수료 재계산 · evidence 사본 (T-216·T-217, 2026-12-14 16:00)
+
+회차 `R-2026-12-14-1600` 지시 `T-217`(「`data:kdp-project/...` 는 검수자가 열 수 없다 — 같은 문서를 저장소에 두고 그 경로를 적어라」) 이행분. 아래 4건은 원본을 이 폴더로 **복사**해 카드 evidence 가 저장소 경로를 가리키게 한 것이고, 새로 만든 문서 1건은 Google Drive `도킹-통합본부` **바로 아래**에 올렸다(검수함 아님).
+
+| 파일 | 무엇인가 | 크기 | Drive 파일 ID |
+|---|---|---:|---|
+| `Etsy_수수료_재계산_2026-12-14.md` | 12·24종 3안(B $5.90·C $8.90) 순액·장당 계단·손익분기(개설비 미확인 3구간) 표. 2026-12-14 원문 확인 수수료(한국 6.5% + $0.30, 입금 최소액 없음) | 7,106 B | `1VSPzxdODJ4byZwlPQ_X1BeTXxxBPT0Gs` |
+| `A+_5권_묶음_제출_실행_2026-12-14.md` | 12-14 13:04 A+ 5권 일괄 제출·Approved 실행 기록 | 6,315 B | (로컬 원본 `kdp-project/docs/`) |
+| `CF_포트폴리오_계정표기_라이브확인_2026-12-14.md` | CF 포트폴리오 `ending in 53` 라이브 노출 실측 | 2,488 B | (로컬 원본 `kdp-project/docs/`) |
+| `06_A+콘텐츠_문안_3권.md` | Book #3 A+ 문안·alt·spec 원문(호수 표기 통일 적용본) | 11,078 B | (로컬 원본 `kdp-project/cut-solve-mazes/`) |
+
+- **스크린샷은 저장소에 넣지 않았다**: `browser/kdp_aplus_manager_5approved_...png`(KDP 셀러 화면)는 계정 식별자가 보여 카드 evidence 에서 뺐다. T-195·T-196·T-197 의 Drive 파일 7건은 카드 `delivered[]` 에 파일명·바이트·ID 로 기입했다.
