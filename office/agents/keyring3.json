@@ -66,7 +66,7 @@
    "title": "12-14 10:00 회차 — T-206 ZIP 정리·README 점검·Payoneer 문장 정정",
    "note": "구매자 ZIP 2개 contact-sheet 제거(2,601,074B·50a9e6d0… / 2,973,633B·b600ed01…, JPEG 7·8장 2000×2000). README·LICENSE 3세트 상호 노출 0건·라이선스 B 4항 충족. Payoneer 1.50달러 행은 거주자 조건이 아니라 통화 조건임을 한·영 두 페이지로 확인(T-194 종결, 값 1.2~4% 유지). 24종 ZIP README의 '13·19·21·24 잔차' 문장 제거·재포장 1,517,837B·479a8661…(24장 이음새 최소오차 0.0000 재측정).",
    "evidence": [
-    "commit:PENDING"
+    "commit:6bc46e1"
    ]
   },
   {
