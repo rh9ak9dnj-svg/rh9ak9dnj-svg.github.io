@@ -3,12 +3,12 @@
  "kind": "round-report",
  "round": "R-2026-12-14-1600",
  "note": "",
- "at": "2026-12-14T12:41:10+09:00",
+ "at": "2026-12-14T12:46:31+09:00",
  "summary": {
-  "started": 2,
-  "done": 1,
+  "started": 3,
+  "done": 2,
   "partial": 1,
-  "noresponse": 2,
+  "noresponse": 1,
   "total": 4
  },
  "rows": [
@@ -26,7 +26,7 @@
    "open": 1,
    "requests": 2,
    "delivered": 0,
-   "commits": 8,
+   "commits": 10,
    "inboxRead": true
   },
   {
@@ -49,19 +49,19 @@
   {
    "id": "doking3",
    "name": "도킹3",
-   "state": "무응답",
-   "started": false,
-   "beat": "2026-12-14T08:11:10+09:00",
+   "state": "완료",
+   "started": true,
+   "beat": "2026-12-14T12:43:34+09:00",
    "auth": "ok",
-   "authRound": "R-2026-12-14-1000",
+   "authRound": "R-2026-12-14-1600",
    "items": 6,
-   "done": 0,
-   "blocked": 0,
-   "open": 6,
+   "done": 3,
+   "blocked": 3,
+   "open": 0,
    "requests": 3,
    "delivered": 0,
-   "commits": 2,
-   "inboxRead": false
+   "commits": 4,
+   "inboxRead": true
   },
   {
    "id": "doking4",
@@ -84,15 +84,15 @@
  "items": {
   "A-90": {
    "title": "회차 시작 확인 — office/agents/doking1.json",
-   "done": 2,
+   "done": 3,
    "blocked": 0,
-   "none": 2
+   "none": 1
   },
   "Q-01": {
    "title": "Zentor 콜라보(Jessica) 회신 — 4항목 결정",
    "done": 0,
-   "blocked": 2,
-   "none": 2
+   "blocked": 3,
+   "none": 1
   },
   "T-220": {
    "title": "네이버 「도킹노트」 승계 — 로그인 없이 잴 수 있는 것부터 1표, 캡차는 1회만 요청",
@@ -109,14 +109,14 @@
   "Q-02": {
    "title": "Apify 이의제기 여부 (LinkedIn URL·셀카·오탐 사유)",
    "done": 0,
-   "blocked": 1,
-   "none": 2
+   "blocked": 2,
+   "none": 1
   },
   "Q-03": {
    "title": "검로드 첫 판매용 외부 채널 1건(Dev.to/Indie Hackers)",
    "done": 0,
-   "blocked": 1,
-   "none": 2
+   "blocked": 2,
+   "none": 1
   },
   "Q-04": {
    "title": "스냅퓨즈 종결 방식 확인 (노션 Stripe KRW 연결은 12-11 완료)",
@@ -150,15 +150,15 @@
   },
   "T-214": {
    "title": "WonBack 승계 첫 지시 — 두 패치를 지금 저장소에서 재확인하고, 배포는 결재 1건으",
-   "done": 0,
+   "done": 1,
    "blocked": 0,
-   "none": 1
+   "none": 0
   },
   "T-215": {
    "title": "다른 저장소 커밋은 저장소까지 적어라 · 1월 750h 여유 6h → 야간 6시간 핑 중단",
-   "done": 0,
+   "done": 1,
    "blocked": 0,
-   "none": 1
+   "none": 0
   },
   "Q-07": {
    "title": "Book #3 A+ 5모듈 신규 제출 (내부 7호 상세페이지 A+ 없음)",

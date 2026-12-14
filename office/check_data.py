@@ -559,6 +559,20 @@ def _self_url_spans(text: str) -> list:
     return spans
 
 
+def _commit_slug_spans(text: str) -> list[tuple[int, int]]:
+    """`commit:{owner}/{repo}@{sha}` 근거 표기의 구간 — 저장소 소유자 이름은 공개 정보다.
+
+    12-14: 도킹3이 다른 저장소 커밋을 근거로 적으면서 `commit:rh9ak9dnj-svg/global-invoice-api@d935a89`
+    처럼 주소가 아닌 슬러그를 썼다(지시 T-215: 저장소까지 적어라). 이 이름은 이 사이트의
+    공개 저장소 소유자와 같은 값이고 github.com 주소에도 그대로 나오므로,
+    주소 안의 이름과 같이 개인정보로 보지 않는다. 사람 이름·메일·전화 검사는 그대로다.
+    """
+    spans = []
+    for m in re.finditer(r"\bcommit:[A-Za-z0-9._-]+/[A-Za-z0-9._-]+@[0-9a-f]{7,40}\b", text):
+        spans.append((m.start(), m.end()))
+    return spans
+
+
 def _url_spans(text: str):
     """링크(URL) 안쪽 구간 — 숫자 ID·경로를 개인정보로 오인하지 않기 위한 예외 범위.
 
@@ -591,7 +605,7 @@ def check_secrets() -> None:
         except OSError:
             continue
         rel = path.relative_to(ROOT)
-        spans = _self_url_spans(text)
+        spans = _self_url_spans(text) + _commit_slug_spans(text)
         url_spans = _url_spans(text)
         for pattern, label in FORBIDDEN:
             for hit in pattern.finditer(text):
