@@ -160,7 +160,15 @@
       var t = GTF_TIERS[i];
       if (won >= t[0] && won <= t[1]) {
         var next = GTF_TIERS[i + 1];
-        if (!next) return null;
+        if (!next) {
+          // Table ends at 5,999,999. From 6,000,000 the refund switches to 90% of
+          // the VAT rounded down to 100 won, which pays more than the last table
+          // row (₩480,000 at 5,999,999 → ₩490,900 at 6,000,000). Returning null
+          // here hid a ₩10,900 jump from the tip box, so it is offered explicitly.
+          var big = estimateRefund(6000000);
+          if (big <= current) return null;
+          return { from: 6000000, refund: big, gap: 6000000 - won, gain: big - current, claimAt: 'counter' };
+        }
         if (next[2] <= current) return null;
         return { from: next[0], refund: next[2], gap: next[0] - won, gain: next[2] - current };
       }
