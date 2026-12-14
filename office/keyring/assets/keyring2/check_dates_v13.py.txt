@@ -1,0 +1,97 @@
+#!/usr/bin/env python3
+"""부가세신고준비_대사시트 — A열 날짜 형식 자동 검사 (v1.3, 2026-12-14)
+
+구매자가 ①시트 A열(월)에 날짜를 어떤 형식으로 넣어도 ①월별 집계·③월 경계 대사가
+0원이 되지 않는지 6가지 입력 형식으로 확인한다.
+
+사용법:
+    python3 check_dates_v13.py 부가세신고준비_대사시트_v1.3_빈양식.xlsx
+
+필요: openpyxl, LibreOffice(soffice). 재계산은 soffice --headless 로 한다.
+종료코드: 0 = 전부 통과, 1 = 실패 있음
+"""
+import datetime
+import os
+import shutil
+import subprocess
+import sys
+import tempfile
+
+import openpyxl
+
+EXPECT = 50000
+CASES = [
+    ("실제 날짜 서식", datetime.date(2026, 7, 3), None, None),
+    ("텍스트 2026-07-03", None, "2026-07-03", None),
+    ("텍스트 2026.07.03", None, "2026.07.03", None),
+    ("텍스트 2026. 7. 3.", None, "2026. 7. 3.", None),
+    ("텍스트 2026/7/3", None, "2026/7/3", None),
+    ("A 공란 + C 거래일만", "EMPTY", None, datetime.date(2026, 7, 3)),
+]
+
+
+def recalc(path):
+    out = tempfile.mkdtemp(prefix="k2chk_")
+    subprocess.run(["soffice", "--headless", "--norestore", "--convert-to", "xlsx",
+                    "--outdir", out, path], check=True,
+                   stdout=subprocess.PIPE, stderr=subprocess.PIPE)
+    return os.path.join(out, os.path.basename(path))
+
+
+def make_case_file(src, dst):
+    wb = openpyxl.load_workbook(src)
+    ws = wb["1_매출매입입력"]
+    for r in range(5, 201):
+        for c in range(1, 11):
+            ws.cell(row=r, column=c).value = None
+    ws["J3"] = 2026
+    for i, (_name, a_date, a_text, c_date) in enumerate(CASES):
+        r = 5 + i
+        if a_date not in (None, "EMPTY"):
+            ws.cell(row=r, column=1).value = a_date
+            ws.cell(row=r, column=1).number_format = "yyyy-mm-dd"
+        elif a_text:
+            ws.cell(row=r, column=1).value = a_text
+        if c_date:
+            ws.cell(row=r, column=3).value = c_date
+            ws.cell(row=r, column=3).number_format = "yyyy-mm-dd"
+        ws.cell(row=r, column=2).value = "매출"
+        ws.cell(row=r, column=4).value = "가상%d" % (i + 1)
+        ws.cell(row=r, column=6).value = EXPECT
+        ws.cell(row=r, column=7).value = EXPECT // 10
+        ws.cell(row=r, column=8).value = "세금계산서"
+        ws.cell(row=r, column=9).value = "Y"
+    wb.save(dst)
+
+
+def main(src):
+    tmp = tempfile.mkdtemp(prefix="k2case_")
+    case = os.path.join(tmp, "case6.xlsx")
+    make_case_file(src, case)
+    wb = openpyxl.load_workbook(recalc(case), data_only=True)
+    ws1, ws3 = wb["1_매출매입입력"], wb["3_월경계대사"]
+
+    want = EXPECT * len(CASES)
+    got = ws1["M26"].value          # ① 7월 매출 공급가액
+    vat = ws1["N26"].value
+    row3 = [ws3.cell(row=11, column=c).value for c in range(1, 6)]  # ③ 7월
+    ok1 = got == want
+    ok2 = vat == want // 10
+    ok3 = row3[1] == want and row3[4] == "정상"
+
+    print("입력 형식 6가지:", ", ".join(c[0] for c in CASES))
+    print("① 7월 매출 공급가액 M26 = %s (기대 %s) %s" % (got, want, "PASS" if ok1 else "FAIL"))
+    print("① 7월 매출 부가세   N26 = %s (기대 %s) %s" % (vat, want // 10, "PASS" if ok2 else "FAIL"))
+    print("③ 7월 행 = %s %s" % (row3, "PASS" if ok3 else "FAIL"))
+    print("③ 12개월 판정 = %s" % [ws3.cell(row=r, column=5).value for r in range(5, 17)])
+    bad = [ws3.cell(row=r, column=5).value for r in range(5, 17)].count("입력 누락 의심")
+    print("③ '입력 누락 의심' 건수 = %d %s" % (bad, "PASS" if bad == 0 else "FAIL"))
+    shutil.rmtree(tmp, ignore_errors=True)
+    return 0 if (ok1 and ok2 and ok3 and bad == 0) else 1
+
+
+if __name__ == "__main__":
+    if len(sys.argv) < 2:
+        print(__doc__)
+        sys.exit(2)
+    sys.exit(main(sys.argv[1]))
