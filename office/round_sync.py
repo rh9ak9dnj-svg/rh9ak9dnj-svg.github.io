@@ -15,6 +15,7 @@
 import hashlib
 import json
 import os
+import subprocess
 import sys
 import urllib.request
 from datetime import datetime, timezone, timedelta
@@ -47,23 +48,42 @@ def sha(paths):
     return h.hexdigest()[:16]
 
 
-def selftest():
-    """토큰 셀프테스트 — 회차 시작에 GET /user 로 401 을 즉시 구분한다.
-    (12-08: 401 과 '실행 안 함'을 12시간 동안 구분하지 못했다. 토큰이 없으면 'none'.)"""
-    tok = os.environ.get("HQ_TOKEN") or os.environ.get("GITHUB_TOKEN") or os.environ.get("GH_TOKEN") or ""
-    if not tok:
-        return "none"
+def _env_token_status(tok):
     try:
         req = urllib.request.Request("https://api.github.com/user", headers={
             "Authorization": "Bearer " + tok, "User-Agent": "doking-office-round-sync",
             "Accept": "application/vnd.github+json"})
         with urllib.request.urlopen(req, timeout=8) as res:
-            ok = res.status == 200
-        return "ok" if ok else "401"
+            return "ok" if res.status == 200 else "401"
     except urllib.error.HTTPError as e:
         return "401" if e.code in (401, 403) else "error:%s" % e.code
     except Exception:
         return "error"
+
+
+def _gh_cli_status():
+    """환경변수 토큰과 별개로 gh CLI 가 실제로 인증돼 있는지 본다.
+    (12-14 실측: GH_TOKEN 은 401 인데 `gh api user` 는 200 — 커밋·푸시는 gh 자격증명으로 되고 있었다.
+     그때마다 beat 에 auth=401 이 찍혀 '토큰 실패'와 '작업 안 함'을 다시 섞었다.)"""
+    try:
+        r = subprocess.run(["gh", "api", "user", "--jq", ".login"], capture_output=True, text=True, timeout=10)
+        return "ok" if r.returncode == 0 and r.stdout.strip() else "401"
+    except Exception:
+        return "error"
+
+
+def selftest():
+    """토큰 셀프테스트 — 회차 시작에 GET /user 로 401 을 즉시 구분한다.
+    (12-08: 401 과 '실행 안 함'을 12시간 동안 구분하지 못했다. 토큰이 없으면 'none'.)
+    12-14 보완: 환경변수 토큰이 없거나 401 이어도 gh CLI 로 인증돼 있으면 'ok' — 실제 커밋 경로가 살아 있기 때문이다."""
+    tok = os.environ.get("HQ_TOKEN") or os.environ.get("GITHUB_TOKEN") or os.environ.get("GH_TOKEN") or ""
+    env = _env_token_status(tok) if tok else "none"
+    if env == "ok":
+        return "ok"
+    gh = _gh_cli_status()
+    if gh == "ok":
+        return "ok"
+    return env if env != "none" else gh
 
 
 def main():
