@@ -3,7 +3,7 @@
 - 측정: 2026-12-15 09:36:57 KST · 대상 `https://daily-saving-note.tistory.com`
 - 사이트맵: 전체 73 URL = 데스크톱 글 30 + `/m/` 사본 30 + 고정 페이지
 - 측정 스크립트: `analysis/tistory_audit.py` · 원자료 `analysis/tistory-audit-1215.json`
-- 발행 전 검사기: `analysis/tistory_lint_1215.py` (P0 7항목, exit 2면 발행 금지)
+- 발행 전 검사기: `analysis/tistory_lint_1215.py` (검사 7항목(P0 3·P1 4), exit 2면 발행 금지)
 
 ## 1. 전수 요약 (30/30편)
 
