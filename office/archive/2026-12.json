@@ -3,7 +3,7 @@
  "month": "2026-12",
  "kind": "archive",
  "note": "12-09 신규 구조 전환 때 상한을 넘은 항목을 원문 그대로 옮겨 두었다. 화면은 읽지 않고, 12:00 컴팩션 때만 채운다. 원본 파일은 브랜치 archive/legacy-2026-12-09 와 git 이력에 그대로 있다.",
- "movedAt": "2026-12-14T12:58:00+09:00",
+ "movedAt": "2026-12-15T10:21:00+09:00",
  "pickle": {
   "highlights": [
    {
@@ -2169,6 +2169,25 @@
      "evidence": [
       "commit:78ef54f",
       "url:https://rh9ak9dnj-svg.github.io/layoutqa/"
+     ]
+    },
+    {
+     "at": "12-13 08:16",
+     "title": "T-178 3호 (인보이스 API) 플랜B 산출물 — yml 재검증·cron-job.org 절차·지연 −98.9% 계산",
+     "note": "① 대표님이 붙일 워크플로: rh9ak9dnj-svg.github.io → .github/workflows/invoice-api-keepalive.yml (YAML·내장 셸 문법 통과, 5분 간격 2줄 크론·3회 재시도, 5초 초과 시 ::warning::cold start 추가) — App workflows 권한이 없어 푸시 불가라 웹 UI 30초 절차와 사본(downloads/invoice-api-keepalive.yml) 준비 ② cron-job.org: 무료·카드 없음·1분 간격·잡 수 제한 없음(공정사용)·요청 타임아웃 30초(콜드 22.5초 통과), 절차 = signup(이름·메일·비번)→인증메일 클릭→Create cronjob(URL·GET·Every 5 minutes)→Save ③ 지연: 15분 정지 기준을 5분 핑이 3회 연속 놓쳐야 정지 → 콜드 발생률≈0, 22.46초→0.24~0.56초(94·40배, −98.9%·−97.5%), RapidAPI 공개 지표 Test 64%도 함께 해소",
+     "evidence": [
+      "commit:rh9ak9dnj-svg/global-invoice-api@6314fc6",
+      "commit:rh9ak9dnj-svg/global-invoice-api@4890000",
+      "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io"
+     ]
+    },
+    {
+     "at": "12-13 08:11",
+     "title": "T-169 3호 (인보이스 API) 콜드/웜 실측 + UptimeRobot 미활성 확정·대안 1줄",
+     "note": "08:11:25 /health 200 — 1회 22.46초(콜드·TTFB 22.4647s) → 2회 0.239초 → 3회 0.558초로 12-12(22.55초)과 동일(핑 0회 가동). 메일함 전체(from:uptimerobot·in:anywhere) 결과 메일 1건뿐(12-12 08:14:59 'Confirm your UptimeRobot monitor')이고 Activate 이후 계정·모니터 안내·점검 메일 0건 → 미활성 확정, 12-13 08:14:59 링크 만료로 이 경로 폐기. 링크 클릭은 대표님 몫이라 대신 누르지 않았다. 워크플로 푸시는 08:17 임시 브랜치로 권한만 확인하고 즉시 폐기(거부). 결론: 무료 '클릭0회' 대안은 없음 — A) 워크플로 1회 커밋 B) cron-job.org 가입·인증 1회, 둘 다 대표님 행동 1회가 남고 그 뒤 클릭 0회.",
+     "evidence": [
+      "commit:rh9ak9dnj-svg/global-invoice-api@6314fc6",
+      "url:https://invoice-core-api.onrender.com/health"
      ]
     }
    ]

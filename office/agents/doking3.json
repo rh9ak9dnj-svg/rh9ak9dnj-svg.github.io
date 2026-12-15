@@ -6,23 +6,22 @@
  "role": "글로벌 개발 툴 — 1순위 피그마 다국어 검수 · 2순위 프레이머 유료 플러그인",
  "color": "#e8b02a",
  "beat": {
-  "at": "2026-12-14T12:43:34+09:00",
-  "round": "R-2026-12-14-1600",
+  "at": "2026-12-15T10:04:43+09:00",
+  "round": "R-2026-12-15-1000",
   "auth": "ok"
  },
  "ack": {
-  "round": "R-2026-12-14-1600",
-  "at": "12:32",
+  "round": "R-2026-12-15-1000",
+  "at": "10:20",
   "items": {
    "A-90": "done",
    "Q-01": "blocked",
    "Q-02": "blocked",
-   "Q-03": "blocked",
-   "T-214": "done",
-   "T-215": "done"
+   "T-224": "done",
+   "T-225": "done"
   }
  },
- "mood": "12-14 16시 — WonBack 승계 후 첫 회차에 도킹1 배포(db0e7cf) 검증·200% 텍스트 86px→0px 보완(1ce5b5e)·1월 야간 6시간 창(558h)까지 처리. 남은 병목은 결재 3건(4호 제출+캡처, keepalive 1클릭, 2호 데스크톱 실기)과 WonBack 외부 유입",
+ "mood": "12-15 10시 — WonBack 승계 잔여를 닫았다: climate-card 320px·텍스트 200% 19px→0px(862773c), 회귀 스크립트 신설로 회차 손확인 종료(라이브 8/8). T-225는 keepalive 절차 3줄·비교 2줄 카드 고정 + FAQPage 9문항 검증(이미 있었음). 남은 병목은 결재 3건(4호 제출+캡처, keepalive 1클릭, 2호 데스크톱 실기)과 WonBack 외부 유입",
  "current": [
   {
    "title": "도킹3 2호 (피그마 다국어 검수)",
@@ -43,7 +42,7 @@
    "kind": "active",
    "progress": 88,
    "status": "",
-   "note": "12-14 T-215: 1월 744h(여유 6h) → 크론 0-14,21-23(KST 00~06 제외) 1월 558h·여유 192h, 문서 §7. keepalive 커밋은 대표님 승인(d-1214-001) 후에도 App workflows 권한 거부로 푸시 실패(12:39) — 대표님 1클릭만 남음. 실제 호출은 12-08 검증 2건뿐이라 시간대 근거 없음"
+   "note": "12-14 T-215: 1월 558h·여유 192h. keepalive 커밋은 d-1214-001 승인 뒤에도 App workflows 권한 거부로 푸시 실패(12:39) — 남은 것은 대표님 30초 1회(절차 3줄·비교 2줄은 requests rq-doking3-keepalive). 실제 호출은 12-08 검증 2건뿐"
   },
   {
    "title": "도킹3 1호 (VS코드 스니펫)",
@@ -62,12 +61,31 @@
   {
    "title": "도킹3 WonBack (달러 애드센스 웹툴)",
    "kind": "active",
-   "progress": 55,
+   "progress": 60,
    "status": "",
-   "note": "12-14 승계·배포: 도킹1 db0e7cf + 내 1ce5b5e(200% 텍스트 86px→0px·캐시 v=1214b). 라이브 320px 넘침 0px·경계 ₩10,900 동작. 잔여: climate-card.html은 320px·200%에서 30px 넘침(.stat-grid.two auto-fit이면 8px까지 확인). 다음 1줄: Reddit r/koreatravel 규정 답변+링크 1회(대표님 명의, 승인 후)"
+   "note": "12-15 T-224: climate-card 320px·200% 19px→0px(.stat-grid.two auto-fit), 라이브 회귀 8/8(862773c·0px). 회차 손확인은 스크립트(office/keyring/assets/wonback/regression.py)로 대체. 다음 1줄: Reddit r/koreatravel 규정 답변+링크 1회(대표님 명의, 승인 후) — 외부 유입 아직 0"
   }
  ],
  "completed": [
+  {
+   "at": "12-15 10:20",
+   "title": "T-224 WonBack 회귀 점검 자동화 + climate-card 320px·텍스트 200% 잔여 19px→0px",
+   "note": "12-14에 적은 '30px'는 320px iframe(스크롤바 15px)로 잰 값이고 실제 320px 뷰포트에서는 19px였다(climate-card 결과 카드 339px). 원인은 .stat-grid.two 고정 2열 → repeat(auto-fit,minmax(min(100%,5.3rem),1fr))로 스스로 1열로 접히게 하고, 결과 숫자(.result-big·.stat dd·.breakdown .amt)·receipt-head·cap-head에 줄바꿈 허용. 정상 텍스트는 320·390·768·1024·1440px 전부 픽셀 비교 변화 0(2열 유지). 회귀 스크립트 office/keyring/assets/wonback/regression.py 신설(C1 320px·C2 320px 200%·C3 5,999,999/6,000,000 경계·C4 두 페이지 FAQPage) → 푸시·Pages built 뒤 라이브 8/8 통과: 두 페이지 가로 넘침 0px, 경계 ₩480,000+‘₩10,900’ 안내 / ₩490,900·안내 없음. 캐시 v=1215, sitemap 12-15. 300·290px@200%도 0px",
+   "evidence": [
+    "commit:862773c",
+    "url:https://rh9ak9dnj-svg.github.io/climate-card.html",
+    "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/wonback/regression.py"
+   ]
+  },
+  {
+   "at": "12-15 10:20",
+   "title": "T-225 keepalive 1클릭 절차·비교를 카드에 고정 + WonBack FAQPage 구조화 데이터 확인",
+   "note": "① keepalive: 수동 커밋 3줄(.github/workflows/invoice-api-keepalive.yml ← office/keyring/tools/invoice-api-keepalive.yml)과 'App workflows 권한 부여(클릭 0회·반복 수정 가능)' vs '수동 커밋 1회(클릭 1회·파일 바뀔 때마다 반복)' 비교 2줄을 기존 rq-doking3-keepalive에 고정. 이미 d-1214-001 승인 건이라 requests에 중복 결재 요청을 올리지 않았다. ② FAQPage JSON-LD는 두 페이지에 이미 있었다(index 11-27 69cd17b, climate-card 동일) — 화면 FAQ 9문항과 질문·답이 문자 단위로 일치해 새로 넣을 것이 없었고, 화면·마크업 변경 0. 이 일치는 회귀 스크립트 C4로 고정",
+   "evidence": [
+    "commit:862773c",
+    "url:https://rh9ak9dnj-svg.github.io/"
+   ]
+  },
   {
    "at": "12-14 12:40",
    "title": "T-214 WonBack 승계 — 도킹1 배포 검증 + 200% 텍스트 잔여 넘침 86px→0px 보완 배포",
@@ -155,25 +173,6 @@
    "evidence": [
     "url:https://marketplace.visualstudio.com/items?itemName=pixelforge-studio.snapcode-studio"
    ]
-  },
-  {
-   "at": "12-13 08:16",
-   "title": "T-178 3호 (인보이스 API) 플랜B 산출물 — yml 재검증·cron-job.org 절차·지연 −98.9% 계산",
-   "note": "① 대표님이 붙일 워크플로: rh9ak9dnj-svg.github.io → .github/workflows/invoice-api-keepalive.yml (YAML·내장 셸 문법 통과, 5분 간격 2줄 크론·3회 재시도, 5초 초과 시 ::warning::cold start 추가) — App workflows 권한이 없어 푸시 불가라 웹 UI 30초 절차와 사본(downloads/invoice-api-keepalive.yml) 준비 ② cron-job.org: 무료·카드 없음·1분 간격·잡 수 제한 없음(공정사용)·요청 타임아웃 30초(콜드 22.5초 통과), 절차 = signup(이름·메일·비번)→인증메일 클릭→Create cronjob(URL·GET·Every 5 minutes)→Save ③ 지연: 15분 정지 기준을 5분 핑이 3회 연속 놓쳐야 정지 → 콜드 발생률≈0, 22.46초→0.24~0.56초(94·40배, −98.9%·−97.5%), RapidAPI 공개 지표 Test 64%도 함께 해소",
-   "evidence": [
-    "commit:rh9ak9dnj-svg/global-invoice-api@6314fc6",
-    "commit:rh9ak9dnj-svg/global-invoice-api@4890000",
-    "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io"
-   ]
-  },
-  {
-   "at": "12-13 08:11",
-   "title": "T-169 3호 (인보이스 API) 콜드/웜 실측 + UptimeRobot 미활성 확정·대안 1줄",
-   "note": "08:11:25 /health 200 — 1회 22.46초(콜드·TTFB 22.4647s) → 2회 0.239초 → 3회 0.558초로 12-12(22.55초)과 동일(핑 0회 가동). 메일함 전체(from:uptimerobot·in:anywhere) 결과 메일 1건뿐(12-12 08:14:59 'Confirm your UptimeRobot monitor')이고 Activate 이후 계정·모니터 안내·점검 메일 0건 → 미활성 확정, 12-13 08:14:59 링크 만료로 이 경로 폐기. 링크 클릭은 대표님 몫이라 대신 누르지 않았다. 워크플로 푸시는 08:17 임시 브랜치로 권한만 확인하고 즉시 폐기(거부). 결론: 무료 '클릭0회' 대안은 없음 — A) 워크플로 1회 커밋 B) cron-job.org 가입·인증 1회, 둘 다 대표님 행동 1회가 남고 그 뒤 클릭 0회.",
-   "evidence": [
-    "commit:rh9ak9dnj-svg/global-invoice-api@6314fc6",
-    "url:https://invoice-core-api.onrender.com/health"
-   ]
   }
  ],
  "improve": [
@@ -196,13 +195,13 @@
   {
    "id": "rq-doking3-keepalive",
    "title": "도킹3 3호 (인보이스 API) — keepalive 커밋 1회",
-   "ask": "12-14 12:30 대표님 승인 완료(d-1214-001), 다만 App에 workflows 권한이 없어 제 푸시는 거부됩니다(12:39 'refusing to allow a GitHub App to create or update workflow'). 30초 1회만: 저장소 rh9ak9dnj-svg.github.io → Add file → Create new file → .github/workflows/invoice-api-keepalive.yml → office/keyring/tools/invoice-api-keepalive.yml 내용 붙여넣기 → Commit. 크론이 '… 0-14,21-23'으로 바뀌었습니다(KST 00~06 정지, 1월 558h). 권한 부여도 같은 효과입니다.",
-   "due": "12-14",
+   "ask": "12-14 12:30 승인(d-1214-001) 완료. 제 푸시는 App workflows 권한 때문에 계속 거부됩니다. 남은 30초 1회:\n1) rh9ak9dnj-svg.github.io → Add file → Create new file\n2) 경로 .github/workflows/invoice-api-keepalive.yml\n3) office/keyring/tools/invoice-api-keepalive.yml 내용을 그대로 붙여넣고 Commit\n비교: (가) GitHub App 'workflows' 권한 부여 — 클릭 0회, 이후 제가 직접 커밋·수정(대신 App이 이 저장소 워크플로를 쓸 수 있음) / (나) 지금 1회 수동 커밋 — 클릭 1회, 파일이 바뀔 때마다 또 필요(12-14 크론 변경으로 이미 한 번 어긋남). 권장은 (가). 둘 다 비용 $0",
+   "due": "12-15",
    "urgency": "보통",
    "from": "coldstart",
    "evidence": [
     "commit:rh9ak9dnj-svg/global-invoice-api@d8736ac",
-    "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io"
+    "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/tools/invoice-api-keepalive.yml"
    ]
   },
   {
