@@ -1,0 +1,275 @@
+#!/usr/bin/env python3
+# -*- coding: utf-8 -*-
+"""WonBack 회귀 점검 (2026-12-15 신설 · T-224).
+
+왜 만들었나
+-----------
+12-14 회차까지 WonBack 확인을 회차마다 손으로 했다. 도킹1이 라이브에서 md5·320px
+넘침·₩10,900 경계 안내를 직접 재고, 도킹3이 200% 텍스트 넘침(86px → 0px)과
+climate-card.html 의 남은 30px 을 눈으로 확인하는 식이었다. 손 확인은 빠뜨리거나
+숫자를 잘못 옮겨 적기 쉬워서, 세 경우를 한 번에 재는 스크립트로 고정한다.
+
+검사 항목 (모두 통과해야 종료 코드 0)
+------------------------------------
+C1  320px 정상 텍스트  — index.html · climate-card.html 가로 넘침 0px
+C2  320px 텍스트 200%  — 두 페이지 가로 넘침 0px (12-14 잔여 30px 를 닫은 값)
+                          참고로 360·390px @200% 도 함께 출력한다(판정에는 320 만 쓴다)
+C3  세금 환급 경계     — index.html 에서
+                          5,999,999원 → 환급 ₩480,000 + '₩6,000,000'·'₩10,900' 안내
+                          6,000,000원 → 환급 ₩490,900 + 안내 사라짐
+C4  FAQ 구조화 데이터  — index.html · climate-card.html 의 FAQPage JSON-LD 가
+                          각 페이지 화면 FAQ 9문항과 같은 질문·같은 답을 담고 있다
+                          (화면 문구는 바꾸지 않는다)
+
+사용법
+------
+    python3 office/keyring/assets/wonback/regression.py              # 라이브 URL
+    python3 office/keyring/assets/wonback/regression.py --local      # 저장소 파일(file://)
+    python3 office/keyring/assets/wonback/regression.py --json out.json
+
+브라우저: Playwright 의 Chromium 을 쓴다. PATH 의 chromium 계열 실행 파일, 없으면
+Playwright 기본 설치본을 찾고, 그래도 없으면 WONBACK_CHROME=<실행 파일 경로> 로 지정한다.
+(이 작업 환경처럼 공유 라이브러리가 따로 있는 곳은 LD_LIBRARY_PATH 도 함께 넘긴다.)
+
+종료 코드: 0 = 전부 통과, 1 = 실패 있음, 2 = 브라우저를 찾지 못함
+
+'텍스트 200%' 재현: 브라우저·OS 의 큰 글씨 설정을 흉내 내어 html 의 기준 글자 크기를
+16px → 32px 로 올린다(12-14 회차에 라이브를 잴 때 쓴 방법과 같다).
+"""
+from __future__ import annotations
+
+import argparse
+import html
+import json
+import os
+import re
+import shutil
+import sys
+
+LIVE = "https://rh9ak9dnj-svg.github.io/"
+HERE = os.path.dirname(os.path.abspath(__file__))
+# office/keyring/assets/wonback/regression.py → 저장소 루트는 세 단계 위
+REPO = os.path.abspath(os.path.join(HERE, "..", "..", "..", ".."))
+
+WIDTH = 320
+TEXT200 = "32px"
+REFUND_AT_5999999 = "₩480,000"
+REFUND_AT_6000000 = "₩490,900"
+
+
+def find_chrome():
+    env = os.environ.get("WONBACK_CHROME")
+    if env and os.path.exists(env):
+        return env
+    for name in ("chromium", "chromium-browser", "google-chrome", "google-chrome-stable"):
+        path = shutil.which(name)
+        if path:
+            return path
+    # playwright 기본 설치본
+    for base in (
+        os.environ.get("PLAYWRIGHT_BROWSERS_PATH"),
+        os.path.expanduser("~/.cache/ms-playwright"),
+        os.path.join(os.environ.get("HOME", ""), ".cache", "ms-playwright"),
+    ):
+        if not base or not os.path.isdir(base):
+            continue
+        for entry in sorted(os.listdir(base), reverse=True):
+            for rel in (
+                "chrome-linux/headless_shell",
+                "chrome-headless-shell-linux64/chrome-headless-shell",
+                "chrome-linux/chrome",
+            ):
+                cand = os.path.join(base, entry, rel)
+                if os.path.exists(cand):
+                    return cand
+    return None
+
+
+OVERFLOW_JS = """() => {
+  const de = document.documentElement;
+  return { over: de.scrollWidth - de.clientWidth, vw: de.clientWidth, sw: de.scrollWidth };
+}"""
+
+
+def measure(page, url, width, text200):
+    page.set_viewport_size({"width": width, "height": 900})
+    page.goto(url, wait_until="load")
+    page.wait_for_timeout(250)
+    if text200:
+        page.evaluate("(px) => { document.documentElement.style.fontSize = px; }", TEXT200)
+        page.wait_for_timeout(200)
+    return page.evaluate(OVERFLOW_JS)
+
+
+def read_refund(page, amount):
+    """한 영수증 금액을 넣고 (환급 표시, 안내문) 을 읽는다."""
+    field = '#receipts input[aria-label^="Amount on receipt 1"]'
+    page.fill(field, "")
+    page.fill(field, "{:,}".format(amount))
+    page.wait_for_timeout(150)
+    total = page.inner_text("#total-refund").strip()
+    tips = page.eval_on_selector_all(
+        "#breakdown .tip", "els => els.map(e => e.textContent.trim())"
+    )
+    return total, " ".join(tips)
+
+
+def clean_html(text):
+    text = re.sub(r"<[^>]+>", "", text)
+    text = html.unescape(text)
+    return re.sub(r"\s+", " ", text).strip()
+
+
+def visible_faq(markup):
+    """화면 <details> 중 FAQ 만 — 요금표 표(table)를 담은 첫 details 는 제외한다."""
+    out = []
+    for q, a in re.findall(r"<summary>(.*?)</summary>\s*(.*?)\s*</details>", markup, re.S):
+        if "<table" in a:
+            continue
+        out.append((clean_html(q), clean_html(a)))
+    return out
+
+
+def check_faq(markup):
+    blocks = re.findall(r'<script type="application/ld\+json">(.*?)</script>', markup, re.S)
+    faq = None
+    for raw in blocks:
+        try:
+            data = json.loads(raw)
+        except json.JSONDecodeError as exc:
+            return False, "JSON-LD 가 JSON 으로 읽히지 않습니다: %s" % exc
+        nodes = data.get("@graph", [data]) if isinstance(data, dict) else []
+        for node in nodes:
+            if node.get("@type") == "FAQPage":
+                faq = node
+    if not faq:
+        return False, "FAQPage JSON-LD 가 없습니다"
+    items = faq.get("mainEntity") or []
+    page_items = visible_faq(markup)
+    if len(items) != 9:
+        return False, "FAQPage 문항이 %d개입니다(화면 FAQ 9개와 달라야 할 이유 없음)" % len(items)
+    if len(page_items) != len(items):
+        return False, "화면 FAQ %d개 / JSON-LD %d개로 개수가 다릅니다" % (len(page_items), len(items))
+    for i, ((q, a), item) in enumerate(zip(page_items, items), start=1):
+        name = (item.get("name") or "").strip()
+        answer = clean_html(item.get("acceptedAnswer", {}).get("text") or "")
+        if name != q:
+            return False, "%d번 질문이 다릅니다 — 화면: %r / JSON-LD: %r" % (i, q[:60], name[:60])
+        if answer != a:
+            return False, "%d번 답이 다릅니다 — 화면: %r / JSON-LD: %r" % (i, a[:60], answer[:60])
+    return True, "FAQPage 9문항이 화면 FAQ 와 일치"
+
+
+def main():
+    ap = argparse.ArgumentParser(description="WonBack 회귀 점검 (320px / 텍스트 200% / 환급 경계)")
+    ap.add_argument("--local", action="store_true", help="라이브 대신 저장소 파일(file://)로 잰다")
+    ap.add_argument("--url", default=LIVE, help="기준 URL (기본 %s)" % LIVE)
+    ap.add_argument("--json", dest="json_out", help="결과를 JSON 으로 저장할 경로")
+    args = ap.parse_args()
+
+    if args.local:
+        root_url = "file://" + REPO
+        index_url = os.path.join(root_url, "index.html")
+        climate_url = os.path.join(root_url, "climate-card.html")
+    else:
+        base = args.url if args.url.endswith("/") else args.url + "/"
+        root_url = base
+        index_url = base
+        climate_url = base + "climate-card.html"
+
+    chrome = find_chrome()
+    try:
+        from playwright.sync_api import sync_playwright
+    except ImportError:
+        print("✗ playwright 가 없습니다 — pip install playwright", file=sys.stderr)
+        return 2
+    if not chrome:
+        print("✗ Chromium 실행 파일을 찾지 못했습니다 — WONBACK_CHROME 로 지정하세요", file=sys.stderr)
+        return 2
+
+    rows, fails = [], []
+
+    def record(name, ok, detail):
+        rows.append({"check": name, "ok": ok, "detail": detail})
+        if not ok:
+            fails.append("%s — %s" % (name, detail))
+
+    with sync_playwright() as pw:
+        browser = pw.chromium.launch(executable_path=chrome, args=["--no-sandbox"])
+        page = browser.new_page()
+
+        # C1 · 320px 정상 텍스트
+        for label, url in (("index", index_url), ("climate-card", climate_url)):
+            r = measure(page, url, WIDTH, False)
+            record("C1 %s @320px" % label, r["over"] <= 0, "%dpx 넘침 (clientWidth %d)" % (r["over"], r["vw"]))
+
+        # C2 · 320px 텍스트 200% (+ 360·390 참고값)
+        for label, url in (("index", index_url), ("climate-card", climate_url)):
+            r = measure(page, url, WIDTH, True)
+            record("C2 %s @320px 200%%" % label, r["over"] <= 0, "%dpx 넘침 (clientWidth %d)" % (r["over"], r["vw"]))
+            for w in (360, 390):
+                rr = measure(page, url, w, True)
+                rows.append({"check": "참고 %s @%dpx 200%%" % (label, w), "ok": rr["over"] <= 0,
+                             "detail": "%dpx 넘침" % rr["over"]})
+
+        # C3 · 환급 경계 (index.html)
+        page.set_viewport_size({"width": WIDTH, "height": 900})
+        page.goto(index_url, wait_until="load")
+        page.wait_for_timeout(250)
+        check_browser_boundary(page, record)
+
+        # C4 · FAQ 구조화 데이터 (두 페이지 모두)
+        for label, url in (("index", index_url), ("climate-card", climate_url)):
+            markup = fetch_markup(url)
+            ok, detail = check_faq(markup) if markup else (False, "HTML 을 읽지 못했습니다")
+            record("C4 %s FAQPage JSON-LD" % label, ok, detail)
+
+        browser.close()
+
+    passed = len([r for r in rows if r["ok"] and not r["check"].startswith("참고")])
+    total = len([r for r in rows if not r["check"].startswith("참고")])
+    if args.json_out:
+        with open(args.json_out, "w", encoding="utf-8") as fh:
+            json.dump({"ok": not fails, "rows": rows}, fh, ensure_ascii=False, indent=1)
+
+    for row in rows:
+        mark = "✓" if row["ok"] else "✗"
+        print("%s %-28s %s" % (mark, row["check"], row["detail"]))
+    if fails:
+        print("✗ 실패 %d건: %s" % (len(fails), " / ".join(fails)))
+        return 1
+    print("✓ WonBack 회귀 %d/%d 통과 — 320px 넘침 0px · 텍스트 200%% 넘침 0px · 환급 경계 5,999,999→%s / 6,000,000→%s · FAQPage 9문항"
+          % (passed, total, REFUND_AT_5999999, REFUND_AT_6000000))
+    return 0
+
+
+def check_browser_boundary(page, record):
+    """5,999,999 → ₩480,000 + ₩10,900 안내 / 6,000,000 → ₩490,900 + 안내 없음."""
+    for amount, want_refund in ((5999999, REFUND_AT_5999999), (6000000, REFUND_AT_6000000)):
+        total, tip = read_refund(page, amount)
+        label = "C3 경계 %s" % "{:,}".format(amount)
+        if total != want_refund:
+            record(label, False, "환급 %r (기대 %r)" % (total, want_refund))
+            continue
+        if amount == 5999999:
+            ok = "₩10,900" in tip and "₩6,000,000" in tip
+            record(label, ok, "환급 %s · 안내 %s" % (total, ("‘₩10,900’ 포함" if ok else "‘₩10,900’ 없음: %r" % tip[:80])))
+        else:
+            ok = not tip
+            record(label, ok, "환급 %s · 안내 %s" % (total, ("없음" if ok else "남아 있음: %r" % tip[:80])))
+
+
+def fetch_markup(url):
+    """JSON-LD·FAQ 검사용 HTML — 브라우저가 이미 받은 것과 같은 응답을 쓴다."""
+    import urllib.request
+
+    try:
+        with urllib.request.urlopen(url, timeout=30) as resp:
+            return resp.read().decode("utf-8", "replace")
+    except Exception as exc:  # noqa: BLE001 - 실패 사유를 그대로 보여 준다
+        print("  (HTML 조회 실패: %s)" % exc, file=sys.stderr)
+        return ""
+
+
+if __name__ == "__main__":
+    sys.exit(main())
