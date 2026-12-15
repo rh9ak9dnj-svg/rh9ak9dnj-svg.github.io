@@ -90,7 +90,8 @@
    "note": "① Drive `1x8hwH8…` `--replace` 후 재다운로드 md5 0f5e936a 일치(최종 16,347B 58d04801). ② 샵 개설 이메일 1개 회신 대기 상태를 카드에 명시. ③ 포토몬 대형인화 12×12 인화지+무광코팅 4,900원+배송 3,000원=7,900원, 업로드 정상·결제는 회원 로그인. 찍스는 12×12 불가.",
    "evidence": [
     "drive:1x8hwH8GoUHLFWx3KItBoa7rGf5RGv4Wh",
-    "data:repo-doking4/office/keyring/assets/kdp/Etsy_24종_리스팅_초안_2026-12-15.md"
+    "data:repo-doking4/office/keyring/assets/kdp/Etsy_24종_리스팅_초안_2026-12-15.md",
+    "commit:477f16f"
    ]
   },
   {
@@ -99,7 +100,8 @@
    "note": "초안 §4에 유입경로별 표 신설: 검색 4.633 / 광고 3.748(P×0.72−0.50), 12종 3.763/3.028, 장당 계단 61.9% 유지. 12종 초안 신규: ZIP 678,666B 4ad01886 14항목, 제목 131/140, 태그 13(최장 18), 첫문장 151/160.",
    "evidence": [
     "drive:1mxxguktt8yHDXW87QfL1pz6rtEGhOhAH",
-    "drive:1x8hwH8GoUHLFWx3KItBoa7rGf5RGv4Wh"
+    "drive:1x8hwH8GoUHLFWx3KItBoa7rGf5RGv4Wh",
+    "commit:477f16f"
    ]
   },
   {
@@ -109,7 +111,8 @@
    "evidence": [
     "drive:1Vn6VFEDv-I1kC5mcXFXt0b4xlUPGAG3A",
     "drive:1lTa3aAuqDQDkjdYrUOpkbwH_9jAluDPv",
-    "drive:1ppXlKi__rENjHlmnVVbxIadFX6VFbLaM"
+    "drive:1ppXlKi__rENjHlmnVVbxIadFX6VFbLaM",
+    "commit:477f16f"
    ]
   },
   {
@@ -118,7 +121,8 @@
    "note": "제목 131자(140자 이내)·태그 13개(20자 이내)·설명 첫 151자(160자 이내)·$5.90 USD·10슬롯 배치 초안 작성 및 통합본부 Drive 직하 업로드 완료. 스냅스 12×12 무광 5,750원(2,750+배송 3,000) 일치 확인 후 편집기 차단으로 앱 주문 선택 카드 대기.",
    "evidence": [
     "data:office/keyring/assets/kdp/Etsy_24종_리스팅_초안_2026-12-15.md",
-    "drive:1x8hwH8GoUHLFWx3KItBoa7rGf5RGv4Wh"
+    "drive:1x8hwH8GoUHLFWx3KItBoa7rGf5RGv4Wh",
+    "commit:477f16f"
    ]
   },
   {
