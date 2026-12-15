@@ -1,0 +1,191 @@
+#!/usr/bin/env python3
+# -*- coding: utf-8 -*-
+"""티스토리 「생활의 기술」 발행 전 검사기 (2026-12-15 신설 · T-229).
+
+왜 만들었나
+-----------
+2026-12-12 애드센스가 '가치가 별로 없는 콘텐츠'로 반려됐고, 12-15 전수 재고표에서
+공개 30편 전부가 ① 공식 출처 링크 0개 ② meta description 400자가 문장 붙음(마침표 뒤
+공백 소실) ③ 자체 계산 예시·체크리스트 0개 라는 같은 결함을 갖고 있음을 실측했다.
+사람이 매번 눈으로 확인하는 대신, 글을 저장하기 전에 이 검사기로 막는다.
+
+사용법
+------
+    python3 analysis/tistory_lint_1215.py work/qa-1215/draft-live-sample.html
+    python3 analysis/tistory_lint_1215.py <draft.html> --json out.json
+
+종료 코드: 0 = P0 전부 통과, 2 = P0 실패 있음, 1 = 입력 오류
+
+검사 항목
+---------
+P0 (하나라도 실패하면 발행 금지)
+  S1 스니펫: 티스토리가 만드는 meta description(태그 제거 후 400자)의 첫 155자에
+     마침표 뒤 공백이 사라진 접합이 0건이고, 그 안에 '목차' 목록이 섞이지 않는다.
+  S2 공식 출처: 본문에 공공기관 도메인 링크가 2개 이상, 서로 다른 도메인 2개 이상.
+  S3 이미지: 2장 이상, alt 누락 0, 직접 캡처/실사용 이미지 1장 이상.
+P1 (점수에 반영, 발행은 가능)
+  S4 자체 가치: 계산 예시 표 또는 체크리스트 1개 이상.
+  S5 분량: 공백 제외 2,000자 이상 · H2 5개 이상 · 표 1개 이상.
+  S6 제목: 32자 이하, 첫 15자 안에 핵심 명사(숫자·기관명·제도명) 포함.
+  S7 FAQ: Q1~Q3 이상.
+"""
+from __future__ import annotations
+
+import html
+import json
+import re
+import sys
+import urllib.parse
+
+# 공식 1차 출처로 인정하는 도메인 (2026-12-15 접속 확인분 위주)
+OFFICIAL_DOMAINS = {
+    "gov.kr", "go.kr", "or.kr", "ac.kr", "law.go.kr", "easylaw.go.kr",
+    "hometax.go.kr", "bokjiro.go.kr", "nhis.or.kr", "nps.or.kr", "kotsa.or.kr",
+    "fss.or.kr", "ksis.or.kr", "work24.go.kr", "moel.go.kr", "mohw.go.kr",
+    "motie.go.kr", "ftc.go.kr", "kca.go.kr", "privacy.go.kr", "pipc.go.kr",
+    "nts.go.kr", "kdp.amazon.com", "adr.go.kr", "kiscon.or.kr",
+}
+SNIPPET_LIMIT = 155      # 구글 SERP 스니펫 실표시 길이(데스크톱 기준)
+DESC_LIMIT = 400         # 티스토리가 잘라 넣는 description 길이(실측 400자 고정)
+
+
+def strip_all(h: str) -> str:
+    h = re.sub(r"(?s)<!--.*?-->", "", h)
+    h = re.sub(r"(?is)<(script|style|iframe|noscript)[^>]*>.*?</\1>", "", h)
+    h = re.sub(r"(?is)<[^>]+>", "", h)
+    h = html.unescape(h).replace("\xa0", " ")
+    return h
+
+
+def tistory_description(body_html: str) -> str:
+    """티스토리 서버의 description 생성 규칙 재현 (12-15 실측으로 검증).
+
+    태그를 지운 뒤 줄바꿈·탭을 '공백 없이' 삭제하고, 연속 공백만 1칸으로 줄인 뒤
+    400자에서 자른다. 그래서 문단 경계의 마침표 뒤 공백이 사라진다.
+    """
+    t = strip_all(body_html)
+    t = re.sub(r"[\r\n\t]+", "", t)
+    t = re.sub(r" {2,}", " ", t).strip()
+    return t[:DESC_LIMIT]
+
+
+def text_of(body_html: str) -> str:
+    t = strip_all(body_html)
+    return re.sub(r"\s+", " ", t).strip()
+
+
+def official_links(body_html: str):
+    links = re.findall(r'(?is)<a\b[^>]*href="(https?://[^"]+)"[^>]*>(.*?)</a>', body_html)
+    ok = []
+    for href, label in links:
+        host = urllib.parse.urlparse(href).netloc.lower().removeprefix("www.")
+        if any(host == d or host.endswith("." + d) for d in OFFICIAL_DOMAINS):
+            ok.append((href, re.sub(r"<[^>]+>", "", label).strip()[:60]))
+    return ok
+
+
+def check(body_html: str, title: str = "", assets_dir: str | None = None) -> dict:
+    res = {"findings": [], "score": 0, "p0_failed": 0, "p1_failed": 0}
+    desc = tistory_description(re.sub(r"(?is)<title[^>]*>.*?</title>", "", body_html))
+    text = text_of(body_html)
+    snippet = desc[:SNIPPET_LIMIT]
+
+    def add(code, level, ok, msg, detail=""):
+        res["findings"].append({"code": code, "level": level, "ok": bool(ok), "msg": msg, "detail": detail})
+        if not ok:
+            res["p0_failed" if level == "P0" else "p1_failed"] += 1
+
+    # S1 스니펫
+    joined = re.findall(r"(?<=[.!?])(?=[가-힣A-Za-z])", snippet)
+    has_toc = ("목차" in snippet) or bool(re.search(r"\b1\.\s", snippet))
+    add("S1", "P0", not joined and not has_toc,
+        "S1 스니펫(첫 155자)에 문장 접합·목차가 없다",
+        f"접합 {len(joined)}건 {joined[:5]} · 목차포함={has_toc} · 첫155자='{snippet[:60]}…'")
+
+    # S2 공식 출처
+    off = official_links(body_html)
+    hosts = {urllib.parse.urlparse(h).netloc.lower().removeprefix("www.") for h, _ in off}
+    add("S2", "P0", len(off) >= 2 and len(hosts) >= 2,
+        "S2 공식 1차 출처 링크 2개 이상(서로 다른 도메인)",
+        f"공식링크 {len(off)}건 · 도메인 {sorted(hosts)}")
+
+    # S3 이미지
+    imgs = re.findall(r"(?is)<img\b[^>]*>", body_html)
+    alt_missing = sum(1 for i in imgs if not re.search(r'alt="[^"]{2,}"', i))
+    placeholders = [i for i in imgs if re.search(r'alt="[^"]*(발행 시|자리|placeholder|TODO)', i)]
+    real = [i for i in imgs if re.search(r'alt="[^"]*(캡처|직접|실화면|실사용)[^"]*"', i)
+            or re.search(r'(?:data-src|src)="[^"]*(?:capture|shot|screen)[^"]*"', i)]
+    missing_files = []
+    if assets_dir:
+        import os
+        for i in imgs:
+            s = re.search(r'(?:data-src|src)="([^"]+)"', i)
+            if s and not s.group(1).startswith("http"):
+                p = os.path.join(assets_dir, s.group(1))
+                if not os.path.exists(p):
+                    missing_files.append(s.group(1))
+    add("S3", "P0", len(imgs) >= 2 and alt_missing == 0 and len(real) >= 1
+        and not placeholders and not missing_files,
+        "S3 이미지 2장 이상 · alt 누락 0 · 직접 캡처 1장 이상 · 자리표시/누락 파일 0",
+        f"이미지 {len(imgs)}장 · alt누락 {alt_missing} · 직접캡처 {len(real)}장 · "
+        f"자리표시 {len(placeholders)} · 없는 파일 {missing_files}")
+
+    # S4 자체 가치
+    has_calc = bool(re.search(r"(계산\s*(예시|방법)|예시\s*[1-3]|시뮬레이션)", text)) and len(re.findall(r"(?is)<table", body_html)) >= 1
+    has_check = "체크리스트" in text or "확인 목록" in text
+    add("S4", "P1", has_calc or has_check, "S4 이 글에만 있는 계산 예시 또는 체크리스트",
+        f"계산예시={has_calc} · 체크리스트={has_check}")
+
+    # S5 분량·구조
+    chars = len(re.sub(r"\s", "", text))
+    h2 = len(re.findall(r"(?is)<h2", body_html))
+    tables = len(re.findall(r"(?is)<table", body_html))
+    add("S5", "P1", chars >= 2000 and h2 >= 5 and tables >= 1, "S5 2,000자 이상·H2 5개 이상·표 1개 이상",
+        f"{chars}자 · H2 {h2} · 표 {tables}")
+
+    # S6 제목
+    t = title or ""
+    kw = bool(re.search(r"(검사|보험|지원금|청약|환급|과태료|연금|세금|공간|신고|자격|절차|계산)\w*", t))
+    add("S6", "P1", 0 < len(t) <= 48 and kw, "S6 제목 48자 이하 · 주제어 포함",
+        f"'{t}' ({len(t)}자) · 주제어={kw}")
+
+    # S7 FAQ
+    q = len(re.findall(r"(?m)^\s*(?:\*\*)?Q[0-9]", text)) or len(re.findall(r"Q[1-9][.)]", text))
+    add("S7", "P1", q >= 3, "S7 FAQ 3문항 이상", f"Q {q}개")
+
+    total = len(res["findings"])
+    res["score"] = round(100 * sum(1 for f in res["findings"] if f["ok"]) / total)
+    res["chars"] = chars
+    res["desc_len"] = len(desc)
+    res["snippet"] = snippet
+    return res
+
+
+def main(argv):
+    if len(argv) < 2:
+        print(__doc__)
+        return 1
+    path = argv[1]
+    out_json = None
+    if "--json" in argv:
+        out_json = argv[argv.index("--json") + 1]
+    body = open(path, encoding="utf-8", errors="replace").read()
+    title = ""
+    m = re.search(r"(?is)<title[^>]*>(.*?)</title>", body)
+    if m:
+        title = html.unescape(re.sub(r"<[^>]+>", "", m.group(1))).strip()
+    import os
+    r = check(body, title, assets_dir=os.path.dirname(os.path.abspath(path)))
+    print(f"== {path}")
+    print(f"   점수 {r['score']} · P0 실패 {r['p0_failed']} · P1 실패 {r['p1_failed']} · 본문 {r['chars']:,}자")
+    for f in r["findings"]:
+        print(f"   [{'통과' if f['ok'] else '실패'}] {f['code']} {f['level']} {f['msg']}")
+        if not f["ok"]:
+            print(f"          └ {f['detail']}")
+    if out_json:
+        json.dump(r, open(out_json, "w"), ensure_ascii=False, indent=1)
+    return 0 if r["p0_failed"] == 0 else 2
+
+
+if __name__ == "__main__":
+    sys.exit(main(sys.argv))

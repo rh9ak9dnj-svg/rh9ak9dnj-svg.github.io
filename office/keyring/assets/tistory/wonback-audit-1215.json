@@ -1,0 +1,206 @@
+[
+ {
+  "vw": 320,
+  "scrollW": 320,
+  "overflowPx": 0,
+  "gridCols": "75.5938px 75.6094px 75.5938px",
+  "offside": [],
+  "width": 320,
+  "zoom": "100%",
+  "url": "https://{blogId}/"
+ },
+ {
+  "vw": 320,
+  "scrollW": 320,
+  "overflowPx": 0,
+  "gridCols": "117.406px 117.406px",
+  "offside": [],
+  "width": 320,
+  "zoom": "100%",
+  "url": "https://{blogId}/climate-card.html"
+ },
+ {
+  "vw": 320,
+  "scrollW": 320,
+  "overflowPx": 0,
+  "gridCols": "167.625px",
+  "offside": [
+   {
+    "tag": "TABLE",
+    "cls": "",
+    "right": 427
+   },
+   {
+    "tag": "THEAD",
+    "cls": "",
+    "right": 427
+   },
+   {
+    "tag": "TR",
+    "cls": "",
+    "right": 427
+   },
+   {
+    "tag": "TH",
+    "cls": "num",
+    "right": 427
+   },
+   {
+    "tag": "TBODY",
+    "cls": "",
+    "right": 427
+   },
+   {
+    "tag": "TR",
+    "cls": "",
+    "right": 427
+   }
+  ],
+  "width": 320,
+  "zoom": "200%",
+  "url": "https://{blogId}/"
+ },
+ {
+  "vw": 320,
+  "scrollW": 337,
+  "overflowPx": 17,
+  "gridCols": "75.8125px 75.8125px",
+  "offside": [
+   {
+    "tag": "TABLE",
+    "cls": "",
+    "right": 475
+   },
+   {
+    "tag": "THEAD",
+    "cls": "",
+    "right": 475
+   },
+   {
+    "tag": "TR",
+    "cls": "",
+    "right": 475
+   },
+   {
+    "tag": "TH",
+    "cls": "num",
+    "right": 350
+   },
+   {
+    "tag": "TH",
+    "cls": "num",
+    "right": 475
+   },
+   {
+    "tag": "TBODY",
+    "cls": "",
+    "right": 475
+   }
+  ],
+  "width": 320,
+  "zoom": "200%",
+  "url": "https://{blogId}/climate-card.html"
+ },
+ {
+  "vw": 375,
+  "scrollW": 375,
+  "overflowPx": 0,
+  "gridCols": "93.9375px 93.9375px 93.9375px",
+  "offside": [],
+  "width": 375,
+  "zoom": "100%",
+  "url": "https://{blogId}/"
+ },
+ {
+  "vw": 375,
+  "scrollW": 375,
+  "overflowPx": 0,
+  "gridCols": "144.906px 144.906px",
+  "offside": [],
+  "width": 375,
+  "zoom": "100%",
+  "url": "https://{blogId}/climate-card.html"
+ },
+ {
+  "vw": 375,
+  "scrollW": 375,
+  "overflowPx": 0,
+  "gridCols": "222.625px",
+  "offside": [
+   {
+    "tag": "TABLE",
+    "cls": "",
+    "right": 427
+   },
+   {
+    "tag": "THEAD",
+    "cls": "",
+    "right": 427
+   },
+   {
+    "tag": "TR",
+    "cls": "",
+    "right": 427
+   },
+   {
+    "tag": "TH",
+    "cls": "num",
+    "right": 427
+   },
+   {
+    "tag": "TBODY",
+    "cls": "",
+    "right": 427
+   },
+   {
+    "tag": "TR",
+    "cls": "",
+    "right": 427
+   }
+  ],
+  "width": 375,
+  "zoom": "200%",
+  "url": "https://{blogId}/"
+ },
+ {
+  "vw": 375,
+  "scrollW": 375,
+  "overflowPx": 0,
+  "gridCols": "103.312px 103.312px",
+  "offside": [
+   {
+    "tag": "TABLE",
+    "cls": "",
+    "right": 475
+   },
+   {
+    "tag": "THEAD",
+    "cls": "",
+    "right": 475
+   },
+   {
+    "tag": "TR",
+    "cls": "",
+    "right": 475
+   },
+   {
+    "tag": "TH",
+    "cls": "num",
+    "right": 475
+   },
+   {
+    "tag": "TBODY",
+    "cls": "",
+    "right": 475
+   },
+   {
+    "tag": "TR",
+    "cls": "",
+    "right": 475
+   }
+  ],
+  "width": 375,
+  "zoom": "200%",
+  "url": "https://{blogId}/climate-card.html"
+ }
+]

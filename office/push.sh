@@ -78,13 +78,16 @@ ALLOW="^(office/agents/${ID}\.json|office/registry/${ID}\.json|office/keyring/|o
 #    office/keyring/ 은 12-14부터 승계 자산 보관소다 — 도킹3(WonBack)·도킹4(Etsy 24종)가 자기 산출물을 여기에 쓴다.
 #    도킹1은 검수자다 — board·decisions·report·mailfeed·summary 는 검수 산출물이라 늘 허용하고,
 #    회차 발행자이므로 메시지에 '회차'가 있을 때만 round.json·inbox/*.json 을 더 허용한다.
+#    12-15: data.json(도킹1 합본 사본)을 허용 목록에 넣었다. 사무실 화면은 agents/*.json 이 아니라
+#    data.json 을 읽는데, 이 파일이 막혀 있어 check_all 의 '사본이 카드보다 20시간 오래됨(R-1)' 경고를
+#    도킹1이 지울 수 없었다(고칠 수 있는 사람과 써야 하는 사람이 달랐다). 사본은 언제나 카드·보드에서 만든다.
 if [ "$ID" = "doking1" ]; then
-  ALLOW="${ALLOW}|^office/board/|^office/decisions/|^office/report/|^office/registry/mailfeed\.json$|^office/summary\.json$|^office/[a-z_]+\.py$|^office/push\.sh$"
+  ALLOW="${ALLOW}|^office/board/|^office/decisions/|^office/report/|^office/registry/mailfeed\.json$|^office/summary\.json$|^office/data\.json$|^office/[a-z_]+\.py$|^office/push\.sh$"
   if printf '%s' "$MSG" | grep -q "회차"; then
     ALLOW="${ALLOW}|^office/round\.json$|^office/inbox/[a-z0-9]+\.json$"
   fi
 fi
-BAD="$(git status --porcelain | awk '{print $NF}' | grep -v -E "$ALLOW" || true)"
+BAD="$(git -c core.quotePath=false status --porcelain | sed 's/^...//' | grep -v -E "$ALLOW" || true)"
 if [ -n "$BAD" ]; then
   echo "✗ 내 파일이 아닌 변경이 작업 트리에 있습니다:" >&2
   echo "$BAD" | sed 's/^/   /' >&2

@@ -620,6 +620,17 @@ def check_secrets() -> None:
                 # 오히려 개인 메일 노출을 막는 값이다(키링2가 이 주소로 교정).
                 if label == "이메일 주소" and hit.group(0).endswith("@users.noreply.github.com"):
                     continue
+                # 주민등록번호 형태는 앞 6자리가 실제 날짜(YYMMDD)일 때만 인정한다.
+                # 12-15: KDP A+ 콘텐츠 ID(1797221022295)의 7번째 자리가 우연히 1이라
+                #        영구 '검사 실패'가 됐다. 실수치는 늘 유효한 생년월일을 갖는다.
+                if label == "주민등록번호 형태":
+                    d6 = re.sub(r"\D", "", hit.group(0))[:6]
+                    try:
+                        mm, dd = int(d6[2:4]), int(d6[4:6])
+                    except (ValueError, IndexError):
+                        mm = dd = 0
+                    if not (1 <= mm <= 12 and 1 <= dd <= 31):
+                        continue
                 if label == "계정 식별자" and any(a <= hit.start() and hit.end() <= b for a, b in spans):
                     continue
                 line = text[: hit.start()].count("\n") + 1

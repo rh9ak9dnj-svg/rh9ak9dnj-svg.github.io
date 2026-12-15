@@ -1,0 +1,290 @@
+{
+ "320": {
+  "vw": 320,
+  "scrollW": 320,
+  "bodyScrollW": 320,
+  "hScroll": false,
+  "links": [
+   {
+    "t": "🛒 오늘의 추천템 · 창문 틈막이 문풍지 3m 7,900원",
+    "href": "https://link.coupang.com/a/js8AhfJEOa",
+    "x": 15,
+    "w": 290,
+    "h": 96,
+    "y": 407,
+    "overflow": false
+   },
+   {
+    "t": "🔥 어제 추천템 · 샤오미 공기청정기4 컴팩트",
+    "href": "https://link.coupang.com/a/joalbBonCK",
+    "x": 15,
+    "w": 290,
+    "h": 84,
+    "y": 517,
+    "overflow": false
+   },
+   {
+    "t": "🔥 지난 추천템 · 필립스 핸디형 스팀다리미 1000 56% 28,400원",
+    "href": "https://link.coupang.com/a/jmuNPQvLSS",
+    "x": 15,
+    "w": 290,
+    "h": 96,
+    "y": 615,
+    "overflow": false
+   },
+   {
+    "t": "📦 이전 추천템 · 한일의료기 탄소매트 전기요 65% 28,900원",
+    "href": "https://link.coupang.com/a/jkyFAgghYy",
+    "x": 15,
+    "w": 290,
+    "h": 96,
+    "y": 725,
+    "overflow": false
+   },
+   {
+    "t": "💰 생활 지원금 · 절약 정보 모음 (티스토리)",
+    "href": "https://daily-saving-note.tistory.com/",
+    "x": 15,
+    "w": 290,
+    "h": 56,
+    "y": 835,
+    "overflow": false
+   },
+   {
+    "t": "✈️ 도킹노트 여행 · 일상 기록 (네이버 블로그)",
+    "href": "https://blog.naver.com/{blogId}",
+    "x": 15,
+    "w": 290,
+    "h": 56,
+    "y": 905,
+    "overflow": false
+   }
+  ],
+  "overflowing": [
+   {
+    "tag": "DIV",
+    "cls": "absolute top-[-50px] z-0 h-40 w-12 rotat",
+    "sw": 48,
+    "cw": 48,
+    "right": 409
+   }
+  ],
+  "width": 320
+ },
+ "360": {
+  "vw": 360,
+  "scrollW": 360,
+  "bodyScrollW": 360,
+  "hScroll": false,
+  "links": [
+   {
+    "t": "🛒 오늘의 추천템 · 창문 틈막이 문풍지 3m 7,900원",
+    "href": "https://link.coupang.com/a/js8AhfJEOa",
+    "x": 15,
+    "w": 330,
+    "h": 96,
+    "y": 407,
+    "overflow": false
+   },
+   {
+    "t": "🔥 어제 추천템 · 샤오미 공기청정기4 컴팩트",
+    "href": "https://link.coupang.com/a/joalbBonCK",
+    "x": 15,
+    "w": 330,
+    "h": 84,
+    "y": 517,
+    "overflow": false
+   },
+   {
+    "t": "🔥 지난 추천템 · 필립스 핸디형 스팀다리미 1000 56% 28,400원",
+    "href": "https://link.coupang.com/a/jmuNPQvLSS",
+    "x": 15,
+    "w": 330,
+    "h": 96,
+    "y": 615,
+    "overflow": false
+   },
+   {
+    "t": "📦 이전 추천템 · 한일의료기 탄소매트 전기요 65% 28,900원",
+    "href": "https://link.coupang.com/a/jkyFAgghYy",
+    "x": 15,
+    "w": 330,
+    "h": 96,
+    "y": 725,
+    "overflow": false
+   },
+   {
+    "t": "💰 생활 지원금 · 절약 정보 모음 (티스토리)",
+    "href": "https://daily-saving-note.tistory.com/",
+    "x": 15,
+    "w": 330,
+    "h": 56,
+    "y": 835,
+    "overflow": false
+   },
+   {
+    "t": "✈️ 도킹노트 여행 · 일상 기록 (네이버 블로그)",
+    "href": "https://blog.naver.com/{blogId}",
+    "x": 15,
+    "w": 330,
+    "h": 56,
+    "y": 905,
+    "overflow": false
+   }
+  ],
+  "overflowing": [
+   {
+    "tag": "DIV",
+    "cls": "absolute top-[-50px] z-0 h-40 w-12 rotat",
+    "sw": 48,
+    "cw": 48,
+    "right": 429
+   }
+  ],
+  "width": 360
+ },
+ "375": {
+  "vw": 375,
+  "scrollW": 375,
+  "bodyScrollW": 375,
+  "hScroll": false,
+  "links": [
+   {
+    "t": "🛒 오늘의 추천템 · 창문 틈막이 문풍지 3m 7,900원",
+    "href": "https://link.coupang.com/a/js8AhfJEOa",
+    "x": 15,
+    "w": 345,
+    "h": 96,
+    "y": 379,
+    "overflow": false
+   },
+   {
+    "t": "🔥 어제 추천템 · 샤오미 공기청정기4 컴팩트",
+    "href": "https://link.coupang.com/a/joalbBonCK",
+    "x": 15,
+    "w": 345,
+    "h": 84,
+    "y": 489,
+    "overflow": false
+   },
+   {
+    "t": "🔥 지난 추천템 · 필립스 핸디형 스팀다리미 1000 56% 28,400원",
+    "href": "https://link.coupang.com/a/jmuNPQvLSS",
+    "x": 15,
+    "w": 345,
+    "h": 96,
+    "y": 587,
+    "overflow": false
+   },
+   {
+    "t": "📦 이전 추천템 · 한일의료기 탄소매트 전기요 65% 28,900원",
+    "href": "https://link.coupang.com/a/jkyFAgghYy",
+    "x": 15,
+    "w": 345,
+    "h": 96,
+    "y": 697,
+    "overflow": false
+   },
+   {
+    "t": "💰 생활 지원금 · 절약 정보 모음 (티스토리)",
+    "href": "https://daily-saving-note.tistory.com/",
+    "x": 15,
+    "w": 345,
+    "h": 56,
+    "y": 807,
+    "overflow": false
+   },
+   {
+    "t": "✈️ 도킹노트 여행 · 일상 기록 (네이버 블로그)",
+    "href": "https://blog.naver.com/{blogId}",
+    "x": 15,
+    "w": 345,
+    "h": 56,
+    "y": 877,
+    "overflow": false
+   }
+  ],
+  "overflowing": [
+   {
+    "tag": "DIV",
+    "cls": "absolute top-[-50px] z-0 h-40 w-12 rotat",
+    "sw": 48,
+    "cw": 48,
+    "right": 437
+   }
+  ],
+  "width": 375
+ },
+ "390": {
+  "vw": 390,
+  "scrollW": 390,
+  "bodyScrollW": 390,
+  "hScroll": false,
+  "links": [
+   {
+    "t": "🛒 오늘의 추천템 · 창문 틈막이 문풍지 3m 7,900원",
+    "href": "https://link.coupang.com/a/js8AhfJEOa",
+    "x": 15,
+    "w": 360,
+    "h": 84,
+    "y": 379,
+    "overflow": false
+   },
+   {
+    "t": "🔥 어제 추천템 · 샤오미 공기청정기4 컴팩트",
+    "href": "https://link.coupang.com/a/joalbBonCK",
+    "x": 15,
+    "w": 360,
+    "h": 84,
+    "y": 477,
+    "overflow": false
+   },
+   {
+    "t": "🔥 지난 추천템 · 필립스 핸디형 스팀다리미 1000 56% 28,400원",
+    "href": "https://link.coupang.com/a/jmuNPQvLSS",
+    "x": 15,
+    "w": 360,
+    "h": 96,
+    "y": 575,
+    "overflow": false
+   },
+   {
+    "t": "📦 이전 추천템 · 한일의료기 탄소매트 전기요 65% 28,900원",
+    "href": "https://link.coupang.com/a/jkyFAgghYy",
+    "x": 15,
+    "w": 360,
+    "h": 96,
+    "y": 685,
+    "overflow": false
+   },
+   {
+    "t": "💰 생활 지원금 · 절약 정보 모음 (티스토리)",
+    "href": "https://daily-saving-note.tistory.com/",
+    "x": 15,
+    "w": 360,
+    "h": 56,
+    "y": 795,
+    "overflow": false
+   },
+   {
+    "t": "✈️ 도킹노트 여행 · 일상 기록 (네이버 블로그)",
+    "href": "https://blog.naver.com/{blogId}",
+    "x": 15,
+    "w": 360,
+    "h": 56,
+    "y": 865,
+    "overflow": false
+   }
+  ],
+  "overflowing": [
+   {
+    "tag": "DIV",
+    "cls": "absolute top-[-50px] z-0 h-40 w-12 rotat",
+    "sw": 48,
+    "cw": 48,
+    "right": 444
+   }
+  ],
+  "width": 390
+ }
+}
