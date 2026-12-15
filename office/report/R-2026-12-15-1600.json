@@ -1,0 +1,170 @@
+{
+ "schema": 1,
+ "kind": "round-report",
+ "round": "R-2026-12-15-1600",
+ "note": "",
+ "at": "2026-12-15T18:44:07+09:00",
+ "summary": {
+  "started": 3,
+  "done": 3,
+  "partial": 0,
+  "noresponse": 1,
+  "total": 4
+ },
+ "rows": [
+  {
+   "id": "doking1",
+   "name": "도킹1",
+   "state": "완료",
+   "started": true,
+   "beat": "2026-12-15T18:30:00+09:00",
+   "auth": "ok",
+   "authRound": "R-2026-12-15-1600",
+   "items": 5,
+   "done": 2,
+   "blocked": 3,
+   "open": 0,
+   "requests": 2,
+   "delivered": 1,
+   "commits": 16,
+   "inboxRead": true
+  },
+  {
+   "id": "doking2",
+   "name": "도킹2",
+   "state": "완료",
+   "started": true,
+   "beat": "2026-12-15T16:19:59+09:00",
+   "auth": "ok",
+   "authRound": "R-2026-12-15-1600",
+   "items": 9,
+   "done": 3,
+   "blocked": 6,
+   "open": 0,
+   "requests": 6,
+   "delivered": 1,
+   "commits": 3,
+   "inboxRead": true
+  },
+  {
+   "id": "doking3",
+   "name": "도킹3",
+   "state": "무응답",
+   "started": false,
+   "beat": "2026-12-15T10:04:43+09:00",
+   "auth": "ok",
+   "authRound": "R-2026-12-15-1000",
+   "items": 4,
+   "done": 0,
+   "blocked": 0,
+   "open": 4,
+   "requests": 3,
+   "delivered": 0,
+   "commits": 3,
+   "inboxRead": false
+  },
+  {
+   "id": "doking4",
+   "name": "도킹4",
+   "state": "완료",
+   "started": true,
+   "beat": "2026-12-15T18:23:22+09:00",
+   "auth": "ok",
+   "authRound": "R-2026-12-15-1600",
+   "items": 4,
+   "done": 2,
+   "blocked": 2,
+   "open": 0,
+   "requests": 5,
+   "delivered": 12,
+   "commits": 6,
+   "inboxRead": true
+  }
+ ],
+ "items": {
+  "A-90": {
+   "title": "회차 시작 확인 — office/agents/doking1.json",
+   "done": 3,
+   "blocked": 0,
+   "none": 1
+  },
+  "Q-01": {
+   "title": "Zentor 콜라보(Jessica) 회신 — 4항목 결정",
+   "done": 0,
+   "blocked": 3,
+   "none": 1
+  },
+  "D-15-002": {
+   "title": "도킹1 결정: 승인실행",
+   "done": 1,
+   "blocked": 0,
+   "none": 0
+  },
+  "T-235": {
+   "title": "애드센스 재신청 1회 준비 — 색인 목록 대조 + 예약 9편 첫 발행 확인",
+   "done": 0,
+   "blocked": 1,
+   "none": 0
+  },
+  "T-236": {
+   "title": "리틀리 관리 화면 렌더 실패 우회 — UTM 4건·썸네일 교체, 실패 시 대표님 1회 카드",
+   "done": 0,
+   "blocked": 1,
+   "none": 0
+  },
+  "Q-02": {
+   "title": "Apify 이의제기 여부 (LinkedIn URL·셀카·오탐 사유)",
+   "done": 0,
+   "blocked": 2,
+   "none": 1
+  },
+  "Q-03": {
+   "title": "검로드 첫 판매용 외부 채널 1건(Dev.to/Indie Hackers)",
+   "done": 0,
+   "blocked": 1,
+   "none": 0
+  },
+  "Q-04": {
+   "title": "스냅퓨즈 종결 방식 확인 (노션 Stripe KRW 연결은 12-11 완료)",
+   "done": 0,
+   "blocked": 1,
+   "none": 0
+  },
+  "Q-05": {
+   "title": "크몽 상품 6건 이미지 19→26장 보강 (T-179) — 재심사 7일 감수 여부",
+   "done": 0,
+   "blocked": 1,
+   "none": 0
+  },
+  "Q-06": {
+   "title": "검로드 소셜 계정 연결 + 프로필 체크리스트 완료(risk review 실마리)",
+   "done": 0,
+   "blocked": 1,
+   "none": 0
+  },
+  "T-231": {
+   "title": "노션 6종 게시 승인 반영 + 공개 페이지 구매조건 문장 6종 전수 확인",
+   "done": 1,
+   "blocked": 0,
+   "none": 0
+  },
+  "T-232": {
+   "title": "Stripe 지급 계정 정합 — 알림이 가리키는 계정 vs 프로필 계정, Past due ",
+   "done": 1,
+   "blocked": 0,
+   "none": 0
+  },
+  "T-233": {
+   "title": "WonBack 200%에서 표 434px → 1열 카드 전환 + 회귀 스크립트에 표 케이스",
+   "done": 0,
+   "blocked": 0,
+   "none": 1
+  },
+  "T-234": {
+   "title": "Etsy 24종 — Drive·저장소 사본 1줄 차이 정리, 샵 개설 이메일·스냅스 주문 ",
+   "done": 1,
+   "blocked": 0,
+   "none": 0
+  }
+ }
+}

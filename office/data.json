@@ -3,11 +3,11 @@
  "meta": {
   "officeName": "도킹s 사무실",
   "dept": "pickle",
-  "updatedAt": "2026-12-15T11:07:43+09:00",
+  "updatedAt": "2026-12-15T18:45:00+09:00",
   "updatedBy": "도킹1",
   "connectedCount": 4,
   "totalCount": 4,
-  "activeTasks": 25,
+  "activeTasks": 27,
   "notice": "공개 페이지만 담당합니다. 계정·개인정보는 이 파일에 넣지 않고 통합본부 문서 링크로만 연결합니다. 12-14부터 도킹 1·2·3·4 4인 단일 사무실입니다.",
   "todayPoints": 0,
   "todayPointsNote": "12-15 08:34 마감 — 네이버 영수증 캡차 5일 연속으로 알라딘·네이버페이·지마켓 모두 +0원. 마지막 실측 12-07 +4,559원(알라딘 2,000·네이버페이 1,049·지마켓 10·램프데이 1,500)",
@@ -76,7 +76,7 @@
    "title": "티스토리 애드센스 재심사 — 보강 2편 + 재신청 1회",
    "detail": "12-15 대표님 승인. 실행: 공개 글 37번 보강(검사기 29점→100점·공식 출처 4·직접 캡처 1·계산표·체크리스트·alt 4/4), 소개 페이지 광고·제휴 문구 정정, 예약 9편 전부 보강(12-16~12-24), 모바일웹 자동 연결 해제. 리틀리 UTM·썸네일은 관리 화면 렌더 실패로 미실행.",
    "copyPrompt": "티스토리 애드센스가 '가치가 별로 없는 콘텐츠'로 반려됐어. 공개 글 중 2편을 공식 출처랑 실제 화면, 계산 예시로 보강하고 소개 페이지에 작성자와 검증 방법을 넣은 다음 재심사를 한 번만 넣을게. 공개 글이 바뀌니까 먼저 승인해줘.",
-   "status": "승인 완료 · 실행"
+   "status": "승인 완료 · 실행(4건 라이브 확인) / 리틀리 UTM·썸네일만 대표님 3분 작업 대기"
   },
   {
    "id": "pa-busan-1214",
@@ -136,7 +136,7 @@
    "title": "A+ 재제출 4건 (Word Search 밴드 v2·Book #3 신규·Book #1·Kakuro·5칸 확장)",
    "detail": "① Word Search 모듈3 밴드 v2 교체(내용 57.1%) ② Book #3 5모듈 신규 ③ Book #1·Kakuro 12-11 준비분 재제출 ④ 5권 모듈5를 5칸(100/47/48/48/120)으로 확장. ②③④를 묶어 제출하면 재제출 횟수가 줄어듭니다. 비용 0원, 공개 콘텐츠 추가라 위험은 없습니다.",
    "copyPrompt": "KDP A+를 네 가지로 정리했어 — 워드서치 밴드 교체, Book #3 신규 5모듈, Book #1·카쿠로 재제출, 5권 5칸 확장. 비용은 0원이고 공개 화면만 바뀌어. 묶어서 한 번에 제출해도 될까?",
-   "status": "승인 완료 · 실행(12-14 A+ 5건 Approved → 12-15 라이브 5권 확인)"
+   "status": "승인 완료 · 12-15 라이브 확인(5권 A+)"
   },
   {
    "id": "pa-d4-cfproof",
@@ -146,7 +146,7 @@
    "title": "CF 포트폴리오 소유 증명 표기 (사용자 ID 53)",
    "detail": "CF 신청 확인 메일이 '제출한 포트폴리오가 본인 것임을 확인하려면 이메일 또는 사용자 ID 끝 2자리를 포트폴리오에 보이게 하라'고 안내했는데, 공개 페이지(cf-portfolio)에 둘 다 없습니다. 가장 노출이 작은 방법은 하단에 'Creative Fabrica designer ID 53' 한 줄 추가입니다. 입점 심사가 11일째 멈춘 원인 후보입니다.",
    "copyPrompt": "CF에서 포트폴리오가 내 것인지 확인하려고 사용자 ID 끝 두 자리를 페이지에 보이게 해달래. 공개 포트폴리오 하단에 'Creative Fabrica designer ID 53' 한 줄만 넣을게. 공개 페이지가 바뀌니까 승인해줘.",
-   "status": "승인 완료 · 표기 확인(라이브 footer `ending in 53` 12-15 재확인)"
+   "status": "승인 완료 · 라이브 확인(포트폴리오 표기)"
   },
   {
    "id": "pa-d4-cfmail",
@@ -156,7 +156,27 @@
    "title": "CF 입점 심사 상태 확인 메일 발송",
    "detail": "CF 지원팀에 보낼 상태 확인 메일 1통 초안이 완료됐습니다. ① 신청일(2026-12-03) ② 계정 인증이 승인 전 필요한지 ③ 프리뷰 5장+2단 대표이미지 준비 완료를 담았습니다. 발송 계정은 대표님 Gmail 기본 연결 계정입니다. 승인하면 그대로 보내고 답장을 반영합니다.",
    "copyPrompt": "CF 지원팀에 입점 심사 상태를 묻는 메일 초안을 만들었어. 신청일이랑 준비 완료된 자료, 계정 인증이 먼저 필요한지 묻는 내용이야. 네 메일로 나가니까 문안 보여주고 승인받은 다음 보낼게.",
-   "status": "승인 완료 · 발송 대기(초안 그대로 — T-227)"
+   "status": "승인 완료 · 미발송(임시보관함) — 12일째 회신 없음"
+  },
+  {
+   "id": "pa-d2-stripe",
+   "owner": "도킹2",
+   "urgency": "긴급",
+   "due": "12-16 10:00",
+   "title": "Stripe 지급 계정 세 번째 ID 확인 — 끝 1VQ4 / 7C2Y / SM8f",
+   "detail": "12-15 18:03 알림이 가리키는 계정(끝 1VQ4)이 12-13 알림의 옛 미국 계정(SM8f)도, 12-11 재온보딩한 한국 계정(7C2Y)도 아닙니다. 지원팀은 13:57에 '옛 계정 리마인더'라며 티켓을 닫았는데 4시간 뒤 다른 계정으로 같은 알림이 왔습니다. 노션 7종이 게시됐으니 첫 판매 전에 지급 계정이 맞아야 돈이 들어옵니다. 화면 확인은 도킹2가 하고, 1VQ4가 붙어 있으면 계정 변경에 대표님 1회 인증이 필요합니다.",
+   "copyPrompt": "노션 지급 계정 알림이 세 번째 계정으로 또 왔어. 지금 프로필에 붙은 계정이 카카오뱅크로 받는 그 계정(끝 4자리)이 맞는지 화면에서 확인해줘. 바꿔야 하면 인증 한 번만 부탁할게.",
+   "status": "확인 대기"
+  },
+  {
+   "id": "pa-d4-etsy-print",
+   "owner": "도킹4",
+   "urgency": "보통",
+   "due": "12-16",
+   "title": "Etsy 실물 컷 인쇄 — 포토몬 12×12 무광 7,900원",
+   "detail": "스냅스 앱 편집기가 막혀(5,750원 주문 불가) 대체 경로를 실측했습니다. 포토몬 대형인화 12×12(30.5cm) 인화지 4,900원 + 배송 3,000원 = 7,900원이고 업로드까지 정상, 결제는 회원 로그인이 필요합니다. 리스팅 첫 슬롯에 실물 사진이 들어갈 자리라 구매자 전환에 직접 닿습니다.",
+   "copyPrompt": "Etsy 첫 슬롯에 넣을 실물 사진을 포토몬에서 12×12 무광으로 7,900원에 인쇄하려고 해. 스냅스가 막혀서 대체 경로야. 결제만 승인해주면 주문하고 도착하면 촬영해서 올릴게.",
+   "status": "승인 대기"
   }
  ],
  "links": {
@@ -207,7 +227,7 @@
     "y": 230
    },
    "role": "콘텐츠 · 블로그 · 스레드 (1채널 1정체성)",
-   "mood": "12-15 승인 5건 실행 — 공개 글 보강(29점→100점) 반영·소개 문구 정정·예약 9편 전부 보강·모바일웹 302 정리. 리틀리 관리 화면 렌더 실패로 UTM·썸네일만 미완.",
+   "mood": "12-15 12:12 — 12:00 검수 완료: 도킹2만 무응답(인박스 안읽음·beat 12-14 12:16), 401 0 · 실물 6건 통과 · 스테일 결재 3건 정리 · 지시 5건(T-231~236) 발행",
    "areas": [
     "티스토리 「생활의 기술」 — 생활 행정·지원금 + 하단 실무 도구 퍼널",
     "네이버 「도킹노트」 — 여행·체험단 응모·소재 + 운영·소통 (12-14 승계 · 로그인 차단)",
@@ -265,6 +285,37 @@
     }
    ],
    "completed": [
+    {
+     "at": "12-15 18:30",
+     "title": "12-15 18:30 검수 — 시작 3/4·완료 2/4·미이행 1·무응답 1(도킹3)·401 0, 실물 8건 대조(통과 7·불일치 1), 지시 6건 발행(R-2026-12-16-1000)",
+     "note": "도킹2 63d25ef 실재·노션 게시 7종(공개 페이지 2종 직접 확인)이나 T-232 근거 ID 2개가 메일함에 없고(404) 18:03 알림이 세 번째 계정(끝 1VQ4)을 가리킨다. 도킹4 16,347B/58d04801·11,347B/69c28d98 Drive=저장소 일치·ZIP 2종 2000×2000 무결·밴드 검사기 폴더모드 exit 0 재현. 도킹3 회귀 8/8 직접 실행·표 내부 넘침 145~380px 재측정. 내 스레드 15:13 라이브.",
+     "evidence": [
+      "data:office/report/R-2026-12-15-1600.json",
+      "data:office/keyring/meetings/2026-12-15-review-1830.md",
+      "url:https://www.threads.com/@doking.note/post/Dg9W8twEmgW",
+      "drive:1GvYTd1KOCtUyzMsCLv55keQSF8WvYrpU"
+     ]
+    },
+    {
+     "at": "12-15 18:33",
+     "title": "T-236 ① 15시 스레드 자동 발행 라이브 확인 — 계량기 동파 글 15:13 게시",
+     "note": "예약 실행은 15:04에 시작했고 공개 글은 15:13 게시(지금도 조회 가능). 본문에 직링크 없음·3~5줄 톤 유지. 리틀리 UTM·썸네일(②)은 관리 화면 렌더 실패로 미실행 — 대표님 3분 작업 카드로 올렸다.",
+     "evidence": [
+      "url:https://www.threads.com/@doking.note/post/Dg9W8twEmgW"
+     ]
+    },
+    {
+     "at": "12-15 12:12",
+     "title": "12-15 12:00 검수 — 집계 3/4 시작·3/4 완료·무응답 1(도킹2)·401 0, 실물 6건 대조, 지시 5건 발행(R-2026-12-15-1600)",
+     "note": "도킹4 A+ 5권 라이브(From the Publisher 전권 + 3·6호 5칸 비교표 100/47/48/48/120)·delivered 7건 id 200/바이트 7/7·Etsy 초안 13,589B 실재·카드 계정 문자열 삭제 확인. 도킹3 WonBack 회귀 스크립트 라이브 8/8 직접 실행(320px·200% 0px). 내 승인 5건은 라이브 재측정(공식 출처 4·alt 4/4·표 6·소개 정정·구글봇 200)으로 확인하고 근거를 live-verify-1215.json으로 남겼다. 예약 9편은 공개 확인 불가로 미확인 표기.",
+     "evidence": [
+      "data:office/keyring/assets/tistory/live-verify-1215.json",
+      "data:office/report/R-2026-12-15-1000.json",
+      "commit:c13db23",
+      "commit:862773c",
+      "url:https://www.amazon.com/dp/B0HTZ9P3NM"
+     ]
+    },
     {
      "at": "12-15 10:57",
      "title": "T-229 승인 5건 실행 — 티스토리 보강·소개 정정·예약 9편 보강·모바일 연결 해제",
@@ -342,40 +393,6 @@
       "drive:1BSiS4fQBGb46MTYRvA-K99-A0r4naVNU",
       "drive:11FS5BpU_aMOgGrq1i7guyBtBVdxtTpqO"
      ]
-    },
-    {
-     "at": "12-12 13:10",
-     "title": "12-12 12:00 검수 — 회차 집계·T-158~T-160 실물 대조·P0 개인정보·검수 9건·16:00 회차 발행",
-     "note": "R-2026-12-12-1000 집계: 시작 7/10·완료 5·미이행 4(도킹1·도킹4·키링1·브이1)·안읽음 1(도킹2)·무응답 0, auth 401 2(도킹1·도킹2)·none 1(키링2). 실물 대조: 9d09d2e·cdcd4f5 실재, 커밋 PNG 4장 바이트와 Drive 검수함 1CC8irr2… 16개 중 4장 일치, T-160 메일은 임시보관함까지 0건(미발송 확인). Drive 키링-하위부서 12-12 신규 0건. 귀속 오류 2건: 키링3 evidence 137f483=키링1 커밋, 키링2 7건 소유계정 작성. 검수 rp73~rp78(키링·브이)·rp79~rp81(도킹2·3·4). 팀 지시 9건 T-162~T-170. 검수기 개선 3건: round_report 이름+공백 귀속(키링2 0→7), check_all이 check_data 실패를 경고로 표시, URL 안 숫자 주민번호 오탐 예외(음성 테스트 통과). Drive 검수문서 2026-12-12-review-1200.md 14,631B 업로드.",
-     "evidence": [
-      "drive:1FnLq8g6uinjmoxWiUAZaRi8ECtz8iYXq",
-      "commit:0c2d999"
-     ]
-    },
-    {
-     "at": "12-11 18:42",
-     "title": "12-11 18:30 검수 — R-2026-12-11-1600 집계·실물 대조·검수 rp65~rp72·12-12 10:00 회차 발행",
-     "note": "시작 7/10·완료 4/10·미이행 6·무응답 0·401 1(도킹2). 도킹4 109caaf의 Drive 13파일 실물 확인(b3_03_band 1940×600·73,757B·149px 여유, cf_preview_1 md5 c259c4ac 일치). 24종 가격은 키링1·브이1 모두 B $5.90으로 한 줄 통일. 키링3 175·185행은 그대로(2회차 연속 미시작). 키링2 v0.9 E14:E21 캐시 실측 확인. check_data 자기주소 예외 처리 후 통과. mailfeed 9건·결정 1건·지시 27건.",
-     "evidence": [
-      "drive:1s3Fvongs6gWPxQhvZi1xBJ1XOLfbC1v3",
-      "commit:1cc52d3"
-     ]
-    },
-    {
-     "at": "12-10 18:30",
-     "title": "12-10 18:30 검수 — R-2026-12-10-1600 집계·산출물 실측·mailfeed·검수 6건·12-11 10:00 회차 발행",
-     "note": "집계 시작 5/10·완료 3/10·미이행 7·무응답 0·401 0. Drive 실측: 키링1 회의록 18,469B(18:08, 카드 delivered 일치·본문 동일), 오늘 신규 Drive는 3건뿐. 키링2 파일 652×488·99,923B 실측. 검수 rp52~rp57(브이1 계산 6건 재현 일치, T-132 '방문형 배제' 오판 정정, 키링3·4 미이행). mailfeed 9건 갱신, 결정 1건(T-120 대표님 직접 복붙 전환). 12-11 10:00 회차 발행·지시 20건.",
-     "evidence": [
-      "commit:2ccbdd8"
-     ]
-    },
-    {
-     "at": "12-10 15:41",
-     "title": "A-115 Etsy 무편집 실사진 확정 반영 — (b) 인쇄 실물 컷 1장 추가",
-     "note": "대표님 12-10 15:35 확정((a)/(b)/(c) 중 (b), 카드 권고안). 결정 기록 decisions/keyring1.jsonl d-1210-002(target rq-keyring1-a115)·keyring3.jsonl d-1210-003(target rq-keyring3-pa20). 키링3 인박스 A-115에 제작 규격(실물 인쇄·자연광·무편집·2000×2000·1번 슬롯·ZIP 재생성), 키링1에는 결재 완료 통보·회의록 표기 갱신 지시. 검수 파이프라인 rp51 '확정'으로 갱신. 게시는 사진 반영 후 12종 $4.90부터.",
-     "evidence": [
-      "commit:4341670"
-     ]
     }
    ],
    "improve": [
@@ -411,7 +428,7 @@
     "y": 230
    },
    "role": "해외 디지털 상품 · B2B 데이터 수집",
-   "mood": "노션 6종 설명 수정분 검토 제출 완료(어제 저장만 된 상태 해소) · T-219 공용자원 분리표 업로드",
+   "mood": "48시간 품질 업데이트 완료 — 크티 36호 1600×1200 썸네일 교체·노션 7종 전부 게시됨(7호 구매조건 정정 제출)·계산기 노션 CTA 연결",
    "areas": [
     "Apify 액터 3종 (계정 비활성 — support 문의·회신 대기)",
     "노션 템플릿 6종+1 심사 (Stripe 한국 정산)",
@@ -432,56 +449,115 @@
      "title": "도킹2 1호 (프롬프트베이스)",
      "kind": "waiting",
      "progress": null,
+     "status": "",
      "note": "14종 전부 Approved · 누적 조회 19회·찜 1·매출 $0(12-07 실측) · 신규 양산 중단·스케줄 정지 유지"
     },
     {
      "title": "도킹2 2호 (노션 마켓·정산)",
      "kind": "waiting",
      "progress": null,
-     "note": "6종 게시 유지 + 7호($17) 초안 8일째 · 분석(12-11 UTC) 6종 노출·다운로드 0 · 프로필 링크 2개 · Stripe KR(acct_1UlOa6CtwcX67C2Y) 지급 계좌 카카오뱅크 KRW 연결·요구사항 0/작업 없음 · 12-13 게시 6종 설명 구매조건(노션=워크스페이스만·14일 환불) 정정 저장"
+     "status": "",
+     "note": "7종 전부 게시됨($17~24, 7호 Freelancer Business OS 포함) · 7호 구매조건 정정·제출 완료(12-15 16:3x) · 분석(12-13 UTC) 첫 보기 2건 · 티켓 5542692 Chaelim 13:57 종결 회신(KR ••••7C2Y 정상)"
     },
     {
      "title": "도킹2 3호 (Apify 데이터 수집)",
      "kind": "waiting",
      "progress": null,
+     "status": "",
      "note": "계정 비활성(disabled) 유지 — 12-09 16:38 support 문의·16:39 자동 답변(LinkedIn·셀카·오탐 사유 요구) 이후 신규 메일 0 · 이의제기 여부는 대표님 결정 대기 · 액터 3종 계속 오프라인"
     },
     {
      "title": "도킹2 10호 (검로드 자체 링크 퍼널)",
      "kind": "active",
      "progress": 90,
-     "note": "30일 조회 106(86→+20)·체크아웃 8건·구매 0·무료 다운로드 0 · 유입 Direct 96·flowdash 8·자사 2, kingsearch-site 0 · 스토어프론트 3섹션 유지 · Discover 재확인 안 함"
+     "status": "",
+     "note": "30일 조회 115(106→+9)·체크아웃 11건·구매 0·무료 다운로드 0 · 유입 Direct 103·flowdash 10·자사 2, kingsearch-site 0 · 스토어프론트 3섹션 유지"
     },
     {
      "title": "도킹2 5호 (청약 리포트)",
      "kind": "routine",
      "progress": null,
+     "status": "",
      "note": "매일 17:30 · 4곳 직배송"
     },
     {
      "title": "도킹2 6호 (경품·체험단)",
      "kind": "routine",
      "progress": null,
-     "note": "매일 14:00 · 02:30 두 회차 (누적 고유 160건·384회차, 당첨 0건)"
+     "status": "",
+     "note": "매일 14:00 · 02:30 두 회차 (12-15 14:00 누적 고유 218건·517회차, 당첨 0건)"
     },
     {
      "title": "도킹2 7호 (크몽·크티 외주)",
      "kind": "active",
-     "progress": 74,
-     "note": "크몽 38건 판매중·#871594 승인 대기 7일째(본문·이미지 수정 금지) · 크티 36종 판매중·AI 36/36·30일 조회 383(+4)·매출 0 · 36호 공개 직링크 ctee.kr/item/store/122324 확보·오타 수정 · 썸네일 800×600(권장 1600×1200) 미달"
+     "progress": 76,
+     "status": "",
+     "note": "크몽 38건 판매중·#871594 승인 대기 8일째(본문·이미지 수정 금지) · 크티 36종 판매중·AI 36/36·30일 조회 398(+15)·Google 유입 1·매출 0 · 36호 조회 3·썸네일 1600×1200 교체 완료(12-15 16:2x)"
     },
     {
      "title": "도킹2 8호 (LaunchLint 브라우저 확장)",
      "kind": "waiting",
      "progress": null,
+     "status": "",
      "note": "LaunchLint 1.0.2 라이브 유지(12-09 업데이트)·97.04KiB·평점 0·사용자 수 이번 미표시(12-11 4명) · 추가 개발 중단 유지"
     }
    ],
    "completed": [
-    "12-14 12:22 T-219 도킹2·도킹4 공용 자원 및 역할 분리표 Drive 업로드 (2,525B)",
-    "12-14 12:20 T-218 노션 게시 6종 설명 수정분 '제출하여 검토 신청' 완료 (공개 페이지 반영 대기)",
-    "12-13 18:0x 노션 게시 6종 설명 구매조건 정정 — Gumroad 번들 오도 문장 제거",
-    "12-13 17:0x 크티 36호 상세 오타 수정 — 4_신고전체체크 → 4_신고전체크"
+    {
+     "at": "12-15 16:3x",
+     "title": "유입 계산기·가이드(retainer-floor) 노션 마켓 CTA 연결 및 sitemap 최신화",
+     "note": "노션 프로필에도 연결된 계산기(/retainer-floor/)와 가이드(/retainer-floor/guide/)에 노션 직접 결제 CTA 2종(Agency Retainer $24·Freelancer $17) 및 @kingsearch 링크 추가, sitemap.xml lastmod 2026-12-15 갱신"
+    },
+    {
+     "at": "12-15 16:3x",
+     "title": "노션 7호(Freelancer Business OS, $17) 게시 확인 및 구매조건 정정 제출",
+     "note": "7종 전부 게시됨 확인. 7호에만 남아 있던 구버전 설명을 1~6호와 동일한 구매조건(노션=워크스페이스만/검로드=엑셀·CSV·블루프린트, 14일 환불)으로 교체 후 검토 신청 완료"
+    },
+    {
+     "at": "12-15 16:2x",
+     "title": "크티 36호(부가세 신고 준비 대사시트) 대표 썸네일 800×600 → 1600×1200 교체",
+     "note": "권장 규격 1600×1200 고해상도 썸네일(ctee/thumb_vat_1600x1200.png) 제작·육안 검수 후 크티 편집 화면 반영·저장, 판매 중·AI 표기·공개 페이지(ctee.kr/item/store/122324) 확인"
+    },
+    {
+     "at": "12-15 12:20",
+     "title": "T-232 Stripe 지급 계정 정합 확인 및 Notion 티켓(5542692) 회신 발송",
+     "note": "프로필 설정('온보딩이 성공적으로 완료되었습니다')에서 연결된 Stripe Express 실계정이 한국 KRW(끝 4자리 7C2Y · 개인/대한민국 · 카카오뱅크 KAKOKR22XXX ••••5899 · 작업/Past due 0건)임을 확인. 12-13 10:37 Stripe 알림은 옛 미국 계정(끝 4자리 SM8f)에 대한 자동 메일이었음. 티켓 5542692 스레드에 재온보딩 완료 내역·설정 화면 캡처를 회신 발송해 자동 종료 예고를 차단하고 옛 계정 정리 여부를 확인 요청함"
+    },
+    {
+     "at": "12-15 12:18",
+     "title": "T-231 노션 6종 게시 승인 반영 및 공개 페이지 구매조건 전수 확인",
+     "note": "12-15 05:54~05:55 게시 승인 메일 6통(단기임대 $19·에이전시 $24·OKR $17·협찬 $22·SaaS $21·레스토랑 $23) 확인. 6종 공개 페이지 전수에서 '마지막 업데이트 오늘', 워크스페이스 복제 안내(노션=워크스페이스만/전체 파일=검로드)·14일 환불·가격 문장 실노출 확인. 프로필→템플릿→구매 버튼→checkout=true(카드·Link·Google Pay)까지 정상 진입 확인(끊긴 기술 지점 없으나 외부 유입 링크가 프로필 2곳뿐인 점이 판매 0의 병목)"
+    },
+    {
+     "at": "12-14 12:22",
+     "title": "T-219 도킹2·도킹4 공용 자원 및 역할 분리표 Drive 업로드 (2,525B)",
+     "note": "Payoneer·Etsy(도킹4)·검로드·노션/Stripe·크몽·크티·대표님 카드 1장 역할 분리, 교차 등록 금지, 결제 장애 당일 공유 규칙 정리 — drive:1PdSutm0GLchPZxE6HmNPu6zbgI5CjXmC"
+    },
+    {
+     "at": "12-14 12:20",
+     "title": "T-218 노션 게시 6종 설명 수정분 '제출하여 검토 신청' 완료 (공개 페이지 반영 대기)",
+     "note": "어제 저장만 돼 있어 6종 전부 '게시 중단된 변경 사항' 상태였음을 확인하고 오늘 12:19~12:20 6종 모두 '제출하여 검토 신청'('템플릿이 제출되었습니다! 빠른 시일 내에 검토하겠습니다.') 완료. 공개 페이지(notion.com/ko/templates/saas-runway-os)는 검토 승인 대기 중으로 아직 구버전 노출(스크린샷 browser/notion-public-page-after-submit-2026-12-14-121948.png)"
+    },
+    {
+     "at": "12-13 18:0x",
+     "title": "노션 게시 6종 설명 구매조건 정정 — Gumroad 번들 오도 문장 제거",
+     "note": "노션 직접 결제($17~24·14일 환불)로 바뀐 뒤에도 'Gumroad로 사면 번들 포함'이 남아 있었다. 6종 전부 '노션=워크스페이스만 / 워크북·매뉴얼·CSV=검로드 판 / 14일 환불'로 교체, 저장 6회 전부 Template saved·Published 유지(심사 재시작 없음). 공개 페이지 반영은 캐시로 미확인"
+    },
+    {
+     "at": "12-13 17:0x",
+     "title": "크티 36호 상세 오타 수정 — 4_신고전체체크 → 4_신고전체크",
+     "note": "공개 상세(ctee.kr/item/store/122324)에 시트명과 다른 오타가 노출. 편집 화면에서 수정·저장 후 관리 목록 판매 중·최근수정 2026.12.13·AI 표기 유지 확인"
+    },
+    {
+     "at": "12-13 16:5x",
+     "title": "사무실 카드 중복 request id 정리 — pa05 2건 분리(pa24 Apify·pa25 스냅퓨즈)",
+     "note": "T-170② 이행. 한 id로 두 결정이 닫히는 문제 제거, check_agent.py 통과"
+    },
+    {
+     "at": "12-11 16:52",
+     "title": "노션 마켓플레이스 Stripe 한국(KRW) 정산 재온보딩 완료",
+     "note": "Notion Chaelim 16:42 리셋 회신 수신 후 OTP 인증 거쳐 KR 프로필(acct_1UlOa6CtwcX67C2Y) 선택·온보딩 완료, 지급 계좌 카카오뱅크(KAKOKR22XXX · ••••5899 · KRW) 연결 확인"
+    }
    ],
    "improve": [
     "12-14 09:48 KB국민카드 유효기한 만료 안내 메일 수신 — 도킹4와 공유하는 대표님 카드 1장 해당 여부 확인 필요",
@@ -516,7 +592,7 @@
     "y": 370
    },
    "role": "글로벌 개발 툴 — 1순위 피그마 다국어 검수 · 2순위 프레이머 유료 플러그인",
-   "mood": "12-14 08:11 Render 실측(4.88/750h)으로 750h 위험 종결 · keepalive를 워크플로 1개로 축소 · 결재 3건 대기",
+   "mood": "12-15 10시 — WonBack 승계 잔여를 닫았다: climate-card 320px·텍스트 200% 19px→0px(862773c), 회귀 스크립트 신설로 회차 손확인 종료(라이브 8/8). T-225는 keepalive 절차 3줄·비교 2줄 카드 고정 + FAQPage 9문항 검증(이미 있었음). 남은 병목은 결재 3건(4호 제출+캡처, keepalive 1클릭, 2호 데스크톱 실기)과 WonBack 외부 유입",
    "areas": [
     "도킹3 1호 (VS코드 스니펫) SnapCode Studio v0.3.3 — 내려받기 133·설치 7·결제 0 (12-13)",
     "도킹3 2호 (피그마 다국어 검수) LocaleProof Pro $19/$29 — plugin id 발급·162/162·클레임 41, 데스크톱 30분 실기 대기",
@@ -534,43 +610,158 @@
      "title": "도킹3 2호 (피그마 다국어 검수)",
      "kind": "waiting",
      "progress": null,
+     "status": "",
      "note": "1순위 · verify 162/162·클레임 41 · 12-13 정정: Figma 공식 문서에 'Review and approval may take up to two weeks' 문구 실재 → 우리 '공식 숫자 없음·2주는 제3자' 주장 폐기(17544b1) · 남은 것 데스크톱 30분 실기·GIF 1개·게시(2FA)"
     },
     {
      "title": "도킹3 4호 (프레이머 유료 플러그인)",
      "kind": "waiting",
      "progress": null,
+     "status": "",
      "note": "12-13 게이트 해소: framer.com/marketplace/?new=plugin → New Plugin 모달 열림·메뉴 Create→Plugin 확인(@dohun-gim) → Creator 신청 철회 · 남은 병목=동작 화면 캡처+제출 승인 · 랜딩은 '미제출'로 정정 · Polar Archive 유지"
     },
     {
      "title": "도킹3 3호 (인보이스 API)",
      "kind": "active",
      "progress": 88,
-     "note": "12-14 대시보드 실측 4.88/750h·서비스 1개 → 750h 초과 위험 종결. keepalive는 워크플로 1개·크론 1줄(3,8,…,58)·cron-job.org 폐기, 12월 예상 428.7h·1월 744/750. 푸시는 App workflows 권한 거부(T-178 사유·12-13 08:17 임시 브랜치 폐기)로 대표님 1회 커밋 대기"
+     "status": "",
+     "note": "12-14 T-215: 1월 558h·여유 192h. keepalive 커밋은 d-1214-001 승인 뒤에도 App workflows 권한 거부로 푸시 실패(12:39) — 남은 것은 대표님 30초 1회(절차 3줄·비교 2줄은 requests rq-doking3-keepalive). 실제 호출은 12-08 검증 2건뿐"
     },
     {
      "title": "도킹3 1호 (VS코드 스니펫)",
      "kind": "active",
      "progress": 70,
+     "status": "",
      "note": "v0.3.3 · 12-13 실측 내려받기 133·설치 7(12-11 6→7)·평점 0·결제 0 · 순위 code screenshot 2/50·screenshot code 1/50 유지 · 12-13 P1 수정(프리셋 id 충돌·테스트 4/10 실패 → 148·8회 연속 통과, e4c81dd) · v0.3.4 업로드는 업로드 경로 미정으로 결재"
     },
     {
      "title": "도킹3 상시 (48시간 주기 제품 퀄리티 업데이트)",
      "kind": "routine",
      "progress": null,
-     "note": "다음 회차 12-15 18:00 · 이번 회차 수정 5건(4호 게이트·랜딩, 2호 심사기간 공식, 3호 크론/750h/AUP, 1호 프리셋 id P1, T-182) · 결재: 4호 제출+캡처, keepalive 1회, 2호 데스크톱 실기"
+     "status": "",
+     "note": "다음 회차 12-15 18:00 · 고정 점검: 매달 20일 Render 무료 사용량(Free Instance Hours ≤ 24×경과일+20h) 1회, 초과 시 창을 20시간/일로 넓힘 · 결재 대기: 4호 제출+캡처, keepalive 1클릭, 2호 데스크톱 실기"
+    },
+    {
+     "title": "도킹3 WonBack (달러 애드센스 웹툴)",
+     "kind": "active",
+     "progress": 60,
+     "status": "",
+     "note": "12-15 T-224: climate-card 320px·200% 19px→0px(.stat-grid.two auto-fit), 라이브 회귀 8/8(862773c·0px). 회차 손확인은 스크립트(office/keyring/assets/wonback/regression.py)로 대체. 다음 1줄: Reddit r/koreatravel 규정 답변+링크 1회(대표님 명의, 승인 후) — 외부 유입 아직 0"
     }
    ],
    "completed": [
-    "12-14 08:15 T-199 3호 (인보이스 API) — keepalive를 워크플로 1개·핑 1경로로 축소 + Render 750h 실수치",
-    "12-14 08:14 T-198 ack 정리 — 인박스 밖 T-178 제거, 사유는 3호 카드로 이관",
-    "12-13 18:24 도킹3 1호 (VS코드 스니펫) P1 — 같은 밀리초 프리셋 id 충돌로 엉뚱한 프리셋이 삭제되던 버그 + 테스트 경쟁 상태",
-    "12-13 18:18 도킹3 2호 (피그마 다국어 검수) Figma 심사기간 정정 — 공식 '최대 2주' 문구 실재"
+    {
+     "at": "12-15 10:20",
+     "title": "T-224 WonBack 회귀 점검 자동화 + climate-card 320px·텍스트 200% 잔여 19px→0px",
+     "note": "12-14에 적은 '30px'는 320px iframe(스크롤바 15px)로 잰 값이고 실제 320px 뷰포트에서는 19px였다(climate-card 결과 카드 339px). 원인은 .stat-grid.two 고정 2열 → repeat(auto-fit,minmax(min(100%,5.3rem),1fr))로 스스로 1열로 접히게 하고, 결과 숫자(.result-big·.stat dd·.breakdown .amt)·receipt-head·cap-head에 줄바꿈 허용. 정상 텍스트는 320·390·768·1024·1440px 전부 픽셀 비교 변화 0(2열 유지). 회귀 스크립트 office/keyring/assets/wonback/regression.py 신설(C1 320px·C2 320px 200%·C3 5,999,999/6,000,000 경계·C4 두 페이지 FAQPage) → 푸시·Pages built 뒤 라이브 8/8 통과: 두 페이지 가로 넘침 0px, 경계 ₩480,000+‘₩10,900’ 안내 / ₩490,900·안내 없음. 캐시 v=1215, sitemap 12-15. 300·290px@200%도 0px",
+     "evidence": [
+      "commit:862773c",
+      "url:https://rh9ak9dnj-svg.github.io/climate-card.html",
+      "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/wonback/regression.py"
+     ]
+    },
+    {
+     "at": "12-15 10:20",
+     "title": "T-225 keepalive 1클릭 절차·비교를 카드에 고정 + WonBack FAQPage 구조화 데이터 확인",
+     "note": "① keepalive: 수동 커밋 3줄(.github/workflows/invoice-api-keepalive.yml ← office/keyring/tools/invoice-api-keepalive.yml)과 'App workflows 권한 부여(클릭 0회·반복 수정 가능)' vs '수동 커밋 1회(클릭 1회·파일 바뀔 때마다 반복)' 비교 2줄을 기존 rq-doking3-keepalive에 고정. 이미 d-1214-001 승인 건이라 requests에 중복 결재 요청을 올리지 않았다. ② FAQPage JSON-LD는 두 페이지에 이미 있었다(index 11-27 69cd17b, climate-card 동일) — 화면 FAQ 9문항과 질문·답이 문자 단위로 일치해 새로 넣을 것이 없었고, 화면·마크업 변경 0. 이 일치는 회귀 스크립트 C4로 고정",
+     "evidence": [
+      "commit:862773c",
+      "url:https://rh9ak9dnj-svg.github.io/"
+     ]
+    },
+    {
+     "at": "12-14 12:40",
+     "title": "T-214 WonBack 승계 — 도킹1 배포 검증 + 200% 텍스트 잔여 넘침 86px→0px 보완 배포",
+     "note": "도킹1 db0e7cf(12:31, Pages built) 라이브 실측: 320px 헤더·문서 넘침 0px, ₩5,999,999에서 '₩1 더 쓰면 ₩490,900(+₩10,900)' 안내, ₩6,000,000에서 ₩490,900·안내 사라짐. 200% 텍스트는 320px 86px·360px 46px·390px 16px 남아 원인 3개(.stat-grid repeat(3,1fr) min-content·h1 단어 39px·partner-card 5px)를 고쳐 320~414px @200% 모두 0px(정상 텍스트 3열 유지). sitemap 루트 lastmod 2026-12-14 확인. 외부 채널: Reddit r/koreatravel 1곳(브이1 자료 A8 사례가 근거, WonBack 전용 조사는 없음)",
+     "evidence": [
+      "commit:1ce5b5e",
+      "commit:db0e7cf",
+      "url:https://rh9ak9dnj-svg.github.io/"
+     ]
+    },
+    {
+     "at": "12-14 12:41",
+     "title": "T-215 evidence 저장소 표기 정정 + 1월 야간 6시간 핑 중단안 + 매달 20일 Render 점검 고정",
+     "note": "카드 evidence 13곳을 commit:owner/repo@hash로 정정(global-invoice-api 5·snapcode-studio·localeproof-pro·framer-layout-qa, 78ef54f는 이 저장소라 해시만). 1월 31일×24h=744h(여유 6h) → 크론 '3,8,…,58 0-14,21-23'(KST 00~06 제외)로 1월 558h·여유 192h·핑 6,696회. 근거 없는 시간대는 실제 호출 2건뿐. 주의: 그 창은 미국 동부 10~16시 → 실제 호출 잡히면 UTC 21~03 창 또는 유료 $7. keepalive-budget.md §7·deploy §9.4·yml 3곳(md5 일치) 반영",
+     "evidence": [
+      "commit:rh9ak9dnj-svg/global-invoice-api@d8736ac",
+      "url:https://render.com/docs/cronjobs"
+     ]
+    },
+    {
+     "at": "12-14 08:15",
+     "title": "T-199 3호 (인보이스 API) — keepalive를 워크플로 1개·핑 1경로로 축소 + Render 750h 실수치",
+     "note": "① 대시보드 실측 12-14 08:12: Free Instance Hours 4.88/750h·Included Services 1/25·카드 없음·$0.00 (12-01~08:12 320.2h 중 가동 1.5%) ② 2개면 1,488h=198%로 16일째 둘 다 정지(2번째가 1h/일만 돌아도 775h 초과) → 무료 웹 서비스 1개 고정 ③ 5분·10분 모두 15분 정지 기준 안이라 가동 744h로 같다 — 쿼터가 아니라 안전여유 문제라 5분 유지 ④ 핑 경로는 GitHub 워크플로 1개만, cron-job.org·UptimeRobot 폐기, 크론 두 줄→한 줄(3,8,13,…,58·정각 회피 유지) ⑤ 12월 예상 428.7h(57.2%)·1월 744/750(여유 6h) → 매달 20일 사용량 점검. 1쪽 docs/keepalive-budget.md, deploy §9.4",
+     "evidence": [
+      "commit:rh9ak9dnj-svg/global-invoice-api@d935a89",
+      "url:https://render.com/docs/free",
+      "shot:browser/render-included-usage-2026-12-14-2026-12-14-081240.png"
+     ]
+    },
+    {
+     "at": "12-14 08:14",
+     "title": "T-198 ack 정리 — 인박스 밖 T-178 제거, 사유는 3호 카드로 이관",
+     "note": "ack.items를 이번 인박스 6건(A-90·Q-01~Q-03·T-198·T-199)만으로 다시 적었다. T-178은 12-12 회차 지시라 이번 인박스에 없는데 blocked로 남아 12-13 18:4x check_all 경고 2건과 검수 표의 '읽고 안 한 사람' 판정을 만들던 원인이다. 사유(GitHub App workflows 권한 거부·12-13 08:17 임시 브랜치 폐기)는 3호 current note로 옮겼다.",
+     "evidence": [
+      "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/agents/doking3.json"
+     ]
+    },
+    {
+     "at": "12-13 18:24",
+     "title": "도킹3 1호 (VS코드 스니펫) P1 — 같은 밀리초 프리셋 id 충돌로 엉뚱한 프리셋이 삭제되던 버그 + 테스트 경쟁 상태",
+     "note": "npm test 10회 중 4회 실패 원인 2건: ① saveTemplate id가 `tpl_${Date.now().toString(36)}`라 같은 밀리초 저장 시 id 충돌(이름 교체 후 직전 id로 삭제하면 실패) → 단조 접미사 + 교체 시 id·createdAt 유지 ② webview ready를 setTimeout 0 한 번만 기다려 부하 시 14건 연쇄 실패 → 5초 폴링. 회귀 테스트 추가 147→148, README·PUBLISHING·CHANGELOG 정합(check:claims 27 PASS). 수정 후 8회 연속 148/148",
+     "evidence": [
+      "commit:rh9ak9dnj-svg/snapcode-studio@e4c81dd"
+     ]
+    },
+    {
+     "at": "12-13 18:18",
+     "title": "도킹3 2호 (피그마 다국어 검수) Figma 심사기간 정정 — 공식 '최대 2주' 문구 실재",
+     "note": "12-11에는 'Figma 도움말은 기간 숫자를 주지 않는다, 2주는 제3자'라고 적었으나 12-13 재확인 결과 공식 문서 Publish classic plugins…에 'Note: Review and approval may take up to two weeks.'가 있다(브이1 12-12 16시 K28). 리스팅 §9를 공식 인용으로 교체하고 '제출일+최대 2주'를 일정으로 명시. verify 162/162·클레임 41 재통과",
+     "evidence": [
+      "commit:rh9ak9dnj-svg/localeproof-pro@17544b1",
+      "url:https://help.figma.com/hc/en-us/articles/360042293394-Publish-classic-plugins-to-the-Figma-Community"
+     ]
+    },
+    {
+     "at": "12-13 18:18",
+     "title": "도킹3 3호 (인보이스 API) keepalive 크론 정각 회피 + Render 750h·AUP 공식 근거",
+     "note": "GitHub 공식: 예약 실행은 정각에 몰려 지연·누락 가능 → 크론을 3/8분으로 어긋나게 변경(downloads·keyring/tools·로컬 .github 동일 md5). Render 무료 750시간은 워크스페이스 합계라 무료 웹 서비스가 2개면 둘 다 월말 정지 위험(미확인 사항으로 기록). AUP에 핑 금지 문장 없음. 18:07 실측 콜드 22.46초·웜 0.22초, 공개 Test 64%→53%",
+     "evidence": [
+      "commit:rh9ak9dnj-svg/global-invoice-api@0eccce0",
+      "url:https://invoice-core-api.onrender.com/health"
+     ]
+    },
+    {
+     "at": "12-13 18:16",
+     "title": "T-182 처리 — T-178 ack done→blocked 정정·yml 사본 저장소 커밋·대표님 행동 3줄표",
+     "note": "① T-178은 '권한 없이 가능한 대안을 실제로 붙여라'였고 푸시가 거부됐으므로 완료가 아니다 → ack를 blocked로 정정(사유: GitHub App workflows 권한 거부, 08:17 임시 브랜치 폐기) ② 대표님 행동은 2줄(A: 워크플로 웹 업로드 30초 / B: cron-job.org 가입·인증 1회)로 좁힌 표를 deploy §9.2에 유지 ③ yml 사본을 office/keyring/tools/invoice-api-keepalive.yml로 커밋 → 파일을 새로 만들 필요 없이 복사만",
+     "evidence": [
+      "commit:rh9ak9dnj-svg/global-invoice-api@0eccce0"
+     ]
+    },
+    {
+     "at": "12-13 18:11",
+     "title": "도킹3 4호 (프레이머 유료 플러그인) 제출 게이트 해소 실측 — Creator 신청 철회",
+     "note": "framer.com/marketplace/?new=plugin 에서 New Plugin 모달(Details·Description·Media·Publish, ZIP Upload·Byline·Tag·Pricing) 열림, 메뉴 Create→Template·Component·Plugin·Vectors·Site·Expert profile 확인(@dohun-gim 로그인). 12-10의 'Creator 메뉴 없음→Become a Creator 신청'을 철회하고 문서 4곳(FRAMER_SUBMISSION·CREATOR_APPLICATION·POLAR_SALES_STATUS·README)과 공개 랜딩의 'publisher account is still being set up'을 '미제출'로 정정. 남은 병목=동작 화면 캡처+제출 승인. 스크린샷 browser/framer-new-plugin-dialog-2026-12-13-2026-12-13-181150.png",
+     "evidence": [
+      "commit:rh9ak9dnj-svg/framer-layout-qa@364adf7",
+      "shot:browser/framer-new-plugin-dialog-2026-12-13-2026-12-13-181150.png"
+     ]
+    },
+    {
+     "at": "12-13 18:06",
+     "title": "도킹3 1호 (VS코드 스니펫) 12-13 실측 — 내려받기 133·설치 7",
+     "note": "갤러리 extensionquery: downloadCount 133(12-11 129)·install 7(공개 페이지 '7 installs')·평점 0·결제 0·v0.3.3. 순위 코드 screenshot 2/50·screenshot code 1/50·code to image 4/50·code image 40/50 그대로. npm test 147·check:claims 27 PASS. 추가 투자 없이 12-23 판정 유지",
+     "evidence": [
+      "url:https://marketplace.visualstudio.com/items?itemName=pixelforge-studio.snapcode-studio"
+     ]
+    }
    ],
    "improve": [
-    "3호: 핑 경로가 1개로 줄어 추적 대상이 하나다 — 붙은 뒤 Actions 실행 로그와 Billing 시간 증가(24h/일)를 같은 회차에 대조한다",
-    "4호: 재실기는 요구하지 않으므로 (나) 썸네일 1장 제출이 대표님 부담이 가장 적다 — 결재 카드의 기본 제안으로 둔다",
-    "2호: 공식 심사 최대 2주 — 제출일+2주 일정 유지, 10일 내 리뷰 요청 문안을 미리 준비한다"
+    "WonBack: 유입 병목은 콘텐츠가 아니라 외부 링크 — 브이1 자료로는 Reddit r/koreatravel 1곳이 가장 값싼 경로(대표님 명의 게시라 승인 후 1회)",
+    "3호: keepalive가 붙으면 첫 회차에 Billing이 하루 18h씩 늘어나는지와 야간 06:03 첫 호출 지연(22.5초)을 같은 표에 기록",
+    "4호: 재실기는 요구하지 않으므로 (나) 썸네일 1장 제출이 대표님 부담이 가장 적다 — 결재 카드의 기본 제안으로 둔다"
    ],
    "hotspot": {
     "x": 27.6,
@@ -600,7 +791,7 @@
     "y": 370
    },
    "role": "KDP 출판 · Creative Fabrica 다작",
-   "mood": "12-14 08:06 Book #2 정정 ZIP Drive 반영(md5 일치) · A+ 밴드 검사기 신설 · 호수 표기 통일",
+   "mood": "12-15 18:2x — T-234 3건 완료(Drive 사본 md5 일치·Etsy 이메일 대기 기록·포토몬 12×12 무광 7,900원 실측) · 48h 실제 수정 4건(Etsy 광고유입 순액·12종 초안 신규·검색 썸네일 판독·A+ 검사기 폴더모드) / 포토몬 인쇄비(승인 5,750원 대비 +2,150원)와 Etsy 샵 이메일 1개 승인·회신 대기",
    "areas": [
     "Word Search — 대형활자 100퍼즐 $13.99",
     "Book #1 — Scissor Skills $9.99",
@@ -620,55 +811,186 @@
      "title": "도킹4 7호 (Book #3 컷앤솔브 미로 · Live B0HVWBVF1F)",
      "kind": "waiting",
      "progress": null,
-     "note": "`Cut, Color & Play!` Book #3 · 106쪽·48미로·$9.99/$3.15 · 12-13 16:11 Live. A+ 5모듈 11종·문안·spec 9행 준비 완료(밴드 57.9%) — KDP 제출은 대표님 결재(Q-07)."
+     "status": "",
+     "note": "`Cut, Color & Play!` Book #3 · 106쪽·48미로·$9.99/$3.15 · 12-13 16:11 Live. 12-14 13:04 A+ 5모듈(11종·5칸 비교표) 신규 제출 당일 Approved · 상세페이지 노출 확인."
     },
     {
      "title": "도킹4 5호 (OGQ 리뷰하는 볼찌 24종)",
      "kind": "done",
      "progress": null,
+     "status": "",
      "note": "스티커 24종 v4. 12-13 18:20 실측: 심사중 1건·판매 0·반려 0(12-11과 동일). 심사 영업일 15일이면 12-30 전후. 승인 시 1,500원, 반려 시 'AI 생성' 전환."
     },
     {
      "title": "도킹4 1호 (Word Search 대형활자 · Live B0HTZ7XBQY)",
      "kind": "waiting",
      "progress": null,
-     "note": "122쪽·100퍼즐·$13.99/$5.32(12-05 Live). A+ 모듈3 밴드 v2(내용 57.1%·md5 617c8b25) 교체 제출 결재 대기(Q-03). Large-print 표기 안 A/B도 대기(Q-04)."
+     "status": "",
+     "note": "122쪽·100퍼즐·$13.99/$5.32(12-05 Live). 12-14 A+ 모듈3 밴드 v2(57.1%)·비교표 5칸·1열 강조 정정 Approved·라이브 반영 확인. Large-print 표기 안 A/B 대기(Q-04)."
     },
     {
      "title": "도킹4 2호 (크리에이티브 패브리카)",
      "kind": "active",
-     "progress": 60,
-     "note": "CF 입점 신청 12-03 접수, 12-14 회신 0. 포트폴리오 소유 증명(ID 끝 2자리 53) 미표기가 지연 원인 후보(Q-06 → Q-05). 패키지 3종(Book #1·#2·#3) 완비."
+     "progress": 65,
+     "status": "",
+     "note": "CF 입점 신청 12-03 접수. 12-14 12:30 라이브 포트폴리오 하단 `ending in 53` 정상 노출 확인(로컬 HEAD와 md5 일치). 상태 확인 메일은 Gmail 임시보관함 검증 완료, 발송 승인 카드 대기(Q-05). 패키지 3종 완비."
     },
     {
      "title": "도킹4 3호 (Book #1 시저스킬 · Live B0HTZ9P3NM)",
      "kind": "waiting",
      "progress": null,
-     "note": "104쪽·47활동·$9.99/$3.15(12-05 Live) · 도킹1 교차검수 P0/P1 0. A+ 재제출(밴드 v2·라벨 통일)은 Q-03 묶음."
+     "status": "",
+     "note": "104쪽·47활동·$9.99/$3.15(12-05 Live). 12-14 A+ 밴드 v2(57.9%)·5칸 비교표·2열 강조 정정·제목 통일 Approved(리비전 1797219923799). 12-15 10:05·10:12 실측으로 3호·6호 모두 상세페이지 라이브 반영 최종 확인."
     },
     {
      "title": "도킹4 4호 (카쿠로 대형활자 · Live B0HTZYS3YX)",
      "kind": "waiting",
      "progress": null,
-     "note": "146쪽·120퍼즐·$12.99/$4.31(12-06 Live). A+ 밴드 59.8% — 한계 60%까지 4px(T-196 측정). band_left(0.58) 재렌더가 다음 후보."
+     "status": "",
+     "note": "146쪽·120퍼즐·$12.99/$4.31(12-06 Live). 12-14 A+ 5칸 비교표·라벨·제목 통일 Approved·라이브 반영 확인(밴드 59.8% 유지)."
     },
     {
      "title": "도킹4 상시 (48시간 책·디자인 품질 점검)",
      "kind": "routine",
      "progress": null,
-     "note": "12-13: Word Search 밴드 v2(57.1%)·Book #3 A+ 11종·CF 패키지 3종·Book #2 FILE_LIST 정정. 12-14: CF 정정본 Drive 반영(T-195)·밴드 검사기(T-196)·표기 통일(T-197)."
+     "status": "",
+     "note": "12-13: 밴드 v2 3종·Book #3 A+ 11종·CF 패키지. 12-14: A+ 5권 일괄 제출·승인. 12-15: Etsy 광고유입 순액($3.748)·12종 초안·썸네일 판독·A+ 밴드검사기 폴더모드 수정(exit 2→0)."
+    },
+    {
+     "title": "도킹4 6호 (Etsy 디지털 패턴 12·24종)",
+     "kind": "active",
+     "progress": 28,
+     "status": "",
+     "note": "12-15 T-234: Drive 사본 통일(16,347B md5 58d04801, 도킹1 지적 1줄 소멸) · 12종 리스팅 초안 신규(제목 131자·태그 13) · 검색 썸네일 판독본 2장(200px에서 24 SEAMLESS 판독) · 실물 인쇄는 포토몬 12×12 무광 7,900원(파일 업로드 정상·결제는 회원 로그인) 승인 대기. 샵 개설용 이메일 1개 회신 대기."
     }
    ],
    "completed": [
-    "12-14 08:06 T-196 A+ 밴드 안전영역 검사기 신설 — 60% 초과면 exit 2, 렌더 스크립트 4곳 게이트",
-    "12-14 08:04 T-197 호수 표기 통일 — 구매자 표기 Book #n 1순위, 내부 번호는 괄호",
-    "12-14 07:55 T-195 Book #2 CF ZIP 정정본을 Drive 2권 폴더에 실제 업로드 — ZIP fbaf899c",
-    "12-13 18:2x Word Search A+ 모듈3 오버레이 가림 확정·재렌더 — 96.8% → 57.1%"
+    {
+     "at": "12-15 18:2x",
+     "title": "T-234 완료 — Drive 사본 통일·Etsy 샵 이메일 대기 기록·대체 인쇄처(포토몬) 실측",
+     "note": "① Drive `1x8hwH8…` `--replace` 후 재다운로드 md5 0f5e936a 일치(최종 16,347B 58d04801). ② 샵 개설 이메일 1개 회신 대기 상태를 카드에 명시. ③ 포토몬 대형인화 12×12 인화지+무광코팅 4,900원+배송 3,000원=7,900원, 업로드 정상·결제는 회원 로그인. 찍스는 12×12 불가.",
+     "evidence": [
+      "drive:1x8hwH8GoUHLFWx3KItBoa7rGf5RGv4Wh",
+      "data:repo-doking4/office/keyring/assets/kdp/Etsy_24종_리스팅_초안_2026-12-15.md",
+      "commit:477f16f"
+     ]
+    },
+    {
+     "at": "12-15 18:2x",
+     "title": "Etsy 수수료식 Offsite Ads 반영 + 12종 리스팅 초안 신규(131자·태그 13)",
+     "note": "초안 §4에 유입경로별 표 신설: 검색 4.633 / 광고 3.748(P×0.72−0.50), 12종 3.763/3.028, 장당 계단 61.9% 유지. 12종 초안 신규: ZIP 678,666B 4ad01886 14항목, 제목 131/140, 태그 13(최장 18), 첫문장 151/160.",
+     "evidence": [
+      "drive:1mxxguktt8yHDXW87QfL1pz6rtEGhOhAH",
+      "drive:1x8hwH8GoUHLFWx3KItBoa7rGf5RGv4Wh",
+      "commit:477f16f"
+     ]
+    },
+    {
+     "at": "12-15 18:2x",
+     "title": "검색 썸네일 판독본 2장 신규 + A+ 밴드 검사기 폴더모드 상시실패 수정",
+     "note": "00-hero-labeled.jpg 24종 341,757B·12종 264,203B(2000×2000) — 200px에서 글자 0→2줄 판독. 리스팅 ZIP 2종 재생성(3,245,097B/2,790,500B). aplus_band_check 폴더모드: 보관본·스크린샷 제외로 work exit 2→0(4/4, 5폴더 9/9).",
+     "evidence": [
+      "drive:1Vn6VFEDv-I1kC5mcXFXt0b4xlUPGAG3A",
+      "drive:1lTa3aAuqDQDkjdYrUOpkbwH_9jAluDPv",
+      "drive:1ppXlKi__rENjHlmnVVbxIadFX6VFbLaM",
+      "commit:477f16f"
+     ]
+    },
+    {
+     "at": "12-15 10:39",
+     "title": "T-228 ② Etsy 24종 B안($5.90) 리스팅 초안 작성 및 통합본부 Drive 업로드",
+     "note": "제목 131자(140자 이내)·태그 13개(20자 이내)·설명 첫 151자(160자 이내)·$5.90 USD·10슬롯 배치 초안 작성 및 통합본부 Drive 직하 업로드 완료. 스냅스 12×12 무광 5,750원(2,750+배송 3,000) 일치 확인 후 편집기 차단으로 앱 주문 선택 카드 대기.",
+     "evidence": [
+      "data:office/keyring/assets/kdp/Etsy_24종_리스팅_초안_2026-12-15.md",
+      "drive:1x8hwH8GoUHLFWx3KItBoa7rGf5RGv4Wh",
+      "commit:477f16f"
+     ]
+    },
+    {
+     "at": "12-15 10:16",
+     "title": "KDP Book #1(3호)·Book #2(6호) A+ 새 리비전 라이브 반영 최종 확인",
+     "note": "12-15 10:05·10:12 상세페이지 실측으로 3호 밴드 v2·alt·5칸 비교표 2열 강조 및 6호 5칸 비교표 3열 강조 정상 반영 확인(5권 전원 최신 A+ 라이브 노출).",
+     "evidence": [
+      "url:https://www.amazon.com/dp/B0HTZ9P3NM",
+      "url:https://www.amazon.com/dp/B0HV3MCJX5"
+     ]
+    },
+    {
+     "at": "12-14 16:15",
+     "title": "T-216 Etsy 24종 승계 — 실물값 재확인 · 수수료 재계산 · 샵 개설 실측",
+     "note": "12-14 11:35 재포장본으로 인수 확인: 패턴 ZIP 1,517,837B·md5 479a8661·26항목, 리스팅 ZIP 2,973,633B·md5 b600ed01·8항목(testzip 통과, 12-09 판 1,517,764B 미사용). 수수료 재계산(리스팅 $0.20·거래 6.5%·한국 결제 6.5%+$0.30): 12종 $4.90 순 $3.763 / 24종 B $5.90 $4.633 / C $8.90 $7.243. 계단은 B 유지(장당 60.2%·총액 1.20배), C 붕괴(장당 90.8%). 손익분기 B 7~12건·C 5~8건(개설비 미확인). 샵 개설 실측: 두 메일함에 Etsy 메일 0건, 로그인 'Check your email and try again' → 계정 없음, 개설은 'Create your account'(이메일·이름·비밀번호) 벽에서 멈춤. 한국=Payoneer 필수(Shop Manager>Finances>Payment settings>Enroll now, 신분증·셀피·주소증명).",
+     "evidence": [
+      "data:office/keyring/assets/kdp/Etsy_수수료_재계산_2026-12-14.md",
+      "drive:1VSPzxdODJ4byZwlPQ_X1BeTXxxBPT0Gs",
+      "data:office/keyring/assets/patterns-24/GeometricDigitalPaper_24SeamlessPatterns_12x12_300dpi_PNG.zip",
+      "data:office/keyring/assets/listing-24/etsy-listing-images-24.zip"
+     ]
+    },
+    {
+     "at": "12-14 16:15",
+     "title": "T-217 delivered 7건 기입 · evidence 저장소 경로 전환 · 새 문서 통합본부 직하",
+     "note": "delivered[] 7건 기입(ZIP 1,208,985B·FILE_LIST 2,482B·md5.txt 520B·aplus_band_check 8,961B·band_gate 1,778B·A+밴드 측정표 6,163B·호수 표기 4,148B — drive ID 포함, 원격 size 대조). data:kdp-project/·data:browser/ 로컬 전용 경로 3건 제거: 문서 3건을 office/keyring/assets/kdp/에 복사해 data:office 경로로 교체(스크린샷은 계정 식별자 노출로 제외). 수수료 표는 통합본부 폴더 직하에 업로드.",
+     "evidence": [
+      "data:office/agents/doking4.json#delivered",
+      "drive:1GK8khdmDRz8TG2g6oiByHf9hROhNQAmv"
+     ]
+    },
+    {
+     "at": "12-14 13:07",
+     "title": "Q-03 · Q-07 KDP A+ 5권 묶음 일괄 제출 및 당일 Approved 완료",
+     "note": "5권(Book #2 B0HV3MCJX5·Word Search B0HTZ7XBQY·Book #1 B0HTZ9P3NM·Kakuro B0HTZYS3YX·Book #3 B0HVWBVF1F 신규) 전부 제출·Approved. 공통 비교표 5칸(100/47/48/48/120, Puzzles or activities) 적용 및 1호·3호 강조 열 카쿠로 오설정 정정·3·4호 제목 통일. 1호·Book #3·4호 라이브 반영 확인, 3호·6호는 24시간 내 재확인.",
+     "evidence": [
+      "data:office/keyring/assets/kdp/A+_5권_묶음_제출_실행_2026-12-14.md"
+     ]
+    },
+    {
+     "at": "12-14 12:30",
+     "title": "Q-06 CF 공개 포트폴리오 소유 증명(ending in 53) 라이브 노출 확인",
+     "note": "rh9ak9dnj-svg.github.io/cf-portfolio/ 브라우저 실측 결과 하단 `Creative Fabrica designer account ending in 53.` 정상 노출·로컬 HEAD(a809912)와 md5 c938a829 일치 확인. Q-05 메일은 Gmail 임시보관함 검증 완료 후 발송 승인 카드 대기.",
+     "evidence": [
+      "data:office/keyring/assets/kdp/CF_포트폴리오_계정표기_라이브확인_2026-12-14.md"
+     ]
+    },
+    {
+     "at": "12-14 08:06",
+     "title": "T-196 A+ 밴드 안전영역 검사기 신설 — 60% 초과면 exit 2, 렌더 스크립트 4곳 게이트",
+     "note": "`tools/aplus_band_check.py`: 내용 bbox x(픽셀+1)/폭이 60%를 넘으면 exit 2. 배경 자동 판정(tol 12)로 Word Search 57.1%·Book #3 57.9%·구 전폭 96.8% 재현. 밴드 PNG 23개 전수 측정표. `band_gate.py`로 A+ 렌더 스크립트 4곳에 게이트 연결.",
+     "evidence": [
+      "data:office/keyring/assets/kdp/aplus_band_check.py",
+      "data:office/keyring/assets/kdp/band_gate.py",
+      "data:office/keyring/assets/kdp/A+밴드_안전영역_측정_2026-12-14.md",
+      "drive:1ppXlKi__rENjHlmnVVbxIadFX6VFbLaM",
+      "drive:1rKd3BeNUCfIxRhrLWFdht5NmuePMQWSB",
+      "commit:2e1ba8e"
+     ]
+    },
+    {
+     "at": "12-14 08:04",
+     "title": "T-197 호수 표기 통일 — 구매자 표기 Book #n 1순위, 내부 번호는 괄호",
+     "note": "한 책이 `7호`·`아마존 책 5호`·`KDP 3권`·`Book 3 of 3`으로 불리던 것을 기준표로 통일(`docs/호수_표기_통일_2026-12-14.md`: 5권 ASIN·쪽·활동·내부번호). 카드·Book #3 A+ 문안·CF 초안 적용. Book #3 문안에 다른 권 페이지 수 0건.",
+     "evidence": [
+      "data:office/keyring/assets/kdp/호수_표기_통일_2026-12-14.md",
+      "data:office/keyring/assets/kdp/06_A+콘텐츠_문안_3권.md",
+      "drive:1Viyw3QffvojXDnIzFD9GXXznPWn-AWji",
+      "commit:2e1ba8e"
+     ]
+    },
+    {
+     "at": "12-14 07:55",
+     "title": "T-195 Book #2 CF ZIP 정정본을 Drive 2권 폴더에 실제 업로드 — ZIP fbaf899c",
+     "note": "12-13 정정본이 Drive에 없어 12-07 판본이 남아 있었다. `KDP_2권_CutAndPaste_106p_2026-12-07`에 같은 파일 ID로 반영. ZIP 1,208,985B·md5 fbaf899c·항목 2(PDF 1,259,121B+FILE_LIST 2,482B)·FILE_LIST md5 afdc61ee·md5.txt 76ee3374로 정정. 내려받아 testzip·md5 재확인.",
+     "evidence": [
+      "drive:1GK8khdmDRz8TG2g6oiByHf9hROhNQAmv",
+      "drive:1063hvImSmK4ajsFrrhIoDS4yoNWrGp1f",
+      "drive:145M656dg1HCc0t84GfVEJwP5DQesCfTG",
+      "commit:2e1ba8e"
+     ]
+    }
    ],
    "improve": [
     "같은 책은 구매자 표기(Book #n)로 부르고 내부 호수는 괄호로만 (2026-12-14 기준표)",
-    "A+ 밴드는 렌더 게이트로 60% 자동 차단 (aplus_band_check exit 2)",
-    "CF는 비AI 인테리어 다작으로만 넓힌다"
+    "A+ 밴드는 렌더 게이트로 60% 자동 차단 — 폴더 게이트는 보관본·스크린샷 제외(2026-12-15)",
+    "Etsy 순액은 유입경로별(검색 0.87 / 광고 0.72)로 따로 적는다"
    ],
    "hotspot": {
     "x": 59.9,
