@@ -19,7 +19,14 @@
   python3 tools/aplus_band_check.py work/aplus_13/b1_03_band_1940x600.png
   python3 tools/aplus_band_check.py cut-solve-mazes/work/aplus_5/05_03_band_1940x600.png --md docs/A+밴드_안전영역_측정_2026-12-14.md
   python3 tools/aplus_band_check.py kdp-project/work kdp-project/cut-solve-mazes --md out.md
+  python3 tools/aplus_band_check.py kdp-project/work --include-archive   # 보관본까지 전수
   # 제작 스크립트에서:  subprocess.run([...], check=False).returncode == 2 -> 렌더 중단
+
+보관본 제외 (2026-12-15 수정)
+  디렉터리를 줄 때 `archive/`·`archive_*/`·`peek/` 아래 PNG는 **기본으로 건너뜁니다.**
+  그 전에는 보관본(94~100%)이 같이 측정돼 `aplus_band_check.py work` 가 **항상 exit 2** 였고,
+  폴더를 향한 렌더 게이트가 무조건 멈춰 실제로 쓸 수 없었습니다. 보관본까지 보려면
+  `--include-archive`, 특정 보관 파일 하나만 재려면 파일 경로를 직접 주면 됩니다(제외 규칙은 폴더에만 적용).
 
 종료코드
   0  전부 안전(60% 이하)
@@ -118,15 +125,41 @@ def measure(path, tol=DEFAULT_TOL, bg_mode="auto"):
     }
 
 
-def collect(paths, min_aspect):
+def _is_archived(path):
+    """보관본·폐기 초안인가 — archive/ , archive_YYYY-MM-DD/ , peek/ 아래면 True."""
+    parts = os.path.realpath(path).split(os.sep)
+    return any(p == "archive" or p.startswith("archive_") or p == "peek" for p in parts)
+
+
+def collect(paths, min_aspect, include_archive=False, name_filter="band"):
+    """(측정할 파일 목록, 건너뛴 보관본 수) 를 돌려준다.
+
+    폴더를 줄 때는 보관본을 기본으로 건너뛴다 — 보관본은 사고 전 판본이라 언제나
+    기준을 넘고, 그것 때문에 폴더 게이트가 항상 exit 2가 되면 검사기가 쓸모없어진다.
+    또 폴더에서는 파일명에 `band`가 든 PNG만 밴드로 본다(브라우저 스크린샷·책 내지
+    같은 다른 PNG가 섞이면 폴더 게이트가 또 무조건 실패한다). 둘 다 끄려면
+    `--include-archive` / `--any-name`.
+    파일을 직접 지정하면 이 규칙은 적용되지 않는다.
+    """
     out = []
+    skipped = 0
     for p in paths:
         if os.path.isdir(p):
             for root, _dirs, files in os.walk(p):
                 for f in sorted(files):
                     if not f.lower().endswith(".png"):
                         continue
+                    if name_filter and name_filter.lower() not in f.lower():
+                        continue
                     fp = os.path.join(root, f)
+                    if not include_archive and _is_archived(fp):
+                        try:
+                            w, h = Image.open(fp).size
+                        except Exception:
+                            continue
+                        if h and w / h >= min_aspect:
+                            skipped += 1
+                        continue
                     try:
                         w, h = Image.open(fp).size
                     except Exception:
@@ -144,7 +177,7 @@ def collect(paths, min_aspect):
         if rp not in seen:
             seen.add(rp)
             uniq.append(p)
-    return uniq
+    return uniq, skipped
 
 
 def fmt_row(r, safe):
@@ -166,11 +199,19 @@ def main():
     ap.add_argument("--md", default="", help="마크다운 표를 남길 경로")
     ap.add_argument("--json", dest="json_out", default="", help="JSON 결과를 남길 경로")
     ap.add_argument("--fail-json", default="")
+    ap.add_argument("--include-archive", action="store_true",
+                    help="폴더를 줄 때 archive/·peek/ 보관본까지 측정(기본은 제외)")
+    ap.add_argument("--any-name", action="store_true",
+                    help="폴더에서 파일명 'band' 필터를 끄고 모든 PNG를 잰다")
     args = ap.parse_args()
 
-    files = collect(args.paths, args.min_aspect)
+    files, skipped = collect(args.paths, args.min_aspect, args.include_archive,
+                             name_filter="" if args.any_name else "band")
     if not files:
-        sys.stderr.write("측정할 밴드 PNG 가 없습니다\n")
+        sys.stderr.write("측정할 밴드 PNG 가 없습니다")
+        if skipped:
+            sys.stderr.write(" (보관본 %d개는 기본 제외 — --include-archive 로 포함)" % skipped)
+        sys.stderr.write("\n")
         return 1
 
     results = []
@@ -191,6 +232,8 @@ def main():
     print(table)
     print("\n총 %d개 · 통과 %d · 위반 %d · 한계 %.1f%%"
           % (len(results), len(results) - len(bad), len(bad), args.safe))
+    if skipped:
+        print("보관본 %d개는 기본 제외(측정 대상 아님) — 필요하면 --include-archive" % skipped)
     if bad:
         print("\n❌ 가림 위험 — 아래 파일은 내용이 폭의 %.1f%%를 넘어 문안 상자(x 65.6~94.8%%) 아래로 들어갑니다:"
               % args.safe)
