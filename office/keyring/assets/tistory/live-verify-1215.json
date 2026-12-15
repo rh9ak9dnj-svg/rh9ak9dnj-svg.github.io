@@ -1,0 +1,64 @@
+{
+ "schema": 1,
+ "kind": "live-verify",
+ "at": "2026-12-15T12:12:00+09:00",
+ "by": "도킹1 (검수)",
+ "why": "12-15 승인 5건 실행(d-1215-002)의 근거 파일이 저장소에 남아 있지 않았다(live-after2.html·about-final.html·sched/ 는 임시 버퍼로 삭제됨). A-92(근거 없는 '완료' 금지)에 맞춰 라이브에서 다시 재고 그 값만 남긴다. 원문 HTML은 저장하지 않고 해시·바이트·개수만 적는다.",
+ "targets": [
+  {
+   "item": "① 공개 글 보강 v2 — 「자동차 검사 만료일 놓쳤을 때 과태료」",
+   "url": "https://daily-saving-note.tistory.com/entry/자동차-검사-만료일-놓쳤을-때-과태료-30일-안에-받으면-4만-원인-이유",
+   "desktop_ua": "200 · 88,317B · sha256 a2a58e6ca157d8c7",
+   "checks": {
+    "official_links": 4,
+    "official_domains": [
+     "law.go.kr(자동차관리법)",
+     "law.go.kr(시행규칙)",
+     "gov.kr",
+     "kotsa.or.kr"
+    ],
+    "article_images": 4,
+    "images_with_alt": 4,
+    "tables": 6,
+    "checklist": 1,
+    "author_note": "리틀리·발행일·태그는 확인하지 않았다(관리 화면 전용)"
+   },
+   "verdict": "통과 — 공식 출처 4건·직접 캡처 1장·계산/과태료 표·체크리스트가 본문에 실재"
+  },
+  {
+   "item": "② 소개 페이지 광고·제휴 문구 정정",
+   "url": "https://daily-saving-note.tistory.com/pages/about",
+   "checks": {
+    "statement": "지금 이 블로그에는 광고가 게재되지 않습니다. Google AdSense로 광고를 붙일 예정이지만 아직 게재가 시작되지 않았습니다. / 제휴 링크도 지금은 쓰지 않습니다",
+    "old_claim_removed": "게재 중·제휴 링크 포함 문구 없음"
+   },
+   "verdict": "통과 — 12-13 진단의 사실과 일치"
+  },
+  {
+   "item": "④ 모바일웹 자동 연결 해제",
+   "checks": {
+    "googlebot_smartphone": "200 · 리디렉션 0 (이전 302 → /m/)",
+    "iphone_ua": "200 · redirect 없음",
+    "android_ua": "200 · redirect 없음",
+    "m_path": "/m/entry/… 200 (사본 URL 자체는 남아 있음 — 색인에서 빠지는지는 Search Console 확인 필요)"
+   },
+   "verdict": "통과 — 데스크톱 UA로 바로 응답. 색인 정리는 미확인"
+  },
+  {
+   "item": "③ 예약 9편(12-16~12-24) 보강",
+   "checks": {
+    "public_state": "미래 발행분이라 공개 확인 불가(12-16 07:00 첫 편부터 확인 가능)",
+    "evidence_in_repo": "없음 — tmpbuf/block-1216~1224.txt 는 붙여넣기 후 '6dceb39'에서 삭제"
+   },
+   "verdict": "미확인 — 실행 자체는 대표님 화면에서만 확인 가능"
+  },
+  {
+   "item": "⑤ 리틀리 UTM·썸네일",
+   "checks": {
+    "state": "미실행 — 관리 화면 렌더 실패(12-15 09:26~10:40)",
+    "audit": "office/keyring/assets/tistory/littly-audit-1215.json (UTM 0/6 · 썸네일 307,227B)"
+   },
+   "verdict": "차단 유지"
+  }
+ ]
+}

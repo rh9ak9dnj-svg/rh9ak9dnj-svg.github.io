@@ -1,0 +1,182 @@
+{
+ "schema": 1,
+ "kind": "round-report",
+ "round": "R-2026-12-15-1000",
+ "note": "",
+ "at": "2026-12-15T12:05:30+09:00",
+ "summary": {
+  "started": 3,
+  "done": 3,
+  "partial": 0,
+  "noresponse": 1,
+  "total": 4
+ },
+ "rows": [
+  {
+   "id": "doking1",
+   "name": "도킹1",
+   "state": "완료",
+   "started": true,
+   "beat": "2026-12-15T09:47:38+09:00",
+   "auth": "ok",
+   "authRound": "R-2026-12-15-1000",
+   "items": 4,
+   "done": 3,
+   "blocked": 1,
+   "open": 0,
+   "requests": 2,
+   "delivered": 1,
+   "commits": 15,
+   "inboxRead": true
+  },
+  {
+   "id": "doking2",
+   "name": "도킹2",
+   "state": "무응답",
+   "started": false,
+   "beat": "2026-12-14T12:16:24+09:00",
+   "auth": "ok",
+   "authRound": "R-2026-12-14-1600",
+   "items": 9,
+   "done": 0,
+   "blocked": 0,
+   "open": 9,
+   "requests": 6,
+   "delivered": 1,
+   "commits": 0,
+   "inboxRead": false
+  },
+  {
+   "id": "doking3",
+   "name": "도킹3",
+   "state": "완료",
+   "started": true,
+   "beat": "2026-12-15T10:04:43+09:00",
+   "auth": "ok",
+   "authRound": "R-2026-12-15-1000",
+   "items": 5,
+   "done": 3,
+   "blocked": 2,
+   "open": 0,
+   "requests": 3,
+   "delivered": 0,
+   "commits": 3,
+   "inboxRead": true
+  },
+  {
+   "id": "doking4",
+   "name": "도킹4",
+   "state": "완료",
+   "started": true,
+   "beat": "2026-12-15T10:07:55+09:00",
+   "auth": "ok",
+   "authRound": "R-2026-12-15-1000",
+   "items": 6,
+   "done": 2,
+   "blocked": 4,
+   "open": 0,
+   "requests": 4,
+   "delivered": 8,
+   "commits": 2,
+   "inboxRead": true
+  }
+ ],
+ "items": {
+  "A-90": {
+   "title": "회차 시작 확인 — office/agents/doking1.json",
+   "done": 3,
+   "blocked": 0,
+   "none": 1
+  },
+  "Q-01": {
+   "title": "Zentor 콜라보(Jessica) 회신 — 4항목 결정",
+   "done": 0,
+   "blocked": 3,
+   "none": 1
+  },
+  "T-229": {
+   "title": "애드센스 T-221 이월 — 재고표 + Search Console 12-14 12:32 '",
+   "done": 1,
+   "blocked": 0,
+   "none": 0
+  },
+  "T-230": {
+   "title": "네이버 「도킹노트」·스레드 후속 — 로그인 없이 재는 지표 + 리틀리 유입 분리 측정",
+   "done": 1,
+   "blocked": 0,
+   "none": 0
+  },
+  "Q-02": {
+   "title": "Apify 이의제기 여부 (LinkedIn URL·셀카·오탐 사유)",
+   "done": 0,
+   "blocked": 2,
+   "none": 1
+  },
+  "Q-03": {
+   "title": "검로드 첫 판매용 외부 채널 1건(Dev.to/Indie Hackers)",
+   "done": 0,
+   "blocked": 0,
+   "none": 1
+  },
+  "Q-04": {
+   "title": "스냅퓨즈 종결 방식 확인 (노션 Stripe KRW 연결은 12-11 완료)",
+   "done": 0,
+   "blocked": 0,
+   "none": 1
+  },
+  "Q-05": {
+   "title": "크몽 상품 6건 이미지 19→26장 보강 (T-179) — 재심사 7일 감수 여부",
+   "done": 0,
+   "blocked": 0,
+   "none": 1
+  },
+  "Q-06": {
+   "title": "검로드 소셜 계정 연결 + 프로필 체크리스트 완료(risk review 실마리)",
+   "done": 0,
+   "blocked": 0,
+   "none": 1
+  },
+  "T-222": {
+   "title": "노션 7호 초안 8일째 종결 + 결재 6건 중 2건은 스스로 결정해 내려라",
+   "done": 0,
+   "blocked": 0,
+   "none": 1
+  },
+  "T-223": {
+   "title": "검로드 이탈 원인 1건 실측 — 30일 환불정책 3종 A/B + 조회 0 상품 정리안",
+   "done": 0,
+   "blocked": 0,
+   "none": 1
+  },
+  "T-224": {
+   "title": "WonBack 회귀 점검 자동화 — 오늘 확인값을 스크립트로 고정, climate-card",
+   "done": 1,
+   "blocked": 0,
+   "none": 0
+  },
+  "T-225": {
+   "title": "keepalive 1클릭 자료 정리 + WonBack FAQ 구조화 데이터 1건",
+   "done": 1,
+   "blocked": 0,
+   "none": 0
+  },
+  "T-226": {
+   "title": "delivered[] Drive id 오타 정정 — 1건이 404다",
+   "done": 1,
+   "blocked": 0,
+   "none": 0
+  },
+  "T-227": {
+   "title": "CF 심사 상태 확인 메일 — 승인대로 발송하고 ack 정정",
+   "done": 0,
+   "blocked": 1,
+   "none": 0
+  },
+  "T-228": {
+   "title": "실물 컷 인쇄 주문 실행 + 24종 B $5.90 리스팅 초안",
+   "done": 0,
+   "blocked": 1,
+   "none": 0
+  }
+ }
+}

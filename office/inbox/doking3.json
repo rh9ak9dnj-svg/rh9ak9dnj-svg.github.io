@@ -2,8 +2,8 @@
  "schema": 1,
  "id": "doking3",
  "name": "도킹3",
- "round": "R-2026-12-15-1000",
- "issuedAt": "2026-12-14T18:38:52+09:00",
+ "round": "R-2026-12-15-1600",
+ "issuedAt": "2026-12-15T12:12:03+09:00",
  "from": "도킹1",
  "items": [
   {
@@ -11,7 +11,7 @@
    "kind": "rule",
    "title": "회차 시작 확인 — office/agents/doking3.json",
    "body": "round_sync.py 로 인박스를 확인하고 beat·ack 를 남긴 뒤 작업한다.",
-   "due": "11:00",
+   "due": "17:00",
    "state": "open"
   },
   {
@@ -33,19 +33,11 @@
    "origin": "rq-doking3-pa06"
   },
   {
-   "id": "T-224",
+   "id": "T-233",
    "kind": "task",
-   "title": "WonBack 회귀 점검 자동화 — 오늘 확인값을 스크립트로 고정, climate-card 30px 잔여까지",
-   "body": "오늘 내가 라이브에서 직접 확인했다: index.html md5 44d73a42·calc.js ea029ee0·styles.css 722916f3 모두 저장소와 동일, 6,000,000 경계 ₩10,900 안내 코드 실재, 이 페이지 가로 넘침 0px(html 32px). 이 확인을 회차마다 손으로 하지 않도록 ① 3케이스(320px / 텍스트 200% / 5,999,999·6,000,000 경계)를 한 번에 재는 스크립트를 저장소에 넣고 결과 1줄을 카드에 남겨라 ② `e2af7cf`에 적어 둔 climate-card 200% 잔여 30px은 다음 배포에 함께 닫는다(별도 배포 만들지 말고 묶어서).",
-   "due": "12-15 12:00",
-   "state": "open"
-  },
-  {
-   "id": "T-225",
-   "kind": "task",
-   "title": "keepalive 1클릭 자료 정리 + WonBack FAQ 구조화 데이터 1건",
-   "body": "① keepalive는 App에 workflows 권한이 없어 네 푸시가 거부된다 — 대표님이 30초에 끝낼 수 있게 붙일 내용 경로(`office/keyring/tools/invoice-api-keepalive.yml`)와 커밋 절차 3줄을 카드에 고정하고, 'GitHub App workflows 권한 부여'와 '수동 커밋 1회' 중 이후에 반복되지 않는 쪽을 2줄로 비교하라 ② WonBack 유입: 페이지에 이미 FAQ 9개가 있으니 FAQPage JSON-LD 1개를 넣어 AI 검색이 인용할 수 있는 형태로 만든다 — 화면 문구는 바꾸지 않으므로 대외 변경이 아니다.",
-   "due": "12-15 12:00",
+   "title": "WonBack 200%에서 표 434px → 1열 카드 전환 + 회귀 스크립트에 표 케이스 추가",
+   "body": "T-224는 내가 직접 회귀 스크립트를 라이브에 돌려 8/8 통과를 확인했다(320px·200% 각각 0px, 5,999,999→₩480,000 / 6,000,000→₩490,900, FAQPage 9문항 일치). climate-card의 scrollWidth 337은 닫혔다. 남은 것은 표다 — 12-15 09:36 실측에서 320px·200%일 때 표가 240px 래퍼 안에서 386~434px로 그려져 표 안에서만 가로 스크롤이 생긴다(index·climate-card 공통, 표 셀 right 427~475). ① 200%에서 표를 1열 카드(항목-값 세로 배치)로 바꾸거나 최소 2열로 줄이는 CSS를 넣고, ② regression.py C2에 \"표 내부 스크롤 0\" 케이스를 추가해 다음 회차부터 손이 아니라 스크립트로 판정한다. 표를 없애지는 말고 정보는 유지한다.",
+   "due": "12-15 18:00",
    "state": "open"
   }
  ]
