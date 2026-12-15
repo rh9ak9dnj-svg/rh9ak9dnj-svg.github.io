@@ -50,17 +50,4 @@
 <p data-ke-size="size16">글은 주제별로 하나씩 올리고 있으며, 새 제도가 시행되거나 기준이 바뀌면 기존 글을 먼저 손봅니다. 오래된 글이 검색에 남아 잘못된 정보를 전하는 일이 없도록, 확인 날짜와 수정 이력을 글 안에 남기는 방식을 지키고 있습니다.</p>
 <h2 data-ke-size="size26">저작권</h2>
 <p data-ke-size="size16">이 블로그의 글과 이미지는 직접 작성하고 제작한 것입니다. 출처와 링크를 밝히는 인용은 괜찮지만, 본문 전체를 그대로 옮기거나 상업적으로 다시 쓰는 일은 삼가 주시기 바랍니다.</p>
-<p style="color: #666666;" data-ke-size="size16">최종 수정일: 2026년 12월 15일</p></div>
-                    <!-- System - START -->
-        <div class="revenue_unit_wrap">
-  <div class="revenue_unit_item adsense responsive">
-    <div class="revenue_unit_info">반응형</div>
-    <script src="//pagead2.googlesyndication.com/pagead/js/adsbygoogle.js" async="async"></script>
-    <ins class="adsbygoogle" style="display: block;" data-ad-host="ca-host-pub-9691043933427338" data-ad-client="ca-pub-6321029888625703" data-ad-format="auto"></ins>
-    <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
-  </div>
-</div>
-        <!-- System - END -->
-
-
-                    <div class="
+<p style="color: #666666;" data-ke-size="size16">최종 수정일: 2026년 12월 15일</p>
