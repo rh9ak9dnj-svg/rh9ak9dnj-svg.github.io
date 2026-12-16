@@ -1,0 +1,206 @@
+{
+ "schema": 1,
+ "title": "A+ 밴드 9/9 재현 경로 — 파일 목록·Drive ID·측정값 (T-250)",
+ "generated_at": "2026-12-16T12:20:00+09:00",
+ "generated_by": "도킹4",
+ "round": "R-2026-12-16-1600",
+ "summary": {
+  "files": 9,
+  "distinct_md5": 8,
+  "distinct_band_designs": 5,
+  "pass": 9,
+  "fail": 0,
+  "safe_pct": 60.0,
+  "tol": 12,
+  "bg": "auto",
+  "exit_code_folder_mode": 0,
+  "note": "폴더 모드 검사기(aplus_band_check.py)는 5개 프로젝트 폴더에서 PNG 9장을 잡아 전부 PASS(exit 0). 그 9장 중 2장은 md5가 같은 동일본(2권)이고 3장은 970x300 표시본이므로, 서로 다른 밴드 도안은 5종이다. 도안 기준으로도 5/5 PASS."
+ },
+ "project_folders": [
+  {
+   "path": "kdp-project/work",
+   "bands": 4,
+   "note": "1호 Word Search(b1)·3호 Scissor Skills(b3) — 각 원본+표시본"
+  },
+  {
+   "path": "kdp-project/cut-and-paste",
+   "bands": 2,
+   "note": "2권 Cut & Paste — 03_band와 03_band_cutpaste 동일 md5(9f8de711…)"
+  },
+  {
+   "path": "kdp-project/cut-solve-mazes",
+   "bands": 2,
+   "note": "3권 Cut and Solve Mazes — 원본+표시본"
+  },
+  {
+   "path": "kdp-project/kakuro",
+   "bands": 1,
+   "note": "4호 Kakuro — 59.8%, 한계까지 4px"
+  },
+  {
+   "path": "kdp-project/scissor-skills",
+   "bands": 0,
+   "note": "이 폴더에는 밴드 PNG가 없다(폴더 모드에서 잡히는 파일 0) — 12-15 '5폴더 9/9'의 5번째 폴더"
+  }
+ ],
+ "files_detail": [
+  {
+   "local_path": "kdp-project/cut-and-paste/work/aplus_2/03_band_1940x600.png",
+   "label": "2권 Cut & Paste(Book #2) 모듈3",
+   "width": 1940,
+   "height": 600,
+   "bytes": 130539,
+   "md5": "9f8de7116bb3092d306546bed2cf1f2b",
+   "content_x_px": 726,
+   "x_pct": 37.4,
+   "y_pct": 93.2,
+   "pass": true,
+   "drive_name": "2gwon_cutpaste__03_band_1940x600.png",
+   "drive_file_id": "1jv2vLMcNq-WIRs5PrwRYpWdDMV7ZzF_u"
+  },
+  {
+   "local_path": "kdp-project/cut-and-paste/work/aplus_2/03_band_cutpaste_1940x600.png",
+   "label": "2권 Cut & Paste(Book #2) 모듈3 (동일본 사본)",
+   "width": 1940,
+   "height": 600,
+   "bytes": 130539,
+   "md5": "9f8de7116bb3092d306546bed2cf1f2b",
+   "content_x_px": 726,
+   "x_pct": 37.4,
+   "y_pct": 93.2,
+   "pass": true,
+   "drive_name": "2gwon_cutpaste__03_band_cutpaste_1940x600.png",
+   "drive_file_id": "13ihmjg0dTfOT2ISoQ9Chsc3jrNBFK9Fw"
+  },
+  {
+   "local_path": "kdp-project/work/aplus_13/b1_03_band_1940x600.png",
+   "label": "1호 Word Search 모듈3 v2",
+   "width": 1940,
+   "height": 600,
+   "bytes": 251210,
+   "md5": "617c8b25d60f442d305117d11bfef550",
+   "content_x_px": 1107,
+   "x_pct": 57.1,
+   "y_pct": 93.7,
+   "pass": true,
+   "drive_name": "1ho_wordsearch__b1_03_band_1940x600.png",
+   "drive_file_id": "1i79lSiHYQAvRHa61rgT-XC1tLeUlJ3Oj"
+  },
+  {
+   "local_path": "kdp-project/work/aplus_13/b1_03_band_preview_970x300.png",
+   "label": "1호 Word Search 모듈3 v2 (표시본 970x300)",
+   "width": 970,
+   "height": 300,
+   "bytes": 128326,
+   "md5": "553f87fc089b18e169ee36a6dc72bc2a",
+   "content_x_px": 554,
+   "x_pct": 57.1,
+   "y_pct": 94.0,
+   "pass": true,
+   "drive_name": "1ho_wordsearch__b1_03_band_preview_970x300.png",
+   "drive_file_id": "1PTuZ8EoIFiOpt1mGL_DGaM7-eNxPwyiS"
+  },
+  {
+   "local_path": "kdp-project/cut-solve-mazes/work/aplus_5/05_03_band_1940x600.png",
+   "label": "3권 Cut and Solve Mazes(Book #3) 모듈3",
+   "width": 1940,
+   "height": 600,
+   "bytes": 35797,
+   "md5": "47987ece2368d4ebd7b8d72737f1c205",
+   "content_x_px": 1124,
+   "x_pct": 57.9,
+   "y_pct": 91.5,
+   "pass": true,
+   "drive_name": "3gwon_maze__05_03_band_1940x600.png",
+   "drive_file_id": "1gqG9r7UjxsAHnSjaptNUp9jUdtTIGSN8"
+  },
+  {
+   "local_path": "kdp-project/work/aplus_13/b3_03_band_1940x600.png",
+   "label": "3호 Scissor Skills(Book #1) 모듈3",
+   "width": 1940,
+   "height": 600,
+   "bytes": 73757,
+   "md5": "26f024d5ff564e9800dc149c2cea9a59",
+   "content_x_px": 1124,
+   "x_pct": 57.9,
+   "y_pct": 96.3,
+   "pass": true,
+   "drive_name": "3ho_scissor__b3_03_band_1940x600.png",
+   "drive_file_id": "1j90jqNWBrf6as3W6at6-hrWvVeqeBCeR"
+  },
+  {
+   "local_path": "kdp-project/work/aplus_13/b3_03_band_preview_970x300.png",
+   "label": "3호 Scissor Skills(Book #1) 모듈3 (표시본)",
+   "width": 970,
+   "height": 300,
+   "bytes": 30048,
+   "md5": "4c520188b714990281e3f47eeb1e2fb8",
+   "content_x_px": 562,
+   "x_pct": 57.9,
+   "y_pct": 96.3,
+   "pass": true,
+   "drive_name": "3ho_scissor__b3_03_band_preview_970x300.png",
+   "drive_file_id": "1uTL46pau6afB2biJ_-BoixdI7vi5K4gW"
+  },
+  {
+   "local_path": "kdp-project/cut-solve-mazes/work/aplus_5/05_03_band_preview_970x300.png",
+   "label": "3권 Cut and Solve Mazes(Book #3) 모듈3 (표시본)",
+   "width": 970,
+   "height": 300,
+   "bytes": 19431,
+   "md5": "7f0c01f6598b635e21959e8e0ec00f0f",
+   "content_x_px": 563,
+   "x_pct": 58.0,
+   "y_pct": 91.7,
+   "pass": true,
+   "drive_name": "3gwon_maze__05_03_band_preview_970x300.png",
+   "drive_file_id": "1VMH1MeidNazZf_-KkvJGd9fNsQrLZkA-"
+  },
+  {
+   "local_path": "kdp-project/kakuro/work/aplus_v5/03_band_1940x600.png",
+   "label": "4호 Kakuro 모듈3",
+   "width": 1940,
+   "height": 600,
+   "bytes": 93801,
+   "md5": "de7703fe8cfe741996a3d41534e914c3",
+   "content_x_px": 1160,
+   "x_pct": 59.8,
+   "y_pct": 95.7,
+   "pass": true,
+   "drive_name": "4ho_kakuro__03_band_1940x600.png",
+   "drive_file_id": "10h703QN3xaVSdz30PLOEhQiBKs5t7tsC"
+  }
+ ],
+ "drive": {
+  "folder_name": "aplus_bands_9_2026-12-16",
+  "folder_id": "1X2p0GXtCsPxsuPEgOo34JKju36P9RPe7",
+  "parent_name": "검수함(초안-피드백)",
+  "parent_id": "1lVrnofEJZMHkfq6K2ziEscEbbgjdHege",
+  "parent_parent": "도킹-통합본부 (1Xg4cs8pYJu4FCk7QuDQa3GnxKSpKWSWS)",
+  "web_link": "https://drive.google.com/drive/folders/1X2p0GXtCsPxsuPEgOo34JKju36P9RPe7",
+  "uploaded_at": "2026-12-16T12:21:00+09:00",
+  "verification": "9장 전부 업로드 후 다시 내려받아 md5 일치 확인(9/9 OK). 업로드 응답의 size 필드도 로컬 바이트와 일치."
+ },
+ "reproduce": {
+  "one_line": "python3 tools/aplus_band_check.py ./aplus_bands_9_2026-12-16",
+  "one_line_full": "gog drive download <folder_id> … (9장) → cd kdp-project && python3 tools/aplus_band_check.py <9장을 내려받은 폴더>",
+  "expected_output": "총 9개 · 통과 9 · 위반 0 · 한계 60.0% / exit 0",
+  "checker_source": "kdp-project/tools/aplus_band_check.py (사본: repo-doking4/office/keyring/assets/kdp/aplus_band_check.py)",
+  "checker_md5": "436eb6d91317029c0379fa04922f441c",
+  "checker_bytes": 11733,
+  "result_json": "kdp-project/evidence/2026-12-16_repro/aplus_band_check_2026-12-16.json",
+  "expected_numbers": [
+   "37.4%",
+   "37.4%",
+   "57.1%",
+   "57.1%",
+   "57.9%",
+   "57.9%",
+   "57.9%",
+   "58.0%",
+   "59.8%"
+  ],
+  "command_used_this_round": "python3 kdp-project/tools/aplus_band_check.py kdp-project/work kdp-project/cut-solve-mazes kdp-project/cut-and-paste kdp-project/scissor-skills kdp-project/kakuro --json kdp-project/evidence/2026-12-16_repro/aplus_band_check_2026-12-16.json --md kdp-project/evidence/2026-12-16_repro/aplus_band_check_2026-12-16.md"
+ },
+ "reviewer_note_2026_12_16": "도킹1 검수자는 12-16 12:04 검수에서 밴드 5장(유효 4·보관본 1)만 보유해 4/5(57.1·57.9·57.9·59.8% PASS, 보관본 94.4% FAIL)까지 재현했다. 이 폴더의 9장을 받으면 5종 도안 전부와 표시본까지 같은 숫자가 나온다."
+}

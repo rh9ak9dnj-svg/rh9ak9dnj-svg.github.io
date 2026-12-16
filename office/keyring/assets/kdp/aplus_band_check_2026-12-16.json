@@ -1,0 +1,171 @@
+{
+ "safe_pct": 60.0,
+ "tol": 12,
+ "bg": "auto",
+ "count": 9,
+ "violations": 0,
+ "files": [
+  {
+   "path": "kdp-project/work/aplus_13/b1_03_band_1940x600.png",
+   "width": 1940,
+   "height": 600,
+   "bg": [
+    255,
+    255,
+    255
+   ],
+   "empty": false,
+   "x_pct": 57.06185567010309,
+   "y_pct": 93.66666666666667,
+   "x_min": 27,
+   "x_max": 1106,
+   "y_min": 35,
+   "y_max": 561,
+   "content_px": 199873
+  },
+  {
+   "path": "kdp-project/work/aplus_13/b1_03_band_preview_970x300.png",
+   "width": 970,
+   "height": 300,
+   "bg": [
+    255,
+    255,
+    255
+   ],
+   "empty": false,
+   "x_pct": 57.11340206185567,
+   "y_pct": 94.0,
+   "x_min": 13,
+   "x_max": 553,
+   "y_min": 17,
+   "y_max": 281,
+   "content_px": 63630
+  },
+  {
+   "path": "kdp-project/work/aplus_13/b3_03_band_1940x600.png",
+   "width": 1940,
+   "height": 600,
+   "bg": [
+    255,
+    255,
+    255
+   ],
+   "empty": false,
+   "x_pct": 57.93814432989691,
+   "y_pct": 96.33333333333333,
+   "x_min": 35,
+   "x_max": 1123,
+   "y_min": 22,
+   "y_max": 577,
+   "content_px": 51967
+  },
+  {
+   "path": "kdp-project/work/aplus_13/b3_03_band_preview_970x300.png",
+   "width": 970,
+   "height": 300,
+   "bg": [
+    255,
+    255,
+    255
+   ],
+   "empty": false,
+   "x_pct": 57.93814432989691,
+   "y_pct": 96.33333333333333,
+   "x_min": 18,
+   "x_max": 561,
+   "y_min": 11,
+   "y_max": 288,
+   "content_px": 12743
+  },
+  {
+   "path": "kdp-project/cut-solve-mazes/work/aplus_5/05_03_band_1940x600.png",
+   "width": 1940,
+   "height": 600,
+   "bg": [
+    255,
+    255,
+    255
+   ],
+   "empty": false,
+   "x_pct": 57.93814432989691,
+   "y_pct": 91.5,
+   "x_min": 24,
+   "x_max": 1123,
+   "y_min": 41,
+   "y_max": 548,
+   "content_px": 65802
+  },
+  {
+   "path": "kdp-project/cut-solve-mazes/work/aplus_5/05_03_band_preview_970x300.png",
+   "width": 970,
+   "height": 300,
+   "bg": [
+    255,
+    255,
+    255
+   ],
+   "empty": false,
+   "x_pct": 58.04123711340206,
+   "y_pct": 91.66666666666667,
+   "x_min": 11,
+   "x_max": 562,
+   "y_min": 20,
+   "y_max": 274,
+   "content_px": 19040
+  },
+  {
+   "path": "kdp-project/cut-and-paste/work/aplus_2/03_band_1940x600.png",
+   "width": 1940,
+   "height": 600,
+   "bg": [
+    255,
+    255,
+    255
+   ],
+   "empty": false,
+   "x_pct": 37.422680412371136,
+   "y_pct": 93.16666666666667,
+   "x_min": 67,
+   "x_max": 725,
+   "y_min": 37,
+   "y_max": 558,
+   "content_px": 39425
+  },
+  {
+   "path": "kdp-project/cut-and-paste/work/aplus_2/03_band_cutpaste_1940x600.png",
+   "width": 1940,
+   "height": 600,
+   "bg": [
+    255,
+    255,
+    255
+   ],
+   "empty": false,
+   "x_pct": 37.422680412371136,
+   "y_pct": 93.16666666666667,
+   "x_min": 67,
+   "x_max": 725,
+   "y_min": 37,
+   "y_max": 558,
+   "content_px": 39425
+  },
+  {
+   "path": "kdp-project/kakuro/work/aplus_v5/03_band_1940x600.png",
+   "width": 1940,
+   "height": 600,
+   "bg": [
+    255,
+    255,
+    255
+   ],
+   "empty": false,
+   "x_pct": 59.79381443298969,
+   "y_pct": 95.66666666666667,
+   "x_min": 28,
+   "x_max": 1159,
+   "y_min": 26,
+   "y_max": 573,
+   "content_px": 418987
+  }
+ ]
+}
