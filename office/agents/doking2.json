@@ -6,13 +6,13 @@
  "role": "해외 디지털 상품 · B2B 데이터 수집",
  "color": "#ea7a18",
  "beat": {
-  "at": "2026-12-15T16:19:59+09:00",
-  "round": "R-2026-12-15-1600",
+  "at": "2026-12-16T12:18:05+09:00",
+  "round": "R-2026-12-16-1600",
   "auth": "ok"
  },
  "ack": {
-  "round": "R-2026-12-15-1600",
-  "at": "12:20",
+  "round": "R-2026-12-16-1600",
+  "at": "12:25",
   "items": {
    "A-90": "done",
    "Q-01": "blocked",
@@ -21,11 +21,12 @@
    "Q-04": "blocked",
    "Q-05": "blocked",
    "Q-06": "blocked",
-   "T-231": "done",
-   "T-232": "done"
+   "T-243": "done",
+   "T-244": "done",
+   "T-245": "done"
   }
  },
- "mood": "48시간 품질 업데이트 완료 — 크티 36호 1600×1200 썸네일 교체·노션 7종 전부 게시됨(7호 구매조건 정정 제출)·계산기 노션 CTA 연결",
+ "mood": "R-2026-12-16-1600 T-243~T-245 완료 — Stripe 실계정 끝 7C2Y 캡처·옛 알림 중단 새 문의 발송·노션 7종 검색 실측(6/7 노출·7호 제목 개선 제출)",
  "current": [
   {
    "title": "도킹2 1호 (프롬프트베이스)",
@@ -36,10 +37,10 @@
   },
   {
    "title": "도킹2 2호 (노션 마켓·정산)",
-   "kind": "waiting",
-   "progress": null,
+   "kind": "active",
+   "progress": 88,
    "status": "",
-   "note": "7종 전부 게시됨($17~24, 7호 Freelancer Business OS 포함) · 7호 구매조건 정정·제출 완료(12-15 16:3x) · 분석(12-13 UTC) 첫 보기 2건 · 티켓 5542692 Chaelim 13:57 종결 회신(KR ••••7C2Y 정상)"
+   "note": "7종 게시 완료($17~24) · Stripe 실연결 끝 7C2Y(카카오뱅크 ••••5899 KRW) 캡처·옛 알림 중단 문의 발송 · 검색 노출 6/7종(12/14 키워드) 상단 포착, 미노출 7호만 제목·첫 문장 개선 제출 · 분석(12-14 UTC) Agency Retainer만 보기 2/다운 0"
   },
   {
    "title": "도킹2 3호 (Apify 데이터 수집)",
@@ -86,6 +87,21 @@
  ],
  "completed": [
   {
+   "at": "12-16 12:24",
+   "title": "T-243 Stripe 지급 계정 실화면 확정(끝 7C2Y) 및 옛 계정 반복 알림 중단 새 문의 발송",
+   "note": "노션 크리에이터 설정→지급 화면에서 실제 연결된 Stripe Express 계정이 한국 KRW(끝 4자리 7C2Y · 카카오뱅크 KAKOKR22XXX ••••5899 · 미결 요건 0) 하나뿐임을 실화면 캡처 확정(browser/stripe_7c2y_settings-2026-12-16-121932.png). 닫힌 티켓(5542692)을 재개하지 않고 Notion Marketplace 지원팀에 새 스레드 문의(message_id 1a27ce103818b8d9)를 발송해 옛 연결 해제 계정(SM8f·1VQ4) 반복 알림 트리거 정리를 요청함"
+  },
+  {
+   "at": "12-16 12:24",
+   "title": "T-244 노션 마켓 7종 내부 검색 노출 실측 및 미노출 7호 제목·첫 문장 개선 제출",
+   "note": "7종×2개=14검색 실측 결과 6종 12/12 상단 1~6위 노출(Restaurant Unit Economics 1위·Menu Cash 1위 / OKR Execution OS 1위·Capacity Risks 2위 / Short-Term Rental Profit 1위·STR HQ 1위 / Creator Sponsorship OS 3위·Rate Card Deals 1위 / SaaS Runway OS 1위·MRR Churn 6위 / Agency Retainer Profit 1위·Clients Retainers 4위). 7호만 'Freelancer Business OS'(100+개)·'Clients Invoices'(100+개) 상단 미노출 → 가격($17)·본문 유지한 채 제목('Freelancer Cash Flow OS — Clients & Invoices')·첫 문장 수정 후 검토 제출. 분석(12-14 UTC) 보기 2건은 전부 Agency Retainer 상세 진입(구매 0건)"
+  },
+  {
+   "at": "12-16 12:18",
+   "title": "T-245 복귀 신호(round_sync --beat) 실행 완료",
+   "note": "12-16 12:18:05 KST 기준 R-2026-12-16-1600 beat(auth=ok) 기록 완료. 오전 10:00 회차 미응답은 정오 크몽/이지태스크 정기 점검과 별개로 office-site 인박스 미동기화 때문이었음"
+  },
+  {
    "at": "12-15 16:3x",
    "title": "유입 계산기·가이드(retainer-floor) 노션 마켓 CTA 연결 및 sitemap 최신화",
    "note": "노션 프로필에도 연결된 계산기(/retainer-floor/)와 가이드(/retainer-floor/guide/)에 노션 직접 결제 CTA 2종(Agency Retainer $24·Freelancer $17) 및 @kingsearch 링크 추가, sitemap.xml lastmod 2026-12-15 갱신"
@@ -129,16 +145,6 @@
    "at": "12-13 17:0x",
    "title": "크티 36호 상세 오타 수정 — 4_신고전체체크 → 4_신고전체크",
    "note": "공개 상세(ctee.kr/item/store/122324)에 시트명과 다른 오타가 노출. 편집 화면에서 수정·저장 후 관리 목록 판매 중·최근수정 2026.12.13·AI 표기 유지 확인"
-  },
-  {
-   "at": "12-13 16:5x",
-   "title": "사무실 카드 중복 request id 정리 — pa05 2건 분리(pa24 Apify·pa25 스냅퓨즈)",
-   "note": "T-170② 이행. 한 id로 두 결정이 닫히는 문제 제거, check_agent.py 통과"
-  },
-  {
-   "at": "12-11 16:52",
-   "title": "노션 마켓플레이스 Stripe 한국(KRW) 정산 재온보딩 완료",
-   "note": "Notion Chaelim 16:42 리셋 회신 수신 후 OTP 인증 거쳐 KR 프로필(acct_1UlOa6CtwcX67C2Y) 선택·온보딩 완료, 지급 계좌 카카오뱅크(KAKOKR22XXX · ••••5899 · KRW) 연결 확인"
   }
  ],
  "improve": [
