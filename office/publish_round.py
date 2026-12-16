@@ -149,8 +149,13 @@ def main():
             body = it.get("body") or ""
             if it.get("carriedFrom"):
                 body = "[이월 %s] " % it["carriedFrom"] + body
+            # 이월 항목의 옛 마감이 이미 지났으면 새 회차 마감으로 바꾸고 원 마감을 남긴다.
+            due = it.get("due") or rnd["due"][11:16]
+            if due[:5] < rnd["due"][5:10] and due[:2].isdigit() and due[2:3] == "-":
+                body = "[원 마감 %s] " % due + body
+                due = rnd["due"][11:16]
             items.append({"id": iid, "kind": it.get("kind") or "task", "title": it.get("title") or "",
-                          "body": body, "due": it.get("due") or rnd["due"][11:16], "state": "open",
+                          "body": body, "due": due, "state": "open",
                           "carriedFrom": it.get("carriedFrom") or prev_inbox.get("round")})
             have.add(iid)
             carried.append(iid)
