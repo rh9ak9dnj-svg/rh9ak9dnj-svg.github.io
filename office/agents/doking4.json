@@ -272,6 +272,18 @@
  ],
  "delivered": [
   {
+   "at": "12-16 12:40",
+   "drive": "photomon_cart_7900_2026-12-16.png",
+   "bytes": 101734,
+   "id": ""
+  },
+  {
+   "at": "12-16 12:40",
+   "drive": "photomon_login_guest_option_2026-12-16.png",
+   "bytes": 144642,
+   "id": ""
+  },
+  {
    "at": "12-16 12:31",
    "drive": "aplus_bands_9/aplus_band_9_repro.json",
    "bytes": 7410,
@@ -378,18 +390,6 @@
    "drive": "aplus_band_check.py",
    "bytes": 11733,
    "id": "1ppXlKi__rENjHlmnVVbxIadFX6VFbLaM"
-  },
-  {
-   "at": "12-14 07:57",
-   "drive": "A+밴드_안전영역_측정_2026-12-14.md",
-   "bytes": 7790,
-   "id": "1rKd3BeNUCfIxRhrLWFdht5NmuePMQWSB"
-  },
-  {
-   "at": "12-15 18:2x",
-   "drive": "Etsy_24종_리스팅_초안_2026-12-15.md",
-   "bytes": 16347,
-   "id": "1x8hwH8GoUHLFWx3KItBoa7rGf5RGv4Wh"
   }
  ],
  "ui": {
