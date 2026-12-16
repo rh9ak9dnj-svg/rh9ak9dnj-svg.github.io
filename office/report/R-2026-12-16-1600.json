@@ -1,0 +1,194 @@
+{
+ "schema": 1,
+ "kind": "round-report",
+ "round": "R-2026-12-16-1600",
+ "note": "",
+ "at": "2026-12-16T18:33:43+09:00",
+ "summary": {
+  "started": 3,
+  "done": 2,
+  "partial": 1,
+  "noresponse": 1,
+  "total": 4
+ },
+ "rows": [
+  {
+   "id": "doking1",
+   "name": "도킹1",
+   "state": "미이행",
+   "started": true,
+   "beat": "2026-12-16T12:15:15+09:00",
+   "auth": "ok",
+   "authRound": "R-2026-12-16-1600",
+   "items": 5,
+   "done": 0,
+   "blocked": 0,
+   "open": 5,
+   "requests": 2,
+   "delivered": 2,
+   "commits": 5,
+   "inboxRead": true
+  },
+  {
+   "id": "doking2",
+   "name": "도킹2",
+   "state": "완료",
+   "started": true,
+   "beat": "2026-12-16T12:18:05+09:00",
+   "auth": "ok",
+   "authRound": "R-2026-12-16-1600",
+   "items": 10,
+   "done": 4,
+   "blocked": 6,
+   "open": 0,
+   "requests": 6,
+   "delivered": 1,
+   "commits": 1,
+   "inboxRead": true
+  },
+  {
+   "id": "doking3",
+   "name": "도킹3",
+   "state": "무응답",
+   "started": false,
+   "beat": "2026-12-16T11:45:00+09:00",
+   "auth": "ok",
+   "authRound": "R-2026-12-16-1000",
+   "items": 6,
+   "done": 0,
+   "blocked": 0,
+   "open": 6,
+   "requests": 2,
+   "delivered": 0,
+   "commits": 4,
+   "inboxRead": false
+  },
+  {
+   "id": "doking4",
+   "name": "도킹4",
+   "state": "완료",
+   "started": true,
+   "beat": "2026-12-16T12:18:06+09:00",
+   "auth": "ok",
+   "authRound": "R-2026-12-16-1600",
+   "items": 7,
+   "done": 4,
+   "blocked": 3,
+   "open": 0,
+   "requests": 5,
+   "delivered": 18,
+   "commits": 4,
+   "inboxRead": true
+  }
+ ],
+ "items": {
+  "A-90": {
+   "title": "회차 시작 확인 — office/agents/doking1.json",
+   "done": 2,
+   "blocked": 0,
+   "none": 2
+  },
+  "Q-01": {
+   "title": "Zentor 콜라보(Jessica) 회신 — 4항목 결정",
+   "done": 0,
+   "blocked": 2,
+   "none": 2
+  },
+  "Q-02": {
+   "title": "리틀리 UTM 4건·썸네일 교체 — 대표님 3분 작업(관리 화면 렌더 실패)",
+   "done": 0,
+   "blocked": 2,
+   "none": 2
+  },
+  "T-252": {
+   "title": "예약 8편 P0 보강 — 12-17 07:00 발행 전(오늘 라이브 첫 편 S1·S3 실패",
+   "done": 0,
+   "blocked": 0,
+   "none": 1
+  },
+  "T-253": {
+   "title": "publish_round.py 가 수동 항목·규칙을 지우지 않게 고친다",
+   "done": 0,
+   "blocked": 0,
+   "none": 1
+  },
+  "Q-03": {
+   "title": "검로드 첫 판매용 외부 채널 1건(Dev.to/Indie Hackers)",
+   "done": 0,
+   "blocked": 2,
+   "none": 0
+  },
+  "Q-04": {
+   "title": "스냅퓨즈 종결 방식 확인 (노션 Stripe KRW 연결은 12-11 완료)",
+   "done": 0,
+   "blocked": 1,
+   "none": 0
+  },
+  "Q-05": {
+   "title": "크몽 상품 6건 이미지 19→26장 보강 (T-179) — 재심사 7일 감수 여부",
+   "done": 0,
+   "blocked": 1,
+   "none": 0
+  },
+  "Q-06": {
+   "title": "검로드 소셜 계정 연결 + 프로필 체크리스트 완료(risk review 실마리)",
+   "done": 0,
+   "blocked": 1,
+   "none": 0
+  },
+  "T-243": {
+   "title": "Stripe 지급 계정 확정 — 화면에서 끝 4자리 캡처(3일 미해결)",
+   "done": 1,
+   "blocked": 0,
+   "none": 0
+  },
+  "T-244": {
+   "title": "노션 마켓 내부 검색 노출 실측 — 7종 × 검색어 2개(게시는 12-16 08:42 승인",
+   "done": 1,
+   "blocked": 0,
+   "none": 0
+  },
+  "T-245": {
+   "title": "복귀 신호 — 16:00 인박스 발행 뒤 30분 안에 round_sync --beat",
+   "done": 1,
+   "blocked": 0,
+   "none": 0
+  },
+  "T-246": {
+   "title": "workflows 권한을 결재 1건으로 — 1호 업로드·3호 keepalive 동시 해결",
+   "done": 0,
+   "blocked": 0,
+   "none": 1
+  },
+  "T-247": {
+   "title": "3호 라이브 반영 증거 — /v1/validate 응답 캡처 + keepalive 비용 1",
+   "done": 0,
+   "blocked": 0,
+   "none": 1
+  },
+  "T-248": {
+   "title": "5호 사실 재검증의 근거 고정 — 항목·값·출처 URL 표",
+   "done": 0,
+   "blocked": 0,
+   "none": 1
+  },
+  "T-249": {
+   "title": "Etsy 샵 멈춤 우회 — 3일을 '이메일 대기'로 세지 않는다",
+   "done": 1,
+   "blocked": 0,
+   "none": 0
+  },
+  "T-250": {
+   "title": "A+ 밴드 9/9 재현 경로 고정 — 밴드 9장을 Drive 검수함에",
+   "done": 1,
+   "blocked": 0,
+   "none": 0
+  },
+  "T-251": {
+   "title": "인쇄 결재 준비 + KDP 카드 만료 확인 (T-240 리뷰 0 이월 유지)",
+   "done": 1,
+   "blocked": 0,
+   "none": 0
+  }
+ }
+}

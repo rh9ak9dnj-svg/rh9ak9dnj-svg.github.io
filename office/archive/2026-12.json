@@ -2242,6 +2242,54 @@
      "evidence": [
       "commit:4341670"
      ]
+    },
+    {
+     "at": "12-15 09:47",
+     "title": "T-230 스레드·리틀리 계측 규칙 신설 — UTM 0/6·썸네일 307KB 적발",
+     "note": "리틀리 320/360/375/390px 실측: 가로 스크롤 0px(통과), 표·버튼 넘침 0. 적발 4건 — ① 링크 6개 UTM 0건 ② 상품 썸네일 1장 307,227B(나머지 1,766~7,308B, 42배) ③ 자체 채널 링크 2개 썸네일 없음 ④ '오늘의 추천템'이 12-14 상품. 스레드 평일 15시 발행 규칙에 UTM·썸네일 50KB 이하·2줄 제한·라벨 규칙을 추가.",
+     "evidence": [
+      "data:office/keyring/assets/tistory/littly-audit-1215.json"
+     ]
+    },
+    {
+     "at": "12-14 18:41",
+     "title": "12-14 18:30 검수 — 4인 체제 2회차(집계 4/3/1/0 · 실물 대조 11건 · 지시 9건 · R-2026-12-15-1000 발행)",
+     "note": "실물 통과: 도킹4 Etsy ZIP 2종(md5 479a8661·b600ed01, 26·8항목)·수수료 문서 Drive md5 26d3295·KDP A+ 승인 메일 5통(13:35~14:04)·Book #3 A+ 라이브·6호 5칸 표·CF footer md5 c938a829 / 도킹3 WonBack 라이브 3파일 md5 일치·6,000,000 경계 안내·넘침 0px / 도킹2 분리표 2,525B. 적발 2건: delivered id 오타 404, CF 메일 승인 후 미발송.",
+     "evidence": [
+      "data:office/keyring/meetings/2026-12-14-review-1830.md",
+      "data:office/report/R-2026-12-14-1600.json",
+      "data:office/registry/mailfeed.json",
+      "url:https://www.amazon.com/dp/B0HV3MCJX5"
+     ]
+    },
+    {
+     "at": "12-14 12:12",
+     "title": "12-14 12:00 검수 — 4인 체제 첫 회차(집계 2/2/0/2 · 실물 대조 6건 · 지시 8건)",
+     "note": "R-2026-12-14-1000: 시작 2/4·완료 2/4·무응답 2(도킹1 본인·도킹2). 도킹4 T-195~197 실물 통과 — Drive ZIP 1,208,985B md5 fbaf899c·내부 PDF 1,259,121B md5 0d1ee1ec·FILE_LIST 2,482B afdc61ee·md5.txt 76ee3374, 부모 폴더가 2권(12-13 3권 오지적 해소). 밴드 검사기는 합성 밴드로 57.1% exit 0·70.1% exit 2 재현. 도킹3 T-199 d935a89는 global-invoice-api(비공개) 커밋·keepalive-budget.md 5,615B. 적발: 도킹4 delivered[] 0건(자동 대조 불가), 도킹2 beat 12-13 16:20·인박스 안읽음·커밋 0, Etsy 24종 ZIP이 문서의 1,517,764B와 달리 1,517,837B(12-14 재포장본). R-2026-12-14-1600 발행·지시 8건(T-214~T-221), mailfeed 8건, board rp102~105. 검수록은 Drive `도킹-통합본부` 바로 아래에 업로드(1iwSG_rMeXW0oa3qxWnHxYirOIYToh70Y·16,573B).",
+     "evidence": [
+      "data:office/keyring/meetings/2026-12-14-review-1200.md",
+      "data:office/report/R-2026-12-14-1000.json",
+      "data:office/registry/mailfeed.json",
+      "drive:1iwSG_rMeXW0oa3qxWnHxYirOIYToh70Y"
+     ]
+    },
+    {
+     "at": "12-13 18:48",
+     "title": "T-180 종결 — 애드센스 반려 사유 확정: '가치가 별로 없는 콘텐츠'(사이트 화면 실측)",
+     "note": "애드센스 → 사이트 실측: daily-saving-note.tistory.com · 승인 '주의 필요' · 세부정보 '가치가 별로 없는 콘텐츠' · Ads.txt 해당 사항 없음 · 최종 업데이트 12-12 19:03 KST. 3회차 이월이던 '사유 미확정'이 끝났고, 원인은 리디렉션이 아니라 콘텐츠 가치다. 대응은 공개 24편 재고→비공개·통합·보강 시안 후 재신청 1회(T-213). 브라우저 캡처 browser/adsense-sites-2026-12-13-2026-12-13-184815.png(계정 주소가 보여 저장소에는 넣지 않음).",
+     "evidence": [
+      "url:https://adsense.google.com/adsense/u/0/pub-6321029888625703/sites/list"
+     ]
+    },
+    {
+     "at": "12-15 09:47",
+     "title": "T-229 티스토리 공개 30편 재고표 + 발행 전 검사기 신설 (현재 글 29점 → 보강 시안 100점)",
+     "note": "사이트맵 73 URL = 데스크톱 글 30 + `/m/` 사본 30. 실측: 공식 1차 출처 0/30 · meta description 400자·문장 접합 30/30 · 자체 계산·체크리스트 0편 · 제목 중복 0쌍. 검사기 검사 7항목 중 P0 3(스니펫·공식출처·직접캡처)·P1 4(자체가치·분량·제목·FAQ) — 현재 공개 글 29점·P0 3실패, 「자동차 검사」 보강 시안 v2는 100점·P0 0. 공식 출처 4건(법제처 2·정부24·공단) 200 확인, 공단 포털 직접 캡처 1장.",
+     "evidence": [
+      "data:office/keyring/assets/tistory/tistory-inventory-1215.md",
+      "data:office/keyring/assets/tistory/tistory_lint_1215.py",
+      "data:office/keyring/assets/tistory/boost-README-1215.md"
+     ]
     }
    ]
   },

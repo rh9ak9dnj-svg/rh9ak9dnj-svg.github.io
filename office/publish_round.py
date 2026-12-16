@@ -67,6 +67,13 @@ def main():
     rid = start.strftime("R-%Y-%m-%d-%H%M")
     prev = jload(p("round.json"), {}) or {}
 
+    # ② 이미 발행된 회차 id 는 다시 쓰지 않는다(12-16 T-253).
+    #    같은 id 를 다시 발행하면 인박스가 새로 쓰이면서 각자의 확인 기록이 무효가 되고,
+    #    그 회차에 이미 답한 사람이 '무응답'으로 다시 잡힌다.
+    if prev.get("id") == rid:
+        print("✗ %s 는 이미 발행된 회차입니다 — 다시 쓰지 않습니다(다음 슬롯으로 미루세요)." % rid, file=sys.stderr)
+        return 3
+
     rnd = {
         "schema": 1, "kind": "round", "id": rid,
         "label": "%s 회차" % start.strftime("%m-%d %H:%M"),
@@ -84,6 +91,18 @@ def main():
         ],
         "note": "이전 회차 %s → %s." % (prev.get("id") or "-", rid),
     }
+    # ① common 은 덮어쓰지 않고 id 로 병합한다(12-16 T-253).
+    #    이전에 손으로 넣은 규칙(A-93 등)이 발행할 때마다 사라지던 문제.
+    _ids = {c.get("id") for c in rnd["common"]}
+    _kept = []
+    for c in (prev.get("common") or []):
+        cid = c.get("id")
+        if cid and cid not in _ids:
+            rnd["common"].append(c)
+            _ids.add(cid)
+            _kept.append(cid)
+    if _kept:
+        print("· 이전 공통 규칙 유지: %s" % ", ".join(_kept))
     jdump(p("round.json"), rnd)
 
     made = 0
@@ -110,6 +129,33 @@ def main():
                               "title": "%s 결정: " % (d.get("by") or "대표님") + (d.get("decision") or ""),
                               "body": (d.get("note") or "")[:200], "due": "확인", "state": "open",
                               "origin": d.get("target")})
+        # ③ 이전 인박스의 수동 T-* 중 state=open 을 승계한다(12-16 T-253).
+        #    규칙·결재는 다시 만들지만 손으로 쓴 작업 지시는 여기서만 살아남는다.
+        #    카드 ack 에 done 이라고 적힌 건은 승계하지 않는다(끝난 일을 다시 시키지 않는다).
+        prev_inbox = jload(p("inbox", aid + ".json"), {}) or {}
+        ack = card.get("ack") or {}
+        ack_items = ack.get("items") or {}
+        ack_same = ack.get("round") == prev_inbox.get("round")
+        have = {i.get("id") for i in items}
+        carried = []
+        for it in (prev_inbox.get("items") or []):
+            iid = it.get("id") or ""
+            if not iid.startswith("T-") or iid in have:
+                continue
+            if it.get("state") != "open":
+                continue
+            if ack_same and ack_items.get(iid) == "done":
+                continue
+            body = it.get("body") or ""
+            if it.get("carriedFrom"):
+                body = "[이월 %s] " % it["carriedFrom"] + body
+            items.append({"id": iid, "kind": it.get("kind") or "task", "title": it.get("title") or "",
+                          "body": body, "due": it.get("due") or rnd["due"][11:16], "state": "open",
+                          "carriedFrom": it.get("carriedFrom") or prev_inbox.get("round")})
+            have.add(iid)
+            carried.append(iid)
+        if carried:
+            print("· %s 이월 작업: %s" % (aid, ", ".join(carried)))
         jdump(p("inbox", aid + ".json"), {
             "schema": 1, "id": aid, "name": card.get("name") or aid, "round": rid,
             "issuedAt": now.strftime("%Y-%m-%dT%H:%M:%S+09:00"), "from": "도킹1",
