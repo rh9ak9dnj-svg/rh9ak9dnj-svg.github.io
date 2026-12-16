@@ -352,11 +352,55 @@ label.field-label {
 .article li { margin-bottom: .45rem; }
 .article > section > h2 + p { font-size: 1.02rem; }
 
-.table-wrap { overflow-x: auto; border: 1px solid var(--line); border-radius: var(--radius-sm); background: var(--surface); }
+.table-wrap {
+  overflow-x: auto; border: 1px solid var(--line); border-radius: var(--radius-sm); background: var(--surface);
+  /* 표가 자기 상자보다 넓어지는 순간을 CSS 만으로 판정하려고 컨테이너 질의를 쓴다.
+     질의의 rem 은 루트 글자 크기라, 텍스트를 200% 로 키우면 같은 상자 폭에서도 질의가 걸려
+     표가 1열 카드로 접힌다(T-239 — 12-15 18:30 검수: 표 안 가로 스크롤 145~380px).
+     (body 글자 크기가 px 고정 17px 이라 em 은 텍스트 확대를 따라가지 않는다.) */
+  container-type: inline-size;
+}
 /* Only when a table is still wider than its box (very narrow phones) does the
    right-edge shade appear, so nobody has to guess that a column is cut off. */
 .table-wrap[data-scroll="1"] { box-shadow: inset -18px 0 16px -16px rgba(14, 32, 28, .45); }
 table { width: 100%; border-collapse: collapse; font-size: .92rem; }
+/* 2열 항목-값 표(예: 환급 구간)는 넓은 화면에서 가로로 늘리지 않는다 — 값이 화면 끝에 붙으면 읽기 어렵다. */
+table.pair { max-width: 32rem; }
+.table-wrap:has(> table.pair) { max-width: 33rem; }
+/* 폰 폭(≈480px 이하)과 텍스트를 키운 화면: 표를 없애지 않고 행 하나를 카드 하나로,
+   셀 하나를 '항목 — 값' 한 줄로 편다. 항목 이름은 각 셀의 data-label 에서 온다. */
+@container (max-width: 26rem) {
+  .table-wrap, .table-wrap:has(> table.pair) { overflow-x: visible; border: 0; background: none; box-shadow: none; max-width: none; }
+  .table-wrap table { display: block; width: auto; font-size: .92rem; }
+  .table-wrap thead {
+    position: absolute; width: 1px; height: 1px; margin: -1px; padding: 0; border: 0;
+    overflow: hidden; clip: rect(0 0 0 0); clip-path: inset(50%); white-space: nowrap;
+  }
+  .table-wrap tbody, .table-wrap tr, .table-wrap td { display: block; width: auto; }
+  .table-wrap tbody tr {
+    margin: 0 0 .6rem; border: 1px solid var(--line); border-radius: var(--radius-sm);
+    background: var(--surface); overflow: hidden;
+  }
+  .table-wrap tbody tr:last-child { margin-bottom: 0; }
+  .table-wrap td, .table-wrap td.num { text-align: left; }
+  .table-wrap td {
+    display: flex; gap: .8rem; justify-content: space-between; align-items: baseline;
+    padding: .5rem .75rem; border-bottom: 1px solid var(--line); text-align: left;
+    overflow-wrap: anywhere;
+  }
+  .table-wrap tr td:last-child { border-bottom: 0; }
+  .table-wrap td::before {
+    content: attr(data-label); flex: 0 0 auto; width: 42%;
+    font-size: .78em; font-weight: 650; letter-spacing: .01em; color: var(--muted);
+  }
+  .table-wrap td[data-label=""]::before { content: none; }
+  .table-wrap td[data-label=""] { font-weight: 650; color: var(--ink); background: var(--surface-2); }
+}
+/* 320px·200% 처럼 한 줄에 항목과 값을 나란히 둘 폭이 없을 때는 위아래로 쌓는다. */
+@container (max-width: 14rem) {
+  .table-wrap td { display: block; }
+  .table-wrap td::before { display: block; width: auto; margin-bottom: .15rem; }
+}
 th, td { text-align: left; padding: .68rem .8rem; border-bottom: 1px solid var(--line); vertical-align: top; }
 /* 390px phones: the 4- and 5-column tables used to run 26-44px past the box and
    cut the last column mid-word. Tighter gutters and a slightly smaller face let

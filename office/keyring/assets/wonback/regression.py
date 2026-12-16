@@ -20,6 +20,13 @@ C3  세금 환급 경계     — index.html 에서
 C4  FAQ 구조화 데이터  — index.html · climate-card.html 의 FAQPage JSON-LD 가
                           각 페이지 화면 FAQ 9문항과 같은 질문·같은 답을 담고 있다
                           (화면 문구는 바꾸지 않는다)
+C5  표 내부 가로 넘침 0 — 두 페이지 모든 <table> 을 320px·100% 와 320px·200% 에서 재어
+                          보이는 상자(.table-wrap)보다 표가 넓어지지 않았는지 본다 (≤ 1px)
+                          (T-239 · 12-15 18:30 검수: 표 안에서만 145~380px 가로 스크롤,
+                          100% 에서도 8~44px — 문서 전체 넘침은 0 이라 C1·C2 로는 안 잡혔다.)
+                          주의: 표 자신의 scrollWidth-clientWidth 만 보면 0 이 나온다(표는 자기
+                          내용만큼 넓어진 채 clientWidth=scrollWidth). 그래서 '표 폭 - 상자 폭'과
+                          '상자 scrollWidth-clientWidth' 를 함께 재고, 셋 중 큰 값을 판정에 쓴다.
 
 사용법
 ------
@@ -90,6 +97,22 @@ OVERFLOW_JS = """() => {
   return { over: de.scrollWidth - de.clientWidth, vw: de.clientWidth, sw: de.scrollWidth };
 }"""
 
+# 표 하나하나를 보이는 상자와 비교한다 — 표가 상자 밖으로 나간 양, 상자 자신의 스크롤,
+# 표 내부 스크롤 중 가장 큰 값이 그 표의 '가로 넘침'이다.
+TABLES_JS = """() => {
+  const out = [];
+  document.querySelectorAll('table').forEach((t, i) => {
+    const wrap = t.closest('.table-wrap');
+    const rect = t.getBoundingClientRect();
+    const wcw = wrap ? wrap.clientWidth : t.clientWidth;
+    const inner = Math.max(0, t.scrollWidth - t.clientWidth);
+    const outside = wrap ? Math.max(0, Math.round(rect.width) - wcw, wrap.scrollWidth - wcw) : 0;
+    out.push({ i: i, mode: getComputedStyle(t).display, cols: t.tHead && t.tHead.rows[0] ? t.tHead.rows[0].cells.length : 0,
+               wrap: wcw, table: Math.round(rect.width), inner: inner, outside: outside });
+  });
+  return out;
+}"""
+
 
 def measure(page, url, width, text200):
     page.set_viewport_size({"width": width, "height": 900})
@@ -99,6 +122,16 @@ def measure(page, url, width, text200):
         page.evaluate("(px) => { document.documentElement.style.fontSize = px; }", TEXT200)
         page.wait_for_timeout(200)
     return page.evaluate(OVERFLOW_JS)
+
+
+def measure_tables(page, url, width, text200):
+    page.set_viewport_size({"width": width, "height": 900})
+    page.goto(url, wait_until="load")
+    page.wait_for_timeout(250)
+    if text200:
+        page.evaluate("(px) => { document.documentElement.style.fontSize = px; }", TEXT200)
+        page.wait_for_timeout(200)
+    return page.evaluate(TABLES_JS)
 
 
 def read_refund(page, amount):
@@ -161,7 +194,7 @@ def check_faq(markup):
 
 
 def main():
-    ap = argparse.ArgumentParser(description="WonBack 회귀 점검 (320px / 텍스트 200% / 환급 경계)")
+    ap = argparse.ArgumentParser(description="WonBack 회귀 점검 (320px / 텍스트 200% / 표 내부 넘침 / 환급 경계)")
     ap.add_argument("--local", action="store_true", help="라이브 대신 저장소 파일(file://)로 잰다")
     ap.add_argument("--url", default=LIVE, help="기준 URL (기본 %s)" % LIVE)
     ap.add_argument("--json", dest="json_out", help="결과를 JSON 으로 저장할 경로")
@@ -224,6 +257,20 @@ def main():
             ok, detail = check_faq(markup) if markup else (False, "HTML 을 읽지 못했습니다")
             record("C4 %s FAQPage JSON-LD" % label, ok, detail)
 
+        # C5 · 표 내부 가로 넘침 0 (T-239)
+        for label, url in (("index", index_url), ("climate-card", climate_url)):
+            for text200 in (False, True):
+                rows_t = measure_tables(page, url, WIDTH, text200)
+                worst = max([max(r["inner"], r["outside"]) for r in rows_t] + [0])
+                modes = {r["mode"] for r in rows_t}
+                mode = "표" if modes == {"table"} else ("1열 카드" if modes == {"block"} else "혼합")
+                detail = "%d개 표 · 최대 %dpx · %s" % (len(rows_t), worst, mode)
+                if worst > 1:
+                    detail += " · " + ", ".join(
+                        "#%d(표 %dpx/상자 %dpx)" % (r["i"], r["table"], r["wrap"])
+                        for r in rows_t if max(r["inner"], r["outside"]) > 1)
+                record("C5 %s @320px%s" % (label, " 200%" if text200 else ""), worst <= 1, detail)
+
         browser.close()
 
     passed = len([r for r in rows if r["ok"] and not r["check"].startswith("참고")])
@@ -238,7 +285,7 @@ def main():
     if fails:
         print("✗ 실패 %d건: %s" % (len(fails), " / ".join(fails)))
         return 1
-    print("✓ WonBack 회귀 %d/%d 통과 — 320px 넘침 0px · 텍스트 200%% 넘침 0px · 환급 경계 5,999,999→%s / 6,000,000→%s · FAQPage 9문항"
+    print("✓ WonBack 회귀 %d/%d 통과 — 320px 넘침 0px · 텍스트 200%% 넘침 0px · 표 내부 넘침 0px · 환급 경계 5,999,999→%s / 6,000,000→%s · FAQPage 9문항"
           % (passed, total, REFUND_AT_5999999, REFUND_AT_6000000))
     return 0
 
