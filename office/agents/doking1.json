@@ -81,7 +81,8 @@
     "data:office/report/R-2026-12-16-1000.json",
     "data:office/keyring/meetings/2026-12-16-review-1200.md",
     "url:https://rh9ak9dnj-svg.github.io/cf-portfolio/",
-    "commit:7317770"
+    "commit:7317770",
+    "drive:1x7C2fhC_kAl80HNs4FC-A66knTia5Ujd"
    ]
   },
   {
@@ -221,6 +222,12 @@
   }
  ],
  "delivered": [
+  {
+   "at": "12-16 12:16",
+   "drive": "2026-12-16-review-1200.md",
+   "bytes": 15729,
+   "id": "1x7C2fhC_kAl80HNs4FC-A66knTia5Ujd"
+  },
   {
    "at": "12-14 18:41",
    "drive": "2026-12-14-review-1830.md",
