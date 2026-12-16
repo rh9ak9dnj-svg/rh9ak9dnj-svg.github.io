@@ -1,0 +1,164 @@
+{
+ "schema": 1,
+ "kind": "round-report",
+ "round": "R-2026-12-16-1000",
+ "note": "",
+ "at": "2026-12-16T12:04:33+09:00",
+ "summary": {
+  "started": 2,
+  "done": 1,
+  "partial": 1,
+  "noresponse": 2,
+  "total": 4
+ },
+ "rows": [
+  {
+   "id": "doking1",
+   "name": "도킹1",
+   "state": "미이행",
+   "started": true,
+   "beat": "2026-12-15T18:46:18+09:00",
+   "auth": "ok",
+   "authRound": "R-2026-12-16-1000",
+   "items": 5,
+   "done": 0,
+   "blocked": 0,
+   "open": 5,
+   "requests": 2,
+   "delivered": 1,
+   "commits": 0,
+   "inboxRead": true
+  },
+  {
+   "id": "doking2",
+   "name": "도킹2",
+   "state": "무응답",
+   "started": false,
+   "beat": "2026-12-15T16:19:59+09:00",
+   "auth": "ok",
+   "authRound": "R-2026-12-15-1600",
+   "items": 9,
+   "done": 0,
+   "blocked": 0,
+   "open": 9,
+   "requests": 6,
+   "delivered": 1,
+   "commits": 0,
+   "inboxRead": false
+  },
+  {
+   "id": "doking3",
+   "name": "도킹3",
+   "state": "완료",
+   "started": true,
+   "beat": "2026-12-16T11:45:00+09:00",
+   "auth": "ok",
+   "authRound": "R-2026-12-16-1000",
+   "items": 4,
+   "done": 2,
+   "blocked": 2,
+   "open": 0,
+   "requests": 2,
+   "delivered": 0,
+   "commits": 4,
+   "inboxRead": true
+  },
+  {
+   "id": "doking4",
+   "name": "도킹4",
+   "state": "무응답",
+   "started": false,
+   "beat": "2026-12-15T18:23:22+09:00",
+   "auth": "ok",
+   "authRound": "R-2026-12-15-1600",
+   "items": 5,
+   "done": 0,
+   "blocked": 0,
+   "open": 5,
+   "requests": 5,
+   "delivered": 12,
+   "commits": 0,
+   "inboxRead": false
+  }
+ ],
+ "items": {
+  "A-90": {
+   "title": "회차 시작 확인 — office/agents/doking1.json",
+   "done": 1,
+   "blocked": 0,
+   "none": 3
+  },
+  "Q-01": {
+   "title": "Zentor 콜라보(Jessica) 회신 — 4항목 결정",
+   "done": 0,
+   "blocked": 1,
+   "none": 3
+  },
+  "Q-02": {
+   "title": "리틀리 UTM 4건·썸네일 교체 — 대표님 3분 작업(관리 화면 렌더 실패)",
+   "done": 0,
+   "blocked": 1,
+   "none": 3
+  },
+  "T-241": {
+   "title": "T-235 이월 — 색인 제외 목록 대조(로그인) + 예약 9편 첫 발행 07:00 검사기",
+   "done": 0,
+   "blocked": 0,
+   "none": 1
+  },
+  "T-242": {
+   "title": "15시 스레드 첫 답글 UTM·리틀리 클릭 측정 시작 — 오늘 글(Dg9W8twEmgW) ",
+   "done": 0,
+   "blocked": 0,
+   "none": 1
+  },
+  "Q-03": {
+   "title": "검로드 첫 판매용 외부 채널 1건(Dev.to/Indie Hackers)",
+   "done": 0,
+   "blocked": 0,
+   "none": 2
+  },
+  "Q-04": {
+   "title": "스냅퓨즈 종결 방식 확인 (노션 Stripe KRW 연결은 12-11 완료)",
+   "done": 0,
+   "blocked": 0,
+   "none": 1
+  },
+  "Q-05": {
+   "title": "크몽 상품 6건 이미지 19→26장 보강 (T-179) — 재심사 7일 감수 여부",
+   "done": 0,
+   "blocked": 0,
+   "none": 1
+  },
+  "Q-06": {
+   "title": "검로드 소셜 계정 연결 + 프로필 체크리스트 완료(risk review 실마리)",
+   "done": 0,
+   "blocked": 0,
+   "none": 1
+  },
+  "T-237": {
+   "title": "Stripe 지급 계정 세 번째 ID 확인 — 18:03 알림(끝 1VQ4)과 근거 ID ",
+   "done": 0,
+   "blocked": 0,
+   "none": 1
+  },
+  "T-238": {
+   "title": "노션 마켓 내부 검색 노출 실측 — 7종 × 대표 검색어 2개, 안 잡히는 종만 제목·설명",
+   "done": 0,
+   "blocked": 0,
+   "none": 1
+  },
+  "T-239": {
+   "title": "T-233 이월 — 200%에서 표 1열 카드 전환 + 회귀에 '표 내부 스크롤 0' 케이",
+   "done": 1,
+   "blocked": 0,
+   "none": 0
+  },
+  "T-240": {
+   "title": "리뷰 0 탈출 — 백매터 리뷰 요청 1쪽 정책 확인 + 12종 리스팅 검증 스크립트 + 밴",
+   "done": 0,
+   "blocked": 0,
+   "none": 1
+  }
+ }
+}
