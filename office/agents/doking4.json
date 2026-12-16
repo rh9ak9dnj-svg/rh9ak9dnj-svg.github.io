@@ -112,7 +112,7 @@
   {
    "at": "12-16 12:30",
    "title": "T-251 포토몬 결재 준비(15클릭·7,900원·도착 12-19~22) + KDP 카드 만료 확인(등록 카드 0건) + T-240 백매터 정책",
-   "note": "① 포토몬 주문 경로 직접 수행: 결제 직전까지 15클릭(업로드→Square→12x12→무광→장바구니), 로그인 벽에 비회원 주문 탭도 있음 확인, 장바구니 7,900원 1건으로 정리, 페이지 표기 12-18 발송. ② KB카드 메일은 VestMail 암호화로 카드 식별 불가 → Amazon 지갑 결제수단 0건·KDP 지급은 은행계좌(KR 899, KRW/PLN/SEK) 실측 → 만료가 KDP 정지로 이어지지 않음. ③ 백매터 리뷰 요청은 KDP 금지 조항 없음(금지는 description 필드) — 공식 인용 4건·조건 5개·영문 1쪽 문안·갱신 9단계·activity book 반영 3~4주.",
+   "note": "① 포토몬 주문 경로 직접 수행: 결제 직전까지 15클릭(업로드→Square→12x12→무광→장바구니), 로그인 벽에 비회원 주문 탭도 있음 확인, 장바구니 7,900원 1건으로 정리, 페이지 표기 12-18 발송. ② KB카드 메일은 VestMail 암호화로 카드 식별 불가 → Amazon 지갑 결제수단 0건·KDP 지급은 은행계좌(KR 899, KRW/PLN/SEK) 실측 → 만료가 KDP 정지로 이어지지 않음. ③ 백매터 리뷰 요청은 KDP 금지 조항 없음(금지는 description 필드) — 공식 인용 4건·조건 5개·영문 1쪽 문안·갱신 9단계·activity book 반영 3~4주. 증거 캡처 2장은 저장소 `office/keyring/assets/kdp/photomon_cart_7900_2026-12-16.png`·`photomon_login_guest_option_2026-12-16.png`(사본 kdp-project/evidence/2026-12-16_t251/).",
    "evidence": [
     "drive:1rtm8Pq-cYcdDdrCWnGAb70PnI-iref0L",
     "drive:1r7LQYXFOAHsz-BlyztEdwBOMrvXLZeIP",
@@ -271,18 +271,6 @@
   }
  ],
  "delivered": [
-  {
-   "at": "12-16 12:40",
-   "drive": "photomon_cart_7900_2026-12-16.png",
-   "bytes": 101734,
-   "id": ""
-  },
-  {
-   "at": "12-16 12:40",
-   "drive": "photomon_login_guest_option_2026-12-16.png",
-   "bytes": 144642,
-   "id": ""
-  },
   {
    "at": "12-16 12:31",
    "drive": "aplus_bands_9/aplus_band_9_repro.json",
