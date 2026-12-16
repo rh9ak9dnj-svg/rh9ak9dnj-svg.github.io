@@ -6,22 +6,21 @@
  "role": "글로벌 개발 툴 — 1순위 피그마 다국어 검수 · 2순위 프레이머 유료 플러그인",
  "color": "#e8b02a",
  "beat": {
-  "at": "2026-12-15T10:04:43+09:00",
-  "round": "R-2026-12-15-1000",
+  "at": "2026-12-16T10:06:09+09:00",
+  "round": "R-2026-12-16-1000",
   "auth": "ok"
  },
  "ack": {
-  "round": "R-2026-12-15-1000",
-  "at": "10:20",
+  "round": "R-2026-12-16-1000",
+  "at": "10:25",
   "items": {
    "A-90": "done",
    "Q-01": "blocked",
    "Q-02": "blocked",
-   "T-224": "done",
-   "T-225": "done"
+   "T-239": "done"
   }
  },
- "mood": "12-15 10시 — WonBack 승계 잔여를 닫았다: climate-card 320px·텍스트 200% 19px→0px(862773c), 회귀 스크립트 신설로 회차 손확인 종료(라이브 8/8). T-225는 keepalive 절차 3줄·비교 2줄 카드 고정 + FAQPage 9문항 검증(이미 있었음). 남은 병목은 결재 3건(4호 제출+캡처, keepalive 1클릭, 2호 데스크톱 실기)과 WonBack 외부 유입",
+ "mood": "12-16 10시 — T-239를 닫았다: 320px·200%에서 표 내부 넘침 145~382px→0px(7317770, 표→1열 카드), 회귀 C5 신설로 표 판정도 스크립트가 맡는다(라이브 12/12·300~1440px×100%/200% 불일치 0). keepalive 결재 카드는 d-1214-001 확정으로 내렸고 WonBack은 5호 호수로 맞췄다. 남은 병목은 결재 2건(4호 제출, 2호 데스크톱 실기)과 3호 keepalive — 원격 main에 워크플로 파일이 아직 없다",
  "current": [
   {
    "title": "도킹3 2호 (피그마 다국어 검수)",
@@ -42,7 +41,7 @@
    "kind": "active",
    "progress": 88,
    "status": "",
-   "note": "12-14 T-215: 1월 558h·여유 192h. keepalive 커밋은 d-1214-001 승인 뒤에도 App workflows 권한 거부로 푸시 실패(12:39) — 남은 것은 대표님 30초 1회(절차 3줄·비교 2줄은 requests rq-doking3-keepalive). 실제 호출은 12-08 검증 2건뿐"
+   "note": "12-16 확인: 원격 main에 .github/workflows/invoice-api-keepalive.yml 없음 → keepalive 미가동. d-1214-001 승인은 있으나 App workflows 권한 거부라 내 푸시 불가 — 대표님 1회 커밋 또는 권한 부여만 남음. 결재 카드에서는 내림"
   },
   {
    "title": "도킹3 1호 (VS코드 스니펫)",
@@ -59,14 +58,25 @@
    "note": "다음 회차 12-15 18:00 · 고정 점검: 매달 20일 Render 무료 사용량(Free Instance Hours ≤ 24×경과일+20h) 1회, 초과 시 창을 20시간/일로 넓힘 · 결재 대기: 4호 제출+캡처, keepalive 1클릭, 2호 데스크톱 실기"
   },
   {
-   "title": "도킹3 WonBack (달러 애드센스 웹툴)",
+   "title": "도킹3 5호 (WonBack 달러 애드센스 웹툴)",
    "kind": "active",
    "progress": 60,
    "status": "",
-   "note": "12-15 T-224: climate-card 320px·200% 19px→0px(.stat-grid.two auto-fit), 라이브 회귀 8/8(862773c·0px). 회차 손확인은 스크립트(office/keyring/assets/wonback/regression.py)로 대체. 다음 1줄: Reddit r/koreatravel 규정 답변+링크 1회(대표님 명의, 승인 후) — 외부 유입 아직 0"
+   "note": "12-16 T-239: 320px·200% 표 내부 넘침 145~382px→0px(.table-wrap 컨테이너 질의 26rem→1열 카드), 회귀 C5(표 내부 0) 추가 → 라이브 12/12(7317770). 다음 1줄: Reddit r/koreatravel 답변+링크 1회(대표님 명의·승인 후) — 외부 유입 0"
   }
  ],
  "completed": [
+  {
+   "at": "12-16 10:25",
+   "title": "T-239 WonBack 표 내부 가로 넘침 145~382px→0px(320px·200%) + 회귀 C5 신설 + keepalive 결재 정리·5호 호수 표기",
+   "note": "원인: 표가 auto 레이아웃이라 내용 min-content 만큼 넓어지는데 .table-wrap의 overflow-x:auto가 문서 넘침을 0으로 만들어 C1·C2에 안 걸렸다. 넘치는 표도 scrollWidth-clientWidth가 0(표가 이미 넓어진 상태)이라 그 값만으로는 판정 불가 → 상자(.table-wrap) 폭과 비교해야 잡힌다. 고침: .table-wrap을 컨테이너 질의 상자로 만들고 @container 26rem에서 표를 1열 카드(행=카드, 셀=항목–값, 라벨은 td data-label)로, 14rem에서 항목·값 세로 쌓기. 질의 단위는 rem — body 글자가 px 17px 고정이라 em은 텍스트 200%를 못 따라간다. 표 8개에 data-label 추가, 환급 구간 표는 4열→2열 14행(오름차순), 항목–값 표 폭 32rem, 캐시 v=1216·sitemap 12-16. 회귀 C5(320px 100%·200%, 8표) 추가: 수정 전 라이브에서 index 최대 382px·climate 328px로 실패(검수자 수치 385/281/565/554/569·431/450/566 재현), 배포 뒤 12/12 통과·표 내부 0px. 300~1440px 40px 간격 × 100%/200% 전수 훑음 불일치 0(문서 넘침도 0). keepalive 결재 카드는 d-1214-001 확정으로 requests에서 내렸고, WonBack을 '도킹3 5호'로 표기.",
+   "evidence": [
+    "commit:7317770",
+    "url:https://rh9ak9dnj-svg.github.io/",
+    "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/wonback/regression.py",
+    "shot:downloads/wonback-1216/index-320-200--live.png"
+   ]
+  },
   {
    "at": "12-15 10:20",
    "title": "T-224 WonBack 회귀 점검 자동화 + climate-card 320px·텍스트 200% 잔여 19px→0px",
@@ -165,14 +175,6 @@
     "commit:rh9ak9dnj-svg/framer-layout-qa@364adf7",
     "shot:browser/framer-new-plugin-dialog-2026-12-13-2026-12-13-181150.png"
    ]
-  },
-  {
-   "at": "12-13 18:06",
-   "title": "도킹3 1호 (VS코드 스니펫) 12-13 실측 — 내려받기 133·설치 7",
-   "note": "갤러리 extensionquery: downloadCount 133(12-11 129)·install 7(공개 페이지 '7 installs')·평점 0·결제 0·v0.3.3. 순위 코드 screenshot 2/50·screenshot code 1/50·code to image 4/50·code image 40/50 그대로. npm test 147·check:claims 27 PASS. 추가 투자 없이 12-23 판정 유지",
-   "evidence": [
-    "url:https://marketplace.visualstudio.com/items?itemName=pixelforge-studio.snapcode-studio"
-   ]
   }
  ],
  "improve": [
@@ -190,18 +192,6 @@
    "from": "creator-gate",
    "evidence": [
     "commit:rh9ak9dnj-svg/framer-layout-qa@364adf7"
-   ]
-  },
-  {
-   "id": "rq-doking3-keepalive",
-   "title": "도킹3 3호 (인보이스 API) — keepalive 커밋 1회",
-   "ask": "12-14 12:30 승인(d-1214-001) 완료. 제 푸시는 App workflows 권한 때문에 계속 거부됩니다. 남은 30초 1회:\n1) rh9ak9dnj-svg.github.io → Add file → Create new file\n2) 경로 .github/workflows/invoice-api-keepalive.yml\n3) office/keyring/tools/invoice-api-keepalive.yml 내용을 그대로 붙여넣고 Commit\n비교: (가) GitHub App 'workflows' 권한 부여 — 클릭 0회, 이후 제가 직접 커밋·수정(대신 App이 이 저장소 워크플로를 쓸 수 있음) / (나) 지금 1회 수동 커밋 — 클릭 1회, 파일이 바뀔 때마다 또 필요(12-14 크론 변경으로 이미 한 번 어긋남). 권장은 (가). 둘 다 비용 $0",
-   "due": "12-15",
-   "urgency": "보통",
-   "from": "coldstart",
-   "evidence": [
-    "commit:rh9ak9dnj-svg/global-invoice-api@d8736ac",
-    "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/tools/invoice-api-keepalive.yml"
    ]
   },
   {

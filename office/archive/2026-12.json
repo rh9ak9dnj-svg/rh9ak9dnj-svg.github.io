@@ -2189,6 +2189,14 @@
       "commit:rh9ak9dnj-svg/global-invoice-api@6314fc6",
       "url:https://invoice-core-api.onrender.com/health"
      ]
+    },
+    {
+     "at": "12-13 18:06",
+     "title": "도킹3 1호 (VS코드 스니펫) 12-13 실측 — 내려받기 133·설치 7",
+     "note": "갤러리 extensionquery: downloadCount 133(12-11 129)·install 7(공개 페이지 '7 installs')·평점 0·결제 0·v0.3.3. 순위 코드 screenshot 2/50·screenshot code 1/50·code to image 4/50·code image 40/50 그대로. npm test 147·check:claims 27 PASS. 추가 투자 없이 12-23 판정 유지",
+     "evidence": [
+      "url:https://marketplace.visualstudio.com/items?itemName=pixelforge-studio.snapcode-studio"
+     ]
     }
    ]
   },
