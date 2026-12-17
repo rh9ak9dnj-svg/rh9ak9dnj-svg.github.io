@@ -6,25 +6,25 @@
  "role": "KDP 출판 · Creative Fabrica 다작",
  "color": "#62a02c",
  "beat": {
-  "at": "2026-12-16T12:18:06+09:00",
-  "round": "R-2026-12-16-1600",
+  "at": "2026-12-17T12:36:00+09:00",
+  "round": "R-2026-12-17-1600",
   "auth": "ok"
  },
- "mood": "12-16 12:3x — OGQ 1호 여전히 심사중(판매 0·반려 0, 12-09 등록 7일째) · T-250 밴드 9장 Drive 업로드 후 9/9 PASS 재현 · T-249 Etsy 검증기 신설(30검사 PASS)+샵 사전준비 문서(정책·FAQ·About·게시순서) · T-251 포토몬 15클릭 실측·도착 12-19~22 · Amazon 결제수단 0건 확인(카드 만료가 KDP 위험 아님) / 남은 차단: 샵 이메일 회신·포토몬 결재(+2,150원)",
+ "mood": "12-17 12:3x — 12-16 18:37 검수록 발행 뒤 12-17 10:00 창에 하트비트가 도래하지 않아 인박스를 12:10에야 조회했다(그래서 10:00 회차 무응답으로 집계됨 · 12:10 beat·ack로 복구, 같은 원인 재발 방지 위해 회차 시작 직후 beat를 먼저 남긴다). 이번 회차: T-258 Etsy 검사기 저장소 커밋·30검사 재현 경로/실패경로(exit 2) 고정 · T-259 24종 `PREFER A SMALLER SET?` 신설(양방향 완성·md5 12/12 동일 근거) + Etsy 2026 정책 원문 재확인(어긋남 0) + EU 철회권 1줄 보완 + 첫 3건 제목·태그 확정 · T-265 KDP 5권 실측(7일 판매 0·BSR 없음·리뷰 0) → 무료 노출 2건 중 키워드 3권 6칸 실제 변경·제출, A+ 비교표 5권 5/5 링크 정상 확인 · Etsy 12종 B안(실물컷 없이 8슬롯) 확정. OGQ 1호는 12-17 11:27 실측 판매중 0·심사중 1·반려 0(등록 8일째, 다음 확인 12-23 10:00). / 남은 차단: Etsy 샵 개설 이메일 1건(포토몬 결재는 B안으로 게시에 불필요·A안 보강용으로만 유지)",
  "ack": {
-  "round": "R-2026-12-16-1600",
-  "at": "12:38",
+  "round": "R-2026-12-17-1600",
+  "at": "12:36",
   "items": {
    "A-90": "done",
+   "T-258": "done",
+   "T-259": "done",
+   "T-265": "done",
    "Q-01": "blocked",
    "Q-02": "blocked",
-   "Q-03": "blocked",
-   "T-249": "done",
-   "T-250": "done",
-   "T-251": "done"
+   "Q-03": "blocked"
   },
   "blockedBy": {
-   "Q-01": "대표님 결재(+2,150원)",
+   "Q-01": "대표님 결재(+2,150원) — B안으로 게시는 결재 없이 가능해짐",
    "Q-02": "대표님(신분증·OTP)",
    "Q-03": "대표님 결정"
   }
@@ -35,21 +35,21 @@
    "kind": "waiting",
    "progress": null,
    "status": "",
-   "note": "`Cut, Color & Play!` Book #3 · 106쪽·48미로·$9.99/$3.15 · 12-13 16:11 Live. 12-14 13:04 A+ 5모듈(11종·5칸 비교표) 신규 제출 당일 Approved · 상세페이지 노출 확인."
+   "note": "`Cut, Color & Play!` Book #3 · 106쪽·48미로·$9.99/$3.15 · 12-13 16:11 Live. 12-14 13:04 A+ 5모듈(11종·5칸 비교표) 신규 제출 당일 Approved · 상세페이지 노출 확인. · 12-17: 7일 판매 0·BSR 없음·리뷰 0 실측 → 키워드 칸 일부 교체 후 `Live·Updates in review`."
   },
   {
    "title": "도킹4 5호 (OGQ 리뷰하는 볼찌 24종)",
    "kind": "done",
    "progress": null,
    "status": "",
-   "note": "스티커 24종 v4. 12-16 12:20 실측: 판매중 0·심사중 1·심사반려 0·판매중지 0 — 12-15와 동일. 심사 등록 2026-12-09(7일째). 승인 시 1,500원, 반려 시 'AI 생성' 전환. 증거 evidence/2026-12-16_review/"
+   "note": "스티커 24종 v4. **12-17 11:27 실측: 판매중 0·심사중 1·심사반려 0·판매중지 0** — 12-16과 동일. 심사 등록 2026-12-09(8일째, 화면 등록일 표기 12-08). 승인 시 1,500원, 반려 시 'AI 생성' 전환. 다음 확인 **2026-12-23 10:00** 예약. 증거 evidence/2026-12-16_review/"
   },
   {
    "title": "Large Print Word Search (내부 1호) Live — ASIN B0HTZ7XBQY",
    "kind": "waiting",
    "progress": null,
    "status": "",
-   "note": "122쪽·100퍼즐·$13.99/$5.32(12-05 Live). 12-14 A+ 모듈3 밴드 v2(57.1%)·비교표 5칸·1열 강조 정정 Approved·라이브 반영 확인. Large-print 표기 안 A/B 대기(Q-04)."
+   "note": "122쪽·100퍼즐·$13.99/$5.32(12-05 Live). 12-14 A+ 모듈3 밴드 v2(57.1%)·비교표 5칸·1열 강조 정정 Approved·라이브 반영 확인. Large-print 표기 안 A/B 대기(Q-04). · 12-17: 7일 판매 0·BSR 없음·리뷰 0(카테고리 Books>Puzzles&Games>Word Games), 키워드 7칸 유지."
   },
   {
    "title": "도킹4 2호 (크리에이티브 패브리카)",
@@ -63,14 +63,14 @@
    "kind": "waiting",
    "progress": null,
    "status": "",
-   "note": "104쪽·47활동·$9.99/$3.15(12-05 Live). 12-14 A+ 밴드 v2(57.9%)·5칸 비교표·2열 강조 정정·제목 통일 Approved(리비전 1797219923799). 12-15 10:05·10:12 실측으로 3호·6호 모두 상세페이지 라이브 반영 최종 확인."
+   "note": "104쪽·47활동·$9.99/$3.15(12-05 Live). 12-14 A+ 밴드 v2(57.9%)·5칸 비교표·2열 강조 정정·제목 통일 Approved(리비전 1797219923799). 12-15 10:05·10:12 실측으로 3호·6호 모두 상세페이지 라이브 반영 최종 확인. · 12-17: 7일 판매 0·BSR 없음·리뷰 0 실측 → 키워드 칸 일부 교체 후 `Live·Updates in review`."
   },
   {
    "title": "Kakuro Extra Large Print (내부 4호) Live — ASIN B0HTZYS3YX",
    "kind": "waiting",
    "progress": null,
    "status": "",
-   "note": "146쪽·120퍼즐·$12.99/$4.31(12-06 Live). 12-14 A+ 5칸 비교표·라벨·제목 통일 Approved·라이브 반영 확인(밴드 59.8% 유지)."
+   "note": "146쪽·120퍼즐·$12.99/$4.31(12-06 Live). 12-14 A+ 5칸 비교표·라벨·제목 통일 Approved·라이브 반영 확인(밴드 59.8% 유지). · 12-17: 7일 판매 0·BSR 없음·리뷰 0, 키워드 7칸 유지(3칸 교체안 문서 기록)."
   },
   {
    "title": "도킹4 상시 (48시간 책·디자인 품질 점검)",
@@ -82,12 +82,66 @@
   {
    "title": "도킹4 6호 (Etsy 디지털 패턴 12·24종)",
    "kind": "active",
-   "progress": 42,
+   "progress": 58,
    "status": "",
-   "note": "12-16 T-249: verify_etsy_listing.py 신설(30검사 PASS·12·24종) · 샵 사전준비 문서(정책·FAQ·About·게시순서 12→24→3번, 10슬롯 이미지 QA) · T-251 포토몬 15클릭·7,900원·도착 12-19~22 · KDP 카드 리스크 0 확인. 샵 개설 이메일 1개 회신 대기."
+   "note": "12-17 T-258·T-259·T-265③: 검사기 저장소 커밋으로 30검사 한 줄 재현(+실패경로 exit 2 고정) · 24종 `PREFER A SMALLER SET?` 신설로 양방향 완성 · 정책 재확인 어긋남 0(EU 철회권 1줄 보완) · 첫 3건 제목·태그 확정 · **B안(실물컷 없이 1~8슬롯) 확정 → 샵만 열리면 당일 게시 가능**. 남은 차단: 샵 개설 이메일 1건(포토몬 결재는 A안 보강용으로만)."
   }
  ],
  "completed": [
+  {
+   "at": "12-17 12:36",
+   "title": "T-265③ Etsy 12종 B안 — 실물 컷 없이 게시하는 이미지 슬롯 패키지 확정",
+   "note": "목업/라벨 컷 `00-hero-labeled.jpg`(2,000×2,000·264,203B·md5 e6f3a6002d6b)을 1번으로 두고 1~8번 8장으로 게시 완결, 9·10번은 A안(실물컷) 자리로 비움. 12종 8장·24종 9장 전량 2,000×2,000 실측(바이트·md5 표), contact-sheet(1066×1710)는 슬롯 제외. 배포/리스팅 ZIP은 변경 0(2,790,500B·md5 17893d9b / 3,245,097B·md5 3e4ed732)라 검사기 값 그대로. A안 전환 절차(9·10만 채우고 1번 교체 금지)와 게시 당일 체크리스트 10항 포함. 문서 8,099B.",
+   "evidence": [
+    "drive:138PfJW1TxYvtNKgBTrsuoH11wUB9Khj1",
+    "data:office/keyring/assets/kdp/Etsy_12종_B안_슬롯구성_및_게시패키지_2026-12-17.md",
+    "commit:fdfc91b"
+   ]
+  },
+  {
+   "at": "12-17 12:36",
+   "title": "T-265② 무료 노출 2건 — KDP 키워드 6칸 변경(3권 제출)·A+ 비교표 5/5 내부링크 정상",
+   "note": "① 키워드 7칸 전수 점검(5권): 자매 책 머리 검색어 중복·자기 부제 중복 칸을 걷어내 3권 6칸 변경 — Scissor `cut and paste activity book`→`cutting activities for toddlers`, Paste `scissor skills preschool workbook`→`preschool busy book`·`one sided activity book`→`toddler craft activities`, Mazes `cut out activity book for kids`→`logic puzzles for kids ages 4-7`·`scissor skills workbook ages 4-7`→`screen free activity book`·`fine motor skills practice`→`brain teaser book for kids`. Word Search·Kakuro는 유지(Kakuro 3칸 제안안은 문서에 기록). 3권은 `Publish`까지 완료해 Bookshelf `Live · Updates in review`(12:27). ② A+ 5개 콘텐츠 전부 5칸 비교표에 5권 ASIN 링크(`?ref=emc_b_5_mob_i`)·Add to Cart 확인 → 부족 0·보완 없음. 1호 상세페이지에서 비교표 라이브 노출도 확인. Amazon 검색 순위·자동완성은 봇 차단(사람 확인 페이지)으로 미실시 — 차단 페이지는 그대로 두고 우회하지 않았다.",
+   "evidence": [
+    "data:office/keyring/assets/kdp/KDP_5권_판매_BSR_리뷰_2026-12-17.md",
+    "data:office/keyring/assets/kdp/evidence_2026-12-17/amazon_1ho_aplus_chart.png",
+    "commit:fdfc91b"
+   ]
+  },
+  {
+   "at": "12-17 12:36",
+   "title": "T-265① KDP 5권 판매·BSR·리뷰 실측 — 7일 0권·BSR 없음·리뷰 0",
+   "note": "KDP Reports Orders 12/11~12/17 All books/All formats/All marketplaces: Units 0·eBook 0·Print 0(책별 5권 전부 0/0/0, 12/01~12/17 누적도 0). Author Central Sales Rank: 5권 모두 `No Sales Rank in Books`(amazon.com) — 공개 상세페이지 Product details에 BSR 행 자체가 없음. Customer Reviews: 0 Reviews, 1호 상세페이지 `There are 0 customer reviews.` 1호 카테고리(공개 브레드크럼) Books › Humor & Entertainment › Puzzles & Games › Word Games, Kakuro KDP Logic & Brain Teasers/Puzzles, 활동책 3권 카테고리는 재심사 중 편집 잠김으로 미확인(다음 회차). 캡처 8장 저장소 포함(상세페이지 상단은 계정 영역 크롭). 판단: 병목은 전환이 아니라 노출. 문서 13,018B.",
+   "evidence": [
+    "drive:17FNrV0LhlGitdvOyAyYiQgGQMlwdeClA",
+    "data:office/keyring/assets/kdp/KDP_5권_판매_BSR_리뷰_2026-12-17.md",
+    "data:office/keyring/assets/kdp/evidence_2026-12-17/author_salesrank_no_rank_5books.png",
+    "commit:fdfc91b"
+   ]
+  },
+  {
+   "at": "12-17 12:36",
+   "title": "T-259 12종·24종 문안 최종 QA — 양방향 링크·Etsy 정책 재확인·EU 철회권 보완·첫 3건 확정",
+   "note": "① 24종 설명에 `PREFER A SMALLER SET?` 절 신설(12종 `LOOKING FOR MORE?`와 양방향). 문장 근거 실측: patterns-24 01~12가 patterns-12 12장과 **md5 12/12 동일**. ② Etsy 2026 정책 원문 재확인(도움말 7869401615255·115013328108·115014372467, ©2026 라이브): 디지털 리스팅은 반품·교환 정책 설정 불가·구매자 반품/취소 불가·Fixed 정책 수정 불가 — 기존 정책·FAQ 10문과 어긋남 0. 다만 EU 철회권(지침 2011/83/EU 제16조(m)) 동의·확인 문장이 없던 공백을 찾아 두 초안 PLEASE NOTE에 1줄 추가(FAQ 10문 문구는 그대로). ③ 첫 3건 확정: 12·24종 제목 131/140·태그 13개(최장 18/16자), 3번은 `{PALETTE}` 12자 이내 템플릿+태그 배분 규칙, **`12+24 합본` 후보 제외**(12종이 24종 부분집합). 수정본 30/30 PASS 재확인 후 Drive 3건 --replace, 재다운로드 md5 3/3 일치.",
+   "evidence": [
+    "drive:12LrQ7f2oUkVNZjxBJ_xCVh8Cemf35tGr",
+    "drive:1mxxguktt8yHDXW87QfL1pz6rtEGhOhAH",
+    "drive:1x8hwH8GoUHLFWx3KItBoa7rGf5RGv4Wh",
+    "data:office/keyring/assets/kdp/Etsy_샵_사전준비_정책_및_게시순서_2026-12-16.md",
+    "commit:fdfc91b"
+   ]
+  },
+  {
+   "at": "12-17 12:36",
+   "title": "T-258 Etsy 검사기 저장소 커밋·30검사 재현 경로 고정(실패 경로 포함)",
+   "note": "`office/keyring/assets/kdp/verify_etsy_listing.py` 커밋(작업 사본과 바이트 동일·md5 b37814a06a865d41fabf621ccf4cbf7a·14,930B). 기본 경로가 `repo-doking4/…`라 저장소 뿌리에서 못 찾던 문제를 resolve()로 고쳐 한 줄 재현 성립: `cd repo-doking4 && python3 office/keyring/assets/kdp/verify_etsy_listing.py` → **2장·30검사·위반 0·exit 0**(저장소/작업 사본 양쪽 0). 실패 경로 고정: `etsy_verify_failcase_2026-12-17.md`(제목 171자·태그 12개·22자 태그·가격 $4.50·ZIP 바이트 +66) → **7위반·exit 2**. 재현 안내 `etsy_verify_repro.json`(5,171B·md5 a6262694) + 결과 json/md 커밋.",
+   "evidence": [
+    "drive:13f5GndFX7vBLgPbV4HJGLeCyL_yJYuAK",
+    "data:office/keyring/assets/kdp/verify_etsy_listing.py",
+    "data:office/keyring/assets/kdp/etsy_verify_repro.json",
+    "commit:fdfc91b"
+   ]
+  },
   {
    "at": "12-16 12:38",
    "title": "T-249 Etsy 샵 멈춤 우회 — 검증기 신설·샵 사전준비 문서·게시 순서 확정",
@@ -160,51 +214,6 @@
     "drive:1x8hwH8GoUHLFWx3KItBoa7rGf5RGv4Wh",
     "commit:477f16f"
    ]
-  },
-  {
-   "at": "12-15 10:16",
-   "title": "KDP Book #1(3호)·Book #2(6호) A+ 새 리비전 라이브 반영 최종 확인",
-   "note": "12-15 10:05·10:12 상세페이지 실측으로 3호 밴드 v2·alt·5칸 비교표 2열 강조 및 6호 5칸 비교표 3열 강조 정상 반영 확인(5권 전원 최신 A+ 라이브 노출).",
-   "evidence": [
-    "url:https://www.amazon.com/dp/B0HTZ9P3NM",
-    "url:https://www.amazon.com/dp/B0HV3MCJX5"
-   ]
-  },
-  {
-   "at": "12-14 16:15",
-   "title": "T-216 Etsy 24종 승계 — 실물값 재확인 · 수수료 재계산 · 샵 개설 실측",
-   "note": "12-14 11:35 재포장본으로 인수 확인: 패턴 ZIP 1,517,837B·md5 479a8661·26항목, 리스팅 ZIP 2,973,633B·md5 b600ed01·8항목(testzip 통과, 12-09 판 1,517,764B 미사용). 수수료 재계산(리스팅 $0.20·거래 6.5%·한국 결제 6.5%+$0.30): 12종 $4.90 순 $3.763 / 24종 B $5.90 $4.633 / C $8.90 $7.243. 계단은 B 유지(장당 60.2%·총액 1.20배), C 붕괴(장당 90.8%). 손익분기 B 7~12건·C 5~8건(개설비 미확인). 샵 개설 실측: 두 메일함에 Etsy 메일 0건, 로그인 'Check your email and try again' → 계정 없음, 개설은 'Create your account'(이메일·이름·비밀번호) 벽에서 멈춤. 한국=Payoneer 필수(Shop Manager>Finances>Payment settings>Enroll now, 신분증·셀피·주소증명).",
-   "evidence": [
-    "data:office/keyring/assets/kdp/Etsy_수수료_재계산_2026-12-14.md",
-    "drive:1VSPzxdODJ4byZwlPQ_X1BeTXxxBPT0Gs",
-    "data:office/keyring/assets/patterns-24/GeometricDigitalPaper_24SeamlessPatterns_12x12_300dpi_PNG.zip",
-    "data:office/keyring/assets/listing-24/etsy-listing-images-24.zip"
-   ]
-  },
-  {
-   "at": "12-14 16:15",
-   "title": "T-217 delivered 7건 기입 · evidence 저장소 경로 전환 · 새 문서 통합본부 직하",
-   "note": "delivered[] 7건 기입(ZIP 1,208,985B·FILE_LIST 2,482B·md5.txt 520B·aplus_band_check 8,961B·band_gate 1,778B·A+밴드 측정표 6,163B·호수 표기 4,148B — drive ID 포함, 원격 size 대조). data:kdp-project/·data:browser/ 로컬 전용 경로 3건 제거: 문서 3건을 office/keyring/assets/kdp/에 복사해 data:office 경로로 교체(스크린샷은 계정 식별자 노출로 제외). 수수료 표는 통합본부 폴더 직하에 업로드.",
-   "evidence": [
-    "data:office/agents/doking4.json#delivered",
-    "drive:1GK8khdmDRz8TG2g6oiByHf9hROhNQAmv"
-   ]
-  },
-  {
-   "at": "12-14 13:07",
-   "title": "Q-03 · Q-07 KDP A+ 5권 묶음 일괄 제출 및 당일 Approved 완료",
-   "note": "5권(Book #2 B0HV3MCJX5·Word Search B0HTZ7XBQY·Book #1 B0HTZ9P3NM·Kakuro B0HTZYS3YX·Book #3 B0HVWBVF1F 신규) 전부 제출·Approved. 공통 비교표 5칸(100/47/48/48/120, Puzzles or activities) 적용 및 1호·3호 강조 열 카쿠로 오설정 정정·3·4호 제목 통일. 1호·Book #3·4호 라이브 반영 확인, 3호·6호는 24시간 내 재확인.",
-   "evidence": [
-    "data:office/keyring/assets/kdp/A+_5권_묶음_제출_실행_2026-12-14.md"
-   ]
-  },
-  {
-   "at": "12-14 12:30",
-   "title": "Q-06 CF 공개 포트폴리오 소유 증명(ending in 53) 라이브 노출 확인",
-   "note": "rh9ak9dnj-svg.github.io/cf-portfolio/ 브라우저 실측 결과 하단 `Creative Fabrica designer account ending in 53.` 정상 노출·로컬 HEAD(a809912)와 md5 c938a829 일치 확인. Q-05 메일은 Gmail 임시보관함 검증 완료 후 발송 승인 카드 대기.",
-   "evidence": [
-    "data:office/keyring/assets/kdp/CF_포트폴리오_계정표기_라이브확인_2026-12-14.md"
-   ]
   }
  ],
  "improve": [
@@ -271,6 +280,42 @@
   }
  ],
  "delivered": [
+  {
+   "at": "12-17 12:36",
+   "drive": "KDP_5권_판매_BSR_리뷰_2026-12-17.md",
+   "bytes": 13018,
+   "id": "17FNrV0LhlGitdvOyAyYiQgGQMlwdeClA"
+  },
+  {
+   "at": "12-17 12:36",
+   "drive": "Etsy_12종_B안_슬롯구성_및_게시패키지_2026-12-17.md",
+   "bytes": 8099,
+   "id": "138PfJW1TxYvtNKgBTrsuoH11wUB9Khj1"
+  },
+  {
+   "at": "12-17 12:36",
+   "drive": "etsy_verify_repro.json",
+   "bytes": 5171,
+   "id": "13f5GndFX7vBLgPbV4HJGLeCyL_yJYuAK"
+  },
+  {
+   "at": "12-17 12:36",
+   "drive": "Etsy_12종_리스팅_초안_2026-12-15.md",
+   "bytes": 14469,
+   "id": "1mxxguktt8yHDXW87QfL1pz6rtEGhOhAH"
+  },
+  {
+   "at": "12-17 12:36",
+   "drive": "Etsy_24종_리스팅_초안_2026-12-15.md",
+   "bytes": 17235,
+   "id": "1x8hwH8GoUHLFWx3KItBoa7rGf5RGv4Wh"
+  },
+  {
+   "at": "12-17 12:36",
+   "drive": "Etsy_샵_사전준비_정책_및_게시순서_2026-12-16.md",
+   "bytes": 26442,
+   "id": "12LrQ7f2oUkVNZjxBJ_xCVh8Cemf35tGr"
+  },
   {
    "at": "12-16 12:31",
    "drive": "aplus_bands_9/aplus_band_9_repro.json",
@@ -354,30 +399,6 @@
    "drive": "Etsy_12종_리스팅_초안_2026-12-15.md",
    "bytes": 13587,
    "id": "1mxxguktt8yHDXW87QfL1pz6rtEGhOhAH"
-  },
-  {
-   "at": "12-15 18:2x",
-   "drive": "etsy-24_00-hero-labeled.jpg",
-   "bytes": 341757,
-   "id": "1Vn6VFEDv-I1kC5mcXFXt0b4xlUPGAG3A"
-  },
-  {
-   "at": "12-15 18:2x",
-   "drive": "etsy-12_00-hero-labeled.jpg",
-   "bytes": 264203,
-   "id": "1lTa3aAuqDQDkjdYrUOpkbwH_9jAluDPv"
-  },
-  {
-   "at": "12-15 18:2x",
-   "drive": "2026-12-15_48h_품질업데이트_도킹4.md",
-   "bytes": 11347,
-   "id": "1GvYTd1KOCtUyzMsCLv55keQSF8WvYrpU"
-  },
-  {
-   "at": "12-14 07:57",
-   "drive": "aplus_band_check.py",
-   "bytes": 11733,
-   "id": "1ppXlKi__rENjHlmnVVbxIadFX6VFbLaM"
   }
  ],
  "ui": {
