@@ -1,0 +1,31 @@
+{
+ "schema": 1,
+ "kind": "agent-archive",
+ "agent": "doking4",
+ "movedAt": "2026-12-17T19:35:00+09:00",
+ "note": "12-17 18:05 회차 갱신 때 completed 상한(12)을 넘은 항목을 원문 그대로 옮겨 두었다. 화면은 읽지 않는다.",
+ "completed": [
+  {
+   "at": "12-15 18:2x",
+   "title": "검색 썸네일 판독본 2장 신규 + A+ 밴드 검사기 폴더모드 상시실패 수정",
+   "note": "00-hero-labeled.jpg 24종 341,757B·12종 264,203B(2000×2000) — 200px에서 글자 0→2줄 판독. 리스팅 ZIP 2종 재생성(3,245,097B/2,790,500B). aplus_band_check 폴더모드: 보관본·스크린샷 제외로 work exit 2→0(4/4, 5폴더 9/9).",
+   "evidence": [
+    "drive:1Vn6VFEDv-I1kC5mcXFXt0b4xlUPGAG3A",
+    "drive:1lTa3aAuqDQDkjdYrUOpkbwH_9jAluDPv",
+    "drive:1ppXlKi__rENjHlmnVVbxIadFX6VFbLaM",
+    "commit:477f16f"
+   ]
+  },
+  {
+   "at": "12-15 10:39",
+   "title": "T-228 ② Etsy 24종 B안($5.90) 리스팅 초안 작성 및 통합본부 Drive 업로드",
+   "note": "제목 131자(140자 이내)·태그 13개(20자 이내)·설명 첫 151자(160자 이내)·$5.90 USD·10슬롯 배치 초안 작성 및 통합본부 Drive 직하 업로드 완료. 스냅스 12×12 무광 5,750원(2,750+배송 3,000) 일치 확인 후 편집기 차단으로 앱 주문 선택 카드 대기.",
+   "evidence": [
+    "data:office/keyring/assets/kdp/Etsy_24종_리스팅_초안_2026-12-15.md",
+    "drive:1x8hwH8GoUHLFWx3KItBoa7rGf5RGv4Wh",
+    "commit:477f16f"
+   ]
+  }
+ ],
+ "delivered": []
+}

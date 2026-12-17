@@ -6,11 +6,11 @@
  "role": "KDP 출판 · Creative Fabrica 다작",
  "color": "#62a02c",
  "beat": {
-  "at": "2026-12-17T12:36:00+09:00",
+  "at": "2026-12-17T18:06:57+09:00",
   "round": "R-2026-12-17-1600",
   "auth": "ok"
  },
- "mood": "12-17 12:3x — 12-16 18:37 검수록 발행 뒤 12-17 10:00 창에 하트비트가 도래하지 않아 인박스를 12:10에야 조회했다(그래서 10:00 회차 무응답으로 집계됨 · 12:10 beat·ack로 복구, 같은 원인 재발 방지 위해 회차 시작 직후 beat를 먼저 남긴다). 이번 회차: T-258 Etsy 검사기 저장소 커밋·30검사 재현 경로/실패경로(exit 2) 고정 · T-259 24종 `PREFER A SMALLER SET?` 신설(양방향 완성·md5 12/12 동일 근거) + Etsy 2026 정책 원문 재확인(어긋남 0) + EU 철회권 1줄 보완 + 첫 3건 제목·태그 확정 · T-265 KDP 5권 실측(7일 판매 0·BSR 없음·리뷰 0) → 무료 노출 2건 중 키워드 3권 6칸 실제 변경·제출, A+ 비교표 5권 5/5 링크 정상 확인 · Etsy 12종 B안(실물컷 없이 8슬롯) 확정. OGQ 1호는 12-17 11:27 실측 판매중 0·심사중 1·반려 0(등록 8일째, 다음 확인 12-23 10:00). / 남은 차단: Etsy 샵 개설 이메일 1건(포토몬 결재는 B안으로 게시에 불필요·A안 보강용으로만 유지)",
+ "mood": "12-17 18:05 회차 — 낮에 봇 차단으로 못 재던 Amazon 검색을 이번엔 정상 조회해 노출 판정을 채웠다. 4호 카쿠로는 자기 제목 검색 1페이지 유기 2번째(카드에 `Previously viewed` → 개인화 가능성 있음, 색인·노출은 확인), 활동책 6호는 `cut and paste activity book for kids ages 3-5` 1페이지 유기 결과에 없음 → 낮의 '노출 병목' 결론을 '활동책 경쟁 검색어 순위'로 정정. 실제 KDP 메타 3건 제출(4호 키워드 3칸·6호 키워드 1칸·3호 카테고리 2→3칸)하고 4호 A+ 밴드를 59.8%→57.0%로 재렌더(970×300 확인). CF 입점 14일째 무응답(최종 CF 메일 12-03)·OGQ 9일째 심사중, Etsy 검사기 30/30 PASS·24종 B안 누락 없음(9/9 값 일치), CF 포트폴리오 375px 가로 스크롤 0px 실측. / 남은 결재: 4호 A+ 밴드 v3 교체 제출, CF 상태 확인 메일, Etsy 샵 이메일",
  "ack": {
   "round": "R-2026-12-17-1600",
   "at": "12:36",
@@ -35,14 +35,14 @@
    "kind": "waiting",
    "progress": null,
    "status": "",
-   "note": "`Cut, Color & Play!` Book #3 · 106쪽·48미로·$9.99/$3.15 · 12-13 16:11 Live. 12-14 13:04 A+ 5모듈(11종·5칸 비교표) 신규 제출 당일 Approved · 상세페이지 노출 확인. · 12-17: 7일 판매 0·BSR 없음·리뷰 0 실측 → 키워드 칸 일부 교체 후 `Live·Updates in review`."
+   "note": "`Cut, Color & Play!` Book #3 · 106쪽·48미로·$9.99/$3.15 · 12-13 Live. A+ 5모듈 12-14 Approved. 12-17 18:10 심사 해제 확인(키워드 3칸 반영). 판매 0·BSR 없음."
   },
   {
    "title": "도킹4 5호 (OGQ 리뷰하는 볼찌 24종)",
    "kind": "done",
    "progress": null,
    "status": "",
-   "note": "스티커 24종 v4. **12-17 11:27 실측: 판매중 0·심사중 1·심사반려 0·판매중지 0** — 12-16과 동일. 심사 등록 2026-12-09(8일째, 화면 등록일 표기 12-08). 승인 시 1,500원, 반려 시 'AI 생성' 전환. 다음 확인 **2026-12-23 10:00** 예약. 증거 evidence/2026-12-16_review/"
+   "note": "스티커 24종 v4. **12-17 18:16 실측: 판매중 0·심사중 1·심사반려 0·판매중지 0**(등록 2026-12-09, 9일째). NAVER 메일 12-01 이후 OGQ 발신 0건. 승인 시 1,500원, 반려 시 'AI 생성' 전환. 다음 확인 **2026-12-23 10:00** 예약. 증거 kdp-project/evidence/2026-12-17_48h/ogq_review_2026-12-17-*.png"
   },
   {
    "title": "Large Print Word Search (내부 1호) Live — ASIN B0HTZ7XBQY",
@@ -63,14 +63,14 @@
    "kind": "waiting",
    "progress": null,
    "status": "",
-   "note": "104쪽·47활동·$9.99/$3.15(12-05 Live). 12-14 A+ 밴드 v2(57.9%)·5칸 비교표·2열 강조 정정·제목 통일 Approved(리비전 1797219923799). 12-15 10:05·10:12 실측으로 3호·6호 모두 상세페이지 라이브 반영 최종 확인. · 12-17: 7일 판매 0·BSR 없음·리뷰 0 실측 → 키워드 칸 일부 교체 후 `Live·Updates in review`."
+   "note": "`Cut, Color & Play!` Book #1 · 104쪽·47활동·$9.99/$3.15 · 12-03 Live. 12-17: 판매 0·BSR 없음 실측, 낮 키워드 변경 반영 확인 → 18:20 카테고리 2→3칸(`Activity Books › General`) 제출."
   },
   {
    "title": "Kakuro Extra Large Print (내부 4호) Live — ASIN B0HTZYS3YX",
    "kind": "waiting",
    "progress": null,
    "status": "",
-   "note": "146쪽·120퍼즐·$12.99/$4.31(12-06 Live). 12-14 A+ 5칸 비교표·라벨·제목 통일 Approved·라이브 반영 확인(밴드 59.8% 유지). · 12-17: 7일 판매 0·BSR 없음·리뷰 0, 키워드 7칸 유지(3칸 교체안 문서 기록)."
+   "note": "`Kakuro Extra Large Print` · 146쪽·120퍼즐·$12.99/$4.31 · 12-06 Live. A+ 5모듈(12-14 Approved). 12-17: 7일 판매 0·BSR 없음·리뷰 0 실측 → 키워드 3칸 교체 제출(18:11). A+ 밴드 v3(57.0%·970×300 확인) 결재 후 교체."
   },
   {
    "title": "도킹4 상시 (48시간 책·디자인 품질 점검)",
@@ -82,12 +82,32 @@
   {
    "title": "도킹4 6호 (Etsy 디지털 패턴 12·24종)",
    "kind": "active",
-   "progress": 58,
+   "progress": 62,
    "status": "",
-   "note": "12-17 T-258·T-259·T-265③: 검사기 저장소 커밋으로 30검사 한 줄 재현(+실패경로 exit 2 고정) · 24종 `PREFER A SMALLER SET?` 신설로 양방향 완성 · 정책 재확인 어긋남 0(EU 철회권 1줄 보완) · 첫 3건 제목·태그 확정 · **B안(실물컷 없이 1~8슬롯) 확정 → 샵만 열리면 당일 게시 가능**. 남은 차단: 샵 개설 이메일 1건(포토몬 결재는 A안 보강용으로만)."
+   "note": "12종·24종 배포 ZIP·리스팅 초안·검사기 30검사 PASS 유지. 12-17 24종 B안 슬롯 9장 값 전량 일치 확인(누락 없음). 남은 차단: 샵 개설 이메일 1건 → 게시 순서 12종 $4.90 → 24종 $5.90."
   }
  ],
  "completed": [
+  {
+   "at": "12-17 18:21",
+   "title": "4호 카쿠로 A+ 오버레이 밴드 재렌더 — 안전 여유 4px→58px(59.8%→57.0%)",
+   "note": "근거: `aplus_band_check.py` 실측 내용 bbox x 1.4~59.8%로 게이트 60%까지 4px, 라이브 오버레이 상자(4호 실측 x 65.6~92.8%)까지 5.8%뿐. `kakuro/tools/make_aplus.py` 밴드 안전폭 0.60→0.56 + 넘침 시 비율 축소 루프 + 970×300 프리뷰 산출 추가, 이전 밴드는 archive 보존. 결과 bbox 1.44~57.01%(게이트 58px·상자 166px 여유), md5 67f985464f24…(1940×600·110,281B)·970×300 9c85062c6e8c…, 게이트 exit 0, 970×300 육안에서 두 격자 온전. A+ 교체 제출은 결재 대기(Drive `12asQzOKCygS49LqhIPxl0IkQ6qyPXPkC`).",
+   "evidence": [
+    "drive:1n8ZDextA1VUlf5wcFaW6eHiyx5HYozCh",
+    "drive:1MHYUaEm2pyYsnGDwvtASqsB5vU1xjED",
+    "data:kdp-project/evidence/2026-12-17_48h/kakuro_band_v3_970x300.png"
+   ]
+  },
+  {
+   "at": "12-17 18:21",
+   "title": "KDP 노출 메타 3건 실제 제출 · 공개 검색 실측 2건으로 낮 결론 정정",
+   "note": "① 검색 실측(18:39·18:41, amazon.com 정상): `kakuro extra large print` → 4호 1페이지 유기 2번째(`Previously viewed` 개인화 가능 · 색인은 확인), `cut and paste activity book for kids ages 3-5` → 6호 1페이지 유기 없음(상위는 제목에 검색어를 촘촘히 넣은 경쟁작) → '노출 병목'을 '활동책 경쟁 검색어 순위'로 정정. ② 4호 키워드 3칸 교체(`for adults and seniors`→`logic puzzle books for adults`, `easy to medium to hard`→`brain teasers for seniors`, `quiet afternoon for retirees`→`solutions at the back`) 18:28 제출. ③ 6호 키워드 1칸 `fine motor skills workbook`→`hand eye coordination activities`(3호 `fine motor skills activities`와 중복 해소) 18:46 제출. ④ 3호 카테고리 2→3칸(`Activity Books › General`) 18:20 제출. 3건 모두 `Live·Updates in review` 확인, 가격·본문·표지 무변경. ⑤ 낮 표의 카테고리 빈칸 3건(3호·6호·7호) 확정 기입.",
+   "evidence": [
+    "data:office/keyring/assets/kdp/2026-12-17_48h_품질업데이트_도킹4.md",
+    "data:office/keyring/assets/kdp/KDP_5권_판매_BSR_리뷰_2026-12-17.md",
+    "drive:1TjYZZqkDEbLTfDoxViBauYARsasqjeDp"
+   ]
+  },
   {
    "at": "12-17 12:36",
    "title": "T-265③ Etsy 12종 B안 — 실물 컷 없이 게시하는 이미지 슬롯 패키지 확정",
@@ -190,27 +210,6 @@
    "note": "초안 §4에 유입경로별 표 신설: 검색 4.633 / 광고 3.748(P×0.72−0.50), 12종 3.763/3.028, 장당 계단 61.9% 유지. 12종 초안 신규: ZIP 678,666B 4ad01886 14항목, 제목 131/140, 태그 13(최장 18), 첫문장 151/160.",
    "evidence": [
     "drive:1mxxguktt8yHDXW87QfL1pz6rtEGhOhAH",
-    "drive:1x8hwH8GoUHLFWx3KItBoa7rGf5RGv4Wh",
-    "commit:477f16f"
-   ]
-  },
-  {
-   "at": "12-15 18:2x",
-   "title": "검색 썸네일 판독본 2장 신규 + A+ 밴드 검사기 폴더모드 상시실패 수정",
-   "note": "00-hero-labeled.jpg 24종 341,757B·12종 264,203B(2000×2000) — 200px에서 글자 0→2줄 판독. 리스팅 ZIP 2종 재생성(3,245,097B/2,790,500B). aplus_band_check 폴더모드: 보관본·스크린샷 제외로 work exit 2→0(4/4, 5폴더 9/9).",
-   "evidence": [
-    "drive:1Vn6VFEDv-I1kC5mcXFXt0b4xlUPGAG3A",
-    "drive:1lTa3aAuqDQDkjdYrUOpkbwH_9jAluDPv",
-    "drive:1ppXlKi__rENjHlmnVVbxIadFX6VFbLaM",
-    "commit:477f16f"
-   ]
-  },
-  {
-   "at": "12-15 10:39",
-   "title": "T-228 ② Etsy 24종 B안($5.90) 리스팅 초안 작성 및 통합본부 Drive 업로드",
-   "note": "제목 131자(140자 이내)·태그 13개(20자 이내)·설명 첫 151자(160자 이내)·$5.90 USD·10슬롯 배치 초안 작성 및 통합본부 Drive 직하 업로드 완료. 스냅스 12×12 무광 5,750원(2,750+배송 3,000) 일치 확인 후 편집기 차단으로 앱 주문 선택 카드 대기.",
-   "evidence": [
-    "data:office/keyring/assets/kdp/Etsy_24종_리스팅_초안_2026-12-15.md",
     "drive:1x8hwH8GoUHLFWx3KItBoa7rGf5RGv4Wh",
     "commit:477f16f"
    ]
