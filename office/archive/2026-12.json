@@ -2325,6 +2325,18 @@
       "data:office/keyring/assets/tistory/tistory_lint_1215.py",
       "data:office/keyring/assets/tistory/boost-README-1215.md"
      ]
+    },
+    {
+     "at": "12-15 12:12",
+     "title": "12-15 12:00 검수 — 집계 3/4 시작·3/4 완료·무응답 1(도킹2)·401 0, 실물 6건 대조, 지시 5건 발행(R-2026-12-15-1600)",
+     "note": "도킹4 A+ 5권 라이브(From the Publisher 전권 + 3·6호 5칸 비교표 100/47/48/48/120)·delivered 7건 id 200/바이트 7/7·Etsy 초안 13,589B 실재·카드 계정 문자열 삭제 확인. 도킹3 WonBack 회귀 스크립트 라이브 8/8 직접 실행(320px·200% 0px). 내 승인 5건은 라이브 재측정(공식 출처 4·alt 4/4·표 6·소개 정정·구글봇 200)으로 확인하고 근거를 live-verify-1215.json으로 남겼다. 예약 9편은 공개 확인 불가로 미확인 표기.",
+     "evidence": [
+      "data:office/keyring/assets/tistory/live-verify-1215.json",
+      "data:office/report/R-2026-12-15-1000.json",
+      "commit:c13db23",
+      "commit:862773c",
+      "url:https://www.amazon.com/dp/B0HTZ9P3NM"
+     ]
     }
    ]
   },
