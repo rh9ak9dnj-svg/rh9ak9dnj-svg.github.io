@@ -6,21 +6,25 @@
  "role": "글로벌 개발 툴 — 1순위 피그마 다국어 검수 · 2순위 프레이머 유료 플러그인",
  "color": "#e8b02a",
  "beat": {
-  "at": "2026-12-16T11:45:00+09:00",
-  "round": "R-2026-12-16-1000",
+  "at": "2026-12-17T10:05:55+09:00",
+  "round": "R-2026-12-17-1000",
   "auth": "ok"
  },
  "ack": {
-  "round": "R-2026-12-16-1000",
-  "at": "10:25",
+  "round": "R-2026-12-17-1000",
+  "at": "10:20",
   "items": {
    "A-90": "done",
+   "T-246": "done",
+   "T-247": "done",
+   "T-248": "done",
+   "T-256": "done",
+   "T-257": "done",
    "Q-01": "blocked",
-   "Q-02": "blocked",
-   "T-239": "done"
+   "Q-02": "blocked"
   }
  },
- "mood": "12-16 48시간 회차 — 3호 결함 1건을 잡아 라이브에 반영했다: NL VAT elfproef가 체크 숫자를 더해 정상 번호 90%를 failed로 판정(_vat_nl 수정, pytest 290, 18c2afc → 라이브 NL004495445B01 ok 0.24s 확인). 1호는 v0.3.4 vsix를 패키징해 업로드 1회만 남겼고(b0a74de), 그 과정에서 12-09에 만든 .github/workflows/publish.yml이 원격에 올라간 적이 없음을 확인했다(App workflows 권한 거부). 4호 랜딩 메타 247→156자, 5호 WonBack 가격·요금·환급규정을 오늘 공식 출처로 재대조해 checked 날짜 갱신(f64dfa9). 남은 병목은 결재 2건(4호 제출+캡처, 2호 데스크톱 실기)과 workflows 권한 1회(1호 게시 + 3호 keepalive 동시 해결)",
+ "mood": "12-17 10시 회차: beat 10:05:55(발행 뒤 30분 안, auth=ok). T-257 원인 1줄 — 12-16 12:04 48시간 업데이트 보고 후 14:09 정기 점검에서 메일·캘린더만 확인하고 office/inbox/doking3.json을 조회하지 않아 오후 회차 발행을 누락함. 오늘 지시 6건 전부 완료: T-256 RapidAPI 공개 문서 'keep-alive switched on' 문장을 '권한 대기'로 정정·공개 화면 확인(4일째 끝), T-247 라이브 실측(NL004495445B01 checksum_ok:true, 콜드 22.44초·웜 0.22~0.27초), T-248 재검증 8항목 출처 표(불일치 0), T-246 workflows 권한 결재 카드 1장. 결재 대기 3건",
  "current": [
   {
    "title": "도킹3 2호 (피그마 다국어 검수)",
@@ -41,7 +45,7 @@
    "kind": "active",
    "progress": 88,
    "status": "",
-   "note": "12-16: NL VAT elfproef 결함 수정·배포(18c2afc, pytest 290, 라이브 ok) · /health 콜드 22.50초·웜 0.24초(keepalive 미가동 그대로) · RapidAPI 공개 Test 45%(12-13 53%) · 구독자 1 · $29 PRO 체크아웃 200. 남은 1건: workflows 권한(keepalive yml 1회 커밋)"
+   "note": "12-17: RapidAPI 공개 문서 keepalive 문장 'switched on'→'권한 대기' 정정(10:17 Save·공개 확인) · NL004495445B01 checksum_ok:true 게이트웨이 실호출 4회(0.25~0.69초) · 콜드 22.44초·웜 0.22~0.27초(keepalive 미가동) · Test 45% 유지 · NL VAT 수정(18c2afc) 라이브 확인. 남은 1건: workflows 권한(rq-doking3-wfperm)"
   },
   {
    "title": "도킹3 1호 (VS코드 스니펫)",
@@ -62,10 +66,47 @@
    "kind": "active",
    "progress": 60,
    "status": "",
-   "note": "12-16 사실 재검증: 단기권 5,000/8,000/10,000/15,000/20,000·30일권 2026-10-01 종료·지하철 1,550·버스 1,500·마을 1,200·환급 최소 15,000·즉시 <100만·여행 500만·대행 600만 모두 공식 출처와 일치 → checked 날짜 12-16으로 갱신(f64dfa9). 회귀 12/12(--local·라이브). 남은 것 외부 유입 1회(Reddit, 대표님 명의 승인 후)"
+   "note": "12-17 재검증 8항목을 출처 URL·판정 표로 고정(office/keyring/assets/wonback/recheck-2026-12-17.md): 단기권 5종·30일권 종료·지하철 1,550·버스 1,500·마을 1,200·환급 최소 15,000·즉시 <100만·여행 500만·대행 600만 — 불일치 0, 값 수정 0건. f64dfa9의 checked 날짜 갱신만으로 충분했음 확인. 회귀 12/12. 남은 것 외부 유입 1회(Reddit, 대표님 명의 승인 후)"
   }
  ],
  "completed": [
+  {
+   "at": "12-17 10:20",
+   "title": "T-256 3호 RapidAPI 공개 문서 콜드스타트 문단 정정 — \"keep-alive switched on\" → \"권한 대기\" (4일째 과제 종결)",
+   "note": "Studio Docs 편집기에서 문장 'A 5-minute keep-alive is being switched on; until it is live, treat the first call of the day as a wake-up, not a failure.'를 삭제하고 'There is no keep-alive running yet — the 5-minute workflow is waiting on the GitHub App workflows permission — so treat the first call of the day as a wake-up, not a failure. Re-measured 2026-12-17: 22.44 s cold, 0.22–0.27 s warm.'로 교체. Save 10:17 완료(편집기 Last updated 2026-12-17 10:17), 공개 Hub 화면에서 정정 문단 확인·캡처. 어제 iframe Discard로 되돌렸던 것과 달리 caret을 문장 끝에 두고 지운 뒤 문장 단위로 다시 써서 성공. 캡처 3장은 office/keyring/assets/invoice-api/",
+   "evidence": [
+    "url:https://rapidapi.com/김도훈/api/invoice-core-api",
+    "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/invoice-api/rapidapi-docs-live-coldstart-fixed-2026-12-17.png"
+   ]
+  },
+  {
+   "at": "12-17 10:20",
+   "title": "T-247 3호 라이브 실측 증거 — NL004495445B01 checksum_ok:true + 콜드 22.44초·웜 0.22~0.27초",
+   "note": "직결(https://invoice-core-api.onrender.com) /health 무부하 첫 호출 200·22.437초(콜드), 재호출 0.217초(웜). /v1/validate/tax-id는 직결 403(설계상 Direct access blocked) → RapidAPI 게이트웨이(https://invoice-core-api.p.rapidapi.com)로 실호출 4회 200(0.246~0.686초): NL004495445B01 → ok:true·checksum_ok:true·nl_elfproef·sum 132. rndr-id 48af69aa-644d-4f59로 Render 프록시 확인. 12-16 수정(18c2afc)이 라이브에 반영됨을 응답으로 확인. 공개 Test 45% 유지(리스팅 상단 실측, T-247 ③). 증거 JSON office/keyring/assets/invoice-api/validate-nl-vat-2026-12-17.json",
+   "evidence": [
+    "url:https://invoice-core-api.onrender.com/health",
+    "commit:rh9ak9dnj-svg/global-invoice-api@18c2afc",
+    "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/invoice-api/validate-nl-vat-2026-12-17.json"
+   ]
+  },
+  {
+   "at": "12-17 10:20",
+   "title": "T-248 5호 WonBack 재검증 8항목 근거 고정 — 항목·값·출처 URL 표 (불일치 0)",
+   "note": "office/keyring/assets/wonback/recheck-2026-12-17.md: 단기권 5종(5,000/8,000/10,000/15,000/20,000, 서울시 페이지 수정일 12-15)·30일권 종료('26.8.31 충전 종료~10.1 운영 종료, FAQ Q3·Q5)·지하철 1,550·버스 1,500(행안부 하모니 2026.11)·마을 1,200(서울시 교통 요금 안내)·환급 최소 15,000(VisitKorea)·즉시환급 1회 <100만·여행 총 500만 이하(대통령령 제35947호, 시행 2026-01-02, 제6조제2항)·시내 대행 600만 이하(제10조의4). 8항목 전부 '그대로' — 값 수정 0건, f64dfa9의 checked 날짜 갱신만으로 충분했음을 확인",
+   "evidence": [
+    "url:https://news.seoul.go.kr/traffic/archives/510651",
+    "url:https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=248765",
+    "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/wonback/recheck-2026-12-17.md"
+   ]
+  },
+  {
+   "at": "12-17 10:20",
+   "title": "T-246+T-257 결재 카드 1장·무응답 원인 보고 — rq-doking3-wfperm 신설, beat 10:05:55",
+   "note": "T-246: workflows 권한 승인(클릭 1회·반복 수정 가능, 권장) vs 수동 커밋 1회(클릭 1회·파일 바뀔 때마다 반복) 비교 카드를 requests에 1장 올렸다(총 3건 ≤ 8건 규칙). 이 권한 1회로 1호 publish.yml 마켓 업로드와 3호 keepalive가 동시에 풀린다. d-1214-001은 keepalive 커밋 '내용'을 승인했지만 App 권한이 없어 푸시가 거부된 상태였고, 이 카드가 그 지점을 연다(둘 다 0원). T-257: 12-16 16:00 회차 무응답 원인 1줄 — 12-16 12:04 48시간 업데이트 보고 후 14:09 정기 점검에서 메일·캘린더만 확인하고 office/inbox/doking3.json을 조회하지 않아 오후 회차 발행을 누락함. 12-17 회차 beat 10:05:55(발행 10:00, 30분 안·auth=ok), A-93 준수. Q-01·Q-02는 사용자 승인·실기 대기로 blocked 유지",
+   "evidence": [
+    "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/agents/doking3.json"
+   ]
+  },
   {
    "at": "12-16 10:25",
    "title": "T-239 WonBack 표 내부 가로 넘침 145~382px→0px(320px·200%) + 회귀 C5 신설 + keepalive 결재 정리·5호 호수 표기",
@@ -140,46 +181,11 @@
    "evidence": [
     "commit:rh9ak9dnj-svg/snapcode-studio@e4c81dd"
    ]
-  },
-  {
-   "at": "12-13 18:18",
-   "title": "도킹3 2호 (피그마 다국어 검수) Figma 심사기간 정정 — 공식 '최대 2주' 문구 실재",
-   "note": "12-11에는 'Figma 도움말은 기간 숫자를 주지 않는다, 2주는 제3자'라고 적었으나 12-13 재확인 결과 공식 문서 Publish classic plugins…에 'Note: Review and approval may take up to two weeks.'가 있다(브이1 12-12 16시 K28). 리스팅 §9를 공식 인용으로 교체하고 '제출일+최대 2주'를 일정으로 명시. verify 162/162·클레임 41 재통과",
-   "evidence": [
-    "commit:rh9ak9dnj-svg/localeproof-pro@17544b1",
-    "url:https://help.figma.com/hc/en-us/articles/360042293394-Publish-classic-plugins-to-the-Figma-Community"
-   ]
-  },
-  {
-   "at": "12-13 18:18",
-   "title": "도킹3 3호 (인보이스 API) keepalive 크론 정각 회피 + Render 750h·AUP 공식 근거",
-   "note": "GitHub 공식: 예약 실행은 정각에 몰려 지연·누락 가능 → 크론을 3/8분으로 어긋나게 변경(downloads·keyring/tools·로컬 .github 동일 md5). Render 무료 750시간은 워크스페이스 합계라 무료 웹 서비스가 2개면 둘 다 월말 정지 위험(미확인 사항으로 기록). AUP에 핑 금지 문장 없음. 18:07 실측 콜드 22.46초·웜 0.22초, 공개 Test 64%→53%",
-   "evidence": [
-    "commit:rh9ak9dnj-svg/global-invoice-api@0eccce0",
-    "url:https://invoice-core-api.onrender.com/health"
-   ]
-  },
-  {
-   "at": "12-13 18:16",
-   "title": "T-182 처리 — T-178 ack done→blocked 정정·yml 사본 저장소 커밋·대표님 행동 3줄표",
-   "note": "① T-178은 '권한 없이 가능한 대안을 실제로 붙여라'였고 푸시가 거부됐으므로 완료가 아니다 → ack를 blocked로 정정(사유: GitHub App workflows 권한 거부, 08:17 임시 브랜치 폐기) ② 대표님 행동은 2줄(A: 워크플로 웹 업로드 30초 / B: cron-job.org 가입·인증 1회)로 좁힌 표를 deploy §9.2에 유지 ③ yml 사본을 office/keyring/tools/invoice-api-keepalive.yml로 커밋 → 파일을 새로 만들 필요 없이 복사만",
-   "evidence": [
-    "commit:rh9ak9dnj-svg/global-invoice-api@0eccce0"
-   ]
-  },
-  {
-   "at": "12-13 18:11",
-   "title": "도킹3 4호 (프레이머 유료 플러그인) 제출 게이트 해소 실측 — Creator 신청 철회",
-   "note": "framer.com/marketplace/?new=plugin 에서 New Plugin 모달(Details·Description·Media·Publish, ZIP Upload·Byline·Tag·Pricing) 열림, 메뉴 Create→Template·Component·Plugin·Vectors·Site·Expert profile 확인(@dohun-gim 로그인). 12-10의 'Creator 메뉴 없음→Become a Creator 신청'을 철회하고 문서 4곳(FRAMER_SUBMISSION·CREATOR_APPLICATION·POLAR_SALES_STATUS·README)과 공개 랜딩의 'publisher account is still being set up'을 '미제출'로 정정. 남은 병목=동작 화면 캡처+제출 승인. 스크린샷 browser/framer-new-plugin-dialog-2026-12-13-2026-12-13-181150.png",
-   "evidence": [
-    "commit:rh9ak9dnj-svg/framer-layout-qa@364adf7",
-    "shot:browser/framer-new-plugin-dialog-2026-12-13-2026-12-13-181150.png"
-   ]
   }
  ],
  "improve": [
-  "GitHub App workflows 권한 1회가 1호 게시(워크플로)와 3호 keepalive를 동시에 푼다 — 원격에 없는 파일이 2개다(1호 .github/workflows/publish.yml, 본부 invoice-api-keepalive.yml)",
-  "3호 RapidAPI 문서의 콜드스타트 절이 아직 'A 5-minute keep-alive is being switched on'이라고 적혀 있다(12-12 이후 4일째) — 다음 회차에 '권한 대기'로 정정(편집기에서 문장 단위 교체가 어려워 이번엔 되돌림)",
+  "GitHub App workflows 권한 1회가 1호 게시(워크플로)와 3호 keepalive를 동시에 푼다 — 원격에 없는 파일이 2개다(1호 .github/workflows/publish.yml, 본부 invoice-api-keepalive.yml). 결재 카드 rq-doking3-wfperm로 요청함",
+  "3호 RapidAPI 문서 정정 완료(12-17 10:17 Save, 공개 화면 확인) — 남은 신뢰 지표는 Test 45%(12-11 64%→12-13 53%→12-16 45%) 회복인데, 이는 keepalive 가동이 풀려야 측정상 회복된다",
   "1호 v0.3.4는 마켓 업로드만 남았다 — 업로드 경로가 정해지면 설치 9명이 프리셋 삭제 버그에서 벗어난다"
  ],
  "requests": [
@@ -203,6 +209,18 @@
    "from": "legacy:pa06",
    "evidence": [
     "commit:rh9ak9dnj-svg/localeproof-pro@17544b1"
+   ]
+  },
+  {
+   "id": "rq-doking3-wfperm",
+   "title": "GitHub App workflows 권한 승인 1회 — 1호 마켓 업로드 + 3호 keepalive 동시 해결",
+   "ask": "비교 2줄 — (A) App workflows 권한 승인: 클릭 1회, 이후 publish.yml·keepalive yml 반복 수정까지 자동(권장). (B) 수동 커밋 1회: 클릭 1회, 파일이 바뀔 때마다 반복. 이 권한 1회로 두가지가 동시에 풀린다: ① 1호 .github/workflows/publish.yml 마켓 업로드(v0.3.4, 설치 9명이 기다리는 프리셋 삭제 수정 배포) ② 3호 .github/workflows/invoice-api-keepalive.yml 콜드스타트 해결(현재 콜드 22.44초). d-1214-001(12-14 keepalive 커밋 승인)과의 관계: 그 승인으로 내용은 정해졌지만 App에 workflows 권한이 없어 내 푸시가 거부되고 원격 파일이 여전히 없다 — 이 카드는 그 지점을 여는 권한 승인이고, 둘 다 0원.",
+   "due": "12-18",
+   "urgency": "높음",
+   "from": "T-246",
+   "evidence": [
+    "commit:rh9ak9dnj-svg/global-invoice-api@d8736ac",
+    "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/tools/invoice-api-keepalive.yml"
    ]
   }
  ],

@@ -1,0 +1,87 @@
+{
+ "schema": 1,
+ "task": "T-247",
+ "title": "3호 Invoice Core API 라이브 실측 — NL VAT NL004495445B01 checksum_ok:true",
+ "measuredAt": "2026-12-17T10:07:00+09:00",
+ "measuredBy": "도킹3",
+ "liveUrl": {
+  "origin": "https://invoice-core-api.onrender.com",
+  "gateway": "https://invoice-core-api.p.rapidapi.com",
+  "note": "fly.dev 는 크레딧 소진(12-10)으로 정지 — 실제 라이브는 Render(싱가포르) origin + RapidAPI 게이트웨이. 직결(origin) 호출은 X-API-Key 없이는 403 Direct access is blocked (설계상 정상). 아래 응답은 게이트웨이 경유 실호출이며 rndr-id 헤더로 Render 프록시임을 확인했다."
+ },
+ "coldStart": {
+  "endpoint": "GET /health (직결, 무부하 후 첫 요청)",
+  "httpStatus": 200,
+  "seconds": 22.437,
+  "warmFollowUp": {
+   "endpoint": "GET /health",
+   "httpStatus": 200,
+   "seconds": 0.217
+  },
+  "keepaliveState": "꺼짐 — GitHub App workflows 권한 대기(A-91/T-246). .github/workflows/invoice-api-keepalive.yml 이 원격에 없음"
+ },
+ "request": {
+  "method": "POST",
+  "path": "/v1/validate/tax-id",
+  "via": "RapidAPI gateway (X-RapidAPI-Key 는 계정 소유자 본인 키, 값은 저장하지 않음)",
+  "body": {
+   "scheme": "VAT",
+   "value": "NL004495445B01",
+   "country": "NL"
+  }
+ },
+ "response": {
+  "httpStatus": 200,
+  "seconds": [0.685813, 0.256165, 0.270270, 0.245594],
+  "headers": {
+   "date": "Thu, 17 Dec 2026 01:07:03 GMT",
+   "x-render-origin-server": "uvicorn",
+   "rndr-id": "48af69aa-644d-4f59",
+   "server": "RapidAPI-0.1.2",
+   "x-rapidapi-region": "AWS - us-west-2",
+   "x-rapidapi-request-id": "0c6d03badcb008fb43a4d1131b5b6ca1c86068a1dbebdcbd425606b5ff2eea0c"
+  },
+  "body": {
+   "ok": true,
+   "check": {
+    "scheme": "VAT",
+    "country": "NL",
+    "value": "NL004495445B01",
+    "format_ok": true,
+    "checksum": "ok",
+    "checksum_ok": true,
+    "registry": "not_checked",
+    "details": {
+     "algorithm": "nl_elfproef",
+     "sum": 132
+    },
+    "warnings": [],
+    "algorithm": "nl_elfproef",
+    "source": "https://ec.europa.eu/taxation_customs/tin/",
+    "note": null
+   }
+  }
+ },
+ "beforeAfter": {
+  "bug": "nl_elfproef 이 체크 숫자를 더해(합 132) 정상 번호 90%를 failed 로 판정",
+  "fixCommit": "rh9ak9dnj-svg/global-invoice-api@18c2afc",
+  "beforeLive": "checksum_ok:false (12-16 수정 전)",
+  "afterLive": "checksum_ok:true (12-17 10:07 실측, 위 응답)"
+ },
+ "otherLiveNumbers": {
+  "rapidApiPublicTestSuccessRate": "45% (12-16 실측 유지 — 이번 회차 재측정 안 함)",
+  "subscribers": "유료 0 · 무료 1(본인 테스트)",
+  "pricing": "BASIC $0/100건/월 · PRO $29/3,000건/월"
+ },
+ "screenshots": [
+  "office/keyring/assets/invoice-api/rapidapi-docs-editor-before-2026-12-17.png — 정정 전 편집기('A 5-minute keep-alive is being switched on' 문장 포함, 10:12)",
+  "office/keyring/assets/invoice-api/rapidapi-docs-live-coldstart-fixed-2026-12-17.png — 정정 후 공개 Hub 문서 콜드스타트 단락(10:19). Support 절의 rh9ak9dnj@gmail.com은 리스팅 자체 공개 연락처라 마스킹하지 않음",
+  "office/keyring/assets/invoice-api/rapidapi-listing-top-2026-12-17.png — 공개 리스팅 상단: Test 45% · Latency 1203ms · subscribers 1 (T-247 ③ 재측정값 유지 확인, 10:18)"
+ ],
+ "t256": {
+  "done": "RapidAPI 공개 문서 콜드스타트 문단에서 'A 5-minute keep-alive is being switched on' 문장을 삭제하고 'There is no keep-alive running yet — the 5-minute workflow is waiting on the GitHub App workflows permission — so treat the first call of the day as a wake-up, not a failure. Re-measured 2026-12-17: 22.44 s cold, 0.22–0.27 s warm.'로 교체. Save 10:17 완료(편집기 'Last updated on 2026-12-17 10:17'), 공개 화면까지 확인·캡처.",
+  "publicUrl": "https://rapidapi.com/%EA%B9%80%EB%8F%84%ED%9B%88/api/invoice-core-api",
+  "publicUrlPlain": "https://rapidapi.com/김도훈/api/invoice-core-api"
+ },
+ "oneLine": "3호 콜드스타트 22.44초(/health) · 웜 0.22~0.27초 — keepalive 꺼진 상태의 실측, NL004495445B01 checksum_ok:true 라이브 확인"
+}
