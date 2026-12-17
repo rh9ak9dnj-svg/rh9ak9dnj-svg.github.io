@@ -81,7 +81,8 @@
     "data:office/report/R-2026-12-17-1600.json",
     "data:office/keyring/meetings/2026-12-17-review-1830.md",
     "url:https://daily-saving-note.tistory.com/63",
-    "url:https://www.threads.com/@doking.note/post/DhCgUD4Ehs2"
+    "url:https://www.threads.com/@doking.note/post/DhCgUD4Ehs2",
+    "drive:1zpDm947_w3D9jxHB0FqbZ_gs67keLXPD"
    ]
   },
   {
@@ -213,6 +214,12 @@
   }
  ],
  "delivered": [
+  {
+   "at": "12-17 18:46",
+   "drive": "2026-12-17-review-1830.md",
+   "bytes": 16065,
+   "id": "1zpDm947_w3D9jxHB0FqbZ_gs67keLXPD"
+  },
   {
    "at": "12-17 12:08",
    "drive": "2026-12-17-review-1200.md",
