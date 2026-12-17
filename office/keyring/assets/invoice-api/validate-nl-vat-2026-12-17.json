@@ -32,7 +32,12 @@
  },
  "response": {
   "httpStatus": 200,
-  "seconds": [0.685813, 0.256165, 0.270270, 0.245594],
+  "seconds": [
+   0.685813,
+   0.256165,
+   0.27027,
+   0.245594
+  ],
   "headers": {
    "date": "Thu, 17 Dec 2026 01:07:03 GMT",
    "x-render-origin-server": "uvicorn",
@@ -83,7 +88,7 @@
   "doneAt": "2026-12-17T14:40:00+09:00",
   "what": "이 파일과 캡처 3장에서 이메일 1건·실명 2건·계정 주소 1건을 지웠다(A-95: 공개 저장소는 검색에 색인된다).",
   "items": [
-   "이 파일: 이메일 표기 삭제, 실명을 되살리는 필드(publicUrlPlain) 삭제 — 퍼센트 인코딩 주소(publicUrl)만 남김",
+   "이 파일: 이메일 표기 삭제, 실명을 되살리는 필드(publicUrlPlain) 삭제 — 퍼센트 인코딩 주소(publicUrl)만 남겼고, 그 주소의 실명 슬러그도 T-266 에서 지웠다(호스트·경로만 유지)",
    "이 파일: fixCommit 을 commit: 슬러그 형식으로 바꿔 저장소 소유자 이름이 계정 식별자로 잡히지 않게 함",
    "캡처 rapidapi-docs-live-coldstart-fixed: Support 절 연락 메일 위에 회색 상자",
    "캡처 rapidapi-listing-top: Provider info 작성자 이름 위에 회색 상자",
@@ -93,7 +98,15 @@
  },
  "t256": {
   "done": "RapidAPI 공개 문서 콜드스타트 문단에서 'A 5-minute keep-alive is being switched on' 문장을 삭제하고 'There is no keep-alive running yet — the 5-minute workflow is waiting on the GitHub App workflows permission — so treat the first call of the day as a wake-up, not a failure. Re-measured 2026-12-17: 22.44 s cold, 0.22–0.27 s warm.'로 교체. Save 10:17 완료(편집기 'Last updated on 2026-12-17 10:17'), 공개 화면까지 확인·캡처.",
-  "publicUrl": "https://rapidapi.com/%EA%B9%80%EB%8F%84%ED%9B%88/api/invoice-core-api"
+  "publicUrl": "https://rapidapi.com/<publisher-slug>/api/invoice-core-api",
+  "publicUrlNote": "publisher 슬러그는 실명 표기라 저장소에 남기지 않는다(T-266). 실제 페이지는 RapidAPI 스튜디오의 이 API 페이지에서 확인한다."
  },
- "oneLine": "3호 콜드스타트 22.44초(/health) · 웜 0.22~0.27초 — keepalive 꺼진 상태의 실측, NL004495445B01 checksum_ok:true 라이브 확인"
+ "oneLine": "3호 콜드스타트 22.44초(/health) · 웜 0.22~0.27초 — keepalive 꺼진 상태의 실측, NL004495445B01 checksum_ok:true 라이브 확인",
+ "t266": {
+  "task": "T-266",
+  "doneAt": "2026-12-17T20:18:00+09:00",
+  "what": "t256.publicUrl 의 publisher 슬러그(실명을 퍼센트 인코딩한 값)를 지우고 rapidapi.com/<publisher-slug>/api/invoice-core-api 로 호스트·경로만 남겼다. 같은 이유로 이 파일을 가리키는 카드 evidence 주소도 함께 고쳤다.",
+  "why": "12-17 check_data 에 추가된 '실명(퍼센트 인코딩)' 검사가 이 파일 96행을 잡았다. 인코딩된 값도 같은 실명이라 공개 저장소에는 남기지 않는다(A-95).",
+  "left": "주소는 슬러그 없이 남아 있어 그대로는 열리지 않는다 — 링크가 필요하면 RapidAPI 스튜디오에서 직접 찾는다. 슬러그는 '실명 표기'라고만 적는다."
+ }
 }

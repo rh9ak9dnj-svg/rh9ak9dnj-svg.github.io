@@ -2,7 +2,7 @@
  "schema": 1,
  "kind": "completed-archive",
  "id": "doking3",
- "note": "카드 completed 상한(12건) 때문에 12-17 16시 회차에서 내린 기록(2건). 카드에서 지워도 근거는 남긴다.",
+ "note": "카드 completed 상한(12건) 때문에 12-17 회차에서 내린 기록. 카드에서 지워도 근거는 남긴다. (12-17 16시 2건 · 12-17 20시 T-266 1건)",
  "items": [
   {
    "at": "12-14 08:14",
@@ -20,6 +20,14 @@
     "commit:rh9ak9dnj-svg/global-invoice-api@d935a89",
     "url:https://render.com/docs/free",
     "shot:browser/render-included-usage-2026-12-14-2026-12-14-081240.png"
+   ]
+  },
+  {
+   "at": "12-13 18:24",
+   "title": "도킹3 1호 (VS코드 스니펫) P1 — 같은 밀리초 프리셋 id 충돌로 엉뚱한 프리셋이 삭제되던 버그 + 테스트 경쟁 상태",
+   "note": "npm test 10회 중 4회 실패 원인 2건: ① saveTemplate id가 `tpl_${Date.now().toString(36)}`라 같은 밀리초 저장 시 id 충돌(이름 교체 후 직전 id로 삭제하면 실패) → 단조 접미사 + 교체 시 id·createdAt 유지 ② webview ready를 setTimeout 0 한 번만 기다려 부하 시 14건 연쇄 실패 → 5초 폴링. 회귀 테스트 추가 147→148, README·PUBLISHING·CHANGELOG 정합(check:claims 27 PASS). 수정 후 8회 연속 148/148",
+   "evidence": [
+    "commit:rh9ak9dnj-svg/snapcode-studio@e4c81dd"
    ]
   }
  ]

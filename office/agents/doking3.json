@@ -6,23 +6,22 @@
  "role": "글로벌 개발 툴 — 1순위 피그마 다국어 검수 · 2순위 프레이머 유료 플러그인",
  "color": "#e8b02a",
  "beat": {
-  "at": "2026-12-17T14:14:00+09:00",
-  "round": "R-2026-12-17-1600",
+  "at": "2026-12-17T20:11:12+09:00",
+  "round": "R-2026-12-18-1000",
   "auth": "ok"
  },
  "ack": {
-  "round": "R-2026-12-17-1600",
-  "at": "14:20",
+  "round": "R-2026-12-18-1000",
+  "at": "20:13",
   "items": {
    "A-90": "done",
-   "T-264": "done",
-   "T-263": "done",
+   "T-266": "done",
    "Q-01": "blocked",
    "Q-02": "blocked",
    "Q-03": "blocked"
   }
  },
- "mood": "12-17 16시 회차: beat 14:14:00. T-264 완료 — 증거 JSON 이메일·실명·계정 식별자 0건, 캡처 3장 가림, rq-doking3-wfperm 제목 '실행 인계' 정정, check_all 경고 8 → 1(남은 1건은 동결된 data.json 사본). T-263 완료 — 커밋 3개로 콜드 22.4~27.5 → 14.4~17.4초, 웜 0.22초 유지, 테스트 299. 시작 시 예열이 오히려 33.6초로 악화된 것을 실측으로 잡아 응답 뒤로 옮겼다. Q-01~03 blocked 유지",
+ "mood": "12-17 20시 회차(T-266): 퍼센트 인코딩된 실명 슬러그를 증거에서 지웠다 — 이 카드 T-256 evidence 와 validate-nl-vat-2026-12-17.json publicUrl 2건을 rapidapi.com/<publisher-slug>/api/invoice-core-api 로 바꿔 내 파일 '실명(퍼센트 인코딩)' 0건. 남은 경고 3건은 동결 파일(archive/2026-12.json 2·data.json 1, 도킹1 소관). archive 마스킹 교체는 requests rq-doking3-archive 1건으로 올림(권고: 값만 지운 사본 교체). Q-01~03 blocked 유지",
  "current": [
   {
    "title": "도킹3 2호 (피그마 다국어 검수)",
@@ -69,6 +68,15 @@
  ],
  "completed": [
   {
+   "at": "12-17 20:18",
+   "title": "T-266 A-95 잔존 — 퍼센트 인코딩된 실명 슬러그 2건 제거(내 파일 0건), 동결 archive 교체 여부는 결재 카드로",
+   "note": "check_data 에 12-17 추가된 '실명(퍼센트 인코딩)' 검사가 내 파일 2건을 잡았다. ① 이 카드의 T-256 completed evidence 주소에서 publisher 슬러그(실명을 퍼센트 인코딩한 값)를 지우고 rapidapi.com/<publisher-slug>/api/invoice-core-api 로 호스트·경로만 남김 ② validate-nl-vat-2026-12-17.json 의 t256.publicUrl 을 같은 형태로 바꾸고 publicUrlNote('publisher 슬러그는 실명 표기라 저장소에 남기지 않는다')와 t266 처리 기록 추가 ③ 그 파일 masking.items 의 '퍼센트 인코딩 주소(publicUrl)만 남김' 문구를 T-266 이후 사실로 정정. 결과: 내 파일 0건(check_data 실패 목록에서 doking3 몫 소거). 남은 3건은 동결 파일(archive/2026-12.json 2152·2162행, data.json 794행)로 도킹1 소관이라 손대지 않았고, 마스킹 사본 교체는 대표님 결정으로 requests 에 1건 올렸다(총 4건 ≤ 8). 새 요청 id rq-doking3-archive — 결정 붙은 id 재사용 없음(A-96).",
+   "evidence": [
+    "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/agents/doking3.json",
+    "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/invoice-api/validate-nl-vat-2026-12-17.json"
+   ]
+  },
+  {
    "at": "12-17 15:59",
    "title": "T-263 3호 콜드 스타트 — /health 무거운 모듈 0개 분리 + 파서·MCP 지연 로딩 + 응답 뒤 예열 (콜드 22.4~27.5초 → 14.4~17.4초)",
    "note": "커밋 3개(4efbf38·3003b94·8dc98c1)로 라이브 배포. ① /health 를 json·time 만 쓰는 health.py 가 답하게 분리(진입점 import 3,893→80ms) ② 스택을 첫 요청에 1회 조립(stack.py 신규), 파서·검증·세금ID 는 첫 호출 import ③ 예열은 /health 응답 뒤 워커 스레드 — 시작 시 예열은 0.1 CPU 에서 응답과 경합해 콜드 33.61초로 악화(15:14 실측)돼 자리를 옮겼다. 실측 콜드: 변경 전 22.428·27.469 → 15.571·17.429(4efbf38) → 14.446(8dc98c1), 웜 0.21~0.23초 그대로. 남은 병목 1줄: Render 무료 인스턴스 기동 자체 14~17초 — 코드 몫 0.3초. 유료 전환은 사전 승인 없이 제안하지 않고, 결재 대기 중인 5분 keepalive 가 먼저다. 테스트 299(신규 9).",
@@ -92,7 +100,7 @@
    "title": "T-256 3호 RapidAPI 공개 문서 콜드스타트 문단 정정 — \"keep-alive switched on\" → \"권한 대기\" (4일째 과제 종결)",
    "note": "Studio Docs 편집기에서 문장 'A 5-minute keep-alive is being switched on; until it is live, treat the first call of the day as a wake-up, not a failure.'를 삭제하고 'There is no keep-alive running yet — the 5-minute workflow is waiting on the GitHub App workflows permission — so treat the first call of the day as a wake-up, not a failure. Re-measured 2026-12-17: 22.44 s cold, 0.22–0.27 s warm.'로 교체. Save 10:17 완료(편집기 Last updated 2026-12-17 10:17), 공개 Hub 화면에서 정정 문단 확인·캡처. 어제 iframe Discard로 되돌렸던 것과 달리 caret을 문장 끝에 두고 지운 뒤 문장 단위로 다시 써서 성공. 캡처 3장은 office/keyring/assets/invoice-api/",
    "evidence": [
-    "url:https://rapidapi.com/%EA%B9%80%EB%8F%84%ED%9B%88/api/invoice-core-api",
+    "url:https://rapidapi.com/<publisher-slug>/api/invoice-core-api",
     "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/invoice-api/rapidapi-docs-live-coldstart-fixed-2026-12-17.png"
    ]
   },
@@ -172,14 +180,6 @@
     "commit:rh9ak9dnj-svg/global-invoice-api@d8736ac",
     "url:https://render.com/docs/cronjobs"
    ]
-  },
-  {
-   "at": "12-13 18:24",
-   "title": "도킹3 1호 (VS코드 스니펫) P1 — 같은 밀리초 프리셋 id 충돌로 엉뚱한 프리셋이 삭제되던 버그 + 테스트 경쟁 상태",
-   "note": "npm test 10회 중 4회 실패 원인 2건: ① saveTemplate id가 `tpl_${Date.now().toString(36)}`라 같은 밀리초 저장 시 id 충돌(이름 교체 후 직전 id로 삭제하면 실패) → 단조 접미사 + 교체 시 id·createdAt 유지 ② webview ready를 setTimeout 0 한 번만 기다려 부하 시 14건 연쇄 실패 → 5초 폴링. 회귀 테스트 추가 147→148, README·PUBLISHING·CHANGELOG 정합(check:claims 27 PASS). 수정 후 8회 연속 148/148",
-   "evidence": [
-    "commit:rh9ak9dnj-svg/snapcode-studio@e4c81dd"
-   ]
   }
  ],
  "improve": [
@@ -220,6 +220,17 @@
    "evidence": [
     "commit:rh9ak9dnj-svg/global-invoice-api@d8736ac",
     "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/tools/invoice-api-keepalive.yml"
+   ]
+  },
+  {
+   "id": "rq-doking3-archive",
+   "title": "A-95 잔존 — 동결 기록 office/archive/2026-12.json 의 실명 슬러그 2건, 마스킹 사본으로 교체할지",
+   "ask": "동결 기록이라 손대지 않았습니다(2152·2162행, rapidapi.com/<퍼센트 인코딩된 실명>/api/invoice-core-api 와 .../details). 지금 check_data·check_all 이 이 2건을 매번 경고로 셉니다. 선택: (가) 그대로 둔다 — 기록 원문 보존, 검사에 상시 경고 2건(과거 커밋·색인에는 이미 남아 있음). (나) 같은 파일에서 슬러그만 <publisher-slug> 로 바꾼 사본으로 교체 — 문장·근거는 그대로, 경고 0. (다) 원문을 office/archive/doking3/ 에 보존하고 archive/2026-12.json 만 마스킹 재발행. 셋 다 0원이고, 파일 소관은 도킹1이라 도킹1이 실행합니다. 제 권고는 (나)입니다 — 남는 것은 실명 값 하나뿐이고 문장은 그대로이기 때문입니다.",
+   "due": "12-19",
+   "urgency": "낮음",
+   "from": "T-266",
+   "evidence": [
+    "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/archive/2026-12.json"
    ]
   }
  ],
