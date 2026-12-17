@@ -1,0 +1,14 @@
+{
+ "checked_at": "2026-12-17 10:25~10:30 KST",
+ "method": "티스토리 로그인 세션에서 각 글의 meta[name=description] 원문과 본문 .tt_article_useless_p_margin 이미지 alt를 직접 읽음 + 63은 공개 HTML을 curl로 받아 수정 검사기(tistory_lint_1215.py) 실행(100점·P0 0)",
+ "posts": {
+  "63": {"title":"신용점수가 올랐는데 대출 금리는 그대로일 때, 금리인하요구권 신청법","date":"2026-12-17 07:00(오늘 공개)","before":{"old_checker_score":71,"old_p0":1,"fixed_checker_before":57,"s1_joins155":1,"s3_direct_capture":0,"s6":false},"after":{"score":100,"p0":0,"p1":0,"desc_len":400,"desc_joins_first155":0,"imgs":4,"alt_missing":0,"direct_capture":1,"capture_alt":"금융위원회 카드뉴스 금리인하요구권 신청 안내 직접 캡처 — 신청 요건과 10영업일 통지"},"evidence":"work/qa-1217/live/live-63-1217.html · lint-63-after.json"},
+  "67": {"title":"퇴직 후 건강보험료 고지서에 놀랐다면, 임의계속가입 36개월 조건","date":"2026-12-18 07:00(예약 유지)","before":{"fixed_checker_s1_join_expected":2},"after":{"desc_len":400,"desc_joins_first155":0,"imgs":4,"alt_missing":0,"direct_capture":1,"capture_alt":"국가법령정보센터 국민건강보험법 제110조 조문 직접 캡처 — 임의계속가입 36개월 근거"}},
+  "69": {"title":"차상위계층 확인서, 월급이 기준보다 많아도 나올 수 있는 이유","date":"2026-12-19 07:00(예약 유지)","after":{"desc_len":400,"desc_joins_first155":0,"imgs":4,"alt_missing":0,"direct_capture":1,"capture_alt":"복지로 차상위계층 확인 온라인신청 안내 공지 직접 캡처 — 소득인정액 기준 중위소득 50% 이하"}},
+  "54": {"title":"전세보증금 반환보증, 계약기간 절반 지나면 신청 못 하는 이유","date":"2026-12-20 07:00(예약 유지)","after":{"desc_len":400,"desc_joins_first155":0,"imgs":4,"alt_missing":0,"direct_capture":1,"capture_alt":"HUG 안심전세포털 전세보증금반환보증 안내 직접 캡처 — 보증료지원사업 신청 창구"}},
+  "35": {"title":"예금 이자 15.4% 세금, ISA로 옮기면 얼마나 아낄까","date":"2026-12-21 07:00(예약 유지)","after":{"desc_len":400,"desc_joins_first155":0,"imgs":4,"alt_missing":0,"direct_capture":1,"capture_alt":"금융감독원 금융상품한눈에 절세금융상품 ISA 표 직접 캡처 — 비과세 200만 원·초과분 9% 분리과세"}},
+  "32": {"title":"청약저축 월 25만 원 넣으면 소득공제 120만 원, 5년 안에 해지하면?","date":"2026-12-22 07:00(예약 유지)","after":{"desc_len":400,"desc_joins_first155":0,"imgs":4,"alt_missing":0,"direct_capture":1,"capture_alt":"국세청 연말정산 종합 안내 주택마련저축 소득공제 직접 캡처 — 공제대상·소득공제 혜택"}},
+  "76": {"title":"부모가 각각 5천만 원 주면 1억까지 공제될까, 증여세 10년 합산","date":"2026-12-23 07:00(예약 유지)","after":{"desc_len":400,"desc_joins_first155":0,"imgs":4,"alt_missing":0,"direct_capture":1,"capture_alt":"국세청 증여세 신고서 작성·신고기한 안내 직접 캡처 — 공제 한도와 신고 절차"}},
+  "29": {"title":"자동차보험 마일리지 할인 47%, 청구서에서 다르게 나오는 이유","date":"2026-12-24 07:00(예약 유지)","after":{"desc_len":400,"desc_joins_first155":0,"imgs":4,"alt_missing":0,"direct_capture":1,"capture_alt":"금융감독원 공식블로그 자동차보험 마일리지 특약 변경 안내 직접 캡처 — 최대 45% 할인"}}
+ }
+}

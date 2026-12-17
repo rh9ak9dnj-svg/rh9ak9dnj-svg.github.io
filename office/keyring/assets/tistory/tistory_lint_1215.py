@@ -19,8 +19,12 @@
 검사 항목
 ---------
 P0 (하나라도 실패하면 발행 금지)
-  S1 스니펫: 티스토리가 만드는 meta description(태그 제거 후 400자)의 첫 155자에
+  S1 스니펫: 페이지의 meta[name=description] 원문을 직접 읽어 첫 155자에
      마침표 뒤 공백이 사라진 접합이 0건이고, 그 안에 '목차' 목록이 섞이지 않는다.
+     (2026-12-17 수정: 예전에는 페이지 본문 앞부분(헤더 '본문 바로가기…')을 잘라
+      검사해 실제 스니펫 접합을 통과로 처리했다. meta가 없는 본문 초안만
+      티스토리 생성 규칙(태그 제거·줄바꿈 삭제 후 400자)을 재현해 대신 검사한다.)
+     페이지 HTML을 넣으면 본문 검사(S2~S7)는 게시글 본문 컨테이너만 잘라 본다.
   S2 공식 출처: 본문에 공공기관 도메인 링크가 2개 이상, 서로 다른 도메인 2개 이상.
   S3 이미지: 2장 이상, alt 누락 0, 직접 캡처/실사용 이미지 1장 이상.
 P1 (점수에 반영, 발행은 가능)
@@ -69,6 +73,30 @@ def tistory_description(body_html: str) -> str:
     return t[:DESC_LIMIT]
 
 
+def meta_description(page_html: str) -> str | None:
+    """페이지 HTML의 meta[name=description] content를 그대로 읽는다 (2026-12-17 신설)."""
+    m = re.search(r'(?is)<meta\b[^>]*\bname=["\']?description["\']?[^>]*>', page_html)
+    if not m:
+        return None
+    tag = m.group(0)
+    c = re.search(r'(?is)\bcontent="([^"]*)"', tag) or re.search(r"(?is)\bcontent='([^']*)'", tag)
+    if not c:
+        return None
+    return html.unescape(c.group(1)).strip()
+
+
+def article_html(page_html: str) -> str:
+    """페이지 HTML을 넣으면 게시글 본문 컨테이너만 잘라 본다. 본문 초안은 그대로 돌려준다."""
+    i = page_html.find('tt_article_useless_p_margin contents_style')
+    if i == -1:
+        return page_html
+    start = page_html.rfind('<', 0, i)
+    j = page_html.find('<!-- System - START -->', i)
+    if j == -1:
+        j = len(page_html)
+    return page_html[start:j]
+
+
 def text_of(body_html: str) -> str:
     t = strip_all(body_html)
     return re.sub(r"\s+", " ", t).strip()
@@ -86,7 +114,15 @@ def official_links(body_html: str):
 
 def check(body_html: str, title: str = "", assets_dir: str | None = None) -> dict:
     res = {"findings": [], "score": 0, "p0_failed": 0, "p1_failed": 0}
-    desc = tistory_description(re.sub(r"(?is)<title[^>]*>.*?</title>", "", body_html))
+    meta_desc = meta_description(body_html)
+    art = article_html(body_html)
+    if meta_desc is not None:
+        desc = meta_desc[:DESC_LIMIT]
+        desc_src = "meta[name=description]"
+    else:
+        desc = tistory_description(re.sub(r"(?is)<title[^>]*>.*?</title>", "", art))
+        desc_src = "body-simulated"
+    body_html = art
     text = text_of(body_html)
     snippet = desc[:SNIPPET_LIMIT]
 
@@ -100,7 +136,7 @@ def check(body_html: str, title: str = "", assets_dir: str | None = None) -> dic
     has_toc = ("목차" in snippet) or bool(re.search(r"\b1\.\s", snippet))
     add("S1", "P0", not joined and not has_toc,
         "S1 스니펫(첫 155자)에 문장 접합·목차가 없다",
-        f"접합 {len(joined)}건 {joined[:5]} · 목차포함={has_toc} · 첫155자='{snippet[:60]}…'")
+        f"출처={desc_src} · 접합 {len(joined)}건 {joined[:5]} · 목차포함={has_toc} · 첫155자='{snippet[:60]}…'")
 
     # S2 공식 출처
     off = official_links(body_html)
@@ -143,11 +179,16 @@ def check(body_html: str, title: str = "", assets_dir: str | None = None) -> dic
     add("S5", "P1", chars >= 2000 and h2 >= 5 and tables >= 1, "S5 2,000자 이상·H2 5개 이상·표 1개 이상",
         f"{chars}자 · H2 {h2} · 표 {tables}")
 
-    # S6 제목
+    # S6 제목 (2026-12-17 수정: 첫 15자 안의 숫자·제도명·주제 명사를 인정하도록 목록 확장 — 예전에는
+    #     검사·보험 등 고정 13단어만 봐서 '금리인하요구권·전세보증금·차상위계층·증여세' 제목이 전부 실패했다)
     t = title or ""
-    kw = bool(re.search(r"(검사|보험|지원금|청약|환급|과태료|연금|세금|공간|신고|자격|절차|계산)\w*", t))
-    add("S6", "P1", 0 < len(t) <= 48 and kw, "S6 제목 48자 이하 · 주제어 포함",
-        f"'{t}' ({len(t)}자) · 주제어={kw}")
+    head = t[:15]
+    kw = bool(re.search(r"\d", head)) or bool(re.search(
+        r"(검사|보험|지원금|청약|환급|과태료|연금|세금|신고|자격|절차|계산|"
+        r"금리|대출|신용|예금|이자|적금|소득|증여|상속|전세|보증금|월세|건강|퇴직|실업|"
+        r"자동차|할인|마일리지|요금|감면|혜택|주민|통신|연말정산|청년|난방|전기|가스)", head))
+    add("S6", "P1", 0 < len(t) <= 48 and kw, "S6 제목 48자 이하 · 첫 15자에 숫자·제도명·주제어 포함",
+        f"'{t}' ({len(t)}자) · 첫15자='{head}' · 주제어={kw}")
 
     # S7 FAQ
     q = len(re.findall(r"(?m)^\s*(?:\*\*)?Q[0-9]", text)) or len(re.findall(r"Q[1-9][.)]", text))
@@ -157,6 +198,7 @@ def check(body_html: str, title: str = "", assets_dir: str | None = None) -> dic
     res["score"] = round(100 * sum(1 for f in res["findings"] if f["ok"]) / total)
     res["chars"] = chars
     res["desc_len"] = len(desc)
+    res["desc_source"] = desc_src
     res["snippet"] = snippet
     return res
 
