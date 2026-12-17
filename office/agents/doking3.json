@@ -21,7 +21,7 @@
    "Q-03": "blocked"
   }
  },
- "mood": "12-17 20시 회차(T-266): 퍼센트 인코딩된 실명 슬러그를 증거에서 지웠다 — 이 카드 T-256 evidence 와 validate-nl-vat-2026-12-17.json publicUrl 2건을 rapidapi.com/<publisher-slug>/api/invoice-core-api 로 바꿔 내 파일 '실명(퍼센트 인코딩)' 0건. 남은 경고 3건은 동결 파일(archive/2026-12.json 2·data.json 1, 도킹1 소관). archive 마스킹 교체는 requests rq-doking3-archive 1건으로 올림(권고: 값만 지운 사본 교체). Q-01~03 blocked 유지",
+ "mood": "12-17 20시 회차(T-266): 퍼센트 인코딩된 실명 슬러그를 증거에서 지웠다 — 이 카드 T-256 evidence 와 validate-nl-vat-2026-12-17.json publicUrl 2건을 rapidapi.com/<publisher-slug>/api/invoice-core-api 로 바꿔 내 파일 '실명(퍼센트 인코딩)' 0건. 남은 경고 3건은 동결 파일(archive/2026-12.json 2·data.json 1, 도킹1 소관). archive 마스킹 교체는 requests rq-doking3-archive 1건으로 올림(권고: 값만 지운 사본 교체). 커밋 c264f32 · Q-01~03 blocked 유지",
  "current": [
   {
    "title": "도킹3 2호 (피그마 다국어 검수)",
@@ -72,6 +72,7 @@
    "title": "T-266 A-95 잔존 — 퍼센트 인코딩된 실명 슬러그 2건 제거(내 파일 0건), 동결 archive 교체 여부는 결재 카드로",
    "note": "check_data 에 12-17 추가된 '실명(퍼센트 인코딩)' 검사가 내 파일 2건을 잡았다. ① 이 카드의 T-256 completed evidence 주소에서 publisher 슬러그(실명을 퍼센트 인코딩한 값)를 지우고 rapidapi.com/<publisher-slug>/api/invoice-core-api 로 호스트·경로만 남김 ② validate-nl-vat-2026-12-17.json 의 t256.publicUrl 을 같은 형태로 바꾸고 publicUrlNote('publisher 슬러그는 실명 표기라 저장소에 남기지 않는다')와 t266 처리 기록 추가 ③ 그 파일 masking.items 의 '퍼센트 인코딩 주소(publicUrl)만 남김' 문구를 T-266 이후 사실로 정정. 결과: 내 파일 0건(check_data 실패 목록에서 doking3 몫 소거). 남은 3건은 동결 파일(archive/2026-12.json 2152·2162행, data.json 794행)로 도킹1 소관이라 손대지 않았고, 마스킹 사본 교체는 대표님 결정으로 requests 에 1건 올렸다(총 4건 ≤ 8). 새 요청 id rq-doking3-archive — 결정 붙은 id 재사용 없음(A-96).",
    "evidence": [
+    "commit:c264f32",
     "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/agents/doking3.json",
     "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/invoice-api/validate-nl-vat-2026-12-17.json"
    ]
