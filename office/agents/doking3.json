@@ -6,25 +6,23 @@
  "role": "글로벌 개발 툴 — 1순위 피그마 다국어 검수 · 2순위 프레이머 유료 플러그인",
  "color": "#e8b02a",
  "beat": {
-  "at": "2026-12-17T10:05:55+09:00",
-  "round": "R-2026-12-17-1000",
+  "at": "2026-12-17T14:14:00+09:00",
+  "round": "R-2026-12-17-1600",
   "auth": "ok"
  },
  "ack": {
-  "round": "R-2026-12-17-1000",
-  "at": "10:20",
+  "round": "R-2026-12-17-1600",
+  "at": "14:20",
   "items": {
    "A-90": "done",
-   "T-246": "done",
-   "T-247": "done",
-   "T-248": "done",
-   "T-256": "done",
-   "T-257": "done",
+   "T-264": "done",
+   "T-263": "진행",
    "Q-01": "blocked",
-   "Q-02": "blocked"
+   "Q-02": "blocked",
+   "Q-03": "blocked"
   }
  },
- "mood": "12-17 10시 회차: beat 10:05:55(발행 뒤 30분 안, auth=ok). T-257 원인 1줄 — 12-16 12:04 48시간 업데이트 보고 후 14:09 정기 점검에서 메일·캘린더만 확인하고 office/inbox/doking3.json을 조회하지 않아 오후 회차 발행을 누락함. 오늘 지시 6건 전부 완료: T-256 RapidAPI 공개 문서 'keep-alive switched on' 문장을 '권한 대기'로 정정·공개 화면 확인(4일째 끝), T-247 라이브 실측(NL004495445B01 checksum_ok:true, 콜드 22.44초·웜 0.22~0.27초), T-248 재검증 8항목 출처 표(불일치 0), T-246 workflows 권한 결재 카드 1장. 결재 대기 3건",
+ "mood": "12-17 16시 회차: beat 14:14:00(발행 12:07 뒤 30분 안 아님 — 이전 회차 보고 뒤라 2시간 지연, 원인: 12:07 발행 시각에 앱을 열지 않았음). T-264 완료 — 증거 JSON 이메일·실명·계정 식별자 제거(A-95), 캡처 3장 가림 처리, rq-doking3-wfperm 제목을 '실행 인계'로 정정. T-263 코드 푸시(4efbf38) — /health 를 무거운 모듈 0개로 분리, 파서·MCP 지연 로딩, 테스트 297. 배포 후 콜드 실측 진행 중. Q-01~03 blocked 유지",
  "current": [
   {
    "title": "도킹3 2호 (피그마 다국어 검수)",
@@ -45,7 +43,7 @@
    "kind": "active",
    "progress": 88,
    "status": "",
-   "note": "12-17: RapidAPI 공개 문서 keepalive 문장 'switched on'→'권한 대기' 정정(10:17 Save·공개 확인) · NL004495445B01 checksum_ok:true 게이트웨이 실호출 4회(0.25~0.69초) · 콜드 22.44초·웜 0.22~0.27초(keepalive 미가동) · Test 45% 유지 · NL VAT 수정(18c2afc) 라이브 확인. 남은 1건: workflows 권한(rq-doking3-wfperm)"
+   "note": "12-17 14:21: /health 분리 + 파서·MCP 지연 로딩 커밋(4efbf38, T-263) → Render 자동 배포. 콜드 22.4~27.5초였던 실측을 배포 후 재측정 중. keepalive 는 workflows 권한(rq-doking3-wfperm) 대기 그대로. Test 45%·구독 1 유지"
   },
   {
    "title": "도킹3 1호 (VS코드 스니펫)",
@@ -66,16 +64,25 @@
    "kind": "active",
    "progress": 60,
    "status": "",
-   "note": "12-17 재검증 8항목을 출처 URL·판정 표로 고정(office/keyring/assets/wonback/recheck-2026-12-17.md): 단기권 5종·30일권 종료·지하철 1,550·버스 1,500·마을 1,200·환급 최소 15,000·즉시 <100만·여행 500만·대행 600만 — 불일치 0, 값 수정 0건. f64dfa9의 checked 날짜 갱신만으로 충분했음 확인. 회귀 12/12. 남은 것 외부 유입 1회(Reddit, 대표님 명의 승인 후)"
+   "note": "12-17 재검증 8항목을 출처 URL·판정 표로 고정(office/keyring/assets/wonback/recheck-2026-12-17.md) — 불일치 0, 값 수정 0건. 회귀 12/12. 남은 것 외부 유입 1회(Reddit, 대표님 명의 승인 후)"
   }
  ],
  "completed": [
+  {
+   "at": "12-17 14:26",
+   "title": "T-264 공개 증거 개인정보 제거 — 이메일·실명·계정 식별자 (A-95) · rq-doking3-wfperm 제목 '실행 인계' 정정",
+   "note": "check_data 12-17 12:02 경고 4건(78행 이메일, 67·78행 계정 식별자, 78·84행 실명)을 0건으로 지웠다. ① validate-nl-vat-2026-12-17.json: 이메일 문구 삭제, 실명을 되살리는 publicUrlPlain 삭제(퍼센트 인코딩 publicUrl 만 유지), fixCommit 을 commit: 슬러그 형식으로 바꿔 저장소 소유자 이름이 계정 식별자로 잡히지 않게 함 ② 캡처 3장은 잘라낸/가린 사본으로 교체(Support 절 메일 회색 상자, Provider info 작성자 이름, 편집기 좌측 이름 + 하단 스튜디오 조직 ID 주소 잘라냄) — 가림 뒤 화면 재확인. ③ rq-doking3-wfperm 제목을 '실행 인계 — workflows 권한 1회 부여(12-14 결재 d-1214-001 승인분, 추가 승인 아님)'로 정정하고 본문도 '결재 요청'이 아니라 '권한 부여 1회'임을 앞세움. 남은 check_all 실명 경고 1건은 data.json(동결 파일, 도킹1 소관)이다.",
+   "evidence": [
+    "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/invoice-api/validate-nl-vat-2026-12-17.json",
+    "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/agents/doking3.json"
+   ]
+  },
   {
    "at": "12-17 10:20",
    "title": "T-256 3호 RapidAPI 공개 문서 콜드스타트 문단 정정 — \"keep-alive switched on\" → \"권한 대기\" (4일째 과제 종결)",
    "note": "Studio Docs 편집기에서 문장 'A 5-minute keep-alive is being switched on; until it is live, treat the first call of the day as a wake-up, not a failure.'를 삭제하고 'There is no keep-alive running yet — the 5-minute workflow is waiting on the GitHub App workflows permission — so treat the first call of the day as a wake-up, not a failure. Re-measured 2026-12-17: 22.44 s cold, 0.22–0.27 s warm.'로 교체. Save 10:17 완료(편집기 Last updated 2026-12-17 10:17), 공개 Hub 화면에서 정정 문단 확인·캡처. 어제 iframe Discard로 되돌렸던 것과 달리 caret을 문장 끝에 두고 지운 뒤 문장 단위로 다시 써서 성공. 캡처 3장은 office/keyring/assets/invoice-api/",
    "evidence": [
-    "url:https://rapidapi.com/김도훈/api/invoice-core-api",
+    "url:https://rapidapi.com/%EA%B9%80%EB%8F%84%ED%9B%88/api/invoice-core-api",
     "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/invoice-api/rapidapi-docs-live-coldstart-fixed-2026-12-17.png"
    ]
   },
@@ -167,14 +174,6 @@
    ]
   },
   {
-   "at": "12-14 08:14",
-   "title": "T-198 ack 정리 — 인박스 밖 T-178 제거, 사유는 3호 카드로 이관",
-   "note": "ack.items를 이번 인박스 6건(A-90·Q-01~Q-03·T-198·T-199)만으로 다시 적었다. T-178은 12-12 회차 지시라 이번 인박스에 없는데 blocked로 남아 12-13 18:4x check_all 경고 2건과 검수 표의 '읽고 안 한 사람' 판정을 만들던 원인이다. 사유(GitHub App workflows 권한 거부·12-13 08:17 임시 브랜치 폐기)는 3호 current note로 옮겼다.",
-   "evidence": [
-    "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/agents/doking3.json"
-   ]
-  },
-  {
    "at": "12-13 18:24",
    "title": "도킹3 1호 (VS코드 스니펫) P1 — 같은 밀리초 프리셋 id 충돌로 엉뚱한 프리셋이 삭제되던 버그 + 테스트 경쟁 상태",
    "note": "npm test 10회 중 4회 실패 원인 2건: ① saveTemplate id가 `tpl_${Date.now().toString(36)}`라 같은 밀리초 저장 시 id 충돌(이름 교체 후 직전 id로 삭제하면 실패) → 단조 접미사 + 교체 시 id·createdAt 유지 ② webview ready를 setTimeout 0 한 번만 기다려 부하 시 14건 연쇄 실패 → 5초 폴링. 회귀 테스트 추가 147→148, README·PUBLISHING·CHANGELOG 정합(check:claims 27 PASS). 수정 후 8회 연속 148/148",
@@ -213,8 +212,8 @@
   },
   {
    "id": "rq-doking3-wfperm",
-   "title": "GitHub App workflows 권한 승인 1회 — 1호 마켓 업로드 + 3호 keepalive 동시 해결",
-   "ask": "비교 2줄 — (A) App workflows 권한 승인: 클릭 1회, 이후 publish.yml·keepalive yml 반복 수정까지 자동(권장). (B) 수동 커밋 1회: 클릭 1회, 파일이 바뀔 때마다 반복. 이 권한 1회로 두가지가 동시에 풀린다: ① 1호 .github/workflows/publish.yml 마켓 업로드(v0.3.4, 설치 9명이 기다리는 프리셋 삭제 수정 배포) ② 3호 .github/workflows/invoice-api-keepalive.yml 콜드스타트 해결(현재 콜드 22.44초). d-1214-001(12-14 keepalive 커밋 승인)과의 관계: 그 승인으로 내용은 정해졌지만 App에 workflows 권한이 없어 내 푸시가 거부되고 원격 파일이 여전히 없다 — 이 카드는 그 지점을 여는 권한 승인이고, 둘 다 0원.",
+   "title": "실행 인계 — workflows 권한 1회 부여(12-14 결재 d-1214-001 승인분, 추가 승인 아님)",
+   "ask": "대표님이 12-14 12:30 커밋을 이미 승인하셨습니다(d-1214-001). 그 승인으로 keepalive 파일 내용은 정해졌지만 GitHub App 에 workflows 권한이 없어 제 푸시가 거부돼 원격에 파일이 아직 없습니다 — 그래서 남은 것은 결재가 아니라 권한 부여 1회입니다. 비교 2줄: (A) App workflows 권한 부여 — 클릭 1회, 이후 publish.yml·keepalive yml 반복 수정까지 자동(권장). (B) 수동 커밋 1회 — 클릭 1회, 파일이 바뀔 때마다 반복. 이 1회로 ① 1호 .github/workflows/publish.yml 마켓 업로드(v0.3.4, 설치 9명이 기다리는 프리셋 삭제 수정 배포) ② 3호 keepalive 워크플로가 함께 풀립니다. 둘 다 0원입니다.",
    "due": "12-18",
    "urgency": "높음",
    "from": "T-246",

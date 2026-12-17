@@ -1,0 +1,16 @@
+{
+ "schema": 1,
+ "kind": "completed-archive",
+ "id": "doking3",
+ "note": "카드 completed 상한(12건) 때문에 12-17 16시 회차에서 내린 기록. 카드에서 지워도 근거는 남긴다.",
+ "items": [
+  {
+   "at": "12-14 08:14",
+   "title": "T-198 ack 정리 — 인박스 밖 T-178 제거, 사유는 3호 카드로 이관",
+   "note": "ack.items를 이번 인박스 6건(A-90·Q-01~Q-03·T-198·T-199)만으로 다시 적었다. T-178은 12-12 회차 지시라 이번 인박스에 없는데 blocked로 남아 12-13 18:4x check_all 경고 2건과 검수 표의 '읽고 안 한 사람' 판정을 만들던 원인이다. 사유(GitHub App workflows 권한 거부·12-13 08:17 임시 브랜치 폐기)는 3호 current note로 옮겼다.",
+   "evidence": [
+    "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/agents/doking3.json"
+   ]
+  }
+ ]
+}

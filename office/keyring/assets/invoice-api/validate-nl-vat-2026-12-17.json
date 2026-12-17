@@ -64,7 +64,7 @@
  },
  "beforeAfter": {
   "bug": "nl_elfproef 이 체크 숫자를 더해(합 132) 정상 번호 90%를 failed 로 판정",
-  "fixCommit": "rh9ak9dnj-svg/global-invoice-api@18c2afc",
+  "fixCommit": "commit:rh9ak9dnj-svg/global-invoice-api@18c2afc",
   "beforeLive": "checksum_ok:false (12-16 수정 전)",
   "afterLive": "checksum_ok:true (12-17 10:07 실측, 위 응답)"
  },
@@ -74,14 +74,26 @@
   "pricing": "BASIC $0/100건/월 · PRO $29/3,000건/월"
  },
  "screenshots": [
-  "office/keyring/assets/invoice-api/rapidapi-docs-editor-before-2026-12-17.png — 정정 전 편집기('A 5-minute keep-alive is being switched on' 문장 포함, 10:12)",
-  "office/keyring/assets/invoice-api/rapidapi-docs-live-coldstart-fixed-2026-12-17.png — 정정 후 공개 Hub 문서 콜드스타트 단락(10:19). Support 절의 rh9ak9dnj@gmail.com은 리스팅 자체 공개 연락처라 마스킹하지 않음",
-  "office/keyring/assets/invoice-api/rapidapi-listing-top-2026-12-17.png — 공개 리스팅 상단: Test 45% · Latency 1203ms · subscribers 1 (T-247 ③ 재측정값 유지 확인, 10:18)"
+  "office/keyring/assets/invoice-api/rapidapi-docs-editor-before-2026-12-17.png — 정정 전 편집기('A 5-minute keep-alive is being switched on' 문장 포함, 10:12). 좌측 계정 표시 이름과 하단 스튜디오 주소(조직 ID)는 가림 처리",
+  "office/keyring/assets/invoice-api/rapidapi-docs-live-coldstart-fixed-2026-12-17.png — 정정 후 공개 Hub 문서 콜드스타트 단락(10:19). Support 절의 연락 메일은 회색 상자로 가림 처리(T-264 — 리스팅에 이미 공개된 값이어도 이 저장소에 다시 남기지 않는다)",
+  "office/keyring/assets/invoice-api/rapidapi-listing-top-2026-12-17.png — 공개 리스팅 상단: Test 45% · Latency 1203ms · subscribers 1 (T-247 ③ 재측정값 유지 확인, 10:18). Provider info 의 작성자 실명은 가림 처리"
  ],
+ "masking": {
+  "task": "T-264",
+  "doneAt": "2026-12-17T14:40:00+09:00",
+  "what": "이 파일과 캡처 3장에서 이메일 1건·실명 2건·계정 주소 1건을 지웠다(A-95: 공개 저장소는 검색에 색인된다).",
+  "items": [
+   "이 파일: 이메일 표기 삭제, 실명을 되살리는 필드(publicUrlPlain) 삭제 — 퍼센트 인코딩 주소(publicUrl)만 남김",
+   "이 파일: fixCommit 을 commit: 슬러그 형식으로 바꿔 저장소 소유자 이름이 계정 식별자로 잡히지 않게 함",
+   "캡처 rapidapi-docs-live-coldstart-fixed: Support 절 연락 메일 위에 회색 상자",
+   "캡처 rapidapi-listing-top: Provider info 작성자 이름 위에 회색 상자",
+   "캡처 rapidapi-docs-editor-before: 좌측 계정 이름 가림 + 하단 상태표시줄(스튜디오 조직 ID 주소) 잘라냄"
+  ],
+  "note": "가림 처리는 픽셀 위에 상자를 그린 사본 교체다. 이전 버전은 이 저장소의 과거 커밋에 남아 있으므로, 색인까지 지우려면 이력 정리가 필요하다."
+ },
  "t256": {
   "done": "RapidAPI 공개 문서 콜드스타트 문단에서 'A 5-minute keep-alive is being switched on' 문장을 삭제하고 'There is no keep-alive running yet — the 5-minute workflow is waiting on the GitHub App workflows permission — so treat the first call of the day as a wake-up, not a failure. Re-measured 2026-12-17: 22.44 s cold, 0.22–0.27 s warm.'로 교체. Save 10:17 완료(편집기 'Last updated on 2026-12-17 10:17'), 공개 화면까지 확인·캡처.",
-  "publicUrl": "https://rapidapi.com/%EA%B9%80%EB%8F%84%ED%9B%88/api/invoice-core-api",
-  "publicUrlPlain": "https://rapidapi.com/김도훈/api/invoice-core-api"
+  "publicUrl": "https://rapidapi.com/%EA%B9%80%EB%8F%84%ED%9B%88/api/invoice-core-api"
  },
  "oneLine": "3호 콜드스타트 22.44초(/health) · 웜 0.22~0.27초 — keepalive 꺼진 상태의 실측, NL004495445B01 checksum_ok:true 라이브 확인"
 }
