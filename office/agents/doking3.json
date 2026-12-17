@@ -16,13 +16,13 @@
   "items": {
    "A-90": "done",
    "T-264": "done",
-   "T-263": "진행",
+   "T-263": "done",
    "Q-01": "blocked",
    "Q-02": "blocked",
    "Q-03": "blocked"
   }
  },
- "mood": "12-17 16시 회차: beat 14:14:00(발행 12:07 뒤 30분 안 아님 — 이전 회차 보고 뒤라 2시간 지연, 원인: 12:07 발행 시각에 앱을 열지 않았음). T-264 완료 — 증거 JSON 이메일·실명·계정 식별자 제거(A-95), 캡처 3장 가림 처리, rq-doking3-wfperm 제목을 '실행 인계'로 정정. T-263 코드 푸시(4efbf38) — /health 를 무거운 모듈 0개로 분리, 파서·MCP 지연 로딩, 테스트 297. 배포 후 콜드 실측 진행 중. Q-01~03 blocked 유지",
+ "mood": "12-17 16시 회차: beat 14:14:00. T-264 완료 — 증거 JSON 이메일·실명·계정 식별자 0건, 캡처 3장 가림, rq-doking3-wfperm 제목 '실행 인계' 정정, check_all 경고 8 → 1(남은 1건은 동결된 data.json 사본). T-263 완료 — 커밋 3개로 콜드 22.4~27.5 → 14.4~17.4초, 웜 0.22초 유지, 테스트 299. 시작 시 예열이 오히려 33.6초로 악화된 것을 실측으로 잡아 응답 뒤로 옮겼다. Q-01~03 blocked 유지",
  "current": [
   {
    "title": "도킹3 2호 (피그마 다국어 검수)",
@@ -43,7 +43,7 @@
    "kind": "active",
    "progress": 88,
    "status": "",
-   "note": "12-17 14:21: /health 분리 + 파서·MCP 지연 로딩 커밋(4efbf38, T-263) → Render 자동 배포. 콜드 22.4~27.5초였던 실측을 배포 후 재측정 중. keepalive 는 workflows 권한(rq-doking3-wfperm) 대기 그대로. Test 45%·구독 1 유지"
+   "note": "12-17: /health 분리 + 파서·MCP 지연 로딩 + 응답 뒤 예열(8dc98c1, T-263) 배포 — 콜드 22.4~27.5초 → 14.4~17.4초, 웜 0.22초 그대로. 남은 병목은 무료 인스턴스 기동(14~17초). keepalive 는 workflows 권한(rq-doking3-wfperm) 대기"
   },
   {
    "title": "도킹3 1호 (VS코드 스니펫)",
@@ -68,6 +68,16 @@
   }
  ],
  "completed": [
+  {
+   "at": "12-17 15:59",
+   "title": "T-263 3호 콜드 스타트 — /health 무거운 모듈 0개 분리 + 파서·MCP 지연 로딩 + 응답 뒤 예열 (콜드 22.4~27.5초 → 14.4~17.4초)",
+   "note": "커밋 3개(4efbf38·3003b94·8dc98c1)로 라이브 배포. ① /health 를 json·time 만 쓰는 health.py 가 답하게 분리(진입점 import 3,893→80ms) ② 스택을 첫 요청에 1회 조립(stack.py 신규), 파서·검증·세금ID 는 첫 호출 import ③ 예열은 /health 응답 뒤 워커 스레드 — 시작 시 예열은 0.1 CPU 에서 응답과 경합해 콜드 33.61초로 악화(15:14 실측)돼 자리를 옮겼다. 실측 콜드: 변경 전 22.428·27.469 → 15.571·17.429(4efbf38) → 14.446(8dc98c1), 웜 0.21~0.23초 그대로. 남은 병목 1줄: Render 무료 인스턴스 기동 자체 14~17초 — 코드 몫 0.3초. 유료 전환은 사전 승인 없이 제안하지 않고, 결재 대기 중인 5분 keepalive 가 먼저다. 테스트 299(신규 9).",
+   "evidence": [
+    "commit:rh9ak9dnj-svg/global-invoice-api@8dc98c1",
+    "url:https://invoice-core-api.onrender.com/health",
+    "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/invoice-api/coldstart-lazy-2026-12-17.md"
+   ]
+  },
   {
    "at": "12-17 14:26",
    "title": "T-264 공개 증거 개인정보 제거 — 이메일·실명·계정 식별자 (A-95) · rq-doking3-wfperm 제목 '실행 인계' 정정",
@@ -164,16 +174,6 @@
    ]
   },
   {
-   "at": "12-14 08:15",
-   "title": "T-199 3호 (인보이스 API) — keepalive를 워크플로 1개·핑 1경로로 축소 + Render 750h 실수치",
-   "note": "① 대시보드 실측 12-14 08:12: Free Instance Hours 4.88/750h·Included Services 1/25·카드 없음·$0.00 (12-01~08:12 320.2h 중 가동 1.5%) ② 2개면 1,488h=198%로 16일째 둘 다 정지(2번째가 1h/일만 돌아도 775h 초과) → 무료 웹 서비스 1개 고정 ③ 5분·10분 모두 15분 정지 기준 안이라 가동 744h로 같다 — 쿼터가 아니라 안전여유 문제라 5분 유지 ④ 핑 경로는 GitHub 워크플로 1개만, cron-job.org·UptimeRobot 폐기, 크론 두 줄→한 줄(3,8,13,…,58·정각 회피 유지) ⑤ 12월 예상 428.7h(57.2%)·1월 744/750(여유 6h) → 매달 20일 사용량 점검. 1쪽 docs/keepalive-budget.md, deploy §9.4",
-   "evidence": [
-    "commit:rh9ak9dnj-svg/global-invoice-api@d935a89",
-    "url:https://render.com/docs/free",
-    "shot:browser/render-included-usage-2026-12-14-2026-12-14-081240.png"
-   ]
-  },
-  {
    "at": "12-13 18:24",
    "title": "도킹3 1호 (VS코드 스니펫) P1 — 같은 밀리초 프리셋 id 충돌로 엉뚱한 프리셋이 삭제되던 버그 + 테스트 경쟁 상태",
    "note": "npm test 10회 중 4회 실패 원인 2건: ① saveTemplate id가 `tpl_${Date.now().toString(36)}`라 같은 밀리초 저장 시 id 충돌(이름 교체 후 직전 id로 삭제하면 실패) → 단조 접미사 + 교체 시 id·createdAt 유지 ② webview ready를 setTimeout 0 한 번만 기다려 부하 시 14건 연쇄 실패 → 5초 폴링. 회귀 테스트 추가 147→148, README·PUBLISHING·CHANGELOG 정합(check:claims 27 PASS). 수정 후 8회 연속 148/148",
@@ -183,9 +183,9 @@
   }
  ],
  "improve": [
-  "GitHub App workflows 권한 1회가 1호 게시(워크플로)와 3호 keepalive를 동시에 푼다 — 원격에 없는 파일이 2개다(1호 .github/workflows/publish.yml, 본부 invoice-api-keepalive.yml). 결재 카드 rq-doking3-wfperm로 요청함",
-  "3호 RapidAPI 문서 정정 완료(12-17 10:17 Save, 공개 화면 확인) — 남은 신뢰 지표는 Test 45%(12-11 64%→12-13 53%→12-16 45%) 회복인데, 이는 keepalive 가동이 풀려야 측정상 회복된다",
-  "1호 v0.3.4는 마켓 업로드만 남았다 — 업로드 경로가 정해지면 설치 9명이 프리셋 삭제 버그에서 벗어난다"
+  "콜드 스타트는 이제 코드가 아니라 플랫폼 몫이다 — 남은 지렛대는 5분 keepalive(workflows 권한 1회, rq-doking3-wfperm)뿐이고, 그것이 붙으면 첫 호출이 0.22초가 된다",
+  "예열처럼 '좋은 생각'도 0.1 CPU 무료 인스턴스에서는 응답과 CPU 를 다툰다 — 배포 전에 자원 경합을 가정하고 위치를 정해야 한다(시작 시 예열 33.6초 → 응답 뒤 14.4초)",
+  "3호 RapidAPI 문서의 공개 지표(Test 45%)는 keepalive 가 붙어 콜드가 사라져야 측정상 회복된다 — 문서 문구는 12-17 정정 완료"
  ],
  "requests": [
   {

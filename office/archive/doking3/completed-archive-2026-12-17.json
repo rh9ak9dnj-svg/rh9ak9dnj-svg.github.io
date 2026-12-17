@@ -2,7 +2,7 @@
  "schema": 1,
  "kind": "completed-archive",
  "id": "doking3",
- "note": "카드 completed 상한(12건) 때문에 12-17 16시 회차에서 내린 기록. 카드에서 지워도 근거는 남긴다.",
+ "note": "카드 completed 상한(12건) 때문에 12-17 16시 회차에서 내린 기록(2건). 카드에서 지워도 근거는 남긴다.",
  "items": [
   {
    "at": "12-14 08:14",
@@ -10,6 +10,16 @@
    "note": "ack.items를 이번 인박스 6건(A-90·Q-01~Q-03·T-198·T-199)만으로 다시 적었다. T-178은 12-12 회차 지시라 이번 인박스에 없는데 blocked로 남아 12-13 18:4x check_all 경고 2건과 검수 표의 '읽고 안 한 사람' 판정을 만들던 원인이다. 사유(GitHub App workflows 권한 거부·12-13 08:17 임시 브랜치 폐기)는 3호 current note로 옮겼다.",
    "evidence": [
     "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/agents/doking3.json"
+   ]
+  },
+  {
+   "at": "12-14 08:15",
+   "title": "T-199 3호 (인보이스 API) — keepalive를 워크플로 1개·핑 1경로로 축소 + Render 750h 실수치",
+   "note": "① 대시보드 실측 12-14 08:12: Free Instance Hours 4.88/750h·Included Services 1/25·카드 없음·$0.00 (12-01~08:12 320.2h 중 가동 1.5%) ② 2개면 1,488h=198%로 16일째 둘 다 정지(2번째가 1h/일만 돌아도 775h 초과) → 무료 웹 서비스 1개 고정 ③ 5분·10분 모두 15분 정지 기준 안이라 가동 744h로 같다 — 쿼터가 아니라 안전여유 문제라 5분 유지 ④ 핑 경로는 GitHub 워크플로 1개만, cron-job.org·UptimeRobot 폐기, 크론 두 줄→한 줄(3,8,13,…,58·정각 회피 유지) ⑤ 12월 예상 428.7h(57.2%)·1월 744/750(여유 6h) → 매달 20일 사용량 점검. 1쪽 docs/keepalive-budget.md, deploy §9.4",
+   "evidence": [
+    "commit:rh9ak9dnj-svg/global-invoice-api@d935a89",
+    "url:https://render.com/docs/free",
+    "shot:browser/render-included-usage-2026-12-14-2026-12-14-081240.png"
    ]
   }
  ]
