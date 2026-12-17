@@ -90,6 +90,37 @@ def main():
             if k not in ids:
                 warns.append("%s: ack '%s' 가 인박스에 없음" % (aid, k))
 
+    # 요청 id 재사용·잔존 (12-17 신설, A-96)
+    #   도킹4가 12-14에 결정이 붙은 rq-doking4-pa20 을 오늘 새 결재(A+ 밴드 v3)에 다시 써서,
+    #   그 결재가 대시보드에서 '이미 닫힌 것'으로 보였다(publish_round 는 결정이 붙은 id 를 건너뛴다).
+    #   id 는 한 번만 쓴다 — 새 결재는 카드의 다음 번호로 올린다.
+    dec_target = {}
+    for aid in IDS:
+        try:
+            with open(p("decisions", aid + ".jsonl"), "r", encoding="utf-8") as f:
+                for line in f:
+                    line = line.strip()
+                    if not line:
+                        continue
+                    d = json.loads(line)
+                    if d.get("target"):
+                        dec_target[d["target"]] = d
+        except (OSError, ValueError):
+            continue
+    seen_req = {}
+    for aid in IDS:
+        card = jload(p("agents", aid + ".json"), {}) or {}
+        for r in (card.get("requests") or []):
+            rid = (r or {}).get("id") if isinstance(r, dict) else None
+            if not rid:
+                continue
+            if rid in seen_req:
+                warns.append("요청 id 중복: %s 가 %s·%s 두 카드에 있음" % (rid, seen_req[rid], aid))
+            seen_req[rid] = aid
+            if rid in dec_target:
+                warns.append("%s: 요청 id '%s' 에 이미 결정(%s)이 붙어 있음 — 끝난 요청은 카드에서 지우고, 새 결재에는 다시 쓰지 않는다(A-96: 그대로 두면 결재 목록에서 닫힌 것으로 보인다)" % (
+                    aid, rid, dec_target[rid].get("id") or "-"))
+
     # 보드·요약·회차의 미래 시각 (키링 전용 보드는 12-14 archive 로 옮겼다)
     now = check_agent.datetime.now(check_agent.KST)
     for name in ("summary.json", "round.json", "board/deadlines.json", "board/review.json",

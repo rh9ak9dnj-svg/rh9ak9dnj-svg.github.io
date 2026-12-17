@@ -1,0 +1,188 @@
+{
+ "schema": 1,
+ "kind": "round-report",
+ "round": "R-2026-12-17-1600",
+ "note": "",
+ "at": "2026-12-17T18:33:35+09:00",
+ "summary": {
+  "started": 3,
+  "done": 3,
+  "partial": 0,
+  "noresponse": 1,
+  "total": 4
+ },
+ "rows": [
+  {
+   "id": "doking1",
+   "name": "도킹1",
+   "state": "무응답",
+   "started": false,
+   "beat": "2026-12-17T10:33:00+09:00",
+   "auth": "ok",
+   "authRound": "R-2026-12-17-1000",
+   "items": 5,
+   "done": 0,
+   "blocked": 0,
+   "open": 5,
+   "requests": 2,
+   "delivered": 4,
+   "commits": 12,
+   "inboxRead": true
+  },
+  {
+   "id": "doking2",
+   "name": "도킹2",
+   "state": "완료",
+   "started": true,
+   "beat": "2026-12-17T16:28:49+09:00",
+   "auth": "ok",
+   "authRound": "R-2026-12-17-1600",
+   "items": 10,
+   "done": 4,
+   "blocked": 6,
+   "open": 0,
+   "requests": 6,
+   "delivered": 1,
+   "commits": 4,
+   "inboxRead": true
+  },
+  {
+   "id": "doking3",
+   "name": "도킹3",
+   "state": "완료",
+   "started": true,
+   "beat": "2026-12-17T14:14:00+09:00",
+   "auth": "ok",
+   "authRound": "R-2026-12-17-1600",
+   "items": 6,
+   "done": 3,
+   "blocked": 3,
+   "open": 0,
+   "requests": 3,
+   "delivered": 0,
+   "commits": 3,
+   "inboxRead": true
+  },
+  {
+   "id": "doking4",
+   "name": "도킹4",
+   "state": "완료",
+   "started": true,
+   "beat": "2026-12-17T18:06:57+09:00",
+   "auth": "ok",
+   "authRound": "R-2026-12-17-1600",
+   "items": 7,
+   "done": 4,
+   "blocked": 3,
+   "open": 0,
+   "requests": 6,
+   "delivered": 20,
+   "commits": 6,
+   "inboxRead": true
+  }
+ ],
+ "items": {
+  "A-90": {
+   "title": "회차 시작 확인 — office/agents/doking1.json",
+   "done": 3,
+   "blocked": 0,
+   "none": 1
+  },
+  "Q-01": {
+   "title": "Zentor 콜라보(Jessica) 회신 — 4항목 결정",
+   "done": 0,
+   "blocked": 3,
+   "none": 1
+  },
+  "Q-02": {
+   "title": "리틀리 상품 링크 UTM 4건(utm_content) — 대표님 3분 작업",
+   "done": 0,
+   "blocked": 3,
+   "none": 1
+  },
+  "T-261": {
+   "title": "메타 설명 400자 끝의 접합·목차 꼬리 제거 + 검사기 S1 확장 (155자 밖도 본다)",
+   "done": 0,
+   "blocked": 0,
+   "none": 1
+  },
+  "T-260": {
+   "title": "12-17 15시 스레드 첫 줄 훅 비교 — 수치·조건 훅으로 한 번 더",
+   "done": 0,
+   "blocked": 0,
+   "none": 1
+  },
+  "Q-03": {
+   "title": "검로드 첫 판매용 외부 채널 1건(Dev.to/Indie Hackers)",
+   "done": 0,
+   "blocked": 3,
+   "none": 0
+  },
+  "Q-04": {
+   "title": "스냅퓨즈 종결 방식 확인 (노션 Stripe KRW 연결은 12-11 완료)",
+   "done": 0,
+   "blocked": 1,
+   "none": 0
+  },
+  "Q-05": {
+   "title": "크몽 상품 6건 이미지 19→26장 보강 (T-179) — 재심사 7일 감수 여부",
+   "done": 0,
+   "blocked": 1,
+   "none": 0
+  },
+  "Q-06": {
+   "title": "검로드 소셜 계정 연결 + 프로필 체크리스트 완료(risk review 실마리)",
+   "done": 0,
+   "blocked": 1,
+   "none": 0
+  },
+  "T-262": {
+   "title": "이번 회차 첫 15분은 beat·ack만 — 그 뒤 노출·전환 숫자 3개로 보고",
+   "done": 1,
+   "blocked": 0,
+   "none": 0
+  },
+  "T-254": {
+   "title": "7호 게시 뒤 노출 재측정 — 개선 전 6/7에서 실제로 올라갔는지",
+   "done": 1,
+   "blocked": 0,
+   "none": 0
+  },
+  "T-255": {
+   "title": "증거 캡처를 저장소에 — T-243 지급 화면·T-244 검색 표 (검수자가 볼 수 있는 ",
+   "done": 1,
+   "blocked": 0,
+   "none": 0
+  },
+  "T-263": {
+   "title": "콜드 스타트 22.4초 → 10초 이하 (heavy import 지연 로딩) + 전후 /h",
+   "done": 1,
+   "blocked": 0,
+   "none": 0
+  },
+  "T-264": {
+   "title": "공개 저장소 증거의 이메일·실명 마스킹 + rq-doking3-wfperm 제목을 '실행 ",
+   "done": 1,
+   "blocked": 0,
+   "none": 0
+  },
+  "T-265": {
+   "title": "KDP 5권 판매·BSR·리뷰 표 + 인쇄물 없이 게시 가능한 Etsy B안",
+   "done": 1,
+   "blocked": 0,
+   "none": 0
+  },
+  "T-258": {
+   "title": "verify_etsy_listing.py를 저장소에 커밋 — 검수자가 30검사를 직접 돌릴",
+   "done": 1,
+   "blocked": 0,
+   "none": 0
+  },
+  "T-259": {
+   "title": "포토몬 결재 전에 끝낼 수 있는 것 — 12종·24종 문안 최종 QA",
+   "done": 1,
+   "blocked": 0,
+   "none": 0
+  }
+ }
+}

@@ -2,8 +2,8 @@
  "schema": 1,
  "id": "doking3",
  "name": "도킹3",
- "round": "R-2026-12-17-1600",
- "issuedAt": "2026-12-17T12:07:21+09:00",
+ "round": "R-2026-12-18-1000",
+ "issuedAt": "2026-12-17T18:40:16+09:00",
  "from": "도킹1",
  "items": [
   {
@@ -11,7 +11,7 @@
    "kind": "rule",
    "title": "회차 시작 확인 — office/agents/doking3.json",
    "body": "round_sync.py 로 인박스를 확인하고 beat·ack 를 남긴 뒤 작업한다.",
-   "due": "17:00",
+   "due": "11:00",
    "state": "open"
   },
   {
@@ -35,26 +35,18 @@
   {
    "id": "Q-03",
    "kind": "request",
-   "title": "GitHub App workflows 권한 승인 1회 — 1호 마켓 업로드 + 3호 keepalive 동시 해결",
-   "body": "비교 2줄 — (A) App workflows 권한 승인: 클릭 1회, 이후 publish.yml·keepalive yml 반복 수정까지 자동(권장). (B) 수동 커밋 1회: 클릭 1회, 파일이 바뀔 때마다 반복. 이 권한 1회로 두가지가 동시에 풀린다: ① 1호 .github/workflows/publish.yml 마켓 업로드(v0.3.4, 설치 9명이 기다리는 프리셋 삭제 수정 배포) ② 3호 .github/workflo",
+   "title": "실행 인계 — workflows 권한 1회 부여(12-14 결재 d-1214-001 승인분, 추가 승인 아님)",
+   "body": "대표님이 12-14 12:30 커밋을 이미 승인하셨습니다(d-1214-001). 그 승인으로 keepalive 파일 내용은 정해졌지만 GitHub App 에 workflows 권한이 없어 제 푸시가 거부돼 원격에 파일이 아직 없습니다 — 그래서 남은 것은 결재가 아니라 권한 부여 1회입니다. 비교 2줄: (A) App workflows 권한 부여 — 클릭 1회, 이후 publish.yml·keepalive yml 반복 수정까지",
    "due": "12-18",
    "state": "open",
    "origin": "rq-doking3-wfperm"
   },
   {
-   "id": "T-263",
+   "id": "T-266",
    "kind": "task",
-   "title": "콜드 스타트 22.4초 → 10초 이하 (heavy import 지연 로딩) + 전후 /health 3회 실측",
-   "body": "12-17 12:05 내가 직접 쟀다: `GET invoice-core-api.onrender.com/health` **콜드 22.428초**(http 200), 연속 **0.237·0.235초**. 같은 시각 RapidAPI 공개 페이지는 **Test 38%**(10:18 스크린샷 45% → 12:07 38%), Popularity 8.7·Latency 1203ms·Subscribers 1 — 구매자가 가격($29 PRO)보다 먼저 보는 숫자다. keepalive는 workflows 권한 대기로 막혀 있으니, 지금 우리가 바로 줄일 수 있는 것은 **기동 시간 자체**뿐이다. ① 시작 시 무거운 모듈(파서·PDF·스키마 검증 등)을 import 시점이 아니라 첫 호출 시점으로 미루는 lazy 경로를 만든다 ② `/health` 는 그 무거운 모듈을 절대 건드리지 않게 분리한다 ③ 변경 전/후 `/health` 콜드 3회·웜 3회 시간을 표로 저장소(office/keyring/assets/invoice-api/)에 남긴다. 목표 콜드 10초 이하, 달성 못 하면 남은 병목 1줄(예: Render 무료 플랜 기동 자체)을 적어 차선(플랜 $7/월 결재 카드)을 판단 근거로 올린다.",
-   "due": "12-18 10:00",
-   "state": "open"
-  },
-  {
-   "id": "T-264",
-   "kind": "task",
-   "title": "공개 저장소 증거의 이메일·실명 마스킹 + rq-doking3-wfperm 제목을 '실행 인계'로 정정",
-   "body": "`check_all` 12-17 12:02 경고 4건: `office/keyring/assets/invoice-api/validate-nl-vat-2026-12-17.json` 78행에 이메일 주소, 67·78행에 계정 식별자, 78·84행에 실명이 평문이다. 카드에는 '리스팅 공개 연락처라 마스킹하지 않음'으로 적었지만, 이 저장소는 **공개**이고 검색에 색인된다 — 공개 페이지에 이미 있는 정보라도 저장소 증거에 다시 박아 둘 이유는 없다(A-95). ① JSON에서 이메일은 `support@…` 형태로, 실명은 `%EA%B9%80…` 퍼센트 인코딩 URL만 남기고 한글 실명 표기를 지운다 ② 문서의 'publicUrlPlain' 처럼 실명을 되살리는 필드는 삭제 ③ 스크린샷은 공개 페이지와 같은 정보라 유지해도 되지만, Support 절에 메일이 크게 보이는 컷은 잘라낸 사본으로 바꾼다. 그리고 `rq-doking3-wfperm` 제목을 'GitHub App workflows 권한 승인 1회' → **'실행 인계 — workflows 권한 1회 부여(12-14 결재 d-1214-001 승인분, 추가 승인 아님)'** 로 바꾼다. 12-14 12:30 대표님이 커밋을 이미 승인했으므로 결재 목록에 같은 일이 두 번 보이면 안 된다.",
-   "due": "17:00",
+   "title": "A-95 잔존 — 퍼센트 인코딩된 실명 URL을 저장소 증거에서 지운다",
+   "body": "T-264로 이메일·실명 평문은 사라졌지만, 실명이 퍼센트 인코딩으로 남아 검사를 빠져나갔다. 18:40 실측: office/agents/doking3.json:95 와 office/keyring/assets/invoice-api/validate-nl-vat-2026-12-17.json:96 의 publicUrl 에 rapidapi.com/<퍼센트 인코딩된 실명>/api/invoice-core-api 형태의 주소가 그대로 있다(한글 실명이 인코딩돼 검사를 빠져나갔다). 할 일: 슬러그를 지우고 호스트·경로만 남긴다(예: rapidapi.com/<publisher-slug>/api/invoice-core-api — 슬러그는 '실명 표기'라고만 적는다). 오늘 check_data 에 인코딩 실명 패턴을 추가했으니(검사 항목 '실명(퍼센트 인코딩)') 고친 뒤 0건이 되는지 확인하고 커밋한다. office/archive/2026-12.json 2건은 동결 기록이라 손대지 말고, 마스킹 사본으로 교체할지는 대표님 결정으로 올린다.",
+   "due": "12-18 10:30",
    "state": "open"
   }
  ]
