@@ -1,0 +1,107 @@
+{
+ "schema": 1,
+ "title": "Etsy 리스팅 검사기 30검사 재현 경로 — 실행 명령·실물값·실패 경로 (T-258)",
+ "generated_at": "2026-12-17T12:35:00+09:00",
+ "generated_by": "도킹4",
+ "round": "R-2026-12-17-1600",
+ "summary": {
+  "drafts": 2,
+  "checks_per_draft": 15,
+  "checks_total": 30,
+  "violations": 0,
+  "exit_code_pass": 0,
+  "exit_code_pass_from_workspace_copy": 0,
+  "exit_code_failcase": 2,
+  "failcase_violations": 7,
+  "note": "두 초안 전부 30검사 PASS(exit 0). 저장소 사본과 작업 사본이 같은 바이트·같은 결과다. 망친 사본은 exit 2로 멈추며, 통과만 하는 검사기가 아님을 함께 고정했다."
+ },
+ "checker": {
+  "repo_path": "office/keyring/assets/kdp/verify_etsy_listing.py",
+  "work_path": "kdp-project/tools/verify_etsy_listing.py",
+  "identical": true,
+  "bytes": 14930,
+  "md5": "b37814a06a865d41fabf621ccf4cbf7a",
+  "spec": {
+   "title_max": 140,
+   "tags": "13개 · 각 20자 이하 · 중복 0",
+   "first_sentence_max": 160,
+   "price": "4.90 또는 5.90, 순액식 P×0.87−0.50 / P×0.72−0.50 표기 일치",
+   "zip": "존재 · 바이트 · md5 · testzip · 항목 수",
+   "exit": "0 전부 통과 / 2 하나 이상 위반 / 1 사용법·파일 오류"
+  }
+ },
+ "drafts": [
+  {
+   "path": "repo-doking4/office/keyring/assets/kdp/Etsy_12종_리스팅_초안_2026-12-15.md",
+   "bytes": 14469,
+   "md5": "1c88de410f1146ec9a20a0261f8d397c"
+  },
+  {
+   "path": "repo-doking4/office/keyring/assets/kdp/Etsy_24종_리스팅_초안_2026-12-15.md",
+   "bytes": 17235,
+   "md5": "f715420d2653f5e761f941b0ab1dbebd"
+  }
+ ],
+ "results": [
+  {
+   "draft": "Etsy_12종_리스팅_초안_2026-12-15.md",
+   "price": 4.9,
+   "title_len": 131,
+   "tag_count": 13,
+   "first_sentence_len": 151,
+   "checks": 15,
+   "violations": 0,
+   "pass": true,
+   "fail_checks": []
+  },
+  {
+   "draft": "Etsy_24종_리스팅_초안_2026-12-15.md",
+   "price": 5.9,
+   "title_len": 131,
+   "tag_count": 13,
+   "first_sentence_len": 151,
+   "checks": 15,
+   "violations": 0,
+   "pass": true,
+   "fail_checks": []
+  }
+ ],
+ "reproduce": {
+  "one_line": "cd repo-doking4 && python3 office/keyring/assets/kdp/verify_etsy_listing.py",
+  "one_line_from_workspace": "python3 kdp-project/tools/verify_etsy_listing.py",
+  "expected_output": "총 2장 · 검사 30개 · 위반 0개 / exit 0",
+  "expected_per_draft": [
+   "Etsy_12종_리스팅_초안_2026-12-15.md — 15검사 PASS · 제목 131자 · 태그 13개(최장 18자) · 첫문장 151자 · $4.90 · 순액 $3.763/$3.028",
+   "Etsy_24종_리스팅_초안_2026-12-15.md — 15검사 PASS · 제목 131자 · 태그 13개(최장 16자) · 첫문장 151자 · $5.90 · 순액 $4.633/$3.748"
+  ],
+  "result_json": "office/keyring/assets/kdp/etsy_verify_result_2026-12-17.json",
+  "result_md": "office/keyring/assets/kdp/etsy_verify_result_2026-12-17.md",
+  "command_used_this_round": "cd repo-doking4 && python3 office/keyring/assets/kdp/verify_etsy_listing.py --json office/keyring/assets/kdp/etsy_verify_result_2026-12-17.json --md office/keyring/assets/kdp/etsy_verify_result_2026-12-17.md"
+ },
+ "failcase": {
+  "path": "office/keyring/assets/kdp/etsy_verify_failcase_2026-12-17.md",
+  "purpose": "실패 경로 고정 — 일부러 망친 사본(게시용 아님). 24종 초안을 복사해 5곳을 망쳤다.",
+  "planted_defects": [
+   "제목을 171자로 늘림(140자 초과)",
+   "태그를 12개로 줄임(13개 규칙 위반)",
+   "`seasonal digital paper`(22자) 태그 삽입(20자 초과)",
+   "판매가를 $4.50으로 바꿈($4.90/$5.90 아님 → 순액식도 불일치)",
+   "배포 ZIP 바이트를 1,517,903으로 적음(실물 1,517,837)"
+  ],
+  "bytes": 16588,
+  "md5": "40c31c4c8bde3d9ff74a07e88a14b7ce",
+  "one_line": "cd repo-doking4 && python3 office/keyring/assets/kdp/verify_etsy_listing.py office/keyring/assets/kdp/etsy_verify_failcase_2026-12-17.md",
+  "expected_exit": 2,
+  "observed_exit": 2,
+  "observed_fail_lines": [
+   "[FAIL] 제목 길이 ≤ 140자                 171자 (여유 -31자) — Geometric Digital Paper, 24 Seamless Patterns, 12x12 inch 300 DPI PNG, Scrapbook Paper, Junk Journal, Card Making, Planner Insert, Printable Craft, Instant Download Bundle",
+   "[FAIL] 태그 개수 = 13                   12개",
+   "[FAIL] 태그 길이 ≤ 20자                  최장 22자 `seasonal digital paper`",
+   "[FAIL] 가격 ∈ {$4.90, $5.90}          $4.50",
+   "[FAIL] 검색 유입 순액 = $3.415            계산 3.415 · 초안에 $3.415 없음",
+   "[FAIL] 광고 유입 순액 = $2.740            계산 2.740 · 초안에 $2.740 없음",
+   "[FAIL] 배포 ZIP 바이트                   실물 1517837 B · 초안 1517903 B"
+  ]
+ },
+ "reviewer_note": "12-17 12:00 검수에서 \"저장소에 스크립트가 없어 30검사 PASS를 재현할 수 없다\"고 지적된 건을 닫는다. 이제 저장소 뿌리에서 위 one_line 한 줄로 30검사가 그대로 재현되고, 실패 경로는 failcase 파일로 고정했다. 검사기가 잡는 값(제목·태그·첫문장·가격·순액식·ZIP)은 12-16 T-249와 같고, 12-17에 바뀐 것은 기본 경로 탐색(resolve)뿐이다."
+}

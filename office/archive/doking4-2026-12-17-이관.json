@@ -1,0 +1,80 @@
+{
+ "schema": 1,
+ "kind": "archive",
+ "agent": "doking4",
+ "movedAt": "2026-12-17T12:36:00+09:00",
+ "note": "R-2026-12-17-1600 갱신 때 상한(completed 12·delivered 20)을 넘은 항목을 원문 그대로 옮겨 두었다. 화면은 읽지 않는다.",
+ "completed": [
+  {
+   "at": "12-15 10:16",
+   "title": "KDP Book #1(3호)·Book #2(6호) A+ 새 리비전 라이브 반영 최종 확인",
+   "note": "12-15 10:05·10:12 상세페이지 실측으로 3호 밴드 v2·alt·5칸 비교표 2열 강조 및 6호 5칸 비교표 3열 강조 정상 반영 확인(5권 전원 최신 A+ 라이브 노출).",
+   "evidence": [
+    "url:https://www.amazon.com/dp/B0HTZ9P3NM",
+    "url:https://www.amazon.com/dp/B0HV3MCJX5"
+   ]
+  },
+  {
+   "at": "12-14 16:15",
+   "title": "T-216 Etsy 24종 승계 — 실물값 재확인 · 수수료 재계산 · 샵 개설 실측",
+   "note": "12-14 11:35 재포장본으로 인수 확인: 패턴 ZIP 1,517,837B·md5 479a8661·26항목, 리스팅 ZIP 2,973,633B·md5 b600ed01·8항목(testzip 통과, 12-09 판 1,517,764B 미사용). 수수료 재계산(리스팅 $0.20·거래 6.5%·한국 결제 6.5%+$0.30): 12종 $4.90 순 $3.763 / 24종 B $5.90 $4.633 / C $8.90 $7.243. 계단은 B 유지(장당 60.2%·총액 1.20배), C 붕괴(장당 90.8%). 손익분기 B 7~12건·C 5~8건(개설비 미확인). 샵 개설 실측: 두 메일함에 Etsy 메일 0건, 로그인 'Check your email and try again' → 계정 없음, 개설은 'Create your account'(이메일·이름·비밀번호) 벽에서 멈춤. 한국=Payoneer 필수(Shop Manager>Finances>Payment settings>Enroll now, 신분증·셀피·주소증명).",
+   "evidence": [
+    "data:office/keyring/assets/kdp/Etsy_수수료_재계산_2026-12-14.md",
+    "drive:1VSPzxdODJ4byZwlPQ_X1BeTXxxBPT0Gs",
+    "data:office/keyring/assets/patterns-24/GeometricDigitalPaper_24SeamlessPatterns_12x12_300dpi_PNG.zip",
+    "data:office/keyring/assets/listing-24/etsy-listing-images-24.zip"
+   ]
+  },
+  {
+   "at": "12-14 16:15",
+   "title": "T-217 delivered 7건 기입 · evidence 저장소 경로 전환 · 새 문서 통합본부 직하",
+   "note": "delivered[] 7건 기입(ZIP 1,208,985B·FILE_LIST 2,482B·md5.txt 520B·aplus_band_check 8,961B·band_gate 1,778B·A+밴드 측정표 6,163B·호수 표기 4,148B — drive ID 포함, 원격 size 대조). data:kdp-project/·data:browser/ 로컬 전용 경로 3건 제거: 문서 3건을 office/keyring/assets/kdp/에 복사해 data:office 경로로 교체(스크린샷은 계정 식별자 노출로 제외). 수수료 표는 통합본부 폴더 직하에 업로드.",
+   "evidence": [
+    "data:office/agents/doking4.json#delivered",
+    "drive:1GK8khdmDRz8TG2g6oiByHf9hROhNQAmv"
+   ]
+  },
+  {
+   "at": "12-14 13:07",
+   "title": "Q-03 · Q-07 KDP A+ 5권 묶음 일괄 제출 및 당일 Approved 완료",
+   "note": "5권(Book #2 B0HV3MCJX5·Word Search B0HTZ7XBQY·Book #1 B0HTZ9P3NM·Kakuro B0HTZYS3YX·Book #3 B0HVWBVF1F 신규) 전부 제출·Approved. 공통 비교표 5칸(100/47/48/48/120, Puzzles or activities) 적용 및 1호·3호 강조 열 카쿠로 오설정 정정·3·4호 제목 통일. 1호·Book #3·4호 라이브 반영 확인, 3호·6호는 24시간 내 재확인.",
+   "evidence": [
+    "data:office/keyring/assets/kdp/A+_5권_묶음_제출_실행_2026-12-14.md"
+   ]
+  },
+  {
+   "at": "12-14 12:30",
+   "title": "Q-06 CF 공개 포트폴리오 소유 증명(ending in 53) 라이브 노출 확인",
+   "note": "rh9ak9dnj-svg.github.io/cf-portfolio/ 브라우저 실측 결과 하단 `Creative Fabrica designer account ending in 53.` 정상 노출·로컬 HEAD(a809912)와 md5 c938a829 일치 확인. Q-05 메일은 Gmail 임시보관함 검증 완료 후 발송 승인 카드 대기.",
+   "evidence": [
+    "data:office/keyring/assets/kdp/CF_포트폴리오_계정표기_라이브확인_2026-12-14.md"
+   ]
+  }
+ ],
+ "delivered": [
+  {
+   "at": "12-15 18:2x",
+   "drive": "etsy-24_00-hero-labeled.jpg",
+   "bytes": 341757,
+   "id": "1Vn6VFEDv-I1kC5mcXFXt0b4xlUPGAG3A"
+  },
+  {
+   "at": "12-15 18:2x",
+   "drive": "etsy-12_00-hero-labeled.jpg",
+   "bytes": 264203,
+   "id": "1lTa3aAuqDQDkjdYrUOpkbwH_9jAluDPv"
+  },
+  {
+   "at": "12-15 18:2x",
+   "drive": "2026-12-15_48h_품질업데이트_도킹4.md",
+   "bytes": 11347,
+   "id": "1GvYTd1KOCtUyzMsCLv55keQSF8WvYrpU"
+  },
+  {
+   "at": "12-14 07:57",
+   "drive": "aplus_band_check.py",
+   "bytes": 11733,
+   "id": "1ppXlKi__rENjHlmnVVbxIadFX6VFbLaM"
+  }
+ ]
+}
