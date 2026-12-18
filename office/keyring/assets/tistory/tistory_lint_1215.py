@@ -146,13 +146,19 @@ def check(body_html: str, title: str = "", assets_dir: str | None = None) -> dic
     tail = desc[SNIPPET_LIMIT:DESC_LIMIT]
     tail_joined = re.findall(r"(?<=[.!?])(?=[가-힣A-Za-z])", tail)
     tail_toc = ("목차" in tail) or bool(re.search(r"(?m)^\s*\d\.\s", tail)) or bool(re.search(r"[.?!]\s*\d\.\s*[가-힣]", tail))
+    #   400자 절단 판정 (2026-12-18 수정 · T-274)
+    #   티스토리는 400자에서 자를 때 본문 텍스트 앞 398자에 '..'를 붙여 400자로 맞춘다.
+    #   12-18 실측 13편(63·67·57·30·52·16 등) 전부 398자+'..'였고, 30번은 398번째 글자가
+    #   마침표였는데도 '..'가 그대로 붙었다. 그래서 '끝이 ..'라는 것 자체는 결함이 아니고,
+    #   그 앞 텍스트가 문장부호로 끝나는지(= 문장이 완결된 지점에서 잘렸는지)를 봐야 한다.
+    #   수정 전 판정은 모든 글을 무조건 실패시켜(S1b 100점 불가) 기준으로 쓸 수 없었다.
     _tail_txt = desc.rstrip()
-    cut = (len(desc) >= DESC_LIMIT) and (
-        _tail_txt.endswith("..") or not re.search(r"[.!?\"'’”)\]]$", _tail_txt))
+    _cut_body = _tail_txt[:-2] if (len(desc) >= DESC_LIMIT and _tail_txt.endswith("..")) else _tail_txt
+    cut = (len(desc) >= DESC_LIMIT) and not re.search(r"[.!?\"'’”)\]]$", _cut_body.rstrip())
     add("S1b", "P1", not tail_joined and not tail_toc and not cut,
         "S1b 메타 설명 156~400자에 문장 접합·목차·중간 절단이 없다",
         f"출처={desc_src} · 전체 {len(desc)}자 · 156~400자 접합 {len(tail_joined)}건 {tail_joined[:3]} · "
-        f"목차포함={tail_toc} · 400자 중간절단={cut} · 끝='{desc[-40:]}'")
+        f"목차포함={tail_toc} · 400자 중간절단={cut} · 절단앞끝='{_cut_body[-25:]}' · 끝='{desc[-40:]}'")
 
     # S2 공식 출처
     off = official_links(body_html)
