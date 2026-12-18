@@ -121,6 +121,29 @@ def main():
                 warns.append("%s: 요청 id '%s' 에 이미 결정(%s)이 붙어 있음 — 끝난 요청은 카드에서 지우고, 새 결재에는 다시 쓰지 않는다(A-96: 그대로 두면 결재 목록에서 닫힌 것으로 보인다)" % (
                     aid, rid, dec_target[rid].get("id") or "-"))
 
+    # 계속 이월된 지시 (12-18 신설, A-97)
+    #   T-261 은 12-17 12:00 → 17:00 → 12-18 06:30 으로 마감만 옮기며 세 번 넘어왔고 결국 미이행이었다.
+    #   마감만 미루는 자동 이월은 '아무도 결정하지 않는 일'을 만든다 — 24시간 이상 넘어온 지시는
+    #   검수가 대표님 결정(폐기·직접 처리)으로 올린다.
+    def _round_at(s):
+        s = (s or "").strip()
+        if not s.startswith("R-"):
+            return None
+        s = s[2:].replace("-1000", "T10:00:00+09:00").replace("-1600", "T16:00:00+09:00")
+        return check_agent.parse_at(s)
+
+    for aid in IDS:
+        inbox = jload(p("inbox", aid + ".json"), {}) or {}
+        cur = _round_at(inbox.get("round"))
+        for it in (inbox.get("items") or []):
+            cf = it.get("carriedFrom") or ""
+            if not cf or cf == inbox.get("round"):
+                continue
+            cf_at = _round_at(cf)
+            if cur and cf_at and (cur - cf_at) >= check_agent.timedelta(hours=24):
+                warns.append("%s: 지시 '%s' 가 %s 이후 계속 이월 — 24시간 넘긴 지시는 마감만 미루지 말고 대표님 결정(폐기/직접 처리)으로 올린다(A-97)" % (
+                    aid, it.get("id"), cf))
+
     # 보드·요약·회차의 미래 시각 (키링 전용 보드는 12-14 archive 로 옮겼다)
     now = check_agent.datetime.now(check_agent.KST)
     for name in ("summary.json", "round.json", "board/deadlines.json", "board/review.json",

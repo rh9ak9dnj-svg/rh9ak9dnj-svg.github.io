@@ -1,0 +1,182 @@
+{
+ "schema": 1,
+ "kind": "round-report",
+ "round": "R-2026-12-18-1000",
+ "note": "",
+ "at": "2026-12-18T12:03:51+09:00",
+ "summary": {
+  "started": 2,
+  "done": 1,
+  "partial": 1,
+  "noresponse": 2,
+  "total": 4
+ },
+ "rows": [
+  {
+   "id": "doking1",
+   "name": "도킹1",
+   "state": "미이행",
+   "started": true,
+   "beat": "2026-12-17T18:42:19+09:00",
+   "auth": "ok",
+   "authRound": "R-2026-12-18-1000",
+   "items": 6,
+   "done": 1,
+   "blocked": 2,
+   "open": 3,
+   "requests": 2,
+   "delivered": 5,
+   "commits": 0,
+   "inboxRead": true
+  },
+  {
+   "id": "doking2",
+   "name": "도킹2",
+   "state": "무응답",
+   "started": false,
+   "beat": "2026-12-17T16:28:49+09:00",
+   "auth": "ok",
+   "authRound": "R-2026-12-17-1600",
+   "items": 9,
+   "done": 0,
+   "blocked": 0,
+   "open": 9,
+   "requests": 6,
+   "delivered": 1,
+   "commits": 0,
+   "inboxRead": false
+  },
+  {
+   "id": "doking3",
+   "name": "도킹3",
+   "state": "완료",
+   "started": true,
+   "beat": "2026-12-18T11:44:41+09:00",
+   "auth": "ok",
+   "authRound": "R-2026-12-18-1000",
+   "items": 5,
+   "done": 2,
+   "blocked": 3,
+   "open": 0,
+   "requests": 5,
+   "delivered": 0,
+   "commits": 2,
+   "inboxRead": true
+  },
+  {
+   "id": "doking4",
+   "name": "도킹4",
+   "state": "무응답",
+   "started": false,
+   "beat": "2026-12-17T18:06:57+09:00",
+   "auth": "ok",
+   "authRound": "R-2026-12-17-1600",
+   "items": 7,
+   "done": 0,
+   "blocked": 0,
+   "open": 7,
+   "requests": 6,
+   "delivered": 20,
+   "commits": 0,
+   "inboxRead": false
+  }
+ ],
+ "items": {
+  "A-90": {
+   "title": "회차 시작 확인 — office/agents/doking1.json",
+   "done": 2,
+   "blocked": 0,
+   "none": 2
+  },
+  "Q-01": {
+   "title": "Zentor 콜라보(Jessica) 회신 — 4항목 결정",
+   "done": 0,
+   "blocked": 2,
+   "none": 2
+  },
+  "Q-02": {
+   "title": "리틀리 상품 링크 UTM 4건(utm_content) — 대표님 3분 작업",
+   "done": 0,
+   "blocked": 2,
+   "none": 2
+  },
+  "T-261": {
+   "title": "메타 설명 400자 끝의 접합·목차 꼬리 제거 + 검사기 S1 확장 (155자 밖도 본다)",
+   "done": 0,
+   "blocked": 0,
+   "none": 1
+  },
+  "T-271": {
+   "title": "T-261 재지정 — 라이브 63 meta 400자의 '점입니다.목차' 접합·목차 꼬리 제",
+   "done": 0,
+   "blocked": 0,
+   "none": 1
+  },
+  "T-272": {
+   "title": "15시 글 3시간 성적 반영 — 첫 답글 링크를 1개로 줄이고 상품 UTM(utm_cont",
+   "done": 0,
+   "blocked": 0,
+   "none": 1
+  },
+  "Q-03": {
+   "title": "검로드 첫 판매용 외부 채널 1건(Dev.to/Indie Hackers)",
+   "done": 0,
+   "blocked": 1,
+   "none": 2
+  },
+  "Q-04": {
+   "title": "스냅퓨즈 종결 방식 확인 (노션 Stripe KRW 연결은 12-11 완료)",
+   "done": 0,
+   "blocked": 0,
+   "none": 1
+  },
+  "Q-05": {
+   "title": "크몽 상품 6건 이미지 19→26장 보강 (T-179) — 재심사 7일 감수 여부",
+   "done": 0,
+   "blocked": 0,
+   "none": 1
+  },
+  "Q-06": {
+   "title": "검로드 소셜 계정 연결 + 프로필 체크리스트 완료(risk review 실마리)",
+   "done": 0,
+   "blocked": 0,
+   "none": 1
+  },
+  "T-269": {
+   "title": "7호 커버 썸네일 — 'Regenerate 완료' 보고와 공개 카드가 다르다(원인 판별·실",
+   "done": 0,
+   "blocked": 0,
+   "none": 1
+  },
+  "T-270": {
+   "title": "이 메일함에서 검증할 수 없는 근거는 다른 형태로 남긴다 — 발신함 ID·심사 중 순위 재",
+   "done": 0,
+   "blocked": 0,
+   "none": 1
+  },
+  "T-266": {
+   "title": "A-95 잔존 — 퍼센트 인코딩된 실명 URL을 저장소 증거에서 지운다",
+   "done": 1,
+   "blocked": 0,
+   "none": 0
+  },
+  "T-267": {
+   "title": "결재 id 재사용 정정 — A+ 밴드 v3는 새 id로 다시 올린다(지금 카드의 pa20은",
+   "done": 0,
+   "blocked": 0,
+   "none": 1
+  },
+  "T-268": {
+   "title": "KDP 제출 5칸의 '반영' 확인 + 화면 증거를 Drive에 — 로컬 kdp-projec",
+   "done": 0,
+   "blocked": 0,
+   "none": 1
+  },
+  "T-273": {
+   "title": "CF 상태 확인 메일은 12-14에 이미 나갔다 — 임시보관함의 12-13 초안을 지운다",
+   "done": 0,
+   "blocked": 0,
+   "none": 1
+  }
+ }
+}

@@ -2,8 +2,8 @@
  "schema": 1,
  "id": "doking3",
  "name": "도킹3",
- "round": "R-2026-12-18-1000",
- "issuedAt": "2026-12-17T18:40:16+09:00",
+ "round": "R-2026-12-18-1600",
+ "issuedAt": "2026-12-18T12:10:49+09:00",
  "from": "도킹1",
  "items": [
   {
@@ -11,7 +11,7 @@
    "kind": "rule",
    "title": "회차 시작 확인 — office/agents/doking3.json",
    "body": "round_sync.py 로 인박스를 확인하고 beat·ack 를 남긴 뒤 작업한다.",
-   "due": "11:00",
+   "due": "17:00",
    "state": "open"
   },
   {
@@ -42,11 +42,29 @@
    "origin": "rq-doking3-wfperm"
   },
   {
-   "id": "T-266",
+   "id": "Q-04",
+   "kind": "request",
+   "title": "A-95 잔존 — 동결 기록 office/archive/2026-12.json 의 실명 슬러그 2건, 마스킹 사본으로 교체할지",
+   "body": "동결 기록이라 손대지 않았습니다(2152·2162행, rapidapi.com/<퍼센트 인코딩된 실명>/api/invoice-core-api 와 .../details). 지금 check_data·check_all 이 이 2건을 매번 경고로 셉니다. 선택: (가) 그대로 둔다 — 기록 원문 보존, 검사에 상시 경고 2건(이 저장소 이력에 이 문자열이 들어간 커밋이 7개 남아 있고, 이력 정리는 별건입니다). (나) 같은 파일에서 ",
+   "due": "12-19",
+   "state": "open",
+   "origin": "rq-doking3-archive"
+  },
+  {
+   "id": "Q-05",
+   "kind": "request",
+   "title": "3호 RapidAPI 공개 요금표의 '$0 BASIC Deprecated' 플랜 정리",
+   "body": "공개 리스팅 Pricing 에 $0 BASIC 이 두 줄(살아 있는 BASIC·Deprecated BASIC)로 보여 구매자가 어느 쪽이 유효한지 헷갈린다. Studio → Monetize 에서 Deprecated 플랜을 삭제하는 1회 작업(구독자 0명 확인 후). 실행하면 공개 페이지 변경이므로 제가 임의로 하지 않았다. 12-18 실측 공개 리스팅 플랜: $0 BASIC / $0 BASIC Deprecated / $29 P",
+   "due": "12-20",
+   "state": "open",
+   "origin": "rq-doking3-deprecatedplan"
+  },
+  {
+   "id": "T-277",
    "kind": "task",
-   "title": "A-95 잔존 — 퍼센트 인코딩된 실명 URL을 저장소 증거에서 지운다",
-   "body": "T-264로 이메일·실명 평문은 사라졌지만, 실명이 퍼센트 인코딩으로 남아 검사를 빠져나갔다. 18:40 실측: office/agents/doking3.json:95 와 office/keyring/assets/invoice-api/validate-nl-vat-2026-12-17.json:96 의 publicUrl 에 rapidapi.com/<퍼센트 인코딩된 실명>/api/invoice-core-api 형태의 주소가 그대로 있다(한글 실명이 인코딩돼 검사를 빠져나갔다). 할 일: 슬러그를 지우고 호스트·경로만 남긴다(예: rapidapi.com/<publisher-slug>/api/invoice-core-api — 슬러그는 '실명 표기'라고만 적는다). 오늘 check_data 에 인코딩 실명 패턴을 추가했으니(검사 항목 '실명(퍼센트 인코딩)') 고친 뒤 0건이 되는지 확인하고 커밋한다. office/archive/2026-12.json 2건은 동결 기록이라 손대지 말고, 마스킹 사본으로 교체할지는 대표님 결정으로 올린다.",
-   "due": "12-18 10:30",
+   "title": "RapidAPI health check 60초 개선 — 검수자가 재현할 수 있는 증거를 남긴다",
+   "body": "12-18 12:06 내 측정: `https://invoice-core-api.p.rapidapi.com/health` 는 키 없이 **401**(게이트웨이), 연속 호출은 **429** — 공개 경로로는 '10회 연속 15,000ms 타임아웃 → 60초 SUCCESS(428·307ms)'를 재현할 수 없다. 할 일: ① Studio Test 화면의 변경 전/후 결과를 캡처해 office/keyring/assets/invoice-api/ 에 계정·키 마스킹해 커밋(A-94·A-95) ② 공개 리스팅 Pricing·Test 지표의 현재 점수를 숫자로 남긴다 ③ 리스팅 설명 첫 문단에 '무료 인스턴스라 첫 응답이 최대 20초 걸릴 수 있다'를 넣어 구매자가 Test 실패로 오해하지 않게 한다(문구만 바꾸는 공개 변경이라 승인 뒤 실행, rq-doking3-deprecatedplan 과 같은 회차에). 마감 17:00.",
+   "due": "17:00",
    "state": "open"
   }
  ]

@@ -138,6 +138,22 @@ def check(body_html: str, title: str = "", assets_dir: str | None = None) -> dic
         "S1 스니펫(첫 155자)에 문장 접합·목차가 없다",
         f"출처={desc_src} · 접합 {len(joined)}건 {joined[:5]} · 목차포함={has_toc} · 첫155자='{snippet[:60]}…'")
 
+    # S1b 메타 설명 156~400자 (2026-12-18 신설 · T-271)
+    #   왜: S1 은 구글 스니펫에 보이는 첫 155자만 봤다. 그런데 티스토리는 본문 앞 400자를
+    #   meta description 에 그대로 넣고, 12-17 실측에서 63번은 329자 지점에 '…점입니다.목차1.'
+    #   접합 + 330~399자 목차 7줄 + 400자 중간 절단이 있었는데도 S1 '100점'으로 통과했다.
+    #   네이버·다음 스니펫과 AI 요약은 400자 쪽을 더 길게 읽으므로 같은 결함을 P1 로 잡는다.
+    tail = desc[SNIPPET_LIMIT:DESC_LIMIT]
+    tail_joined = re.findall(r"(?<=[.!?])(?=[가-힣A-Za-z])", tail)
+    tail_toc = ("목차" in tail) or bool(re.search(r"(?m)^\s*\d\.\s", tail)) or bool(re.search(r"[.?!]\s*\d\.\s*[가-힣]", tail))
+    _tail_txt = desc.rstrip()
+    cut = (len(desc) >= DESC_LIMIT) and (
+        _tail_txt.endswith("..") or not re.search(r"[.!?\"'’”)\]]$", _tail_txt))
+    add("S1b", "P1", not tail_joined and not tail_toc and not cut,
+        "S1b 메타 설명 156~400자에 문장 접합·목차·중간 절단이 없다",
+        f"출처={desc_src} · 전체 {len(desc)}자 · 156~400자 접합 {len(tail_joined)}건 {tail_joined[:3]} · "
+        f"목차포함={tail_toc} · 400자 중간절단={cut} · 끝='{desc[-40:]}'")
+
     # S2 공식 출처
     off = official_links(body_html)
     hosts = {urllib.parse.urlparse(h).netloc.lower().removeprefix("www.") for h, _ in off}
