@@ -1,0 +1,131 @@
+{
+ "schema": 1,
+ "kind": "agent-archive",
+ "agent": "doking4",
+ "movedAt": "2026-12-18T12:30:00+09:00",
+ "note": "12-18 16시 회차 갱신 때 completed 상한(12)·delivered 상한(20)을 넘은 항목을 원문 그대로 옮겨 두었다. 화면은 읽지 않는다.",
+ "completed": [
+  {
+   "at": "12-16 12:35",
+   "title": "T-250 A+ 밴드 9/9 재현 경로 고정 — Drive 9장 업로드·왕복 md5 9/9",
+   "note": "`검수함(초안-피드백)`> `aplus_bands_9_2026-12-16`(1X2p0GX…) 신설, PNG 9장 업로드 후 전부 재다운로드 md5 일치. 폴더모드 검사기 9/9 PASS(37.4·57.1×2·57.9×3·58.0·59.8%), exit 0. 9장 중 동일본 1쌍·표시본 3장 → 서로 다른 도안 5종 5/5 PASS. `aplus_band_9_repro.json`에 파일·Drive ID·바이트·md5·점유율·폴더구조·재현 명령 1줄. 검수자용 명령 `python3 tools/aplus_band_check.py ./aplus_bands_9_2026-12-16` 실측 9/9.",
+   "evidence": [
+    "drive:1X2p0GXtCsPxsuPEgOo34JKju36P9RPe7",
+    "drive:1I7OjtwlQ2OALfWOG7fhFHgZww88D53Uk",
+    "data:office/keyring/assets/kdp/aplus_band_9_repro.json",
+    "commit:e9a69ae"
+   ]
+  },
+  {
+   "at": "12-16 12:30",
+   "title": "T-251 포토몬 결재 준비(15클릭·7,900원·도착 12-19~22) + KDP 카드 만료 확인(등록 카드 0건) + T-240 백매터 정책",
+   "note": "① 포토몬 주문 경로 직접 수행: 결제 직전까지 15클릭(업로드→Square→12x12→무광→장바구니), 로그인 벽에 비회원 주문 탭도 있음 확인, 장바구니 7,900원 1건으로 정리, 페이지 표기 12-18 발송. ② KB카드 메일은 VestMail 암호화로 카드 식별 불가 → Amazon 지갑 결제수단 0건·KDP 지급은 은행계좌(KR 899, KRW/PLN/SEK) 실측 → 만료가 KDP 정지로 이어지지 않음. ③ 백매터 리뷰 요청은 KDP 금지 조항 없음(금지는 description 필드) — 공식 인용 4건·조건 5개·영문 1쪽 문안·갱신 9단계·activity book 반영 3~4주. 증거 캡처 2장은 저장소 `office/keyring/assets/kdp/photomon_cart_7900_2026-12-16.png`·`photomon_login_guest_option_2026-12-16.png`(사본 kdp-project/evidence/2026-12-16_t251/).",
+   "evidence": [
+    "drive:1rtm8Pq-cYcdDdrCWnGAb70PnI-iref0L",
+    "drive:1r7LQYXFOAHsz-BlyztEdwBOMrvXLZeIP",
+    "data:office/keyring/assets/kdp/KDP_백매터_리뷰요청_정책_및_갱신절차_2026-12-16.md",
+    "commit:e9a69ae"
+   ]
+  },
+  {
+   "at": "12-15 18:2x",
+   "title": "T-234 완료 — Drive 사본 통일·Etsy 샵 이메일 대기 기록·대체 인쇄처(포토몬) 실측",
+   "note": "① Drive `1x8hwH8…` `--replace` 후 재다운로드 md5 0f5e936a 일치(최종 16,347B 58d04801). ② 샵 개설 이메일 1개 회신 대기 상태를 카드에 명시. ③ 포토몬 대형인화 12×12 인화지+무광코팅 4,900원+배송 3,000원=7,900원, 업로드 정상·결제는 회원 로그인. 찍스는 12×12 불가.",
+   "evidence": [
+    "drive:1x8hwH8GoUHLFWx3KItBoa7rGf5RGv4Wh",
+    "data:repo-doking4/office/keyring/assets/kdp/Etsy_24종_리스팅_초안_2026-12-15.md",
+    "commit:477f16f"
+   ]
+  },
+  {
+   "at": "12-15 18:2x",
+   "title": "Etsy 수수료식 Offsite Ads 반영 + 12종 리스팅 초안 신규(131자·태그 13)",
+   "note": "초안 §4에 유입경로별 표 신설: 검색 4.633 / 광고 3.748(P×0.72−0.50), 12종 3.763/3.028, 장당 계단 61.9% 유지. 12종 초안 신규: ZIP 678,666B 4ad01886 14항목, 제목 131/140, 태그 13(최장 18), 첫문장 151/160.",
+   "evidence": [
+    "drive:1mxxguktt8yHDXW87QfL1pz6rtEGhOhAH",
+    "drive:1x8hwH8GoUHLFWx3KItBoa7rGf5RGv4Wh",
+    "commit:477f16f"
+   ]
+  }
+ ],
+ "delivered": [
+  {
+   "at": "12-16 12:31",
+   "drive": "Etsy_실물컷_포토몬_주문절차_및_결제카드_확인_2026-12-16.md",
+   "bytes": 10138,
+   "id": "1r7LQYXFOAHsz-BlyztEdwBOMrvXLZeIP"
+  },
+  {
+   "at": "12-16 12:31",
+   "drive": "Etsy_샵_사전준비_정책_및_게시순서_2026-12-16.md",
+   "bytes": 17058,
+   "id": "12LrQ7f2oUkVNZjxBJ_xCVh8Cemf35tGr"
+  },
+  {
+   "at": "12-16 12:31",
+   "drive": "KDP_백매터_리뷰요청_정책_및_갱신절차_2026-12-16.md",
+   "bytes": 13810,
+   "id": "1rtm8Pq-cYcdDdrCWnGAb70PnI-iref0L"
+  },
+  {
+   "at": "12-16 12:21",
+   "drive": "aplus_bands_9/1ho_wordsearch__b1_03_band_1940x600.png",
+   "bytes": 251210,
+   "id": "1i79lSiHYQAvRHa61rgT-XC1tLeUlJ3Oj"
+  },
+  {
+   "at": "12-16 12:21",
+   "drive": "aplus_bands_9/1ho_wordsearch__b1_03_band_preview_970x300.png",
+   "bytes": 128326,
+   "id": "1PTuZ8EoIFiOpt1mGL_DGaM7-eNxPwyiS"
+  },
+  {
+   "at": "12-16 12:21",
+   "drive": "aplus_bands_9/3ho_scissor__b3_03_band_1940x600.png",
+   "bytes": 73757,
+   "id": "1j90jqNWBrf6as3W6at6-hrWvVeqeBCeR"
+  },
+  {
+   "at": "12-16 12:21",
+   "drive": "aplus_bands_9/3ho_scissor__b3_03_band_preview_970x300.png",
+   "bytes": 30048,
+   "id": "1uTL46pau6afB2biJ_-BoixdI7vi5K4gW"
+  },
+  {
+   "at": "12-16 12:21",
+   "drive": "aplus_bands_9/2gwon_cutpaste__03_band_1940x600.png",
+   "bytes": 130539,
+   "id": "1jv2vLMcNq-WIRs5PrwRYpWdDMV7ZzF_u"
+  },
+  {
+   "at": "12-16 12:21",
+   "drive": "aplus_bands_9/2gwon_cutpaste__03_band_cutpaste_1940x600.png",
+   "bytes": 130539,
+   "id": "13ihmjg0dTfOT2ISoQ9Chsc3jrNBFK9Fw"
+  },
+  {
+   "at": "12-16 12:21",
+   "drive": "aplus_bands_9/3gwon_maze__05_03_band_1940x600.png",
+   "bytes": 35797,
+   "id": "1gqG9r7UjxsAHnSjaptNUp9jUdtTIGSN8"
+  },
+  {
+   "at": "12-16 12:21",
+   "drive": "aplus_bands_9/3gwon_maze__05_03_band_preview_970x300.png",
+   "bytes": 19431,
+   "id": "1VMH1MeidNazZf_-KkvJGd9fNsQrLZkA-"
+  },
+  {
+   "at": "12-16 12:21",
+   "drive": "aplus_bands_9/4ho_kakuro__03_band_1940x600.png",
+   "bytes": 93801,
+   "id": "10h703QN3xaVSdz30PLOEhQiBKs5t7tsC"
+  },
+  {
+   "at": "12-15 18:2x",
+   "drive": "Etsy_12종_리스팅_초안_2026-12-15.md",
+   "bytes": 13587,
+   "id": "1mxxguktt8yHDXW87QfL1pz6rtEGhOhAH"
+  }
+ ]
+}
