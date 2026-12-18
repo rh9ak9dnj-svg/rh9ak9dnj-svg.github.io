@@ -6,13 +6,13 @@
  "role": "해외 디지털 상품 · B2B 데이터 수집",
  "color": "#ea7a18",
  "beat": {
-  "at": "2026-12-17T16:28:49+09:00",
-  "round": "R-2026-12-17-1600",
+  "at": "2026-12-18T12:25:00+09:00",
+  "round": "R-2026-12-18-1600",
   "auth": "ok"
  },
  "ack": {
-  "round": "R-2026-12-17-1600",
-  "at": "12:22",
+  "round": "R-2026-12-18-1600",
+  "at": "12:25",
   "items": {
    "A-90": "done",
    "Q-01": "blocked",
@@ -21,12 +21,13 @@
    "Q-04": "blocked",
    "Q-05": "blocked",
    "Q-06": "blocked",
-   "T-262": "done",
-   "T-254": "done",
-   "T-255": "done"
+   "T-269": "in_progress",
+   "T-270": "done",
+   "T-275": "in_progress",
+   "T-276": "done"
   }
  },
- "mood": "12-17 48시간 품질 업데이트 완료 — 노션 7호 결제수단(Notion)·제목·썸네일 교정 제출, 크티 플레이스 빈 메뉴 제거·상점 1순위, retainer-floor 링크 정정",
+ "mood": "R-2026-12-18-1600 처리 — 검로드 Tipping 비활성화(체크아웃 이탈 개선), 노션 7호 원본 커버 교체(심사 잠금으로 공개 카드 반영 대기), T-270 RFC822 증빙 커밋",
  "current": [
   {
    "title": "도킹2 1호 (프롬프트베이스)",
@@ -38,9 +39,9 @@
   {
    "title": "도킹2 2호 (노션 마켓·정산)",
    "kind": "active",
-   "progress": 90,
+   "progress": 85,
    "status": "",
-   "note": "7종 게시 완료($17~24) · 12-17 실측(12-15 UTC 기준): 검색 6종 12/12 상단 1~6위, 7호 0/2(8위 색인 확인) · 12-17 16:3x 7호 원본 제목·썸네일 재생성·Sell with: Notion($17) 전환 후 검토 제출 완료(12-19 재측정)"
+   "note": "7종 게시($17~24) · T-269/T-275 원인 판별: 원본 상단 배너 커버가 옛 제목(Freelancer Business OS)이었고 마켓 폼이 12-17 제출분 심사(5~7영업일)로 잠겨 있음 · 12-18 원본 커버(notion_7_cover_cashflow_os.png) 교체 완료, 심사 해제 후 프리뷰 Regenerate·공개 카드 캡처 확인 뒤 완료 판정(A-92)"
   },
   {
    "title": "도킹2 3호 (Apify 데이터 수집)",
@@ -52,9 +53,9 @@
   {
    "title": "도킹2 10호 (검로드 자체 링크 퍼널)",
    "kind": "active",
-   "progress": 90,
+   "progress": 92,
    "status": "",
-   "note": "12-17 실측 30일 조회 119(115→+4)·체크아웃 11건·구매 0·무료 다운로드 0 · 유입 Direct 104·flowdash 13(+3)·자사 2, kingsearch-site 0 · retainer-floor 내 노션 1·7호 깨진 링크/명칭 정정 푸시"
+   "note": "12-17 실측 30일 조회 119·체크아웃 11·구매 0 · 12-18 T-276 실측(상품 $17→체크아웃 ₩23,159+VAT ₩2,311+Tipping, 환불문구 구매버튼 아래, 이메일 최상단 요구) 후 Checkout form > Tipping 비활성화 적용·After 캡처 확인(12-19 24h 비교)"
   },
   {
    "title": "도킹2 5호 (청약 리포트)",
@@ -86,6 +87,16 @@
   }
  ],
  "completed": [
+  {
+   "at": "12-18 12:25",
+   "title": "T-276 검로드 체크아웃 이탈 요인 3종 실측 및 Tipping 비활성화 수정",
+   "note": "실측: ① 상품 $17 → 체크아웃 KRW 자동감지 ₩23,159+VAT ₩2,311=₩25,470+Tipping 노출 ② 30일 환불문구는 상품페이지 구매버튼 아래(체크아웃 미표시) ③ 결제폼 최상단 이메일 요구. Before/After 마스킹 캡처(office/keyring/assets/gumroad/gumroad-checkout-masked-2026-12-18.png, gumroad-checkout-after-masked-2026-12-18.png) 저장 및 Checkout form > Tipping 비활성화 적용(12-19 24h 비교)"
+  },
+  {
+   "at": "12-18 12:20",
+   "title": "T-270 발신함 메일 RFC822 헤더 증빙 커밋 및 7호 심사 중 순위 재측정 유예",
+   "note": "1a27ce103818b8d9 발신 메일 RFC822 Message-ID(CAN87uTbN29qrqFPs=Sk-gFWEdorWd2c1MydwR2jmtR5t-hoakw)·보낸시각(2026-12-16 12:24:10 KST)·제목 증빙을 office/keyring/assets/notion/sent_email_proof_2026-12-16.md에 커밋. 노션 7호 노출·순위 재측정은 심사 통과 및 커버 공개 반영 뒤로 유예"
+  },
   {
    "at": "12-17 16:35",
    "title": "48h 품질업데이트: 유입 계산기·가이드(retainer-floor) 노션 깨진 링크·7호 명칭 정정",
@@ -125,32 +136,12 @@
    "at": "12-16 12:24",
    "title": "T-244 노션 마켓 7종 내부 검색 노출 실측 및 미노출 7호 제목·첫 문장 개선 제출",
    "note": "7종×2개=14검색 실측 결과 6종 12/12 상단 1~6위 노출(Restaurant Unit Economics 1위·Menu Cash 1위 / OKR Execution OS 1위·Capacity Risks 2위 / Short-Term Rental Profit 1위·STR HQ 1위 / Creator Sponsorship OS 3위·Rate Card Deals 1위 / SaaS Runway OS 1위·MRR Churn 6위 / Agency Retainer Profit 1위·Clients Retainers 4위). 7호만 'Freelancer Business OS'(100+개)·'Clients Invoices'(100+개) 상단 미노출 → 가격($17)·본문 유지한 채 제목('Freelancer Cash Flow OS — Clients & Invoices')·첫 문장 수정 후 검토 제출. 분석(12-14 UTC) 보기 2건은 전부 Agency Retainer 상세 진입(구매 0건)"
-  },
-  {
-   "at": "12-16 12:18",
-   "title": "T-245 복귀 신호(round_sync --beat) 실행 완료",
-   "note": "12-16 12:18:05 KST 기준 R-2026-12-16-1600 beat(auth=ok) 기록 완료. 오전 10:00 회차 미응답은 정오 크몽/이지태스크 정기 점검과 별개로 office-site 인박스 미동기화 때문이었음"
-  },
-  {
-   "at": "12-15 16:3x",
-   "title": "유입 계산기·가이드(retainer-floor) 노션 마켓 CTA 연결 및 sitemap 최신화",
-   "note": "노션 프로필에도 연결된 계산기(/retainer-floor/)와 가이드(/retainer-floor/guide/)에 노션 직접 결제 CTA 2종(Agency Retainer $24·Freelancer $17) 및 @kingsearch 링크 추가, sitemap.xml lastmod 2026-12-15 갱신"
-  },
-  {
-   "at": "12-15 16:3x",
-   "title": "노션 7호(Freelancer Business OS, $17) 게시 확인 및 구매조건 정정 제출",
-   "note": "7종 전부 게시됨 확인. 7호에만 남아 있던 구버전 설명을 1~6호와 동일한 구매조건(노션=워크스페이스만/검로드=엑셀·CSV·블루프린트, 14일 환불)으로 교체 후 검토 신청 완료"
-  },
-  {
-   "at": "12-15 16:2x",
-   "title": "크티 36호(부가세 신고 준비 대사시트) 대표 썸네일 800×600 → 1600×1200 교체",
-   "note": "권장 규격 1600×1200 고해상도 썸네일(ctee/thumb_vat_1600x1200.png) 제작·육안 검수 후 크티 편집 화면 반영·저장, 판매 중·AI 표기·공개 페이지(ctee.kr/item/store/122324) 확인"
   }
  ],
  "improve": [
-  "12-14 09:48 KB국민카드 유효기한 만료 안내 메일 수신 — 도킹4와 공유하는 대표님 카드 1장 해당 여부 확인 필요",
   "Apify 계정 비활성 — support 회신 대기(복구 또는 액터 소스 export 결정 필요)",
-  "노션 7호(Freelancer Cash Flow OS) Sell with: Notion 전환 승인 뒤 12-19 검색 노출·상세 진입 재측정"
+  "노션 7호(Freelancer Cash Flow OS) 심사(5~7영업일) 통과 후 마켓 프리뷰 Regenerate·재제출 및 공개 카드 글자 캡처·검색 노출 재측정(T-269/T-275)",
+  "12-19 12:25 검로드 Tipping 제거 후 24시간 체크아웃/구매 비교"
  ],
  "requests": [
   {
