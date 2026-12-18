@@ -73,7 +73,7 @@
    "due": "13:00",
    "state": "open",
    "title": "A-95 재발 — 오늘 12:15 커밋에 인코딩된 실명 URL이 다시 들어갔다(즉시 삭제)",
-   "body": "12-15 커밋 `302a60e` 의 completed[0] evidence 에 `url:https://rapidapi.com/%EA%B9%80%EB%8F%84%ED%9B%88/api/invoice-core-api` 가 들어갔다 — 어제 T-266 으로 지운 그 퍼센트 인코딩 실명 슬러그다. 공개 저장소는 검색에 색인되므로 30분 안에 `https://rapidapi.com/<publisher-slug>/api/invoice-core-api` 로 바꿔 다시 푸시한다. 푸시 전 `python3 office/check_data.py` 를 습관으로 돌린다(이번엔 check_all 이 8번째 경고로 잡았다). 문서 수치 정정(22.44→12.43초·Test 39%)은 좋은 작업이니 그대로 두고 URL만 고친다."
+   "body": "12-15 커밋 `302a60e` 의 completed[0] evidence 에 `url:https://rapidapi.com/<publisher-slug>/api/invoice-core-api` 가 들어갔다 — 어제 T-266 으로 지운 그 퍼센트 인코딩 실명 슬러그다. 공개 저장소는 검색에 색인되므로 30분 안에 `https://rapidapi.com/<publisher-slug>/api/invoice-core-api` 로 바꿔 다시 푸시한다. 푸시 전 `python3 office/check_data.py` 를 습관으로 돌린다(이번엔 check_all 이 8번째 경고로 잡았다). 문서 수치 정정(22.44→12.43초·Test 39%)은 좋은 작업이니 그대로 두고 URL만 고친다."
   }
  ]
 }
