@@ -105,8 +105,9 @@
   {
    "at": "12-18 11:56",
    "title": "3호 RapidAPI 공개 Health check 7일 연속 실패 수정 — HTTP 스텝 타임아웃 15초 → 60초, SUCCESS 실측",
-   "note": "최근 10회 전부 Failed, 실행시간 15041~15101ms(=15,000ms 타임아웃). 12-17 콜드 14.4~17.4초라 매일 실패했고 공개 Test 45% 의 원인. Options → Timeout override 60초 저장 → 11:51 428ms·11:54 307ms Successful, Hub Listing Health Check Status SUCCESS(2026-12-18 11:51:38). docs/deploy.md §9.6 기록.",
+   "note": "최근 10회 전부 Failed, 실행시간 15041~15101ms(=15,000ms 타임아웃). 12-17 콜드 14.4~17.4초라 매일 실패했고 공개 Test 45% 의 원인. Options → Timeout override 60초 저장 → 11:51 428ms·11:54 307ms Successful, Hub Listing Health Check Status SUCCESS(2026-12-18 11:51:38). docs/deploy.md §9.6 기록. 콜드 실증(12:35, 20분 무트래픽): Successful 17,511ms — 15,000ms 초과 값이 60초 설정으로 통과.",
    "evidence": [
+    "commit:e4636aa",
     "url:https://github.com/rh9ak9dnj-svg/global-invoice-api/blob/main/docs/deploy.md"
    ]
   },
