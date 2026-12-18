@@ -6,13 +6,13 @@
  "role": "글로벌 개발 툴 — 1순위 피그마 다국어 검수 · 2순위 프레이머 유료 플러그인",
  "color": "#e8b02a",
  "beat": {
-  "at": "2026-12-17T20:11:12+09:00",
+  "at": "2026-12-18T11:44:41+09:00",
   "round": "R-2026-12-18-1000",
   "auth": "ok"
  },
  "ack": {
   "round": "R-2026-12-18-1000",
-  "at": "20:13",
+  "at": "11:44",
   "items": {
    "A-90": "done",
    "T-266": "done",
@@ -21,52 +21,94 @@
    "Q-03": "blocked"
   }
  },
- "mood": "12-17 20시 회차(T-266): 퍼센트 인코딩된 실명 슬러그를 증거에서 지웠다 — 이 카드 T-256 evidence 와 validate-nl-vat-2026-12-17.json publicUrl 2건을 rapidapi.com/<publisher-slug>/api/invoice-core-api 로 바꿔 내 파일 '실명(퍼센트 인코딩)' 0건. 남은 경고 3건은 동결 파일(archive/2026-12.json 2·data.json 1, 도킹1 소관). archive 마스킹 교체는 requests rq-doking3-archive 1건으로 올림(권고: 값만 지운 사본 교체). 커밋 c264f32 · Q-01~03 blocked 유지",
+ "mood": "12-18 48시간 회차: 3호 공개 리스팅의 Health check 가 7일 넘게 매일 실패(전부 15,000ms 타임아웃에서 잘린 15041~15101ms)하고 있었고 그게 Test 45% 의 원인이었다 — 스텝 타임아웃 60초로 올려 SUCCESS(428ms·307ms) 확인. 같은 리스팅의 빈 Website 칸도 채웠다. 3호 GB/XI VAT 가 '체크 숫자 없음'이라 답하던 사실 오류를 고쳐(HMRC mod97·97-55) 잘못된 번호가 통과하던 것을 막았고(cdfb15c, 299→313, 라이브 6벡터), 4호 약관 요금표가 무료 CSV/Markdown 을 Pro 로 팔던 것을 랜딩·코드와 맞췄다(2c486f5). 5호 회귀는 이 환경에서 그냥 죽던 문제를 명령 고정으로 해소(12/12). 결재 대기는 그대로: 4호 제출+이미지, 2호 실기·게시, workflows 권한 1회, 3호 deprecated 플랜 정리, 5호 AdSense 승인.",
  "current": [
   {
    "title": "도킹3 2호 (피그마 다국어 검수)",
    "kind": "waiting",
    "progress": null,
    "status": "",
-   "note": "1순위 · verify 162/162·클레임 41 · 12-13 정정: Figma 공식 문서에 'Review and approval may take up to two weeks' 문구 실재 → 우리 '공식 숫자 없음·2주는 제3자' 주장 폐기(17544b1) · 남은 것 데스크톱 30분 실기·GIF 1개·게시(2FA)"
+   "note": "12-18: verify 162/162·클레임 41·[english]/[polar] 통과, oneclick zip 의 manifest·dist/code.js·dist/ui.html md5 가 현재 dist 와 3/3 일치(재패키징 불필요), Polar $19 체크아웃 200. 남은 것 = 데스크톱 30분 실기·GIF·게시(2FA)."
   },
   {
    "title": "도킹3 4호 (프레이머 유료 플러그인)",
    "kind": "waiting",
    "progress": null,
    "status": "",
-   "note": "12-13 게이트 해소: framer.com/marketplace/?new=plugin → New Plugin 모달 열림·메뉴 Create→Plugin 확인(@dohun-gim) → Creator 신청 철회 · 남은 병목=동작 화면 캡처+제출 승인 · 랜딩은 '미제출'로 정정 · Polar Archive 유지"
+   "note": "12-18: 약관 §2 요금표가 무료 CSV/Markdown 을 Pro 로, 통화도 EUR 우선으로 팔던 것을 코드·랜딩과 통일(2c486f5, 라이브 확인). vitest 159·tsc 0·자격증명 0·plugin.zip 은 오늘 빌드와 동일 해시. 남은 병목 그대로 = 제출 승인 + 마켓 동작 화면 캡처(Polar Archive 유지)."
   },
   {
    "title": "도킹3 3호 (인보이스 API)",
    "kind": "active",
    "progress": 88,
    "status": "",
-   "note": "12-17: /health 분리 + 파서·MCP 지연 로딩 + 응답 뒤 예열(8dc98c1, T-263) 배포 — 콜드 22.4~27.5초 → 14.4~17.4초, 웜 0.22초 그대로. 남은 병목은 무료 인스턴스 기동(14~17초). keepalive 는 workflows 권한(rq-doking3-wfperm) 대기"
+   "note": "12-18: RapidAPI 공개 Health check 10회 연속 15,000ms 타임아웃 실패(Test 45% 원인) → 60초로 SUCCESS(428·307ms). Hub Listing Website 채움. GB/XI VAT HMRC mod97·97-55 구현 — 무효 번호 통과 수정(cdfb15c, 313 tests, 라이브 실측). keepalive 는 권한 대기."
   },
   {
    "title": "도킹3 1호 (VS코드 스니펫)",
    "kind": "active",
    "progress": 70,
    "status": "",
-   "note": "12-16 실측 내려받기 137·설치 9(12-13 7)·평점 0·결제 0 · 순위 2/50·1/50 그대로 · v0.3.4 패키징 완료(b0a74de, 148/148·클레임 27) → 마켓 업로드만 남음. 경로: PAT 폐기 + publish.yml 원격에 없음(workflows 권한 거부)"
+   "note": "12-18 실측: 내려받기 140(12-16 137)·설치 9·updateCount 5·평점 표시 0·결제 0, 순위 2/50·1/50·4/50 그대로, 148/148·클레임 27 PASS. v0.3.4 업로드 경로(PAT 폐기+workflows 권한) 결재 대기 — 12-23~12-30 판정 유지."
   },
   {
    "title": "도킹3 상시 (48시간 주기 제품 퀄리티 업데이트)",
    "kind": "routine",
    "progress": null,
    "status": "",
-   "note": "다음 회차 12-18 · 12-16 회차 완료: 3호 NL VAT 수정·배포, 1호 v0.3.4 패키징, 4호 메타 길이, 5호 사실 재검증. 결재 대기: 4호 제출+캡처, 2호 데스크톱 실기, workflows 권한 1회(1호 게시·3호 keepalive)"
+   "note": "다음 회차 12-20 · 12-18 완료: 3호 RapidAPI health check 타임아웃 수정+Website, 3호 GB/XI VAT 수정, 4호 약관 요금표, 5호 회귀 실행법. 결재 대기: 4호 제출+이미지, 2호 실기·게시, workflows 권한 1회, 3호 deprecated 플랜, 5호 AdSense."
   },
   {
    "title": "도킹3 5호 (WonBack 달러 애드센스 웹툴)",
    "kind": "active",
    "progress": 60,
    "status": "",
-   "note": "12-17 재검증 8항목을 출처 URL·판정 표로 고정(office/keyring/assets/wonback/recheck-2026-12-17.md) — 불일치 0, 값 수정 0건. 회귀 12/12. 남은 것 외부 유입 1회(Reddit, 대표님 명의 승인 후)"
+   "note": "12-18: 회귀 12/12 통과(이 환경에서 그냥 실행하면 libnspr4 로 죽던 것을 WONBACK_CHROME·LD_LIBRARY_PATH 명령으로 고정해 docstring 에 남김). 11개 URL 200. 라이브에 adsbygoogle 0개·ads.txt 미승인·분석 0개 → AdSense 승인 전이라 수익·측정 둘 다 없는 상태(결재 카드로 올림)."
   }
  ],
  "completed": [
+  {
+   "at": "12-18 12:00",
+   "title": "4호 이용약관 요금표 정정 — 무료 CSV/Markdown 을 Pro 로 팔던 문구, EUR 우선 표기",
+   "note": "코드는 CSV/Markdown 무료(ScanTab export-row 게이트 없음)·랜딩도 무료인데 terms §2 만 'Pro: CSV and Markdown reports'·'€29 one-time'. 무료 칸으로 옮기고 Pro='reports for every page you scan', $32 우선·€29 병기, Last updated 2026-12-18. 라이브 200에서 실측 확인.",
+   "evidence": [
+    "commit:2c486f5",
+    "url:https://rh9ak9dnj-svg.github.io/layoutqa/terms.html"
+   ]
+  },
+  {
+   "at": "12-18 11:58",
+   "title": "3호 GB/XI VAT HMRC 체크 숫자 구현 — '체크 숫자 없음' 오답·무효 번호 통과(실사용 결함) 수정",
+   "note": "GB980780685(정답 84)가 not_supported/'GB publishes no check digit' 로 well-formed 처리되던 것. HMRC 2009 개발자 포럼 규칙(가중치 8,7,6,5,4,3,2,10,1 mod97, 97-55=42, serial<100 은 97만, 12자리 지점은 앞 9자리, GD/HA 는 체크 없음) 구현. source 를 VIES→HMRC 로 교정. pytest 299→313, 라이브 6벡터(ok/failed/unpublished) 실측.",
+   "evidence": [
+    "commit:cdfb15c",
+    "url:https://invoice-core-api.onrender.com/v1/formats"
+   ]
+  },
+  {
+   "at": "12-18 11:57",
+   "title": "3호 Hub Listing Website 빈 칸 채움 — 구매자 이동 경로 0 → onrender 랜딩",
+   "note": "Hub Listing → General 의 Website(optional) 가 비어 있었다. https://invoice-core-api.onrender.com 입력·저장, 재조회로 값 유지 확인.",
+   "evidence": [
+    "url:https://github.com/rh9ak9dnj-svg/global-invoice-api/blob/main/docs/deploy.md"
+   ]
+  },
+  {
+   "at": "12-18 11:56",
+   "title": "3호 RapidAPI 공개 Health check 7일 연속 실패 수정 — HTTP 스텝 타임아웃 15초 → 60초, SUCCESS 실측",
+   "note": "최근 10회 전부 Failed, 실행시간 15041~15101ms(=15,000ms 타임아웃). 12-17 콜드 14.4~17.4초라 매일 실패했고 공개 Test 45% 의 원인. Options → Timeout override 60초 저장 → 11:51 428ms·11:54 307ms Successful, Hub Listing Health Check Status SUCCESS(2026-12-18 11:51:38). docs/deploy.md §9.6 기록.",
+   "evidence": [
+    "url:https://github.com/rh9ak9dnj-svg/global-invoice-api/blob/main/docs/deploy.md"
+   ]
+  },
+  {
+   "at": "12-18 11:52",
+   "title": "5호 WonBack 회귀 점검 실행법 고정 — 이 환경에서 libnspr4 로 죽던 문제",
+   "note": "regression.py 가 그냥은 libnspr4.so 없음으로 즉사. WONBACK_CHROME=/workspace/.verify/browsers/chromium-1148/chrome-linux/chrome + LD_LIBRARY_PATH=/workspace/.verify/sysroot/usr/lib/x86_64-linux-gnu:… 로 12/12 통과, 그 명령과 결과를 docstring 에 고정(2c486f5).",
+   "evidence": [
+    "commit:2c486f5"
+   ]
+  },
   {
    "at": "12-17 20:18",
    "title": "T-266 A-95 잔존 — 퍼센트 인코딩된 실명 슬러그 2건 제거(내 파일 0건), 동결 archive 교체 여부는 결재 카드로",
@@ -132,55 +174,6 @@
    "evidence": [
     "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/agents/doking3.json"
    ]
-  },
-  {
-   "at": "12-16 10:25",
-   "title": "T-239 WonBack 표 내부 가로 넘침 145~382px→0px(320px·200%) + 회귀 C5 신설 + keepalive 결재 정리·5호 호수 표기",
-   "note": "원인: 표가 auto 레이아웃이라 내용 min-content 만큼 넓어지는데 .table-wrap의 overflow-x:auto가 문서 넘침을 0으로 만들어 C1·C2에 안 걸렸다. 넘치는 표도 scrollWidth-clientWidth가 0(표가 이미 넓어진 상태)이라 그 값만으로는 판정 불가 → 상자(.table-wrap) 폭과 비교해야 잡힌다. 고침: .table-wrap을 컨테이너 질의 상자로 만들고 @container 26rem에서 표를 1열 카드(행=카드, 셀=항목–값, 라벨은 td data-label)로, 14rem에서 항목·값 세로 쌓기. 질의 단위는 rem — body 글자가 px 17px 고정이라 em은 텍스트 200%를 못 따라간다. 표 8개에 data-label 추가, 환급 구간 표는 4열→2열 14행(오름차순), 항목–값 표 폭 32rem, 캐시 v=1216·sitemap 12-16. 회귀 C5(320px 100%·200%, 8표) 추가: 수정 전 라이브에서 index 최대 382px·climate 328px로 실패(검수자 수치 385/281/565/554/569·431/450/566 재현), 배포 뒤 12/12 통과·표 내부 0px. 300~1440px 40px 간격 × 100%/200% 전수 훑음 불일치 0(문서 넘침도 0). keepalive 결재 카드는 d-1214-001 확정으로 requests에서 내렸고, WonBack을 '도킹3 5호'로 표기.",
-   "evidence": [
-    "commit:7317770",
-    "url:https://rh9ak9dnj-svg.github.io/",
-    "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/wonback/regression.py",
-    "shot:downloads/wonback-1216/index-320-200--live.png"
-   ]
-  },
-  {
-   "at": "12-15 10:20",
-   "title": "T-224 WonBack 회귀 점검 자동화 + climate-card 320px·텍스트 200% 잔여 19px→0px",
-   "note": "12-14에 적은 '30px'는 320px iframe(스크롤바 15px)로 잰 값이고 실제 320px 뷰포트에서는 19px였다(climate-card 결과 카드 339px). 원인은 .stat-grid.two 고정 2열 → repeat(auto-fit,minmax(min(100%,5.3rem),1fr))로 스스로 1열로 접히게 하고, 결과 숫자(.result-big·.stat dd·.breakdown .amt)·receipt-head·cap-head에 줄바꿈 허용. 정상 텍스트는 320·390·768·1024·1440px 전부 픽셀 비교 변화 0(2열 유지). 회귀 스크립트 office/keyring/assets/wonback/regression.py 신설(C1 320px·C2 320px 200%·C3 5,999,999/6,000,000 경계·C4 두 페이지 FAQPage) → 푸시·Pages built 뒤 라이브 8/8 통과: 두 페이지 가로 넘침 0px, 경계 ₩480,000+‘₩10,900’ 안내 / ₩490,900·안내 없음. 캐시 v=1215, sitemap 12-15. 300·290px@200%도 0px",
-   "evidence": [
-    "commit:862773c",
-    "url:https://rh9ak9dnj-svg.github.io/climate-card.html",
-    "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/wonback/regression.py"
-   ]
-  },
-  {
-   "at": "12-15 10:20",
-   "title": "T-225 keepalive 1클릭 절차·비교를 카드에 고정 + WonBack FAQPage 구조화 데이터 확인",
-   "note": "① keepalive: 수동 커밋 3줄(.github/workflows/invoice-api-keepalive.yml ← office/keyring/tools/invoice-api-keepalive.yml)과 'App workflows 권한 부여(클릭 0회·반복 수정 가능)' vs '수동 커밋 1회(클릭 1회·파일 바뀔 때마다 반복)' 비교 2줄을 기존 rq-doking3-keepalive에 고정. 이미 d-1214-001 승인 건이라 requests에 중복 결재 요청을 올리지 않았다. ② FAQPage JSON-LD는 두 페이지에 이미 있었다(index 11-27 69cd17b, climate-card 동일) — 화면 FAQ 9문항과 질문·답이 문자 단위로 일치해 새로 넣을 것이 없었고, 화면·마크업 변경 0. 이 일치는 회귀 스크립트 C4로 고정",
-   "evidence": [
-    "commit:862773c",
-    "url:https://rh9ak9dnj-svg.github.io/"
-   ]
-  },
-  {
-   "at": "12-14 12:40",
-   "title": "T-214 WonBack 승계 — 도킹1 배포 검증 + 200% 텍스트 잔여 넘침 86px→0px 보완 배포",
-   "note": "도킹1 db0e7cf(12:31, Pages built) 라이브 실측: 320px 헤더·문서 넘침 0px, ₩5,999,999에서 '₩1 더 쓰면 ₩490,900(+₩10,900)' 안내, ₩6,000,000에서 ₩490,900·안내 사라짐. 200% 텍스트는 320px 86px·360px 46px·390px 16px 남아 원인 3개(.stat-grid repeat(3,1fr) min-content·h1 단어 39px·partner-card 5px)를 고쳐 320~414px @200% 모두 0px(정상 텍스트 3열 유지). sitemap 루트 lastmod 2026-12-14 확인. 외부 채널: Reddit r/koreatravel 1곳(브이1 자료 A8 사례가 근거, WonBack 전용 조사는 없음)",
-   "evidence": [
-    "commit:1ce5b5e",
-    "commit:db0e7cf",
-    "url:https://rh9ak9dnj-svg.github.io/"
-   ]
-  },
-  {
-   "at": "12-14 12:41",
-   "title": "T-215 evidence 저장소 표기 정정 + 1월 야간 6시간 핑 중단안 + 매달 20일 Render 점검 고정",
-   "note": "카드 evidence 13곳을 commit:owner/repo@hash로 정정(global-invoice-api 5·snapcode-studio·localeproof-pro·framer-layout-qa, 78ef54f는 이 저장소라 해시만). 1월 31일×24h=744h(여유 6h) → 크론 '3,8,…,58 0-14,21-23'(KST 00~06 제외)로 1월 558h·여유 192h·핑 6,696회. 근거 없는 시간대는 실제 호출 2건뿐. 주의: 그 창은 미국 동부 10~16시 → 실제 호출 잡히면 UTC 21~03 창 또는 유료 $7. keepalive-budget.md §7·deploy §9.4·yml 3곳(md5 일치) 반영",
-   "evidence": [
-    "commit:rh9ak9dnj-svg/global-invoice-api@d8736ac",
-    "url:https://render.com/docs/cronjobs"
-   ]
   }
  ],
  "improve": [
@@ -232,6 +225,17 @@
    "from": "T-266",
    "evidence": [
     "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/archive/2026-12.json"
+   ]
+  },
+  {
+   "id": "rq-doking3-deprecatedplan",
+   "title": "3호 RapidAPI 공개 요금표의 '$0 BASIC Deprecated' 플랜 정리",
+   "ask": "공개 리스팅 Pricing 에 $0 BASIC 이 두 줄(살아 있는 BASIC·Deprecated BASIC)로 보여 구매자가 어느 쪽이 유효한지 헷갈린다. Studio → Monetize 에서 Deprecated 플랜을 삭제하는 1회 작업(구독자 0명 확인 후). 실행하면 공개 페이지 변경이므로 제가 임의로 하지 않았다. 12-18 실측 공개 리스팅 플랜: $0 BASIC / $0 BASIC Deprecated / $29 PRO, 구독자 1(대표님 BASIC).",
+   "due": "12-20",
+   "urgency": "낮음",
+   "from": "12-18 round",
+   "evidence": [
+    "url:https://github.com/rh9ak9dnj-svg/global-invoice-api/blob/main/docs/deploy.md"
    ]
   }
  ],
