@@ -81,7 +81,8 @@
     "data:office/keyring/meetings/2026-12-18-review-1830.md",
     "url:https://www.threads.com/@doking.note/post/DhFF1xMkrRw",
     "data:office/keyring/assets/threads/1218-hood-post-3h-2026-12-18.png",
-    "data:office/keyring/assets/notion/notion-7-card-after-publish-2026-12-18.png"
+    "data:office/keyring/assets/notion/notion-7-card-after-publish-2026-12-18.png",
+    "drive:1euU7aEzjPtSEmPhgNey9HTLNRwv7WZct"
    ]
   },
   {
@@ -248,6 +249,12 @@
    "drive": "2026-12-18-review-1200.md",
    "bytes": 17061,
    "id": "17vFfSxpMRjslgeNZsrwleo46OqW0qd8q"
+  },
+  {
+   "at": "12-18 18:44",
+   "drive": "2026-12-18-review-1830.md",
+   "bytes": 20645,
+   "id": "1euU7aEzjPtSEmPhgNey9HTLNRwv7WZct"
   }
  ],
  "ui": {
