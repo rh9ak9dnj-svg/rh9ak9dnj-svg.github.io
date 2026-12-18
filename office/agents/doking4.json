@@ -91,7 +91,7 @@
   {
    "at": "12-18 13:10",
    "title": "T-273 완료 — CF 상태 확인 메일 12-18 12:56:47 발송(SENT) 확인, 48h 보고·Drive 사본·notes '발송 완료' 갱신",
-   "note": "gog 실측: 보낸편지함 `in:sent`에 `Store application status — Tessellate Studio (submitted 3 December 2026)` 1건 — messageId `1a2874b94be87a61`, 스레드 `1a2729aa20b718ee`, 2026-12-18 12:56:47 KST, 라벨 `SENT`(Creative Fabrica 지원 메일 앞). 초안 `r4767052234087980174`는 발송되며 소비(임시보관함 잔여 1건은 다른 초안). 48h 보고와 Drive 사본(`1TjYZZqkDEbLTfDoxViBauYARsasqjeDp` --replace, 17,698B·md5 75110a33… 일치)·notes.md의 CF 표기를 '발송 완료'로 갱신. 같은 스레드에 12-18 12:58:13 CF 자동 접수 회신(`[Request received]`, 요청 번호 1857105, 라벨 UNREAD) 도착 — 지원팀 답변 대기.",
+   "note": "gog 실측: 보낸편지함 `in:sent`에 `Store application status — Tessellate Studio (submitted 3 December 2026)` 1건 — messageId `1a2874b94be87a61`, 스레드 `1a2729aa20b718ee`, 2026-12-18 12:56:47 KST, 라벨 `SENT`(Creative Fabrica 지원 메일 앞). 초안 `r4767052234087980174`는 발송되며 소비(임시보관함 잔여 1건은 다른 초안). 48h 보고와 Drive 사본(`1TjYZZqkDEbLTfDoxViBauYARsasqjeDp` --replace, 18,095B·md5 e0ec7bdc… 일치)·notes.md의 CF 표기를 '발송 완료'로 갱신. 같은 스레드에 12-18 12:58:13 CF 자동 접수 회신(`[Request received]`, 요청 번호 1857105, 라벨 UNREAD) 도착 — 지원팀 답변 대기.",
    "evidence": [
     "drive:1TjYZZqkDEbLTfDoxViBauYARsasqjeDp",
     "data:office/keyring/assets/kdp/2026-12-17_48h_품질업데이트_도킹4.md"
