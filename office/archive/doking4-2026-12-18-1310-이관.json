@@ -1,0 +1,104 @@
+{
+ "schema": 1,
+ "kind": "agent-archive",
+ "agent": "doking4",
+ "movedAt": "2026-12-18T13:10:00+09:00",
+ "note": "12-18 13:10 후속 갱신 때 completed 상한(12)·delivered 상한(20)을 넘은 항목을 원문 그대로 옮겨 두었다. 화면은 읽지 않는다.",
+ "completed": [
+  {
+   "at": "12-17 12:36",
+   "title": "T-259 12종·24종 문안 최종 QA — 양방향 링크·Etsy 정책 재확인·EU 철회권 보완·첫 3건 확정",
+   "note": "① 24종 설명에 `PREFER A SMALLER SET?` 절 신설(12종 `LOOKING FOR MORE?`와 양방향). 문장 근거 실측: patterns-24 01~12가 patterns-12 12장과 **md5 12/12 동일**. ② Etsy 2026 정책 원문 재확인(도움말 7869401615255·115013328108·115014372467, ©2026 라이브): 디지털 리스팅은 반품·교환 정책 설정 불가·구매자 반품/취소 불가·Fixed 정책 수정 불가 — 기존 정책·FAQ 10문과 어긋남 0. 다만 EU 철회권(지침 2011/83/EU 제16조(m)) 동의·확인 문장이 없던 공백을 찾아 두 초안 PLEASE NOTE에 1줄 추가(FAQ 10문 문구는 그대로). ③ 첫 3건 확정: 12·24종 제목 131/140·태그 13개(최장 18/16자), 3번은 `{PALETTE}` 12자 이내 템플릿+태그 배분 규칙, **`12+24 합본` 후보 제외**(12종이 24종 부분집합). 수정본 30/30 PASS 재확인 후 Drive 3건 --replace, 재다운로드 md5 3/3 일치.",
+   "evidence": [
+    "drive:12LrQ7f2oUkVNZjxBJ_xCVh8Cemf35tGr",
+    "drive:1mxxguktt8yHDXW87QfL1pz6rtEGhOhAH",
+    "drive:1x8hwH8GoUHLFWx3KItBoa7rGf5RGv4Wh",
+    "data:office/keyring/assets/kdp/Etsy_샵_사전준비_정책_및_게시순서_2026-12-16.md",
+    "commit:fdfc91b"
+   ]
+  },
+  {
+   "at": "12-17 12:36",
+   "title": "T-258 Etsy 검사기 저장소 커밋·30검사 재현 경로 고정(실패 경로 포함)",
+   "note": "`office/keyring/assets/kdp/verify_etsy_listing.py` 커밋(작업 사본과 바이트 동일·md5 b37814a06a865d41fabf621ccf4cbf7a·14,930B). 기본 경로가 `repo-doking4/…`라 저장소 뿌리에서 못 찾던 문제를 resolve()로 고쳐 한 줄 재현 성립: `cd repo-doking4 && python3 office/keyring/assets/kdp/verify_etsy_listing.py` → **2장·30검사·위반 0·exit 0**(저장소/작업 사본 양쪽 0). 실패 경로 고정: `etsy_verify_failcase_2026-12-17.md`(제목 171자·태그 12개·22자 태그·가격 $4.50·ZIP 바이트 +66) → **7위반·exit 2**. 재현 안내 `etsy_verify_repro.json`(5,171B·md5 a6262694) + 결과 json/md 커밋.",
+   "evidence": [
+    "drive:13f5GndFX7vBLgPbV4HJGLeCyL_yJYuAK",
+    "data:office/keyring/assets/kdp/verify_etsy_listing.py",
+    "data:office/keyring/assets/kdp/etsy_verify_repro.json",
+    "commit:fdfc91b"
+   ]
+  },
+  {
+   "at": "12-16 12:38",
+   "title": "T-249 Etsy 샵 멈춤 우회 — 검증기 신설·샵 사전준비 문서·게시 순서 확정",
+   "note": "① `tools/verify_etsy_listing.py` 신설: 제목 131/140·태그 13개(최장 18)·첫문장 151/160·가격·수수료식(0.87/0.72)·ZIP 존재·md5·testzip·항목수 → 12·24종 30검사 PASS(exit 0), 일부러 망친 사본으로 6위반+제목 위반 exit 2 확인. ② `Etsy_샵_사전준비_정책_및_게시순서_2026-12-16.md`: Shop Policies(Etsy는 디지털 리스팅 반품설정 불가 — 도움말 7869401615255 근거)·Cancellations·FAQ 10문·About 영문 확정, 게시 순서 12종→24종→3번, 양방향 자리표시자(24종에 PREFER A SMALLER SET? 신설 필요), 10슬롯 QA(12종 8장·24종 9장 전량 2000×2000). ③ Drive 업로드 17,058B md5 ac06b1be.",
+   "evidence": [
+    "drive:12LrQ7f2oUkVNZjxBJ_xCVh8Cemf35tGr",
+    "data:office/keyring/assets/kdp/Etsy_샵_사전준비_정책_및_게시순서_2026-12-16.md",
+    "commit:e9a69ae"
+   ]
+  }
+ ],
+ "delivered": [
+  {
+   "at": "12-18 12:30",
+   "drive": "evidence_2026-12-18/payoneer_pricing_withdraw_2026-12-18.png",
+   "bytes": 97160,
+   "id": "19-xN6SDW2eVAkEUkzo3tu6usFyWIVnqM"
+  },
+  {
+   "at": "12-18 12:30",
+   "drive": "evidence_2026-12-18/payoneer_login_blocked_2026-12-18.png",
+   "bytes": 554538,
+   "id": "16TD3Kjd19bj7Jn5z1p7W7TMTNII44eWz"
+  },
+  {
+   "at": "12-18 12:30",
+   "drive": "Etsy_수수료_재계산_2026-12-14.md",
+   "bytes": 8311,
+   "id": "1VSPzxdODJ4byZwlPQ_X1BeTXxxBPT0Gs"
+  },
+  {
+   "at": "12-17 12:36",
+   "drive": "KDP_5권_판매_BSR_리뷰_2026-12-17.md",
+   "bytes": 13018,
+   "id": "17FNrV0LhlGitdvOyAyYiQgGQMlwdeClA"
+  },
+  {
+   "at": "12-17 12:36",
+   "drive": "Etsy_12종_B안_슬롯구성_및_게시패키지_2026-12-17.md",
+   "bytes": 8099,
+   "id": "138PfJW1TxYvtNKgBTrsuoH11wUB9Khj1"
+  },
+  {
+   "at": "12-17 12:36",
+   "drive": "etsy_verify_repro.json",
+   "bytes": 5171,
+   "id": "13f5GndFX7vBLgPbV4HJGLeCyL_yJYuAK"
+  },
+  {
+   "at": "12-17 12:36",
+   "drive": "Etsy_12종_리스팅_초안_2026-12-15.md",
+   "bytes": 14469,
+   "id": "1mxxguktt8yHDXW87QfL1pz6rtEGhOhAH"
+  },
+  {
+   "at": "12-17 12:36",
+   "drive": "Etsy_24종_리스팅_초안_2026-12-15.md",
+   "bytes": 17235,
+   "id": "1x8hwH8GoUHLFWx3KItBoa7rGf5RGv4Wh"
+  },
+  {
+   "at": "12-17 12:36",
+   "drive": "Etsy_샵_사전준비_정책_및_게시순서_2026-12-16.md",
+   "bytes": 26442,
+   "id": "12LrQ7f2oUkVNZjxBJ_xCVh8Cemf35tGr"
+  },
+  {
+   "at": "12-16 12:31",
+   "drive": "aplus_bands_9/aplus_band_9_repro.json",
+   "bytes": 7410,
+   "id": "1I7OjtwlQ2OALfWOG7fhFHgZww88D53Uk"
+  }
+ ]
+}
