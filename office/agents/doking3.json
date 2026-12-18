@@ -72,7 +72,8 @@
    "title": "3호 공개 RapidAPI 문서 콜드스타트 수치 정정 — 22.44초(12-17 오전) → 12.43초 실측으로, GB/XI 체크 숫자 반영",
    "note": "리스팅 Docs 가 'about 20–25 s (22.55 s on 2026-12-12)'·'Re-measured 2026-12-17: 22.44 s cold'를 그대로 보여 주고 있었다. 12-17 15:59 T-263 배포 후 콜드 14.4~17.4초, 12-18 11:45 실측 12.43초 → 문서를 'about 12–17 s (12.43 s on 2026-12-18, 14.4–17.4 s on 2026-12-17), 웜 0.21–0.29 s' 로 교체하고 health check 60초 타임아웃 문장 추가, tax-id 표에 UK/Northern Ireland 추가. 저장 확인: 'Readme saved successfully', Last updated 2026-12-18 12:04. 같은 시각 공개 리스팅 Test 39%·Latency 810ms·Service Level 100%.",
    "evidence": [
-    "url:https://rapidapi.com/%EA%B9%80%EB%8F%84%ED%9B%88/api/invoice-core-api"
+    "commit:277de1d",
+    "url:https://github.com/rh9ak9dnj-svg/global-invoice-api/blob/main/docs/deploy.md"
    ]
   },
   {
