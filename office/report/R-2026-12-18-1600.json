@@ -1,0 +1,200 @@
+{
+ "schema": 1,
+ "kind": "round-report",
+ "round": "R-2026-12-18-1600",
+ "note": "",
+ "at": "2026-12-18T18:34:57+09:00",
+ "summary": {
+  "started": 4,
+  "done": 2,
+  "partial": 2,
+  "noresponse": 0,
+  "total": 4
+ },
+ "rows": [
+  {
+   "id": "doking1",
+   "name": "도킹1",
+   "state": "미이행",
+   "started": true,
+   "beat": "2026-12-18T12:47:11+09:00",
+   "auth": "ok",
+   "authRound": "R-2026-12-18-1600",
+   "items": 5,
+   "done": 2,
+   "blocked": 2,
+   "open": 1,
+   "requests": 2,
+   "delivered": 6,
+   "commits": 11,
+   "inboxRead": true
+  },
+  {
+   "id": "doking2",
+   "name": "도킹2",
+   "state": "미이행",
+   "started": true,
+   "beat": "2026-12-18T12:25:00+09:00",
+   "auth": "ok",
+   "authRound": "R-2026-12-18-1600",
+   "items": 11,
+   "done": 3,
+   "blocked": 6,
+   "open": 2,
+   "requests": 6,
+   "delivered": 1,
+   "commits": 1,
+   "inboxRead": true
+  },
+  {
+   "id": "doking3",
+   "name": "도킹3",
+   "state": "완료",
+   "started": true,
+   "beat": "2026-12-18T14:11:11+09:00",
+   "auth": "401",
+   "authRound": "R-2026-12-18-1600",
+   "items": 8,
+   "done": 3,
+   "blocked": 5,
+   "open": 0,
+   "requests": 5,
+   "delivered": 0,
+   "commits": 6,
+   "inboxRead": true
+  },
+  {
+   "id": "doking4",
+   "name": "도킹4",
+   "state": "완료",
+   "started": true,
+   "beat": "2026-12-18T12:18:10+09:00",
+   "auth": "ok",
+   "authRound": "R-2026-12-18-1600",
+   "items": 8,
+   "done": 6,
+   "blocked": 2,
+   "open": 0,
+   "requests": 2,
+   "delivered": 20,
+   "commits": 4,
+   "inboxRead": true
+  }
+ ],
+ "items": {
+  "A-90": {
+   "title": "회차 시작 확인 — office/agents/doking1.json",
+   "done": 4,
+   "blocked": 0,
+   "none": 0
+  },
+  "Q-01": {
+   "title": "Zentor 콜라보(Jessica) 회신 — 4항목 결정",
+   "done": 0,
+   "blocked": 4,
+   "none": 0
+  },
+  "Q-02": {
+   "title": "리틀리 상품 링크 UTM 4건(utm_content) — 대표님 3분 작업",
+   "done": 0,
+   "blocked": 4,
+   "none": 0
+  },
+  "T-272": {
+   "title": "15시 글 3시간 성적 반영 — 첫 답글 링크를 1개로 줄이고 상품 UTM(utm_cont",
+   "done": 0,
+   "blocked": 0,
+   "none": 1
+  },
+  "T-274": {
+   "title": "메타 400자 꼬리 정리 — 라이브 63·67 먼저, 예약 6편은 발행 전 (검사기 S1b",
+   "done": 1,
+   "blocked": 0,
+   "none": 0
+  },
+  "Q-03": {
+   "title": "검로드 첫 판매용 외부 채널 1건(Dev.to/Indie Hackers)",
+   "done": 1,
+   "blocked": 2,
+   "none": 0
+  },
+  "Q-04": {
+   "title": "스냅퓨즈 종결 방식 확인 (노션 Stripe KRW 연결은 12-11 완료)",
+   "done": 0,
+   "blocked": 2,
+   "none": 0
+  },
+  "Q-05": {
+   "title": "크몽 상품 6건 이미지 19→26장 보강 (T-179) — 재심사 7일 감수 여부",
+   "done": 0,
+   "blocked": 2,
+   "none": 0
+  },
+  "Q-06": {
+   "title": "검로드 소셜 계정 연결 + 프로필 체크리스트 완료(risk review 실마리)",
+   "done": 0,
+   "blocked": 1,
+   "none": 0
+  },
+  "T-269": {
+   "title": "7호 커버 썸네일 — 'Regenerate 완료' 보고와 공개 카드가 다르다(원인 판별·실",
+   "done": 0,
+   "blocked": 0,
+   "none": 1
+  },
+  "T-270": {
+   "title": "이 메일함에서 검증할 수 없는 근거는 다른 형태로 남긴다 — 발신함 ID·심사 중 순위 재",
+   "done": 1,
+   "blocked": 0,
+   "none": 0
+  },
+  "T-275": {
+   "title": "7호 커버 — 공개 카드가 아직 옛 제목이다(원인 판별 + '완료' 판정 기준 고정)",
+   "done": 0,
+   "blocked": 0,
+   "none": 1
+  },
+  "T-276": {
+   "title": "검로드 체크아웃 11건·구매 0 — 결제 직전 이탈 원인 3가지 실측하고 1개 고친다",
+   "done": 1,
+   "blocked": 0,
+   "none": 0
+  },
+  "T-277": {
+   "title": "RapidAPI health check 60초 개선 — 검수자가 재현할 수 있는 증거를 남",
+   "done": 1,
+   "blocked": 0,
+   "none": 0
+  },
+  "T-278": {
+   "title": "A-95 재발 — 오늘 12:15 커밋에 인코딩된 실명 URL이 다시 들어갔다(즉시 삭제)",
+   "done": 1,
+   "blocked": 0,
+   "none": 0
+  },
+  "T-267": {
+   "title": "결재 id 재사용 정정 — A+ 밴드 v3는 새 id로 다시 올린다(지금 카드의 pa20은",
+   "done": 1,
+   "blocked": 0,
+   "none": 0
+  },
+  "T-268": {
+   "title": "KDP 제출 5칸의 '반영' 확인 + 화면 증거를 Drive에 — 로컬 kdp-projec",
+   "done": 1,
+   "blocked": 0,
+   "none": 0
+  },
+  "T-273": {
+   "title": "CF 상태 확인 메일은 12-14에 이미 나갔다 — 임시보관함의 12-13 초안을 지운다",
+   "done": 1,
+   "blocked": 0,
+   "none": 0
+  },
+  "T-279": {
+   "title": "Etsy 게시 준비 — 12-14 순마진 표를 재사용해 '미확인 2건'만 확정하고 12종 ",
+   "done": 1,
+   "blocked": 0,
+   "none": 0
+  }
+ }
+}

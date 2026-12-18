@@ -58,6 +58,24 @@ def main():
         fails += ["%s: %s" % (aid, x) for x in f]
         warns += ["%s: %s" % (aid, x) for x in w]
 
+    # 결정이 붙은 요청 id — 끝난 요청은 카드에서 지운다(A-96).
+    # 12-18 18:30: 결정이 붙어 카드에서 정상적으로 지운 요청(rq-doking4-etsy-print·pa18)을
+    # 인박스 origin 이 아직 가리킨다고 '카드에도 보고에도 없음' 경고가 났다 — 끝난 요청을
+    # 지우는 A-96 을 오히려 경고로 벌한 셈이라, 결정이 있는 target 도 '아는 id' 로 본다.
+    dec_target = {}
+    for aid in IDS:
+        try:
+            with open(p("decisions", aid + ".jsonl"), "r", encoding="utf-8") as f:
+                for line in f:
+                    line = line.strip()
+                    if not line:
+                        continue
+                    d = json.loads(line)
+                    if d.get("target"):
+                        dec_target[d["target"]] = d
+        except (OSError, ValueError):
+            continue
+
     # 인박스 ↔ ack ↔ requests
     rnd = jload(p("round.json"), {}) or {}
     # 지난 회차 보고의 지시 id — 인박스 item 의 origin 은 이번 회차 요청뿐 아니라
@@ -73,7 +91,7 @@ def main():
         if inbox.get("round") and rnd.get("id") and inbox.get("round") != rnd.get("id"):
             warns.append("%s: 인박스 회차(%s)가 round.json(%s)과 다름" % (aid, inbox.get("round"), rnd.get("id")))
         req_ids = {r.get("id") for r in (card.get("requests") or []) if isinstance(r, dict)}
-        known = req_ids | report_ids
+        known = req_ids | report_ids | set(dec_target)
         for it in inbox.get("items") or []:
             o = it.get("origin")
             if o and o not in known:
@@ -94,19 +112,6 @@ def main():
     #   도킹4가 12-14에 결정이 붙은 rq-doking4-pa20 을 오늘 새 결재(A+ 밴드 v3)에 다시 써서,
     #   그 결재가 대시보드에서 '이미 닫힌 것'으로 보였다(publish_round 는 결정이 붙은 id 를 건너뛴다).
     #   id 는 한 번만 쓴다 — 새 결재는 카드의 다음 번호로 올린다.
-    dec_target = {}
-    for aid in IDS:
-        try:
-            with open(p("decisions", aid + ".jsonl"), "r", encoding="utf-8") as f:
-                for line in f:
-                    line = line.strip()
-                    if not line:
-                        continue
-                    d = json.loads(line)
-                    if d.get("target"):
-                        dec_target[d["target"]] = d
-        except (OSError, ValueError):
-            continue
     seen_req = {}
     for aid in IDS:
         card = jload(p("agents", aid + ".json"), {}) or {}

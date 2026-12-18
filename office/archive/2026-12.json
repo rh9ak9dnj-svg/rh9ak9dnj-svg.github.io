@@ -2355,6 +2355,23 @@
       "data:office/report/R-2026-12-18-1000.json",
       "data:office/keyring/assets/tistory/live-meta-1218.json"
      ]
+    },
+    {
+     "at": "12-16 12:10",
+     "title": "T-241 ② 예약 9편 첫 발행 공개 확인 — 07:00:28 게시, 단 검사기 S1·S3 P0 실패",
+     "note": "RSS·라이브로 07:00:28 공개 확인(중도상환수수료). 라이브 meta description 첫 155자에 문장 접합 2건('있습니다.중도상환수수료는'), 목차가 265자부터. 본문 이미지 3장 alt 누락 0이나 직접 캡처 0장 → S1·S3 P0 실패(본문 57점). 남은 8편 보강을 T-252로 세웠다.",
+     "evidence": [
+      "data:office/keyring/assets/tistory/lint-live-1216-body.json",
+      "data:office/keyring/assets/tistory/live-meta-1216.json"
+     ]
+    },
+    {
+     "at": "12-16 09:04",
+     "title": "출석 정책 반영 — 클릭 15원 자동 순회 영구 중단·'2단계 인증 없이 로그인' 체크",
+     "note": "12-16 08:44~08:58 3사 +3,554원(네이버페이 +44·알라딘 +3,500·지마켓 +10), 6일 만의 영수증 캡차 대신 2단계 기기 승인 통과. 09:04 대표님 결정 두 건을 포인트 규칙 문서에 반영.",
+     "evidence": [
+      "chat:#48627"
+     ]
     }
    ]
   },
