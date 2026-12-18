@@ -10,7 +10,7 @@
   "round": "R-2026-12-18-1600",
   "auth": "ok"
  },
- "mood": "12-18 13시 후속 — T-273: CF 상태 확인 메일 **12-18 12:56:47 발송 완료 확인**(SENT·messageId 1a2874b94be87a61·스레드 1a2729aa20b718ee) → 48h 보고·Drive 사본·notes '발송 완료' 갱신. Q-03 안 A: KDP 1호 Word Search·4호 Kakuro Edit paperback details에서 Large-print book 체크 + 설명 끝 사실 1줄 추가 → Publish → 두 권 Live·Updates in review. Q-01: 포토몬 비회원 주문으로 결제 화면까지(장바구니 7,900원 유지, 연락처·이메일·수령인·휴대폰·주소 02237 입력, 약관 3동의) — 최종 벽은 필수 동의 2개 체크 + 결제수단 선택 후 KCP 결제창 인증(vault 카드 0건, 간편결제 앱 승인은 대표님 몫). 증거 10장 Drive evidence_2026-12-18·md5 10/10. / 남은 결재: 4호 A+ 밴드 v3(rq-doking4-pa28), Etsy 샵 개설 이메일",
+ "mood": "12-18 13시 후속 — T-273: CF 상태 확인 메일 **12-18 12:56:47 발송 완료 확인**(SENT·messageId 1a2874b94be87a61·스레드 1a2729aa20b718ee) → 12:58:13 CF 자동 접수 회신(요청 1857105) → 48h 보고·Drive 사본·notes '발송 완료' 갱신. Q-03 안 A: KDP 1호 Word Search·4호 Kakuro Edit paperback details에서 Large-print book 체크 + 설명 끝 사실 1줄 추가 → Publish → 두 권 Live·Updates in review. Q-01: 포토몬 비회원 주문으로 결제 화면까지(장바구니 7,900원 유지, 연락처·이메일·수령인·휴대폰·주소 02237 입력, 약관 3동의) — 최종 벽은 필수 동의 2개 체크 + 결제수단 선택 후 KCP 결제창 인증(vault 카드 0건, 간편결제 앱 승인은 대표님 몫). 증거 10장 Drive evidence_2026-12-18·md5 10/10. / 남은 결재: 4호 A+ 밴드 v3(rq-doking4-pa28), Etsy 샵 개설 이메일",
  "ack": {
   "round": "R-2026-12-18-1600",
   "at": "13:10",
@@ -56,7 +56,7 @@
    "kind": "active",
    "progress": 65,
    "status": "",
-   "note": "CF 입점 신청 12-03 접수. **12-18 12:56:47 상태 확인 메일 발송 완료**(SENT·messageId 1a2874b94be87a61·스레드 1a2729aa20b718ee) — 받은 0·회신 대기. 최종 CF 수신 12-03 22:52(15일째). 패키지 3종 완비."
+   "note": "CF 입점 신청 12-03 접수. **12-18 12:56:47 상태 확인 메일 발송 완료**(SENT·messageId 1a2874b94be87a61·스레드 1a2729aa20b718ee) → 12:58:13 자동 접수 회신(요청 1857105)·지원팀 답변 대기. 최종 CF 수신 12-03 22:52(15일째). 패키지 3종 완비."
   },
   {
    "title": "Book #1 — Scissor Skills (내부 3호) Live — ASIN B0HTZ9P3NM",
@@ -91,7 +91,7 @@
   {
    "at": "12-18 13:10",
    "title": "T-273 완료 — CF 상태 확인 메일 12-18 12:56:47 발송(SENT) 확인, 48h 보고·Drive 사본·notes '발송 완료' 갱신",
-   "note": "gog 실측: 보낸편지함 `in:sent`에 `Store application status — Tessellate Studio (submitted 3 December 2026)` 1건 — messageId `1a2874b94be87a61`, 스레드 `1a2729aa20b718ee`, 2026-12-18 12:56:47 KST, 라벨 `SENT`(Creative Fabrica 지원 메일 앞). 초안 `r4767052234087980174`는 발송되며 소비(임시보관함 잔여 1건은 다른 초안). 48h 보고와 Drive 사본(`1TjYZZqkDEbLTfDoxViBauYARsasqjeDp` --replace, 17,698B·md5 75110a33… 일치)·notes.md의 CF 표기를 '발송 완료'로 갱신.",
+   "note": "gog 실측: 보낸편지함 `in:sent`에 `Store application status — Tessellate Studio (submitted 3 December 2026)` 1건 — messageId `1a2874b94be87a61`, 스레드 `1a2729aa20b718ee`, 2026-12-18 12:56:47 KST, 라벨 `SENT`(Creative Fabrica 지원 메일 앞). 초안 `r4767052234087980174`는 발송되며 소비(임시보관함 잔여 1건은 다른 초안). 48h 보고와 Drive 사본(`1TjYZZqkDEbLTfDoxViBauYARsasqjeDp` --replace, 17,698B·md5 75110a33… 일치)·notes.md의 CF 표기를 '발송 완료'로 갱신. 같은 스레드에 12-18 12:58:13 CF 자동 접수 회신(`[Request received]`, 요청 번호 1857105, 라벨 UNREAD) 도착 — 지원팀 답변 대기.",
    "evidence": [
     "drive:1TjYZZqkDEbLTfDoxViBauYARsasqjeDp",
     "data:office/keyring/assets/kdp/2026-12-17_48h_품질업데이트_도킹4.md"
@@ -315,7 +315,7 @@
   {
    "at": "12-18 12:30",
    "drive": "2026-12-17_48h_품질업데이트_도킹4.md",
-   "bytes": 17698,
+   "bytes": 18095,
    "id": "1TjYZZqkDEbLTfDoxViBauYARsasqjeDp"
   },
   {
