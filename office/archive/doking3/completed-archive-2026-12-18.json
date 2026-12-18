@@ -1,0 +1,85 @@
+{
+ "schema": 1,
+ "kind": "completed-archive",
+ "id": "doking3",
+ "note": "카드 completed 상한(12건) 때문에 12-18 회차에서 내린 기록. 카드에서 지워도 근거는 남긴다. (12-18 48시간 회차에서 6건 · 12-18 16시 회차에서 2건 — T-247·T-248)",
+ "items": [
+  {
+   "at": "12-17 10:20",
+   "title": "T-247 3호 라이브 실측 증거 — NL004495445B01 checksum_ok:true + 콜드 22.44초·웜 0.22~0.27초",
+   "note": "직결(https://invoice-core-api.onrender.com) /health 무부하 첫 호출 200·22.437초(콜드), 재호출 0.217초(웜). /v1/validate/tax-id는 직결 403(설계상 Direct access blocked) → RapidAPI 게이트웨이(https://invoice-core-api.p.rapidapi.com)로 실호출 4회 200(0.246~0.686초): NL004495445B01 → ok:true·checksum_ok:true·nl_elfproef·sum 132. rndr-id 48af69aa-644d-4f59로 Render 프록시 확인. 12-16 수정(18c2afc)이 라이브에 반영됨을 응답으로 확인. 공개 Test 45% 유지(리스팅 상단 실측, T-247 ③). 증거 JSON office/keyring/assets/invoice-api/validate-nl-vat-2026-12-17.json",
+   "evidence": [
+    "url:https://invoice-core-api.onrender.com/health",
+    "commit:rh9ak9dnj-svg/global-invoice-api@18c2afc",
+    "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/invoice-api/validate-nl-vat-2026-12-17.json"
+   ]
+  },
+  {
+   "at": "12-17 10:20",
+   "title": "T-248 5호 WonBack 재검증 8항목 근거 고정 — 항목·값·출처 URL 표 (불일치 0)",
+   "note": "office/keyring/assets/wonback/recheck-2026-12-17.md: 단기권 5종(5,000/8,000/10,000/15,000/20,000, 서울시 페이지 수정일 12-15)·30일권 종료('26.8.31 충전 종료~10.1 운영 종료, FAQ Q3·Q5)·지하철 1,550·버스 1,500(행안부 하모니 2026.11)·마을 1,200(서울시 교통 요금 안내)·환급 최소 15,000(VisitKorea)·즉시환급 1회 <100만·여행 총 500만 이하(대통령령 제35947호, 시행 2026-01-02, 제6조제2항)·시내 대행 600만 이하(제10조의4). 8항목 전부 '그대로' — 값 수정 0건, f64dfa9의 checked 날짜 갱신만으로 충분했음을 확인",
+   "evidence": [
+    "url:https://news.seoul.go.kr/traffic/archives/510651",
+    "url:https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=248765",
+    "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/wonback/recheck-2026-12-17.md"
+   ]
+  },
+  {
+   "at": "12-17 10:20",
+   "title": "T-246+T-257 결재 카드 1장·무응답 원인 보고 — rq-doking3-wfperm 신설, beat 10:05:55",
+   "note": "T-246: workflows 권한 승인(클릭 1회·반복 수정 가능, 권장) vs 수동 커밋 1회(클릭 1회·파일 바뀔 때마다 반복) 비교 카드를 requests에 1장 올렸다(총 3건 ≤ 8건 규칙). 이 권한 1회로 1호 publish.yml 마켓 업로드와 3호 keepalive가 동시에 풀린다. d-1214-001은 keepalive 커밋 '내용'을 승인했지만 App 권한이 없어 푸시가 거부된 상태였고, 이 카드가 그 지점을 연다(둘 다 0원). T-257: 12-16 16:00 회차 무응답 원인 1줄 — 12-16 12:04 48시간 업데이트 보고 후 14:09 정기 점검에서 메일·캘린더만 확인하고 office/inbox/doking3.json을 조회하지 않아 오후 회차 발행을 누락함. 12-17 회차 beat 10:05:55(발행 10:00, 30분 안·auth=ok), A-93 준수. Q-01·Q-02는 사용자 승인·실기 대기로 blocked 유지",
+   "evidence": [
+    "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/agents/doking3.json"
+   ]
+  },
+  {
+   "at": "12-16 10:25",
+   "title": "T-239 WonBack 표 내부 가로 넘침 145~382px→0px(320px·200%) + 회귀 C5 신설 + keepalive 결재 정리·5호 호수 표기",
+   "note": "원인: 표가 auto 레이아웃이라 내용 min-content 만큼 넓어지는데 .table-wrap의 overflow-x:auto가 문서 넘침을 0으로 만들어 C1·C2에 안 걸렸다. 넘치는 표도 scrollWidth-clientWidth가 0(표가 이미 넓어진 상태)이라 그 값만으로는 판정 불가 → 상자(.table-wrap) 폭과 비교해야 잡힌다. 고침: .table-wrap을 컨테이너 질의 상자로 만들고 @container 26rem에서 표를 1열 카드(행=카드, 셀=항목–값, 라벨은 td data-label)로, 14rem에서 항목·값 세로 쌓기. 질의 단위는 rem — body 글자가 px 17px 고정이라 em은 텍스트 200%를 못 따라간다. 표 8개에 data-label 추가, 환급 구간 표는 4열→2열 14행(오름차순), 항목–값 표 폭 32rem, 캐시 v=1216·sitemap 12-16. 회귀 C5(320px 100%·200%, 8표) 추가: 수정 전 라이브에서 index 최대 382px·climate 328px로 실패(검수자 수치 385/281/565/554/569·431/450/566 재현), 배포 뒤 12/12 통과·표 내부 0px. 300~1440px 40px 간격 × 100%/200% 전수 훑음 불일치 0(문서 넘침도 0). keepalive 결재 카드는 d-1214-001 확정으로 requests에서 내렸고, WonBack을 '도킹3 5호'로 표기.",
+   "evidence": [
+    "commit:7317770",
+    "url:https://rh9ak9dnj-svg.github.io/",
+    "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/wonback/regression.py",
+    "shot:downloads/wonback-1216/index-320-200--live.png"
+   ]
+  },
+  {
+   "at": "12-15 10:20",
+   "title": "T-224 WonBack 회귀 점검 자동화 + climate-card 320px·텍스트 200% 잔여 19px→0px",
+   "note": "12-14에 적은 '30px'는 320px iframe(스크롤바 15px)로 잰 값이고 실제 320px 뷰포트에서는 19px였다(climate-card 결과 카드 339px). 원인은 .stat-grid.two 고정 2열 → repeat(auto-fit,minmax(min(100%,5.3rem),1fr))로 스스로 1열로 접히게 하고, 결과 숫자(.result-big·.stat dd·.breakdown .amt)·receipt-head·cap-head에 줄바꿈 허용. 정상 텍스트는 320·390·768·1024·1440px 전부 픽셀 비교 변화 0(2열 유지). 회귀 스크립트 office/keyring/assets/wonback/regression.py 신설(C1 320px·C2 320px 200%·C3 5,999,999/6,000,000 경계·C4 두 페이지 FAQPage) → 푸시·Pages built 뒤 라이브 8/8 통과: 두 페이지 가로 넘침 0px, 경계 ₩480,000+‘₩10,900’ 안내 / ₩490,900·안내 없음. 캐시 v=1215, sitemap 12-15. 300·290px@200%도 0px",
+   "evidence": [
+    "commit:862773c",
+    "url:https://rh9ak9dnj-svg.github.io/climate-card.html",
+    "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/wonback/regression.py"
+   ]
+  },
+  {
+   "at": "12-15 10:20",
+   "title": "T-225 keepalive 1클릭 절차·비교를 카드에 고정 + WonBack FAQPage 구조화 데이터 확인",
+   "note": "① keepalive: 수동 커밋 3줄(.github/workflows/invoice-api-keepalive.yml ← office/keyring/tools/invoice-api-keepalive.yml)과 'App workflows 권한 부여(클릭 0회·반복 수정 가능)' vs '수동 커밋 1회(클릭 1회·파일 바뀔 때마다 반복)' 비교 2줄을 기존 rq-doking3-keepalive에 고정. 이미 d-1214-001 승인 건이라 requests에 중복 결재 요청을 올리지 않았다. ② FAQPage JSON-LD는 두 페이지에 이미 있었다(index 11-27 69cd17b, climate-card 동일) — 화면 FAQ 9문항과 질문·답이 문자 단위로 일치해 새로 넣을 것이 없었고, 화면·마크업 변경 0. 이 일치는 회귀 스크립트 C4로 고정",
+   "evidence": [
+    "commit:862773c",
+    "url:https://rh9ak9dnj-svg.github.io/"
+   ]
+  },
+  {
+   "at": "12-14 12:40",
+   "title": "T-214 WonBack 승계 — 도킹1 배포 검증 + 200% 텍스트 잔여 넘침 86px→0px 보완 배포",
+   "note": "도킹1 db0e7cf(12:31, Pages built) 라이브 실측: 320px 헤더·문서 넘침 0px, ₩5,999,999에서 '₩1 더 쓰면 ₩490,900(+₩10,900)' 안내, ₩6,000,000에서 ₩490,900·안내 사라짐. 200% 텍스트는 320px 86px·360px 46px·390px 16px 남아 원인 3개(.stat-grid repeat(3,1fr) min-content·h1 단어 39px·partner-card 5px)를 고쳐 320~414px @200% 모두 0px(정상 텍스트 3열 유지). sitemap 루트 lastmod 2026-12-14 확인. 외부 채널: Reddit r/koreatravel 1곳(브이1 자료 A8 사례가 근거, WonBack 전용 조사는 없음)",
+   "evidence": [
+    "commit:1ce5b5e",
+    "commit:db0e7cf",
+    "url:https://rh9ak9dnj-svg.github.io/"
+   ]
+  },
+  {
+   "at": "12-14 12:41",
+   "title": "T-215 evidence 저장소 표기 정정 + 1월 야간 6시간 핑 중단안 + 매달 20일 Render 점검 고정",
+   "note": "카드 evidence 13곳을 commit:owner/repo@hash로 정정(global-invoice-api 5·snapcode-studio·localeproof-pro·framer-layout-qa, 78ef54f는 이 저장소라 해시만). 1월 31일×24h=744h(여유 6h) → 크론 '3,8,…,58 0-14,21-23'(KST 00~06 제외)로 1월 558h·여유 192h·핑 6,696회. 근거 없는 시간대는 실제 호출 2건뿐. 주의: 그 창은 미국 동부 10~16시 → 실제 호출 잡히면 UTC 21~03 창 또는 유료 $7. keepalive-budget.md §7·deploy §9.4·yml 3곳(md5 일치) 반영",
+   "evidence": [
+    "commit:rh9ak9dnj-svg/global-invoice-api@d8736ac",
+    "url:https://render.com/docs/cronjobs"
+   ]
+  }
+ ]
+}
