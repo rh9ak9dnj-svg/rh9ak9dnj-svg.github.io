@@ -68,6 +68,14 @@
  ],
  "completed": [
   {
+   "at": "12-18 12:04",
+   "title": "3호 공개 RapidAPI 문서 콜드스타트 수치 정정 — 22.44초(12-17 오전) → 12.43초 실측으로, GB/XI 체크 숫자 반영",
+   "note": "리스팅 Docs 가 'about 20–25 s (22.55 s on 2026-12-12)'·'Re-measured 2026-12-17: 22.44 s cold'를 그대로 보여 주고 있었다. 12-17 15:59 T-263 배포 후 콜드 14.4~17.4초, 12-18 11:45 실측 12.43초 → 문서를 'about 12–17 s (12.43 s on 2026-12-18, 14.4–17.4 s on 2026-12-17), 웜 0.21–0.29 s' 로 교체하고 health check 60초 타임아웃 문장 추가, tax-id 표에 UK/Northern Ireland 추가. 저장 확인: 'Readme saved successfully', Last updated 2026-12-18 12:04. 같은 시각 공개 리스팅 Test 39%·Latency 810ms·Service Level 100%.",
+   "evidence": [
+    "url:https://rapidapi.com/%EA%B9%80%EB%8F%84%ED%9B%88/api/invoice-core-api"
+   ]
+  },
+  {
    "at": "12-18 12:00",
    "title": "4호 이용약관 요금표 정정 — 무료 CSV/Markdown 을 Pro 로 팔던 문구, EUR 우선 표기",
    "note": "코드는 CSV/Markdown 무료(ScanTab export-row 게이트 없음)·랜딩도 무료인데 terms §2 만 'Pro: CSV and Markdown reports'·'€29 one-time'. 무료 칸으로 옮기고 Pro='reports for every page you scan', $32 우선·€29 병기, Last updated 2026-12-18. 라이브 200에서 실측 확인.",
@@ -165,14 +173,6 @@
     "url:https://news.seoul.go.kr/traffic/archives/510651",
     "url:https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=248765",
     "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/wonback/recheck-2026-12-17.md"
-   ]
-  },
-  {
-   "at": "12-17 10:20",
-   "title": "T-246+T-257 결재 카드 1장·무응답 원인 보고 — rq-doking3-wfperm 신설, beat 10:05:55",
-   "note": "T-246: workflows 권한 승인(클릭 1회·반복 수정 가능, 권장) vs 수동 커밋 1회(클릭 1회·파일 바뀔 때마다 반복) 비교 카드를 requests에 1장 올렸다(총 3건 ≤ 8건 규칙). 이 권한 1회로 1호 publish.yml 마켓 업로드와 3호 keepalive가 동시에 풀린다. d-1214-001은 keepalive 커밋 '내용'을 승인했지만 App 권한이 없어 푸시가 거부된 상태였고, 이 카드가 그 지점을 연다(둘 다 0원). T-257: 12-16 16:00 회차 무응답 원인 1줄 — 12-16 12:04 48시간 업데이트 보고 후 14:09 정기 점검에서 메일·캘린더만 확인하고 office/inbox/doking3.json을 조회하지 않아 오후 회차 발행을 누락함. 12-17 회차 beat 10:05:55(발행 10:00, 30분 안·auth=ok), A-93 준수. Q-01·Q-02는 사용자 승인·실기 대기로 blocked 유지",
-   "evidence": [
-    "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/agents/doking3.json"
    ]
   }
  ],
