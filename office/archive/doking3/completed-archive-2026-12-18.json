@@ -2,7 +2,7 @@
  "schema": 1,
  "kind": "completed-archive",
  "id": "doking3",
- "note": "카드 completed 상한(12건) 때문에 12-18 회차에서 내린 기록. 카드에서 지워도 근거는 남긴다. (12-18 48시간 회차에서 6건 · 12-18 16시 회차에서 2건 — T-247·T-248)",
+ "note": "카드 completed 상한(12건) 때문에 12-18 회차에서 내린 기록. 카드에서 지워도 근거는 남긴다. (12-18 48시간 회차에서 6건 · 12-18 16시 회차에서 2건 — T-247·T-248 · 12-18 20시 선제 회차에서 2건 — T-264·T-256)",
  "items": [
   {
    "at": "12-17 10:20",
@@ -79,6 +79,24 @@
    "evidence": [
     "commit:rh9ak9dnj-svg/global-invoice-api@d8736ac",
     "url:https://render.com/docs/cronjobs"
+   ]
+  },
+  {
+   "at": "12-17 14:26",
+   "title": "T-264 공개 증거 개인정보 제거 — 이메일·실명·계정 식별자 (A-95) · rq-doking3-wfperm 제목 '실행 인계' 정정",
+   "note": "check_data 12-17 12:02 경고 4건(78행 이메일, 67·78행 계정 식별자, 78·84행 실명)을 0건으로 지웠다. ① validate-nl-vat-2026-12-17.json: 이메일 문구 삭제, 실명을 되살리는 publicUrlPlain 삭제(퍼센트 인코딩 publicUrl 만 유지), fixCommit 을 commit: 슬러그 형식으로 바꿔 저장소 소유자 이름이 계정 식별자로 잡히지 않게 함 ② 캡처 3장은 잘라낸/가린 사본으로 교체(Support 절 메일 회색 상자, Provider info 작성자 이름, 편집기 좌측 이름 + 하단 스튜디오 조직 ID 주소 잘라냄) — 가림 뒤 화면 재확인. ③ rq-doking3-wfperm 제목을 '실행 인계 — workflows 권한 1회 부여(12-14 결재 d-1214-001 승인분, 추가 승인 아님)'로 정정하고 본문도 '결재 요청'이 아니라 '권한 부여 1회'임을 앞세움. 남은 check_all 실명 경고 1건은 data.json(동결 파일, 도킹1 소관)이다.",
+   "evidence": [
+    "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/invoice-api/validate-nl-vat-2026-12-17.json",
+    "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/agents/doking3.json"
+   ]
+  },
+  {
+   "at": "12-17 10:20",
+   "title": "T-256 3호 RapidAPI 공개 문서 콜드스타트 문단 정정 — \"keep-alive switched on\" → \"권한 대기\" (4일째 과제 종결)",
+   "note": "Studio Docs 편집기에서 문장 'A 5-minute keep-alive is being switched on; until it is live, treat the first call of the day as a wake-up, not a failure.'를 삭제하고 'There is no keep-alive running yet — the 5-minute workflow is waiting on the GitHub App workflows permission — so treat the first call of the day as a wake-up, not a failure. Re-measured 2026-12-17: 22.44 s cold, 0.22–0.27 s warm.'로 교체. Save 10:17 완료(편집기 Last updated 2026-12-17 10:17), 공개 Hub 화면에서 정정 문단 확인·캡처. 어제 iframe Discard로 되돌렸던 것과 달리 caret을 문장 끝에 두고 지운 뒤 문장 단위로 다시 써서 성공. 캡처 3장은 office/keyring/assets/invoice-api/",
+   "evidence": [
+    "url:https://rapidapi.com/<publisher-slug>/api/invoice-core-api",
+    "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/invoice-api/rapidapi-docs-live-coldstart-fixed-2026-12-17.png"
    ]
   }
  ]

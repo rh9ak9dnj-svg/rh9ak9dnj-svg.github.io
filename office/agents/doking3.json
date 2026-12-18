@@ -6,25 +6,24 @@
  "role": "글로벌 개발 툴 — 1순위 피그마 다국어 검수 · 2순위 프레이머 유료 플러그인",
  "color": "#e8b02a",
  "beat": {
-  "at": "2026-12-18T14:11:11+09:00",
-  "round": "R-2026-12-18-1600",
-  "auth": "401"
+  "at": "2026-12-18T20:11:29+09:00",
+  "round": "R-2026-12-19-1000",
+  "auth": "ok"
  },
  "ack": {
-  "round": "R-2026-12-18-1600",
-  "at": "14:11",
+  "round": "R-2026-12-19-1000",
+  "at": "20:14",
   "items": {
    "A-90": "done",
-   "T-277": "done",
-   "T-278": "done",
+   "T-286": "done",
+   "T-288": "done",
    "Q-01": "blocked",
    "Q-02": "blocked",
    "Q-03": "blocked",
-   "Q-04": "blocked",
-   "Q-05": "blocked"
+   "Q-04": "blocked"
   }
  },
- "mood": "12-18 16시 회차: A-95 재발(T-278) — 12:15 커밋 302a60e 에 들어간 퍼센트 인코딩 실명 URL 슬러그를 f6ebae8 로 지우고 doking3 파일 전수 0건 확인(남은 건 동결 archive 2건·data.json 1건). T-277 — RapidAPI health check 60초 개선 증거 캡처 4장을 keyring/assets/invoice-api 에 커밋: 변경 전 6회 Failed(15,041~15,101ms, 15,000ms 타임아웃) → 60초 설정 후 428/307/369ms·콜드 17,511ms Successful, Hub Listing Health Check Status SUCCESS, 공개 Test 44%·810ms·플랜 $0 BASIC/$0 BASIC Deprecated/$29 PRO. 리스팅 첫 문단 '첫 응답 최대 20초' 문구는 공개 변경이라 승인 대기에 묶어 rq-doking3-deprecatedplan 에 연결. Q-01~Q-05 blocked 유지.",
+ "mood": "12-18 20시 선제 회차(R-2026-12-19-1000): T-286 — d-1218-002 마스킹 완료 확인 후 결정 붙은 rq-doking3-archive 를 requests 에서 제거(A-96). T-288 — 5호 AdSense 결재 요청 rq-doking3-adsense 신설(승인 상태 확인 + 승인 시 ads.txt pub ID 교체·광고 스크립트 삽입 공개 변경 승인), note '결재 대기: 5호 AdSense' 와 requests 일치(총 5건). T-287 은 12-19 11:05 scheduled Health check 뒤로 open. Q-01~Q-04 blocked 유지. check_agent ✓·check_data 실패 0·check_all doking3 경고 0.",
  "current": [
   {
    "title": "도킹3 2호 (피그마 다국어 검수)",
@@ -66,10 +65,29 @@
    "kind": "active",
    "progress": 60,
    "status": "",
-   "note": "12-18: 회귀 12/12 통과(이 환경에서 그냥 실행하면 libnspr4 로 죽던 것을 WONBACK_CHROME·LD_LIBRARY_PATH 명령으로 고정해 docstring 에 남김). 11개 URL 200. 라이브에 adsbygoogle 0개·ads.txt 미승인·분석 0개 → AdSense 승인 전이라 수익·측정 둘 다 없는 상태(결재 카드로 올림)."
+   "note": "12-18: 회귀 12/12 통과(이 환경에서 그냥 실행하면 libnspr4 로 죽던 것을 WONBACK_CHROME·LD_LIBRARY_PATH 명령으로 고정해 docstring 에 남김). 11개 URL 200. 라이브에 adsbygoogle 0개·ads.txt 미승인·분석 0개 → AdSense 승인 전이라 수익·측정 둘 다 없는 상태(결재 카드로 올림). 결재 요청 rq-doking3-adsense."
   }
  ],
  "completed": [
+  {
+   "at": "12-18 20:14",
+   "title": "T-286 A-96 — 결정 d-1218-002 붙은 rq-doking3-archive 를 requests 에서 제거, check_all doking3 경고 0",
+   "note": "결정 d-1218-002(12-18 12:56:54, 마스킹 사본 교체)로 동결 파일 마스킹이 끝난 것을 확인(도킹1 924caec: archive/2026-12.json 2152·2162행·data.json 794행 마스킹, check_data 실패 0). 끝난 요청 rq-doking3-archive 를 카드 requests 에서 삭제했다. 이 id 는 새 결재에 다시 쓰지 않는다(A-96). 삭제 뒤 requests 4건 → rq-doking3-adsense 추가로 5건(≤ 8).",
+   "evidence": [
+    "commit:924caec",
+    "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/decisions/doking3.jsonl",
+    "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/agents/doking3.json"
+   ]
+  },
+  {
+   "at": "12-18 20:14",
+   "title": "T-288 A-91 정합 — 5호 WonBack AdSense 결재 요청 rq-doking3-adsense 신설, note 와 requests 일치",
+   "note": "카드 5호 note 와 상시 note 의 '결재 대기: 5호 AdSense' 에 대응하는 요청이 requests 에 없던 문제(A-91). 공개 페이지 변경이라 새 id rq-doking3-adsense 로 요청 추가: ① AdSense 승인 상태 확인 ② 승인 시 ads.txt pub ID 교체·광고 스크립트 삽입 승인 ③ 미신청이면 AdSense 신청 여부. 12-18 라이브 실측 adsbygoogle 0개·ads.txt 주석만·분석 코드 0개. 결정 붙은 id 재사용 없음(A-96), 총 requests 5건(≤ 8).",
+   "evidence": [
+    "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/ads.txt",
+    "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/agents/doking3.json"
+   ]
+  },
   {
    "at": "12-18 14:18",
    "title": "T-278 A-95 재발 처리 — 302a60e 의 퍼센트 인코딩 실명 슬러그 제거(f6ebae8), doking3 관련 파일 0건 확인",
@@ -160,24 +178,6 @@
     "url:https://invoice-core-api.onrender.com/health",
     "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/invoice-api/coldstart-lazy-2026-12-17.md"
    ]
-  },
-  {
-   "at": "12-17 14:26",
-   "title": "T-264 공개 증거 개인정보 제거 — 이메일·실명·계정 식별자 (A-95) · rq-doking3-wfperm 제목 '실행 인계' 정정",
-   "note": "check_data 12-17 12:02 경고 4건(78행 이메일, 67·78행 계정 식별자, 78·84행 실명)을 0건으로 지웠다. ① validate-nl-vat-2026-12-17.json: 이메일 문구 삭제, 실명을 되살리는 publicUrlPlain 삭제(퍼센트 인코딩 publicUrl 만 유지), fixCommit 을 commit: 슬러그 형식으로 바꿔 저장소 소유자 이름이 계정 식별자로 잡히지 않게 함 ② 캡처 3장은 잘라낸/가린 사본으로 교체(Support 절 메일 회색 상자, Provider info 작성자 이름, 편집기 좌측 이름 + 하단 스튜디오 조직 ID 주소 잘라냄) — 가림 뒤 화면 재확인. ③ rq-doking3-wfperm 제목을 '실행 인계 — workflows 권한 1회 부여(12-14 결재 d-1214-001 승인분, 추가 승인 아님)'로 정정하고 본문도 '결재 요청'이 아니라 '권한 부여 1회'임을 앞세움. 남은 check_all 실명 경고 1건은 data.json(동결 파일, 도킹1 소관)이다.",
-   "evidence": [
-    "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/invoice-api/validate-nl-vat-2026-12-17.json",
-    "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/agents/doking3.json"
-   ]
-  },
-  {
-   "at": "12-17 10:20",
-   "title": "T-256 3호 RapidAPI 공개 문서 콜드스타트 문단 정정 — \"keep-alive switched on\" → \"권한 대기\" (4일째 과제 종결)",
-   "note": "Studio Docs 편집기에서 문장 'A 5-minute keep-alive is being switched on; until it is live, treat the first call of the day as a wake-up, not a failure.'를 삭제하고 'There is no keep-alive running yet — the 5-minute workflow is waiting on the GitHub App workflows permission — so treat the first call of the day as a wake-up, not a failure. Re-measured 2026-12-17: 22.44 s cold, 0.22–0.27 s warm.'로 교체. Save 10:17 완료(편집기 Last updated 2026-12-17 10:17), 공개 Hub 화면에서 정정 문단 확인·캡처. 어제 iframe Discard로 되돌렸던 것과 달리 caret을 문장 끝에 두고 지운 뒤 문장 단위로 다시 써서 성공. 캡처 3장은 office/keyring/assets/invoice-api/",
-   "evidence": [
-    "url:https://rapidapi.com/<publisher-slug>/api/invoice-core-api",
-    "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/invoice-api/rapidapi-docs-live-coldstart-fixed-2026-12-17.png"
-   ]
   }
  ],
  "improve": [
@@ -221,17 +221,6 @@
    ]
   },
   {
-   "id": "rq-doking3-archive",
-   "title": "A-95 잔존 — 동결 기록 office/archive/2026-12.json 의 실명 슬러그 2건, 마스킹 사본으로 교체할지",
-   "ask": "동결 기록이라 손대지 않았습니다(2152·2162행, rapidapi.com/<퍼센트 인코딩된 실명>/api/invoice-core-api 와 .../details). 지금 check_data·check_all 이 이 2건을 매번 경고로 셉니다. 선택: (가) 그대로 둔다 — 기록 원문 보존, 검사에 상시 경고 2건(이 저장소 이력에 이 문자열이 들어간 커밋이 7개 남아 있고, 이력 정리는 별건입니다). (나) 같은 파일에서 슬러그만 <publisher-slug> 로 바꾼 사본으로 교체 — 문장·근거는 그대로, 경고 0. (다) 원문을 office/archive/doking3/ 에 보존하고 archive/2026-12.json 만 마스킹 재발행. 셋 다 0원이고, 파일 소관은 도킹1이라 도킹1이 실행합니다. 제 권고는 (나)입니다 — 남는 것은 실명 값 하나뿐이고 문장은 그대로이기 때문입니다.",
-   "due": "12-19",
-   "urgency": "낮음",
-   "from": "T-266",
-   "evidence": [
-    "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/archive/2026-12.json"
-   ]
-  },
-  {
    "id": "rq-doking3-deprecatedplan",
    "title": "3호 RapidAPI 공개 요금표의 '$0 BASIC Deprecated' 플랜 정리 + 리스팅 첫 문단 '첫 응답 최대 20초' 문구",
    "ask": "공개 리스팅 변경 2건을 한 번에 승인받으려 합니다(둘 다 제가 임의로 하지 않음). ① Studio → Monetize 에서 '$0 BASIC Deprecated' 플랜 삭제(구독자 0명 확인 후 — 공개 요금표에 $0 BASIC 이 두 줄로 보여 구매자가 혼동). ② T-277 ③: 리스팅 설명 첫 문단에 '무료 인스턴스라 첫 응답이 최대 20초 걸릴 수 있다(Test 실패로 오해하지 마세요)' 문구 추가 — 무료 콜드 기동 12~17초를 구매자가 장애로 읽지 않게. 12-18 14:16 실측 공개 리스팅: $0 BASIC / $0 BASIC Deprecated / $29 PRO, 구독자 1, Test 44%. 둘 다 공개 페이지 변경이라 승인 뒤 실행합니다.",
@@ -240,6 +229,18 @@
    "from": "12-18 round",
    "evidence": [
     "url:https://github.com/rh9ak9dnj-svg/global-invoice-api/blob/main/docs/deploy.md"
+   ]
+  },
+  {
+   "id": "rq-doking3-adsense",
+   "title": "도킹3 5호 (WonBack 달러 애드센스 웹툴) — AdSense 승인 상태 확인 + 승인 시 ads.txt pub ID 교체·광고 스크립트 삽입 승인",
+   "ask": "12-18 라이브 실측: adsbygoogle 0개·ads.txt 미승인(주석만)·분석 코드 0개 → AdSense 승인 전이라 광고 수익·측정 둘 다 0입니다. 확인·결재를 함께 요청합니다: ① AdSense 계정에 rh9ak9dnj-svg.github.io 사이트가 신청돼 있는지, 있으면 상태(승인/검토 중/반려) 확인 ② 승인됐다면 공개 페이지 변경 승인 — ads.txt 주석 줄을 'google.com, pub-<게시자ID>, DIRECT, f08c47fec0942fa0' 로 교체하고 index.html·climate-card.html 광고 자리에 광고 스크립트 삽입(+필요 시 사이트 연결 확인 코드 1줄) ③ 아직 신청 전이면 WonBack 사이트로 AdSense 신청(공개 페이지에 확인 코드 추가)을 진행할지. 셋 다 0원이고 공개 페이지가 바뀌므로 승인 뒤에만 실행합니다.",
+   "due": "12-20",
+   "urgency": "보통",
+   "from": "T-288",
+   "evidence": [
+    "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/ads.txt",
+    "url:https://rh9ak9dnj-svg.github.io/"
    ]
   }
  ],
