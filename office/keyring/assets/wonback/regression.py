@@ -38,6 +38,16 @@ C5  표 내부 가로 넘침 0 — 두 페이지 모든 <table> 을 320px·100% 
 Playwright 기본 설치본을 찾고, 그래도 없으면 WONBACK_CHROME=<실행 파일 경로> 로 지정한다.
 (이 작업 환경처럼 공유 라이브러리가 따로 있는 곳은 LD_LIBRARY_PATH 도 함께 넘긴다.)
 
+이 작업 환경에서 실제로 통과한 명령 (2026-12-18 실측 — 그냥 실행하면
+`libnspr4.so: cannot open shared object file` 로 죽는다):
+
+    WONBACK_CHROME=/workspace/.verify/browsers/chromium-1148/chrome-linux/chrome \
+    LD_LIBRARY_PATH=/workspace/.verify/sysroot/usr/lib/x86_64-linux-gnu:/workspace/.verify/sysroot/lib/x86_64-linux-gnu \
+    python3 office/keyring/assets/wonback/regression.py
+
+결과: 12/12 통과(320px·200% 넘침 0px, 표 내부 0px, 환급 경계 5,999,999→₩480,000 /
+6,000,000→₩490,900, FAQPage 9문항).
+
 종료 코드: 0 = 전부 통과, 1 = 실패 있음, 2 = 브라우저를 찾지 못함
 
 '텍스트 200%' 재현: 브라우저·OS 의 큰 글씨 설정을 흉내 내어 html 의 기준 글자 크기를
