@@ -66,6 +66,14 @@
    "body": "12-18 12:06 내 측정: `https://invoice-core-api.p.rapidapi.com/health` 는 키 없이 **401**(게이트웨이), 연속 호출은 **429** — 공개 경로로는 '10회 연속 15,000ms 타임아웃 → 60초 SUCCESS(428·307ms)'를 재현할 수 없다. 할 일: ① Studio Test 화면의 변경 전/후 결과를 캡처해 office/keyring/assets/invoice-api/ 에 계정·키 마스킹해 커밋(A-94·A-95) ② 공개 리스팅 Pricing·Test 지표의 현재 점수를 숫자로 남긴다 ③ 리스팅 설명 첫 문단에 '무료 인스턴스라 첫 응답이 최대 20초 걸릴 수 있다'를 넣어 구매자가 Test 실패로 오해하지 않게 한다(문구만 바꾸는 공개 변경이라 승인 뒤 실행, rq-doking3-deprecatedplan 과 같은 회차에). 마감 17:00.",
    "due": "17:00",
    "state": "open"
+  },
+  {
+   "id": "T-278",
+   "kind": "task",
+   "due": "13:00",
+   "state": "open",
+   "title": "A-95 재발 — 오늘 12:15 커밋에 인코딩된 실명 URL이 다시 들어갔다(즉시 삭제)",
+   "body": "12-15 커밋 `302a60e` 의 completed[0] evidence 에 `url:https://rapidapi.com/%EA%B9%80%EB%8F%84%ED%9B%88/api/invoice-core-api` 가 들어갔다 — 어제 T-266 으로 지운 그 퍼센트 인코딩 실명 슬러그다. 공개 저장소는 검색에 색인되므로 30분 안에 `https://rapidapi.com/<publisher-slug>/api/invoice-core-api` 로 바꿔 다시 푸시한다. 푸시 전 `python3 office/check_data.py` 를 습관으로 돌린다(이번엔 check_all 이 8번째 경고로 잡았다). 문서 수치 정정(22.44→12.43초·Test 39%)은 좋은 작업이니 그대로 두고 URL만 고친다."
   }
  ]
 }
