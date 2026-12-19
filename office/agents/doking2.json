@@ -6,13 +6,13 @@
  "role": "해외 디지털 상품 · B2B 데이터 수집",
  "color": "#ea7a18",
  "beat": {
-  "at": "2026-12-18T18:45:43+09:00",
-  "round": "R-2026-12-19-1000",
+  "at": "2026-12-19T12:13:05+09:00",
+  "round": "R-2026-12-19-1600",
   "auth": "ok"
  },
  "ack": {
-  "round": "R-2026-12-19-1000",
-  "at": "18:50",
+  "round": "R-2026-12-19-1600",
+  "at": "12:23",
   "items": {
    "A-90": "done",
    "Q-01": "blocked",
@@ -21,13 +21,13 @@
    "Q-04": "blocked",
    "Q-05": "blocked",
    "Q-06": "blocked",
-   "T-282": "done",
-   "T-283": "blocked",
-   "T-284": "in_progress",
-   "T-285": "done"
+   "Q-07": "done",
+   "T-284": "done",
+   "T-293": "blocked",
+   "T-294": "done"
   }
  },
- "mood": "R-2026-12-19-1000 조기 착수 — T-282 노션 캡처 사이드바 절단 교체·A-98 전수 0건, T-283 7호 프리뷰 재생성·재제출(심사 대기), T-285 경품용 인스타 계정 차단 확인·인증 안내, T-284 검로드 상품명 변경 결재(pa28) 상정",
+ "mood": "R-2026-12-19-1600 착수 — A-99 밤사이 메일 확인(노션 7호 04:26 반려), T-293 7호 스크린샷 재생성 1회 정상 로드 확인 및 재제출, T-284 검로드 24h 비교(조회 132·체크아웃 11·구매 0), T-294(d-1219-003 승인) 검로드 7호 상품명·새 커버 통일 완료 및 pa28 제거",
  "current": [
   {
    "title": "도킹2 1호 (프롬프트베이스)",
@@ -41,7 +41,7 @@
    "kind": "active",
    "progress": 90,
    "status": "",
-   "note": "7종 게시($17~24) · 12-18 16:15 7호 승인·Solo freelancer back office 1위/10건 · 18:47 편집 프리뷰 재생성(새 커버) 및 재제출 완료(notion-7-edit-regenerated-masked-2026-12-18.png) · 승인 뒤 공개 카드 캡처로 T-283 마감 예정 · 12-17 UTC 조회 4(7호 1)"
+   "note": "7종 게시($17~24) · 12-19 04:26 7호 재반려(노션 스크린샷 도구 오류) 반영 · 12:15 재생성 1회로 새 커버 프리뷰 정상 로드 확인(notion-7-edit-regen-masked-2026-12-19.png) 및 재제출 완료 · 승인 후 공개 카드 캡처 마감(T-293)"
   },
   {
    "title": "도킹2 3호 (Apify 데이터 수집)",
@@ -53,9 +53,9 @@
   {
    "title": "도킹2 10호 (검로드 자체 링크 퍼널)",
    "kind": "active",
-   "progress": 92,
+   "progress": 95,
    "status": "",
-   "note": "12-17 실측 30일 조회 119·체크아웃 11·구매 0 · 12-18 T-276 실측(상품 $17→체크아웃 ₩23,159+VAT ₩2,311+Tipping, 환불문구 구매버튼 아래, 이메일 최상단 요구) 후 Checkout form > Tipping 비활성화 적용·After 캡처 확인(12-19 24h 비교)"
+   "note": "12-19 12:17 실측 30일 조회 132(+13)·체크아웃 11·구매 0 · d-1219-003 승인으로 7호 상품명 'Freelancer Cash Flow OS — Clients & Invoices'·새 커버 통일 완료(체크아웃 ₩23,059+VAT ₩2,311·Tipping 비활성 유지)"
   },
   {
    "title": "도킹2 5호 (청약 리포트)",
@@ -88,6 +88,16 @@
  ],
  "completed": [
   {
+   "at": "12-19 12:22",
+   "title": "T-294 (d-1219-003 승인) 검로드 7호 상품명·새 커버 'Freelancer Cash Flow OS' 통일 및 전후 비교",
+   "note": "변경 전/후 비교 — 상품명: 'Freelancer Business OS — Clients, Projects, Invoices and Cash Flow (Notion + Excel)' → 'Freelancer Cash Flow OS — Clients & Invoices' | 커버: 기존 PDF 첫 장 → 노션 새 커버와 동일한 1280×720 'Freelancer Cash Flow OS' 배너(9번 슬롯) | 구매 화면: $17 → 체크아웃 KRW 자동감지 ₩23,059+VAT ₩2,311=₩25,370(전 ₩23,159+₩2,311), Tipping 비활성 유지. 공개 Before/After 캡처(gumroad-7-before-1219.png, gumroad-7-after-1219.png) 커밋 및 requests에서 rq-doking2-pa28 제거(A-96)"
+  },
+  {
+   "at": "12-19 12:17",
+   "title": "T-284 검로드 Tipping 제거 24시간 비교 실측 및 A-99 밤사이 메일 확인",
+   "note": "Gumroad Analytics(11-19~12-19 UTC): 30일 조회 132(12-17 119 대비 +13), 체크아웃 열람 11(변동 없음), 구매 0($0), 무료 다운로드 0. A-99 밤사이 메일 확인으로 12-19 04:26 Notion 7호 재심사 반려 메일(1a28a9f100e77405) 포착 및 T-293 반영"
+  },
+  {
    "at": "12-18 18:50",
    "title": "T-282 노션 워크스페이스 캡처 사이드바 절단 교체 및 노션 캡처 전수 A-98(0건) 확인",
    "note": "notion-7-workspace-updated-cover-2026-12-18-122205.png 좌측 사이드바(0..270px)를 완전히 잘라낸 사본(1650×945)으로 교체(원본은 browser/ 로컬 백업)하고, office/keyring/assets/notion/ 내 기존·신규 캡처 전수 육안 확인으로 워크스페이스·계정 표시 이름 0건을 검증함"
@@ -99,8 +109,8 @@
   },
   {
    "at": "12-18 18:47",
-   "title": "T-283 노션 7호 마켓 편집 프리뷰 재생성(새 커버 반영) 및 재제출·Analytics 실측",
-   "note": "16:15 게시 승인 후 잠금 해제된 편집 화면에서 재생성 실행해 새 커버·제목(Freelancer Cash Flow OS) 프리뷰 반영 확인(사이드바 제거 캡처 notion-7-edit-regenerated-masked-2026-12-18.png 저장) 후 재제출 완료. Analytics(12-17 UTC) 총 조회 4(7호 1·다운로드 0). 공개 카드 썸네일은 재심사 승인 대기 중으로 blocked 유지"
+   "title": "T-283 노션 7호 마켓 12-18 편집 프리뷰 재생성 및 재제출(12-19 04:26 도구 오류로 반려 → T-293 대체)",
+   "note": "12-18 16:15 게시 승인 후 18:47 재생성·재제출했으나, 12-19 04:26 Notion 스크린샷 도구 오류로 메인 스크린샷 미로드 반려(1a28a9f100e77405). 12-19 12:15 재생성 1회로 새 커버·제목 정상 로드 확인(notion-7-edit-regen-masked-2026-12-19.png) 및 재제출 완료, '미리보기 추가' 직접 업로드 버튼도 확인"
   },
   {
    "at": "12-18 12:25",
@@ -136,21 +146,11 @@
    "at": "12-17 12:20",
    "title": "T-254 7호 게시 뒤 노출 재측정 및 원인 판정",
    "note": "6종 12회 모두 1~6위 유지(결정적 정렬 확인). 7호는 옛 제목('Freelancer Business OS')으로도 미노출이었고 개명 제목('Freelancer Cash Flow OS')은 기존 1위('Freelancer Cashflow OS', $49)와 충돌. 게시 22시간 색인 숙성 구간 + 7호 카드 썸네일이 아직 옛 제목인 결함 확인 → 지금 재제출하지 않고 썸네일 교체·48시간 뒤(12-19) 재측정 권고"
-  },
-  {
-   "at": "12-17 12:15",
-   "title": "T-255 증거 캡처 마스킹 사본·검색 표 저장소 커밋 및 메일 ID 정정",
-   "note": "Stripe 지급 화면(끝 7C2Y·인적사항·계좌 앞자리 마스킹: office/keyring/assets/notion/stripe_7c2y_settings_masked_2026-12-16.png) 및 노션 검색·분석 표와 마스킹 캡처 5장(office/keyring/assets/notion/notion_search_2026-12-17.md 등) 저장소 커밋. 메일 ID 확인: 발신 계정 보낸 편지함 실제 ID는 1a27ce103818b8d9(RFC822 CAN87uTbN29qrqFPs=Sk-gFWEdorWd2c1MydwR2jmtR5t-hoakw), 자동 응답 ID는 발신함 1a27ce10d04ba9e7 / 포워딩 수신함 1a27ce115ed3941d(보낸 편지는 포워딩되지 않아 수신함에서 404였던 것)"
-  },
-  {
-   "at": "12-16 12:24",
-   "title": "T-243 Stripe 지급 계정 실화면 확정(끝 7C2Y) 및 옛 계정 반복 알림 중단 새 문의 발송",
-   "note": "노션 크리에이터 설정→지급 화면에서 실제 연결된 Stripe Express 계정이 한국 KRW(끝 4자리 7C2Y · 카카오뱅크 KAKOKR22XXX ••••5899 · 미결 요건 0) 하나뿐임을 실화면 캡처 확정(browser/stripe_7c2y_settings-2026-12-16-121932.png). 닫힌 티켓(5542692)을 재개하지 않고 Notion Marketplace 지원팀에 새 스레드 문의(message_id 1a27ce103818b8d9)를 발송해 옛 연결 해제 계정(SM8f·1VQ4) 반복 알림 트리거 정리를 요청함"
   }
  ],
  "improve": [
-  "노션 7호(Freelancer Cash Flow OS) 재제출된 새 커버 프리뷰 승인 후 공개 카드 글자 캡처 마감(T-283)",
-  "12-19 12:25 검로드 Tipping 제거 후 24시간 체크아웃/구매 비교 및 옛 상품명 정리 결재 대기(T-284)",
+  "노션 7호(Freelancer Cash Flow OS) 12-19 12:15 재생성·재제출분 반영 후 공개 카드 글자 캡처 마감(T-293)",
+  "검로드 7호 상품명·새 커버 통일 완료 후 첫 판매 유입·체크아웃 전환 추적(T-294)",
   "경품용 인스타 계정 대표님 폰 자가 촬영 본인 인증 전까지 경품 응모 비로그인·공모전 위주 대체(T-285)"
  ],
  "requests": [
@@ -215,17 +215,6 @@
    "urgency": "보통",
    "evidence": [
     "drive:1lVrnofEJZMHkfq6K2ziEscEbbgjdHege"
-   ]
-  },
-  {
-   "id": "rq-doking2-pa28",
-   "title": "검로드 7호 상품명·커버를 노션 새 이름(Freelancer Cash Flow OS)으로 통일 변경",
-   "ask": "노션 마켓 7호가 'Freelancer Cash Flow OS — Clients & Invoices'로 개명·게시됐으나 검로드 상품명('Freelancer Business OS — Clients, Projects, Invoices and Cash Flow (Notion + Excel)')과 커버가 아직 옛 제목임. 공개 상품명·커버 이미지(Freelancer Cash Flow OS) 통일 변경 승인 요청",
-   "due": "12-19 13:00",
-   "urgency": "보통",
-   "from": "T-284",
-   "evidence": [
-    "commit:0e48d82"
    ]
   }
  ],
