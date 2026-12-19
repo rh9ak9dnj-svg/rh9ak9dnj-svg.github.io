@@ -1,8 +1,9 @@
 {
- "checked_at": "2026-12-19 09:30 KST",
+ "checked_at": "2026-12-19 09:30~10:20 KST",
  "live_posts": 34,
- "avg_score": 43.2,
- "perfect": 3,
+ "avg_score": 44.3,
+ "perfect": 4,
+ "note": "12-19 09:30 1차 재판정 + 10:15 57번(12-16) 보강 후 재판정",
  "rows": [
   {
    "i": 0,
@@ -24,9 +25,9 @@
   },
   {
    "i": 3,
-   "score": 62,
-   "p0_failed": 2,
-   "fails": "S1,S1b,S3"
+   "score": 100,
+   "p0_failed": 0,
+   "fails": ""
   },
   {
    "i": 4,

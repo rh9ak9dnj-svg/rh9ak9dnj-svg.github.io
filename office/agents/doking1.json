@@ -40,7 +40,7 @@
    "kind": "active",
    "progress": 96,
    "status": "",
-   "note": "12-19 09:30 공개 34편 검사기 재판정 — 100점 3편(63·67·69), 12-15 자동차검사 88점, 12-16 이전 31편 평균 37.7점(공식 출처·직접 캡처 0·meta 접합 잔여). 69번 07:00 공개 라이브 확인(meta 400자·P0 0). 예약 5편(54·35·32·76·29, 12-20~24) 편집기 계측 전부 통과 예상 — 공개 직후 라이브 재확인 필요."
+   "note": "12-19 공개 34편 재판정 100점 4편(63·67·69·57)·평균 43.2→44.3. 69번 07:00 공개 라이브 확인(meta 400·P0 0). 12-16 57번(중도상환수수료) 보강 — 첫 4문단 병합 398자·금소법 제20조 직접 캡처 → 62→100점. 예약 5편(54·35·32·76·29) 계측 통과 예상. 12-15 이전 30편 평균 36.9점 보강이 다음 대상."
   },
   {
    "title": "도킹1 2호 (네이버 블로그·체험단)",
@@ -172,13 +172,14 @@
   },
   {
    "at": "12-19 10:00",
-   "title": "T-280 완료 + 12-19 2일 주기 대규모 퀄리티 업데이트 — 사무실·GSC·티스토리 검사기·리틀리/스레드·WonBack 3차 점검",
-   "note": "① office/summary.json·data.json meta를 12-19 실측으로 갱신(티스토리 74/34/5/35·방문 128·조회 160·구독자 1, 네이버 글 21·이웃 37), data.json dDay 8건·board/deadlines.json 누락 dDay 8건 정정. ② Drive 01_도킹1234_전체현황판 기준 시각 12-19·동기화 절 추가(11,835→14,143자). ③ GSC 소유권 재확인(스킨 google-site-verification 메타)·색인 34/44·URL 69·67·63·57 색인 요청 4건. ④ 티스토리 검사기 S6 결함 수정(69 88→100), 공개 34편 전수 재판정, 예약 5편 편집기 계측 통과 예상. ⑤ 리틀리 390px 실측·DhFF1xMkrRw 첫 답글 링크 흐름·WonBack 라이브 2페이지/계산기 실입력 전부 정상(결함 0).",
+   "title": "T-280 완료 + 12-19 2일 주기 대규모 퀄리티 업데이트 — 사무실·GSC·티스토리 검사기·57번 보강·리틀리/스레드·WonBack",
+   "note": "① office/summary.json·data.json meta를 12-19 실측으로 갱신(티스토리 74/34/5/35·방문 128·조회 160·구독자 1, 네이버 글 21·이웃 37), data.json dDay 8건·board/deadlines.json 누락 dDay 8건 정정. ② Drive 01_도킹1234_전체현황판 기준 시각 12-19·동기화 절 추가(11,835→14,143자). ③ GSC 소유권 재확인(스킨 google-site-verification 메타)·색인 34/44·URL 69·67·63·57 색인 요청 4건. ④ 티스토리 검사기 S6 결함 수정(69 88→100), 공개 34편 전수 재판정(100점 4편·평균 44.3), 예약 5편 편집기 계측 통과 예상, 12-16 57번(중도상환수수료) 첫 4문단 병합 398자+금소법 제20조 직접 캡처로 62→100점 보강. ⑤ 리틀리 390px 실측·DhFF1xMkrRw 첫 답글 링크 흐름·WonBack 라이브 2페이지/계산기 실입력 전부 정상(결함 0).",
    "evidence": [
     "data:office/keyring/assets/tistory/live-meta-1219.json",
     "data:office/keyring/assets/tistory/tistory_lint_1215.py",
     "url:https://daily-saving-note.tistory.com/69",
-    "drive:1NmhVFpTP7rdSNgfsbYxCe1t_AfmESs5mVAydM8m3X28"
+    "drive:1NmhVFpTP7rdSNgfsbYxCe1t_AfmESs5mVAydM8m3X28",
+    "data:office/keyring/assets/qa-1219/tistory-57-before-after.json"
    ]
   }
  ],

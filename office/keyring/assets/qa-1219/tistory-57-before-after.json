@@ -1,0 +1,75 @@
+{
+ "post": "57 — 중도상환수수료 3년 지나면 0원, 1년 뒤 갚으면 얼마 나올까 (2026-12-16 07:00 발행, 공개)",
+ "url": "https://daily-saving-note.tistory.com/57",
+ "before": {
+  "score": 62,
+  "p0_failed": 3,
+  "p1_failed": 1,
+  "fails": [
+   "S1",
+   "S1b",
+   "S3"
+  ],
+  "s1": "첫 155자 문장 접합 2건",
+  "s1b": "156~400자 접합 2건·목차 포함·400자 중간절단(…대출을 늘리면 3년이 다시 시작되나요?7..)",
+  "s3": "이미지 3장 · alt 누락 0 · 직접 캡처 0장"
+ },
+ "after": {
+  "score": 100,
+  "p0_failed": 0,
+  "p1_failed": 0,
+  "chars": 3868,
+  "desc_len": 400,
+  "findings": [
+   {
+    "code": "S1",
+    "ok": true
+   },
+   {
+    "code": "S1b",
+    "ok": true
+   },
+   {
+    "code": "S2",
+    "ok": true
+   },
+   {
+    "code": "S3",
+    "ok": true
+   },
+   {
+    "code": "S4",
+    "ok": true
+   },
+   {
+    "code": "S5",
+    "ok": true
+   },
+   {
+    "code": "S6",
+    "ok": true
+   },
+   {
+    "code": "S7",
+    "ok": true
+   }
+  ]
+ },
+ "changes": [
+  "첫 4문단을 한 문단으로 병합, 129자 문장 추가해 398자 지점을 마침표에 맞춤(398자 = index 397 '.') — meta 400자 접합 0·목차 400자 밖·중간절단 0",
+  "law.go.kr 금융소비자 보호법 제20조 조문 직접 캡처(1200×591)를 첫 문단 아래에 삽입 + alt(국가법령정보센터 금융소비자 보호법 제20조 조문 직접 캡처 — 중도상환수수료 부과 금지와 3년 이내 예외)",
+  "발행일 2026-12-16 07:00 유지(article:published_time 2026-12-16T07:00:28+09:00) · 모바일 390px 가로 넘침 0·이미지 4장 정상 렌더"
+ ],
+ "evidence": {
+  "live_html": "work/qa-1219/live/t57-after.html",
+  "lint": "work/qa-1219/lint-57-after.json",
+  "capture": "office/keyring/assets/qa-1219/cap-57-law-fss20-1200.png",
+  "mobile": "office/keyring/assets/qa-1219/tistory-57-after-mobile.png"
+ },
+ "captured_at": "2026-12-19 10:06 KST",
+ "capture_source": {
+  "url": "https://www.law.go.kr/법령/금융소비자보호법/제20조",
+  "title": "국가법령정보센터 — 금융소비자 보호에 관한 법률 제20조(불공정영업행위의 금지)",
+  "file": "cap-57-law-fss20-1200.png"
+ }
+}
