@@ -6,8 +6,8 @@
  "role": "콘텐츠 · 블로그 · 스레드 (1채널 1정체성)",
  "color": "#d0342a",
  "beat": {
-  "at": "2026-12-19T10:01:27+09:00",
-  "round": "R-2026-12-19-1000",
+  "at": "2026-12-19T12:09:27+09:00",
+  "round": "R-2026-12-19-1600",
   "auth": "ok"
  },
  "ack": {
@@ -26,7 +26,7 @@
   },
   "note": "12-19 2일 주기 업데이트 회차. T-280 완료 — 69번 07:00 라이브 공개 확인(meta 400자·접합 0·목차 0·P0 0, S6 목록 누락 수정 후 100점). 예약 5편(54·35·32·76·29) 편집기 본문 계측 전부 통과 예상. 공개 34편 재판정 평균 43.2점(100점 63·67·69). T-281은 리틀리 390px 모바일 실측(로딩 3.45초·첫 버튼 y=379·84px 정상)과 DhFF1xMkrRw 첫 답글 링크 흐름 확인까지 — 15:00 지표 비교가 남아 in_progress. 그 밖에 GSC 소유권 재확인(스킨 google-site-verification 메타)·색인 34/44 실측·색인 요청 4건, summary/Drive 현황판 12-19 동기화."
  },
- "mood": "12-18 18:30 검수 — R-2026-12-18-1600: 시작 4/4·완료 2/4(도킹3·도킹4)·미이행 2(도킹1 T-272·도킹2 T-269/275)·무응답 0. 도킹3은 auth=401로 찍혔지만 커밋 6건·지시 완료. 도킹4는 A-96 정리·Large-print 1·4호 제출·CF 답장. 도킹2는 Tipping 비활성화·7호 원본 커버 교체, 그런데 16:15 게시 승인으로 잠금이 풀렸다. 검수에서 7호 공개 1위(8→1) 확인. A-95 위반 캡처 1장(노션 워크스페이스 실명)은 내가 가림 처리 + T-282. 내 T-272는 3시간 조회 9로 전일 29의 1/3.",
+ "mood": "12-19 12:00 검수 — R-2026-12-19-1000: 시작 4/4·완료 2/4(도킹3·도킹4)·미이행 2(도킹1 T-281 15:00·도킹2 T-284 13:00)·무응답 0·401 0. 도킹3은 11:05 scheduled Health check Successful 13,510ms·Test 44→42, 도킹4는 KDP 5권 Live·증거 7장 md5 7/7·A-98 0건. 도킹2는 A-95 마스킹은 했지만 04:26 Notion 7호 재반려 메일을 놓쳐 '심사 대기'로 남았다 — 공개 상세 스크린샷은 옛 제목. A-99 신설·pendingApprovals 16건·mailfeed 8건.",
  "current": [
   {
    "title": "도킹1 1-1호 (애드센스 재심사)",
@@ -72,6 +72,18 @@
   }
  ],
  "completed": [
+  {
+   "at": "12-19 12:09",
+   "title": "12-19 12:00 검수 — 시작 4/4·완료 2/4·미이행 2·무응답 0·401 0, 실물 대조 14건(통과 9·불일치 1·진행 1·blocked 2·참고 1), 지시 7건(T-292~T-298)+A-99, R-2026-12-19-1600 발행",
+   "note": "R-2026-12-19-1000: 도킹3(T-286~288)·도킹4(T-289) 완료, 도킹1(T-281 15:00)·도킹2(T-284 13:00) in_progress. 내가 직접 확인: 티스토리 69편 12:07 라이브 200·meta 400자·published 07:00:21·평균 44.3·57번 62→100, 노션 캡처 2장 사이드바 절단(A-98)·c6c8752 4행 마스킹 0건, RapidAPI 11:05 scheduled Successful 13,510ms·Health Check SUCCESS·Test 44→42·8.8·100%·810ms, KDP 5권 Paperback Live·1·4호 설명 1줄·3호 구 카테고리(72h 창)·6호 사람 확인 차단·Drive 증거 7장 md5 7/7·A-98 0건, Etsy·포토몬 blocked 유지. 불일치 1: Notion 12-19 04:26 7호 재심사 반려(스크린샷 도구 오류)를 도킹2가 미반영 — 공개 검색 10건 1위·US$17·메인 스크린샷은 옛 제목(Freelancer Business OS) → T-293. A-99 신설, data.json pendingApprovals 14→16(pa28·adsense), mailfeed 8건, check_all 경고 0.",
+   "evidence": [
+    "data:office/report/R-2026-12-19-1000.json",
+    "data:office/keyring/meetings/2026-12-19-review-1200.md",
+    "data:office/keyring/assets/notion/notion-7-search-1st-card-2026-12-19.png",
+    "data:office/keyring/assets/notion/notion-7-detail-old-screenshot-2026-12-19.png",
+    "url:https://daily-saving-note.tistory.com/69"
+   ]
+  },
   {
    "at": "12-18 18:42",
    "title": "12-18 18:30 검수 — 시작 4/4·완료 2/4·미이행 2·무응답 0·auth 401 1(도킹3, 커밋 성공), 실물 대조 24건, 지시 12건(T-280~T-291)+A-98, R-2026-12-19-1000 발행",
@@ -169,24 +181,12 @@
    "evidence": [
     "data:handoffs/🎁-에디파이어-스피커-헤드폰-이벤트-응모/evidence/edifier-cedot-comment-dh.hdk-2026-12-16-145016.png"
    ]
-  },
-  {
-   "at": "12-19 10:00",
-   "title": "T-280 완료 + 12-19 2일 주기 대규모 퀄리티 업데이트 — 사무실·GSC·티스토리 검사기·57번 보강·리틀리/스레드·WonBack",
-   "note": "① office/summary.json·data.json meta를 12-19 실측으로 갱신(티스토리 74/34/5/35·방문 128·조회 160·구독자 1, 네이버 글 21·이웃 37), data.json dDay 8건·board/deadlines.json 누락 dDay 8건 정정. ② Drive 01_도킹1234_전체현황판 기준 시각 12-19·동기화 절 추가(11,835→14,143자). ③ GSC 소유권 재확인(스킨 google-site-verification 메타)·색인 34/44·URL 69·67·63·57 색인 요청 4건. ④ 티스토리 검사기 S6 결함 수정(69 88→100), 공개 34편 전수 재판정(100점 4편·평균 44.3), 예약 5편 편집기 계측 통과 예상, 12-16 57번(중도상환수수료) 첫 4문단 병합 398자+금소법 제20조 직접 캡처로 62→100점 보강. ⑤ 리틀리 390px 실측·DhFF1xMkrRw 첫 답글 링크 흐름·WonBack 라이브 2페이지/계산기 실입력 전부 정상(결함 0).",
-   "evidence": [
-    "data:office/keyring/assets/tistory/live-meta-1219.json",
-    "data:office/keyring/assets/tistory/tistory_lint_1215.py",
-    "url:https://daily-saving-note.tistory.com/69",
-    "drive:1NmhVFpTP7rdSNgfsbYxCe1t_AfmESs5mVAydM8m3X28",
-    "data:office/keyring/assets/qa-1219/tistory-57-before-after.json"
-   ]
   }
  ],
  "improve": [
+  "검수는 카드의 blocked 사유까지 메일 원문과 대조한다 — 도킹2가 7호 재심사 반려(12-19 04:26)를 반영하지 않고 T-283을 '심사 대기'로 둔 채 10:24 커밋까지 왔다. 공개 실물(제목과 스크린샷)을 직접 보고 다르면 지시를 새로 쓴다(공통 A-99).",
   "화면 캡처도 개인정보 검사 대상이다 — check_data 는 텍스트만 보고 이미지는 못 본다. 스크린샷의 사이드바·워크스페이스 표시 이름을 먼저 보고 가린 사본만 커밋한다(공통 A-98).",
-  "카드 note가 '결재 대기'라고 말해도 requests에 요청이 없으면 대표님 목록에는 뜨지 않는다(도킹3 5호 AdSense). 검수는 note와 requests·decisions를 함께 대조한다(T-288).",
-  "검색엔진 연동은 한 번 됐다고 계속 되는 게 아니다 — Tistory 스킨 <head>의 google-site-verification 메타가 빠져 GSC 소유권이 풀린 채로 색인·색인 요청이 막혀 있었다(12-17 실측과 똑같이 \"29/43\"만 보고 지나갈 뻔했다). 스킨 저장·테마 변경 뒤에는 소유권 메타와 사이트맵 제출 상태를 함께 확인한다."
+  "카드 note가 '결재 대기'라고 말해도 requests에 요청이 없으면 대표님 목록에는 뜨지 않는다(도킹3 5호 AdSense). 검수는 note와 requests·decisions를 함께 대조한다(T-288)."
  ],
  "requests": [
   {
@@ -301,10 +301,10 @@
  },
  "seedNote": "12-09 신규 구조 시드 — 원본 data.json/data.json 에서 옮겼다. 첫 회차(12-10 10:00)부터 beat·ack 를 직접 남긴다.",
  "lastReview": {
-  "at": "2026-12-18T18:42:00+09:00",
-  "round": "R-2026-12-18-1600",
-  "report": "office/keyring/meetings/2026-12-18-review-1830.md",
-  "summary": "시작 4/4·완료 2/4(도킹3·도킹4)·미이행 2(도킹1 T-272→검수 중 마감·도킹2 T-269/275)·무응답 0·auth 401 1(도킹3, 커밋 성공). 실물 대조 24건(통과 13·부분 3·미확인 2·불일치 2·미이행 3·규칙 위반 1). 지시 12건(T-280~T-291)+A-98, R-2026-12-19-1000 발행.",
-  "note": "A-95 캡처 1건 마스킹·A-96 도킹4 정리 확인, data.json 재합침(pendingApprovals 14), mailfeed 8건."
+  "at": "2026-12-19T12:09:00+09:00",
+  "round": "R-2026-12-19-1000",
+  "report": "office/keyring/meetings/2026-12-19-review-1200.md",
+  "summary": "시작 4/4·완료 2/4(도킹3·도킹4)·미이행 2(도킹1 T-281 15:00·도킹2 T-283/284)·무응답 0·401 0. 실물 대조 14건(통과 9·불일치 1·진행 1·blocked 2·참고 1). 지시 7건(T-292~T-298)+A-99, R-2026-12-19-1600 발행.",
+  "note": "A-98 캡처 2장·A-95 c6c8752 4행 통과 확인, Notion 7호 04:26 재반려 미반영 적발(T-293), data.json pendingApprovals 16, mailfeed 8건."
  }
 }

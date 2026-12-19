@@ -2,8 +2,8 @@
  "schema": 1,
  "id": "doking3",
  "name": "도킹3",
- "round": "R-2026-12-19-1000",
- "issuedAt": "2026-12-18T18:41:28+09:00",
+ "round": "R-2026-12-19-1600",
+ "issuedAt": "2026-12-19T12:08:52+09:00",
  "from": "도킹1",
  "items": [
   {
@@ -11,7 +11,7 @@
    "kind": "rule",
    "title": "회차 시작 확인 — office/agents/doking3.json",
    "body": "round_sync.py 로 인박스를 확인하고 beat·ack 를 남긴 뒤 작업한다.",
-   "due": "11:00",
+   "due": "17:00",
    "state": "open"
   },
   {
@@ -51,27 +51,28 @@
    "origin": "rq-doking3-deprecatedplan"
   },
   {
-   "id": "T-286",
+   "id": "Q-05",
+   "kind": "request",
+   "title": "도킹3 5호 (WonBack 달러 애드센스 웹툴) — AdSense 승인 상태 확인 + 승인 시 ads.txt pub ID 교체·광고 스크립트 삽입 승인",
+   "body": "12-18 라이브 실측: adsbygoogle 0개·ads.txt 미승인(주석만)·분석 코드 0개 → AdSense 승인 전이라 광고 수익·측정 둘 다 0입니다. 확인·결재를 함께 요청합니다: ① AdSense 계정에 rh9ak9dnj-svg.github.io 사이트가 신청돼 있는지, 있으면 상태(승인/검토 중/반려) 확인 ② 승인됐다면 공개 페이지 변경 승인 — ads.txt 주석 줄을 'google.com, pub-<게시자",
+   "due": "12-20",
+   "state": "open",
+   "origin": "rq-doking3-adsense"
+  },
+  {
+   "id": "T-295",
    "kind": "task",
-   "title": "A-96 — 카드 requests의 rq-doking3-archive 제거(결정 d-1218-002 실행 완료)",
-   "body": "대표님 승인(d-1218-002)으로 동결 파일 마스킹이 끝났다: 도킹1이 924caec(12-18 12:57)에서 archive/2026-12.json 2건(2152·2162행)·data.json 1건(794행)을 마스킹 표기로 교체했고 check_data 실패 0건이다. 끝난 이 요청을 카드 requests에서 지워 check_all 경고 0으로 만든다. 새 결재에는 이 id를 다시 쓰지 않는다.",
-   "due": "12-19 10:30",
+   "title": "5호 WonBack 색인·검색 유입 실측(AdSense 승인 전) — 서브페이지 색인 개선 1건",
+   "body": "12-19 2일 주기 보고(도킹1)가 'WonBack 서브페이지 색인은 도킹3 이관'으로 남긴 항목이다. 12-18 실측: 라이브 11개 URL 200·adsbygoogle 0개·ads.txt 미승인·분석 0개 → AdSense 승인 전이라 광고 수익·측정 둘 다 0. 그동안 들어오는 유입이라도 만들 수 있게 ① Google Search Console 의 WonBack 속성(페이지 보고서가 SPA 로딩 정지로 안 열리면 구글 검색 'site:' 쿼리·URL 검사로 대체)에서 11개 URL 중 몇 개가 색인됐는지 실측 ② 색인 안 된 서브페이지(climate-card.html 등)가 있으면 그 이유(noindex·title/description 누락·내부 링크 0·sitemap 누락)를 1건 이상 찾아 그 자리에서 고치고(공개 페이지 수정은 승인 불필요 범위 — meta·sitemap·내부 링크만, 디자인·문구 변경 금지) ③ 색인 요청이 가능한 URL 은 요청. 전후 수치를 office/keyring/assets/wonback/ 에 증거와 함께 남긴다. 결재 대기 2건(rq-doking3-deprecatedplan·rq-doking3-adsense)은 실행하지 않는다.",
+   "due": "12-19 17:30",
    "state": "open"
   },
   {
-   "id": "T-287",
+   "id": "T-296",
    "kind": "task",
-   "title": "T-277 후속 — 12-19 11:05 scheduled Health check 결과·공개 Test 점수 1회 재측정",
-   "body": "검수자가 증거 4장을 직접 열어 확인했다: 15,000ms 타임아웃 Failed 6회 → 60초 설정 후 428/307/369ms·콜드 17,511ms Successful, 공개 8.8 Popularity·100% Service Level·810ms·44% Test·$0 BASIC/Deprecated/$29 PRO. 12-19 11:05 scheduled 실행이 Successful로 찍히는지(전에는 매일 Failed)와 공개 Test 점수가 44%에서 움직였는지 실측해 카드·증거 md에 1줄 갱신한다. 공개 변경 2건(rq-doking3-deprecatedplan: Deprecated 플랜 삭제 + 첫 문단 20초 안내)은 승인 대기 유지.",
-   "due": "12-19 14:00",
-   "state": "open"
-  },
-  {
-   "id": "T-288",
-   "kind": "task",
-   "title": "5호 WonBack AdSense — 노트에는 '결재 대기'인데 requests에 없다(A-91 정합)",
-   "body": "카드 5호 current note와 상시 note에는 '결재 대기: 5호 AdSense'라고 적혀 있지만 requests 5건(creator·pa06·wfperm·archive·deprecatedplan)에 AdSense 요청이 없다. 공개 페이지 변경(AdSense 신청)을 결재받을 일이면 새 id(rq-doking3-adsense)로 요청을 올리고, 결재 대상이 아니면 note에서 빼서 화면의 결재 목록과 카드가 같은 말을 하게 맞춘다.",
-   "due": "12-19 12:00",
+   "title": "3호 RapidAPI Test 42% 회복 추적표 — 12-18 실패 6건이 점수 창에서 빠지는 시점 계산 + 12-20 11:05 scheduled 후 재측정",
+   "body": "T-287 실측: 12-19 11:05 scheduled Successful 13,510ms(60초 설정 뒤 첫 scheduled), Hub Listing Health Check Status SUCCESS(11:05:06), 공개 Test 44%→42%(-2%p)·Popularity 8.8·Service Level 100%·Latency 810ms·구독자 1·플랜 3줄 그대로. ① 공개 문서·RapidAPI Help 로 확인 가능한 범위에서 Test 점수의 창(최근 몇 회/며칠인지)을 근거와 함께 적고, 12-18 오전의 실패 6건(15,0xx ms)이 창에서 빠지는 시점과 그때 기대되는 회복 폭을 '추정'으로 계산해 표로 남긴다(확정과 추정을 구분). ② 12-20 11:05 scheduled 실행이 Successful 로 찍히는지와 공개 Test 가 42%에서 움직였는지 12-20 14:00 전에 재측정해 증거 1장·md 1줄 갱신. ③ 공개 변경 2건(rq-doking3-deprecatedplan)과 AdSense(rq-doking3-adsense)는 결재 대기 — 실행 금지. 12-20 10:00 회차 전에 파트 ①을, 11:05 이후 파트 ②를 끝낸다.",
+   "due": "12-20 14:00",
    "state": "open"
   }
  ]

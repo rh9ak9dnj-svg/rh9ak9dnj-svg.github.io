@@ -2,8 +2,8 @@
  "schema": 1,
  "id": "doking2",
  "name": "도킹2",
- "round": "R-2026-12-19-1000",
- "issuedAt": "2026-12-18T18:41:28+09:00",
+ "round": "R-2026-12-19-1600",
+ "issuedAt": "2026-12-19T12:08:52+09:00",
  "from": "도킹1",
  "items": [
   {
@@ -11,7 +11,7 @@
    "kind": "rule",
    "title": "회차 시작 확인 — office/agents/doking2.json",
    "body": "round_sync.py 로 인박스를 확인하고 beat·ack 를 남긴 뒤 작업한다.",
-   "due": "11:00",
+   "due": "17:00",
    "state": "open"
   },
   {
@@ -69,20 +69,13 @@
    "origin": "rq-doking2-pa27"
   },
   {
-   "id": "T-282",
-   "kind": "task",
-   "title": "A-95 긴급 — 노션 워크스페이스 캡처에 실명 노출: 가린 사본으로 교체하고 전수 확인",
-   "body": "12-18 12:22 커밋한 office/keyring/assets/notion/notion-7-workspace-updated-cover-2026-12-18-122205.png 왼쪽 아래에 워크스페이스 이름으로 실명이 그대로 보였다(검수자가 18:40 그 부분만 흐림 처리해 커밋). 도킹2는 ① 같은 화면을 잘라낸/가린 사본으로 다시 캡처해 교체(원본은 로컬 보관) ② 노션 관련 캡처 전수(오늘 커밋분 포함)에서 워크스페이스·계정 표시 이름 0건 확인 ③ 결과를 카드에 1줄 남긴다. 공통 규칙 A-98.",
-   "due": "12-19 10:00",
-   "state": "open"
-  },
-  {
-   "id": "T-283",
-   "kind": "task",
-   "title": "7호 게시 승인(16:15) — 마켓 편집 잠금 해제: 커버·프리뷰 갱신 실행 후 공개 카드 글자 캡처로 마감",
-   "body": "검수자가 18:38 공개 검색 'Solo freelancer back office' 에서 확인: 7호가 10건 중 1위(12:08 8위 → 1위)·US$17·제목 Freelancer Cash Flow OS — Clients & Invoices. 그런데 카드 썸네일은 아직 옛 제목 그림(Freelancer Business OS)이다. 16:15 Notion 'Your template is published!' 메일로 심사 잠금이 풀렸다(검수자 확인). 마켓 편집 화면에서 커버·프리뷰 재생성/업로드를 실행하고, 공개 카드 캡처에서 새 제목 글자가 읽히는 것을 확인해 T-269·T-275를 마감한다. 순위·노출·analytics(12-19)도 새 수치로 갱신한다. 이 지시가 이월된 T-269·T-275를 대신한다(마감).",
-   "due": "12-19 10:30",
-   "state": "open"
+   "id": "Q-07",
+   "kind": "request",
+   "title": "검로드 7호 상품명·커버를 노션 새 이름(Freelancer Cash Flow OS)으로 통일 변경",
+   "body": "노션 마켓 7호가 'Freelancer Cash Flow OS — Clients & Invoices'로 개명·게시됐으나 검로드 상품명('Freelancer Business OS — Clients, Projects, Invoices and Cash Flow (Notion + Excel)')과 커버가 아직 옛 제목임. 공개 상품명·커버 이미지(Freelancer Cash Flow OS) 통일 변경 승인 요청",
+   "due": "12-19 13:00",
+   "state": "open",
+   "origin": "rq-doking2-pa28"
   },
   {
    "id": "T-284",
@@ -90,14 +83,23 @@
    "title": "검로드 Tipping 제거 24시간 비교 + Gumroad 상품명이 아직 옛 제목",
    "body": "T-276으로 Tipping을 끈 뒤 12-19 12:25에 24시간 값을 비교한다: 30일 조회·체크아웃·구매·무료 다운로드(12-17: 조회 119·체크아웃 11·구매 0). 곁들여 checkout 캡처에서 Gumroad 상품명이 'Freelancer Business OS — Clients, Projects, Invoices and Cash Flow (Notion + Excel)' 옛 제목 그대로인 것을 검수자가 확인했다 — 노션 마켓의 새 제목과 다르다. 상품명·커버를 새 이름에 맞출 항목을 정리해 공개 상품 변경이므로 카드 requests에 새 id로 1건 올린다(임의 변경 금지).",
    "due": "12-19 13:00",
+   "state": "open",
+   "carriedFrom": "R-2026-12-19-1000"
+  },
+  {
+   "id": "T-293",
+   "kind": "task",
+   "title": "7호 재심사 반려(12-19 04:26) 반영 — 스크린샷 재생성 1회·'미리보기 추가' 우회 확인, 새 스크린샷이 그려질 때만 재제출 (T-283 대체)",
+   "body": "검수자 확인: Gmail 12-19 04:26 Notion Marketplace 「Your template has been reviewed」는 7호(Freelancer Cash Flow OS — Clients & Invoices)를 반려했다 — 'We would not be able to list this template on the gallery just yet. The main screenshot didn't load properly due to a known issue with our screenshot tool … Please try regenerating the screenshot, and if the issue persists, we kindly ask that you wait until it's resolved before resubmitting.' 지금 카드의 T-283 blocked 사유('재심사 승인 대기 중')는 이 메일과 다르다. ① 카드의 T-283/7호 note에 반려 사실·리뷰어 메모를 1줄 반영하고(blocked 유지 사유 교체) completed·improve에는 '심사 대기' 표현을 지운다. ② 검수자 공개 실측(12:06): 검색 'Solo freelancer back office' 10건 중 1위·제목은 새 이름·US$17로 게시는 유지 중이나, 상세페이지 메인 스크린샷은 아직 옛 제목(Freelancer Business OS) 그림이다. ③ 편집 화면에서 스크린샷 '재생성'을 1회만 실행하고 미리보기 캡처(A-98: 사이드바·계정 표시 이름 가린 사본)를 남긴다. 새 스크린샷이 미리보기에서 제대로 그려지면 재제출하고, 또 옛 그림이면 노션 안내대로 재제출하지 말고 기다린다(반복 재제출 금지). ④ 편집 화면에 있는 '미리보기 추가'(직접 이미지 업로드)로 새 커버·제목이 보이는 2000×1500 내외 스크린샷을 올릴 수 있는지 확인해, 가능하면 그 경로로 교체한다. 결과를 카드에 1줄 남긴다.",
+   "due": "12-19 17:00",
    "state": "open"
   },
   {
-   "id": "T-285",
+   "id": "T-294",
    "kind": "task",
-   "title": "Instagram 계정 사람 확인 요구(16:09) — 계정 상태·응모 루틴 차단 여부 보고",
-   "body": "12-18 16:09 Instagram 메일: 도킹2가 경품 응모에 쓰는 인스타 계정에 사람 확인(본인 인증)이 필요하고 180일 안에 확인하지 않으면 영구 비활성화, 지금은 프로필 비공개·계정 사용 불가라고 왔다. 본인 인증은 대표님이 폰에서 직접 하실 일이니 대신하려 하지 말고, 도킹2는 ① 이 계정을 쓰는 경품 응모 스케줄(14:00·02:35)이 지금 실제로 막히는지 1회 확인해 '차단'으로 표시 ② 우회 로그인·재가입 시도는 하지 않는다 ③ 12-19 회차 카드에 한 줄로 남긴다.",
-   "due": "12-19 10:00",
+   "title": "검로드 7호 상품명·커버 통일(rq-doking2-pa28) — 승인 시 즉시 실행·전후 비교표",
+   "body": "rq-doking2-pa28(검로드 7호 상품명·커버를 노션 새 이름 Freelancer Cash Flow OS로 통일)은 대표님 결재 대기(인박스 Q-07)다. ① 승인되면 검로드 상품명을 'Freelancer Cash Flow OS — Clients & Invoices'로, 커버 이미지를 노션 새 커버와 같은 제목 그림으로 바꾸고 공개 상품페이지 캡처를 남긴다. ② 변경 전/후를 같은 기준으로 비교해 1줄 표로 남긴다 — 상품명·커버 그림·구매자 화면의 가격($17 → 체크아웃 KRW 감지)·Tipping 비활성 유지 여부. ③ 승인 전에는 바꾸지 말고 blocked(승인 대기)로 적는다. 검수자 실측(12:06)처럼 노션 제목은 새 이름인데 스크린샷이 옛 제목 그림이라 두 마켓의 이름이 엇갈려 있다 — 검로드라도 먼저 맞추면 구매자 혼동이 줄어든다.",
+   "due": "12-19 17:30",
    "state": "open"
   }
  ]

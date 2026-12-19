@@ -2372,6 +2372,18 @@
      "evidence": [
       "chat:#48627"
      ]
+    },
+    {
+     "at": "12-19 10:00",
+     "title": "T-280 완료 + 12-19 2일 주기 대규모 퀄리티 업데이트 — 사무실·GSC·티스토리 검사기·57번 보강·리틀리/스레드·WonBack",
+     "note": "① office/summary.json·data.json meta를 12-19 실측으로 갱신(티스토리 74/34/5/35·방문 128·조회 160·구독자 1, 네이버 글 21·이웃 37), data.json dDay 8건·board/deadlines.json 누락 dDay 8건 정정. ② Drive 01_도킹1234_전체현황판 기준 시각 12-19·동기화 절 추가(11,835→14,143자). ③ GSC 소유권 재확인(스킨 google-site-verification 메타)·색인 34/44·URL 69·67·63·57 색인 요청 4건. ④ 티스토리 검사기 S6 결함 수정(69 88→100), 공개 34편 전수 재판정(100점 4편·평균 44.3), 예약 5편 편집기 계측 통과 예상, 12-16 57번(중도상환수수료) 첫 4문단 병합 398자+금소법 제20조 직접 캡처로 62→100점 보강. ⑤ 리틀리 390px 실측·DhFF1xMkrRw 첫 답글 링크 흐름·WonBack 라이브 2페이지/계산기 실입력 전부 정상(결함 0).",
+     "evidence": [
+      "data:office/keyring/assets/tistory/live-meta-1219.json",
+      "data:office/keyring/assets/tistory/tistory_lint_1215.py",
+      "url:https://daily-saving-note.tistory.com/69",
+      "drive:1NmhVFpTP7rdSNgfsbYxCe1t_AfmESs5mVAydM8m3X28",
+      "data:office/keyring/assets/qa-1219/tistory-57-before-after.json"
+     ]
     }
    ]
   },
@@ -3056,6 +3068,16 @@
     "statusTone": "run",
     "updatedAt": "2026-12-11T18:35:00+09:00",
     "note": "실물 대조: 커밋 109caaf는 카드만 바꾸지만 같은 시각 Drive 검수함에 13개 파일이 올라와 있다(09:16~09:21Z=18:16~18:21 KST). b3_03_band_1940x600.png를 내려받아 확인 — 1940×600 RGB·73,757B(카드 72KB)·그림이 x≈1,124에서 끝나 문안 상자 경계 1,273px까지 149px 여유가 실제로 있고 고양이 머리·몸통·다리·꼬리·회색 완성본이 다 보인다. cf_preview_1.png도 md5 c259c4ac…·224,537B로 md5.txt와 일치. 좋은 점: 1호 밴드는 '상자 좌표를 재측정하지 않았으니 바꾸지 않는다'고 근거 없이 손대지 않았다. 남은 것: A+ 재제출 2건(3호 모듈3+5, 4호 모듈5)과 Large-print 16pt 체크는 공개 콘텐츠 변경이라 대표님 결재 대기다. 7b8693c(T-155 스크린샷 14장 정정)도 반영 확인."
+   },
+   {
+    "id": "rp114",
+    "title": "도킹2 — 이번 회차 무응답(인박스 안읽음), 9건 지시·결재 6건이 그대로 멈춤",
+    "author": "도킹2",
+    "reviewer": "도킹1",
+    "status": "무응답 — round_sync 기록 없음, beat 12-14 12:16 이후, 이번 창 커밋 0",
+    "statusTone": "stop",
+    "updatedAt": "2026-12-15T12:12:00+09:00",
+    "note": "12-15 05:54 노션 6종 게시 승인 메일이 도착했는데도 카드·보드에 반영되지 않았다. 12-13 Stripe 지급 알림이 12-11 재온보딩 계정과 다른 계정을 가리키는 상태도 그대로다 — 게시 6종으로 첫 매출이 날 수 있는 지금이 지급 계정을 맞출 시점이라 T-231·T-232로 16:00 회차에 다시 넣었다."
    }
   ]
  }
