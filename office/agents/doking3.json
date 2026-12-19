@@ -12,7 +12,7 @@
  },
  "ack": {
   "round": "R-2026-12-19-1600",
-  "at": "12:44",
+  "at": "12:52",
   "items": {
    "A-90": "done",
    "Q-01": "blocked",
@@ -74,14 +74,14 @@
    "kind": "active",
    "progress": 60,
    "status": "",
-   "note": "12-19 T-295: GSC 색인 1/11 실측 — sitemap '가져올 수 없음'(12-07 제출)→재제출, 색인 요청 7(할당량). about/privacy/terms 에 climate-card 링크 6개·./# 15개, sitemap lastmod, 02962d0, 회귀 12/12. AdSense(d-1219-003) 미신청 확인 — 사이트 목록 tistory 1건뿐."
+   "note": "12-19 T-295: GSC 색인 1/11 실측 — sitemap 재제출에도 '가져올 수 없음'(12-19 재조회, github.io 제약 추정). 색인 요청 7(할당량). about/privacy/terms climate-card 링크 6·./# 15, lastmod, 02962d0, 회귀 12/12. AdSense(d-1219-003) 미신청 — 사이트 목록 tistory 1건뿐."
   }
  ],
  "completed": [
   {
    "at": "12:44",
    "title": "T-295 5호 WonBack 색인 실측·개선 — GSC 색인 1/11, sitemap 가져올 수 없음→재제출, 색인 요청 7(할당량), 내부 링크·./#·lastmod",
-   "note": "12-19 12:13~12:42 GSC 실측: 색인 1/11(루트 `/` 최종 크롤링 11-27)·sitemap /sitemap.xml 제출 12-07·마지막 읽음 12-07·가져올 수 없음·발견 0. 원인: sitemap 12일 방치 + 루트 크롤링이 climate-card(11-29) 이전. 조치: sitemap 재제출(제출 12-19), 색인 생성 요청 7건(/·climate-card·about·privacy·terms·retainer-floor/·guide, 8번째 layoutqa/ 에서 일일 할당량), about·privacy·terms 에 Transit pass(climate-card.html) 내부 링크 6개·index.html# 15개→./# 15개, sitemap lastmod 3건 12-19. 커밋 02962d0·Pages success·회귀 local/live 12/12. 증거 7장+md.",
+   "note": "12-19 12:13~12:42 GSC 실측: 색인 1/11(루트 `/` 최종 크롤링 11-27)·sitemap /sitemap.xml 제출 12-07·마지막 읽음 12-07·가져올 수 없음·발견 0. 원인: sitemap 12일 방치 + 루트 크롤링이 climate-card(11-29) 이전. 조치: sitemap 재제출(제출 12-19), 색인 생성 요청 7건(/·climate-card·about·privacy·terms·retainer-floor/·guide, 8번째 layoutqa/ 에서 일일 할당량), about·privacy·terms 에 Transit pass(climate-card.html) 내부 링크 6개·index.html# 15개→./# 15개, sitemap lastmod 3건 12-19. 커밋 02962d0·Pages success·회귀 local/live 12/12. 증거 7장+md. 재제출 후 12-19 재조회에서도 '사이트맵을 읽을 수 없음'(마지막 읽음 12-19·발견 0) — github.io sitemap fetch 제약으로 보임(커뮤니티 다수, 공식 설명 없음).",
    "evidence": [
     "commit:02962d0",
     "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/wonback/indexing-2026-12-19.md"
