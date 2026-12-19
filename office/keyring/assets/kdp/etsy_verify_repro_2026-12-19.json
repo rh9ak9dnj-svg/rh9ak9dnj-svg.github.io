@@ -1,0 +1,89 @@
+{
+ "schema": 1,
+ "title": "Etsy 리스팅 검사기 30검사 재실행 — T-298 (2026-12-19)",
+ "generated_at": "2026-12-19T12:25:00+09:00",
+ "generated_by": "도킹4",
+ "round": "R-2026-12-19-1600",
+ "summary": {
+  "drafts": 2,
+  "checks_per_draft": 15,
+  "checks_total": 30,
+  "violations": 0,
+  "exit_code_pass": 0,
+  "exit_code_failcase": 2,
+  "failcase_violations": 7,
+  "note": "12-19 재실행: 두 초안 전부 30검사 PASS(exit 0). 망친 사본(12-17 failcase)은 exit 2·7위반 그대로. 저장소 사본과 작업 사본 바이트 동일."
+ },
+ "checker": {
+  "repo_path": "office/keyring/assets/kdp/verify_etsy_listing.py",
+  "work_path": "kdp-project/tools/verify_etsy_listing.py",
+  "identical": true,
+  "bytes": 14930,
+  "md5": "b37814a06a865d41fabf621ccf4cbf7a"
+ },
+ "drafts": [
+  {
+   "path": "office/keyring/assets/kdp/Etsy_12종_리스팅_초안_2026-12-15.md",
+   "bytes": 14554,
+   "md5": "25f73100795ae678313eb8c13ce4cb20"
+  },
+  {
+   "path": "office/keyring/assets/kdp/Etsy_24종_리스팅_초안_2026-12-15.md",
+   "bytes": 17235,
+   "md5": "f715420d2653f5e761f941b0ab1dbebd"
+  }
+ ],
+ "results": [
+  {
+   "draft": "Etsy_12종_리스팅_초안_2026-12-15.md",
+   "price": 4.9,
+   "title_len": 131,
+   "tag_count": 13,
+   "first_sentence_len": 151,
+   "checks": 15,
+   "violations": 0,
+   "pass": true
+  },
+  {
+   "draft": "Etsy_24종_리스팅_초안_2026-12-15.md",
+   "price": 5.9,
+   "title_len": 131,
+   "tag_count": 13,
+   "first_sentence_len": 151,
+   "checks": 15,
+   "violations": 0,
+   "pass": true
+  }
+ ],
+ "changed_this_round": {
+  "asset": "office/keyring/assets/listing-12/03-repeat-preview.jpg",
+  "why": "이미지 속 패턴 라벨 `OVAL WAVE`가 초안 `THE 12 PATTERNS`·ZIP 파일명(`02_wave_scale.png`)의 `Wave Scale`과 달라 `WAVE SCALE`로 정정(픽셀 1곳). 같은 회차에 listing ZIP 재생성·초안 §0 리스팅 이미지 행 갱신.",
+  "before": {
+   "bytes": 528990,
+   "md5": "dfe14b50e8f447ac42e26307b1d1ea02"
+  },
+  "after": {
+   "path": "office/keyring/assets/listing-12/03-repeat-preview.jpg",
+   "bytes": 548600,
+   "md5": "6f28e52ab49bce505abeb3918515a340"
+  },
+  "listing_zip_before": {
+   "bytes": 2790500,
+   "md5": "17893d9bced9d71efb012d654348b27a"
+  },
+  "listing_zip_after": {
+   "path": "office/keyring/assets/listing-12/etsy-listing-images-12.zip",
+   "bytes": 2806680,
+   "md5": "15554bf5adc55053f1c57a7ab40fd572"
+  },
+  "listing_zip_entries": 8
+ },
+ "reproduce": {
+  "one_line": "cd repo-doking4 && python3 office/keyring/assets/kdp/verify_etsy_listing.py",
+  "one_line_with_output": "cd repo-doking4 && python3 office/keyring/assets/kdp/verify_etsy_listing.py --json office/keyring/assets/kdp/etsy_verify_result_2026-12-19.json --md office/keyring/assets/kdp/etsy_verify_result_2026-12-19.md",
+  "expected_output": "총 2장 · 검사 30개 · 위반 0개 / exit 0",
+  "failcase": "cd repo-doking4 && python3 office/keyring/assets/kdp/verify_etsy_listing.py office/keyring/assets/kdp/etsy_verify_failcase_2026-12-17.md → exit 2 · 15검사 중 7위반",
+  "result_json": "office/keyring/assets/kdp/etsy_verify_result_2026-12-19.json",
+  "result_md": "office/keyring/assets/kdp/etsy_verify_result_2026-12-19.md"
+ }
+}

@@ -6,28 +6,30 @@
  "role": "KDP 출판 · Creative Fabrica 다작",
  "color": "#62a02c",
  "beat": {
-  "at": "2026-12-19T10:08:19+09:00",
-  "round": "R-2026-12-19-1000",
+  "at": "2026-12-19T12:14:01+09:00",
+  "round": "R-2026-12-19-1600",
   "auth": "ok"
  },
- "mood": "12-19 10시 회차 — T-289: Gmail 12-18 13:28 KDP 게시 완료 메일 **2통**(1호 Word Search·4호 Kakuro 둘 다, 변경 사항 라이브) → Bookshelf 5권 모두 **Paperback Live**(4호 Updates in review 해제). 3호 공개 브레드크럼은 구 카테고리(Papercrafts) 그대로 — 72h 창 12-20 18:20까지. 1·4호 설명 끝 Large-print 1줄 라이브, 공개 Product details에 Large Print 행은 없음. 6호 상세·검색은 Amazon 'Check the box to continue' 사람 확인 차단(우회 안 함). T-290 Etsy: Gmail·NAVER·vault Etsy 메일·로그인 0건 → blocked. T-291 포토몬 결제 확인 메일 0건 → blocked. 증거 7장 Drive evidence_2026-12-19·md5 7/7. / 열린 결재: 4호 A+ 밴드 v3(rq-doking4-pa28), Etsy 샵 개설 이메일",
+ "mood": "12-19 16시 회차 — 대표님 승인(pa28·d-1219-014)으로 **4호 카쿠로 A+ 모듈3 밴드 v3 교체 제출 → 12:19 Approved·Published**(rev 1797650332241). T-297② 6호 Cut&Paste Edit title details에서 키워드 ④ `hand eye coordination activities` 저장 확인(읽기만), ③ KDP 제출→공개 반영 리드타임 표(메일 11~29분·신간 3h01m, 설명 ≤21h, 카테고리 68h 미반영→72h 창 12-20 18:20). T-298 Etsy 12종 1번 슬롯 최종본 — A안 실물컷 1번·B안 임시 순서·alt 10종·제목/태그/첫문장 3/3 일치·게시 체크리스트 5줄, `03-repeat-preview` 라벨 OVAL WAVE→WAVE SCALE 정정(zip md5 15554bf5), 검사기 30/30 PASS·exit 0. T-290 Etsy·T-291 포토몬 12-19 12:15까지 0건 → blocked 유지. 증거 13건 Drive·md5 13/13. / 열린 결재: CF 인증(Q-02)",
  "ack": {
-  "round": "R-2026-12-19-1000",
-  "at": "10:20",
+  "round": "R-2026-12-19-1600",
+  "at": "12:30",
   "items": {
    "A-90": "done",
-   "Q-01": "blocked",
+   "Q-01": "done",
    "Q-02": "blocked",
-   "T-289": "done",
    "T-290": "blocked",
-   "T-291": "blocked"
+   "T-291": "blocked",
+   "T-297": "in_progress",
+   "T-298": "done"
   },
   "blockedBy": {
-   "Q-01": "대표님 승인 — rq-doking4-pa28 4호 카쿠로 A+ 밴드 v3 교체 제출(승인 전 미제출, 라이브 상세페이지 변경)",
    "Q-02": "대표님(신분증·OTP) — CF 승인 후",
-   "T-290": "대표님 Etsy 계정 이메일 1건 — 12-19 10:15 Gmail·NAVER·vault 모두 Etsy 가입·확인 메일 0건",
-   "T-291": "대표님 결제 인증 — 포토몬 7,900원 결제 화면까지 완료, 12-19 10:15까지 결제·주문 확인 메일 0건"
-  }
+   "T-290": "대표님 Etsy 계정 이메일 1건 — 12-19 12:15 Gmail·NAVER·vault 모두 Etsy 가입·확인 메일 0건",
+   "T-291": "대표님 결제 인증 — 포토몬 7,900원 결제 화면까지 완료, 12-19 12:15까지 결제·주문 확인 메일 0건",
+   "T-297": "①만 남음 — 3호 카테고리 72h 창 12-20 18:20 종료 후 재확인(예약 `🔎-kdp-3호-카테고리-72h후-재확인` 12-20 18:30). ② 6호 키워드 Edit 확인·③ 리드타임 표는 12-19 완료"
+  },
+  "note": "12-19 16:00 회차. Q-01 승인(d-1219-014) → 4호 카쿠로 A+ 모듈3 밴드 v3(`kakuro_band_v3_1940x600.png`) 교체 제출, 12:19 Approved·Published(rev 1797650332241, 공개 재확인 대기). T-297②③ — 6호 키워드 ④ `hand eye coordination activities` Edit 화면 확인(읽기만), 제출→공개 반영 리드타임 표 작성; ①은 12-20 18:30 예약. T-298 — Etsy 12종 1번 슬롯 최종본(A안 실물 컷 1번·B안 임시 순서·alt 10종·문안 3/3 일치·체크리스트 5줄), `03-repeat-preview` 라벨 OVAL WAVE→WAVE SCALE 정정, 검사기 30/30 PASS·exit 0. T-290·T-291 12-19 12:15까지 메일 0건 → blocked 유지. 증거·문서 13건 Drive(evidence_2026-12-19·검수함 root 2건)·md5 13/13."
  },
  "current": [
   {
@@ -56,7 +58,7 @@
    "kind": "active",
    "progress": 65,
    "status": "",
-   "note": "CF 입점 신청 12-03 접수. **12-18 12:56:47 상태 확인 메일 발송 완료**(SENT·messageId 1a2874b94be87a61·스레드 1a2729aa20b718ee) → 12:58:13 자동 접수 회신(요청 1857105)·지원팀 답변 대기. 최종 CF 수신 12-03 22:52(15일째). 패키지 3종 완비."
+   "note": "CF 입점 신청 12-03 접수. 12-18 12:56:47 상태 확인 메일 발송 → 12:58:13 접수(요청 1857105) → **13:11 지원팀(Alex) 회신: 영업일 24시간 내 심사·결과 메일 통보**. 최종 CF 수신 12-03 22:52(15일째). 패키지 3종 완비."
   },
   {
    "title": "Book #1 — Scissor Skills (내부 3호) Live — ASIN B0HTZ9P3NM",
@@ -70,24 +72,56 @@
    "kind": "waiting",
    "progress": null,
    "status": "",
-   "note": "`Kakuro Extra Large Print` · 146쪽·$12.99/$4.31 · 12-06 Live. **12-18 13:28 게시 완료·변경 사항 라이브 메일**. 12-19 10:13 공개 상세 설명 1줄 라이브, Product details에 Large Print 행 없음. A+ 밴드 v3 결재 rq-doking4-pa28."
+   "note": "`Kakuro Extra Large Print` · 146쪽·$12.99/$4.31 · 12-06 Live. 12-18 13:28 Large-print 게시 완료 메일·12-19 10:13 설명 1줄 라이브. **12-19 12:19 A+ 모듈3 밴드 v3(57.0%) 교체 제출 Approved·Published(rev 1797650332241)** — 공개 상세 재확인 대기."
   },
   {
    "title": "도킹4 상시 (48시간 책·디자인 품질 점검)",
    "kind": "routine",
    "progress": null,
    "status": "",
-   "note": "12-17: Amazon 검색 실측·KDP 메타 3건 제출·밴드 v3 57.0%. 12-18: T-267 id 정정·T-268·T-279·T-273 CF 발송 확인·Q-03 Large-print 제출·Q-01 포토몬 결제 화면. 12-19: T-289 KDP 5권 Live·공개 상세 3장 실측·증거 7장."
+   "note": "12-17: 검색 실측·KDP 메타 3건·밴드 v3. 12-18: T-268·T-279·CF 발송·Q-03 Large-print·포토몬. 12-19: T-289 5권 Live·T-297 6호 키워드 Edit 확인·리드타임 표·T-298 Etsy 1번 슬롯 최종본·30/30 PASS·4호 A+ 밴드 v3 제출(12:19 Published)."
   },
   {
    "title": "도킹4 6호 (Etsy 디지털 패턴 12·24종)",
    "kind": "active",
    "progress": 62,
    "status": "",
-   "note": "12종·24종 배포 ZIP·초안·검사기 30검사 PASS. 12-18: 수수료표 변동 없음, Offsite Ads $10k 미만 옵트아웃 가능, Payoneer 1.2~4% 미확정(로그인 벽). **12-19 T-290 차단 유지** — Gmail·NAVER·vault Etsy 메일·로그인 0건(샵 개설 이메일 대기). **T-291 포토몬 결제 확인 메일 0건**."
+   "note": "12종·24종 배포 ZIP·초안·검사기 30검사 PASS. **12-19 12:15 T-290 blocked**(Gmail·NAVER·vault Etsy 0건)·**T-291 blocked**(포토몬 결제 메일 0건). T-298: 1번 슬롯 최종본(B안→A안 실물컷 1번)·alt 10종·`03-repeat-preview` 라벨 정정(ZIP 15554bf5)·체크리스트 5줄."
   }
  ],
  "completed": [
+  {
+   "at": "12-19 12:30",
+   "title": "T-298 완료 — Etsy 12종 1번 슬롯 최종본(A안 실물컷 1번·B안 임시 순서·alt 10종)·문안 3/3 대조·검사 30/30 PASS·체크리스트 5줄",
+   "note": "① 순서: A안 최종=1번 실물 컷(신규, 활자 합성)+2~9번 B안 8장+10번 질감 접사 / 지금 게시할 B안 임시=1번 00-hero-labeled→8번 07-download-details, 9·10 비움. 교체 스텝·촬영 기준(자연광·2000×2000·문구 합성). ② 대조: 제목 131/140자·태그 13개(최장 18자)·첫 문장 151/160자 초안↔확정값 3/3 일치. alt 10슬롯 신규 확정(최장 212자). 불일치 1건 발견·수정: 03-repeat-preview.jpg 라벨 OVAL WAVE→WAVE SCALE(초안 `02 Wave Scale`·ZIP 02_wave_scale.png) 528,990B/dfe14b50→548,600B/6f28e52a, listing zip 2,790,500/17893d9b→2,806,680/15554bf5(8항목), 초안 §0 갱신. ③ verify_etsy_listing.py 재실행 30검사·위반 0·exit 0(failcase exit 2·7위반 유지), 결과 json/md·repro json. ④ 체크리스트 5줄(게시→D0~D7: Views·Visits·Favorites·전환·Orders/Revenue). 12종 전체·24종 게시 금지.",
+   "evidence": [
+    "drive:1BJN96Mw5-2WqAA8ZqXAnOFBws95kAeTZ",
+    "drive:1z6Djf8XYvsuycMLz2VtZqWMc3WrRfuTa",
+    "drive:1GFWkXlvimCgcOH6DvGUEpGEc9lWtHlJn",
+    "data:office/keyring/assets/kdp/Etsy_12종_1번슬롯_최종본_2026-12-19.md"
+   ]
+  },
+  {
+   "at": "12-19 12:30",
+   "title": "T-297②③ 완료 — 6호 Cut&Paste 키워드 Edit 화면 확인 · KDP 제출→공개 반영 리드타임 표 (① 12-20 18:30 예약)",
+   "note": "② KDP Bookshelf → 6호 B0HV3MCJX5 → Edit paperback details(…/paperback/66E1PNZMQDF/details) 12-19 12:16 실측: 키워드 ④ `hand eye coordination activities` 저장·반영 확인(12-17 18:19 제출분), Categories 3/3칸, Large-print 체크 해제. 수정·Publish 0(읽기만). 증거 2장(A-98: 표시 이름 0). ③ 리드타임 표: 제출→published 메일 11~29분(신간 Book#3 3h01m), 설명 1줄 ≤21h13m(12-18 13:00→12-19 10:13), 카테고리 68h 미반영→72h 창(12-20 18:20), A+ 승인 수십분~1h·공개 ≤21h, A+ 밴드 v3는 12:19 Approved·Published. 다음 책 기준 8규칙. ①은 예약 `🔎-kdp-3호-카테고리-72h후-재확인`(12-20 18:30).",
+   "evidence": [
+    "drive:1Zl30wMfEg7s0uucLyelYCr_bG9M6kamx",
+    "drive:1vdIjOMc4zqanwDr25V03YjyZ_obQjhhu",
+    "drive:1Bmnnwoh659PhN0DSe2OYXbI7bWBg4EL7",
+    "data:office/keyring/assets/kdp/KDP_제출_공개반영_리드타임_2026-12-19.md"
+   ]
+  },
+  {
+   "at": "12-19 12:20",
+   "title": "Q-01 승인 실행 — 4호 카쿠로 A+ 모듈3 밴드 v3 교체 제출(대표님 d-1219-014) → 12:19 Approved·Published",
+   "note": "A+ Content Manager `Kakuro Extra Large Print - B0HTZYS3YX - 5 modules (2026-12-07)` → Edit → 모듈1(Standard Image Header With Text) 이미지 교체: `kakuro_band_v3_1940x600.png`(110,281B·md5 67f985464f24, 0.56 안전폭·57.0%) 업로드(1940×600), alt 기존 문구 유지 → Next: Apply ASINs(B0HTZYS3YX 1건) → Submit for approval. 배너 'successfully submitted for approval' → 12:19 Approved·Published(rev 1797650332241). 공개 상세 밴드 재확인은 다음 회차(권당 1회). 증거 2장. requests 에서 rq-doking4-pa28 제거(A-96).",
+   "evidence": [
+    "drive:1EZlzIHHqwHCB628LqosDmAPpUDabmpt-",
+    "drive:1r3AgYW2MotoLvZ5mJrmMPYwRniMOfKkk",
+    "commit:af7b02f"
+   ]
+  },
   {
    "at": "12-19 10:20",
    "title": "T-289 완료 — KDP 5권 Live·4호 Large-print 게시 완료 메일 확인, 공개 상세 3장 실측·증거 7장 Drive",
@@ -182,46 +216,6 @@
     "drive:1MHYUaEm2pyYsnGDwvtASqsB5vU1xjED",
     "data:office/keyring/assets/kdp/2026-12-17_48h_품질업데이트_도킹4.md"
    ]
-  },
-  {
-   "at": "12-17 18:21",
-   "title": "4호 카쿠로 A+ 오버레이 밴드 재렌더 — 안전 여유 4px→58px(59.8%→57.0%)",
-   "note": "근거: `aplus_band_check.py` 실측 내용 bbox x 1.4~59.8%로 게이트 60%까지 4px, 라이브 오버레이 상자(4호 실측 x 65.6~92.8%)까지 5.8%뿐. `kakuro/tools/make_aplus.py` 밴드 안전폭 0.60→0.56 + 넘침 시 비율 축소 루프 + 970×300 프리뷰 산출 추가, 이전 밴드는 archive 보존. 결과 bbox 1.44~57.01%(게이트 58px·상자 166px 여유), md5 67f985464f24…(1940×600·110,281B)·970×300 9c85062c6e8c…, 게이트 exit 0, 970×300 육안에서 두 격자 온전. A+ 교체 제출은 결재 대기(Drive `12asQzOKCygS49LqhIPxl0IkQ6qyPXPkC`).",
-   "evidence": [
-    "drive:1n8ZDextA1VUlf5wcFaW6eHiyx5HYozCh",
-    "drive:1MHYUaEm2pyYsnGDwvtASqsB5vU1xjED",
-    "data:kdp-project/evidence/2026-12-17_48h/kakuro_band_v3_970x300.png"
-   ]
-  },
-  {
-   "at": "12-17 18:21",
-   "title": "KDP 노출 메타 3건 실제 제출 · 공개 검색 실측 2건으로 낮 결론 정정",
-   "note": "① 검색 실측(18:39·18:41, amazon.com 정상): `kakuro extra large print` → 4호 1페이지 유기 2번째(`Previously viewed` 개인화 가능 · 색인은 확인), `cut and paste activity book for kids ages 3-5` → 6호 1페이지 유기 없음(상위는 제목에 검색어를 촘촘히 넣은 경쟁작) → '노출 병목'을 '활동책 경쟁 검색어 순위'로 정정. ② 4호 키워드 3칸 교체(`for adults and seniors`→`logic puzzle books for adults`, `easy to medium to hard`→`brain teasers for seniors`, `quiet afternoon for retirees`→`solutions at the back`) 18:28 제출. ③ 6호 키워드 1칸 `fine motor skills workbook`→`hand eye coordination activities`(3호 `fine motor skills activities`와 중복 해소) 18:46 제출. ④ 3호 카테고리 2→3칸(`Activity Books › General`) 18:20 제출. 3건 모두 `Live·Updates in review` 확인, 가격·본문·표지 무변경. ⑤ 낮 표의 카테고리 빈칸 3건(3호·6호·7호) 확정 기입.",
-   "evidence": [
-    "data:office/keyring/assets/kdp/2026-12-17_48h_품질업데이트_도킹4.md",
-    "data:office/keyring/assets/kdp/KDP_5권_판매_BSR_리뷰_2026-12-17.md",
-    "drive:1TjYZZqkDEbLTfDoxViBauYARsasqjeDp"
-   ]
-  },
-  {
-   "at": "12-17 12:36",
-   "title": "T-265③ Etsy 12종 B안 — 실물 컷 없이 게시하는 이미지 슬롯 패키지 확정",
-   "note": "목업/라벨 컷 `00-hero-labeled.jpg`(2,000×2,000·264,203B·md5 e6f3a6002d6b)을 1번으로 두고 1~8번 8장으로 게시 완결, 9·10번은 A안(실물컷) 자리로 비움. 12종 8장·24종 9장 전량 2,000×2,000 실측(바이트·md5 표), contact-sheet(1066×1710)는 슬롯 제외. 배포/리스팅 ZIP은 변경 0(2,790,500B·md5 17893d9b / 3,245,097B·md5 3e4ed732)라 검사기 값 그대로. A안 전환 절차(9·10만 채우고 1번 교체 금지)와 게시 당일 체크리스트 10항 포함. 문서 8,099B.",
-   "evidence": [
-    "drive:138PfJW1TxYvtNKgBTrsuoH11wUB9Khj1",
-    "data:office/keyring/assets/kdp/Etsy_12종_B안_슬롯구성_및_게시패키지_2026-12-17.md",
-    "commit:fdfc91b"
-   ]
-  },
-  {
-   "at": "12-17 12:36",
-   "title": "T-265② 무료 노출 2건 — KDP 키워드 6칸 변경(3권 제출)·A+ 비교표 5/5 내부링크 정상",
-   "note": "① 키워드 7칸 전수 점검(5권): 자매 책 머리 검색어 중복·자기 부제 중복 칸을 걷어내 3권 6칸 변경 — Scissor `cut and paste activity book`→`cutting activities for toddlers`, Paste `scissor skills preschool workbook`→`preschool busy book`·`one sided activity book`→`toddler craft activities`, Mazes `cut out activity book for kids`→`logic puzzles for kids ages 4-7`·`scissor skills workbook ages 4-7`→`screen free activity book`·`fine motor skills practice`→`brain teaser book for kids`. Word Search·Kakuro는 유지(Kakuro 3칸 제안안은 문서에 기록). 3권은 `Publish`까지 완료해 Bookshelf `Live · Updates in review`(12:27). ② A+ 5개 콘텐츠 전부 5칸 비교표에 5권 ASIN 링크(`?ref=emc_b_5_mob_i`)·Add to Cart 확인 → 부족 0·보완 없음. 1호 상세페이지에서 비교표 라이브 노출도 확인. Amazon 검색 순위·자동완성은 봇 차단(사람 확인 페이지)으로 미실시 — 차단 페이지는 그대로 두고 우회하지 않았다.",
-   "evidence": [
-    "data:office/keyring/assets/kdp/KDP_5권_판매_BSR_리뷰_2026-12-17.md",
-    "data:office/keyring/assets/kdp/evidence_2026-12-17/amazon_1ho_aplus_chart.png",
-    "commit:fdfc91b"
-   ]
   }
  ],
  "improve": [
@@ -230,19 +224,6 @@
   "Etsy 순액은 유입경로별(검색 0.87 / 광고 0.72)로 따로 적는다"
  ],
  "requests": [
-  {
-   "id": "rq-doking4-pa28",
-   "title": "4호 카쿠로 A+ 모듈3 밴드 v3 교체 제출 승인",
-   "ask": "12-07 v2 밴드는 내용이 x 59.8%까지 차 게이트 한계(60%)까지 4px이었습니다. 0.56 안전폭으로 재렌더해 57.0%(게이트 58px·라이브 오버레이 상자까지 166px 여유)로 만들고 970×300 확인본까지 준비했습니다. A+ 모듈3 이미지만 교체 제출하면 되고, 라이브 상세페이지 변경이라 승인 전에는 제출하지 않았습니다.",
-   "due": "12-19",
-   "urgency": "보통",
-   "from": "handoff:12-17-48h",
-   "evidence": [
-    "drive:1n8ZDextA1VUlf5wcFaW6eHiyx5HYozCh",
-    "drive:1MHYUaEm2pyYsnGDwvtASqsB5vU1xjED",
-    "data:office/keyring/assets/kdp/2026-12-17_48h_품질업데이트_도킹4.md"
-   ]
-  },
   {
    "id": "rq-doking4-pa07",
    "title": "Creative Fabrica 계정 인증 (신분증·휴대폰 OTP)",
@@ -256,6 +237,72 @@
   }
  ],
  "delivered": [
+  {
+   "at": "12-19 12:30",
+   "drive": "evidence_2026-12-19/kdp_6ho_edit_title_2026-12-19.png",
+   "bytes": 78943,
+   "id": "1vdIjOMc4zqanwDr25V03YjyZ_obQjhhu"
+  },
+  {
+   "at": "12-19 12:30",
+   "drive": "evidence_2026-12-19/kdp_6ho_edit_keywords_2026-12-19.png",
+   "bytes": 101021,
+   "id": "1Bmnnwoh659PhN0DSe2OYXbI7bWBg4EL7"
+  },
+  {
+   "at": "12-19 12:30",
+   "drive": "evidence_2026-12-19/kdp_aplus_kakuro_v3_submitted_2026-12-19.png",
+   "bytes": 81269,
+   "id": "1EZlzIHHqwHCB628LqosDmAPpUDabmpt-"
+  },
+  {
+   "at": "12-19 12:30",
+   "drive": "evidence_2026-12-19/kdp_aplus_kakuro_v3_published_2026-12-19.png",
+   "bytes": 83410,
+   "id": "1r3AgYW2MotoLvZ5mJrmMPYwRniMOfKkk"
+  },
+  {
+   "at": "12-19 12:30",
+   "drive": "evidence_2026-12-19/etsy_repeat_label_before_2026-12-19.png",
+   "bytes": 7909,
+   "id": "19ncEfWfvcuQi8fRQLNQhj0aDbput6iF0"
+  },
+  {
+   "at": "12-19 12:30",
+   "drive": "evidence_2026-12-19/etsy_repeat_label_after_2026-12-19.png",
+   "bytes": 9154,
+   "id": "14Wy_JzvEILrP1TkaAzw9GUJuXjBs9E79"
+  },
+  {
+   "at": "12-19 12:30",
+   "drive": "evidence_2026-12-19/etsy_verify_result_2026-12-19.json",
+   "bytes": 4835,
+   "id": "1z6Djf8XYvsuycMLz2VtZqWMc3WrRfuTa"
+  },
+  {
+   "at": "12-19 12:30",
+   "drive": "evidence_2026-12-19/etsy_verify_result_2026-12-19.md",
+   "bytes": 4302,
+   "id": "10y5rOJ9HXG8QXRplnJTDwQwo04PdlYlA"
+  },
+  {
+   "at": "12-19 12:30",
+   "drive": "evidence_2026-12-19/etsy_verify_repro_2026-12-19.json",
+   "bytes": 3204,
+   "id": "1GFWkXlvimCgcOH6DvGUEpGEc9lWtHlJn"
+  },
+  {
+   "at": "12-19 12:30",
+   "drive": "KDP_제출_공개반영_리드타임_2026-12-19.md",
+   "bytes": 14559,
+   "id": "1Zl30wMfEg7s0uucLyelYCr_bG9M6kamx"
+  },
+  {
+   "at": "12-19 12:30",
+   "drive": "Etsy_12종_1번슬롯_최종본_2026-12-19.md",
+   "bytes": 21401,
+   "id": "1BJN96Mw5-2WqAA8ZqXAnOFBws95kAeTZ"
+  },
   {
    "at": "12-19 10:20",
    "drive": "evidence_2026-12-19/kdp_bookshelf_status_2026-12-19.png",
@@ -309,72 +356,6 @@
    "drive": "evidence_2026-12-18/kdp_4ho_description_line_2026-12-18.png",
    "bytes": 83455,
    "id": "1jDaEokQ90xlaczvO6KLmRTQCo0tLBV8u"
-  },
-  {
-   "at": "12-18 13:10",
-   "drive": "evidence_2026-12-18/kdp_4ho_kakuro_updates_in_review_2026-12-18.png",
-   "bytes": 96703,
-   "id": "1kN6EhKQ_oQyQjikZnzaVmFQrS1dlsowC"
-  },
-  {
-   "at": "12-18 13:10",
-   "drive": "evidence_2026-12-18/kdp_1ho_largeprint_checked_2026-12-18.png",
-   "bytes": 105821,
-   "id": "1JYUNXA394pK1IAPdpnLmO5VkcbqRf5uX"
-  },
-  {
-   "at": "12-18 13:10",
-   "drive": "evidence_2026-12-18/kdp_1ho_description_line_2026-12-18.png",
-   "bytes": 84963,
-   "id": "1yBcPphzQEJKmGa3W7gPIQ28xg5IQxwNZ"
-  },
-  {
-   "at": "12-18 13:10",
-   "drive": "evidence_2026-12-18/kdp_1ho_submitted_dialog_2026-12-18.png",
-   "bytes": 142870,
-   "id": "1QLCOwDODe-fQzuhKY_fRtI-la--PXn-r"
-  },
-  {
-   "at": "12-18 13:10",
-   "drive": "evidence_2026-12-18/kdp_1ho_4ho_both_updates_in_review_2026-12-18.png",
-   "bytes": 88822,
-   "id": "11e24X0kmKcjfeE4llSuYUWtUOj8acfEs"
-  },
-  {
-   "at": "12-18 13:10",
-   "drive": "evidence_2026-12-18/photomon_cart_7900_2026-12-18.png",
-   "bytes": 101740,
-   "id": "1sHN6SKsSZK2VQkmQ-NWDGuYQbApXiB74"
-  },
-  {
-   "at": "12-18 13:10",
-   "drive": "evidence_2026-12-18/photomon_orderpay_payment_2026-12-18.png",
-   "bytes": 141491,
-   "id": "1lXdoyEywyx1FSYqheS-m3acCRHCg9rPp"
-  },
-  {
-   "at": "12-18 13:10",
-   "drive": "evidence_2026-12-18/photomon_orderpay_filled_masked_2026-12-18.png",
-   "bytes": 129435,
-   "id": "1GH3vvx5lat7lcFcH7TsmH5IzrIIqd7Qz"
-  },
-  {
-   "at": "12-18 12:30",
-   "drive": "2026-12-17_48h_품질업데이트_도킹4.md",
-   "bytes": 18095,
-   "id": "1TjYZZqkDEbLTfDoxViBauYARsasqjeDp"
-  },
-  {
-   "at": "12-18 12:30",
-   "drive": "evidence_2026-12-18/kdp_bookshelf_status_2026-12-18.png",
-   "bytes": 400881,
-   "id": "1hyaieQltLc6bLaeMeK1EYNWs42wdKkrV"
-  },
-  {
-   "at": "12-18 12:30",
-   "drive": "evidence_2026-12-18/kdp_4ho_kakuro_details_keywords_2026-12-18.png",
-   "bytes": 95948,
-   "id": "1UhAgNlr9yFgmvPyFYcvsibYyMamSJ8wN"
   }
  ],
  "ui": {

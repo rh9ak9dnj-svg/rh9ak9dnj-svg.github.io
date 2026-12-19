@@ -3,7 +3,7 @@
  "month": "2026-12",
  "kind": "archive",
  "note": "12-09 신규 구조 전환 때 상한을 넘은 항목을 원문 그대로 옮겨 두었다. 화면은 읽지 않고, 12:00 컴팩션 때만 채운다. 원본 파일은 브랜치 archive/legacy-2026-12-09 와 git 이력에 그대로 있다.",
- "movedAt": "2026-12-15T10:21:00+09:00",
+ "movedAt": "2026-12-19T12:30:00+09:00",
  "pickle": {
   "highlights": [
    {
@@ -2468,6 +2468,46 @@
      "evidence": [
       "data:office/keyring/assets/kdp/CF_입점심사_상태확인_메일초안_2026-12-11.md",
       "commit:9d09d2e"
+     ]
+    },
+    {
+     "at": "12-17 18:21",
+     "title": "4호 카쿠로 A+ 오버레이 밴드 재렌더 — 안전 여유 4px→58px(59.8%→57.0%)",
+     "note": "근거: `aplus_band_check.py` 실측 내용 bbox x 1.4~59.8%로 게이트 60%까지 4px, 라이브 오버레이 상자(4호 실측 x 65.6~92.8%)까지 5.8%뿐. `kakuro/tools/make_aplus.py` 밴드 안전폭 0.60→0.56 + 넘침 시 비율 축소 루프 + 970×300 프리뷰 산출 추가, 이전 밴드는 archive 보존. 결과 bbox 1.44~57.01%(게이트 58px·상자 166px 여유), md5 67f985464f24…(1940×600·110,281B)·970×300 9c85062c6e8c…, 게이트 exit 0, 970×300 육안에서 두 격자 온전. A+ 교체 제출은 결재 대기(Drive `12asQzOKCygS49LqhIPxl0IkQ6qyPXPkC`).",
+     "evidence": [
+      "drive:1n8ZDextA1VUlf5wcFaW6eHiyx5HYozCh",
+      "drive:1MHYUaEm2pyYsnGDwvtASqsB5vU1xjED",
+      "data:kdp-project/evidence/2026-12-17_48h/kakuro_band_v3_970x300.png"
+     ]
+    },
+    {
+     "at": "12-17 18:21",
+     "title": "KDP 노출 메타 3건 실제 제출 · 공개 검색 실측 2건으로 낮 결론 정정",
+     "note": "① 검색 실측(18:39·18:41, amazon.com 정상): `kakuro extra large print` → 4호 1페이지 유기 2번째(`Previously viewed` 개인화 가능 · 색인은 확인), `cut and paste activity book for kids ages 3-5` → 6호 1페이지 유기 없음(상위는 제목에 검색어를 촘촘히 넣은 경쟁작) → '노출 병목'을 '활동책 경쟁 검색어 순위'로 정정. ② 4호 키워드 3칸 교체(`for adults and seniors`→`logic puzzle books for adults`, `easy to medium to hard`→`brain teasers for seniors`, `quiet afternoon for retirees`→`solutions at the back`) 18:28 제출. ③ 6호 키워드 1칸 `fine motor skills workbook`→`hand eye coordination activities`(3호 `fine motor skills activities`와 중복 해소) 18:46 제출. ④ 3호 카테고리 2→3칸(`Activity Books › General`) 18:20 제출. 3건 모두 `Live·Updates in review` 확인, 가격·본문·표지 무변경. ⑤ 낮 표의 카테고리 빈칸 3건(3호·6호·7호) 확정 기입.",
+     "evidence": [
+      "data:office/keyring/assets/kdp/2026-12-17_48h_품질업데이트_도킹4.md",
+      "data:office/keyring/assets/kdp/KDP_5권_판매_BSR_리뷰_2026-12-17.md",
+      "drive:1TjYZZqkDEbLTfDoxViBauYARsasqjeDp"
+     ]
+    },
+    {
+     "at": "12-17 12:36",
+     "title": "T-265③ Etsy 12종 B안 — 실물 컷 없이 게시하는 이미지 슬롯 패키지 확정",
+     "note": "목업/라벨 컷 `00-hero-labeled.jpg`(2,000×2,000·264,203B·md5 e6f3a6002d6b)을 1번으로 두고 1~8번 8장으로 게시 완결, 9·10번은 A안(실물컷) 자리로 비움. 12종 8장·24종 9장 전량 2,000×2,000 실측(바이트·md5 표), contact-sheet(1066×1710)는 슬롯 제외. 배포/리스팅 ZIP은 변경 0(2,790,500B·md5 17893d9b / 3,245,097B·md5 3e4ed732)라 검사기 값 그대로. A안 전환 절차(9·10만 채우고 1번 교체 금지)와 게시 당일 체크리스트 10항 포함. 문서 8,099B.",
+     "evidence": [
+      "drive:138PfJW1TxYvtNKgBTrsuoH11wUB9Khj1",
+      "data:office/keyring/assets/kdp/Etsy_12종_B안_슬롯구성_및_게시패키지_2026-12-17.md",
+      "commit:fdfc91b"
+     ]
+    },
+    {
+     "at": "12-17 12:36",
+     "title": "T-265② 무료 노출 2건 — KDP 키워드 6칸 변경(3권 제출)·A+ 비교표 5/5 내부링크 정상",
+     "note": "① 키워드 7칸 전수 점검(5권): 자매 책 머리 검색어 중복·자기 부제 중복 칸을 걷어내 3권 6칸 변경 — Scissor `cut and paste activity book`→`cutting activities for toddlers`, Paste `scissor skills preschool workbook`→`preschool busy book`·`one sided activity book`→`toddler craft activities`, Mazes `cut out activity book for kids`→`logic puzzles for kids ages 4-7`·`scissor skills workbook ages 4-7`→`screen free activity book`·`fine motor skills practice`→`brain teaser book for kids`. Word Search·Kakuro는 유지(Kakuro 3칸 제안안은 문서에 기록). 3권은 `Publish`까지 완료해 Bookshelf `Live · Updates in review`(12:27). ② A+ 5개 콘텐츠 전부 5칸 비교표에 5권 ASIN 링크(`?ref=emc_b_5_mob_i`)·Add to Cart 확인 → 부족 0·보완 없음. 1호 상세페이지에서 비교표 라이브 노출도 확인. Amazon 검색 순위·자동완성은 봇 차단(사람 확인 페이지)으로 미실시 — 차단 페이지는 그대로 두고 우회하지 않았다.",
+     "evidence": [
+      "data:office/keyring/assets/kdp/KDP_5권_판매_BSR_리뷰_2026-12-17.md",
+      "data:office/keyring/assets/kdp/evidence_2026-12-17/amazon_1ho_aplus_chart.png",
+      "commit:fdfc91b"
      ]
     }
    ]
