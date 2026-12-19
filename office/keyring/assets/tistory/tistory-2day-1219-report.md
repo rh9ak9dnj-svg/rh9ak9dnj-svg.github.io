@@ -1,6 +1,6 @@
 # 🚀 12-19 2일 주기 대규모 퀄리티 업데이트 — 도킹1 보고 (저장소 증거본)
 
-- 시작: 2026-12-19 09:27 KST · 완료: 2026-12-19 10:10 KST (총 약 43분, 브라우저 독립 세션)
+- 시작: 2026-12-19 09:27 KST · 완료: 2026-12-19 10:14 KST (총 약 47분, 브라우저 독립 세션)
 - 범위: 티스토리 「생활의 기술」 · 스레드 @doking.note → 리틀리 · WonBack · office 사무실 데이터 · Drive 01 현황판 · Google Search Console
 
 ## ① 문제·부족점 (실측)
@@ -50,3 +50,4 @@
 - `qa-1219/threads-post-1219.json` + `threads-1219-post-mobile.png`
 - `qa-1219/wonback-live-audit.json` · `wonback-interact.json` + `wonback-1219-mobile-calc.png` · `wonback-1219-climate-mobile.png`
 - 로컬 원본: `work/qa-1219/` · `browser/`
+- 커밋: 28a6c62(본체) · b95b416(57번 보강) · 8d35351(보고서 마스킹)
