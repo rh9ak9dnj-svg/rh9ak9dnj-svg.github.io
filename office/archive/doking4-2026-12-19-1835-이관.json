@@ -1,0 +1,25 @@
+{
+ "moved_at": "2026-12-19 18:35",
+ "from": "completed(12건 상한)",
+ "items": [
+  {
+   "at": "12-18 12:30",
+   "title": "T-273 CF 메일 상태 정정 — 보낸편지함 0건·초안만(12-14 12:31 생성, 미발송), 초안 삭제 보류",
+   "note": "gog 실측: `in:sent newer_than:14d` 2건(12-12 독서퀴즈·12-08 Payoneer 답장)뿐 — CF 발신 0건. 제목·수신 검색 모두 초안 1건(label DRAFT, internalDate 12-14 12:31:06)뿐 → 12-14 12:31은 발송이 아니라 초안 생성 시각. 이력상 발송 승인 카드 무응답으로 미발송(12-15 T-227도 80분+45분 무응답). 삭제하면 승인된 유일 사본 유실이라 초안 보존·메인 확인 요청. 48h 보고·notes·카드 표기를 '받은 0 · 보낸 0(초안 12-14 12:31 생성, 미발송)'으로 정정, Drive 사본 교체·md5 일치.",
+   "evidence": [
+    "drive:1TjYZZqkDEbLTfDoxViBauYARsasqjeDp",
+    "data:office/keyring/assets/kdp/2026-12-17_48h_품질업데이트_도킹4.md"
+   ]
+  },
+  {
+   "at": "12-18 12:30",
+   "title": "T-267 결재 id 재사용 정정 — A+ 밴드 v3를 rq-doking4-pa28로 재상정, 닫힌 id 3건 제거",
+   "note": "요청 목록에서 12-14 결정이 붙은 `rq-doking4-pa20`(CF 표기, d-1214-002)·`rq-doking4-pa02`(d-1214-006)·`rq-doking4-pa19`(d-1214-003) 제거. 4호 카쿠로 A+ 모듈3 밴드 v3 교체 제출 승인은 새 id `rq-doking4-pa28`(due 12-19)로 재상정 — evidence에 밴드 v3 Drive 2건과 12-17 48h 보고 포함. requests 6→4건(pa28·etsy-print·pa07·pa18).",
+   "evidence": [
+    "drive:1n8ZDextA1VUlf5wcFaW6eHiyx5HYozCh",
+    "drive:1MHYUaEm2pyYsnGDwvtASqsB5vU1xjED",
+    "data:office/keyring/assets/kdp/2026-12-17_48h_품질업데이트_도킹4.md"
+   ]
+  }
+ ]
+}

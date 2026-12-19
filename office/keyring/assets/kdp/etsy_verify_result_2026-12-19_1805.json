@@ -1,0 +1,238 @@
+{
+ "drafts": [
+  {
+   "draft": "/workspace/repo-doking4/office/keyring/assets/kdp/Etsy_12종_리스팅_초안_2026-12-15.md",
+   "price": 4.9,
+   "title_len": 131,
+   "tag_count": 13,
+   "first_sentence_len": 151,
+   "checks": [
+    {
+     "check": "제목 길이 ≤ 140자",
+     "ok": true,
+     "detail": "131자 (여유 9자) — Geometric Digital Paper, 12 Seamless Patterns, 12x12 inch 300 DPI PNG, Scrapbook Paper, Junk Journal, Card Making, Instant Download"
+    },
+    {
+     "check": "태그 개수 = 13",
+     "ok": true,
+     "detail": "13개"
+    },
+    {
+     "check": "태그 길이 ≤ 20자",
+     "ok": true,
+     "detail": "최장 18자 `digital paper pack`"
+    },
+    {
+     "check": "태그 중복 0",
+     "ok": true,
+     "detail": "중복 0개"
+    },
+    {
+     "check": "첫 문장 ≤ 160자",
+     "ok": true,
+     "detail": "151자 (여유 9자)"
+    },
+    {
+     "check": "가격 ∈ {$4.90, $5.90}",
+     "ok": true,
+     "detail": "$4.90"
+    },
+    {
+     "check": "수수료식 P×0.87−0.50 표기",
+     "ok": true,
+     "detail": "검색·직접 유입"
+    },
+    {
+     "check": "수수료식 P×0.72−0.50 표기",
+     "ok": true,
+     "detail": "Offsite Ads 15% 유입"
+    },
+    {
+     "check": "검색 유입 순액 = $3.763",
+     "ok": true,
+     "detail": "계산 3.763 · 초안에 $3.763 있음"
+    },
+    {
+     "check": "광고 유입 순액 = $3.028",
+     "ok": true,
+     "detail": "계산 3.028 · 초안에 $3.028 있음"
+    },
+    {
+     "check": "배포 ZIP 존재",
+     "ok": true,
+     "detail": "GeometricDigitalPaper_12SeamlessPatterns_12x12_300dpi_PNG.zip → /workspace/repo-doking4/office/keyring/assets/patterns-12/GeometricDigitalPaper_12SeamlessPatterns_12x12_300dpi_PNG.zip"
+    },
+    {
+     "check": "배포 ZIP 바이트",
+     "ok": true,
+     "detail": "실물 678666 B · 초안 678666 B"
+    },
+    {
+     "check": "배포 ZIP md5",
+     "ok": true,
+     "detail": "실물 4ad01886fa907cae75e3039161263132 · 초안 4ad01886fa907cae75e3039161263132"
+    },
+    {
+     "check": "배포 ZIP testzip",
+     "ok": true,
+     "detail": "손상 없음"
+    },
+    {
+     "check": "배포 ZIP 항목 수",
+     "ok": true,
+     "detail": "실물 14 · 초안 14"
+    },
+    {
+     "check": "제목 세트 수 = ZIP PNG 수",
+     "ok": true,
+     "detail": "제목 12 · ZIP PNG 12"
+    },
+    {
+     "check": "첫 문장 세트 수 = ZIP PNG 수",
+     "ok": true,
+     "detail": "첫 문장 12 · ZIP PNG 12"
+    },
+    {
+     "check": "리스팅 이미지 전량 2000×2000 JPEG",
+     "ok": true,
+     "detail": "8장 확인"
+    },
+    {
+     "check": "리스팅 ZIP = 폴더 파일 일치",
+     "ok": true,
+     "detail": "8항목"
+    },
+    {
+     "check": "최종본 alt 10슬롯",
+     "ok": true,
+     "detail": "10행 · 최장 212자"
+    }
+   ],
+   "extra": [
+    {
+     "ok": true,
+     "detail": "etsy-listing-images-12.zip · 2806680 B · md5 15554bf5 · 8항목"
+    }
+   ],
+   "pass": true
+  },
+  {
+   "draft": "/workspace/repo-doking4/office/keyring/assets/kdp/Etsy_24종_리스팅_초안_2026-12-15.md",
+   "price": 5.9,
+   "title_len": 131,
+   "tag_count": 13,
+   "first_sentence_len": 151,
+   "checks": [
+    {
+     "check": "제목 길이 ≤ 140자",
+     "ok": true,
+     "detail": "131자 (여유 9자) — Geometric Digital Paper, 24 Seamless Patterns, 12x12 inch 300 DPI PNG, Scrapbook Paper, Junk Journal, Card Making, Instant Download"
+    },
+    {
+     "check": "태그 개수 = 13",
+     "ok": true,
+     "detail": "13개"
+    },
+    {
+     "check": "태그 길이 ≤ 20자",
+     "ok": true,
+     "detail": "최장 16자 `seamless pattern`"
+    },
+    {
+     "check": "태그 중복 0",
+     "ok": true,
+     "detail": "중복 0개"
+    },
+    {
+     "check": "첫 문장 ≤ 160자",
+     "ok": true,
+     "detail": "151자 (여유 9자)"
+    },
+    {
+     "check": "가격 ∈ {$4.90, $5.90}",
+     "ok": true,
+     "detail": "$5.90"
+    },
+    {
+     "check": "수수료식 P×0.87−0.50 표기",
+     "ok": true,
+     "detail": "검색·직접 유입"
+    },
+    {
+     "check": "수수료식 P×0.72−0.50 표기",
+     "ok": true,
+     "detail": "Offsite Ads 15% 유입"
+    },
+    {
+     "check": "검색 유입 순액 = $4.633",
+     "ok": true,
+     "detail": "계산 4.633 · 초안에 $4.633 있음"
+    },
+    {
+     "check": "광고 유입 순액 = $3.748",
+     "ok": true,
+     "detail": "계산 3.748 · 초안에 $3.748 있음"
+    },
+    {
+     "check": "배포 ZIP 존재",
+     "ok": true,
+     "detail": "GeometricDigitalPaper_24SeamlessPatterns_12x12_300dpi_PNG.zip → /workspace/repo-doking4/office/keyring/assets/patterns-24/GeometricDigitalPaper_24SeamlessPatterns_12x12_300dpi_PNG.zip"
+    },
+    {
+     "check": "배포 ZIP 바이트",
+     "ok": true,
+     "detail": "실물 1517837 B · 초안 1517837 B"
+    },
+    {
+     "check": "배포 ZIP md5",
+     "ok": true,
+     "detail": "실물 479a866167a8aa534c1ad35fc67faa36 · 초안 479a866167a8aa534c1ad35fc67faa36"
+    },
+    {
+     "check": "배포 ZIP testzip",
+     "ok": true,
+     "detail": "손상 없음"
+    },
+    {
+     "check": "배포 ZIP 항목 수",
+     "ok": true,
+     "detail": "실물 26 · 초안 26"
+    },
+    {
+     "check": "제목 세트 수 = ZIP PNG 수",
+     "ok": true,
+     "detail": "제목 24 · ZIP PNG 24"
+    },
+    {
+     "check": "첫 문장 세트 수 = ZIP PNG 수",
+     "ok": true,
+     "detail": "첫 문장 24 · ZIP PNG 24"
+    },
+    {
+     "check": "리스팅 이미지 전량 2000×2000 JPEG",
+     "ok": true,
+     "detail": "9장 확인"
+    },
+    {
+     "check": "리스팅 ZIP = 폴더 파일 일치",
+     "ok": true,
+     "detail": "9항목"
+    },
+    {
+     "check": "최종본 alt 10슬롯",
+     "ok": true,
+     "detail": "10행 · 최장 225자"
+    }
+   ],
+   "extra": [
+    {
+     "ok": true,
+     "detail": "etsy-listing-images-24.zip · 3245097 B · md5 3e4ed732 · 9항목"
+    }
+   ],
+   "pass": true
+  }
+ ],
+ "checks": 40,
+ "violations": 0
+}

@@ -1,0 +1,165 @@
+{
+ "measured_at": "2026-12-19 18:09-18:14 KST",
+ "amazon_url": "https://www.amazon.com/dp/B0HTZYS3YX",
+ "viewport": {
+  "innerWidth": 1920,
+  "innerHeight": 945
+ },
+ "module1": {
+  "class": "aplus-module-wrapper aplus-3p-fixed-width (970x681)",
+  "img_src": "https://m.media-amazon.com/images/S/aplus-media-library-service-media/5a680e08-1dfe-410a-a701-c1ddbb7f1dd7.__CR485,0,970,600_PT0_SX970_V1___.png",
+  "natural": [
+   970,
+   600
+  ],
+  "rect": {
+   "x": 468,
+   "y": 345,
+   "w": 970,
+   "h": 600
+  },
+  "uncropped_url_size": [
+   1940,
+   600
+  ],
+  "pixel_diff_vs_local_v3": {
+   "mean_abs": 0.0,
+   "pixels_gt16": 0
+  },
+  "v3_local": "kdp-project/kakuro/work/aplus_v5/03_band_1940x600.png md5 67f985464f24f99c801d14b2d74031ab 110281B",
+  "crop": "CR485,0,970,600 (center 50% width of 1940x600)",
+  "content_bbox_v3": {
+   "x_min": 28,
+   "x_max": 1106,
+   "pct": 57.0
+  },
+  "visible_content_after_crop": "x 485..1106 of 1940 -> left tile left half cut; right 1106..1455 (34% of 970) blank",
+  "overlay_text_box": "none (h3 y=959 below img bottom 945)"
+ },
+ "module3": {
+  "class": "aplus-module-wrapper apm-spacing apm-floatnone apm-fixed-width (969x300)",
+  "img_src": "https://m.media-amazon.com/images/S/aplus-media-library-service-media/673059e2-2f9a-4ba9-82fe-c85d947027c7.__CR0,0,1940,600_PT0_SX970_V1___.png",
+  "natural": [
+   970,
+   300
+  ],
+  "rect": {
+   "x": 468,
+   "y": 1351,
+   "w": 970,
+   "h": 300
+  },
+  "uncropped_url_size": [
+   1940,
+   600
+  ],
+  "pixel_diff_vs_local_v2": {
+   "mean_abs": 0.0,
+   "pixels_gt16": 0
+  },
+  "v2_local": "kdp-project/kakuro/work/aplus_v5/archive/03_band_1940x600_v2_2026-12-07.png md5 de7703fe8cfe 93801B",
+  "overlay_box": {
+   "x": 1138,
+   "y": 1409,
+   "w": 250,
+   "h": 185,
+   "pct_x": "69.1-94.8",
+   "pct_y": "19.3-81.0"
+  },
+  "v2_content_x_max": 1160,
+  "v2_pct": 59.8,
+  "gap_px_1940": 181,
+  "gap_px_970": 90,
+  "overlap_px": 0
+ },
+ "bookshelf": {
+  "date": "2026-12-19 18:13 KST",
+  "titles": [
+   {
+    "title": "Large Print Word Search for Seniors",
+    "asin": "B0HTZ7XBQY",
+    "status": "Live",
+    "price": "$13.99"
+   },
+   {
+    "title": "Kakuro Extra Large Print",
+    "asin": "B0HTZYS3YX",
+    "status": "Live",
+    "price": "$12.99"
+   },
+   {
+    "title": "Scissor Skills Activity Book for Kids Ages 3-5",
+    "asin": "B0HTZ9P3NM",
+    "status": "Live",
+    "price": "$9.99",
+    "series": "Live"
+   },
+   {
+    "title": "Cut and Paste Activity Book for Kids Ages 3-5",
+    "asin": "B0HV3MCJX5",
+    "status": "Live",
+    "price": "$9.99",
+    "series": "Live"
+   },
+   {
+    "title": "Cut and Solve Mazes for Kids Ages 4-7",
+    "asin": "B0HVWBVF1F",
+    "status": "Live",
+    "price": "$9.99",
+    "series": "Live"
+   }
+  ]
+ },
+ "ogq": {
+  "date": "2026-12-19 18:13 KST",
+  "selling": 0,
+  "in_review": 1,
+  "rejected": 0,
+  "suspended": 0,
+  "item": "리뷰하는 볼찌",
+  "submitted": "2026-12-09"
+ },
+ "cf_portfolio": {
+  "url": "https://rh9ak9dnj-svg.github.io/cf-portfolio/",
+  "live_md5": "c938a82906c9c6822d550f9713f675b1",
+  "byte_identical_to_repo": true,
+  "iframe_375": {
+   "innerWidth": 375,
+   "clientWidth": 360,
+   "scrollWidth": 360,
+   "overflow": 0,
+   "overElements": 0
+  }
+ },
+ "cf_zips": [
+  {
+   "file": "Scissor_Skills_KDP_Interior_47_SVG.zip",
+   "bytes": 2680715,
+   "md5": "054539856f531d1181a5e6edf8591a3e",
+   "entries": 49,
+   "testzip": null
+  },
+  {
+   "file": "Cut_and_Paste_KDP_Interior_106pages.zip",
+   "bytes": 1208985,
+   "md5": "fbaf899cc6a043e95ceafd6cdf7acaa3",
+   "entries": 2,
+   "testzip": null
+  },
+  {
+   "file": "Cut_and_Solve_Mazes_KDP_Interior_106pages.zip",
+   "bytes": 795149,
+   "md5": "a38b5cc263f86449971417c21ed8207d",
+   "entries": 2,
+   "testzip": null
+  }
+ ],
+ "mail": {
+  "gmail_cf_latest": "2026-12-19 14:01 CSAT survey Request #1857105 (no review result)",
+  "gmail_etsy": "0",
+  "gmail_photomon": "0",
+  "naver_ogq_latest": "2026-12-04 welcome; 0 since 12-08",
+  "naver_etsy_photomon_cf": "0"
+ },
+ "airbnb_not_needed": true
+}

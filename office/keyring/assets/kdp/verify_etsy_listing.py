@@ -18,6 +18,14 @@
 
   부가(exit code 에 영향 없음): 같은 표의 `리스팅 이미지` ZIP 도 있으면 함께 대조한다.
 
+  2026-12-19 18:05 회차 강화(15 → 20검사/장):
+  6) 제목의 세트 수(`12`/`24`) = 배포 ZIP 안 PNG 수
+  7) 첫 문장의 세트 수 = 배포 ZIP 안 PNG 수
+  8) 리스팅 이미지 ZIP 항목 전량이 2000×2000 JPEG
+  9) 리스팅 이미지 ZIP 각 항목 = `listing-<N>/` 실제 파일과 바이트·md5 일치,
+     항목 수 = ZIP 이미지 수
+ 10) 같은 폴더의 `Etsy_<N>종_1번슬롯_최종본_*.md` §2 alt 표 = 정확히 10행 · 각 ≤ 250자
+
 왜 이 검사기가 필요한가
   2026-12-15 24종 초안과 12종 초안을 손으로 대조했다. 태그 13개·제목 131자 같은 값은
   한 글자만 고쳐도 조용히 어긋나고, ZIP 은 md5 만 적어 두면 파일이 바뀐 것을 아무도
@@ -38,12 +46,18 @@
   1  사용법 오류 · 초안을 읽을 수 없음 · 초안에서 값을 못 찾음
 """
 import argparse
+import glob
 import hashlib
 import json
 import os
 import re
 import sys
 import zipfile
+
+try:
+    from PIL import Image as _PILImage
+except Exception:  # Pillow 없이도 기존 15검사는 돈다
+    _PILImage = None
 
 DEFAULT_DRAFTS = [
     "repo-doking4/office/keyring/assets/kdp/Etsy_12종_리스팅_초안_2026-12-15.md",
@@ -196,6 +210,55 @@ def find_file(name, dirs):
     return None
 
 
+def find_dir(name, dirs):
+    """`listing-24` 같은 디렉터리를 asset_dirs 안에서 찾는다."""
+    for d in dirs:
+        if os.path.basename(os.path.normpath(d)) == name and os.path.isdir(d):
+            return d
+        p = os.path.join(d, name)
+        if os.path.isdir(p):
+            return p
+    return None
+
+
+def set_count_of(text):
+    """제목·첫 문장에서 `24 Seamless Patterns` / `24 seamless` 의 수를 읽는다."""
+    m = re.search(r"\b(\d+)\s+Seamless\s+Patterns", text or "", re.I)
+    if m:
+        return int(m.group(1))
+    m = re.search(r"\b(\d+)\s+seamless\b", text or "", re.I)
+    return int(m.group(1)) if m else None
+
+
+def final_doc_for(draft_path, set_n):
+    """같은 폴더의 `Etsy_<N>종_1번슬롯_최종본_*.md` (가장 최신 이름 1장)."""
+    if not set_n:
+        return None
+    d = os.path.dirname(os.path.abspath(draft_path))
+    hits = sorted(glob.glob(os.path.join(d, "Etsy_%d종_1번슬롯_최종본_*.md" % set_n)))
+    return hits[-1] if hits else None
+
+
+def alt_rows_of(path):
+    """최종본 §2 의 alt 표에서 (슬롯, 파일, alt, 글자수) 행을 읽는다."""
+    rows = []
+    in_alt = False
+    for ln in read_text(path).splitlines():
+        if ln.startswith("## "):
+            in_alt = ("alt" in ln.lower())
+            continue
+        if not in_alt or not ln.strip().startswith("|") or ln.strip().startswith("| ---"):
+            continue
+        cols = [c.strip() for c in ln.strip().strip("|").split("|")]
+        if len(cols) != 5:
+            continue
+        if cols[0].startswith("B안"):
+            continue
+        if (".jpg" in cols[2]) or ("실물 컷" in cols[2]) or ("질감 접사" in cols[2]):
+            rows.append({"slot": cols[0], "file": cols[2], "alt": cols[3], "shown": cols[4]})
+    return rows
+
+
 def md5_of(path):
     h = hashlib.md5()
     with open(path, "rb") as f:
@@ -284,6 +347,73 @@ def verify(spec, asset_dirs, text):
                           % (lz["name"], size, real[:8], entries, "" if ok else " (초안과 불일치)")})
         else:
             extra.append({"ok": False, "detail": "%s 없음" % lz["name"]})
+    # ---- 2026-12-19 18:05 강화: 6~10번 ----
+    tset = set_count_of(title)
+    fset = set_count_of(fs)
+    zpath = find_file(z["name"], asset_dirs) if (z and z.get("name")) else None
+    png_n = None
+    if zpath:
+        try:
+            with zipfile.ZipFile(zpath) as zf:
+                png_n = len([n for n in zf.namelist() if n.lower().endswith(".png")])
+        except Exception:
+            png_n = None
+    add("제목 세트 수 = ZIP PNG 수", tset is not None and png_n is not None and tset == png_n,
+        "제목 %s · ZIP PNG %s" % (tset, png_n))
+    add("첫 문장 세트 수 = ZIP PNG 수", fset is not None and png_n is not None and fset == png_n,
+        "첫 문장 %s · ZIP PNG %s" % (fset, png_n))
+
+    # 리스팅 이미지 ZIP·폴더
+    lz = spec["listing_zip"]
+    lzpath = find_file(lz["name"], asset_dirs) if (lz and lz.get("name")) else None
+    list_dir = find_dir("listing-%s" % (tset if tset is not None else "?"), asset_dirs)
+    if lzpath and _PILImage is not None:
+        bad_img, n_img = [], 0
+        try:
+            with zipfile.ZipFile(lzpath) as zf:
+                names = zf.namelist()
+            for nm in names:
+                n_img += 1
+                src = os.path.join(list_dir, os.path.basename(nm)) if list_dir else None
+                if not src or not os.path.isfile(src):
+                    bad_img.append(nm + " (폴더에 없음)")
+                    continue
+                try:
+                    with _PILImage.open(src) as im:
+                        if im.size != (2000, 2000) or im.format != "JPEG":
+                            bad_img.append("%s %s %s" % (nm, im.size, im.format))
+                except Exception as e:
+                    bad_img.append("%s 열기 실패 %s" % (nm, e))
+            add("리스팅 이미지 전량 2000×2000 JPEG", not bad_img,
+                "%d장 확인%s" % (n_img, "" if not bad_img else " · 결함: " + "; ".join(bad_img)[:120]))
+            # ZIP ↔ 폴더 바이트 일치
+            mismatch = []
+            if not list_dir:
+                mismatch.append("listing 폴더 없음")
+            else:
+                with zipfile.ZipFile(lzpath) as zf:
+                    for nm in zf.namelist():
+                        src = os.path.join(list_dir, os.path.basename(nm))
+                        if not os.path.isfile(src) or hashlib.md5(zf.read(nm)).hexdigest() != md5_of(src):
+                            mismatch.append(nm)
+            add("리스팅 ZIP = 폴더 파일 일치", not mismatch,
+                "%d항목%s" % (len(names), "" if not mismatch else " · 불일치: " + ", ".join(mismatch)[:120]))
+        except Exception as e:
+            add("리스팅 이미지 ZIP 열기", False, "%s" % e)
+    else:
+        add("리스팅 이미지 전량 2000×2000 JPEG", False, "리스팅 ZIP 또는 Pillow 없음")
+        add("리스팅 ZIP = 폴더 파일 일치", False, "리스팅 ZIP 또는 listing 폴더 없음")
+
+    # 최종본 alt 10슬롯
+    fdoc = final_doc_for(spec["draft"], tset)
+    if fdoc:
+        rows = alt_rows_of(fdoc)
+        longs = [r["slot"] for r in rows if not r["alt"].strip() or len(r["alt"]) > 250]
+        add("최종본 alt 10슬롯", len(rows) == 10 and not longs,
+            "%d행 · 최장 %d자%s" % (len(rows), max([len(r["alt"]) for r in rows] or [0]),
+                                  "" if not longs else " · 초과/빈칸: " + ",".join(longs)))
+    else:
+        add("최종본 alt 10슬롯", False, "Etsy_%s종_1번슬롯_최종본_*.md 없음" % tset)
     return checks, extra
 
 

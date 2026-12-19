@@ -1,0 +1,26 @@
+
+== etsy_verify_failcase_2026-12-17.md (가격 $4.50) ==
+[FAIL] 제목 길이 ≤ 140자                 171자 (여유 -31자) — Geometric Digital Paper, 24 Seamless Patterns, 12x12 inch 300 DPI PNG, Scrapbook Paper, Junk Journal, Card Making, Planner Insert, Printable Craft, Instant Download Bundle
+[FAIL] 태그 개수 = 13                   12개
+[FAIL] 태그 길이 ≤ 20자                  최장 22자 `seasonal digital paper`
+[PASS] 태그 중복 0                      중복 0개
+[PASS] 첫 문장 ≤ 160자                  151자 (여유 9자)
+[FAIL] 가격 ∈ {$4.90, $5.90}          $4.50
+[PASS] 수수료식 P×0.87−0.50 표기          검색·직접 유입
+[PASS] 수수료식 P×0.72−0.50 표기          Offsite Ads 15% 유입
+[FAIL] 검색 유입 순액 = $3.415            계산 3.415 · 초안에 $3.415 없음
+[FAIL] 광고 유입 순액 = $2.740            계산 2.740 · 초안에 $2.740 없음
+[PASS] 배포 ZIP 존재                    GeometricDigitalPaper_24SeamlessPatterns_12x12_300dpi_PNG.zip → /workspace/repo-doking4/office/keyring/assets/patterns-24/GeometricDigitalPaper_24SeamlessPatterns_12x12_300dpi_PNG.zip
+[FAIL] 배포 ZIP 바이트                   실물 1517837 B · 초안 1517903 B
+[PASS] 배포 ZIP md5                   실물 479a866167a8aa534c1ad35fc67faa36 · 초안 479a866167a8aa534c1ad35fc67faa36
+[PASS] 배포 ZIP testzip               손상 없음
+[PASS] 배포 ZIP 항목 수                  실물 26 · 초안 26
+[PASS] 제목 세트 수 = ZIP PNG 수          제목 24 · ZIP PNG 24
+[PASS] 첫 문장 세트 수 = ZIP PNG 수        첫 문장 24 · ZIP PNG 24
+[PASS] 리스팅 이미지 전량 2000×2000 JPEG    9장 확인
+[PASS] 리스팅 ZIP = 폴더 파일 일치           9항목
+[PASS] 최종본 alt 10슬롯                 10행 · 최장 225자
+[참고] 리스팅 이미지 ZIP                  etsy-listing-images-24.zip · 3245097 B · md5 3e4ed732 · 9항목
+→ 위반 (20개 검사 중 7개 위반)
+
+총 1장 · 검사 20개 · 위반 7개
