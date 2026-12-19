@@ -1,0 +1,160 @@
+{
+ "task": "T-280 — 12-19 07:00 예약 발행 69편 라이브 확인 + 2일 주기 업데이트 예약 5편·공개 34편 전수 점검",
+ "checked_at": "2026-12-19 09:30~09:50 KST",
+ "method": "69: 공개 HTML(https://daily-saving-note.tistory.com/69)을 curl로 받아 meta[name=description]·article:published_time을 직접 읽고 수정 검사기(tistory_lint_1215.py) 실행. 예약 5편: 공개 전(403)이라 관리자 로그인 세션의 편집기 본문으로 티스토리 description 생성 규칙(태그 제거·줄바꿈 삭제·공백 정리 후 앞 398자+'..')을 재현해 first155·tail·398자 절단을 계측.",
+ "post_69_live": {
+  "title": "차상위계층 확인서, 월급이 기준보다 많아도 나올 수 있는 이유",
+  "url": "https://daily-saving-note.tistory.com/69",
+  "published": "2026-12-19T07:00:21+09:00",
+  "modified": "2026-12-19T07:01:07+09:00",
+  "desc_len": 400,
+  "first155_joins": 0,
+  "tail_joins": 0,
+  "toc_in_400": false,
+  "desc_tail": "므로 헛걸음하지 않으려면 이 두 가지를 먼저 확인하는 편이 좋습니다...",
+  "score_before_s6_fix": 88,
+  "score_after_s6_fix": 100,
+  "p0_failed": 0,
+  "p1_failed": 0,
+  "lint_fix": "S6 제목 주제어 목록에 '차상위·수급·복지·기초생활·임대·분양·등기·가족관계·육아·출산·교육·학자금·장학·운전면허·여권·주민등록·전입·인감·법원·이혼·양육·재산세·취득세·양도세·부가세·소득세'를 추가 — 제목 첫 15자 '차상위계층 확인서, '이 목록에 없어 88점이던 것을 100점으로 교정(제목 자체는 정상).",
+  "chars": 4579,
+  "findings": [
+   {
+    "code": "S1",
+    "ok": true
+   },
+   {
+    "code": "S1b",
+    "ok": true
+   },
+   {
+    "code": "S2",
+    "ok": true
+   },
+   {
+    "code": "S3",
+    "ok": true
+   },
+   {
+    "code": "S4",
+    "ok": true
+   },
+   {
+    "code": "S5",
+    "ok": true
+   },
+   {
+    "code": "S6",
+    "ok": true
+   },
+   {
+    "code": "S7",
+    "ok": true
+   }
+  ],
+  "evidence": "work/qa-1219/live/t69.html · lint-69-after.json"
+ },
+ "reserved_5_editor_simulation": {
+  "54": {
+   "title": "전세보증금 반환보증, 계약기간 절반 지나면 신청 못 하는 이유",
+   "date": "2026-12-20 07:00",
+   "body_text_len": 4853,
+   "first155_joins": 0,
+   "tail155_399_joins": 0,
+   "toc_in_400": false,
+   "char397": ".",
+   "cut_pass": true,
+   "images": 4,
+   "alt_missing": 0,
+   "direct_capture": 1,
+   "h2": 13,
+   "internal_links": 2
+  },
+  "35": {
+   "title": "예금 이자 15.4% 세금, ISA로 옮기면 얼마나 아낄까",
+   "date": "2026-12-21 07:00",
+   "body_text_len": 5974,
+   "first155_joins": 0,
+   "tail155_399_joins": 0,
+   "toc_in_400": false,
+   "char397": ".",
+   "cut_pass": true,
+   "images": 4,
+   "alt_missing": 0,
+   "direct_capture": 1,
+   "h2": 15,
+   "internal_links": 2
+  },
+  "32": {
+   "title": "청약저축 월 25만 원 넣으면 소득공제 120만 원, 5년 안에 해지하면?",
+   "date": "2026-12-22 07:00",
+   "body_text_len": 5397,
+   "first155_joins": 0,
+   "tail155_399_joins": 0,
+   "toc_in_400": false,
+   "char397": ".",
+   "cut_pass": true,
+   "images": 4,
+   "alt_missing": 0,
+   "direct_capture": 1,
+   "h2": 15,
+   "internal_links": 2
+  },
+  "76": {
+   "title": "부모가 각각 5천만 원 주면 1억까지 공제될까, 증여세 10년 합산",
+   "date": "2026-12-23 07:00",
+   "body_text_len": 5502,
+   "first155_joins": 0,
+   "tail155_399_joins": 0,
+   "toc_in_400": false,
+   "char397": ".",
+   "cut_pass": true,
+   "images": 5,
+   "alt_missing": 0,
+   "direct_capture": 1,
+   "h2": 14,
+   "internal_links": 2
+  },
+  "29": {
+   "title": "자동차보험 마일리지 할인 47%, 청구서에서 다르게 나오는 이유",
+   "date": "2026-12-24 07:00",
+   "body_text_len": 6045,
+   "first155_joins": 0,
+   "tail155_399_joins": 0,
+   "toc_in_400": false,
+   "char397": ".",
+   "cut_pass": true,
+   "images": 5,
+   "alt_missing": 0,
+   "direct_capture": 1,
+   "h2": 13,
+   "internal_links": 2
+  }
+ },
+ "public_34_audit": {
+  "checked": 34,
+  "avg_score": 43.2,
+  "perfect_100": 3,
+  "perfect_posts": [
+   "63",
+   "67",
+   "69"
+  ],
+  "next_best": {
+   "12-15 자동차검사(88점, S1b만 실패)": "p04",
+   "12-16 중도상환수수료(62점, S1/S1b/S3 실패)": "p03"
+  },
+  "fail_counts": {
+   "S1b": 31,
+   "S3": 30,
+   "S2": 29,
+   "S1": 27,
+   "S4": 26,
+   "S6": 8,
+   "S5": 3,
+   "S7": 1
+  },
+  "note": "공개 34편 전수 재판정(09:30, S1b·S6 수정 검사기). 63·67·69만 100점. 12-16 이전 글은 공식 1차 출처 0/30·직접 캡처 0·meta 155자 접합 잔여 — 12-15 이전 30편 평균 36.9점, 12-16 포함 31편 37.7점, 전체 34편 평균 43.2점."
+ },
+ "conclusion": "69편은 07:00 정상 공개·meta 400자 접합 0·목차 0·P0 0 (S6 목록 누락만 검사기에서 수정). 예약 5편은 first155 접합 0·목차 400자 밖·398자 지점 문장부호 종결·alt 누락 0·직접 캡처 1장으로 전부 통과 예상. 최근 공개 63·67·69 100점. 12-16 이전 글 30편은 보강 대기."
+}

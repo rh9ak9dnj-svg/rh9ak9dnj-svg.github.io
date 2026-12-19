@@ -1,0 +1,212 @@
+{
+ "checked_at": "2026-12-19 09:30 KST",
+ "live_posts": 34,
+ "avg_score": 43.2,
+ "perfect": 3,
+ "rows": [
+  {
+   "i": 0,
+   "score": 100,
+   "p0_failed": 0,
+   "fails": ""
+  },
+  {
+   "i": 1,
+   "score": 100,
+   "p0_failed": 0,
+   "fails": ""
+  },
+  {
+   "i": 2,
+   "score": 100,
+   "p0_failed": 0,
+   "fails": ""
+  },
+  {
+   "i": 3,
+   "score": 62,
+   "p0_failed": 2,
+   "fails": "S1,S1b,S3"
+  },
+  {
+   "i": 4,
+   "score": 88,
+   "p0_failed": 0,
+   "fails": "S1b"
+  },
+  {
+   "i": 5,
+   "score": 38,
+   "p0_failed": 3,
+   "fails": "S1,S1b,S2,S3,S4"
+  },
+  {
+   "i": 6,
+   "score": 38,
+   "p0_failed": 3,
+   "fails": "S1,S1b,S2,S3,S4"
+  },
+  {
+   "i": 7,
+   "score": 38,
+   "p0_failed": 3,
+   "fails": "S1,S1b,S2,S3,S4"
+  },
+  {
+   "i": 8,
+   "score": 25,
+   "p0_failed": 3,
+   "fails": "S1,S1b,S2,S3,S4,S6"
+  },
+  {
+   "i": 9,
+   "score": 38,
+   "p0_failed": 3,
+   "fails": "S1,S1b,S2,S3,S4"
+  },
+  {
+   "i": 10,
+   "score": 38,
+   "p0_failed": 3,
+   "fails": "S1,S1b,S2,S3,S4"
+  },
+  {
+   "i": 11,
+   "score": 25,
+   "p0_failed": 3,
+   "fails": "S1,S1b,S2,S3,S4,S6"
+  },
+  {
+   "i": 12,
+   "score": 38,
+   "p0_failed": 3,
+   "fails": "S1,S1b,S2,S3,S4"
+  },
+  {
+   "i": 13,
+   "score": 38,
+   "p0_failed": 3,
+   "fails": "S1,S1b,S2,S3,S4"
+  },
+  {
+   "i": 14,
+   "score": 25,
+   "p0_failed": 3,
+   "fails": "S1,S1b,S2,S3,S4,S6"
+  },
+  {
+   "i": 15,
+   "score": 25,
+   "p0_failed": 3,
+   "fails": "S1,S1b,S2,S3,S4,S6"
+  },
+  {
+   "i": 16,
+   "score": 25,
+   "p0_failed": 3,
+   "fails": "S1,S1b,S2,S3,S4,S5"
+  },
+  {
+   "i": 17,
+   "score": 25,
+   "p0_failed": 3,
+   "fails": "S1,S1b,S2,S3,S4,S5"
+  },
+  {
+   "i": 18,
+   "score": 25,
+   "p0_failed": 3,
+   "fails": "S1,S1b,S2,S3,S4,S6"
+  },
+  {
+   "i": 19,
+   "score": 50,
+   "p0_failed": 3,
+   "fails": "S1,S1b,S2,S3"
+  },
+  {
+   "i": 20,
+   "score": 38,
+   "p0_failed": 3,
+   "fails": "S1,S1b,S2,S3,S4"
+  },
+  {
+   "i": 21,
+   "score": 25,
+   "p0_failed": 3,
+   "fails": "S1,S1b,S2,S3,S4,S6"
+  },
+  {
+   "i": 22,
+   "score": 38,
+   "p0_failed": 3,
+   "fails": "S1,S1b,S2,S3,S4"
+  },
+  {
+   "i": 23,
+   "score": 38,
+   "p0_failed": 3,
+   "fails": "S1,S1b,S2,S3,S4"
+  },
+  {
+   "i": 24,
+   "score": 50,
+   "p0_failed": 2,
+   "fails": "S1b,S2,S3,S4"
+  },
+  {
+   "i": 25,
+   "score": 38,
+   "p0_failed": 3,
+   "fails": "S1,S1b,S2,S3,S4"
+  },
+  {
+   "i": 26,
+   "score": 25,
+   "p0_failed": 3,
+   "fails": "S1,S1b,S2,S3,S4,S6"
+  },
+  {
+   "i": 27,
+   "score": 50,
+   "p0_failed": 2,
+   "fails": "S1b,S2,S3,S4"
+  },
+  {
+   "i": 28,
+   "score": 62,
+   "p0_failed": 2,
+   "fails": "S1b,S2,S3"
+  },
+  {
+   "i": 29,
+   "score": 50,
+   "p0_failed": 3,
+   "fails": "S1,S1b,S2,S3"
+  },
+  {
+   "i": 30,
+   "score": 38,
+   "p0_failed": 3,
+   "fails": "S1,S1b,S2,S3,S4"
+  },
+  {
+   "i": 31,
+   "score": 38,
+   "p0_failed": 3,
+   "fails": "S1,S1b,S2,S3,S4"
+  },
+  {
+   "i": 32,
+   "score": 12,
+   "p0_failed": 3,
+   "fails": "S1,S1b,S2,S3,S4,S5,S7"
+  },
+  {
+   "i": 33,
+   "score": 25,
+   "p0_failed": 3,
+   "fails": "S1,S1b,S2,S3,S4,S6"
+  }
+ ]
+}

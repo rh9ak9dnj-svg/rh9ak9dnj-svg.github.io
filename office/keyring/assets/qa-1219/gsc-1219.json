@@ -1,0 +1,31 @@
+{
+ "checked_at": "2026-12-19 09:50~10:10 KST",
+ "tistory_property": {
+  "resource_id": "https://daily-saving-note.tistory.com/",
+  "ownership_before": "소유권 확인 대화상자 표시(속성 전환 시 '소유권 확인' 요청). 12-17까지 접근됐지만 12-19 재확인 결과 미확인 상태였다. Tistory 홈에 google-site-verification 메타 0건·google2d18f004f985aec5.html 404.",
+  "ownership_fix": "Tistory 스킨 HTML <head>에 <meta name=\"google-site-verification\" content=\"A8uafzDSDiDKjHhAgaNFVBEmG_tCkW9zL3MLtxaJA6M\" /> 추가(네이버 site-verification 메타 바로 아래, 6번째 줄) → 스킨 적용 → 라이브 홈 HTML에서 1회·<head> 안 확인(200) → GSC 'HTML 태그' 확인 → '소유권이 확인됨(확인 방법: HTML 태그)' → 속성 개요 접근 성공.",
+  "overview_after": {
+   "색인이_생성된_페이지": 34,
+   "색인이_생성되지_않은_페이지": 44,
+   "총_웹_검색결과_클릭수": 0,
+   "참고_12-17": "색인 29 / 색인 안 됨 43 (12-17 실측)"
+  },
+  "url_inspection": {
+   "69": "URL이 Google에 등록되어 있음? 아니오 → '페이지 색인이 생성되지 않음: Google에는 아직 알려지지 않은 URL입니다' → 색인 생성 요청 → '색인 생성 요청됨 — URL이 우선순위 크롤링 대기열에 추가되었습니다' (종료)",
+   "67": "미등록 → 색인 생성 요청됨",
+   "63": "미등록 → 색인 생성 요청됨",
+   "57": "미등록 → 색인 생성 요청됨",
+   "note": "57 = 12-16 「중도상환수수료…」. 예약 5편(54·35·32·76·29)은 공개 전이라 색인 요청 대상 아님(공개일 07:00 이후 확인)."
+  }
+ },
+ "wonback_property": {
+  "resource_id": "https://rh9ak9dnj-svg.github.io/",
+  "overview": {
+   "색인이_생성된_페이지": 1,
+   "색인이_생성되지_않은_페이지": 0,
+   "총_웹_검색결과_클릭수": 1,
+   "note": "12-07과 동일(색인 1페이지·클릭 1). climate-card.html 등 서브페이지 색인 미확인 — 페이지 보고서 SPA가 로딩 정지로 상세 목록 재확인 불가(12-17과 동일 증상)."
+  }
+ },
+ "limitation": "GSC 페이지 상세 보고서와 실적 상세는 이 세션에서 SPA 로딩이 멈춰 열리지 않았습니다(12-17과 동일). URL 검사는 정상 동작했고, 위 색인 수는 개요 화면 실측값입니다."
+}
