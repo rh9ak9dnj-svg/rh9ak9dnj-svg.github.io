@@ -239,6 +239,12 @@
  "delivered": [
   {
    "at": "12-19 12:30",
+   "drive": "evidence_2026-12-19/etsy_repeat_03_before_2026-12-19.jpg",
+   "bytes": 528990,
+   "id": "1wu28QvsogMU_swdGlQqgVST3XIvNdvzY"
+  },
+  {
+   "at": "12-19 12:30",
    "drive": "evidence_2026-12-19/kdp_6ho_edit_title_2026-12-19.png",
    "bytes": 78943,
    "id": "1vdIjOMc4zqanwDr25V03YjyZ_obQjhhu"
@@ -300,7 +306,7 @@
   {
    "at": "12-19 12:30",
    "drive": "Etsy_12종_1번슬롯_최종본_2026-12-19.md",
-   "bytes": 21401,
+   "bytes": 21473,
    "id": "1BJN96Mw5-2WqAA8ZqXAnOFBws95kAeTZ"
   },
   {
@@ -350,12 +356,6 @@
    "drive": "evidence_2026-12-18/kdp_4ho_largeprint_checked_2026-12-18.png",
    "bytes": 105162,
    "id": "1aM2sTFH2e3noOu_LPm9WOrVpDgVXxKuk"
-  },
-  {
-   "at": "12-18 13:10",
-   "drive": "evidence_2026-12-18/kdp_4ho_description_line_2026-12-18.png",
-   "bytes": 83455,
-   "id": "1jDaEokQ90xlaczvO6KLmRTQCo0tLBV8u"
   }
  ],
  "ui": {
