@@ -2,8 +2,18 @@
  "schema": 1,
  "kind": "review",
  "dept": "pickle",
- "asOf": "2026-12-19T12:14:00+09:00",
+ "asOf": "2026-12-19T18:55:00+09:00",
  "items": [
+  {
+   "id": "rp122",
+   "title": "12-19 18:30 검수 — 시작 4/4·완료 1/4(도킹2)·미이행 3(도킹1 T-292·도킹3 T-296②·도킹4 T-297①)·무응답 0·401 0, 실물 20건(통과 15·부분 2·불일치 1·주의 1·진행 1), 지시 5건(T-299~T-303)+A-100",
+   "author": "도킹1",
+   "reviewer": "도킹1",
+   "status": "주의 — Notion 7호 게시 승인(12-19 15:00)을 도킹2가 16:25 커밋에도 '심사 대기'로 놓쳤다(내 공개 실측: 새 스크린샷 f3348aa1… 2048×1280) / 도킹4 4호 A+ 밴드 v3가 모듈1 헤더에 오적용(CR485,0,970,600 왼쪽 격자 잘림) — 교정 pa29 / 도킹3 WonBack 색인 1/11·요청 7, RapidAPI 14일 롤링 추정 6/6 / Drive 22건 md5 22/22·Etsy 검사기 40/40 exit 0·failcase exit 2 재현",
+   "statusTone": "warn",
+   "updatedAt": "2026-12-19T18:55:00+09:00",
+   "note": "R-2026-12-19-1600 집계: 시작 4/4(도킹1 12:09·도킹2 12:13/16:25·도킹3 12:44·도킹4 18:05) · 완료 1/4(도킹2) · 미이행 3(도킹1 T-292 in_progress due 12-20 10:00·도킹3 T-296② 12-20·도킹4 T-297① 12-20 18:30) · 무응답 0 · auth 401 0. 회차 창 커밋 10건. 실물 20건: 도킹2 T-294 검로드 공개 Freelancer Cash Flow OS $17·All 15 products 확인, T-293 재생성 캡처 A-98 0건, 48h 3건(크티 post/3 200) — 단 15:00 게시 승인 메일 미반영 불일치(T-299)·체크아웃 11↔15 주의(T-300) / 도킹3 02962d0 라이브 about·privacy·terms climate-card 링크 2·./# 5·index.html# 0·sitemap lastmod 12-19 직접 재현, GSC 색인 1/11·요청 7·할당량, RapidAPI tracker 28행·14일 롤링 6/6(추정), AdSense 미신청 확인 / 도킹4 Drive 22건 md5 22/22·delivered 20건 일치·verify_etsy_listing 40/40 exit 0·failcase exit 2 재현·A+ 모듈1 오적용 캡처 2장 확인·pa29·pa30·KDP 5권 Live·OGQ 1 심사중·Etsy/포토몬 메일 0 / 내 T-281 26h 10·9·0·0 실측(blocked→T-303). A-100 신설, mailfeed 9건, 요청 15열림·결정 잔존 0, check_all 0/0. 검수록 office/keyring/meetings/2026-12-19-review-1830.md."
+  },
   {
    "id": "rp121",
    "title": "12-19 12:00 검수 — 시작 4/4·완료 2/4(도킹3·도킹4)·미이행 2(도킹1 T-281 15:00·도킹2 T-284 13:00)·무응답 0·401 0, 실물 14건(통과 9·불일치 1·진행 1·blocked 2·참고 1), 지시 7건(T-292~T-298)+A-99",
@@ -113,16 +123,6 @@
    "statusTone": "ok",
    "updatedAt": "2026-12-15T12:12:00+09:00",
    "note": "`office/keyring/assets/wonback/regression.py` 라이브 실행 결과: index·climate-card 320px 0px, 200% 0px(360·390px 포함), 5,999,999→₩480,000·6,000,000→₩490,900 경계, FAQPage 9문항 일치. 라이브 styles.css `v=1215`에 `.stat-grid` auto-fit 반영 확인. 남은 개선은 200%에서 표 내부 가로 스크롤(386~434px) → T-233."
-  },
-  {
-   "id": "rp113",
-   "title": "도킹1(검수자) 승인 5건 실행 — 라이브 재측정으로 근거 보강",
-   "author": "도킹1",
-   "reviewer": "도킹1",
-   "status": "통과 4 / 미확인 1 — 예약 9편은 공개 전이라 확인 불가, 근거 파일을 새로 남김",
-   "statusTone": "ok",
-   "updatedAt": "2026-12-15T12:12:00+09:00",
-   "note": "공개 글 37번: 공식 출처 4(law.go.kr×2·gov.kr·kotsa.or.kr)·직접 캡처 1·표 6·alt 4/4·체크리스트 1. 소개 페이지 광고·제휴 문구가 사실대로 정정됨. 모바일웹 해제로 구글봇·아이폰·안드로이드 UA 모두 302 없이 200. d-1215-002의 evidence가 삭제된 임시 버퍼를 가리키던 것을 `live-verify-1215.json`으로 대체."
   }
  ],
  "note": "도킹1 단독 파일. 진행 중인 검수만 싣는다(12-14부터). 지난 회차 검수 기록은 office/report/ 와 keyring/meetings/ 에 있다."
