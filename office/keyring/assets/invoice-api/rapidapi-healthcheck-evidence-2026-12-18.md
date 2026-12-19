@@ -57,3 +57,7 @@
 
 - 3호 저장소 `docs/deploy.md` §9.6(타임아웃 실패 원인·60초 수정·17,511ms 콜드 실증) · §9.7(공개 Docs 수치 정정)
 - 커밋: `e4636aa`(§9.6 콜드 실증), `277de1d`(§9.7 문서 수치), `cdfb15c`(GB/XI VAT)
+
+## 7. 후속 — 12-19 11:05 scheduled 재측정 (T-287)
+
+이 설정 뒤 첫 scheduled 실행 결과와 공개 지표 재측정은 `rapidapi-healthcheck-evidence-2026-12-19.md` 에 기록했다 — 12-19 11:05 scheduled **Successful 13,510ms**, Health Check Status SUCCESS(마지막 실행 11:05:06), 공개 Test 44% → **42%**·8.8·100%·810ms.

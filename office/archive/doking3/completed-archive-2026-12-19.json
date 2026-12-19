@@ -1,0 +1,18 @@
+{
+ "schema": 1,
+ "kind": "completed-archive",
+ "id": "doking3",
+ "note": "카드 completed 상한(12건) 때문에 12-19 회차에서 내린 기록. 카드에서 지워도 근거는 남긴다. (12-19 11시 회차에서 1건 — T-263)",
+ "items": [
+  {
+   "at": "12-17 15:59",
+   "title": "T-263 3호 콜드 스타트 — /health 무거운 모듈 0개 분리 + 파서·MCP 지연 로딩 + 응답 뒤 예열 (콜드 22.4~27.5초 → 14.4~17.4초)",
+   "note": "커밋 3개(4efbf38·3003b94·8dc98c1)로 라이브 배포. ① /health 를 json·time 만 쓰는 health.py 가 답하게 분리(진입점 import 3,893→80ms) ② 스택을 첫 요청에 1회 조립(stack.py 신규), 파서·검증·세금ID 는 첫 호출 import ③ 예열은 /health 응답 뒤 워커 스레드 — 시작 시 예열은 0.1 CPU 에서 응답과 경합해 콜드 33.61초로 악화(15:14 실측)돼 자리를 옮겼다. 실측 콜드: 변경 전 22.428·27.469 → 15.571·17.429(4efbf38) → 14.446(8dc98c1), 웜 0.21~0.23초 그대로. 남은 병목 1줄: Render 무료 인스턴스 기동 자체 14~17초 — 코드 몫 0.3초. 유료 전환은 사전 승인 없이 제안하지 않고, 결재 대기 중인 5분 keepalive 가 먼저다. 테스트 299(신규 9).",
+   "evidence": [
+    "commit:rh9ak9dnj-svg/global-invoice-api@8dc98c1",
+    "url:https://invoice-core-api.onrender.com/health",
+    "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/invoice-api/coldstart-lazy-2026-12-17.md"
+   ]
+  }
+ ]
+}
