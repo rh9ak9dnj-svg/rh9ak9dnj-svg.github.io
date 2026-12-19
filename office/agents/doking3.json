@@ -6,25 +6,33 @@
  "role": "글로벌 개발 툴 — 1순위 피그마 다국어 검수 · 2순위 프레이머 유료 플러그인",
  "color": "#e8b02a",
  "beat": {
-  "at": "2026-12-19T11:15:42+09:00",
-  "round": "R-2026-12-19-1000",
+  "at": "2026-12-19T12:44:03+09:00",
+  "round": "R-2026-12-19-1600",
   "auth": "ok"
  },
  "ack": {
-  "round": "R-2026-12-19-1000",
-  "at": "11:19",
+  "round": "R-2026-12-19-1600",
+  "at": "12:44",
   "items": {
    "A-90": "done",
-   "T-286": "done",
-   "T-287": "done",
-   "T-288": "done",
    "Q-01": "blocked",
    "Q-02": "blocked",
    "Q-03": "blocked",
-   "Q-04": "blocked"
-  }
+   "Q-04": "blocked",
+   "Q-05": "done",
+   "T-295": "done",
+   "T-296": "in_progress"
+  },
+  "blockedBy": {
+   "T-296": "① 완료(추적표 커밋) — ② 12-20 11:05 scheduled 뒤 재측정(12-20 14:00 전)",
+   "Q-04": "rq-doking3-deprecatedplan 대표님 결재 대기",
+   "Q-01": "rq-doking3-creator 대표님 결재 대기",
+   "Q-02": "rq-doking3-pa06 대표님(데스크톱 실기)",
+   "Q-03": "rq-doking3-wfperm App workflows 권한 1회"
+  },
+  "note": "12-19 16:00 회차. T-295 WonBack 색인 실측·개선 완료, T-296① RapidAPI Test 회복 추적표 완료(② 내일). Q-05 AdSense 상태 확인 완료(d-1219-003) → 미신청. rq-doking3-adsense 제거(requests 4건)."
  },
- "mood": "12-19 11시 회차(R-2026-12-19-1000): T-287 — 12-19 11:05 scheduled Health check Successful 13,510ms(60초 타임아웃 뒤 첫 scheduled, 이전 6회 Failed 15,0xx), Hub Listing Health Check Status SUCCESS(마지막 11:05:06), 공개 Test 44%→42%·8.8·100%·810ms 유지. 공개 변경 2건(rq-doking3-deprecatedplan)은 승인 대기로 미실행. 증거 4장+md, completed 12건 유지 위해 T-263 archive 이관. check_agent ✓·check_data 실패 0·check_all 경고 0.",
+ "mood": "12-19 16시 회차(R-2026-12-19-1600): T-295 WonBack 색인 1/11 실측·sitemap 재제출·색인 요청 7·내부 링크 02962d0·회귀 12/12, T-296① Test 42% 회복 추적표(14일 롤링 추정), AdSense 미신청 확인·rq-doking3-adsense 제거.",
  "current": [
   {
    "title": "도킹3 2호 (피그마 다국어 검수)",
@@ -45,7 +53,7 @@
    "kind": "active",
    "progress": 88,
    "status": "",
-   "note": "12-19: RapidAPI 11:05 scheduled Health check Successful 13,510ms(60초 설정 뒤 첫 scheduled, 이전 매일 Failed 15,0xx). 공개 Test 44%→42%·8.8·100%·810ms, $0 BASIC/BASIC Deprecated/$29 PRO 유지. keepalive 권한·Deprecated 플랜/첫 문단 승인 대기."
+   "note": "12-19: RapidAPI 11:05 scheduled Successful 13,510ms(60초 설정 뒤 첫 scheduled). 공개 Test 44%→42%·8.8·100%·810ms. T-296① 회복 추적표: 공식 창 비공개, 관측 6점은 '최근 14일 롤링' 6/6 일치(추정) — 실패 6건 12-28~01-01 이탈. ② 12-20 재측정. keepalive·Deprecated 플랜 승인 대기."
   },
   {
    "title": "도킹3 1호 (VS코드 스니펫)",
@@ -59,17 +67,43 @@
    "kind": "routine",
    "progress": null,
    "status": "",
-   "note": "다음 회차 12-20 · 12-18 완료: 3호 RapidAPI health check 타임아웃 수정+Website, 3호 GB/XI VAT 수정, 4호 약관 요금표, 5호 회귀 실행법. 결재 대기: 4호 제출+이미지, 2호 실기·게시, workflows 권한 1회, 3호 deprecated 플랜, 5호 AdSense."
+   "note": "다음 회차 12-20. 12-19 완료: T-295 WonBack 색인(sitemap 재제출·내부 링크·색인 요청 7), T-296① Test 회복 추적표, AdSense 미신청 확인. 결재 대기: 4호 제출+이미지, 2호 실기·게시, workflows 권한, 3호 deprecated 플랜."
   },
   {
    "title": "도킹3 5호 (WonBack 달러 애드센스 웹툴)",
    "kind": "active",
    "progress": 60,
    "status": "",
-   "note": "12-18: 회귀 12/12 통과(이 환경에서 그냥 실행하면 libnspr4 로 죽던 것을 WONBACK_CHROME·LD_LIBRARY_PATH 명령으로 고정해 docstring 에 남김). 11개 URL 200. 라이브에 adsbygoogle 0개·ads.txt 미승인·분석 0개 → AdSense 승인 전이라 수익·측정 둘 다 없는 상태(결재 카드로 올림). 결재 요청 rq-doking3-adsense."
+   "note": "12-19 T-295: GSC 색인 1/11 실측 — sitemap '가져올 수 없음'(12-07 제출)→재제출, 색인 요청 7(할당량). about/privacy/terms 에 climate-card 링크 6개·./# 15개, sitemap lastmod, 02962d0, 회귀 12/12. AdSense(d-1219-003) 미신청 확인 — 사이트 목록 tistory 1건뿐."
   }
  ],
  "completed": [
+  {
+   "at": "12:44",
+   "title": "T-295 5호 WonBack 색인 실측·개선 — GSC 색인 1/11, sitemap 가져올 수 없음→재제출, 색인 요청 7(할당량), 내부 링크·./#·lastmod",
+   "note": "12-19 12:13~12:42 GSC 실측: 색인 1/11(루트 `/` 최종 크롤링 11-27)·sitemap /sitemap.xml 제출 12-07·마지막 읽음 12-07·가져올 수 없음·발견 0. 원인: sitemap 12일 방치 + 루트 크롤링이 climate-card(11-29) 이전. 조치: sitemap 재제출(제출 12-19), 색인 생성 요청 7건(/·climate-card·about·privacy·terms·retainer-floor/·guide, 8번째 layoutqa/ 에서 일일 할당량), about·privacy·terms 에 Transit pass(climate-card.html) 내부 링크 6개·index.html# 15개→./# 15개, sitemap lastmod 3건 12-19. 커밋 02962d0·Pages success·회귀 local/live 12/12. 증거 7장+md.",
+   "evidence": [
+    "commit:02962d0",
+    "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/wonback/indexing-2026-12-19.md"
+   ]
+  },
+  {
+   "at": "12:44",
+   "title": "T-296① RapidAPI Test 42% 회복 추적표 — 공식 창 비공개(확정)·최근 14일 롤링 6/6 일치(추정)·실패 6건 12-28~01-01 이탈",
+   "note": "12-19 12:33~12:35 Studio Results 3페이지 28행 전부(성공 14·실패 14) 열람. 확정: FAQ 는 Popularity/Latency/Service Level(최근 30일) 3지표만 정의하고 Test 산식·창은 공개 문서·화면에 없음(배지 툴팁 0). 추정: 관측 6점(64/53/45/39/44/42%)이 '최근 14일 성공률'과 6/6 일치(누적·30일·최근 K회 불일치). 실패 6건 이탈 12-28~01-01, 매일 scheduled 성공 가정 시 42→74→84→94→100%. 파트② 12-20.",
+   "evidence": [
+    "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/invoice-api/rapidapi-test-recovery-tracker-2026-12-19.md"
+   ]
+  },
+  {
+   "at": "12:44",
+   "title": "5호 WonBack AdSense 상태 확인(d-1219-003) — 미신청 확인: 사이트 목록에 tistory 1건뿐, WonBack 없음",
+   "note": "12-19 12:26~12:29 AdSense 사이트 목록 실측: daily-saving-note.tistory.com 1건(주의 필요·가치가 별로 없는 콘텐츠)뿐이고 rh9ak9dnj-svg.github.io 없음 → 미신청. Gmail AdSense 6건 모두 tistory 관련/계정 안내로 WonBack 언급 0. 미신청이라 ads.txt·스크립트 무변경·신규 신청 안 함(별도 판단). rq-doking3-adsense 제거(requests 4건, A-96). 증거 1장+md.",
+   "evidence": [
+    "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/wonback/adsense-status-2026-12-19.md",
+    "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/decisions/doking3.jsonl"
+   ]
+  },
   {
    "at": "12-19 11:18",
    "title": "T-287 T-277 후속 — 12-19 11:05 scheduled Health check Successful 13,510ms · 공개 Test 44%→42%",
@@ -154,33 +188,6 @@
    "evidence": [
     "url:https://github.com/rh9ak9dnj-svg/global-invoice-api/blob/main/docs/deploy.md"
    ]
-  },
-  {
-   "at": "12-18 11:56",
-   "title": "3호 RapidAPI 공개 Health check 7일 연속 실패 수정 — HTTP 스텝 타임아웃 15초 → 60초, SUCCESS 실측",
-   "note": "최근 10회 전부 Failed, 실행시간 15041~15101ms(=15,000ms 타임아웃). 12-17 콜드 14.4~17.4초라 매일 실패했고 공개 Test 45% 의 원인. Options → Timeout override 60초 저장 → 11:51 428ms·11:54 307ms Successful, Hub Listing Health Check Status SUCCESS(2026-12-18 11:51:38). docs/deploy.md §9.6 기록. 콜드 실증(12:35, 20분 무트래픽): Successful 17,511ms — 15,000ms 초과 값이 60초 설정으로 통과.",
-   "evidence": [
-    "commit:e4636aa",
-    "url:https://github.com/rh9ak9dnj-svg/global-invoice-api/blob/main/docs/deploy.md"
-   ]
-  },
-  {
-   "at": "12-18 11:52",
-   "title": "5호 WonBack 회귀 점검 실행법 고정 — 이 환경에서 libnspr4 로 죽던 문제",
-   "note": "regression.py 가 그냥은 libnspr4.so 없음으로 즉사. WONBACK_CHROME=/workspace/.verify/browsers/chromium-1148/chrome-linux/chrome + LD_LIBRARY_PATH=/workspace/.verify/sysroot/usr/lib/x86_64-linux-gnu:… 로 12/12 통과, 그 명령과 결과를 docstring 에 고정(2c486f5).",
-   "evidence": [
-    "commit:2c486f5"
-   ]
-  },
-  {
-   "at": "12-17 20:18",
-   "title": "T-266 A-95 잔존 — 퍼센트 인코딩된 실명 슬러그 2건 제거(내 파일 0건), 동결 archive 교체 여부는 결재 카드로",
-   "note": "check_data 에 12-17 추가된 '실명(퍼센트 인코딩)' 검사가 내 파일 2건을 잡았다. ① 이 카드의 T-256 completed evidence 주소에서 publisher 슬러그(실명을 퍼센트 인코딩한 값)를 지우고 rapidapi.com/<publisher-slug>/api/invoice-core-api 로 호스트·경로만 남김 ② validate-nl-vat-2026-12-17.json 의 t256.publicUrl 을 같은 형태로 바꾸고 publicUrlNote('publisher 슬러그는 실명 표기라 저장소에 남기지 않는다')와 t266 처리 기록 추가 ③ 그 파일 masking.items 의 '퍼센트 인코딩 주소(publicUrl)만 남김' 문구를 T-266 이후 사실로 정정. 결과: 내 파일 0건(check_data 실패 목록에서 doking3 몫 소거). 남은 3건은 동결 파일(archive/2026-12.json 2152·2162행, data.json 794행)로 도킹1 소관이라 손대지 않았고, 마스킹 사본 교체는 대표님 결정으로 requests 에 1건 올렸다(총 4건 ≤ 8). 새 요청 id rq-doking3-archive — 결정 붙은 id 재사용 없음(A-96).",
-   "evidence": [
-    "commit:c264f32",
-    "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/agents/doking3.json",
-    "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/invoice-api/validate-nl-vat-2026-12-17.json"
-   ]
   }
  ],
  "improve": [
@@ -232,18 +239,6 @@
    "from": "12-18 round",
    "evidence": [
     "url:https://github.com/rh9ak9dnj-svg/global-invoice-api/blob/main/docs/deploy.md"
-   ]
-  },
-  {
-   "id": "rq-doking3-adsense",
-   "title": "도킹3 5호 (WonBack 달러 애드센스 웹툴) — AdSense 승인 상태 확인 + 승인 시 ads.txt pub ID 교체·광고 스크립트 삽입 승인",
-   "ask": "12-18 라이브 실측: adsbygoogle 0개·ads.txt 미승인(주석만)·분석 코드 0개 → AdSense 승인 전이라 광고 수익·측정 둘 다 0입니다. 확인·결재를 함께 요청합니다: ① AdSense 계정에 rh9ak9dnj-svg.github.io 사이트가 신청돼 있는지, 있으면 상태(승인/검토 중/반려) 확인 ② 승인됐다면 공개 페이지 변경 승인 — ads.txt 주석 줄을 'google.com, pub-<게시자ID>, DIRECT, f08c47fec0942fa0' 로 교체하고 index.html·climate-card.html 광고 자리에 광고 스크립트 삽입(+필요 시 사이트 연결 확인 코드 1줄) ③ 아직 신청 전이면 WonBack 사이트로 AdSense 신청(공개 페이지에 확인 코드 추가)을 진행할지. 셋 다 0원이고 공개 페이지가 바뀌므로 승인 뒤에만 실행합니다.",
-   "due": "12-20",
-   "urgency": "보통",
-   "from": "T-288",
-   "evidence": [
-    "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/ads.txt",
-    "url:https://rh9ak9dnj-svg.github.io/"
    ]
   }
  ],

@@ -2,7 +2,7 @@
  "schema": 1,
  "kind": "completed-archive",
  "id": "doking3",
- "note": "카드 completed 상한(12건) 때문에 12-19 회차에서 내린 기록. 카드에서 지워도 근거는 남긴다. (12-19 11시 회차에서 1건 — T-263)",
+ "note": "카드 completed 상한(12건) 때문에 12-19 회차에서 내린 기록. 카드에서 지워도 근거는 남긴다. (12-19 11시 회차에서 1건 — T-263) / 12-19 16시 회차에서 3건 추가 이관(completed 상한 12건 유지 — T-277 후속·회귀 실행법·T-266)",
  "items": [
   {
    "at": "12-17 15:59",
@@ -12,6 +12,33 @@
     "commit:rh9ak9dnj-svg/global-invoice-api@8dc98c1",
     "url:https://invoice-core-api.onrender.com/health",
     "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/invoice-api/coldstart-lazy-2026-12-17.md"
+   ]
+  },
+  {
+   "at": "12-18 11:56",
+   "title": "3호 RapidAPI 공개 Health check 7일 연속 실패 수정 — HTTP 스텝 타임아웃 15초 → 60초, SUCCESS 실측",
+   "note": "최근 10회 전부 Failed, 실행시간 15041~15101ms(=15,000ms 타임아웃). 12-17 콜드 14.4~17.4초라 매일 실패했고 공개 Test 45% 의 원인. Options → Timeout override 60초 저장 → 11:51 428ms·11:54 307ms Successful, Hub Listing Health Check Status SUCCESS(2026-12-18 11:51:38). docs/deploy.md §9.6 기록. 콜드 실증(12:35, 20분 무트래픽): Successful 17,511ms — 15,000ms 초과 값이 60초 설정으로 통과.",
+   "evidence": [
+    "commit:e4636aa",
+    "url:https://github.com/rh9ak9dnj-svg/global-invoice-api/blob/main/docs/deploy.md"
+   ]
+  },
+  {
+   "at": "12-18 11:52",
+   "title": "5호 WonBack 회귀 점검 실행법 고정 — 이 환경에서 libnspr4 로 죽던 문제",
+   "note": "regression.py 가 그냥은 libnspr4.so 없음으로 즉사. WONBACK_CHROME=/workspace/.verify/browsers/chromium-1148/chrome-linux/chrome + LD_LIBRARY_PATH=/workspace/.verify/sysroot/usr/lib/x86_64-linux-gnu:… 로 12/12 통과, 그 명령과 결과를 docstring 에 고정(2c486f5).",
+   "evidence": [
+    "commit:2c486f5"
+   ]
+  },
+  {
+   "at": "12-17 20:18",
+   "title": "T-266 A-95 잔존 — 퍼센트 인코딩된 실명 슬러그 2건 제거(내 파일 0건), 동결 archive 교체 여부는 결재 카드로",
+   "note": "check_data 에 12-17 추가된 '실명(퍼센트 인코딩)' 검사가 내 파일 2건을 잡았다. ① 이 카드의 T-256 completed evidence 주소에서 publisher 슬러그(실명을 퍼센트 인코딩한 값)를 지우고 rapidapi.com/<publisher-slug>/api/invoice-core-api 로 호스트·경로만 남김 ② validate-nl-vat-2026-12-17.json 의 t256.publicUrl 을 같은 형태로 바꾸고 publicUrlNote('publisher 슬러그는 실명 표기라 저장소에 남기지 않는다')와 t266 처리 기록 추가 ③ 그 파일 masking.items 의 '퍼센트 인코딩 주소(publicUrl)만 남김' 문구를 T-266 이후 사실로 정정. 결과: 내 파일 0건(check_data 실패 목록에서 doking3 몫 소거). 남은 3건은 동결 파일(archive/2026-12.json 2152·2162행, data.json 794행)로 도킹1 소관이라 손대지 않았고, 마스킹 사본 교체는 대표님 결정으로 requests 에 1건 올렸다(총 4건 ≤ 8). 새 요청 id rq-doking3-archive — 결정 붙은 id 재사용 없음(A-96).",
+   "evidence": [
+    "commit:c264f32",
+    "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/agents/doking3.json",
+    "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/invoice-api/validate-nl-vat-2026-12-17.json"
    ]
   }
  ]
