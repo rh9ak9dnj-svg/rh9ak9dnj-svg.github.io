@@ -130,4 +130,4 @@
 1. 12-20 11:05 scheduled 실행 결과(Successful 여부·실행시간) 확인.
 2. 공개 리스팅의 `Test`(42% 에서 움직였는지)·Popularity·Service Level·Latency 재측정 → 증거 1장·이 문서에 한 줄 갱신.
 3. 이 표의 첫 행(12-20 42% / 10/24)과 실제가 맞는지 대조해 14일 창 가설을 검증.
-4. `rq-doking3-deprecatedplan`(공개 요금표·문구)과 `rq-doking3-adsense` 는 결재 대기/확인 범위 — 실행하지 않는다.
+4. `rq-doking3-deprecatedplan`(공개 요금표·문구)은 결재 대기라 실행하지 않는다. AdSense 상태는 같은 날 d-1219-003 으로 확인 완료 — 미신청(`adsense-status-2026-12-19.md`).
