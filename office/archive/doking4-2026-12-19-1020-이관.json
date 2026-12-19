@@ -1,0 +1,64 @@
+{
+ "schema": 1,
+ "kind": "agent-archive",
+ "agent": "doking4",
+ "movedAt": "2026-12-19T10:20:00+09:00",
+ "note": "12-19 10:20 회차 갱신 때 completed 상한(12)·delivered 상한(20)을 넘은 항목을 원문 그대로 옮겨 두었다. 화면은 읽지 않는다.",
+ "completed": [
+  {
+   "at": "12-17 12:36",
+   "title": "T-265① KDP 5권 판매·BSR·리뷰 실측 — 7일 0권·BSR 없음·리뷰 0",
+   "note": "KDP Reports Orders 12/11~12/17 All books/All formats/All marketplaces: Units 0·eBook 0·Print 0(책별 5권 전부 0/0/0, 12/01~12/17 누적도 0). Author Central Sales Rank: 5권 모두 `No Sales Rank in Books`(amazon.com) — 공개 상세페이지 Product details에 BSR 행 자체가 없음. Customer Reviews: 0 Reviews, 1호 상세페이지 `There are 0 customer reviews.` 1호 카테고리(공개 브레드크럼) Books › Humor & Entertainment › Puzzles & Games › Word Games, Kakuro KDP Logic & Brain Teasers/Puzzles, 활동책 3권 카테고리는 재심사 중 편집 잠김으로 미확인(다음 회차). 캡처 8장 저장소 포함(상세페이지 상단은 계정 영역 크롭). 판단: 병목은 전환이 아니라 노출. 문서 13,018B.",
+   "evidence": [
+    "drive:17FNrV0LhlGitdvOyAyYiQgGQMlwdeClA",
+    "data:office/keyring/assets/kdp/KDP_5권_판매_BSR_리뷰_2026-12-17.md",
+    "data:office/keyring/assets/kdp/evidence_2026-12-17/author_salesrank_no_rank_5books.png",
+    "commit:fdfc91b"
+   ]
+  }
+ ],
+ "delivered": [
+  {
+   "at": "12-18 12:30",
+   "drive": "evidence_2026-12-18/kdp_6ho_cutpaste_details_keywords_2026-12-18.png",
+   "bytes": 101022,
+   "id": "1_tmbZVzvp1d8kPecP-6xuUrJtGoEK-ka"
+  },
+  {
+   "at": "12-18 12:30",
+   "drive": "evidence_2026-12-18/kdp_3ho_scissor_details_categories_2026-12-18.png",
+   "bytes": 100829,
+   "id": "1BvgO_PScSkR2IMJk5BVp3wuLbDXHSMQD"
+  },
+  {
+   "at": "12-18 12:30",
+   "drive": "evidence_2026-12-18/ogq_review_2026-12-18.png",
+   "bytes": 100005,
+   "id": "1ZYTTpKjKJH0Yw2AW3L36gu_OLpYjgKHZ"
+  },
+  {
+   "at": "12-18 12:30",
+   "drive": "evidence_2026-12-18/etsy_fees_offsite_ads_optout_2026-12-18.png",
+   "bytes": 96861,
+   "id": "1XJKCo9owF0dA-3o462K5le6-ZFxoN1SR"
+  },
+  {
+   "at": "12-18 12:30",
+   "drive": "evidence_2026-12-18/etsy_fees_last_updated_2026-12-18.png",
+   "bytes": 67300,
+   "id": "10ctKqnCZgzGO8FlFTUI-KpMeivVNcbOL"
+  },
+  {
+   "at": "12-18 12:30",
+   "drive": "evidence_2026-12-18/etsy_payments_korea_row_2026-12-18.png",
+   "bytes": 41330,
+   "id": "12vTS6aqIs6Q4w8nef23SFdJoXuy5_dbg"
+  },
+  {
+   "at": "12-18 12:30",
+   "drive": "evidence_2026-12-18/etsy_payments_last_updated_2026-12-18.png",
+   "bytes": 71850,
+   "id": "1muUdiSUaO46gi_np12Dru9l3N4cvAOKg"
+  }
+ ]
+}

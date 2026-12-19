@@ -6,27 +6,27 @@
  "role": "KDP 출판 · Creative Fabrica 다작",
  "color": "#62a02c",
  "beat": {
-  "at": "2026-12-18T12:18:10+09:00",
-  "round": "R-2026-12-18-1600",
+  "at": "2026-12-19T10:08:19+09:00",
+  "round": "R-2026-12-19-1000",
   "auth": "ok"
  },
- "mood": "12-18 13시 후속 — T-273: CF 상태 확인 메일 **12-18 12:56:47 발송 완료 확인**(SENT·messageId 1a2874b94be87a61·스레드 1a2729aa20b718ee) → 12:58:13 CF 자동 접수 회신(요청 1857105) → 48h 보고·Drive 사본·notes '발송 완료' 갱신. Q-03 안 A: KDP 1호 Word Search·4호 Kakuro Edit paperback details에서 Large-print book 체크 + 설명 끝 사실 1줄 추가 → Publish → 두 권 Live·Updates in review. Q-01: 포토몬 비회원 주문으로 결제 화면까지(장바구니 7,900원 유지, 연락처·이메일·수령인·휴대폰·주소 02237 입력, 약관 3동의) — 최종 벽은 필수 동의 2개 체크 + 결제수단 선택 후 KCP 결제창 인증(vault 카드 0건, 간편결제 앱 승인은 대표님 몫). 증거 10장 Drive evidence_2026-12-18·md5 10/10. / 남은 결재: 4호 A+ 밴드 v3(rq-doking4-pa28), Etsy 샵 개설 이메일",
+ "mood": "12-19 10시 회차 — T-289: Gmail 12-18 13:28 KDP 게시 완료 메일 **2통**(1호 Word Search·4호 Kakuro 둘 다, 변경 사항 라이브) → Bookshelf 5권 모두 **Paperback Live**(4호 Updates in review 해제). 3호 공개 브레드크럼은 구 카테고리(Papercrafts) 그대로 — 72h 창 12-20 18:20까지. 1·4호 설명 끝 Large-print 1줄 라이브, 공개 Product details에 Large Print 행은 없음. 6호 상세·검색은 Amazon 'Check the box to continue' 사람 확인 차단(우회 안 함). T-290 Etsy: Gmail·NAVER·vault Etsy 메일·로그인 0건 → blocked. T-291 포토몬 결제 확인 메일 0건 → blocked. 증거 7장 Drive evidence_2026-12-19·md5 7/7. / 열린 결재: 4호 A+ 밴드 v3(rq-doking4-pa28), Etsy 샵 개설 이메일",
  "ack": {
-  "round": "R-2026-12-18-1600",
-  "at": "13:10",
+  "round": "R-2026-12-19-1000",
+  "at": "10:20",
   "items": {
    "A-90": "done",
-   "T-267": "done",
-   "T-268": "done",
-   "T-273": "done",
-   "T-279": "done",
    "Q-01": "blocked",
    "Q-02": "blocked",
-   "Q-03": "done"
+   "T-289": "done",
+   "T-290": "blocked",
+   "T-291": "blocked"
   },
   "blockedBy": {
-   "Q-01": "대표님 결제 인증 — 포토몬 비회원 주문 결제 화면(7,900원): 필수 동의 2개 체크 후 결제수단 선택 → KCP 결제창 인증(카드/간편결제 앱). vault 카드 0건",
-   "Q-02": "대표님(신분증·OTP) — CF 승인 후"
+   "Q-01": "대표님 승인 — rq-doking4-pa28 4호 카쿠로 A+ 밴드 v3 교체 제출(승인 전 미제출, 라이브 상세페이지 변경)",
+   "Q-02": "대표님(신분증·OTP) — CF 승인 후",
+   "T-290": "대표님 Etsy 계정 이메일 1건 — 12-19 10:15 Gmail·NAVER·vault 모두 Etsy 가입·확인 메일 0건",
+   "T-291": "대표님 결제 인증 — 포토몬 7,900원 결제 화면까지 완료, 12-19 10:15까지 결제·주문 확인 메일 0건"
   }
  },
  "current": [
@@ -49,7 +49,7 @@
    "kind": "waiting",
    "progress": null,
    "status": "",
-   "note": "122쪽·100퍼즐·$13.99/$5.32(12-05 Live). 12-14 A+ 모듈3 밴드 v2(57.1%)·비교표 5칸 Approved. **12-18 Large-print 안 A 반영 제출** — Large-print book 체크 + 설명 끝 1줄(24pt·정답지 작음) → Live·Updates in review. 12-17: 7일 판매 0·BSR 없음·리뷰 0."
+   "note": "122쪽·100퍼즐·$13.99/$5.32(12-05 Live). **12-18 13:28 게시 완료·변경 사항 라이브 메일**. 12-19 10:13 공개 상세 설명 끝 Large-print 1줄 라이브 확인(`24-point type…answer key…smaller`)·Product details에 Large Print 행 없음(8필드). 12-17: 7일 판매 0·BSR 없음·리뷰 0."
   },
   {
    "title": "도킹4 2호 (크리에이티브 패브리카)",
@@ -63,31 +63,46 @@
    "kind": "waiting",
    "progress": null,
    "status": "",
-   "note": "`Cut, Color & Play!` Book #1 · 104쪽·47활동·$9.99/$3.15 · 12-03 Live. 12-18 12:20 Bookshelf Live(Updates in review 해제)·Edit details 카테고리 3/3칸(`Activity Books › General`) 반영 확인. 공개 상세 브레드크럼은 구 카테고리(72h 규칙 → 12-19 재확인)."
+   "note": "`Cut, Color & Play!` Book #1 · 104쪽·47활동·$9.99/$3.15 · 12-03 Live. 12-19 10:12 공개 상세 브레드크럼 실측 — 구 카테고리(`Crafts & Hobbies › Papercrafts`) 유지. 12-17 18:20 제출분 72h 창 12-20 18:20까지 → 그 뒤 재확인."
   },
   {
    "title": "Kakuro Extra Large Print (내부 4호) Live — ASIN B0HTZYS3YX",
    "kind": "waiting",
    "progress": null,
    "status": "",
-   "note": "`Kakuro Extra Large Print` · 146쪽·$12.99/$4.31 · 12-06 Live. A+ 5모듈(12-14 Approved). 12-18 키워드 3칸 반영 확인. **12-18 Large-print 안 A 반영 제출** — 체크 + 설명 끝 1줄(단서 18~24pt·머리글/판권 작음) → Live·Updates in review. A+ 밴드 v3 결재 rq-doking4-pa28."
+   "note": "`Kakuro Extra Large Print` · 146쪽·$12.99/$4.31 · 12-06 Live. **12-18 13:28 게시 완료·변경 사항 라이브 메일**. 12-19 10:13 공개 상세 설명 1줄 라이브, Product details에 Large Print 행 없음. A+ 밴드 v3 결재 rq-doking4-pa28."
   },
   {
    "title": "도킹4 상시 (48시간 책·디자인 품질 점검)",
    "kind": "routine",
    "progress": null,
    "status": "",
-   "note": "12-13~14: 밴드 v2 3종·Book #3 A+ 11종·A+ 5권 일괄 승인. 12-17: Amazon 검색 실측·KDP 메타 3건 제출·밴드 v3 57.0%. 12-18: T-267 id 정정·T-268 실측 증거 5장·T-279 수수료 변동 없음·T-273 CF 메일 12:56:47 발송 확인·Q-03 Large-print 안 A 1·4호 제출·Q-01 포토몬 결제 화면까지."
+   "note": "12-17: Amazon 검색 실측·KDP 메타 3건 제출·밴드 v3 57.0%. 12-18: T-267 id 정정·T-268·T-279·T-273 CF 발송 확인·Q-03 Large-print 제출·Q-01 포토몬 결제 화면. 12-19: T-289 KDP 5권 Live·공개 상세 3장 실측·증거 7장."
   },
   {
    "title": "도킹4 6호 (Etsy 디지털 패턴 12·24종)",
    "kind": "active",
    "progress": 62,
    "status": "",
-   "note": "12종·24종 배포 ZIP·초안·검사기 30검사 PASS. 12-18: 수수료표 변동 없음(12종 $4.90 순액 $3.763·24종 B $5.90 $4.633), Offsite Ads $10k 미만 옵트아웃 가능 확정, Payoneer 1.2~4% 미확정(로그인 벽). **실물 컷 포토몬 7,900원 승인→비회원 주문 결제 화면까지**·결제 인증 벽. 차단: 샵 개설 이메일 1건 → 12종 $4.90 먼저."
+   "note": "12종·24종 배포 ZIP·초안·검사기 30검사 PASS. 12-18: 수수료표 변동 없음, Offsite Ads $10k 미만 옵트아웃 가능, Payoneer 1.2~4% 미확정(로그인 벽). **12-19 T-290 차단 유지** — Gmail·NAVER·vault Etsy 메일·로그인 0건(샵 개설 이메일 대기). **T-291 포토몬 결제 확인 메일 0건**."
   }
  ],
  "completed": [
+  {
+   "at": "12-19 10:20",
+   "title": "T-289 완료 — KDP 5권 Live·4호 Large-print 게시 완료 메일 확인, 공개 상세 3장 실측·증거 7장 Drive",
+   "note": "① Gmail 12-18 13:28 KDP '게시 완료·변경 사항 라이브' 메일 2통 — 1호 Word Search(13:28:30)·4호 Kakuro(13:28:32) 둘 다. ② Bookshelf 12-19 10:10 5권 모두 Paperback Live(4호 Updates in review 해제). ③ 3호 공개 브레드크럼은 구 카테고리(`Crafts & Hobbies › Papercrafts`) 그대로 — 12-17 18:20 제출분, 72h 창 12-20 18:20까지. ④ 1·4호 설명 끝 Large-print 1줄 라이브 확인, 공개 Product details 8필드에 Large Print 행·배지 없음. ⑤ 키워드는 공개 화면 비노출 → 6호 상세·Amazon 검색은 'Check the box to continue' 사람 확인 차단(우회 안 함). 증거 7장 Drive evidence_2026-12-19·md5 7/7·계정 이름 크롭·마스킹.",
+   "evidence": [
+    "drive:1mQVLdakZUgBMLjYAIkQJLOsO87wHogMK",
+    "drive:1g20MKApqc6P-KJWRVgwFgGxGYqs88t7f",
+    "drive:1rAGUXkOqUhd7gUDqhHw9wLhkHvzcIug-",
+    "drive:1eSBLKtEy0wK5EI4gZkIZtBSOIIaDaPPt",
+    "drive:1VLm1mJspqIxVTu-wBV-Qr7OBvR_2fvgZ",
+    "drive:1fD_ZZO2ZrvHqSJjM6jlZ5VJZOv8-YAnO",
+    "drive:161bbfo7MVUfQOi9SXqE1Zes8Wo4GHL0p",
+    "data:office/keyring/assets/kdp/evidence_2026-12-19/kdp_bookshelf_status_2026-12-19.png"
+   ]
+  },
   {
    "at": "12-18 13:10",
    "title": "T-273 완료 — CF 상태 확인 메일 12-18 12:56:47 발송(SENT) 확인, 48h 보고·Drive 사본·notes '발송 완료' 갱신",
@@ -207,17 +222,6 @@
     "data:office/keyring/assets/kdp/evidence_2026-12-17/amazon_1ho_aplus_chart.png",
     "commit:fdfc91b"
    ]
-  },
-  {
-   "at": "12-17 12:36",
-   "title": "T-265① KDP 5권 판매·BSR·리뷰 실측 — 7일 0권·BSR 없음·리뷰 0",
-   "note": "KDP Reports Orders 12/11~12/17 All books/All formats/All marketplaces: Units 0·eBook 0·Print 0(책별 5권 전부 0/0/0, 12/01~12/17 누적도 0). Author Central Sales Rank: 5권 모두 `No Sales Rank in Books`(amazon.com) — 공개 상세페이지 Product details에 BSR 행 자체가 없음. Customer Reviews: 0 Reviews, 1호 상세페이지 `There are 0 customer reviews.` 1호 카테고리(공개 브레드크럼) Books › Humor & Entertainment › Puzzles & Games › Word Games, Kakuro KDP Logic & Brain Teasers/Puzzles, 활동책 3권 카테고리는 재심사 중 편집 잠김으로 미확인(다음 회차). 캡처 8장 저장소 포함(상세페이지 상단은 계정 영역 크롭). 판단: 병목은 전환이 아니라 노출. 문서 13,018B.",
-   "evidence": [
-    "drive:17FNrV0LhlGitdvOyAyYiQgGQMlwdeClA",
-    "data:office/keyring/assets/kdp/KDP_5권_판매_BSR_리뷰_2026-12-17.md",
-    "data:office/keyring/assets/kdp/evidence_2026-12-17/author_salesrank_no_rank_5books.png",
-    "commit:fdfc91b"
-   ]
   }
  ],
  "improve": [
@@ -252,6 +256,48 @@
   }
  ],
  "delivered": [
+  {
+   "at": "12-19 10:20",
+   "drive": "evidence_2026-12-19/kdp_bookshelf_status_2026-12-19.png",
+   "bytes": 350150,
+   "id": "1mQVLdakZUgBMLjYAIkQJLOsO87wHogMK"
+  },
+  {
+   "at": "12-19 10:20",
+   "drive": "evidence_2026-12-19/amazon_3ho_breadcrumb_2026-12-19.png",
+   "bytes": 333261,
+   "id": "1g20MKApqc6P-KJWRVgwFgGxGYqs88t7f"
+  },
+  {
+   "at": "12-19 10:20",
+   "drive": "evidence_2026-12-19/amazon_4ho_description_line_2026-12-19.png",
+   "bytes": 233059,
+   "id": "1rAGUXkOqUhd7gUDqhHw9wLhkHvzcIug-"
+  },
+  {
+   "at": "12-19 10:20",
+   "drive": "evidence_2026-12-19/amazon_4ho_product_details_2026-12-19.png",
+   "bytes": 198181,
+   "id": "1eSBLKtEy0wK5EI4gZkIZtBSOIIaDaPPt"
+  },
+  {
+   "at": "12-19 10:20",
+   "drive": "evidence_2026-12-19/amazon_1ho_description_line_2026-12-19.png",
+   "bytes": 296031,
+   "id": "1VLm1mJspqIxVTu-wBV-Qr7OBvR_2fvgZ"
+  },
+  {
+   "at": "12-19 10:20",
+   "drive": "evidence_2026-12-19/amazon_1ho_product_details_2026-12-19.png",
+   "bytes": 204498,
+   "id": "1fD_ZZO2ZrvHqSJjM6jlZ5VJZOv8-YAnO"
+  },
+  {
+   "at": "12-19 10:20",
+   "drive": "evidence_2026-12-19/amazon_6ho_checkpoint_blocked_2026-12-19.png",
+   "bytes": 12768,
+   "id": "161bbfo7MVUfQOi9SXqE1Zes8Wo4GHL0p"
+  },
   {
    "at": "12-18 13:10",
    "drive": "evidence_2026-12-18/kdp_4ho_largeprint_checked_2026-12-18.png",
@@ -329,48 +375,6 @@
    "drive": "evidence_2026-12-18/kdp_4ho_kakuro_details_keywords_2026-12-18.png",
    "bytes": 95948,
    "id": "1UhAgNlr9yFgmvPyFYcvsibYyMamSJ8wN"
-  },
-  {
-   "at": "12-18 12:30",
-   "drive": "evidence_2026-12-18/kdp_6ho_cutpaste_details_keywords_2026-12-18.png",
-   "bytes": 101022,
-   "id": "1_tmbZVzvp1d8kPecP-6xuUrJtGoEK-ka"
-  },
-  {
-   "at": "12-18 12:30",
-   "drive": "evidence_2026-12-18/kdp_3ho_scissor_details_categories_2026-12-18.png",
-   "bytes": 100829,
-   "id": "1BvgO_PScSkR2IMJk5BVp3wuLbDXHSMQD"
-  },
-  {
-   "at": "12-18 12:30",
-   "drive": "evidence_2026-12-18/ogq_review_2026-12-18.png",
-   "bytes": 100005,
-   "id": "1ZYTTpKjKJH0Yw2AW3L36gu_OLpYjgKHZ"
-  },
-  {
-   "at": "12-18 12:30",
-   "drive": "evidence_2026-12-18/etsy_fees_offsite_ads_optout_2026-12-18.png",
-   "bytes": 96861,
-   "id": "1XJKCo9owF0dA-3o462K5le6-ZFxoN1SR"
-  },
-  {
-   "at": "12-18 12:30",
-   "drive": "evidence_2026-12-18/etsy_fees_last_updated_2026-12-18.png",
-   "bytes": 67300,
-   "id": "10ctKqnCZgzGO8FlFTUI-KpMeivVNcbOL"
-  },
-  {
-   "at": "12-18 12:30",
-   "drive": "evidence_2026-12-18/etsy_payments_korea_row_2026-12-18.png",
-   "bytes": 41330,
-   "id": "12vTS6aqIs6Q4w8nef23SFdJoXuy5_dbg"
-  },
-  {
-   "at": "12-18 12:30",
-   "drive": "evidence_2026-12-18/etsy_payments_last_updated_2026-12-18.png",
-   "bytes": 71850,
-   "id": "1muUdiSUaO46gi_np12Dru9l3N4cvAOKg"
   }
  ],
  "ui": {
