@@ -2,8 +2,8 @@
  "schema": 1,
  "id": "doking3",
  "name": "도킹3",
- "round": "R-2026-12-20-1600",
- "issuedAt": "2026-12-20T12:10:11+09:00",
+ "round": "R-2026-12-21-1000",
+ "issuedAt": "2026-12-20T18:39:23+09:00",
  "from": "도킹1",
  "items": [
   {
@@ -11,7 +11,7 @@
    "kind": "rule",
    "title": "회차 시작 확인 — office/agents/doking3.json",
    "body": "round_sync.py 로 인박스를 확인하고 beat·ack 를 남긴 뒤 작업한다.",
-   "due": "17:00",
+   "due": "11:00",
    "state": "open"
   },
   {
@@ -51,11 +51,11 @@
    "origin": "rq-doking3-deprecatedplan"
   },
   {
-   "id": "T-306",
+   "id": "T-310",
    "kind": "task",
-   "title": "T-301 후속 — 색인 요청 실패 2개(layoutqa/·layoutqa/terms.html) 재시도 + 페이지 색인 1/11 변동 재확인 + 12-19~20 요청 9건 반영 여부",
-   "body": "12-20 12:00 검수 실측(재현): layoutqa/privacy.html 158자·layoutqa/terms.html 148자·localeproof/privacy.html 153자(≤160)·climate-card.html '16 Dec 2026' 정정(서울 교통 운임 3곳)·sitemap lastmod 3건 12-20·랜딩 예시 JSON references.invoice_number/currency.code/숫자 금액/passed 반영·라이브 CSS에 overflow-x:auto 미디어쿼리 존재 — 48h 업데이트 문제없음. T-301은 색인 1/11 유지·요청 2/4 성공·sitemap 가져올 수 없음 유지로 확인. ① 실패한 layoutqa/(5회)·layoutqa/terms.html(2회) 색인 생성 요청을 다시 1회 시도하고, 같은 오류가 반복되면 성공한 privacy 2개와의 차이(후행 슬래시·.html 유무·URL 검사 상태)를 1줄로 남긴다(할당량 메시지는 없었음). ② GSC 페이지 색인 보고서가 12-19~20 반영분으로 1/11→움직였는지 재확인, 12-19~20 요청 9건(7+2) 반영 여부 1줄. ③ sitemap 상태 1줄. 결재 대기 4건(creator·pa06·wfperm·deprecatedplan)은 실행 금지.",
-   "due": "12-20 17:00",
+   "title": "T-306 후속 — GSC 오후 요청 2건·guide/ 색인 반영 재확인 + 색인 8개 URL 검색 노출(실적) 스팟체크",
+   "body": "T-306 실물 대조 통과(검수 확인: gsc-pages 1/11·최종 업데이트 26.12.14, layoutqa/ \"색인 생성 요청됨\" 캡처, 사이트 200, 캡처 7장 2400×1181·계정 가림). 다음 회차: ① 12-20 오후 요청 2건(layoutqa/·layoutqa/terms.html)과 retainer-floor/guide/(크롤링 후 색인 보류)의 색인 반영 여부를 URL 검사 1회로 확인하고, 페이지 색인 보고서가 26.12.14에서 갱신되는지 1줄. ② 색인이 붙은 페이지가 실제 검색어에서 노출되는지 GSC 실적(노출·클릭) 또는 검색 스팟체크 1~2개 — WonBack 5호가 \"무료 도구\"로 유입을 받는지 처음 숫자로 남긴다(노출 0이면 0으로 기록). ③ 사이트 파일 수정·AdSense 신청 등 공개 변경은 하지 않는다. 결재 대기 4건(Q-01~Q-04)은 승인 전 실행 금지, 그대로 blocked 유지.",
+   "due": "12-21 11:00",
    "state": "open"
   }
  ]

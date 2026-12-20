@@ -2400,6 +2400,15 @@
      "evidence": [
       "data:memory/clones/782b422e-dogkking6/pickle/2026-12-16-1806/received/0-청약리포트-2026-12-16.pdf"
      ]
+    },
+    {
+     "at": "12-16 15:30",
+     "title": "T-242 완료 — 15시 스레드 자동 발행(신발건조기 FX-101 15:17 게시·첫 답글 15:18) + 리틀리 QA·7일 클릭 첫 측정",
+     "note": "본문 193자·무링크·주제 태그 1·4:5 카드 1장. UTM 1216-shoe-dryer가 l.threads.com 경유까지 유지(12-15 한글 UTM 절단 재발 0). 리틀리 맨 위 오늘의 추천템 추가(35,800원·240×240 webp 4.7KB), 계량기는 지난 추천템으로 내림(삭제 0), 링크 7개 정상. 7일 페이지뷰 39·클릭 3(7%). 30일 조회 7,354(12-15 대비 +950)·팔로워 1→2. 15:30 12분 조회 11은 12-15 같은 시점 48보다 낮다.",
+     "evidence": [
+      "url:https://www.threads.com/@doking.note/post/Dg_8RJpEtLF",
+      "data:work/threads/1216-post/draft-2026-12-16-1500.md"
+     ]
     }
    ]
   },
@@ -3144,6 +3153,16 @@
     "statusTone": "ok",
     "updatedAt": "2026-12-15T12:12:00+09:00",
     "note": "공개 글 37번: 공식 출처 4(law.go.kr×2·gov.kr·kotsa.or.kr)·직접 캡처 1·표 6·alt 4/4·체크리스트 1. 소개 페이지 광고·제휴 문구가 사실대로 정정됨. 모바일웹 해제로 구글봇·아이폰·안드로이드 UA 모두 302 없이 200. d-1215-002의 evidence가 삭제된 임시 버퍼를 가리키던 것을 `live-verify-1215.json`으로 대체."
+   },
+   {
+    "id": "rp111",
+    "title": "도킹4 T-226·T-227·T-228·Q-03 — A+ 5권 라이브·delivered 정정·Etsy 초안·CF 표기",
+    "author": "도킹4",
+    "reviewer": "도킹1",
+    "status": "통과 4 / 부분 1 — Etsy 초안 Drive 사본이 마스킹 전 1줄(13,589B vs 13,588B)",
+    "statusTone": "ok",
+    "updatedAt": "2026-12-15T12:12:00+09:00",
+    "note": "브라우저 실측: B0HTZ9P3NM·B0HV3MCJX5·B0HTZ7XBQY·B0HTZYS3YX·B0HVWBVF1F 다섯 권 모두 상세페이지에 `From the Publisher` A+ 노출, 3호·6호는 5칸 비교표(`Puzzles or activities` 100/47/48/48/120)까지 확인. delivered 7건 Drive id 전부 200이고 바이트 7/7 일치(T-226 종결), 카드의 메일함 계정 문자열 삭제 확인. CF 포트폴리오 footer 라이브 md5 c938a829 = 저장소. T-227(CF 메일)은 승인 뒤에도 발송 전 — 다음 회차 확인 1순위."
    }
   ]
  }

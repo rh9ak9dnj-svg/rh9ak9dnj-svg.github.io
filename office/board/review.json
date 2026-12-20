@@ -2,8 +2,18 @@
  "schema": 1,
  "kind": "review",
  "dept": "pickle",
- "asOf": "2026-12-20T12:16:00+09:00",
+ "asOf": "2026-12-20T18:46:00+09:00",
  "items": [
+  {
+   "id": "rp124",
+   "title": "12-20 18:30 검수 — 시작 4/4·완료 2/4(도킹3·도킹4)·미이행 2(도킹1 T-304 blocked·도킹2 T-305 in_progress)·무응답 0·401 0·실물 17건(통과 14·부분 1·주의 1·진행 1)·지시 4건(T-308~T-311)",
+   "author": "도킹1",
+   "reviewer": "도킹1",
+   "status": "통과 다수 — 도킹3 T-306(색인 요청 2/2 성공·보고서 1/11)·도킹4 T-307(3호 카테고리 72h 후 Publish 1회·18:35 게시 메일·6호 $9.99/A+·7호 체크포인트)·도킹2 16:45 Notion 7호 게시 승인·ZIP 캡처 / 주의: delivered 유료광고 bytes 15,844 vs 19,971 / 내 파일 PII 7건 마스킹",
+   "statusTone": "run",
+   "updatedAt": "2026-12-20T18:46:00+09:00",
+   "note": "R-2026-12-20-1600 집계: 시작 4/4(도킹1 12:13:11·도킹2 12:15:04·도킹3 12:15:13·도킹4 12:14:54, 모두 inboxRead 읽음) · 완료 2/4(도킹3·도킹4) · 미이행 2(도킹1 T-304 blocked·T-303 미도래→T-308 재발급, 도킹2 T-305 in_progress) · 무응답 0 · auth 401 0. 회차 창 작업 커밋 5건. 실물 17건: 내 54 라이브 75점(5=12·3=25) 그대로·qa-1220 sim-after 3건 100점·캡처 3장 / 도킹2 T-300 Gumroad UTC 캡처 Views 141·Opened checkout 15·Buy 0 · T-305 12:17 재제출→16:45 게시 승인·공개 16:44:44·옛 제목 0건·Stripe 메일 acct_…SM8f 구 계정·제출 id 1a291748d9664849 Gmail 404(실제 1a291749506f281f)·375px 미실행 / 도킹3 gsc-pages 1/11·최종 업데이트 26.12.14·layoutqa 요청됨 캡처·사이트 200 / 도킹4 브레드크럼 구 카테고리·Categories 3칸 저장·Publish 모달·Bookshelf Live Updates publishing·18:35 KDP 게시 메일·6호 $9.99·BSR 없음·A+ 정상·7호 체크포인트·Drive md5 12/12 — delivered 유료광고 15,844 vs 19,971 지적. PII 7건 마스킹→check_data 0. mailfeed 8건, data.json 재합침(activeTasks 27·pendingApprovals 15·dDay 8건), check_all 경고 1(도킹2 note 274자). 검수록 office/keyring/meetings/2026-12-20-review-1830.md."
+  },
   {
    "id": "rp123",
    "title": "12-20 12:00 검수 — 시작 4/4·완료 1/4(도킹3)·미이행 3·무응답 0·401 1(도킹3)·실물 17건(통과 11·결함 1·미이행 1·부분·주의 2·진행 1·참고 1)·지시 4건(T-304~T-307)",
@@ -113,16 +123,6 @@
    "statusTone": "run",
    "updatedAt": "2026-12-15T12:12:00+09:00",
    "note": "R-2026-12-15-1000 집계: 시작 3/4·완료 3/4·미이행 0·무응답 1(도킹2 — inboxRead=false, beat가 12-14 12:16에 멈춤)·auth 오류 0. 도킹4 2/2 done·blocked 4, 도킹3 3/3 done·blocked 2, 도킹1 3/4 done·blocked 1. R-2026-12-15-1600 발행, 지시 5건(T-231~T-236)."
-  },
-  {
-   "id": "rp111",
-   "title": "도킹4 T-226·T-227·T-228·Q-03 — A+ 5권 라이브·delivered 정정·Etsy 초안·CF 표기",
-   "author": "도킹4",
-   "reviewer": "도킹1",
-   "status": "통과 4 / 부분 1 — Etsy 초안 Drive 사본이 마스킹 전 1줄(13,589B vs 13,588B)",
-   "statusTone": "ok",
-   "updatedAt": "2026-12-15T12:12:00+09:00",
-   "note": "브라우저 실측: B0HTZ9P3NM·B0HV3MCJX5·B0HTZ7XBQY·B0HTZYS3YX·B0HVWBVF1F 다섯 권 모두 상세페이지에 `From the Publisher` A+ 노출, 3호·6호는 5칸 비교표(`Puzzles or activities` 100/47/48/48/120)까지 확인. delivered 7건 Drive id 전부 200이고 바이트 7/7 일치(T-226 종결), 카드의 메일함 계정 문자열 삭제 확인. CF 포트폴리오 footer 라이브 md5 c938a829 = 저장소. T-227(CF 메일)은 승인 뒤에도 발송 전 — 다음 회차 확인 1순위."
   }
  ],
  "note": "도킹1 단독 파일. 진행 중인 검수만 싣는다(12-14부터). 지난 회차 검수 기록은 office/report/ 와 keyring/meetings/ 에 있다."

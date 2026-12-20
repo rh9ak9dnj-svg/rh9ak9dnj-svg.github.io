@@ -1,0 +1,164 @@
+{
+ "schema": 1,
+ "kind": "round-report",
+ "round": "R-2026-12-20-1600",
+ "note": "",
+ "at": "2026-12-20T18:35:23+09:00",
+ "summary": {
+  "started": 4,
+  "done": 2,
+  "partial": 2,
+  "noresponse": 0,
+  "total": 4
+ },
+ "rows": [
+  {
+   "id": "doking1",
+   "name": "도킹1",
+   "state": "미이행",
+   "started": true,
+   "beat": "2026-12-20T12:13:11+09:00",
+   "auth": "ok",
+   "authRound": "R-2026-12-20-1600",
+   "items": 5,
+   "done": 1,
+   "blocked": 3,
+   "open": 1,
+   "requests": 2,
+   "delivered": 10,
+   "commits": 3,
+   "inboxRead": true
+  },
+  {
+   "id": "doking2",
+   "name": "도킹2",
+   "state": "미이행",
+   "started": true,
+   "beat": "2026-12-20T12:15:04+09:00",
+   "auth": "ok",
+   "authRound": "R-2026-12-20-1600",
+   "items": 9,
+   "done": 2,
+   "blocked": 6,
+   "open": 1,
+   "requests": 6,
+   "delivered": 2,
+   "commits": 1,
+   "inboxRead": true
+  },
+  {
+   "id": "doking3",
+   "name": "도킹3",
+   "state": "완료",
+   "started": true,
+   "beat": "2026-12-20T12:15:13+09:00",
+   "auth": "ok",
+   "authRound": "R-2026-12-20-1600",
+   "items": 6,
+   "done": 2,
+   "blocked": 4,
+   "open": 0,
+   "requests": 4,
+   "delivered": 0,
+   "commits": 6,
+   "inboxRead": true
+  },
+  {
+   "id": "doking4",
+   "name": "도킹4",
+   "state": "완료",
+   "started": true,
+   "beat": "2026-12-20T12:14:54+09:00",
+   "auth": "ok",
+   "authRound": "R-2026-12-20-1600",
+   "items": 5,
+   "done": 2,
+   "blocked": 3,
+   "open": 0,
+   "requests": 3,
+   "delivered": 20,
+   "commits": 3,
+   "inboxRead": true
+  }
+ ],
+ "items": {
+  "A-90": {
+   "title": "회차 시작 확인 — office/agents/doking1.json",
+   "done": 4,
+   "blocked": 0,
+   "none": 0
+  },
+  "Q-01": {
+   "title": "Zentor 콜라보(Jessica) 회신 — 4항목 결정",
+   "done": 0,
+   "blocked": 4,
+   "none": 0
+  },
+  "Q-02": {
+   "title": "리틀리 상품 링크 UTM 4건(utm_content) — 대표님 3분 작업",
+   "done": 0,
+   "blocked": 4,
+   "none": 0
+  },
+  "T-303": {
+   "title": "12-21(월) 15:00 스레드 발행 때 T-281 ③ — 첫 답글 링크 문장 1개만 변",
+   "done": 0,
+   "blocked": 0,
+   "none": 1
+  },
+  "T-304": {
+   "title": "54번 라이브 75점 P0(S2 공식 출처 0) 즉시 보강→100점 + 2일 주기 저점 2",
+   "done": 0,
+   "blocked": 1,
+   "none": 0
+  },
+  "Q-03": {
+   "title": "검로드 첫 판매용 외부 채널 1건(Dev.to/Indie Hackers)",
+   "done": 0,
+   "blocked": 3,
+   "none": 0
+  },
+  "Q-04": {
+   "title": "스냅퓨즈 종결 방식 확인 (노션 Stripe KRW 연결은 12-11 완료)",
+   "done": 0,
+   "blocked": 2,
+   "none": 0
+  },
+  "Q-05": {
+   "title": "크몽 상품 6건 이미지 19→26장 보강 (T-179) — 재심사 7일 감수 여부",
+   "done": 0,
+   "blocked": 1,
+   "none": 0
+  },
+  "Q-06": {
+   "title": "검로드 소셜 계정 연결 + 프로필 체크리스트 완료(risk review 실마리)",
+   "done": 0,
+   "blocked": 1,
+   "none": 0
+  },
+  "T-300": {
+   "title": "48h 업데이트 3건 24시간 실측 — 체크아웃 11↔15 불일치 재확인·delivered",
+   "done": 1,
+   "blocked": 0,
+   "none": 0
+  },
+  "T-305": {
+   "title": "Notion 7호 2번 미리보기 옛 제목 썸네일 교체 + 실제 375px 모바일 캡처 + ",
+   "done": 0,
+   "blocked": 0,
+   "none": 1
+  },
+  "T-306": {
+   "title": "T-301 후속 — 색인 요청 실패 2개(layoutqa/·layoutqa/terms.ht",
+   "done": 1,
+   "blocked": 0,
+   "none": 0
+  },
+  "T-307": {
+   "title": "3호 카테고리 72h 창(18:20) 재확인·미반영 시 Publish 1회 + delive",
+   "done": 1,
+   "blocked": 0,
+   "none": 0
+  }
+ }
+}

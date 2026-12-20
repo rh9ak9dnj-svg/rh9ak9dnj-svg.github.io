@@ -1,13 +1,13 @@
 {
  "task": "T-304 — 54번 라이브 P0 복구 + 저점 2편 보강 + live-meta-1220·qa-1220 기록",
  "status": "blocked",
- "blocked_reason": "티스토리 관리자 세션 없음 → 카카오계정 로그인 시 DKAPTCHA(지도 캡차) 차단. 브라우저 규칙상 캡차를 직접 풀 수 없고, QR 로그인(5분 유효) 2회 발급·재로그인 1회 모두 사용자 확인 없이 막힘(주말 결혼식 일정으로 도훈 님 앱 확인 불가). 편집은 한 건도 반영하지 못함.",
+ "blocked_reason": "티스토리 관리자 세션 없음 → 카카오계정 로그인 시 DKAPTCHA(지도 캡차) 차단. 브라우저 규칙상 캡차를 직접 풀 수 없고, QR 로그인(5분 유효) 2회 발급·재로그인 1회 모두 사용자 확인 없이 막힘(주말 결혼식 일정으로 {대표님} 앱 확인 불가). 편집은 한 건도 반영하지 못함.",
  "checked_at": "2026-12-20 12:15~12:55 KST",
  "method": "curl로 라이브 HTML(https://daily-saving-note.tistory.com/54 · /5 · /3)을 받아 meta[name=description]·article:published_time을 직접 읽고 analysis/tistory_lint_1215.py로 실측. 수정안은 오프라인 HTML 재구성으로 시뮬레이션(티스토리 description 생성 규칙 398자+'..' 적용).",
  "login_log": [
   {
    "at": "12:15",
-   "event": "https://daily-saving-note.tistory.com/manage/post/54 → www.tistory.com/auth/login 리다이렉트(세션 없음). 볼트에 tistory.com 로그인 없음, kakao.com(dohoons2@kakao.com)만 있음."
+   "event": "https://daily-saving-note.tistory.com/manage/post/54 → www.tistory.com/auth/login 리다이렉트(세션 없음). 볼트에 tistory.com 로그인 없음, kakao.com({카카오계정})만 있음."
   },
   {
    "at": "12:17",
@@ -31,7 +31,7 @@
   },
   {
    "at": "12:49",
-   "event": "steering: 도훈 님 앱 확인 불가(결혼식 일정) → 추가 인계 대기 중단, blocked로 마무리 지시."
+   "event": "steering: {대표님} 앱 확인 불가(결혼식 일정) → 추가 인계 대기 중단, blocked로 마무리 지시."
   }
  ],
  "post_54_live_before": {
@@ -488,5 +488,5 @@
  "reserved_posts": {
   "note": "예약 35(12-21)·32(12-22)·76·29는 발행 당일 같은 검사기 100점 기준으로 확인한다. 이번 회차에는 발행 전(비공개)이라 라이브 확인 불가."
  },
- "next_step": "도훈 님 앱 확인 가능 시 1) 원격 브라우저 카카오 캡차 1회 통과(로그인 상태 유지) 또는 카카오톡 QR 스캔 → 2) manage/post/54·5·3에 준비된 블록·문단·캡처 반영 → 3) 라이브 재검사 100점·P0 0 확인 → 4) live-meta-1220.json 갱신·doking1 카드 T-304 완료 → 5) push.sh."
+ "next_step": "{대표님} 앱 확인 가능 시 1) 원격 브라우저 카카오 캡차 1회 통과(로그인 상태 유지) 또는 카카오톡 QR 스캔 → 2) manage/post/54·5·3에 준비된 블록·문단·캡처 반영 → 3) 라이브 재검사 100점·P0 0 확인 → 4) live-meta-1220.json 갱신·doking1 카드 T-304 완료 → 5) push.sh."
 }
