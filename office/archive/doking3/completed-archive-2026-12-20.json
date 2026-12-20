@@ -2,7 +2,7 @@
  "schema": 1,
  "kind": "completed-archive",
  "id": "doking3",
- "note": "카드 completed 상한(12건) 때문에 12-20 10시 회차에서 내린 기록. 카드에서 지워도 근거는 남긴다. (12-20 10시 회차에서 1건 이관) / 12-20 11시 회차에서 1건 추가 이관(completed 상한 12건 유지 — GB/XI VAT HMRC) / 12-20 48h 회차에서 1건 추가 이관(completed 상한 12건 유지 — 4호 이용약관 요금표 정정)",
+ "note": "카드 completed 상한(12건) 때문에 12-20 10시 회차에서 내린 기록. 카드에서 지워도 근거는 남긴다. (12-20 10시 회차에서 1건 이관) / 12-20 11시 회차에서 1건 추가 이관(completed 상한 12건 유지 — GB/XI VAT HMRC) / 12-20 48h 회차에서 1건 추가 이관(completed 상한 12건 유지 — 4호 이용약관 요금표 정정) / 12-20 16시 회차에서 1건 추가 이관(completed 상한 12건 유지 — 3호 RapidAPI 문서 콜드스타트 수치 정정)",
  "items": [
   {
    "at": "12-18 11:57",
@@ -28,6 +28,15 @@
    "evidence": [
     "commit:2c486f5",
     "url:https://rh9ak9dnj-svg.github.io/layoutqa/terms.html"
+   ]
+  },
+  {
+   "at": "12-18 12:04",
+   "title": "3호 공개 RapidAPI 문서 콜드스타트 수치 정정 — 22.44초(12-17 오전) → 12.43초 실측으로, GB/XI 체크 숫자 반영",
+   "note": "리스팅 Docs 가 'about 20–25 s (22.55 s on 2026-12-12)'·'Re-measured 2026-12-17: 22.44 s cold'를 그대로 보여 주고 있었다. 12-17 15:59 T-263 배포 후 콜드 14.4~17.4초, 12-18 11:45 실측 12.43초 → 문서를 'about 12–17 s (12.43 s on 2026-12-18, 14.4–17.4 s on 2026-12-17), 웜 0.21–0.29 s' 로 교체하고 health check 60초 타임아웃 문장 추가, tax-id 표에 UK/Northern Ireland 추가. 저장 확인: 'Readme saved successfully', Last updated 2026-12-18 12:04. 같은 시각 공개 리스팅 Test 39%·Latency 810ms·Service Level 100%.",
+   "evidence": [
+    "commit:277de1d",
+    "url:https://github.com/rh9ak9dnj-svg/global-invoice-api/blob/main/docs/deploy.md"
    ]
   }
  ]
