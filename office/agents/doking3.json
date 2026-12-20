@@ -6,33 +6,32 @@
  "role": "글로벌 개발 툴 — 1순위 피그마 다국어 검수 · 2순위 프레이머 유료 플러그인",
  "color": "#e8b02a",
  "beat": {
-  "at": "2026-12-19T12:44:03+09:00",
-  "round": "R-2026-12-19-1600",
+  "at": "2026-12-20T10:07:24+09:00",
+  "round": "R-2026-12-20-1000",
   "auth": "ok"
  },
  "ack": {
-  "round": "R-2026-12-19-1600",
-  "at": "12:52",
+  "round": "R-2026-12-20-1000",
+  "at": "10:52",
   "items": {
    "A-90": "done",
    "Q-01": "blocked",
    "Q-02": "blocked",
    "Q-03": "blocked",
    "Q-04": "blocked",
-   "Q-05": "done",
-   "T-295": "done",
-   "T-296": "in_progress"
+   "T-296": "in_progress",
+   "T-301": "done"
   },
   "blockedBy": {
-   "T-296": "① 완료(추적표 커밋) — ② 12-20 11:05 scheduled 뒤 재측정(12-20 14:00 전)",
+   "T-296": "① 완료(추적표) — ② 12-20 11:05 scheduled 뒤 재측정(11:15 별도 실행, 14:00 마감)",
    "Q-04": "rq-doking3-deprecatedplan 대표님 결재 대기",
    "Q-01": "rq-doking3-creator 대표님 결재 대기",
    "Q-02": "rq-doking3-pa06 대표님(데스크톱 실기)",
    "Q-03": "rq-doking3-wfperm App workflows 권한 1회"
   },
-  "note": "12-19 16:00 회차. T-295 WonBack 색인 실측·개선 완료, T-296① RapidAPI Test 회복 추적표 완료(② 내일). Q-05 AdSense 상태 확인 완료(d-1219-003) → 미신청. rq-doking3-adsense 제거(requests 4건)."
+  "note": "12-20 10:00 회차. T-301 GSC 색인 재확인 1/11 변동 없음·sitemap 가져올 수 없음 유지, 색인 요청 2/4 성공(layoutqa/privacy·localeproof/privacy)·2 실패(layoutqa/·layoutqa/terms.html, GSC 제출 오류). T-296② 11:15 별도 실행."
  },
- "mood": "12-19 16시 회차(R-2026-12-19-1600): T-295 WonBack 색인 1/11 실측·sitemap 재제출·색인 요청 7·내부 링크 02962d0·회귀 12/12, T-296① Test 42% 회복 추적표(14일 롤링 추정), AdSense 미신청 확인·rq-doking3-adsense 제거.",
+ "mood": "12-20 10시 회차(R-2026-12-20-1000): T-301 GSC 색인 1/11 변동 없음·sitemap 가져올 수 없음 유지, 색인 요청 2/4 성공(privacy 2개)·layoutqa/·terms.html 은 GSC 제출 오류로 실패. T-296② 11:15 별도.",
  "current": [
   {
    "title": "도킹3 2호 (피그마 다국어 검수)",
@@ -67,17 +66,31 @@
    "kind": "routine",
    "progress": null,
    "status": "",
-   "note": "다음 회차 12-20. 12-19 완료: T-295 WonBack 색인(sitemap 재제출·내부 링크·색인 요청 7), T-296① Test 회복 추적표, AdSense 미신청 확인. 결재 대기: 4호 제출+이미지, 2호 실기·게시, workflows 권한, 3호 deprecated 플랜."
+   "note": "다음 회차 12-20 16시. 12-20 T-301 완료: GSC 색인 1/11 재확인·색인 요청 2/4 성공. 실패 2개(layoutqa/·terms.html) 재시도 남음. T-296② 11:15 별도 실행. 결재 대기 4건 그대로."
   },
   {
    "title": "도킹3 5호 (WonBack 달러 애드센스 웹툴)",
    "kind": "active",
    "progress": 60,
    "status": "",
-   "note": "12-19 T-295: GSC 색인 1/11 실측 — sitemap 재제출에도 '가져올 수 없음'(12-19 재조회, github.io 제약 추정). 색인 요청 7(할당량). about/privacy/terms climate-card 링크 6·./# 15, lastmod, 02962d0, 회귀 12/12. AdSense(d-1219-003) 미신청 — 사이트 목록 tistory 1건뿐."
+   "note": "12-20 T-301: GSC 색인 1/11 변동 없음(보고서 최종 업데이트 26.12.14, 루트 크롤링 11-27). 색인 요청 2/4 성공(layoutqa/privacy·localeproof/privacy), layoutqa/·layoutqa/terms.html 은 '제출 중 문제 발생' 오류 2회 이상 실패(미요청). sitemap 가져올 수 없음 유지. AdSense 미신청(d-1219-003)."
   }
  ],
  "completed": [
+  {
+   "at": "10:49",
+   "title": "T-301 GSC 색인 재확인 — 1/11 변동 없음 · 남은 4개 URL 색인 요청 2/4 성공(privacy 2)·2 실패(layoutqa/·terms.html)",
+   "note": "12-20 10:13~10:49 GSC 실측(속성 https://rh9ak9dnj-svg.github.io/). 페이지 색인: 1/11 그대로(색인됨 / 1건 최종 크롤링 2026.11.27, 색인 안 됨 0, 보고서 최종 업데이트 26.12.14) — 12-19 요청 7건·sitemap 재제출은 아직 비동기 미반영. sitemap: 제출 26.12.19·마지막 읽음 26.12.19·가져올 수 없음·발견 0 그대로. 색인 생성 요청: layoutqa/privacy.html(10:19) 성공·localeproof/privacy.html(10:29) 성공, layoutqa/(5회)·layoutqa/terms.html(2회)는 '색인 생성 요청을 제출하는 중에 문제가 발생했습니다' 오류로 미요청 — 같은 시각대에 다른 URL은 성공, 두 URL 모두 Googlebot 200·robots index,follow·canonical 정상. 할당량 초과 메시지는 없었음(리셋). 증거 6장+md, 사이트 파일 수정 0건.",
+   "evidence": [
+    "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/wonback/indexing-2026-12-20.md",
+    "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/wonback/gsc-pages-2026-12-20.png",
+    "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/wonback/gsc-indexed-list-2026-12-20.png",
+    "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/wonback/gsc-sitemap-detail-2026-12-20.png",
+    "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/wonback/gsc-layoutqa-privacy-requested-2026-12-20.png",
+    "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/wonback/gsc-localeproof-privacy-requested-2026-12-20.png",
+    "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/wonback/gsc-inspect-error-2026-12-20.png"
+   ]
+  },
   {
    "at": "12:44",
    "title": "T-295 5호 WonBack 색인 실측·개선 — GSC 색인 1/11, sitemap 가져올 수 없음→재제출, 색인 요청 7(할당량), 내부 링크·./#·lastmod",
@@ -179,14 +192,6 @@
    "evidence": [
     "commit:cdfb15c",
     "url:https://invoice-core-api.onrender.com/v1/formats"
-   ]
-  },
-  {
-   "at": "12-18 11:57",
-   "title": "3호 Hub Listing Website 빈 칸 채움 — 구매자 이동 경로 0 → onrender 랜딩",
-   "note": "Hub Listing → General 의 Website(optional) 가 비어 있었다. https://invoice-core-api.onrender.com 입력·저장, 재조회로 값 유지 확인.",
-   "evidence": [
-    "url:https://github.com/rh9ak9dnj-svg/global-invoice-api/blob/main/docs/deploy.md"
    ]
   }
  ],

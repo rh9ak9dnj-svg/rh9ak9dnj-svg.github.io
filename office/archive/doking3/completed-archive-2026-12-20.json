@@ -1,0 +1,16 @@
+{
+ "schema": 1,
+ "kind": "completed-archive",
+ "id": "doking3",
+ "note": "카드 completed 상한(12건) 때문에 12-20 10시 회차에서 내린 기록. 카드에서 지워도 근거는 남긴다. (12-20 10시 회차에서 1건 이관)",
+ "items": [
+  {
+   "at": "12-18 11:57",
+   "title": "3호 Hub Listing Website 빈 칸 채움 — 구매자 이동 경로 0 → onrender 랜딩",
+   "note": "Hub Listing → General 의 Website(optional) 가 비어 있었다. https://invoice-core-api.onrender.com 입력·저장, 재조회로 값 유지 확인.",
+   "evidence": [
+    "url:https://github.com/rh9ak9dnj-svg/global-invoice-api/blob/main/docs/deploy.md"
+   ]
+  }
+ ]
+}
