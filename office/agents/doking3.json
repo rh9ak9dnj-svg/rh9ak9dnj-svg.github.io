@@ -6,32 +6,31 @@
  "role": "글로벌 개발 툴 — 1순위 피그마 다국어 검수 · 2순위 프레이머 유료 플러그인",
  "color": "#e8b02a",
  "beat": {
-  "at": "2026-12-20T10:07:24+09:00",
+  "at": "2026-12-20T11:15:50+09:00",
   "round": "R-2026-12-20-1000",
   "auth": "ok"
  },
  "ack": {
   "round": "R-2026-12-20-1000",
-  "at": "10:41",
+  "at": "11:20",
   "items": {
    "A-90": "done",
    "Q-01": "blocked",
    "Q-02": "blocked",
    "Q-03": "blocked",
    "Q-04": "blocked",
-   "T-296": "in_progress",
+   "T-296": "done",
    "T-301": "done"
   },
   "blockedBy": {
-   "T-296": "① 완료(추적표) — ② 12-20 11:05 scheduled 뒤 재측정(11:15 별도 실행, 14:00 마감)",
    "Q-04": "rq-doking3-deprecatedplan 대표님 결재 대기",
    "Q-01": "rq-doking3-creator 대표님 결재 대기",
    "Q-02": "rq-doking3-pa06 대표님(데스크톱 실기)",
    "Q-03": "rq-doking3-wfperm App workflows 권한 1회"
   },
-  "note": "12-20 10:00 회차. T-301 GSC 색인 재확인 1/11 변동 없음·sitemap 가져올 수 없음 유지, 색인 요청 2/4 성공(layoutqa/privacy·localeproof/privacy)·2 실패(layoutqa/·layoutqa/terms.html, GSC 제출 오류). T-296② 11:15 별도 실행."
+  "note": "12-20 10:00 회차. T-301 done(GSC 색인 1/11 변동 없음, 색인 요청 2/4 성공). T-296② done(11:16~11:18 실측 — 12-20 11:05 scheduled Successful 13,208ms, 공개 Test 42% 유지, 14일 롤링 기대 42% 적중). 결재 대기 4건 blocked 유지."
  },
- "mood": "12-20 10시 회차(R-2026-12-20-1000): T-301 GSC 색인 1/11 변동 없음·sitemap 가져올 수 없음 유지, 색인 요청 2/4 성공(privacy 2개)·layoutqa/·terms.html 은 GSC 제출 오류로 실패. T-296② 11:15 별도.",
+ "mood": "12-20 10시 회차(R-2026-12-20-1000): T-301 GSC 색인 1/11 유지·색인 요청 2/4 성공. T-296② 완료 — RapidAPI 11:05 scheduled Successful 13,208ms(2연속)·Test 42% 유지(기대 42% 적중, 14일 롤링 7/7). 결재 대기 4건 그대로.",
  "current": [
   {
    "title": "도킹3 2호 (피그마 다국어 검수)",
@@ -50,9 +49,9 @@
   {
    "title": "도킹3 3호 (인보이스 API)",
    "kind": "active",
-   "progress": 88,
+   "progress": 90,
    "status": "",
-   "note": "12-19: RapidAPI 11:05 scheduled Successful 13,510ms(60초 설정 뒤 첫 scheduled). 공개 Test 44%→42%·8.8·100%·810ms. T-296① 회복 추적표: 공식 창 비공개, 관측 6점은 '최근 14일 롤링' 6/6 일치(추정) — 실패 6건 12-28~01-01 이탈. ② 12-20 재측정. keepalive·Deprecated 플랜 승인 대기."
+   "note": "12-20: RapidAPI 11:05 scheduled Successful 13,208ms(60초 설정 뒤 2연속). 공개 Test 42%→42%(변동 없음)·8.8·100%·810ms, Health SUCCESS(11:05:10). T-296② 14일 롤링 가설 기대 42%=실측 42% 적중(7/7). 실패 6건 이탈 12-28~01-01. keepalive·Deprecated 플랜 승인 대기."
   },
   {
    "title": "도킹3 1호 (VS코드 스니펫)",
@@ -66,7 +65,7 @@
    "kind": "routine",
    "progress": null,
    "status": "",
-   "note": "다음 회차 12-20 16시. 12-20 T-301 완료: GSC 색인 1/11 재확인·색인 요청 2/4 성공. 실패 2개(layoutqa/·terms.html) 재시도 남음. T-296② 11:15 별도 실행. 결재 대기 4건 그대로."
+   "note": "다음 회차 12-20 16시. 12-20 T-301 완료(GSC 색인 1/11·색인 요청 2/4, layoutqa/·terms.html 재시도 남음), T-296② 완료(RapidAPI scheduled Successful 13,208ms·Test 42% 유지, 가설 적중). 결재 대기 4건 그대로."
   },
   {
    "title": "도킹3 5호 (WonBack 달러 애드센스 웹툴)",
@@ -77,6 +76,19 @@
   }
  ],
  "completed": [
+  {
+   "at": "11:20",
+   "title": "T-296② 12-20 11:05 scheduled Health check Successful 13,208ms · 공개 Test 42% 유지(14일 롤링 기대 42% 적중 7/7)",
+   "note": "12-20 11:16~11:18 KST Studio·공개 리스팅 실측. ① 12-20 11:05 scheduled Successful 13,208ms(실행 ID testexecution_658acf5b-9b2e-4719-9833-7caa2ccd981c, Http.get 13,207.95ms 200 OK, Assert 0.01ms) — 60초 설정 뒤 2연속 Successful. ② Hub Listing Health Check Status SUCCESS(마지막 실행 2026. 12. 20. 11:05:10). ③ 공개 리스팅 8.8 Popularity·100% Service Level·810ms Latency·42% Test(12-19 42% → 변동 없음, 기대 42%와 일치)·평점 0·구독자 1·플랜 3줄 그대로. ④ 추적표 §5 갱신, 캡처 4장 크롭(A-95·A-98), 증거 md rapidapi-healthcheck-evidence-2026-12-20.md. 공개 변경 2건 미실행 유지.",
+   "evidence": [
+    "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/invoice-api/rapidapi-test-recovery-tracker-2026-12-19.md",
+    "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/invoice-api/rapidapi-healthcheck-evidence-2026-12-20.md",
+    "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/invoice-api/rapidapi-healthcheck-results-2026-12-20.png",
+    "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/invoice-api/rapidapi-healthcheck-exec-report-2026-12-20.png",
+    "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/invoice-api/rapidapi-hublisting-healthcheck-success-2026-12-20.png",
+    "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/invoice-api/rapidapi-public-listing-metrics-plans-2026-12-20.png"
+   ]
+  },
   {
    "at": "10:40",
    "title": "T-301 GSC 색인 재확인 — 1/11 변동 없음 · 남은 4개 URL 색인 요청 2/4 성공(privacy 2)·2 실패(layoutqa/·terms.html)",
@@ -183,15 +195,6 @@
    "evidence": [
     "commit:2c486f5",
     "url:https://rh9ak9dnj-svg.github.io/layoutqa/terms.html"
-   ]
-  },
-  {
-   "at": "12-18 11:58",
-   "title": "3호 GB/XI VAT HMRC 체크 숫자 구현 — '체크 숫자 없음' 오답·무효 번호 통과(실사용 결함) 수정",
-   "note": "GB980780685(정답 84)가 not_supported/'GB publishes no check digit' 로 well-formed 처리되던 것. HMRC 2009 개발자 포럼 규칙(가중치 8,7,6,5,4,3,2,10,1 mod97, 97-55=42, serial<100 은 97만, 12자리 지점은 앞 9자리, GD/HA 는 체크 없음) 구현. source 를 VIES→HMRC 로 교정. pytest 299→313, 라이브 6벡터(ok/failed/unpublished) 실측.",
-   "evidence": [
-    "commit:cdfb15c",
-    "url:https://invoice-core-api.onrender.com/v1/formats"
    ]
   }
  ],

@@ -2,7 +2,7 @@
  "schema": 1,
  "kind": "completed-archive",
  "id": "doking3",
- "note": "카드 completed 상한(12건) 때문에 12-20 10시 회차에서 내린 기록. 카드에서 지워도 근거는 남긴다. (12-20 10시 회차에서 1건 이관)",
+ "note": "카드 completed 상한(12건) 때문에 12-20 10시 회차에서 내린 기록. 카드에서 지워도 근거는 남긴다. (12-20 10시 회차에서 1건 이관) / 12-20 11시 회차에서 1건 추가 이관(completed 상한 12건 유지 — GB/XI VAT HMRC)",
  "items": [
   {
    "at": "12-18 11:57",
@@ -10,6 +10,15 @@
    "note": "Hub Listing → General 의 Website(optional) 가 비어 있었다. https://invoice-core-api.onrender.com 입력·저장, 재조회로 값 유지 확인.",
    "evidence": [
     "url:https://github.com/rh9ak9dnj-svg/global-invoice-api/blob/main/docs/deploy.md"
+   ]
+  },
+  {
+   "at": "12-18 11:58",
+   "title": "3호 GB/XI VAT HMRC 체크 숫자 구현 — '체크 숫자 없음' 오답·무효 번호 통과(실사용 결함) 수정",
+   "note": "GB980780685(정답 84)가 not_supported/'GB publishes no check digit' 로 well-formed 처리되던 것. HMRC 2009 개발자 포럼 규칙(가중치 8,7,6,5,4,3,2,10,1 mod97, 97-55=42, serial<100 은 97만, 12자리 지점은 앞 9자리, GD/HA 는 체크 없음) 구현. source 를 VIES→HMRC 로 교정. pytest 299→313, 라이브 6벡터(ok/failed/unpublished) 실측.",
+   "evidence": [
+    "commit:cdfb15c",
+    "url:https://invoice-core-api.onrender.com/v1/formats"
    ]
   }
  ]
