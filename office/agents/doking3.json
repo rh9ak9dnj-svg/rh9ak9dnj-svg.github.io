@@ -6,9 +6,9 @@
  "role": "글로벌 개발 툴 — 1순위 피그마 다국어 검수 · 2순위 프레이머 유료 플러그인",
  "color": "#e8b02a",
  "beat": {
-  "at": "2026-12-20T11:15:50+09:00",
+  "at": "2026-12-20T11:44:27+09:00",
   "round": "R-2026-12-20-1000",
-  "auth": "ok"
+  "auth": "401"
  },
  "ack": {
   "round": "R-2026-12-20-1000",
@@ -30,52 +30,65 @@
   },
   "note": "12-20 10:00 회차. T-301 done(GSC 색인 1/11 변동 없음, 색인 요청 2/4 성공). T-296② done(11:16~11:18 실측 — 12-20 11:05 scheduled Successful 13,208ms, 공개 Test 42% 유지, 14일 롤링 기대 42% 적중). 결재 대기 4건 blocked 유지."
  },
- "mood": "12-20 10시 회차(R-2026-12-20-1000): T-301 GSC 색인 1/11 유지·색인 요청 2/4 성공. T-296② 완료 — RapidAPI 11:05 scheduled Successful 13,208ms(2연속)·Test 42% 유지(기대 42% 적중, 14일 롤링 7/7). 결재 대기 4건 그대로.",
+ "mood": "12-20 48h 회차: 3호 모바일 가로 넘침 58~177px→0·랜딩 예시 JSON 실제 응답 일치·통과 체크 message null·VAT GR/UK 별칭(ff9b384). WonBack 복사 날짜 16 Dec·서브페이지 meta 3건 160자(7cf6472). 1호 143/10·2호 162·4호 159. 결재 대기 4건 그대로.",
  "current": [
   {
    "title": "도킹3 2호 (피그마 다국어 검수)",
    "kind": "waiting",
    "progress": null,
    "status": "",
-   "note": "12-18: verify 162/162·클레임 41·[english]/[polar] 통과, oneclick zip 의 manifest·dist/code.js·dist/ui.html md5 가 현재 dist 와 3/3 일치(재패키징 불필요), Polar $19 체크아웃 200. 남은 것 = 데스크톱 30분 실기·GIF·게시(2FA)."
+   "note": "12-20: verify 162/162·클레임 41·oneclick zip↔dist md5 3/3·Polar $19 200. privacy meta 199→153자·375px 0px. 남은 것 = 데스크톱 30분 실기·GIF·게시(2FA)."
   },
   {
    "title": "도킹3 4호 (프레이머 유료 플러그인)",
    "kind": "waiting",
    "progress": null,
    "status": "",
-   "note": "12-18: 약관 §2 요금표가 무료 CSV/Markdown 을 Pro 로, 통화도 EUR 우선으로 팔던 것을 코드·랜딩과 통일(2c486f5, 라이브 확인). vitest 159·tsc 0·자격증명 0·plugin.zip 은 오늘 빌드와 동일 해시. 남은 병목 그대로 = 제출 승인 + 마켓 동작 화면 캡처(Polar Archive 유지)."
+   "note": "12-20: vitest 159·tsc 0·verify 통과·plugin.zip↔dist 5파일 일치. privacy/terms meta 203/195→158/148자·375px 0px. 남은 병목 = 제출 승인 + 마켓 이미지(Polar Archive 유지)."
   },
   {
    "title": "도킹3 3호 (인보이스 API)",
    "kind": "active",
    "progress": 90,
    "status": "",
-   "note": "12-20: RapidAPI 11:05 scheduled Successful 13,208ms(60초 설정 뒤 2연속). 공개 Test 42%→42%(변동 없음)·8.8·100%·810ms, Health SUCCESS(11:05:10). T-296② 14일 롤링 가설 기대 42%=실측 42% 적중(7/7). 실패 6건 이탈 12-28~01-01. keepalive·Deprecated 플랜 승인 대기."
+   "note": "12-20 48h: 모바일 11개 URL×5폭 가로 넘침 0px(전 375px 58~177px)·랜딩 예시 JSON 실물 일치·통과 체크 message null·VAT GR/UK 별칭(ff9b384)·pytest 316. RapidAPI Test 42%·Health SUCCESS. keepalive·Deprecated 승인 대기."
   },
   {
    "title": "도킹3 1호 (VS코드 스니펫)",
    "kind": "active",
    "progress": 70,
    "status": "",
-   "note": "12-18 실측: 내려받기 140(12-16 137)·설치 9·updateCount 5·평점 표시 0·결제 0, 순위 2/50·1/50·4/50 그대로, 148/148·클레임 27 PASS. v0.3.4 업로드 경로(PAT 폐기+workflows 권한) 결재 대기 — 12-23~12-30 판정 유지."
+   "note": "12-20 실측: 내려받기 143(12-18 140)·설치 10(9)·ratingcount 0·v0.3.3, 순위 2/50·1/50·4/50 그대로, 148/148·클레임 27. v0.3.4 업로드 경로 결재 대기 — 12-23~12-30 판정 유지."
   },
   {
    "title": "도킹3 상시 (48시간 주기 제품 퀄리티 업데이트)",
    "kind": "routine",
    "progress": null,
    "status": "",
-   "note": "다음 회차 12-20 16시. 12-20 T-301 완료(GSC 색인 1/11·색인 요청 2/4, layoutqa/·terms.html 재시도 남음), T-296② 완료(RapidAPI scheduled Successful 13,208ms·Test 42% 유지, 가설 적중). 결재 대기 4건 그대로."
+   "note": "12-20 48h 회차 완료(11:43~12:01): 3호 모바일 넘침 0·예시 JSON·message null·GR/UK 별칭, WonBack 복사 날짜·서브페이지 meta 160자. 다음 회차 12-22. 결재 대기 4건 그대로."
   },
   {
    "title": "도킹3 5호 (WonBack 달러 애드센스 웹툴)",
    "kind": "active",
    "progress": 60,
    "status": "",
-   "note": "12-20 T-301: GSC 색인 1/11 변동 없음(보고서 최종 업데이트 26.12.14, 루트 크롤링 11-27). 색인 요청 2/4 성공(layoutqa/privacy·localeproof/privacy), layoutqa/·layoutqa/terms.html 은 '제출 중 문제 발생' 오류 2회 이상 실패(미요청). sitemap 가져올 수 없음 유지. AdSense 미신청(d-1219-003)."
+   "note": "12-20 48h: 'Copy this plan' 날짜 29 Nov→16 Dec 정정·?v=1220, 회귀 12/12(라이브)·375px 0px. T-301 색인 1/11·요청 2/4. AdSense 미신청(d-1219-003)."
   }
  ],
  "completed": [
+  {
+   "at": "12:01",
+   "title": "12-20 48시간 퀄리티 업데이트 — 3호 모바일 넘침 58~177px→0·랜딩 예시 JSON 정정·통과 체크 message null·GR/UK VAT 별칭·WonBack 복사 날짜·서브페이지 meta 160자",
+   "note": "11:43~12:01 KST. 구매자 시점 실측에서 6건 수정. ① 3호 375px 가로 넘침: / 58px(360px 73)·/demo/ubl-eu-de 35px·/demo/ubl-broken 177px → @media(max-width:640px) 표 자체 스크롤로 11개 URL×5폭 0px. ② 랜딩 예시 JSON 이 document.invoice_number·totals.currency·문자열 금액·checks[].ok·없는 check payable(실제 references.invoice_number·currency.code·숫자·passed) → 실제 응답 구조로 교체+회귀 테스트. ③ passed:true 체크에 실패 문구('Currency EUR is not a known ISO 4217 code.' 등) → passed is False 일 때만 message. ④ country=GR(EL)·UK(GB) 접두사 없는 VAT 번호가 'No offline VAT format' 로 검사 생략 → 별칭 추가(라이브 확인). ⑤ WonBack 복사 문구 'Fares checked 29 Nov 2026'→16 Dec. ⑥ layoutqa/privacy·terms·localeproof/privacy meta 203/195/199→158/148/153자. ＋favicon 404 제거. pytest 316·1호 148·2호 162·4호 159·WonBack 12/12. 공개 결재 항목 미실행.",
+   "evidence": [
+    "commit:ff9b384",
+    "commit:7cf6472",
+    "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/invoice-api/48h-quality-2026-12-20.md",
+    "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/invoice-api/invoice-landing-pricing-375-2026-12-20.png",
+    "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/invoice-api/invoice-demo-broken-checks-375-2026-12-20.png",
+    "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/wonback/quality-2026-12-20.md"
+   ]
+  },
   {
    "at": "11:20",
    "title": "T-296② 12-20 11:05 scheduled Health check Successful 13,208ms · 공개 Test 42% 유지(14일 롤링 기대 42% 적중 7/7)",
@@ -187,21 +200,12 @@
     "commit:277de1d",
     "url:https://github.com/rh9ak9dnj-svg/global-invoice-api/blob/main/docs/deploy.md"
    ]
-  },
-  {
-   "at": "12-18 12:00",
-   "title": "4호 이용약관 요금표 정정 — 무료 CSV/Markdown 을 Pro 로 팔던 문구, EUR 우선 표기",
-   "note": "코드는 CSV/Markdown 무료(ScanTab export-row 게이트 없음)·랜딩도 무료인데 terms §2 만 'Pro: CSV and Markdown reports'·'€29 one-time'. 무료 칸으로 옮기고 Pro='reports for every page you scan', $32 우선·€29 병기, Last updated 2026-12-18. 라이브 200에서 실측 확인.",
-   "evidence": [
-    "commit:2c486f5",
-    "url:https://rh9ak9dnj-svg.github.io/layoutqa/terms.html"
-   ]
   }
  ],
  "improve": [
   "콜드 스타트는 이제 코드가 아니라 플랫폼 몫이다 — 남은 지렛대는 5분 keepalive(workflows 권한 1회, rq-doking3-wfperm)뿐이고, 그것이 붙으면 첫 호출이 0.22초가 된다",
   "예열처럼 '좋은 생각'도 0.1 CPU 무료 인스턴스에서는 응답과 CPU 를 다툰다 — 배포 전에 자원 경합을 가정하고 위치를 정해야 한다(시작 시 예열 33.6초 → 응답 뒤 14.4초)",
-  "3호 RapidAPI 문서의 공개 지표(Test 45%)는 keepalive 가 붙어 콜드가 사라져야 측정상 회복된다 — 문서 문구는 12-17 정정 완료"
+  "200 응답만 확인하면 놓친다 — 같은 페이지를 375px 로 열고 복사 버튼 출력물까지 봐야 3호 랜딩 58px 넘침·WonBack 복사 날짜 같은 구매자 결함이 보였다"
  ],
  "requests": [
   {

@@ -2,7 +2,7 @@
  "schema": 1,
  "kind": "completed-archive",
  "id": "doking3",
- "note": "카드 completed 상한(12건) 때문에 12-20 10시 회차에서 내린 기록. 카드에서 지워도 근거는 남긴다. (12-20 10시 회차에서 1건 이관) / 12-20 11시 회차에서 1건 추가 이관(completed 상한 12건 유지 — GB/XI VAT HMRC)",
+ "note": "카드 completed 상한(12건) 때문에 12-20 10시 회차에서 내린 기록. 카드에서 지워도 근거는 남긴다. (12-20 10시 회차에서 1건 이관) / 12-20 11시 회차에서 1건 추가 이관(completed 상한 12건 유지 — GB/XI VAT HMRC) / 12-20 48h 회차에서 1건 추가 이관(completed 상한 12건 유지 — 4호 이용약관 요금표 정정)",
  "items": [
   {
    "at": "12-18 11:57",
@@ -19,6 +19,15 @@
    "evidence": [
     "commit:cdfb15c",
     "url:https://invoice-core-api.onrender.com/v1/formats"
+   ]
+  },
+  {
+   "at": "12-18 12:00",
+   "title": "4호 이용약관 요금표 정정 — 무료 CSV/Markdown 을 Pro 로 팔던 문구, EUR 우선 표기",
+   "note": "코드는 CSV/Markdown 무료(ScanTab export-row 게이트 없음)·랜딩도 무료인데 terms §2 만 'Pro: CSV and Markdown reports'·'€29 one-time'. 무료 칸으로 옮기고 Pro='reports for every page you scan', $32 우선·€29 병기, Last updated 2026-12-18. 라이브 200에서 실측 확인.",
+   "evidence": [
+    "commit:2c486f5",
+    "url:https://rh9ak9dnj-svg.github.io/layoutqa/terms.html"
    ]
   }
  ]
