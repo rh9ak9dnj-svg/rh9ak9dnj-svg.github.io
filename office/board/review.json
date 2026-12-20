@@ -2,7 +2,7 @@
  "schema": 1,
  "kind": "review",
  "dept": "pickle",
- "asOf": "2026-12-20T18:46:00+09:00",
+ "asOf": "2026-12-20T18:44:00+09:00",
  "items": [
   {
    "id": "rp124",
@@ -11,7 +11,7 @@
    "reviewer": "도킹1",
    "status": "통과 다수 — 도킹3 T-306(색인 요청 2/2 성공·보고서 1/11)·도킹4 T-307(3호 카테고리 72h 후 Publish 1회·18:35 게시 메일·6호 $9.99/A+·7호 체크포인트)·도킹2 16:45 Notion 7호 게시 승인·ZIP 캡처 / 주의: delivered 유료광고 bytes 15,844 vs 19,971 / 내 파일 PII 7건 마스킹",
    "statusTone": "run",
-   "updatedAt": "2026-12-20T18:46:00+09:00",
+   "updatedAt": "2026-12-20T18:44:00+09:00",
    "note": "R-2026-12-20-1600 집계: 시작 4/4(도킹1 12:13:11·도킹2 12:15:04·도킹3 12:15:13·도킹4 12:14:54, 모두 inboxRead 읽음) · 완료 2/4(도킹3·도킹4) · 미이행 2(도킹1 T-304 blocked·T-303 미도래→T-308 재발급, 도킹2 T-305 in_progress) · 무응답 0 · auth 401 0. 회차 창 작업 커밋 5건. 실물 17건: 내 54 라이브 75점(5=12·3=25) 그대로·qa-1220 sim-after 3건 100점·캡처 3장 / 도킹2 T-300 Gumroad UTC 캡처 Views 141·Opened checkout 15·Buy 0 · T-305 12:17 재제출→16:45 게시 승인·공개 16:44:44·옛 제목 0건·Stripe 메일 acct_…SM8f 구 계정·제출 id 1a291748d9664849 Gmail 404(실제 1a291749506f281f)·375px 미실행 / 도킹3 gsc-pages 1/11·최종 업데이트 26.12.14·layoutqa 요청됨 캡처·사이트 200 / 도킹4 브레드크럼 구 카테고리·Categories 3칸 저장·Publish 모달·Bookshelf Live Updates publishing·18:35 KDP 게시 메일·6호 $9.99·BSR 없음·A+ 정상·7호 체크포인트·Drive md5 12/12 — delivered 유료광고 15,844 vs 19,971 지적. PII 7건 마스킹→check_data 0. mailfeed 8건, data.json 재합침(activeTasks 27·pendingApprovals 15·dDay 8건), check_all 경고 1(도킹2 note 274자). 검수록 office/keyring/meetings/2026-12-20-review-1830.md."
   },
   {

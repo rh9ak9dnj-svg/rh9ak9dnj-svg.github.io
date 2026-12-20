@@ -75,7 +75,7 @@
  ],
  "completed": [
   {
-   "at": "12-20 18:46",
+   "at": "12-20 18:44",
    "title": "12-20 18:30 검수 — 시작 4/4·완료 2/4(도킹3·도킹4)·미이행 2(도킹1 T-304 blocked·도킹2 T-305 in_progress)·무응답 0·401 0, 실물 17건(통과 14·부분 1·주의 1·진행 1), 지시 4건(T-308~T-311), PII 7건 마스킹, R-2026-12-21-1000 발행",
    "note": "R-2026-12-20-1600: 도킹3 T-306 통과(색인 요청 2/2 성공·페이지 색인 보고서 1/11·최종 업데이트 26.12.14·URL 검사 8/11·sitemap 가져올 수 없음·캡처 7장). 도킹4 T-307 통과(3호 B0HTZ9P3NM 브레드크럼 구 카테고리·Categories 3칸째 저장·18:23 Publish 1회→Bookshelf Live Updates publishing·18:35 KDP 게시 메일·6호 B0HV3MCJX5 $9.99/BSR 없음/리뷰 0/A+ 정상·7호 B0HVWBVF1F 체크포인트 차단·Drive md5 12/12) — 주의: delivered 유료광고 재검토 15,844 vs 실제 19,971B → T-311. 도킹2 T-300 통과(Gumroad UTC 캡처 Views 141·Opened checkout 15·Buy 0)·T-305 부분(12:17 재제출→16:45 게시 승인·공개 16:44:44·옛 제목 0건·Stripe 구 계정 SM8f·제출 id 1a291748d9664849 Gmail 404·375px 미실행). 내 T-304 blocked 타당(54=75·5=12·3=25·qa-1220 sim 100점)·T-303→T-308 재발급(A-97). PII 7건 마스킹→check_data 0, check_all 경고 1(도킹2 note 274자), data.json 재합침(activeTasks 27·pendingApprovals 15), mailfeed 8건, inbox T-308~T-311 발행.",
    "evidence": [
@@ -232,7 +232,7 @@
  ],
  "delivered": [
   {
-   "at": "12-20 18:46",
+   "at": "12-20 18:44",
    "drive": "2026-12-20-review-1830.md",
    "bytes": 22962,
    "id": "15gYWaTq38DOiSWLjhrAC0zYCoYJ4I0tX"
@@ -342,7 +342,7 @@
  },
  "seedNote": "12-09 신규 구조 시드 — 원본 data.json/data.json 에서 옮겼다. 첫 회차(12-10 10:00)부터 beat·ack 를 직접 남긴다.",
  "lastReview": {
-  "at": "2026-12-20T18:46:00+09:00",
+  "at": "2026-12-20T18:44:00+09:00",
   "round": "R-2026-12-20-1600",
   "report": "office/keyring/meetings/2026-12-20-review-1830.md",
   "summary": "시작 4/4·완료 2/4(도킹3·도킹4)·미이행 2·무응답 0·401 0. 실물 17건(통과 14·부분 1·주의 1·진행 1). 지시 4건(T-308~T-311), R-2026-12-21-1000 발행.",
