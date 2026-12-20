@@ -1,0 +1,41 @@
+{
+ "schema": 1,
+ "kind": "agent-archive",
+ "agent": "doking4",
+ "movedAt": "2026-12-20T12:15:00+09:00",
+ "note": "12-20 12:19 회차 갱신 때 completed 상한(12)·delivered 상한(20)을 넘은 항목을 원문 그대로 옮겨 두었다. completed 2건은 12-18 13:10 항목(T-273·Q-03), delivered 1건은 12-19 18:24 항목(ogq_review). 화면은 읽지 않는다.",
+ "delivered": [
+  {
+   "at": "12-19 18:24",
+   "drive": "ogq_review_2026-12-19.png",
+   "bytes": 98433,
+   "id": "1nDmdugDtlV2WLAx7lTOBb6ldlJGgGfQm"
+  }
+ ],
+ "completed": [
+  {
+   "at": "12-18 13:10",
+   "title": "T-273 완료 — CF 상태 확인 메일 12-18 12:56:47 발송(SENT) 확인, 48h 보고·Drive 사본·notes '발송 완료' 갱신",
+   "note": "gog 실측: 보낸편지함 `in:sent`에 `Store application status — Tessellate Studio (submitted 3 December 2026)` 1건 — messageId `1a2874b94be87a61`, 스레드 `1a2729aa20b718ee`, 2026-12-18 12:56:47 KST, 라벨 `SENT`(Creative Fabrica 지원 메일 앞). 초안 `r4767052234087980174`는 발송되며 소비(임시보관함 잔여 1건은 다른 초안). 48h 보고와 Drive 사본(`1TjYZZqkDEbLTfDoxViBauYARsasqjeDp` --replace, 18,095B·md5 e0ec7bdc… 일치)·notes.md의 CF 표기를 '발송 완료'로 갱신. 같은 스레드에 12-18 12:58:13 CF 자동 접수 회신(`[Request received]`, 요청 번호 1857105, 라벨 UNREAD) 도착 — 지원팀 답변 대기.",
+   "evidence": [
+    "drive:1TjYZZqkDEbLTfDoxViBauYARsasqjeDp",
+    "data:office/keyring/assets/kdp/2026-12-17_48h_품질업데이트_도킹4.md"
+   ]
+  },
+  {
+   "at": "12-18 13:10",
+   "title": "Q-03 Large Print 안 A 반영 제출 — KDP 1·4호 Large-print book 체크 + 설명 1줄, 두 권 Live·Updates in review",
+   "note": "대표님 안 A 확정(d-1218-012) 반영. ① 4호 Kakuro(B0HTZYS3YX): Edit paperback details — Large-print book 체크(해제→체크) + 설명 끝 `<p>Clue numbers are 18 to 24 point; the one-line instruction at the top of each page and the copyright page are set smaller.</p>` 추가(2,205자·1,839 remaining, 기존 HTML 유지) → Content → Pricing $12.99/$4.31 그대로 → Publish → **Live·Updates in review**. ② 1호 Word Search(B0HTZ7XBQY): 체크 + `<p>The puzzle pages are set in 24-point type; the answer key at the back is printed smaller, six solutions to a page.</p>`(1,456자·2,573 remaining) → $13.99/$5.32 그대로 → Publish(제출 대화상자) → **Live·Updates in review**. 본문·표지·가격 무변경. 증거 7장 Drive evidence_2026-12-18·md5 7/7.",
+   "evidence": [
+    "drive:1aM2sTFH2e3noOu_LPm9WOrVpDgVXxKuk",
+    "drive:1jDaEokQ90xlaczvO6KLmRTQCo0tLBV8u",
+    "drive:1kN6EhKQ_oQyQjikZnzaVmFQrS1dlsowC",
+    "drive:1JYUNXA394pK1IAPdpnLmO5VkcbqRf5uX",
+    "drive:1yBcPphzQEJKmGa3W7gPIQ28xg5IQxwNZ",
+    "drive:1QLCOwDODe-fQzuhKY_fRtI-la--PXn-r",
+    "drive:11e24X0kmKcjfeE4llSuYUWtUOj8acfEs",
+    "data:office/keyring/assets/kdp/evidence_2026-12-18/kdp_4ho_largeprint_checked_2026-12-18.png"
+   ]
+  }
+ ]
+}

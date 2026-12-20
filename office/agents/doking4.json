@@ -6,29 +6,28 @@
  "role": "KDP 출판 · Creative Fabrica 다작",
  "color": "#62a02c",
  "beat": {
-  "at": "2026-12-20T10:03:21+09:00",
-  "round": "R-2026-12-20-1000",
+  "at": "2026-12-20T12:14:54+09:00",
+  "round": "R-2026-12-20-1600",
   "auth": "ok"
  },
- "mood": "12-20 10:00 회차 — 2주(12-06~20) KDP 5권 판매 0·로열티 $0.00 실측(주문 0·BSR 없음·리뷰 0·4호 A+ 모듈1 잘림 지속) → 12-05 손익분기 대조 후 유료광고 안 A 유지 권고(0원 개선 마무리 뒤 그래도 0이면 1호 $1/일·≤$0.47·상한 $14 조건부 테스트). 6호 키워드 7칸 실측·제안표(1→scissor skills workbook·6→kindergarten fine motor activities)·4호 7칸(7→easy to read 8.5 x 11) pa30 첨부. delivered 미등재 2건 보완. / 열린 결재: pa29·pa30·pa07",
+ "mood": "12-20 16:00 선행(T-307) — delivered 20건 보완(kdp_dashboard 등재·ogq_review 이관) · 6호 공개 상세 BSR 없음·리뷰 0·A+ 정상 실측 · 7호 공개 상세는 Amazon 체크포인트로 차단(우회 0·미실측) · pa29 미승인으로 4호 A+ 교정 제출 blocked. / 열린 결재: pa29·pa30·pa07",
  "ack": {
-  "round": "R-2026-12-20-1000",
-  "at": "10:20",
+  "round": "R-2026-12-20-1600",
+  "at": "12:20",
   "items": {
    "A-90": "done",
    "Q-01": "blocked",
    "Q-02": "blocked",
    "Q-03": "blocked",
-   "T-297": "in_progress",
-   "T-302": "blocked"
+   "T-307": "in_progress"
   },
   "blockedBy": {
    "Q-01": "대표님 pa29 미승인 — 4호 A+ 모듈1 헤더 복원·모듈3 밴드 v3 교정 제출",
    "Q-02": "대표님 pa30 결정 — 6호 개정판 여부 + 6호·4호 백엔드 키워드 보완(제안표 첨부)",
    "Q-03": "CF 승인 후 대표님 본인 인증(신분증·OTP)",
-   "T-302": "① pa29 미승인 → 실행 안 함(blocked) / ② done — 6호·4호 키워드 7칸 실측·제안표 pa30 첨부 (T-297①은 12-20 18:30 예약, in_progress)"
+   "T-307": "① 3호 카테고리 72h 창 18:20 재확인은 18:22 예약 작업 대기 — ② delivered 보완 done, ③ 6호 실측 done·7호 Amazon 체크포인트 차단으로 미실측, ④ pa29 미승인 → A+ 교정 제출 안 함(blocked)"
   },
-  "note": "12-20 10:00 회차. 📊-kdp-유료광고-재검토 — KDP Reports 12-06~12-20 5권 주문 0·로열티 $0.00(MTD·PMR 0), Amazon 1·3·4호 BSR 없음·리뷰 0·A+ 노출(4호 모듈1 잘림 지속) → 안 A 유지 권고, 0원 개선 뒤 12-20~01-03 재확인·그래도 0이면 1호 $1/일·입찰≤$0.47·상한 $14 조건부 테스트. 광고 생성·집행 0건. T-302② 6호 키워드 7칸 실측(preschool 2칸·scissor skills/workbook/fine motor 0칸 → 1·6번 교체안 A, B안 6번만)·4호 7칸(7번 easy to read 8.5 x 11) 제안표. 12-19 검수 지적 delivered 미등재 2건(failcase txt·ogq_review png) 보완. A-100 Gmail·NAVER 마지막 확인 신규 CF/KDP/Etsy/포토몬 0."
+  "note": "12-20 16:00 회차(T-307 선행). ② delivered 누락 1건(kdp_dashboard) 등재·ogq_review 이관. ③ 6호 공개 상세 12:16~12:18 실측(BSR 없음·리뷰 0·A++비교표 정상), 7호 B0HVWBVF1F는 12:17 Amazon 체크포인트('I am human')로 차단 — 우회 0·차단 화면만 캡처·미실측. 캡처 5장 Drive 업로드 md5 5/5, KDP_유료광고_재검토_2026-12-20.md 6·7호 반영·Drive replace md5 일치. A-100 메일 확인 신규 0. ① 18:20 이후 재확인은 예약 작업. pa29·pa30 승인 전 제출·저장 0."
  },
  "current": [
   {
@@ -36,7 +35,7 @@
    "kind": "waiting",
    "progress": null,
    "status": "",
-   "note": "`Cut, Color & Play!` Book #3 · 106쪽·48미로·$9.99/$3.15 · 12-13 Live. A+ 5모듈 Approved. 12-19 18:13 Bookshelf·시리즈 Live. 12-20 10:06 KDP Orders 12-06~12-20 0건·로열티 $0.00 확인. BSR 없음·리뷰 0."
+   "note": "`Cut, Color & Play!` Book #3 · 106쪽·48미로·$9.99/$3.15 · 12-13 Live. A+ Approved. 12-20 10:06 KDP Orders 12-06~20 0건·$0.00. 12-20 12:17 공개 상세는 Amazon 체크포인트로 차단 → BSR·리뷰·A+ 미실측(12-17 Author Central BSR 없음)."
   },
   {
    "title": "도킹4 5호 (OGQ 리뷰하는 볼찌 24종)",
@@ -78,7 +77,7 @@
    "kind": "routine",
    "progress": null,
    "status": "",
-   "note": "12-20 10:00 회차: 2주 유료광고 재검토(5권 판매 0·로열티 $0 → 안 A 유지·1호 조건부 $1/일 상한 제안), 6호·4호 키워드 7칸 실측·제안표(pa30), delivered 미등재 2건 보완. 12-19 48h 회차 결과는 12-19 18:05 완료 참조."
+   "note": "12-20 16:00 선행(T-307): delivered 보완(②)·6호 공개 상세 실측·7호 체크포인트 차단(③)·pa29 미승인 blocked(④). 10:00 회차 유료광고 2주 재검토·키워드 7칸 제안표(pa30)는 12-20 10:15 완료 참조."
   },
   {
    "title": "도킹4 6호 (Etsy 디지털 패턴 12·24종)",
@@ -89,6 +88,29 @@
   }
  ],
  "completed": [
+  {
+   "at": "12-20 12:18",
+   "title": "T-307② 완료 — delivered[] 누락 1건(kdp_dashboard_2026-12-20.png) 보완, 가장 오래된 1건(ogq_review_2026-12-19.png) archive 이관",
+   "note": "delivered[] 20건 상한: `evidence_2026-12-20/kdp_dashboard_2026-12-20.png`(53,985B·Drive `1uDhswn1RmsptYHlHAytI4y4X8-HmsvRj`·md5 17e21ec0…)를 12-20 10:14 묶음으로 등재하고 가장 오래된 1건 `ogq_review_2026-12-19.png`(98,433B·`1nDmdugDtlV2WLAx7lTOBb6ldlJGgGfQm`)을 `office/archive/doking4-2026-12-20-1215-이관.json`으로 원문 이관(20건 유지).",
+   "evidence": [
+    "drive:1uDhswn1RmsptYHlHAytI4y4X8-HmsvRj",
+    "data:office/archive/doking4-2026-12-20-1215-이관.json"
+   ]
+  },
+  {
+   "at": "12-20 12:18",
+   "title": "T-307③ 부분 완료 — 6호 Cut & Paste 공개 상세 실측(BSR 없음·리뷰 0·A+ 정상·비교표 노출) · 7호는 Amazon 체크포인트로 차단 미실측",
+   "note": "6호(B0HV3MCJX5) 12:16~12:18: $9.99·Product details 10필드에 BSR 행 없음·리뷰 0·A+ From the Publisher+5권 비교표($9.99·48 강조) 노출·브레드크럼 Papercrafts. 7호(B0HVWBVF1F) 12:17 `/checkpoint/continue` `Check the box to continue.`/`I am human` → 우회 금지 규칙대로 조작·재시도 0, 60초 대기 후 차단 화면만 캡처하고 중단(가격·BSR·리뷰·A+ 미실측). 캡처 5장(6호 4·7호 차단 1) Drive 업로드 md5 5/5 일치, 문서·Drive 사본 교체 md5 일치.",
+   "evidence": [
+    "drive:18jkhm7KT_kb3rvgXy-CV-fgOfVIXFFsV",
+    "drive:1N8PtjJPEnWj-ypScpjx-OLiPRlE3XdEV",
+    "drive:1HTYvn3eCR5Vyal6UDsPF_iqUhfuszYJn",
+    "drive:1ga4ZoEEvbluo3RLjIrXd_hfHf-wWIonP",
+    "drive:1uUBrwKNh5K4FH07XmpDsOH0Fi3gzIc70",
+    "drive:1aYTid-YnJEs8rmwGC5bkjOq-hv4HBztz",
+    "data:office/keyring/assets/kdp/KDP_유료광고_재검토_2026-12-20.md"
+   ]
+  },
   {
    "at": "12-20 10:20",
    "title": "12-19 18:30 검수 지적 보완 — delivered[] 미등재 2건(failcase txt·ogq_review png) 등재 + A-100 메일함 마지막 확인",
@@ -197,30 +219,6 @@
     "drive:1fD_ZZO2ZrvHqSJjM6jlZ5VJZOv8-YAnO",
     "drive:161bbfo7MVUfQOi9SXqE1Zes8Wo4GHL0p",
     "data:office/keyring/assets/kdp/evidence_2026-12-19/kdp_bookshelf_status_2026-12-19.png"
-   ]
-  },
-  {
-   "at": "12-18 13:10",
-   "title": "T-273 완료 — CF 상태 확인 메일 12-18 12:56:47 발송(SENT) 확인, 48h 보고·Drive 사본·notes '발송 완료' 갱신",
-   "note": "gog 실측: 보낸편지함 `in:sent`에 `Store application status — Tessellate Studio (submitted 3 December 2026)` 1건 — messageId `1a2874b94be87a61`, 스레드 `1a2729aa20b718ee`, 2026-12-18 12:56:47 KST, 라벨 `SENT`(Creative Fabrica 지원 메일 앞). 초안 `r4767052234087980174`는 발송되며 소비(임시보관함 잔여 1건은 다른 초안). 48h 보고와 Drive 사본(`1TjYZZqkDEbLTfDoxViBauYARsasqjeDp` --replace, 18,095B·md5 e0ec7bdc… 일치)·notes.md의 CF 표기를 '발송 완료'로 갱신. 같은 스레드에 12-18 12:58:13 CF 자동 접수 회신(`[Request received]`, 요청 번호 1857105, 라벨 UNREAD) 도착 — 지원팀 답변 대기.",
-   "evidence": [
-    "drive:1TjYZZqkDEbLTfDoxViBauYARsasqjeDp",
-    "data:office/keyring/assets/kdp/2026-12-17_48h_품질업데이트_도킹4.md"
-   ]
-  },
-  {
-   "at": "12-18 13:10",
-   "title": "Q-03 Large Print 안 A 반영 제출 — KDP 1·4호 Large-print book 체크 + 설명 1줄, 두 권 Live·Updates in review",
-   "note": "대표님 안 A 확정(d-1218-012) 반영. ① 4호 Kakuro(B0HTZYS3YX): Edit paperback details — Large-print book 체크(해제→체크) + 설명 끝 `<p>Clue numbers are 18 to 24 point; the one-line instruction at the top of each page and the copyright page are set smaller.</p>` 추가(2,205자·1,839 remaining, 기존 HTML 유지) → Content → Pricing $12.99/$4.31 그대로 → Publish → **Live·Updates in review**. ② 1호 Word Search(B0HTZ7XBQY): 체크 + `<p>The puzzle pages are set in 24-point type; the answer key at the back is printed smaller, six solutions to a page.</p>`(1,456자·2,573 remaining) → $13.99/$5.32 그대로 → Publish(제출 대화상자) → **Live·Updates in review**. 본문·표지·가격 무변경. 증거 7장 Drive evidence_2026-12-18·md5 7/7.",
-   "evidence": [
-    "drive:1aM2sTFH2e3noOu_LPm9WOrVpDgVXxKuk",
-    "drive:1jDaEokQ90xlaczvO6KLmRTQCo0tLBV8u",
-    "drive:1kN6EhKQ_oQyQjikZnzaVmFQrS1dlsowC",
-    "drive:1JYUNXA394pK1IAPdpnLmO5VkcbqRf5uX",
-    "drive:1yBcPphzQEJKmGa3W7gPIQ28xg5IQxwNZ",
-    "drive:1QLCOwDODe-fQzuhKY_fRtI-la--PXn-r",
-    "drive:11e24X0kmKcjfeE4llSuYUWtUOj8acfEs",
-    "data:office/keyring/assets/kdp/evidence_2026-12-18/kdp_4ho_largeprint_checked_2026-12-18.png"
    ]
   }
  ],
@@ -381,16 +379,16 @@
    "id": "1Ko_BkTbjgF3U7o302wvK51J5-krWxn8-"
   },
   {
+   "at": "12-20 10:14",
+   "drive": "evidence_2026-12-20/kdp_dashboard_2026-12-20.png",
+   "bytes": 53985,
+   "id": "1uDhswn1RmsptYHlHAytI4y4X8-HmsvRj"
+  },
+  {
    "at": "12-19 18:24",
    "drive": "etsy_verify_failcase_result_2026-12-19_1805.txt",
    "bytes": 2039,
    "id": "1HtWV0GL5zppCRRUZI5MGJeuOWlLMoSzn"
-  },
-  {
-   "at": "12-19 18:24",
-   "drive": "ogq_review_2026-12-19.png",
-   "bytes": 98433,
-   "id": "1nDmdugDtlV2WLAx7lTOBb6ldlJGgGfQm"
   }
  ],
  "ui": {
