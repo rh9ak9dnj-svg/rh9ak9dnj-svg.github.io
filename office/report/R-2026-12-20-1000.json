@@ -1,0 +1,176 @@
+{
+ "schema": 1,
+ "kind": "round-report",
+ "round": "R-2026-12-20-1000",
+ "note": "도킹1 ack 12:14 보정(R-2026-12-20-1000): A-90 done·Q-01·Q-02 blocked·T-292·T-303 in_progress → 도킹1 행 done 1·blocked 2·open 2, 지시별 값 갱신. 시작 4/4·완료 1/4(도킹3)·미이행 3·무응답 0·auth 401 1(도킹3, 커밋 5건 성공).",
+ "at": "2026-12-20T12:05:17+09:00",
+ "summary": {
+  "started": 4,
+  "done": 1,
+  "partial": 3,
+  "noresponse": 0,
+  "total": 4
+ },
+ "rows": [
+  {
+   "id": "doking1",
+   "name": "도킹1",
+   "state": "미이행",
+   "started": true,
+   "beat": "2026-12-19T18:47:09+09:00",
+   "auth": "ok",
+   "authRound": "R-2026-12-20-1000",
+   "items": 5,
+   "done": 1,
+   "blocked": 2,
+   "open": 2,
+   "requests": 2,
+   "delivered": 9,
+   "commits": 0,
+   "inboxRead": true
+  },
+  {
+   "id": "doking2",
+   "name": "도킹2",
+   "state": "미이행",
+   "started": true,
+   "beat": "2026-12-19T18:50:37+09:00",
+   "auth": "ok",
+   "authRound": "R-2026-12-20-1000",
+   "items": 9,
+   "done": 2,
+   "blocked": 6,
+   "open": 1,
+   "requests": 6,
+   "delivered": 2,
+   "commits": 0,
+   "inboxRead": true
+  },
+  {
+   "id": "doking3",
+   "name": "도킹3",
+   "state": "완료",
+   "started": true,
+   "beat": "2026-12-20T11:44:27+09:00",
+   "auth": "401",
+   "authRound": "R-2026-12-20-1000",
+   "items": 7,
+   "done": 3,
+   "blocked": 4,
+   "open": 0,
+   "requests": 4,
+   "delivered": 0,
+   "commits": 5,
+   "inboxRead": true
+  },
+  {
+   "id": "doking4",
+   "name": "도킹4",
+   "state": "미이행",
+   "started": true,
+   "beat": "2026-12-20T10:03:21+09:00",
+   "auth": "ok",
+   "authRound": "R-2026-12-20-1000",
+   "items": 6,
+   "done": 1,
+   "blocked": 4,
+   "open": 1,
+   "requests": 3,
+   "delivered": 20,
+   "commits": 1,
+   "inboxRead": true
+  }
+ ],
+ "items": {
+  "A-90": {
+   "title": "회차 시작 확인 — office/agents/doking1.json",
+   "done": 4,
+   "blocked": 0,
+   "none": 0
+  },
+  "Q-01": {
+   "title": "Zentor 콜라보(Jessica) 회신 — 4항목 결정",
+   "done": 0,
+   "blocked": 4,
+   "none": 0
+  },
+  "Q-02": {
+   "title": "리틀리 상품 링크 UTM 4건(utm_content) — 대표님 3분 작업",
+   "done": 0,
+   "blocked": 4,
+   "none": 0
+  },
+  "T-292": {
+   "title": "12-20 07:00 예약 54편 발행 확인 + 2일 주기 저점 보강(12-15 이전 30",
+   "done": 0,
+   "blocked": 0,
+   "none": 1
+  },
+  "T-303": {
+   "title": "12-21(월) 15:00 스레드 발행 때 T-281 ③ — 첫 답글 링크 문장 1개만 변",
+   "done": 0,
+   "blocked": 0,
+   "none": 1
+  },
+  "Q-03": {
+   "title": "검로드 첫 판매용 외부 채널 1건(Dev.to/Indie Hackers)",
+   "done": 0,
+   "blocked": 3,
+   "none": 0
+  },
+  "Q-04": {
+   "title": "스냅퓨즈 종결 방식 확인 (노션 Stripe KRW 연결은 12-11 완료)",
+   "done": 0,
+   "blocked": 2,
+   "none": 0
+  },
+  "Q-05": {
+   "title": "크몽 상품 6건 이미지 19→26장 보강 (T-179) — 재심사 7일 감수 여부",
+   "done": 0,
+   "blocked": 1,
+   "none": 0
+  },
+  "Q-06": {
+   "title": "검로드 소셜 계정 연결 + 프로필 체크리스트 완료(risk review 실마리)",
+   "done": 0,
+   "blocked": 1,
+   "none": 0
+  },
+  "T-299": {
+   "title": "노션 7호 게시 승인(12-19 15:00) 반영·T-293 마감 — 공개 카드 캡처·검색",
+   "done": 1,
+   "blocked": 0,
+   "none": 0
+  },
+  "T-300": {
+   "title": "48h 업데이트 3건 24시간 실측 — 체크아웃 11↔15 불일치 재확인·delivered",
+   "done": 0,
+   "blocked": 0,
+   "none": 1
+  },
+  "T-296": {
+   "title": "3호 RapidAPI Test 42% 회복 추적표 — 12-18 실패 6건이 점수 창에서 ",
+   "done": 1,
+   "blocked": 0,
+   "none": 0
+  },
+  "T-301": {
+   "title": "T-295 후속 — GSC 페이지 색인 재확인 + 남은 4개 URL 색인 생성 요청(할당량",
+   "done": 1,
+   "blocked": 0,
+   "none": 0
+  },
+  "T-297": {
+   "title": "KDP 3호 카테고리 72h 창(12-20 18:20) 재확인 + 6호 키워드 1칸 Boo",
+   "done": 0,
+   "blocked": 0,
+   "none": 1
+  },
+  "T-302": {
+   "title": "4호 A+ 교정(pa29) 승인 시 즉시 제출·24h 재실측 + 6호 백엔드 키워드 7칸 ",
+   "done": 0,
+   "blocked": 1,
+   "none": 0
+  }
+ }
+}

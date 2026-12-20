@@ -2,8 +2,8 @@
  "schema": 1,
  "id": "doking2",
  "name": "도킹2",
- "round": "R-2026-12-20-1000",
- "issuedAt": "2026-12-19T18:45:36+09:00",
+ "round": "R-2026-12-20-1600",
+ "issuedAt": "2026-12-20T12:10:11+09:00",
  "from": "도킹1",
  "items": [
   {
@@ -11,7 +11,7 @@
    "kind": "rule",
    "title": "회차 시작 확인 — office/agents/doking2.json",
    "body": "round_sync.py 로 인박스를 확인하고 beat·ack 를 남긴 뒤 작업한다.",
-   "due": "11:00",
+   "due": "17:00",
    "state": "open"
   },
   {
@@ -69,18 +69,19 @@
    "origin": "rq-doking2-pa27"
   },
   {
-   "id": "T-299",
-   "kind": "task",
-   "title": "노션 7호 게시 승인(12-19 15:00) 반영·T-293 마감 — 공개 카드 캡처·검색 순위 재측정",
-   "body": "Gmail 12-19 15:00 「Your template is published!」(ref 1a28ce34892674f3)로 7호(Freelancer Cash Flow OS — Clients & Invoices) 게시가 승인됐다. 검수자 18:40 공개 실측: notion.com/templates/freelancer-business-os-clients-invoices 200 · 메인 스크린샷 새 그림 f3348aa1…(2048×1280) · desktop.jpg 1920×1199(타임스탬프 12:15) · 모바일 600×1200 · 'Last updated today' · US$17 · KingSearch. ① 카드 2호 note·completed에 게시 승인 시각·상태를 반영하고 '심사 대기' 표현을 지운다. ② 공개 상세에서 데스크톱·모바일 메인 스크린샷이 새 제목·커버인지 캡처(A-98: 계정 표시 이름 가림)를 커밋. ③ 검색 'Solo freelancer back office' 순위 재측정 1회(1위 유지 여부·10건). ④ 15:00 승인 메일을 16:25 커밋이 놓친 이유와 재발 방지 1줄(공통 A-100).",
-   "due": "12-20 11:00",
-   "state": "open"
-  },
-  {
    "id": "T-300",
    "kind": "task",
    "title": "48h 업데이트 3건 24시간 실측 — 체크아웃 11↔15 불일치 재확인·delivered 등재",
    "body": "12-19 16:19 적용 3건(검로드 프로필 'All 15 products'·상품명 통일 / 무료 에디션 영수증 FLOOR25 업셀 352자 / 크티 부가세 피드 36호 연결)의 24시간 실측을 12-19 16:25 값과 나란히 1줄 표로 남긴다: 검로드 30일 조회 132 · 체크아웃 15 · 무료 다운로드 수 · FLOOR25 코드 사용 수(0/25), 크티 30일 조회 457 · 36호 8 · post/3 조회, 노션 보기 4. 특히 12:17 ack note의 '체크아웃 11(변동 없음)'과 16:19 보고서의 '체크아웃 15(+4)'가 같은 날 다르게 적혀 있다 — 어느 쪽이 맞는지 Analytic 기준 시각(UTC 경계)과 함께 가른다. 유료 판매 0이면 가격이 아니라 상세 첫 화면(헤드라인·가격·환불 문구 위치)에서 구매자가 망설이는 지점 1개를 골라 개선안 제안(실행은 승인 뒤). 48h 보고서 Drive 파일(12qWVcLA…·7809B)을 카드 delivered[]에 등재한다.",
+   "due": "12-20 17:00",
+   "state": "open",
+   "carriedFrom": "R-2026-12-20-1000"
+  },
+  {
+   "id": "T-305",
+   "kind": "task",
+   "title": "Notion 7호 2번 미리보기 옛 제목 썸네일 교체 + 실제 375px 모바일 캡처 + T-300 체크아웃 근거 화면 + Stripe 정산 안내 확인",
+   "body": "12-20 12:00 검수 실측: 공개 상세 캡처 3장(A-98 0건)·'Solo freelancer back office' 10건 1위·US$17.00·“Freelancer Cash Flow OS” 메인 스크린샷/커버 확인. 지적 3건 — ① 제출한 notion-7-public-mobile-2026-12-19.png는 1920×945 데스크톱 화면이다(그 안에 2번 미리보기 옛 제목 썸네일이 선택돼 보인다). 공개 상세의 2번 미리보기가 옛 제목 'Freelancer Business OS — Clients, Projects, Invoices & Cash Flow' 이미지로 남아 새 이름과 모순된다 → Notion 편집에서 2번 미리보기를 새 커버·새 제목으로 바꾸거나 삭제하고 공개 상세로 재확인. 이어서 실제 375px 모바일 뷰포트 캡처 1장을 새로 찍어 파일명을 맞춘다. ② T-300의 11↔15 체크아웃 불일치는 카드 note의 'Checkout funnel 일일 UTC 배치' 1줄뿐이고 화면 근거가 없다 — Analytic 화면 캡처에 기준 시각(UTC 경계)을 함께 남기고 12-19 16:25 값과 나란히 1줄 표로(조회 133·체크아웃 15·구매 0·무료 다운로드·FLOOR25 사용·크티 457·36호 8·post/3·노션 보기 4). ③ 12-20 10:50 Notion Labs(Stripe) '정산 정보 갱신' 안내가 다시 왔다(12-01·06·08·13·15에 이어 반복) — 12-11 새 연결 이후 구 Stripe 계정 알림인지 확인해 카드에 1줄. 승인 전 저장·결제 없음.",
    "due": "12-20 17:00",
    "state": "open"
   }

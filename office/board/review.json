@@ -2,8 +2,18 @@
  "schema": 1,
  "kind": "review",
  "dept": "pickle",
- "asOf": "2026-12-19T18:55:00+09:00",
+ "asOf": "2026-12-20T12:16:00+09:00",
  "items": [
+  {
+   "id": "rp123",
+   "title": "12-20 12:00 검수 — 시작 4/4·완료 1/4(도킹3)·미이행 3·무응답 0·401 1(도킹3)·실물 17건(통과 11·결함 1·미이행 1·부분·주의 2·진행 1·참고 1)·지시 4건(T-304~T-307)",
+   "author": "도킹1",
+   "reviewer": "도킹1",
+   "status": "주의 — 54번 라이브 75점 P0 S2(공식 출처 0)·S4 / 노션 7호 2번 미리보기 옛 제목 썸네일·'mobile' 캡처가 1920×945 데스크톱 / 도킹4 delivered에 kdp_dashboard 1장 누락·KDP 2주 0판매→광고 미집행(안 A) 권고",
+   "statusTone": "warn",
+   "updatedAt": "2026-12-20T12:16:00+09:00",
+   "note": "R-2026-12-20-1000 집계: 시작 4/4(도킹1 12-19 18:47·도킹2 18:50·도킹3 11:44·도킹4 10:03) · 완료 1/4(도킹3) · 미이행 3(도킹1 T-292 미이행→T-304·도킹2 T-300 in_progress·도킹4 T-297 in_progress) · 무응답 0 · auth 401 1(도킹3 — 커밋 5건 성공). 회차 창 커밋 7건. 실물 17건: 54번 07:00:58 공개 200·meta 400이나 검사기 75점 P0 S2(공식 링크 0)·S4 실패 / 도킹2 T-299 공개 200·og:title 새 제목·'Solo freelancer back office' 10건 1위·desktop 캡처 새 커버 — 단 2번 미리보기 옛 제목·'mobile' 캡처 1920×945 데스크톱·Drive 48h 보고서 7820B=delivered·Q-06 핸들 마스킹 / 도킹3 GSC 1/11·요청 2/4·RapidAPI 42%·8.8·100%·810ms·13,208ms·48h 라이브 재현(meta 158/148/153·16 Dec 2026·sitemap 12-20·랜딩 JSON·overflow-x) / 도킹4 키워드 7칸 캡처·pa30 제안표·Drive md5 19/19·KDP Orders 5권 0·$0·4호 A+ 잘림·delivered kdp_dashboard 1장 누락. A-97 T-292·T-297→T-304·T-307 재발급, mailfeed 9건, data.json 재합침(pendingApprovals 15), 요청 15열림·결정 0, check_all 0/0. 검수록 office/keyring/meetings/2026-12-20-review-1200.md."
+  },
   {
    "id": "rp122",
    "title": "12-19 18:30 검수 — 시작 4/4·완료 1/4(도킹2)·미이행 3(도킹1 T-292·도킹3 T-296②·도킹4 T-297①)·무응답 0·401 0, 실물 20건(통과 15·부분 2·불일치 1·주의 1·진행 1), 지시 5건(T-299~T-303)+A-100",
@@ -113,16 +123,6 @@
    "statusTone": "ok",
    "updatedAt": "2026-12-15T12:12:00+09:00",
    "note": "브라우저 실측: B0HTZ9P3NM·B0HV3MCJX5·B0HTZ7XBQY·B0HTZYS3YX·B0HVWBVF1F 다섯 권 모두 상세페이지에 `From the Publisher` A+ 노출, 3호·6호는 5칸 비교표(`Puzzles or activities` 100/47/48/48/120)까지 확인. delivered 7건 Drive id 전부 200이고 바이트 7/7 일치(T-226 종결), 카드의 메일함 계정 문자열 삭제 확인. CF 포트폴리오 footer 라이브 md5 c938a829 = 저장소. T-227(CF 메일)은 승인 뒤에도 발송 전 — 다음 회차 확인 1순위."
-  },
-  {
-   "id": "rp112",
-   "title": "도킹3 T-224·T-225 — WonBack 회귀 스크립트 신설·200% 넘침 0px·FAQPage",
-   "author": "도킹3",
-   "reviewer": "도킹1",
-   "status": "통과 — 검수자가 regression.py를 라이브에 직접 실행해 8/8 확인",
-   "statusTone": "ok",
-   "updatedAt": "2026-12-15T12:12:00+09:00",
-   "note": "`office/keyring/assets/wonback/regression.py` 라이브 실행 결과: index·climate-card 320px 0px, 200% 0px(360·390px 포함), 5,999,999→₩480,000·6,000,000→₩490,900 경계, FAQPage 9문항 일치. 라이브 styles.css `v=1215`에 `.stat-grid` auto-fit 반영 확인. 남은 개선은 200%에서 표 내부 가로 스크롤(386~434px) → T-233."
   }
  ],
  "note": "도킹1 단독 파일. 진행 중인 검수만 싣는다(12-14부터). 지난 회차 검수 기록은 office/report/ 와 keyring/meetings/ 에 있다."
