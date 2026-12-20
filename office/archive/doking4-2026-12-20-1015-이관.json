@@ -1,0 +1,168 @@
+{
+ "schema": 1,
+ "kind": "agent-archive",
+ "agent": "doking4",
+ "movedAt": "2026-12-20T10:20:00+09:00",
+ "note": "12-20 10:20 회차 갱신 때 completed 상한(12)·delivered 상한(20)을 넘은 항목을 원문 그대로 옮겨 두었다. 화면은 읽지 않는다.",
+ "completed": [
+  {
+   "at": "12-18 13:10",
+   "title": "Q-01 포토몬 12×12 무광 7,900원 — 비회원 주문 결제 화면까지 진행, 결제 인증이 최종 벽",
+   "note": "장바구니 유지 확인(대형인화 FreeSize 인화지 12x12 무광코팅 1장 4,900 + 배송 3,000 = 7,900원). 비회원 주문(이름·이메일·개인정보 수집 동의) → 주문/결제 화면: 약관 3개 동의·연락처·이메일·수령인·휴대폰·주소(02237·서울 중랑구 면목동 655-2 아스트로 604호, 우편번호검색) 입력까지 완료, **주문하기 누르지 않고 결제 직전 상태 유지**. 남은 벽: [필수] 동의 2개 체크(주문제작 청약철회 제한 확인·구매조건 확인) 후 결제수단 선택(신용카드·무통장입금·휴대폰 결제·실시간 계좌이체·가상계좌·페이코·네이버페이·카카오페이) → 주문하기 → KCP 결제창 인증(카드 또는 간편결제 앱 승인). vault 카드 0건 — 대표님 결제 인증 필요. 브라우저 세션은 주문결제 화면(OrderPay.asp?gidx=9904462&guestchk=Y)에 유지. 증거 3장 Drive 업로드·md5 3/3(PII 마스킹).",
+   "evidence": [
+    "drive:1sHN6SKsSZK2VQkmQ-NWDGuYQbApXiB74",
+    "drive:1lXdoyEywyx1FSYqheS-m3acCRHCg9rPp",
+    "drive:1GH3vvx5lat7lcFcH7TsmH5IzrIIqd7Qz",
+    "data:office/keyring/assets/kdp/Etsy_실물컷_포토몬_주문절차_및_결제카드_확인_2026-12-16.md"
+   ]
+  },
+  {
+   "at": "12-18 12:30",
+   "title": "T-268 KDP 5권 Live·제출 3건 반영 확인 + 화면 증거 5장 Drive 업로드",
+   "note": "12-18 12:20~12:23 실측: Bookshelf 5권 모두 Live(12-17 Updates in review 해제). Edit title details에서 4호 키워드 3칸(`logic puzzle books for adults`·`brain teasers for seniors`·`solutions at the back`)·6호 4번(`hand eye coordination activities`)·3호 카테고리 3/3칸(`Activity Books › General`) 반영 확인. 공개 상세 3호(B0HTZ9P3NM) 브레드크럼은 구 카테고리(`Crafts & Hobbies › Papercrafts`) → 72h 규칙, 12-19 재확인. OGQ: 심사중 1(12-09)·판매중 0·반려 0·판매중지 0(10일째). 증거 5장 Drive `evidence_2026-12-18`(`1I7F4pi6…`) 업로드, 재다운로드 md5 5/5 일치(OGQ 닉네임 마스킹).",
+   "evidence": [
+    "drive:1hyaieQltLc6bLaeMeK1EYNWs42wdKkrV",
+    "drive:1UhAgNlr9yFgmvPyFYcvsibYyMamSJ8wN",
+    "drive:1_tmbZVzvp1d8kPecP-6xuUrJtGoEK-ka",
+    "drive:1BvgO_PScSkR2IMJk5BVp3wuLbDXHSMQD",
+    "drive:1ZYTTpKjKJH0Yw2AW3L36gu_OLpYjgKHZ",
+    "data:office/keyring/assets/kdp/evidence_2026-12-18/kdp_bookshelf_status_2026-12-18.png"
+   ]
+  },
+  {
+   "at": "12-18 12:30",
+   "title": "T-279 Etsy 12-14 수수료표 대조 '변동 없음' · Offsite Ads 옵트아웃 확정 · Payoneer 요율 로그인 벽",
+   "note": "Etsy Fees & Payments Policy(Last updated Oct 5, 2026) 직접 열람: 리스팅 $0.20·거래 6.5%·Offsite Ads 15%($10k 미만)/12%·건당 상한 $100·환산 2.5%·개설비 개설화면 표시 — 12-14 표와 어긋남 0. Etsy Payments Policy(Nov 24, 2026) 한국 `6.5% + 0.30 USD`·입금수수료 공란·한국 미포함 확인. Payoneer Pricing(Jan 1, 2026) 인출 `1.2%–4%`(일부 국가 최소 최대 $20 툴팁) — `login.payoneer.com`은 이메일·비밀번호·패스키 단계에서 멈춤(vault에 payoneer 로그인 없음) → 우리 구간 미확정. 샵 개설 시 12종 $4.90 1건 먼저 게시·7일 반응 후 24종. 캡처 6장 Drive 업로드·md5 6/6. 표 문서 §8에 재확인 기록, Drive 사본 교체·md5 일치.",
+   "evidence": [
+    "drive:1XJKCo9owF0dA-3o462K5le6-ZFxoN1SR",
+    "drive:12vTS6aqIs6Q4w8nef23SFdJoXuy5_dbg",
+    "drive:19-xN6SDW2eVAkEUkzo3tu6usFyWIVnqM",
+    "drive:16TD3Kjd19bj7Jn5z1p7W7TMTNII44eWz",
+    "drive:1VSPzxdODJ4byZwlPQ_X1BeTXxxBPT0Gs",
+    "data:office/keyring/assets/kdp/Etsy_수수료_재계산_2026-12-14.md"
+   ]
+  }
+ ],
+ "delivered": [
+  {
+   "at": "12-19 18:35",
+   "drive": "2026-12-19_1805_48h_품질업데이트_도킹4.md",
+   "bytes": 11344,
+   "id": "16bVM-tD4s1CXpC2Dga94RWsTGAirbrWP"
+  },
+  {
+   "at": "12-19 18:35",
+   "drive": "KDP_제목부제_개정판_검토_2026-12-19.md",
+   "bytes": 10752,
+   "id": "1JtTf34C2stBU4sOt3BP4hvW_2b4T5ygC"
+  },
+  {
+   "at": "12-19 18:35",
+   "drive": "KDP_4호_A+_모듈오적용_실측_및_교정안_2026-12-19.md",
+   "bytes": 9295,
+   "id": "1L525o6GKyKsX9Oo0thNknyErUlosUzBg"
+  },
+  {
+   "at": "12-19 18:35",
+   "drive": "Etsy_24종_1번슬롯_최종본_2026-12-19.md",
+   "bytes": 23675,
+   "id": "1NSRdTs1AsRvH-AoIUo4XQ7hAjL_hodRo"
+  },
+  {
+   "at": "12-19 18:35",
+   "drive": "Etsy_24종_리스팅_초안_2026-12-15.md",
+   "bytes": 17544,
+   "id": "1hDd9Wt-kX9wQgZeMwbiSupUWg5NEI6AW"
+  },
+  {
+   "at": "12-19 18:35",
+   "drive": "verify_etsy_listing.py",
+   "bytes": 20893,
+   "id": "1Yx9d1BYMEvCdZebzJllTUYSL1tTv1F8z"
+  },
+  {
+   "at": "12-19 18:35",
+   "drive": "etsy_verify_result_2026-12-19_1805.json",
+   "bytes": 6007,
+   "id": "1uwUXuGeJNSexe4zBbRJ2hnwamfaVsFxh"
+  },
+  {
+   "at": "12-19 18:35",
+   "drive": "etsy_verify_result_2026-12-19_1805.md",
+   "bytes": 5424,
+   "id": "12k72Z7Rv2vZU0pZX_TK8WGOVx5BZq64O"
+  },
+  {
+   "at": "12-19 18:35",
+   "drive": "evidence_2026-12-19_1805/amazon_4ho_aplus_heading_2026-12-19.png",
+   "bytes": 2596,
+   "id": "1z8O0WyzVSBq5yaeaCRfpavVTKO4tg2AR"
+  },
+  {
+   "at": "12-19 18:35",
+   "drive": "evidence_2026-12-19_1805/amazon_4ho_aplus_live_module1_1940x600_v3.png",
+   "bytes": 110858,
+   "id": "1qn-SWkTAOpGQaFyS7z7hspH6LetPgoeC"
+  },
+  {
+   "at": "12-19 18:35",
+   "drive": "evidence_2026-12-19_1805/amazon_4ho_aplus_live_module1_rendered_970x600.png",
+   "bytes": 29888,
+   "id": "1M6VSvxYfzg4uPOCLq4WmXDNJ0IF_s_z5"
+  },
+  {
+   "at": "12-19 18:35",
+   "drive": "evidence_2026-12-19_1805/amazon_4ho_aplus_live_module3_1940x600_v2.png",
+   "bytes": 93602,
+   "id": "1WXDeR9Jkbn7_A3C-LWvMbovSk1Q4bmCn"
+  },
+  {
+   "at": "12-19 18:35",
+   "drive": "evidence_2026-12-19_1805/amazon_4ho_aplus_live_module3_rendered_970x300.png",
+   "bytes": 24806,
+   "id": "1YBPCq7bQAtmWpr8BmFvzQvP-bNN4KzAt"
+  },
+  {
+   "at": "12-19 18:35",
+   "drive": "evidence_2026-12-19_1805/amazon_4ho_aplus_m1_page_2026-12-19.png",
+   "bytes": 265580,
+   "id": "1RfmOk3Hp55Di-5_nCjF2d-to7htuvgaF"
+  },
+  {
+   "at": "12-19 18:35",
+   "drive": "evidence_2026-12-19_1805/amazon_4ho_aplus_m1_v3_band_cropped_970x600_2026-12-19.png",
+   "bytes": 98504,
+   "id": "1EtNSwi-MPy8gotD-eyS3AuRx1-8vUg2u"
+  },
+  {
+   "at": "12-19 18:35",
+   "drive": "evidence_2026-12-19_1805/amazon_4ho_aplus_m3_v2_overlay_2026-12-19.png",
+   "bytes": 303783,
+   "id": "17EwjRw-KHtXLbebpMa1jHp-jPlzqiOhy"
+  },
+  {
+   "at": "12-19 18:35",
+   "drive": "evidence_2026-12-19_1805/amazon_search_cutpaste_2026-12-19.png",
+   "bytes": 453999,
+   "id": "1wKcoSObKmZb2kDTguy1UjEJL0oNezHbJ"
+  },
+  {
+   "at": "12-19 18:35",
+   "drive": "evidence_2026-12-19_1805/amazon_search_kakuro_2026-12-19.png",
+   "bytes": 310847,
+   "id": "1aL_-3CS5EeC9Z9zONIdxdzi1cE-_PUZq"
+  },
+  {
+   "at": "12-19 18:35",
+   "drive": "evidence_2026-12-19_1805/kdp_4ho_aplus_live_measure_2026-12-19.json",
+   "bytes": 3981,
+   "id": "1asmmDdXnoX5r4YZtN9zfZMzaZZHEbRMW"
+  },
+  {
+   "at": "12-19 18:35",
+   "drive": "evidence_2026-12-19_1805/kdp_bookshelf_5live_2026-12-19.png",
+   "bytes": 436834,
+   "id": "1kPO6LnPlhuM7c_fm2Lg5NUHjAS_H2Jdg"
+  }
+ ]
+}
