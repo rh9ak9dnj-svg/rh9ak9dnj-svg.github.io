@@ -2,7 +2,7 @@
  * WonBack — Seoul transit pass calculation core
  * Pure functions only: no DOM, no network. Safe to unit test in Node/QuickJS.
  *
- * Rule sources (all checked 29 Nov 2026):
+ * Rule sources (re-checked 16 Dec 2026; first checked 29 Nov 2026):
  *  - Climate Card 30-day pass ended: pre-paid top-ups to 31 Aug 2026, last day of use
  *    29 Sep 2026; post-paid ended 30 Sep 2026. From 1 Oct 2026 only the short-term
  *    passes (1/2/3/5/7 days) are sold.  [Seoul Metropolitan Government, 30일권 운영종료 FAQ]

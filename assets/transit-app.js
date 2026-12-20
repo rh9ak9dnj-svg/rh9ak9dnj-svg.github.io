@@ -195,7 +195,7 @@
     lines.push(r.verdict === 'pass'
       ? 'Cheaper with the Climate Card by ' + won(r.savings)
       : 'Cheaper paying per ride by ' + won(r.savings));
-    lines.push('Fares checked 29 Nov 2026: subway ' + won(T.SUBWAY_FARE) + ', bus ' + won(T.BUS_FARE) + '. WonBack');
+    lines.push('Fares checked 16 Dec 2026: subway ' + won(T.SUBWAY_FARE) + ', bus ' + won(T.BUS_FARE) + '. WonBack');
 
     var text = lines.join('\n');
     var done = function () { toast('Plan copied'); };
