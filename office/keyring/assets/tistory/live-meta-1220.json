@@ -1,0 +1,492 @@
+{
+ "task": "T-304 — 54번 라이브 P0 복구 + 저점 2편 보강 + live-meta-1220·qa-1220 기록",
+ "status": "blocked",
+ "blocked_reason": "티스토리 관리자 세션 없음 → 카카오계정 로그인 시 DKAPTCHA(지도 캡차) 차단. 브라우저 규칙상 캡차를 직접 풀 수 없고, QR 로그인(5분 유효) 2회 발급·재로그인 1회 모두 사용자 확인 없이 막힘(주말 결혼식 일정으로 도훈 님 앱 확인 불가). 편집은 한 건도 반영하지 못함.",
+ "checked_at": "2026-12-20 12:15~12:55 KST",
+ "method": "curl로 라이브 HTML(https://daily-saving-note.tistory.com/54 · /5 · /3)을 받아 meta[name=description]·article:published_time을 직접 읽고 analysis/tistory_lint_1215.py로 실측. 수정안은 오프라인 HTML 재구성으로 시뮬레이션(티스토리 description 생성 규칙 398자+'..' 적용).",
+ "login_log": [
+  {
+   "at": "12:15",
+   "event": "https://daily-saving-note.tistory.com/manage/post/54 → www.tistory.com/auth/login 리다이렉트(세션 없음). 볼트에 tistory.com 로그인 없음, kakao.com(dohoons2@kakao.com)만 있음."
+  },
+  {
+   "at": "12:17",
+   "event": "카카오계정 간편로그인 계정 선택 → 비밀번호 화면 → browser_fill_secret(kakao.com) → 로그인 상태 유지 체크 → [로그인] 1회 → DKAPTCHA(지도 캡차: '나고리','빅베어하우스' 4개 그림에서 찾아 번호 순서 입력) 표시."
+  },
+  {
+   "at": "12:19~12:21",
+   "event": "browser_wait_for 60초 × 2 — 캡차 유지. 규칙상 캡차를 풀지 않고 tell_main으로 live-browser 인계 요청."
+  },
+  {
+   "at": "12:31",
+   "event": "캡차 모달 닫고 카카오 QR코드 로그인 화면으로 전환(QR 유효 5분). 스크린샷 browser/kakao-qr-login-2026-12-20-2026-12-20-123122.png, 토큰 링크(qr_login/confirm?token=94a289f7…)를 tell_main으로 전달 → 5분 대기 무응답."
+  },
+  {
+   "at": "12:36",
+   "event": "QR 만료 확인 후 새 QR 발급(browser/kakao-qr-login-refresh2-2026-12-20-2026-12-20-123707.png, token=04cd392f…) → tell_main 전달·10분 대기 무응답."
+  },
+  {
+   "at": "12:48",
+   "event": "약 25분 경과 후 같은 비밀번호로 재로그인 1회 시도 → 동일 DKAPTCHA 재표시. 반복 중단, 화면을 캡차 상태로 유지."
+  },
+  {
+   "at": "12:49",
+   "event": "steering: 도훈 님 앱 확인 불가(결혼식 일정) → 추가 인계 대기 중단, blocked로 마무리 지시."
+  }
+ ],
+ "post_54_live_before": {
+  "title": "전세보증금 반환보증, 계약기간 절반 지나면 신청 못 하는 이유",
+  "url": "https://daily-saving-note.tistory.com/54",
+  "published": "2026-12-20T07:00:58+09:00",
+  "modified": "2026-12-20T07:01:37+09:00",
+  "desc_len": 400,
+  "desc_tail": "니다. 서류와 기한을 미리 확인해 두시면 좋습니다...",
+  "score": 75,
+  "p0_failed": 1,
+  "p1_failed": 1,
+  "chars": 3873,
+  "findings": [
+   {
+    "code": "S1",
+    "level": "P0",
+    "ok": true,
+    "detail": "출처=meta[name=description] · 접합 0건 [] · 목차포함=False · 첫155자='전세 계약을 할 때 보증금을 떼일 걱정부터 하는 사람은 많지 않습니다. 집주인이 집을 팔거나 경매로 넘어간 …'"
+   },
+   {
+    "code": "S1b",
+    "level": "P1",
+    "ok": true,
+    "detail": "출처=meta[name=description] · 전체 400자 · 156~400자 접합 0건 [] · 목차포함=False · 400자 중간절단=False · 절단앞끝=' 서류와 기한을 미리 확인해 두시면 좋습니다.' · 끝=' 가입 여부를 가릅니다. 서류와 기한을 미리 확인해 두시면 좋습니다...'"
+   },
+   {
+    "code": "S2",
+    "level": "P0",
+    "ok": false,
+    "detail": "공식링크 0건 · 도메인 []"
+   },
+   {
+    "code": "S3",
+    "level": "P0",
+    "ok": true,
+    "detail": "이미지 4장 · alt누락 0 · 직접캡처 1장 · 자리표시 0 · 없는 파일 []"
+   },
+   {
+    "code": "S4",
+    "level": "P1",
+    "ok": false,
+    "detail": "계산예시=False · 체크리스트=False"
+   },
+   {
+    "code": "S5",
+    "level": "P1",
+    "ok": true,
+    "detail": "3873자 · H2 13 · 표 4"
+   },
+   {
+    "code": "S6",
+    "level": "P1",
+    "ok": true,
+    "detail": "'전세보증금 반환보증, 계약기간 절반 지나면 신청 못 하는 이유' (34자) · 첫15자='전세보증금 반환보증, 계약기' · 주제어=True"
+   },
+   {
+    "code": "S7",
+    "level": "P1",
+    "ok": true,
+    "detail": "Q 5개"
+   }
+  ],
+  "evidence": "office/keyring/assets/qa-1220/lint-54-before.json"
+ },
+ "low2_selected": {
+  "entry5": {
+   "title": "부모급여와 아동수당, 2026년에 얼마를 언제 받나",
+   "url": "https://daily-saving-note.tistory.com/5",
+   "published": "2026-11-17T22:54:04+09:00",
+   "modified": "2026-12-09T11:42:46+09:00",
+   "desc_len": 400,
+   "desc_tail": " 두 가지1. 두 제도는 대상이 다릅니다..",
+   "score_before": 12,
+   "p0_failed": 3,
+   "p1_failed": 4,
+   "chars": 1412,
+   "findings": [
+    {
+     "code": "S1",
+     "level": "P0",
+     "ok": false,
+     "detail": "출처=meta[name=description] · 접합 1건 [''] · 목차포함=False · 첫155자='아이가 태어나면 서류가 한꺼번에 쏟아집니다. 출생신고를 마치고 나면 부모급여와 아동수당을 각각 챙겨야 하는데…'"
+    },
+    {
+     "code": "S1b",
+     "level": "P1",
+     "ok": false,
+     "detail": "출처=meta[name=description] · 전체 400자 · 156~400자 접합 2건 ['', ''] · 목차포함=True · 400자 중간절단=True · 절단앞끝='할 일 두 가지1. 두 제도는 대상이 다릅니다' · 끝=' 가지6. 결론: 오늘 할 일 두 가지1. 두 제도는 대상이 다릅니다..'"
+    },
+    {
+     "code": "S2",
+     "level": "P0",
+     "ok": false,
+     "detail": "공식링크 0건 · 도메인 []"
+    },
+    {
+     "code": "S3",
+     "level": "P0",
+     "ok": false,
+     "detail": "이미지 2장 · alt누락 0 · 직접캡처 0장 · 자리표시 0 · 없는 파일 []"
+    },
+    {
+     "code": "S4",
+     "level": "P1",
+     "ok": false,
+     "detail": "계산예시=False · 체크리스트=False"
+    },
+    {
+     "code": "S5",
+     "level": "P1",
+     "ok": false,
+     "detail": "1412자 · H2 8 · 표 1"
+    },
+    {
+     "code": "S6",
+     "level": "P1",
+     "ok": true,
+     "detail": "'부모급여와 아동수당, 2026년에 얼마를 언제 받나' (28자) · 첫15자='부모급여와 아동수당, 202' · 주제어=True"
+    },
+    {
+     "code": "S7",
+     "level": "P1",
+     "ok": false,
+     "detail": "Q 0개"
+    }
+   ],
+   "evidence": "office/keyring/assets/qa-1220/lint-5-before.json"
+  },
+  "entry3": {
+   "title": "자동차세 연납, 1월에 내면 얼마나 아낄까",
+   "url": "https://daily-saving-note.tistory.com/3",
+   "published": "2026-12-03T07:00:21+09:00",
+   "modified": "2026-12-09T11:04:17+09:00",
+   "desc_len": 400,
+   "desc_tail": "계6. 헷갈리기 쉬운 네 가지7. 결론:..",
+   "score_before": 25,
+   "p0_failed": 3,
+   "p1_failed": 3,
+   "chars": 1947,
+   "findings": [
+    {
+     "code": "S1",
+     "level": "P0",
+     "ok": false,
+     "detail": "출처=meta[name=description] · 접합 2건 ['', ''] · 목차포함=False · 첫155자='12월은 자동차세를 내는 달입니다. 배기량에 따라 20만원에서 40만원 안팎이 한 번에 나가니 부담이 큽니다…'"
+    },
+    {
+     "code": "S1b",
+     "level": "P1",
+     "ok": false,
+     "detail": "출처=meta[name=description] · 전체 400자 · 156~400자 접합 1건 [''] · 목차포함=True · 400자 중간절단=True · 절단앞끝=' 4단계6. 헷갈리기 쉬운 네 가지7. 결론:' · 끝=' 수 없는 경우5. 신청 4단계6. 헷갈리기 쉬운 네 가지7. 결론:..'"
+    },
+    {
+     "code": "S2",
+     "level": "P0",
+     "ok": false,
+     "detail": "공식링크 0건 · 도메인 []"
+    },
+    {
+     "code": "S3",
+     "level": "P0",
+     "ok": false,
+     "detail": "이미지 2장 · alt누락 0 · 직접캡처 0장 · 자리표시 0 · 없는 파일 []"
+    },
+    {
+     "code": "S4",
+     "level": "P1",
+     "ok": false,
+     "detail": "계산예시=False · 체크리스트=False"
+    },
+    {
+     "code": "S5",
+     "level": "P1",
+     "ok": false,
+     "detail": "1947자 · H2 10 · 표 1"
+    },
+    {
+     "code": "S6",
+     "level": "P1",
+     "ok": true,
+     "detail": "'자동차세 연납, 1월에 내면 얼마나 아낄까' (23자) · 첫15자='자동차세 연납, 1월에 내면' · 주제어=True"
+    },
+    {
+     "code": "S7",
+     "level": "P1",
+     "ok": true,
+     "detail": "Q 4개"
+    }
+   ],
+   "evidence": "office/keyring/assets/qa-1220/lint-3-before.json"
+  },
+  "selection": {
+   "tie_break": "최저점 12점 1편(entry 5) + 25점 동점 10편 중 ① S6 제목 통과(제목 변경 없이 보강 가능) ② 최신 발행 우선 → entry 3 자동차세 연납(2026-12-03).",
+   "tie_25_entryIds": [
+    52,
+    31,
+    21,
+    8,
+    3,
+    4,
+    2,
+    45,
+    48,
+    1
+   ],
+   "evidence": "office/keyring/assets/qa-1220/low2-selection.json"
+  }
+ },
+ "prepared_after_simulation": {
+  "note": "실제 반영은 로그인 차단으로 0건. 아래는 준비된 HTML 블록·픽스처로 재구성한 오프라인 예상치(티스토리 description 398자+'..' 규칙).",
+  "54": {
+   "score": 100,
+   "p0_failed": 0,
+   "p1_failed": 0,
+   "chars": 4830,
+   "desc_len": 400,
+   "snippet_first60": "전세 계약을 할 때 보증금을 떼일 걱정부터 하는 사람은 많지 않습니다. 집주인이 집을 팔거나 경매로 넘어간 ",
+   "findings": [
+    {
+     "code": "S1",
+     "level": "P0",
+     "ok": true,
+     "detail": "출처=meta[name=description] · 접합 0건 [] · 목차포함=False · 첫155자='전세 계약을 할 때 보증금을 떼일 걱정부터 하는 사람은 많지 않습니다. 집주인이 집을 팔거나 경매로 넘어간 …'"
+    },
+    {
+     "code": "S1b",
+     "level": "P1",
+     "ok": true,
+     "detail": "출처=meta[name=description] · 전체 400자 · 156~400자 접합 0건 [] · 목차포함=False · 400자 중간절단=False · 절단앞끝=' 서류와 기한을 미리 확인해 두시면 좋습니다.' · 끝=' 가입 여부를 가릅니다. 서류와 기한을 미리 확인해 두시면 좋습니다...'"
+    },
+    {
+     "code": "S2",
+     "level": "P0",
+     "ok": true,
+     "detail": "공식링크 4건 · 도메인 ['gov.kr', 'hf.go.kr', 'khug.or.kr', 'law.go.kr']"
+    },
+    {
+     "code": "S3",
+     "level": "P0",
+     "ok": true,
+     "detail": "이미지 5장 · alt누락 0 · 직접캡처 2장 · 자리표시 0 · 없는 파일 []"
+    },
+    {
+     "code": "S4",
+     "level": "P1",
+     "ok": true,
+     "detail": "계산예시=True · 체크리스트=True"
+    },
+    {
+     "code": "S5",
+     "level": "P1",
+     "ok": true,
+     "detail": "4830자 · H2 16 · 표 7"
+    },
+    {
+     "code": "S6",
+     "level": "P1",
+     "ok": true,
+     "detail": "'전세보증금 반환보증, 계약기간 절반 지나면 신청 못 하는 이유' (34자) · 첫15자='전세보증금 반환보증, 계약기' · 주제어=True"
+    },
+    {
+     "code": "S7",
+     "level": "P1",
+     "ok": true,
+     "detail": "Q 5개"
+    }
+   ]
+  },
+  "5": {
+   "score": 100,
+   "p0_failed": 0,
+   "p1_failed": 0,
+   "chars": 2530,
+   "desc_len": 400,
+   "snippet_first60": "아이가 태어나면 서류가 한꺼번에 쏟아집니다. 출생신고를 마치고 나면 부모급여와 아동수당을 각각 챙겨야 하는데",
+   "findings": [
+    {
+     "code": "S1",
+     "level": "P0",
+     "ok": true,
+     "detail": "출처=meta[name=description] · 접합 0건 [] · 목차포함=False · 첫155자='아이가 태어나면 서류가 한꺼번에 쏟아집니다. 출생신고를 마치고 나면 부모급여와 아동수당을 각각 챙겨야 하는데…'"
+    },
+    {
+     "code": "S1b",
+     "level": "P1",
+     "ok": true,
+     "detail": "출처=meta[name=description] · 전체 400자 · 156~400자 접합 0건 [] · 목차포함=False · 400자 중간절단=False · 절단앞끝='들어오고, 아동수당은 별도로 신청해야 합니다.' · 끝='를 뺀 차액만 현금으로 들어오고, 아동수당은 별도로 신청해야 합니다...'"
+    },
+    {
+     "code": "S2",
+     "level": "P0",
+     "ok": true,
+     "detail": "공식링크 4건 · 도메인 ['bokjiro.go.kr', 'law.go.kr', 'mohw.go.kr']"
+    },
+    {
+     "code": "S3",
+     "level": "P0",
+     "ok": true,
+     "detail": "이미지 3장 · alt누락 0 · 직접캡처 1장 · 자리표시 0 · 없는 파일 []"
+    },
+    {
+     "code": "S4",
+     "level": "P1",
+     "ok": true,
+     "detail": "계산예시=True · 체크리스트=True"
+    },
+    {
+     "code": "S5",
+     "level": "P1",
+     "ok": true,
+     "detail": "2530자 · H2 12 · 표 4"
+    },
+    {
+     "code": "S6",
+     "level": "P1",
+     "ok": true,
+     "detail": "'부모급여와 아동수당, 2026년에 얼마를 언제 받나' (28자) · 첫15자='부모급여와 아동수당, 202' · 주제어=True"
+    },
+    {
+     "code": "S7",
+     "level": "P1",
+     "ok": true,
+     "detail": "Q 4개"
+    }
+   ]
+  },
+  "3": {
+   "score": 100,
+   "p0_failed": 0,
+   "p1_failed": 0,
+   "chars": 2856,
+   "desc_len": 400,
+   "snippet_first60": "12월은 자동차세를 내는 달입니다. 배기량에 따라 20만원에서 40만원 안팎이 한 번에 나가니 부담이 큽니다",
+   "findings": [
+    {
+     "code": "S1",
+     "level": "P0",
+     "ok": true,
+     "detail": "출처=meta[name=description] · 접합 0건 [] · 목차포함=False · 첫155자='12월은 자동차세를 내는 달입니다. 배기량에 따라 20만원에서 40만원 안팎이 한 번에 나가니 부담이 큽니다…'"
+    },
+    {
+     "code": "S1b",
+     "level": "P1",
+     "ok": true,
+     "detail": "출처=meta[name=description] · 전체 400자 · 156~400자 접합 0건 [] · 목차포함=False · 400자 중간절단=False · 절단앞끝=' 6월과 12월에 정기분으로 다시 부과됩니다.' · 끝=' 자동으로 취소되어 매년 6월과 12월에 정기분으로 다시 부과됩니다...'"
+    },
+    {
+     "code": "S2",
+     "level": "P0",
+     "ok": true,
+     "detail": "공식링크 4건 · 도메인 ['110.go.kr', 'law.go.kr', 'mois.go.kr', 'wetax.go.kr']"
+    },
+    {
+     "code": "S3",
+     "level": "P0",
+     "ok": true,
+     "detail": "이미지 3장 · alt누락 0 · 직접캡처 1장 · 자리표시 0 · 없는 파일 []"
+    },
+    {
+     "code": "S4",
+     "level": "P1",
+     "ok": true,
+     "detail": "계산예시=True · 체크리스트=True"
+    },
+    {
+     "code": "S5",
+     "level": "P1",
+     "ok": true,
+     "detail": "2856자 · H2 13 · 표 4"
+    },
+    {
+     "code": "S6",
+     "level": "P1",
+     "ok": true,
+     "detail": "'자동차세 연납, 1월에 내면 얼마나 아낄까' (23자) · 첫15자='자동차세 연납, 1월에 내면' · 주제어=True"
+    },
+    {
+     "code": "S7",
+     "level": "P1",
+     "ok": true,
+     "detail": "Q 4개"
+    }
+   ]
+  },
+  "assets": {
+   "blocks": [
+    "office/keyring/assets/qa-1220/block-54.html",
+    "office/keyring/assets/qa-1220/block-5.html",
+    "office/keyring/assets/qa-1220/block-3.html"
+   ],
+   "intro": [
+    "office/keyring/assets/qa-1220/intro-5-new.txt",
+    "office/keyring/assets/qa-1220/intro-3-new.txt"
+   ],
+   "captures": [
+    "office/keyring/assets/qa-1220/cap-54-law-rental32-1200.png",
+    "office/keyring/assets/qa-1220/cap-5-mohw-parentpay-1200.png",
+    "office/keyring/assets/qa-1220/cap-3-law-localtax128-p3-1200.png"
+   ],
+   "sim_json": "office/keyring/assets/qa-1220/sim-after.json"
+  }
+ },
+ "official_urls_checked_1220": [
+  {
+   "url": "https://www.khug.or.kr/jeonse/index.jsp",
+   "status": 200
+  },
+  {
+   "url": "https://www.law.go.kr/법령/주택임대차보호법",
+   "status": 200
+  },
+  {
+   "url": "https://www.hf.go.kr/",
+   "status": 200
+  },
+  {
+   "url": "https://www.gov.kr/",
+   "status": 200
+  },
+  {
+   "url": "https://mohw.go.kr/menu.es?mid=a10711030100",
+   "status": 200
+  },
+  {
+   "url": "https://www.mohw.go.kr/menu.es?mid=a10711030600",
+   "status": 200
+  },
+  {
+   "url": "https://www.bokjiro.go.kr/",
+   "status": 200
+  },
+  {
+   "url": "https://www.law.go.kr/법령/아동수당법",
+   "status": 200
+  },
+  {
+   "url": "https://www.wetax.go.kr/",
+   "status": 200
+  },
+  {
+   "url": "https://www.law.go.kr/법령/지방세법/제128조",
+   "status": 200
+  },
+  {
+   "url": "https://110.go.kr/data/counselView.do?num=A01_660057",
+   "status": 200
+  },
+  {
+   "url": "https://www.mois.go.kr/",
+   "status": 200
+  }
+ ],
+ "reserved_posts": {
+  "note": "예약 35(12-21)·32(12-22)·76·29는 발행 당일 같은 검사기 100점 기준으로 확인한다. 이번 회차에는 발행 전(비공개)이라 라이브 확인 불가."
+ },
+ "next_step": "도훈 님 앱 확인 가능 시 1) 원격 브라우저 카카오 캡차 1회 통과(로그인 상태 유지) 또는 카카오톡 QR 스캔 → 2) manage/post/54·5·3에 준비된 블록·문단·캡처 반영 → 3) 라이브 재검사 100점·P0 0 확인 → 4) live-meta-1220.json 갱신·doking1 카드 T-304 완료 → 5) push.sh."
+}

@@ -1,0 +1,176 @@
+{
+ "54": {
+  "score": 100,
+  "p0_failed": 0,
+  "p1_failed": 0,
+  "chars": 4830,
+  "desc_len": 400,
+  "snippet_first60": "전세 계약을 할 때 보증금을 떼일 걱정부터 하는 사람은 많지 않습니다. 집주인이 집을 팔거나 경매로 넘어간 ",
+  "findings": [
+   {
+    "code": "S1",
+    "level": "P0",
+    "ok": true,
+    "detail": "출처=meta[name=description] · 접합 0건 [] · 목차포함=False · 첫155자='전세 계약을 할 때 보증금을 떼일 걱정부터 하는 사람은 많지 않습니다. 집주인이 집을 팔거나 경매로 넘어간 …'"
+   },
+   {
+    "code": "S1b",
+    "level": "P1",
+    "ok": true,
+    "detail": "출처=meta[name=description] · 전체 400자 · 156~400자 접합 0건 [] · 목차포함=False · 400자 중간절단=False · 절단앞끝=' 서류와 기한을 미리 확인해 두시면 좋습니다.' · 끝=' 가입 여부를 가릅니다. 서류와 기한을 미리 확인해 두시면 좋습니다...'"
+   },
+   {
+    "code": "S2",
+    "level": "P0",
+    "ok": true,
+    "detail": "공식링크 4건 · 도메인 ['gov.kr', 'hf.go.kr', 'khug.or.kr', 'law.go.kr']"
+   },
+   {
+    "code": "S3",
+    "level": "P0",
+    "ok": true,
+    "detail": "이미지 5장 · alt누락 0 · 직접캡처 2장 · 자리표시 0 · 없는 파일 []"
+   },
+   {
+    "code": "S4",
+    "level": "P1",
+    "ok": true,
+    "detail": "계산예시=True · 체크리스트=True"
+   },
+   {
+    "code": "S5",
+    "level": "P1",
+    "ok": true,
+    "detail": "4830자 · H2 16 · 표 7"
+   },
+   {
+    "code": "S6",
+    "level": "P1",
+    "ok": true,
+    "detail": "'전세보증금 반환보증, 계약기간 절반 지나면 신청 못 하는 이유' (34자) · 첫15자='전세보증금 반환보증, 계약기' · 주제어=True"
+   },
+   {
+    "code": "S7",
+    "level": "P1",
+    "ok": true,
+    "detail": "Q 5개"
+   }
+  ]
+ },
+ "5": {
+  "score": 100,
+  "p0_failed": 0,
+  "p1_failed": 0,
+  "chars": 2530,
+  "desc_len": 400,
+  "snippet_first60": "아이가 태어나면 서류가 한꺼번에 쏟아집니다. 출생신고를 마치고 나면 부모급여와 아동수당을 각각 챙겨야 하는데",
+  "findings": [
+   {
+    "code": "S1",
+    "level": "P0",
+    "ok": true,
+    "detail": "출처=meta[name=description] · 접합 0건 [] · 목차포함=False · 첫155자='아이가 태어나면 서류가 한꺼번에 쏟아집니다. 출생신고를 마치고 나면 부모급여와 아동수당을 각각 챙겨야 하는데…'"
+   },
+   {
+    "code": "S1b",
+    "level": "P1",
+    "ok": true,
+    "detail": "출처=meta[name=description] · 전체 400자 · 156~400자 접합 0건 [] · 목차포함=False · 400자 중간절단=False · 절단앞끝='들어오고, 아동수당은 별도로 신청해야 합니다.' · 끝='를 뺀 차액만 현금으로 들어오고, 아동수당은 별도로 신청해야 합니다...'"
+   },
+   {
+    "code": "S2",
+    "level": "P0",
+    "ok": true,
+    "detail": "공식링크 4건 · 도메인 ['bokjiro.go.kr', 'law.go.kr', 'mohw.go.kr']"
+   },
+   {
+    "code": "S3",
+    "level": "P0",
+    "ok": true,
+    "detail": "이미지 3장 · alt누락 0 · 직접캡처 1장 · 자리표시 0 · 없는 파일 []"
+   },
+   {
+    "code": "S4",
+    "level": "P1",
+    "ok": true,
+    "detail": "계산예시=True · 체크리스트=True"
+   },
+   {
+    "code": "S5",
+    "level": "P1",
+    "ok": true,
+    "detail": "2530자 · H2 12 · 표 4"
+   },
+   {
+    "code": "S6",
+    "level": "P1",
+    "ok": true,
+    "detail": "'부모급여와 아동수당, 2026년에 얼마를 언제 받나' (28자) · 첫15자='부모급여와 아동수당, 202' · 주제어=True"
+   },
+   {
+    "code": "S7",
+    "level": "P1",
+    "ok": true,
+    "detail": "Q 4개"
+   }
+  ]
+ },
+ "3": {
+  "score": 100,
+  "p0_failed": 0,
+  "p1_failed": 0,
+  "chars": 2856,
+  "desc_len": 400,
+  "snippet_first60": "12월은 자동차세를 내는 달입니다. 배기량에 따라 20만원에서 40만원 안팎이 한 번에 나가니 부담이 큽니다",
+  "findings": [
+   {
+    "code": "S1",
+    "level": "P0",
+    "ok": true,
+    "detail": "출처=meta[name=description] · 접합 0건 [] · 목차포함=False · 첫155자='12월은 자동차세를 내는 달입니다. 배기량에 따라 20만원에서 40만원 안팎이 한 번에 나가니 부담이 큽니다…'"
+   },
+   {
+    "code": "S1b",
+    "level": "P1",
+    "ok": true,
+    "detail": "출처=meta[name=description] · 전체 400자 · 156~400자 접합 0건 [] · 목차포함=False · 400자 중간절단=False · 절단앞끝=' 6월과 12월에 정기분으로 다시 부과됩니다.' · 끝=' 자동으로 취소되어 매년 6월과 12월에 정기분으로 다시 부과됩니다...'"
+   },
+   {
+    "code": "S2",
+    "level": "P0",
+    "ok": true,
+    "detail": "공식링크 4건 · 도메인 ['110.go.kr', 'law.go.kr', 'mois.go.kr', 'wetax.go.kr']"
+   },
+   {
+    "code": "S3",
+    "level": "P0",
+    "ok": true,
+    "detail": "이미지 3장 · alt누락 0 · 직접캡처 1장 · 자리표시 0 · 없는 파일 []"
+   },
+   {
+    "code": "S4",
+    "level": "P1",
+    "ok": true,
+    "detail": "계산예시=True · 체크리스트=True"
+   },
+   {
+    "code": "S5",
+    "level": "P1",
+    "ok": true,
+    "detail": "2856자 · H2 13 · 표 4"
+   },
+   {
+    "code": "S6",
+    "level": "P1",
+    "ok": true,
+    "detail": "'자동차세 연납, 1월에 내면 얼마나 아낄까' (23자) · 첫15자='자동차세 연납, 1월에 내면' · 주제어=True"
+   },
+   {
+    "code": "S7",
+    "level": "P1",
+    "ok": true,
+    "detail": "Q 4개"
+   }
+  ]
+ }
+}
