@@ -1,0 +1,62 @@
+{
+ "schema": 1,
+ "kind": "agent-archive",
+ "agent": "doking4",
+ "movedAt": "2026-12-20T18:28:00+09:00",
+ "note": "12-20 18:25 갱신 때 completed 상한(12)·delivered 상한(20)을 넘은 항목을 원문 그대로 옮겨 두었다. completed 1건은 12-19 10:20 항목(T-289), delivered 6건은 12-20 10:14 묶음 목록 뒤쪽 5건과 12-19 18:24 1건. 화면은 읽지 않는다.",
+ "delivered": [
+  {
+   "at": "12-20 10:14",
+   "drive": "evidence_2026-12-20/amazon_4ho_reviews_0_2026-12-20.png",
+   "bytes": 113020,
+   "id": "1DQYGLE38CrsmeJBAPcVedvccQqrxorSJ"
+  },
+  {
+   "at": "12-20 10:14",
+   "drive": "evidence_2026-12-20/kdp_6ho_cutpaste_keywords_7_2026-12-20.png",
+   "bytes": 85073,
+   "id": "1isLkXxSOmU43xdUkf09yf916ONwGT-Hc"
+  },
+  {
+   "at": "12-20 10:14",
+   "drive": "evidence_2026-12-20/kdp_6ho_details_top_header_2026-12-20.png",
+   "bytes": 78955,
+   "id": "1Pm1RavbTzdqZSkI1y7-ErUV7cEERKtgF"
+  },
+  {
+   "at": "12-20 10:14",
+   "drive": "evidence_2026-12-20/kdp_4ho_kakuro_keywords_7_2026-12-20.png",
+   "bytes": 96828,
+   "id": "1Ko_BkTbjgF3U7o302wvK51J5-krWxn8-"
+  },
+  {
+   "at": "12-20 10:14",
+   "drive": "evidence_2026-12-20/kdp_dashboard_2026-12-20.png",
+   "bytes": 53985,
+   "id": "1uDhswn1RmsptYHlHAytI4y4X8-HmsvRj"
+  },
+  {
+   "at": "12-19 18:24",
+   "drive": "etsy_verify_failcase_result_2026-12-19_1805.txt",
+   "bytes": 2039,
+   "id": "1HtWV0GL5zppCRRUZI5MGJeuOWlLMoSzn"
+  }
+ ],
+ "completed": [
+  {
+   "at": "12-19 10:20",
+   "title": "T-289 완료 — KDP 5권 Live·4호 Large-print 게시 완료 메일 확인, 공개 상세 3장 실측·증거 7장 Drive",
+   "note": "① Gmail 12-18 13:28 KDP '게시 완료·변경 사항 라이브' 메일 2통 — 1호 Word Search(13:28:30)·4호 Kakuro(13:28:32) 둘 다. ② Bookshelf 12-19 10:10 5권 모두 Paperback Live(4호 Updates in review 해제). ③ 3호 공개 브레드크럼은 구 카테고리(`Crafts & Hobbies › Papercrafts`) 그대로 — 12-17 18:20 제출분, 72h 창 12-20 18:20까지. ④ 1·4호 설명 끝 Large-print 1줄 라이브 확인, 공개 Product details 8필드에 Large Print 행·배지 없음. ⑤ 키워드는 공개 화면 비노출 → 6호 상세·Amazon 검색은 'Check the box to continue' 사람 확인 차단(우회 안 함). 증거 7장 Drive evidence_2026-12-19·md5 7/7·계정 이름 크롭·마스킹.",
+   "evidence": [
+    "drive:1mQVLdakZUgBMLjYAIkQJLOsO87wHogMK",
+    "drive:1g20MKApqc6P-KJWRVgwFgGxGYqs88t7f",
+    "drive:1rAGUXkOqUhd7gUDqhHw9wLhkHvzcIug-",
+    "drive:1eSBLKtEy0wK5EI4gZkIZtBSOIIaDaPPt",
+    "drive:1VLm1mJspqIxVTu-wBV-Qr7OBvR_2fvgZ",
+    "drive:1fD_ZZO2ZrvHqSJjM6jlZ5VJZOv8-YAnO",
+    "drive:161bbfo7MVUfQOi9SXqE1Zes8Wo4GHL0p",
+    "data:office/keyring/assets/kdp/evidence_2026-12-19/kdp_bookshelf_status_2026-12-19.png"
+   ]
+  }
+ ]
+}
