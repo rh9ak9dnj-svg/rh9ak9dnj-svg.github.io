@@ -6,13 +6,13 @@
  "role": "해외 디지털 상품 · B2B 데이터 수집",
  "color": "#ea7a18",
  "beat": {
-  "at": "2026-12-20T18:45:59+09:00",
-  "round": "R-2026-12-21-1000",
+  "at": "2026-12-21T12:16:55+09:00",
+  "round": "R-2026-12-21-1600",
   "auth": "ok"
  },
  "ack": {
-  "round": "R-2026-12-21-1000",
-  "at": "18:50",
+  "round": "R-2026-12-21-1600",
+  "at": "12:24",
   "items": {
    "A-90": "done",
    "Q-01": "blocked",
@@ -21,11 +21,11 @@
    "Q-04": "blocked",
    "Q-05": "blocked",
    "Q-06": "blocked",
-   "T-305": "blocked",
-   "T-309": "done"
+   "Q-07": "blocked",
+   "T-313": "done"
   }
  },
- "mood": "T-309 완료(노션 7호 16:45 게시 승인 반영·제출 ID 정정·검로드 첫 화면 ZIP 요약 rq-doking2-pa29 상정·note 178자 축소, 375px 캡처는 환경 제약 blocked)",
+ "mood": "T-313·48h 품질 업데이트 완료(노션 7호 검색 노출·Views 5, 검로드 148·체크아웃 VAT/환불 실측, 크티 452·36호 9, retainer-floor 개선, 2호 waiting)",
  "current": [
   {
    "title": "도킹2 1호 (프롬프트베이스)",
@@ -36,10 +36,10 @@
   },
   {
    "title": "도킹2 2호 (노션 마켓·정산)",
-   "kind": "active",
-   "progress": 100,
+   "kind": "waiting",
+   "progress": null,
    "status": "",
-   "note": "7종 게시 완료(7호 12-20 12:17 재제출→16:45 승인 1a2926958c255dd6, 공개 상세 옛 제목 0건·새 커버 확인) · 'Solo freelancer back office' 1위 · 12-18 UTC 보기 4·다운로드 0 · 10:50 Stripe(1a2912460a0bca1e)는 구 계정(acct_1UeOXCERhC0aSM8f) 자동 알림(현행 7C2Y 정상)"
+   "note": "7종 게시 완료 · 검색 'Solo freelancer back office' 1위·'Freelancer Cash Flow OS' 3위·'freelancer invoice template' 첫 페이지 미노출 · 12-19 UTC 보기 5(+1)·다운로드 0(7호 보기 2·다운로드 0) · 10:50 Stripe(SM8f)는 구 계정 알림(현행 7C2Y 정상)"
   },
   {
    "title": "도킹2 3호 (Apify 데이터 수집)",
@@ -53,7 +53,7 @@
    "kind": "active",
    "progress": 98,
    "status": "",
-   "note": "12-20 12:18 실측 30일 조회 141(+9)·체크아웃 15·구매 0·무료 0·FLOOR25 0/25 · Checkout funnel UTC 캡처 커밋 · 첫 화면 ZIP 4종 요약 개선안 결재 상정(rq-doking2-pa29)"
+   "note": "12-21 12:19 실측 30일 조회 148(+7)·체크아웃 15·구매 0·다운로드 0·kingsearch-site 0 · 체크아웃 실측(KRW+VAT 10% 별도 가산, 환불문구·코드란 미노출) · retainer-floor CTA 개선 · pa29 대기"
   },
   {
    "title": "도킹2 5호 (청약 리포트)",
@@ -74,7 +74,7 @@
    "kind": "active",
    "progress": 80,
    "status": "",
-   "note": "크몽 38건 판매중·#871594 승인 대기 11일째(본문·이미지 수정 금지) · 크티 36종 판매중·AI 36/36·최근 30일 조회 450(-7, 롤링 30일)·36호 조회 8·post/3 조회 1(+1)·매출 0"
+   "note": "크몽 38건 판매중·#871594 승인 대기(수정 금지) · 크티 36종 판매중·AI 36/36·최근 30일 조회 452(+2, +1191.4%)·36호 조회 9(+1)·post/3 조회 2(+1)·매출 0"
   },
   {
    "title": "도킹2 8호 (LaunchLint 브라우저 확장)",
@@ -85,6 +85,11 @@
   }
  ],
  "completed": [
+  {
+   "at": "12-21 12:24",
+   "title": "T-313 완료 — 48h 품질 업데이트(노션 7호 검색·수치, 검로드 체크아웃 실측, 크티 452, retainer-floor 개선, 2호 waiting)",
+   "note": "전후 실측(12-20 → 12-21): ① 노션 7호 공개 검색 'Solo freelancer back office' 1위(10건 중)·'Freelancer Cash Flow OS' 3위(100+ 중, notion-7-search-cashflow-os-2026-12-21.png)·'freelancer invoice template' 첫 페이지 미노출, Analytics(12-19 UTC) 보기 4→5(+1)·다운로드 0(7호 보기 2·다운로드 0) ② 검로드 30일 조회 141→148(+7)·체크아웃 15·구매 0·다운로드 0·kingsearch-site 0. 체크아웃 구매자 화면(gumroad.com/checkout) 1회 읽기 실측: KRW 자동 감지 + VAT 10% 별도 가산(Subtotal ₩55,558 + VAT ₩5,552 = Total ₩61,110), 체크아웃 내 30일 환불 보장 문구 및 Promo code 입력란 미노출(현 세션 창작자 테스트 구매 배너 상태, 일반 카드/PayPal UI와 구분) ③ 크티 최근 30일 조회 450→452(+2)·36호 8→9(+1)·post/3 1→2(+1) ④ 2호 kind active·progress 100 → waiting 정리(check_data 경고 해소) ⑤ 375px 추가 시도 중단(T-305 결정 카드 이관), pa29 승인 전 저장 0 유지. 48h 개선 3건: retainer-floor index/guide CTA에 ZIP 4종·비구독·30일 환불 명시 및 7호 링크·sitemap 2026-12-21 갱신 + 2호 waiting 정리. 보고서 Drive 검수함 업로드(1GMox-doeIOwTEMpoCLQpMyvH6J9S1z0D)"
+  },
   {
    "at": "12-20 18:50",
    "title": "T-309 완료 — 노션 7호 16:45 게시 승인 반영·제출 ID 정정·검로드 ZIP 요약 결재(pa29) 상정·note 축소",
@@ -139,11 +144,6 @@
    "at": "12-18 12:20",
    "title": "T-270 발신함 메일 RFC822 헤더 증빙 커밋 및 7호 심사 중 순위 재측정 유예",
    "note": "1a27ce103818b8d9 발신 메일 RFC822 Message-ID(CAN87uTbN29qrqFPs=Sk-gFWEdorWd2c1MydwR2jmtR5t-hoakw)·보낸시각(2026-12-16 12:24:10 KST)·제목 증빙을 office/keyring/assets/notion/sent_email_proof_2026-12-16.md에 커밋. 노션 7호 노출·순위 재측정은 심사 통과 및 커버 공개 반영 뒤로 유예"
-  },
-  {
-   "at": "12-17 16:35",
-   "title": "48h 품질업데이트: 유입 계산기·가이드(retainer-floor) 노션 깨진 링크·7호 명칭 정정",
-   "note": "1호 노션 마켓 링크 오타(...-clients-retainers → agency-retainer-profit-os) 정정, 7호 명칭(Freelancer Cash Flow OS — Clients & Invoices) 반영, og:article:modified_time 및 sitemap.xml lastmod 2026-12-17 갱신"
   }
  ],
  "improve": [
@@ -228,6 +228,12 @@
   }
  ],
  "delivered": [
+  {
+   "at": "12-21 12:24",
+   "drive": "2026-12-21_48h_품질업데이트_도킹2.md",
+   "id": "1GMox-doeIOwTEMpoCLQpMyvH6J9S1z0D",
+   "bytes": 5932
+  },
   {
    "at": "12-19 18:51",
    "drive": "2026-12-19_48h_품질업데이트_도킹2.md",
