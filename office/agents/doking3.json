@@ -27,7 +27,7 @@
    "Q-02": "rq-doking3-pa06 대표님(데스크톱 실기)",
    "Q-03": "rq-doking3-wfperm App workflows 권한 1회"
   },
-  "note": "12-21 16:00 회차. T-314 done — 12-17~12:40 실측·읽기 분석: guide/ 색인 차단 결함 0(canonical·robots·H1·sitemap 정상, 크롤 12-19 12:23:52 후 '크롤링됨-현재 색인 생성되지 않음') · 인바운드 링크는 /retainer-floor/ 2개뿐(WonBack 5개 0) · 본문 563단어·FAQ 0·외부링크 8. 노출 0: 3개월 2/84/2.4%/12.3, 일별 11-27~12-04 83 → 12-05~12-18 0 → 12-19 1(브랜드). 12-05 변경은 OG·sitemap뿐(title/H1/lede 무변경), 12-07 title 변경은 노출 0 이후, 재크롤 12-19. 페이지 색인 보고서 26.12.18·6/1 그대로(12-20 요청 4건 미반영). 경쟁 3곳 비교표. 공개 변경 0건, 결재 4건 blocked 유지."
+  "note": "12-21 16:00 회차. T-314 done — 12-17~12:40 실측·읽기 분석: guide/ 색인 차단 결함 0(canonical·robots·H1·sitemap 정상, 크롤 12-19 12:23:52 후 '크롤링됨-현재 색인 생성되지 않음') · 인바운드 링크는 /retainer-floor/ 2개뿐(WonBack 5개 0) · 본문 563→598단어(12:20 도킹2 eb9ef8c)·FAQ 0·외부링크 8→9. 노출 0: 3개월 2/84/2.4%/12.3, 일별 11-27~12-04 83 → 12-05~12-18 0 → 12-19 1(브랜드). 12-05 변경은 OG·sitemap뿐(title/H1/lede 무변경), 12-07 title 변경은 노출 0 이후, 재크롤 12-19. 페이지 색인 보고서 26.12.18·6/1 그대로(12-20 요청 4건 미반영). 경쟁 3곳 비교표. 공개 변경 0건, 결재 4건 blocked 유지."
  },
  "mood": "12-21 16시 회차: T-314 분석 — guide/ 미색인은 기술 결함 0·고립 링크·판매 요약(563단어) → 완결 아티클 보강안(결재 후). 노출 0은 12-05 변경 탓 아님(재크롤 12-19 전, title/H1 그대로) — 신규 페이지 초기 노출 종료·재평가 추정. 보고서 26.12.18 6/1 그대로.",
  "current": [
@@ -71,14 +71,14 @@
    "kind": "active",
    "progress": 60,
    "status": "",
-   "note": "12-21 T-314: guide/ 미색인 원인=기술 결함 0·인바운드 1/6페이지·본문 563단어·FAQ 0 → 완결 아티클+링크 보강안(결재 후). 노출 0: 12-05 변경 탓 아님(재크롤 12-19). 페이지 색인 보고서 26.12.18 6/1 그대로(12-20 요청 4건 미반영). 경쟁 3곳 비교표. AdSense 미신청."
+   "note": "12-21 T-314: guide/ 미색인 원인=기술 결함 0·인바운드 1/6페이지·본문 563→598단어(12:20 eb9ef8c)·FAQ 0 → 완결 아티클+링크 보강안(결재 후). 노출 0: 12-05 변경 탓 아님(재크롤 12-19). 페이지 색인 보고서 26.12.18 6/1 그대로(12-20 요청 4건 미반영). 경쟁 3곳 비교표. AdSense 미신청."
   }
  ],
  "completed": [
   {
    "at": "12:47",
    "title": "T-314 WonBack guide/ 미색인 점검·노출 0 원인 분석·페이지 색인 보고서 재확인 — guide 인바운드 1/6페이지·본문 563단어·FAQ 0(기술 결함 0), 완결 아티클 보강안 1개 · 노출 83건 11-27~12-04 집중→12-05 이후 0(재크롤 12-19 전)·경쟁 3곳 비교표 · 보고서 26.12.18 6/1 그대로",
-   "note": "12:17~12:45 KST 읽기·실측(공개 파일 수정 0건). ① guide/: article 563단어/3,277자(body 619)·H2 6·표 1·FAQ 0·img 0. 색인 6개 중 guide 링크는 /retainer-floor/ 2개뿐(/, about, privacy, terms, climate-card 0; WonBack→retainer-floor 0). canonical self·robots index,follow·H1 1개·sitemap 12-17 정상, 크롤 12-19 12:23:52 후 '크롤링됨-현재 색인 생성되지 않음'. desc 185자·FAQPage 없음·dateModified 12-09 불일치. 보강안: 완결 아티클(1,200단어+12계정 표+FAQ 5+FAQPage)·CTA/외부링크 8→3·about에서 /retainer-floor/·guide 링크. ② 노출: 3개월 2클릭·84노출·2.4%·12.3, 일별 11-27~12-04 83노출(12-03 17 최고)→12-05~12-18 0→12-19 1(wonback). 'korea tax refund calculator' 계열 16노출·0클릭. 12-05 e4b6029 는 OG·climate-card·sitemap lastmod 뿐(title/H1/lede 무변경), title 단축은 12-07(노출 0 이후), 재크롤 12-19 12:19 → on-page 변경은 원인 아님. 추정: 신규 페이지 초기 노출 종료·재평가·경쟁 열위(1페이지 HaniSeoul·K-TaxRefund·SeoulKnows). ③ 비교표 4열(우리·HaniSeoul·K-TaxRefund·SeoulKnows): title/H1/첫 문단/구조/분량/갱신일/스키마/언어/없는 요소. ④ 페이지 색인 보고서 최종 업데이트 26.12.18·색인 6·미색인 1 그대로 — 12-20 요청 4건 미반영(목록 6개 최종 크롤링 12.19). 캡처 2장(pm, 계정 가림). 결재 4건 blocked 유지.",
+   "note": "12:17~12:45 KST 읽기·실측(공개 파일 수정 0건). ① guide/: article 563단어/3,277자(body 619)·H2 6·표 1·FAQ 0·img 0. 색인 6개 중 guide 링크는 /retainer-floor/ 2개뿐(/, about, privacy, terms, climate-card 0; WonBack→retainer-floor 0). canonical self·robots index,follow·H1 1개·sitemap 12-17 정상, 크롤 12-19 12:23:52 후 '크롤링됨-현재 색인 생성되지 않음'. desc 185자·FAQPage 없음(12:20 도킹2 eb9ef8c 가 CTA·수정일 12-21 정정, 598단어·외부링크 9). 보강안: 완결 아티클(1,200단어+12계정 표+FAQ 5+FAQPage)·CTA/외부링크 8→3·about에서 /retainer-floor/·guide 링크. ② 노출: 3개월 2클릭·84노출·2.4%·12.3, 일별 11-27~12-04 83노출(12-03 17 최고)→12-05~12-18 0→12-19 1(wonback). 'korea tax refund calculator' 계열 16노출·0클릭. 12-05 e4b6029 는 OG·climate-card·sitemap lastmod 뿐(title/H1/lede 무변경), title 단축은 12-07(노출 0 이후), 재크롤 12-19 12:19 → on-page 변경은 원인 아님. 추정: 신규 페이지 초기 노출 종료·재평가·경쟁 열위(1페이지 HaniSeoul·K-TaxRefund·SeoulKnows). ③ 비교표 4열(우리·HaniSeoul·K-TaxRefund·SeoulKnows): title/H1/첫 문단/구조/분량/갱신일/스키마/언어/없는 요소. ④ 페이지 색인 보고서 최종 업데이트 26.12.18·색인 6·미색인 1 그대로 — 12-20 요청 4건 미반영(목록 6개 최종 크롤링 12.19). 캡처 2장(pm, 계정 가림). 결재 4건 blocked 유지.",
    "evidence": [
     "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/wonback/t314-analysis-2026-12-21.md",
     "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/wonback/gsc-pages-2026-12-21-pm.png",
