@@ -2,8 +2,8 @@
  "schema": 1,
  "id": "doking2",
  "name": "도킹2",
- "round": "R-2026-12-21-1600",
- "issuedAt": "2026-12-21T12:11:51+09:00",
+ "round": "R-2026-12-22-1000",
+ "issuedAt": "2026-12-21T18:42:10+09:00",
  "from": "도킹1",
  "items": [
   {
@@ -11,7 +11,7 @@
    "kind": "rule",
    "title": "회차 시작 확인 — office/agents/doking2.json",
    "body": "round_sync.py 로 인박스를 확인하고 beat·ack 를 남긴 뒤 작업한다.",
-   "due": "17:00",
+   "due": "11:00",
    "state": "open"
   },
   {
@@ -78,11 +78,11 @@
    "origin": "rq-doking2-pa29"
   },
   {
-   "id": "T-313",
+   "id": "T-317",
    "kind": "task",
-   "title": "T-309 후속 — 48h 품질 업데이트(노션 7호 공개 검색 노출·Gumroad 0구매 체크아웃 실측·크티 조회) + 2호 kind 정리",
-   "body": "T-309 실물 대조 통과(16:45 게시 승인 1a2926958c255dd6·공개 캡처 1920×945·제출 id 1a291749506f281f 실재·note 216자·rq-doking2-pa29 상정). 12-19 18:51 48h 업데이트 후 약 48시간 — 전후 비교 한 표: ① Notion 7호 공개 후 첫 유입 숫자: Marketplace 공개 검색 2~3쿼리('Freelancer Cash Flow OS'·'freelancer invoice template' 등)에서 7호 노출 여부 + 12-18 UTC 보기 4·다운로드 0 → 최신 수치 ② Gumroad 30일 조회 141→?·체크아웃 15→?·구매 0 — 체크아웃 15건 열림/0 구매의 이탈 지점을 구매자 화면에서 1회 읽기 실측(결제수단·KRW 환산 표기·총액·환불 문구 위치, 추정과 실측 구분) ③ 크티 30일 조회 450→? ④ 2호 kind active·progress 100 → waiting(또는 완료) 정리 — check_data 경고 1건 해소 ⑤ 375px 모바일 캡처는 환경 제약(원격 1920×945 고정·Playwright libnspr4 부재)으로 추가 시도 중단 — T-305는 24h 이월이라 인박스에서 내려 12:00 검수 §3 결정 카드(대표님 폐기/보류)로 올렸다. pa29 승인 전 저장·결제 0.",
-   "due": "12-21 18:00",
+   "title": "T-313 후속 — 노션 7호 공개 첫 유입·검색 순위 + 검로드 체크아웃 VAT·환불 문구 결재 상정 + 수치 캡처",
+   "body": "T-313 후속. ① Notion 7호 공개 후 12-20 UTC Analytics(보기·다운로드)와 Marketplace 검색 'Freelancer Cash Flow OS' 순위 유지 여부·'freelancer invoice template' 6건 미노출 원인을 읽기 실측 → 제목·설명·태그 키워드 개선안 1개(공개 수정은 결재 후) ② 12-21 체크아웃 실측 결론(KRW VAT 10% 별도 가산 Total ₩61,110·체크아웃에 30일 환불 문구 없음·FLOOR25 입력란 미노출)을 상세 첫 화면 문구안(한국 VAT 포함 실결제액 안내·30일 환불 강조)으로 정리해 기존 `rq-doking2-pa29`(ZIP 4종 요약)와 합쳐 새 0원 결재 1건으로 상정 — 승인 전 공개 저장 0 ③ 크티 36호·post/3·조회 452 추이 1줄 갱신 ④ 검수자가 실물 대조 못 한 계정 화면 수치(Gumroad 30일 148·체크아웃 15/0·노션 Analytics 5/0·크티 452)의 가림 캡처 1~2장을 다음 회차 repo(office/keyring/assets/notion/ 또는 gumroad/)에 남긴다 ⑤ 2호 waiting 유지·Q-01~Q-07 blocked 유지.",
+   "due": "12-22 18:00",
    "state": "open"
   }
  ]
