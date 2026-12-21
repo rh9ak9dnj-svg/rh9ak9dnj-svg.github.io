@@ -1,0 +1,87 @@
+{
+ "schema": 1,
+ "kind": "agent-archive",
+ "agent": "doking4",
+ "movedAt": "2026-12-21T12:25:00+09:00",
+ "note": "12-21 12:25 갱신 때 completed 상한(12)·delivered 상한(20)을 넘은 항목을 원문 그대로 옮겨 두었다. completed 1건은 12-19 12:20 항목(Q-01 승인 실행), delivered 11건은 12-20 10:14 묶음 목록 뒤쪽 11건. 화면은 읽지 않는다.",
+ "delivered": [
+  {
+   "at": "12-20 10:14",
+   "drive": "evidence_2026-12-20/kdp_orders_table_5books_0.png",
+   "bytes": 83822,
+   "id": "1o4oL3V2Ud64J3bnRkX92uNq5MNeksaUF"
+  },
+  {
+   "at": "12-20 10:14",
+   "drive": "evidence_2026-12-20/kdp_mtd_paperback_current_0.png",
+   "bytes": 51239,
+   "id": "1JjyHftc1Z7xHNdd2IZPHUqkIzuik8MuT"
+  },
+  {
+   "at": "12-20 10:14",
+   "drive": "evidence_2026-12-20/kdp_prior_months_royalties_dec2026_0.png",
+   "bytes": 58770,
+   "id": "1R-t5btFrMfMZHC6amqUe2IZn64ycYKWu"
+  },
+  {
+   "at": "12-20 10:14",
+   "drive": "evidence_2026-12-20/amazon_1ho_aplus_from_publisher_2026-12-20.png",
+   "bytes": 355782,
+   "id": "1wRYQodUV09x6rTGqNlyQGcTI_STVDru9"
+  },
+  {
+   "at": "12-20 10:14",
+   "drive": "evidence_2026-12-20/amazon_1ho_reviews_0_2026-12-20.png",
+   "bytes": 95312,
+   "id": "17ucIbsXrQszd4-JI7C6KGMTclz4Nafyr"
+  },
+  {
+   "at": "12-20 10:14",
+   "drive": "evidence_2026-12-20/amazon_1ho_product_details_nobsr_2026-12-20.png",
+   "bytes": 200159,
+   "id": "13TfM7rfBTXv80jhMPy6TBgDut-vnnxzN"
+  },
+  {
+   "at": "12-20 10:14",
+   "drive": "evidence_2026-12-20/amazon_3ho_aplus_from_publisher_2026-12-20.png",
+   "bytes": 341535,
+   "id": "1G60bCS8fgXa_4w4bLzEBJ7qSv48AxOVu"
+  },
+  {
+   "at": "12-20 10:14",
+   "drive": "evidence_2026-12-20/amazon_3ho_product_details_nobsr_2026-12-20.png",
+   "bytes": 194279,
+   "id": "1YBPAR2wOQ4KOw_L0vZfdaVIbR5isx1Q4"
+  },
+  {
+   "at": "12-20 10:14",
+   "drive": "evidence_2026-12-20/amazon_3ho_reviews_0_2026-12-20.png",
+   "bytes": 230815,
+   "id": "13poo7BMGbN3-WA3Tt4_xMJlktv-9g-yx"
+  },
+  {
+   "at": "12-20 10:14",
+   "drive": "evidence_2026-12-20/amazon_4ho_aplus_from_publisher_2026-12-20.png",
+   "bytes": 332157,
+   "id": "19AmUR2p4XZ65KSJyvZYtGJZKlpfh4cz0"
+  },
+  {
+   "at": "12-20 10:14",
+   "drive": "evidence_2026-12-20/amazon_4ho_product_details_nobsr_2026-12-20.png",
+   "bytes": 197381,
+   "id": "1M4PwFxXnXVPNmbhHJdU43jo4qDZgmSrl"
+  }
+ ],
+ "completed": [
+  {
+   "at": "12-19 12:20",
+   "title": "Q-01 승인 실행 — 4호 카쿠로 A+ 모듈3 밴드 v3 교체 제출(대표님 d-1219-014) → 12:19 Approved·Published",
+   "note": "A+ Content Manager `Kakuro Extra Large Print - B0HTZYS3YX - 5 modules (2026-12-07)` → Edit → 모듈1(Standard Image Header With Text) 이미지 교체: `kakuro_band_v3_1940x600.png`(110,281B·md5 67f985464f24, 0.56 안전폭·57.0%) 업로드(1940×600), alt 기존 문구 유지 → Next: Apply ASINs(B0HTZYS3YX 1건) → Submit for approval. 배너 'successfully submitted for approval' → 12:19 Approved·Published(rev 1797650332241). 공개 상세 밴드 재확인은 다음 회차(권당 1회). 증거 2장. requests 에서 rq-doking4-pa28 제거(A-96).",
+   "evidence": [
+    "drive:1EZlzIHHqwHCB628LqosDmAPpUDabmpt-",
+    "drive:1r3AgYW2MotoLvZ5mJrmMPYwRniMOfKkk",
+    "commit:af7b02f"
+   ]
+  }
+ ]
+}
