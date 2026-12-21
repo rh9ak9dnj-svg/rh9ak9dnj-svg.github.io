@@ -1,0 +1,105 @@
+{
+ "schema": 1,
+ "kind": "agent-archive",
+ "agent": "doking4",
+ "movedAt": "2026-12-21T18:25:00+09:00",
+ "note": "12-21 18:25 48h 회차 갱신 때 completed 상한(12)·delivered 상한(20)을 넘은 항목을 원문 그대로 옮겨 두었다. completed 2건(12-19 12:30 T-298·T-297②③), delivered 12건(12-21 12:25 뒤쪽 3건·12-20 18:25 6건·12-20 10:15 2건·12-20 10:14 1건). 화면은 읽지 않는다.",
+ "completed": [
+  {
+   "at": "12-19 12:30",
+   "title": "T-298 완료 — Etsy 12종 1번 슬롯 최종본(A안 실물컷 1번·B안 임시 순서·alt 10종)·문안 3/3 대조·검사 30/30 PASS·체크리스트 5줄",
+   "note": "① 순서: A안 최종=1번 실물 컷(신규, 활자 합성)+2~9번 B안 8장+10번 질감 접사 / 지금 게시할 B안 임시=1번 00-hero-labeled→8번 07-download-details, 9·10 비움. 교체 스텝·촬영 기준(자연광·2000×2000·문구 합성). ② 대조: 제목 131/140자·태그 13개(최장 18자)·첫 문장 151/160자 초안↔확정값 3/3 일치. alt 10슬롯 신규 확정(최장 212자). 불일치 1건 발견·수정: 03-repeat-preview.jpg 라벨 OVAL WAVE→WAVE SCALE(초안 `02 Wave Scale`·ZIP 02_wave_scale.png) 528,990B/dfe14b50→548,600B/6f28e52a, listing zip 2,790,500/17893d9b→2,806,680/15554bf5(8항목), 초안 §0 갱신. ③ verify_etsy_listing.py 재실행 30검사·위반 0·exit 0(failcase exit 2·7위반 유지), 결과 json/md·repro json. ④ 체크리스트 5줄(게시→D0~D7: Views·Visits·Favorites·전환·Orders/Revenue). 12종 전체·24종 게시 금지.",
+   "evidence": [
+    "drive:1BJN96Mw5-2WqAA8ZqXAnOFBws95kAeTZ",
+    "drive:1z6Djf8XYvsuycMLz2VtZqWMc3WrRfuTa",
+    "drive:1GFWkXlvimCgcOH6DvGUEpGEc9lWtHlJn",
+    "data:office/keyring/assets/kdp/Etsy_12종_1번슬롯_최종본_2026-12-19.md"
+   ]
+  },
+  {
+   "at": "12-19 12:30",
+   "title": "T-297②③ 완료 — 6호 Cut&Paste 키워드 Edit 화면 확인 · KDP 제출→공개 반영 리드타임 표 (① 12-20 18:30 예약)",
+   "note": "② KDP Bookshelf → 6호 B0HV3MCJX5 → Edit paperback details(…/paperback/66E1PNZMQDF/details) 12-19 12:16 실측: 키워드 ④ `hand eye coordination activities` 저장·반영 확인(12-17 18:19 제출분), Categories 3/3칸, Large-print 체크 해제. 수정·Publish 0(읽기만). 증거 2장(A-98: 표시 이름 0). ③ 리드타임 표: 제출→published 메일 11~29분(신간 Book#3 3h01m), 설명 1줄 ≤21h13m(12-18 13:00→12-19 10:13), 카테고리 68h 미반영→72h 창(12-20 18:20), A+ 승인 수십분~1h·공개 ≤21h, A+ 밴드 v3는 12:19 Approved·Published. 다음 책 기준 8규칙. ①은 예약 `🔎-kdp-3호-카테고리-72h후-재확인`(12-20 18:30).",
+   "evidence": [
+    "drive:1Zl30wMfEg7s0uucLyelYCr_bG9M6kamx",
+    "drive:1vdIjOMc4zqanwDr25V03YjyZ_obQjhhu",
+    "drive:1Bmnnwoh659PhN0DSe2OYXbI7bWBg4EL7",
+    "data:office/keyring/assets/kdp/KDP_제출_공개반영_리드타임_2026-12-19.md"
+   ]
+  }
+ ],
+ "delivered": [
+  {
+   "at": "12-21 12:25",
+   "drive": "evidence_2026-12-21/kdp_dashboard_thismonth_2026-12-21.png",
+   "bytes": 51880,
+   "id": "1sFnSjV7uA5avsYilAtVKVrvzGhmX_4rr"
+  },
+  {
+   "at": "12-21 12:25",
+   "drive": "evidence_2026-12-21/kdp_mtd_paperback_0_2026-12-21.png",
+   "bytes": 51239,
+   "id": "1QZtlgd-NP9lJ_ClKQxMObygif7B7-R0A"
+  },
+  {
+   "at": "12-21 12:25",
+   "drive": "evidence_2026-12-21/kdp_prior_months_royalties_dec2026_0_2026-12-21.png",
+   "bytes": 58770,
+   "id": "1KeCgbHhxQ7oL_pwiVBemI3qfuSS_fFZX"
+  },
+  {
+   "at": "12-20 18:25",
+   "drive": "KDP_3호_카테고리_72h_재확인_2026-12-20.md",
+   "bytes": 4576,
+   "id": "1iBGLkPrI5KwX8xf2Tu3RJNztHKaYOe9q"
+  },
+  {
+   "at": "12-20 18:25",
+   "drive": "evidence_2026-12-20/amazon_3ho_breadcrumb_2026-12-20.png",
+   "bytes": 196152,
+   "id": "1ICVFt6U7jRBUu6-lwIkxAnJ_tL7_EvPE"
+  },
+  {
+   "at": "12-20 18:25",
+   "drive": "evidence_2026-12-20/amazon_3ho_product_details_2026-12-20_1822.png",
+   "bytes": 27824,
+   "id": "1c4afQ9YoZ9f1J15ZXoDsrprE9BmWhjDP"
+  },
+  {
+   "at": "12-20 18:25",
+   "drive": "evidence_2026-12-20/kdp_3ho_edit_categories_3saved_2026-12-20.png",
+   "bytes": 71886,
+   "id": "1GSLhG6luR3X1iCDoFSgTIlP73c-Kab_7"
+  },
+  {
+   "at": "12-20 18:25",
+   "drive": "evidence_2026-12-20/kdp_3ho_publish_submitted_2026-12-20.png",
+   "bytes": 127123,
+   "id": "1faHdQECICVaGETGRhrzwMY040mioKiuc"
+  },
+  {
+   "at": "12-20 18:25",
+   "drive": "evidence_2026-12-20/kdp_3ho_bookshelf_live_updates_2026-12-20.png",
+   "bytes": 67983,
+   "id": "1f38bwTXHZ3MtLVFxsoeOKfumHSsWGr8z"
+  },
+  {
+   "at": "12-20 10:15",
+   "drive": "KDP_유료광고_재검토_2026-12-20.md",
+   "bytes": 19971,
+   "id": "1aYTid-YnJEs8rmwGC5bkjOq-hv4HBztz"
+  },
+  {
+   "at": "12-20 10:15",
+   "drive": "KDP_6호_4호_백엔드키워드_제안표_2026-12-20.md",
+   "bytes": 10290,
+   "id": "1O138a3ukSPHP7_h64qDFrI64-sNdxVFo"
+  },
+  {
+   "at": "12-20 10:14",
+   "drive": "evidence_2026-12-20/kdp_orders_2026-12-06_to_20.png",
+   "bytes": 54977,
+   "id": "1212hCXbOt98ET8FJhwkXd2fhhfM0tYfX"
+  }
+ ]
+}

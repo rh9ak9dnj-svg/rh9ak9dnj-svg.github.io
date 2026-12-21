@@ -26,6 +26,13 @@
      항목 수 = ZIP 이미지 수
  10) 같은 폴더의 `Etsy_<N>종_1번슬롯_최종본_*.md` §2 alt 표 = 정확히 10행 · 각 ≤ 250자
 
+  2026-12-21 18:05 회차 강화(20 → 23검사/장):
+ 11) 금지 표기 0건 — 제목·태그·첫 문장·설명 본문(§3-2)에 hand drawn·AI generated·
+     타 플랫폼/브랜드명(Amazon·KDP·Creative Fabrica·Etsy)·Midjourney 0건
+ 12) 최종본 §1 이미지 표의 md5 = `listing-<N>/` 실물 파일 md5
+ 13) 리스팅 ZIP = 최종본의 보유 이미지 목록 그대로(contact-sheet 미포함,
+     00-hero-labeled.jpg가 첫 항목)
+
 왜 이 검사기가 필요한가
   2026-12-15 24종 초안과 12종 초안을 손으로 대조했다. 태그 13개·제목 131자 같은 값은
   한 글자만 고쳐도 조용히 어긋나고, ZIP 은 md5 만 적어 두면 파일이 바뀐 것을 아무도
@@ -239,6 +246,22 @@ def final_doc_for(draft_path, set_n):
     return hits[-1] if hits else None
 
 
+def final_doc_images(path):
+    """최종본 §1 이미지 표에서 md5가 적힌 보유 이미지 (파일명, md5) 행을 읽는다."""
+    out = []
+    for ln in read_text(path).splitlines():
+        if ".jpg" not in ln or not ln.strip().startswith("|"):
+            continue
+        cols = [c.strip() for c in ln.strip().strip("|").split("|")]
+        if len(cols) < 6:
+            continue
+        m_file = re.search(r"`([^`]+\.jpg)`", cols[1])
+        m_md5 = re.search(r"\b([0-9a-f]{32})\b", ln)
+        if m_file and m_md5:
+            out.append((m_file.group(1), m_md5.group(1)))
+    return out
+
+
 def alt_rows_of(path):
     """최종본 §2 의 alt 표에서 (슬롯, 파일, alt, 글자수) 행을 읽는다."""
     rows = []
@@ -414,6 +437,40 @@ def verify(spec, asset_dirs, text):
                                   "" if not longs else " · 초과/빈칸: " + ",".join(longs)))
     else:
         add("최종본 alt 10슬롯", False, "Etsy_%s종_1번슬롯_최종본_*.md 없음" % tset)
+
+    # ---- 2026-12-21 18:05 강화: 11~13번 ----
+    desc = first_fence(section(text, "3-2")) or ""
+    fields = " \n".join([title, ", ".join(tags), fs, desc]).lower()
+    banned = ["hand drawn", "hand-drawn", "ai generated", "ai-generated", "midjourney",
+              "amazon", "kdp", "creative fabrica", "etsy"]
+    hits = [w for w in banned if w in fields]
+    add("금지 표기 0건", not hits,
+        "제목·태그·첫 문장·설명" + ("" if not hits else " · 발견: " + ", ".join(hits)))
+
+    if fdoc:
+        f_imgs = final_doc_images(fdoc)
+        bad_md5 = []
+        for name, want in f_imgs:
+            src = os.path.join(list_dir, name) if list_dir else None
+            if not src or not os.path.isfile(src) or md5_of(src) != want:
+                bad_md5.append(name)
+        add("최종본 이미지 md5 = 실물", bool(f_imgs) and not bad_md5,
+            "%d장 대조%s" % (len(f_imgs), "" if not bad_md5 else " · 불일치: " + ", ".join(bad_md5)))
+        if lzpath:
+            with zipfile.ZipFile(lzpath) as zf:
+                znames = [os.path.basename(n) for n in zf.namelist()]
+            want_names = [n for n, _m in f_imgs]
+            ok = (sorted(znames) == sorted(want_names)
+                  and "contact-sheet.jpg" not in znames
+                  and bool(znames) and sorted(znames)[0] == "00-hero-labeled.jpg")
+            add("리스팅 ZIP = 최종본 보유 이미지", ok,
+                "%d항목 · 첫 항목 %s%s" % (len(znames), sorted(znames)[0] if znames else "—",
+                                            "" if ok else " · 기대: " + ", ".join(sorted(want_names))))
+        else:
+            add("리스팅 ZIP = 최종본 보유 이미지", False, "리스팅 ZIP 없음")
+    else:
+        add("최종본 이미지 md5 = 실물", False, "최종본 없음")
+        add("리스팅 ZIP = 최종본 보유 이미지", False, "최종본 없음")
     return checks, extra
 
 

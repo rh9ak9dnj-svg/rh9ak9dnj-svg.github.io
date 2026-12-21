@@ -1,0 +1,34 @@
+== work/aplus_13
+
+총 4개 · 통과 4 · 위반 0 · 한계 60.0%
+보관본 2개는 기본 제외(측정 대상 아님) — 필요하면 --include-archive
+== kakuro/work/aplus_v5
+
+총 2개 · 통과 2 · 위반 0 · 한계 60.0%
+보관본 2개는 기본 제외(측정 대상 아님) — 필요하면 --include-archive
+== cut-and-paste/work/aplus_2
+| `cut-and-paste/work/aplus_2/03_band_cutpaste_1940x600.png` | 1940×600 | 726 | **37.4%** | 93.2% | ✅ PASS (-438 px) |
+
+총 2개 · 통과 2 · 위반 0 · 한계 60.0%
+== cut-solve-mazes/work/aplus_5
+| `cut-solve-mazes/work/aplus_5/05_03_band_preview_970x300.png` | 970×300 | 563 | **58.0%** | 91.7% | ✅ PASS (-19 px) |
+
+총 2개 · 통과 2 · 위반 0 · 한계 60.0%
+== chart
+OK
+== kakuro unittest
+Ran 31 tests in 1.103s
+
+OK
+== scissor unittest+validate
+Ran 60 tests in 2.334s
+
+OK
+OK
+ ~ SPINE: 7.9pt meets the KDP 7pt rule but is under the ~9pt needed once a 0.5 mm wrap shift is allowed for -> spine left without text on purpose
+== cutpaste validate
+/workspace/kdp-project/cut-and-paste/build/validation.md
+OK
+== mazes validate
+/workspace/kdp-project/cut-solve-mazes/build/validation.md
+OK

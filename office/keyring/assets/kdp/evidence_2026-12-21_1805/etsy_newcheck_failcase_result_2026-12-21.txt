@@ -1,0 +1,25 @@
+
+== Etsy_24종_리스팅_초안_2026-12-15.md (가격 $5.90) ==
+[PASS] 제목 길이 ≤ 140자                 131자 (여유 9자) — Geometric Digital Paper, 24 Seamless Patterns, 12x12 inch 300 DPI PNG, Scrapbook Paper, Junk Journal, Card Making, Instant Download
+[PASS] 태그 개수 = 13                   13개
+[PASS] 태그 길이 ≤ 20자                  최장 16자 `seamless pattern`
+[PASS] 태그 중복 0                      중복 0개
+[PASS] 첫 문장 ≤ 160자                  151자 (여유 9자)
+[PASS] 가격 ∈ {$4.90, $5.90}          $5.90
+[PASS] 수수료식 P×0.87−0.50 표기          검색·직접 유입
+[PASS] 수수료식 P×0.72−0.50 표기          Offsite Ads 15% 유입
+[PASS] 검색 유입 순액 = $4.633            계산 4.633 · 초안에 $4.633 있음
+[PASS] 광고 유입 순액 = $3.748            계산 3.748 · 초안에 $3.748 있음
+[FAIL] 배포 ZIP 존재                    GeometricDigitalPaper_24SeamlessPatterns_12x12_300dpi_PNG.zip (없음)
+[FAIL] 제목 세트 수 = ZIP PNG 수          제목 24 · ZIP PNG None
+[FAIL] 첫 문장 세트 수 = ZIP PNG 수        첫 문장 24 · ZIP PNG None
+[FAIL] 리스팅 이미지 전량 2000×2000 JPEG    리스팅 ZIP 또는 Pillow 없음
+[FAIL] 리스팅 ZIP = 폴더 파일 일치           리스팅 ZIP 또는 listing 폴더 없음
+[PASS] 최종본 alt 10슬롯                 10행 · 최장 225자
+[FAIL] 금지 표기 0건                     제목·태그·첫 문장·설명 · 발견: hand drawn
+[FAIL] 최종본 이미지 md5 = 실물             9장 대조 · 불일치: 00-hero-labeled.jpg
+[FAIL] 리스팅 ZIP = 최종본 보유 이미지         리스팅 ZIP 없음
+[참고!] 리스팅 이미지 ZIP                  etsy-listing-images-24.zip 없음
+→ 위반 (19개 검사 중 8개 위반)
+
+총 1장 · 검사 19개 · 위반 8개
