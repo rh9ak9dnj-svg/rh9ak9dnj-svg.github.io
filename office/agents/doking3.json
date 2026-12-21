@@ -6,20 +6,20 @@
  "role": "글로벌 개발 툴 — 1순위 피그마 다국어 검수 · 2순위 프레이머 유료 플러그인",
  "color": "#e8b02a",
  "beat": {
-  "at": "2026-12-21T10:06:27+09:00",
-  "round": "R-2026-12-21-1000",
+  "at": "2026-12-21T12:17:05+09:00",
+  "round": "R-2026-12-21-1600",
   "auth": "ok"
  },
  "ack": {
-  "round": "R-2026-12-21-1000",
-  "at": "10:47",
+  "round": "R-2026-12-21-1600",
+  "at": "12:47",
   "items": {
    "A-90": "done",
    "Q-01": "blocked",
    "Q-02": "blocked",
    "Q-03": "blocked",
    "Q-04": "blocked",
-   "T-310": "done"
+   "T-314": "done"
   },
   "blockedBy": {
    "Q-04": "rq-doking3-deprecatedplan 대표님 결재 대기",
@@ -27,9 +27,9 @@
    "Q-02": "rq-doking3-pa06 대표님(데스크톱 실기)",
    "Q-03": "rq-doking3-wfperm App workflows 권한 1회"
   },
-  "note": "12-21 10:00 회차. T-310 done — 10:07~10:44 GSC 실측: layoutqa/·layoutqa/terms.html 12-20 오후 요청 2건 색인됨(크롤 12:19:06·12:19:38), retainer-floor/guide/ 변동 없음(크롤 12-19 12:23:52 후 미색인). 페이지 색인 보고서 26.12.14→26.12.18 갱신(색인 6·미색인 1). 실적 3개월 클릭 2·노출 84·CTR 2.4%·순위 12.3, 7일 클릭 1·노출 1(wonback). 무료 도구 검색어 노출 0. 공개 변경 0건, 결재 대기 4건 blocked 유지."
+  "note": "12-21 16:00 회차. T-314 done — 12-17~12:40 실측·읽기 분석: guide/ 색인 차단 결함 0(canonical·robots·H1·sitemap 정상, 크롤 12-19 12:23:52 후 '크롤링됨-현재 색인 생성되지 않음') · 인바운드 링크는 /retainer-floor/ 2개뿐(WonBack 5개 0) · 본문 563단어·FAQ 0·외부링크 8. 노출 0: 3개월 2/84/2.4%/12.3, 일별 11-27~12-04 83 → 12-05~12-18 0 → 12-19 1(브랜드). 12-05 변경은 OG·sitemap뿐(title/H1/lede 무변경), 12-07 title 변경은 노출 0 이후, 재크롤 12-19. 페이지 색인 보고서 26.12.18·6/1 그대로(12-20 요청 4건 미반영). 경쟁 3곳 비교표. 공개 변경 0건, 결재 4건 blocked 유지."
  },
- "mood": "12-21 10시 회차: T-310 GSC — 색인 10/11(layoutqa/·terms.html 12-20 요청 반영, guide 미색인), 페이지 색인 보고서 26.12.18 갱신(색인 6·미색인 1), 실적 3개월 노출 84·클릭 2(7일 wonback 1/1), 무료 도구 검색어 노출 0. 결재 대기 4건 그대로.",
+ "mood": "12-21 16시 회차: T-314 분석 — guide/ 미색인은 기술 결함 0·고립 링크·판매 요약(563단어) → 완결 아티클 보강안(결재 후). 노출 0은 12-05 변경 탓 아님(재크롤 12-19 전, title/H1 그대로) — 신규 페이지 초기 노출 종료·재평가 추정. 보고서 26.12.18 6/1 그대로.",
  "current": [
   {
    "title": "도킹3 2호 (피그마 다국어 검수)",
@@ -71,10 +71,20 @@
    "kind": "active",
    "progress": 60,
    "status": "",
-   "note": "12-21 T-310 GSC: layoutqa/·terms.html 12-20 요청 색인됨(크롤 12:19:06·12:19:38), guide/ 미색인 그대로. 보고서 26.12.18 갱신(색인 6·미색인 1). 실적 3개월 노출 84·클릭 2(CTR 2.4%·순위 12.3), 7일 노출 1·클릭 1(wonback), 무료 도구 검색어 0. AdSense 미신청(d-1219-003)."
+   "note": "12-21 T-314: guide/ 미색인 원인=기술 결함 0·인바운드 1/6페이지·본문 563단어·FAQ 0 → 완결 아티클+링크 보강안(결재 후). 노출 0: 12-05 변경 탓 아님(재크롤 12-19). 페이지 색인 보고서 26.12.18 6/1 그대로(12-20 요청 4건 미반영). 경쟁 3곳 비교표. AdSense 미신청."
   }
  ],
  "completed": [
+  {
+   "at": "12:47",
+   "title": "T-314 WonBack guide/ 미색인 점검·노출 0 원인 분석·페이지 색인 보고서 재확인 — guide 인바운드 1/6페이지·본문 563단어·FAQ 0(기술 결함 0), 완결 아티클 보강안 1개 · 노출 83건 11-27~12-04 집중→12-05 이후 0(재크롤 12-19 전)·경쟁 3곳 비교표 · 보고서 26.12.18 6/1 그대로",
+   "note": "12:17~12:45 KST 읽기·실측(공개 파일 수정 0건). ① guide/: article 563단어/3,277자(body 619)·H2 6·표 1·FAQ 0·img 0. 색인 6개 중 guide 링크는 /retainer-floor/ 2개뿐(/, about, privacy, terms, climate-card 0; WonBack→retainer-floor 0). canonical self·robots index,follow·H1 1개·sitemap 12-17 정상, 크롤 12-19 12:23:52 후 '크롤링됨-현재 색인 생성되지 않음'. desc 185자·FAQPage 없음·dateModified 12-09 불일치. 보강안: 완결 아티클(1,200단어+12계정 표+FAQ 5+FAQPage)·CTA/외부링크 8→3·about에서 /retainer-floor/·guide 링크. ② 노출: 3개월 2클릭·84노출·2.4%·12.3, 일별 11-27~12-04 83노출(12-03 17 최고)→12-05~12-18 0→12-19 1(wonback). 'korea tax refund calculator' 계열 16노출·0클릭. 12-05 e4b6029 는 OG·climate-card·sitemap lastmod 뿐(title/H1/lede 무변경), title 단축은 12-07(노출 0 이후), 재크롤 12-19 12:19 → on-page 변경은 원인 아님. 추정: 신규 페이지 초기 노출 종료·재평가·경쟁 열위(1페이지 HaniSeoul·K-TaxRefund·SeoulKnows). ③ 비교표 4열(우리·HaniSeoul·K-TaxRefund·SeoulKnows): title/H1/첫 문단/구조/분량/갱신일/스키마/언어/없는 요소. ④ 페이지 색인 보고서 최종 업데이트 26.12.18·색인 6·미색인 1 그대로 — 12-20 요청 4건 미반영(목록 6개 최종 크롤링 12.19). 캡처 2장(pm, 계정 가림). 결재 4건 blocked 유지.",
+   "evidence": [
+    "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/wonback/t314-analysis-2026-12-21.md",
+    "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/wonback/gsc-pages-2026-12-21-pm.png",
+    "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/wonback/gsc-indexed-list-2026-12-21-pm.png"
+   ]
+  },
   {
    "at": "10:45",
    "title": "T-310 GSC 색인 반영 재확인 — 12-20 오후 요청 2건 색인됨 · 페이지 색인 보고서 26.12.18 갱신(색인 6·미색인 1) · 실적 3개월 노출 84·클릭 2, 무료 도구 검색어 0",
@@ -200,15 +210,6 @@
    "note": "카드 5호 note 와 상시 note 의 '결재 대기: 5호 AdSense' 에 대응하는 요청이 requests 에 없던 문제(A-91). 공개 페이지 변경이라 새 id rq-doking3-adsense 로 요청 추가: ① AdSense 승인 상태 확인 ② 승인 시 ads.txt pub ID 교체·광고 스크립트 삽입 승인 ③ 미신청이면 AdSense 신청 여부. 12-18 라이브 실측 adsbygoogle 0개·ads.txt 주석만·분석 코드 0개. 결정 붙은 id 재사용 없음(A-96), 총 requests 5건(≤ 8).",
    "evidence": [
     "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/ads.txt",
-    "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/agents/doking3.json"
-   ]
-  },
-  {
-   "at": "12-18 14:18",
-   "title": "T-278 A-95 재발 처리 — 302a60e 의 퍼센트 인코딩 실명 슬러그 제거(f6ebae8), doking3 관련 파일 0건 확인",
-   "note": "12:15 커밋 302a60e 의 completed evidence 에 다시 들어간 퍼센트 인코딩 실명 슬러그를 f6ebae8 에서 commit:277de1d + github docs/deploy.md 주소로 교체(이미 반영). 이번 회차 전수 검색: office/agents/doking3.json·keyring/assets/invoice-api/*·validate json·금일 커밋에서 인코딩 실명 0건, 문서 수치(22.44→12.43초·Test 39%)는 그대로 유지. check_data 실패 3건은 전부 동결 파일(archive/2026-12.json 2152·2162행 → rq-doking3-archive, data.json 794행 → 도킹1 소관)로 doking3 몫 0건, check_agent ✓, check_all doking3 경고 0.",
-   "evidence": [
-    "commit:f6ebae8",
     "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/agents/doking3.json"
    ]
   }

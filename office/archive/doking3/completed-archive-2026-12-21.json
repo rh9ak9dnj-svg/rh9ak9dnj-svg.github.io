@@ -2,7 +2,7 @@
  "schema": 1,
  "kind": "completed-archive",
  "id": "doking3",
- "note": "카드 completed 상한(12건) 때문에 12-21 10시 회차에서 내린 기록. 카드에서 지워도 근거는 남긴다. (12-21 10시 회차에서 1건 이관 — T-277)",
+ "note": "카드 completed 상한(12건) 때문에 12-21 10시 회차에서 내린 기록. 카드에서 지워도 근거는 남긴다. (12-21 10시 회차에서 1건 이관 — T-277) / 12-21 16시 회차에서 1건 추가 이관(completed 상한 12건 유지 — T-278)",
  "items": [
   {
    "at": "12-18 14:16",
@@ -12,6 +12,15 @@
     "commit:e4636aa",
     "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/invoice-api/rapidapi-healthcheck-evidence-2026-12-18.md",
     "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/invoice-api/rapidapi-healthcheck-results-before-after-2026-12-18.png"
+   ]
+  },
+  {
+   "at": "12-18 14:18",
+   "title": "T-278 A-95 재발 처리 — 302a60e 의 퍼센트 인코딩 실명 슬러그 제거(f6ebae8), doking3 관련 파일 0건 확인",
+   "note": "12:15 커밋 302a60e 의 completed evidence 에 다시 들어간 퍼센트 인코딩 실명 슬러그를 f6ebae8 에서 commit:277de1d + github docs/deploy.md 주소로 교체(이미 반영). 이번 회차 전수 검색: office/agents/doking3.json·keyring/assets/invoice-api/*·validate json·금일 커밋에서 인코딩 실명 0건, 문서 수치(22.44→12.43초·Test 39%)는 그대로 유지. check_data 실패 3건은 전부 동결 파일(archive/2026-12.json 2152·2162행 → rq-doking3-archive, data.json 794행 → 도킹1 소관)로 doking3 몫 0건, check_agent ✓, check_all doking3 경고 0.",
+   "evidence": [
+    "commit:f6ebae8",
+    "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/agents/doking3.json"
    ]
   }
  ]
