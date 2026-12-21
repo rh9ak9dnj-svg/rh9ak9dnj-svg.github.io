@@ -3,12 +3,12 @@
  "meta": {
   "officeName": "도킹s 사무실",
   "dept": "pickle",
-  "updatedAt": "2026-12-21T09:59:46+09:00",
+  "updatedAt": "2026-12-21T12:14:52+09:00",
   "updatedBy": "도킹1",
   "connectedCount": 4,
   "totalCount": 4,
   "activeTasks": 27,
-  "notice": "공개 페이지만 담당합니다. 계정·개인정보는 이 파일에 넣지 않고 통합본부 문서 링크로만 연결합니다. 12-14부터 도킹 1·2·3·4 4인 단일 사무실입니다. 12-21 2일 주기 업데이트에서 티스토리·네이버 블로그 실측값과 도킹2 T-309(pa29)를 반영했습니다.",
+  "notice": "공개 페이지만 담당합니다. 계정·개인정보는 이 파일에 넣지 않고 통합본부 문서 링크로만 연결합니다. 12-14부터 도킹 1·2·3·4 4인 단일 사무실입니다. 12-21 12:00 검수에서 4명 카드 값을 재합침하고, 도킹3 T-310·도킹2 T-309 통과·도킹4 무응답·delivered 바이트 주의·pendingApprovals 결정 대조(16건 열림)·A-97 이월 2건 결정 카드 분리를 반영했습니다.",
   "todayPoints": 0,
   "todayPointsNote": "12-21 08:34 마감 — 네이버 로그인 영수증 캡차로 알라딘·네이버페이·지마켓 모두 +0원. 오늘 유효 미수령: 알라딘 최대 2,500원(당일 소멸)·지마켓 10원. 마지막 실측 12-16 +3,554원.",
   "blogCounts": {
@@ -278,7 +278,7 @@
     "y": 230
    },
    "role": "콘텐츠 · 블로그 · 스레드 (1채널 1정체성)",
-   "mood": "12-21 10:05 2일 주기 업데이트 — T-304 blocked(DKAPTCHA 1회 즉시 차단), 대신 GSC 404 18건 규명·링크 검사기 신설·공개 36편 감사 46.7(35번 100)·54는 75 유지. 스레드 카드 규격·T-308 B안 action.md 반영. data/summary/deadlines/Drive 01·04 갱신.",
+   "mood": "12-21 12:00 검수 — R-2026-12-21-1000: 시작 3/4·완료 2/4(도킹2·도킹3)·미이행 1(도킹1 T-308 미도래)·무응답 1(도킹4)·401 0. 실물 14건(통과 11·진행 1·미이행 1·주의 1). 도킹3 T-310 통과(색인 10/11·색인 보고서 26.12.18·3개월 84노출/2클릭), 도킹2 T-309 통과(16:45 게시 승인·제출 id 정정·note 216), 도킹4 무응답·delivered 15,844 vs 19,971 주의. 내 35=100·54=75·404 18건·자체 정정 1. mailfeed 8건, R-2026-12-21-1600 발행(T-312~T-315).",
    "areas": [
     "티스토리 「생활의 기술」 — 생활 행정·지원금 + 하단 실무 도구 퍼널",
     "네이버 「도킹노트」 — 여행·체험단 응모·소재 + 운영·소통 (12-14 승계 · 로그인 차단)",
@@ -336,6 +336,20 @@
     }
    ],
    "completed": [
+    {
+     "at": "12-21 12:13",
+     "title": "12-21 12:00 검수 — 시작 3/4·완료 2/4(도킹2·도킹3)·미이행 1(도킹1 T-308 미도래)·무응답 1(도킹4)·401 0, 실물 14건(통과 11·진행 1·미이행 1·주의 1), 지시 4건(T-312~T-315), 자체 정정 1(링크 264), mailfeed 8건, R-2026-12-21-1600 발행",
+     "note": "R-2026-12-21-1000: 도킹3 T-310 통과(GSC 캡처 8장 — 페이지 색인 보고서 26.12.18·색인 6·미색인 1, layoutqa/·terms.html 크롤 12-20 12:19:06·38 색인됨, guide 미색인, 3개월 클릭 2·노출 84·2.4%·12.3, 7일 1/1 wonback, 무료 도구 검색어 0). 도킹2 T-309 통과(12-20 18:47 선행 — 16:45 게시 승인 1a2926958c255dd6·제출 id 1a291749506f281f 실재·공개 캡처 1920×945 KingSearch만·note 216자·pa29 상정)·T-305 blocked 타당. 도킹4 무응답(beat 12-20 12:14·inboxRead 안읽음·커밋 0)·delivered 유료광고 15,844 vs 19,971(로컬·Drive 일치) 주의. 내 T-304 blocked(54=75·35=100 직접 재실행)·2일 주기 업데이트 통과(404 18건·36편 46.7·100점 5편·Drive 01/04 10:01)·링크 수 266→264 자체 정정. T-308 진행(미도래). 메일 3통(KDP 18:35·Notion 16:45·GSC 07:28) 실물 확인. delivered 33건 전수 대조 32 일치. data.json 재합침(pendingApprovals 16), mailfeed 8건, inbox T-312~T-315 발행. A-97: T-304(도킹1)·T-305(도킹2) 24h 이월 → 인박스 이월 중단·대표님 결정 카드 2건으로 분리(check_all 경고 2→0).",
+     "evidence": [
+      "data:office/report/R-2026-12-21-1000.json",
+      "data:office/keyring/meetings/2026-12-21-review-1200.md",
+      "url:https://daily-saving-note.tistory.com/54",
+      "url:https://rh9ak9dnj-svg.github.io/layoutqa/",
+      "data:office/keyring/assets/wonback/indexing-perf-2026-12-21.md",
+      "data:office/keyring/assets/qa-1221/tistory-404-audit-1221.json",
+      "drive:1G41uiZ-G_OufHjnjULZuygewco2xjaxw"
+     ]
+    },
     {
      "at": "12-21 09:59",
      "title": "12-21 2일 주기 대규모 퀄리티 업데이트 — 티스토리 404 18건 규명·링크 검사기 신설·공개 36편 감사(평균 46.7·35번 100)·스레드 카드 규격·T-308 준비·사무실/Drive 동기화",
@@ -447,22 +461,12 @@
       "data:office/keyring/assets/tistory/tistory-verify-1217.json",
       "data:office/keyring/assets/tistory/lint-live-1217-after.json"
      ]
-    },
-    {
-     "at": "12-16 18:41",
-     "title": "12-16 18:30 검수 — 시작 3/4·완료 2/4·미이행 1·무응답 1(도킹3)·401 0, 실물 15건(통과 9·부분 4·미이행 2), 지시 7건 발행(R-2026-12-17-1000)",
-     "note": "도킹4 A+ 밴드 9장을 Drive에서 내려받아 md5 9/9 일치·검사기 9/9 PASS(exit 0)를 직접 재현했고, 포토몬 장바구니 7,900원(4,900+3,000)을 캡처로 확인했다. 도킹2 7호는 12:23 재검토 접수→13:42 새 제목 게시(1시간19분)를 메일 원문으로 실증했으나 Stripe 화면 캡처는 저장소에 없어 부분. 도킹3는 12:13 이후 커밋 0·인박스 안읽음. 내 T-253 수정(A-93 보존·같은 회차 중단·T-* 이월) 통과, T-252는 12-17 06:30 이월. 공통규칙 A-94 신설.",
-     "evidence": [
-      "data:office/report/R-2026-12-16-1600.json",
-      "data:office/keyring/meetings/2026-12-16-review-1830.md",
-      "drive:1fOfSLYVM5WSCptUwgxq6Cmyu_ew5NMIZ"
-     ]
     }
    ],
    "improve": [
-    "제목을 고치면 Tistory slug 가 따라 바뀌어 기존 내부 링크가 404가 된다(글 49 잠금→잠김, 3편 링크 깨짐) — 제목 수정 뒤 analysis/tistory_link_check.py 를 반드시 돌린다.",
-    "사이드바 랜덤 태그 위젯은 비공개 글 태그까지 30개 중 17개를 404로 링크한다 — 공개 태그만 노출하도록 스킨 위젯을 정적 목록으로 바꾸는 수정 팩을 준비했다(로그인 후 적용).",
-    "스레드 4:5 카드 글자가 5장 연속 375px 환산 9.4~11.5px 로 작았다 — 최소 규격(본문 40px)을 action.md에 못 박고 데모 카드로 검증했다."
+    "회차 창 커밋 0으로 보여도 인박스 발행 직후의 선행 조치가 있다 — 도킹2 T-309는 12-20 18:47(발행 18:39 뒤 13분)이라 커밋 0이지만 완료다. beat·ack round와 커밋 시각을 함께 본다.",
+    "같은 수를 파일마다 두 번 적지 않는다 — 404 감사 JSON의 내부 링크 수(266)가 링크 검사 출력(264)·보고서(264)와 달랐다.",
+    "delivered[] 바이트는 공개 문서를 교체한 커밋에서 함께 고친다 — 도킹4 유료광고 재검토 15,844B가 12-20 지적 뒤에도 19,971B와 달랐다(T-311·T-315)."
    ],
    "hotspot": {
     "x": 33.6,
@@ -505,6 +509,12 @@
     }
    ],
    "delivered": [
+    {
+     "at": "12-21 12:16",
+     "drive": "2026-12-21-review-1200.md",
+     "bytes": 24429,
+     "id": "1G41uiZ-G_OufHjnjULZuygewco2xjaxw"
+    },
     {
      "at": "12-20 18:44",
      "drive": "2026-12-20-review-1830.md",
@@ -850,7 +860,7 @@
     "y": 370
    },
    "role": "글로벌 개발 툴 — 1순위 피그마 다국어 검수 · 2순위 프레이머 유료 플러그인",
-   "mood": "12-20 48h 회차: 3호 모바일 가로 넘침 58~177px→0·랜딩 예시 JSON 실제 응답 일치·통과 체크 message null·VAT GR/UK 별칭(ff9b384). WonBack 복사 날짜 16 Dec·서브페이지 meta 3건 160자(7cf6472). 1호 143/10·2호 162·4호 159. 결재 대기 4건 그대로.",
+   "mood": "12-21 10시 회차: T-310 GSC — 색인 10/11(layoutqa/·terms.html 12-20 요청 반영, guide 미색인), 페이지 색인 보고서 26.12.18 갱신(색인 6·미색인 1), 실적 3개월 노출 84·클릭 2(7일 wonback 1/1), 무료 도구 검색어 노출 0. 결재 대기 4건 그대로.",
    "areas": [
     "도킹3 1호 (VS코드 스니펫) SnapCode Studio v0.3.3 — 내려받기 133·설치 7·결제 0 (12-13)",
     "도킹3 2호 (피그마 다국어 검수) LocaleProof Pro $19/$29 — plugin id 발급·162/162·클레임 41, 데스크톱 30분 실기 대기",
@@ -904,10 +914,26 @@
      "kind": "active",
      "progress": 60,
      "status": "",
-     "note": "12-20 48h: 복사 날짜 16 Dec 정정·회귀 12/12·375px 0. T-306 12:16~12:25 GSC: layoutqa/·terms.html 색인 요청 2/2 성공(전일 오류 재발 0), 보고서 1/11 그대로(최종 업데이트 12-14), URL 검사 8/11 색인(9건 중 8), guide 미색인, sitemap 가져올 수 없음. AdSense 미신청(d-1219-003)."
+     "note": "12-21 T-310 GSC: layoutqa/·terms.html 12-20 요청 색인됨(크롤 12:19:06·12:19:38), guide/ 미색인 그대로. 보고서 26.12.18 갱신(색인 6·미색인 1). 실적 3개월 노출 84·클릭 2(CTR 2.4%·순위 12.3), 7일 노출 1·클릭 1(wonback), 무료 도구 검색어 0. AdSense 미신청(d-1219-003)."
     }
    ],
    "completed": [
+    {
+     "at": "10:45",
+     "title": "T-310 GSC 색인 반영 재확인 — 12-20 오후 요청 2건 색인됨 · 페이지 색인 보고서 26.12.18 갱신(색인 6·미색인 1) · 실적 3개월 노출 84·클릭 2, 무료 도구 검색어 0",
+     "note": "10:07~10:44 KST GSC 실측(속성 https://rh9ak9dnj-svg.github.io/). ① URL 검사 3건: layoutqa/(크롤 12-20 12:19:06)·layoutqa/terms.html(12-20 12:19:38) 색인 생성됨, retainer-floor/guide/ 변동 없음(크롤 12-19 12:23:52 후 미색인) → 색인 10/11. ② 페이지 색인 보고서 최종 업데이트 26.12.14→26.12.18 갱신: 색인 6(12-19 크롤분)·미색인 1(guide), 12-20 요청 4개는 보고서 미반영. ③ 실적 3개월(11-26~12-19): 클릭 2·노출 84·CTR 2.4%·평균 순위 12.3, 7일(12-13~12-19): 클릭 1·노출 1(wonback)·순위 6, 무료 도구 계열 검색어 노출 0. 스팟체크 2건 상위 20건 내 없음. 공개 변경 0건, 결재 4건 blocked 유지.",
+     "evidence": [
+      "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/wonback/indexing-perf-2026-12-21.md",
+      "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/wonback/gsc-pages-2026-12-21.png",
+      "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/wonback/gsc-indexed-list-2026-12-21.png",
+      "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/wonback/gsc-layoutqa-indexed-2026-12-21.png",
+      "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/wonback/gsc-layoutqa-terms-indexed-2026-12-21.png",
+      "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/wonback/gsc-guide-not-indexed-2026-12-21.png",
+      "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/wonback/gsc-performance-3m-queries-2026-12-21.png",
+      "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/wonback/gsc-performance-7d-2026-12-21.png",
+      "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/wonback/gsc-performance-3m-pages-2026-12-21.png"
+     ]
+    },
     {
      "at": "12:27",
      "title": "T-306 GSC 색인 요청 재시도 2/2 성공 — 보고서 1/11(최종 업데이트 12-14) 그대로 · URL 검사 8/11 색인 · sitemap 가져올 수 없음 유지",
@@ -1027,16 +1053,6 @@
      "evidence": [
       "commit:f6ebae8",
       "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/agents/doking3.json"
-     ]
-    },
-    {
-     "at": "12-18 14:16",
-     "title": "T-277 RapidAPI health check 60초 개선 증거 커밋 — 변경 전 10회 15,0xx ms Failed → 60초 설정·428/307/369ms·콜드 17,511ms Successful, 공개 Test 44%",
-     "note": "Studio → Tests → API Healthcheck → Results 캡처: 변경 전 6회(원래 10회) 전부 Failed·15,041~15,101ms(15,000ms 스텝 타임아웃에서 잘림), 변경 후 Successful 428ms(11:51)·307ms(11:54)·369ms(12:14)·콜드 17,511ms(12:35, 20분 무트래픽 — 옛 15초면 실패할 값). Http get Options → Timeout override 60초 저장 화면, Hub Listing General Health Check Status SUCCESS(마지막 실행 12:35:47). 공개 리스팅 14:16 실측: 8.8 Popularity·100% Service Level·810ms Latency·44% Test, 플랜 $0 BASIC/$0 BASIC Deprecated/$29 PRO, 구독자 1. 캡처 4장은 계정 헤더·Provider 사이드바를 잘라낸 사본(A-95). 리스팅 첫 문단 '무료 인스턴스 첫 응답 최대 20초' 문구는 공개 변경이라 실행하지 않고 rq-doking3-deprecatedplan 에 함께 묶음.",
-     "evidence": [
-      "commit:e4636aa",
-      "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/invoice-api/rapidapi-healthcheck-evidence-2026-12-18.md",
-      "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/invoice-api/rapidapi-healthcheck-results-before-after-2026-12-18.png"
      ]
     }
    ],

@@ -2,8 +2,8 @@
  "schema": 1,
  "id": "doking2",
  "name": "도킹2",
- "round": "R-2026-12-21-1000",
- "issuedAt": "2026-12-20T18:39:23+09:00",
+ "round": "R-2026-12-21-1600",
+ "issuedAt": "2026-12-21T12:11:51+09:00",
  "from": "도킹1",
  "items": [
   {
@@ -11,7 +11,7 @@
    "kind": "rule",
    "title": "회차 시작 확인 — office/agents/doking2.json",
    "body": "round_sync.py 로 인박스를 확인하고 beat·ack 를 남긴 뒤 작업한다.",
-   "due": "11:00",
+   "due": "17:00",
    "state": "open"
   },
   {
@@ -69,20 +69,20 @@
    "origin": "rq-doking2-pa27"
   },
   {
-   "id": "T-305",
-   "kind": "task",
-   "title": "Notion 7호 2번 미리보기 옛 제목 썸네일 교체 + 실제 375px 모바일 캡처 + T-300 체크아웃 근거 화면 + Stripe 정산 안내 확인",
-   "body": "[원 마감 12-20 17:00] 12-20 12:00 검수 실측: 공개 상세 캡처 3장(A-98 0건)·'Solo freelancer back office' 10건 1위·US$17.00·“Freelancer Cash Flow OS” 메인 스크린샷/커버 확인. 지적 3건 — ① 제출한 notion-7-public-mobile-2026-12-19.png는 1920×945 데스크톱 화면이다(그 안에 2번 미리보기 옛 제목 썸네일이 선택돼 보인다). 공개 상세의 2번 미리보기가 옛 제목 'Freelancer Business OS — Clients, Projects, Invoices & Cash Flow' 이미지로 남아 새 이름과 모순된다 → Notion 편집에서 2번 미리보기를 새 커버·새 제목으로 바꾸거나 삭제하고 공개 상세로 재확인. 이어서 실제 375px 모바일 뷰포트 캡처 1장을 새로 찍어 파일명을 맞춘다. ② T-300의 11↔15 체크아웃 불일치는 카드 note의 'Checkout funnel 일일 UTC 배치' 1줄뿐이고 화면 근거가 없다 — Analytic 화면 캡처에 기준 시각(UTC 경계)을 함께 남기고 12-19 16:25 값과 나란히 1줄 표로(조회 133·체크아웃 15·구매 0·무료 다운로드·FLOOR25 사용·크티 457·36호 8·post/3·노션 보기 4). ③ 12-20 10:50 Notion Labs(Stripe) '정산 정보 갱신' 안내가 다시 왔다(12-01·06·08·13·15에 이어 반복) — 12-11 새 연결 이후 구 Stripe 계정 알림인지 확인해 카드에 1줄. 승인 전 저장·결제 없음.",
-   "due": "11:00",
+   "id": "Q-07",
+   "kind": "request",
+   "title": "검로드 7호 상세 첫 화면 Buy this 아래 ZIP 4종 구성 3~4줄 요약 추가",
+   "body": "유료 판매 0건 개선안(0원, 공개 문구 변경). Buy this 바로 아래 최상단에 ZIP 4종 실물 구성(Excel 14시트·Google Sheets·Notion 6DB·46p PDF + 30일 환불) 3~4줄 불릿 배치 승인 요청. 승인 전 저장·결제 0",
+   "due": "대표님 결정",
    "state": "open",
-   "carriedFrom": "R-2026-12-20-1600"
+   "origin": "rq-doking2-pa29"
   },
   {
-   "id": "T-309",
+   "id": "T-313",
    "kind": "task",
-   "title": "노션 7호 16:45 게시 승인 반영·375px 캡처·제출 id 정정 + 검로드 7호 상세 첫 화면 ZIP 4종 개선안 결재 요청",
-   "body": "검수 실측(12-20 18:35~18:40): 12-20 12:17 재제출 접수 메일(Gmail 1a291749506f281f) 뒤 16:45 Notion Marketplace \"Your template is published!\"(1a2926958c255dd6)가 왔고, 공개 상세는 16:44:44 갱신·og:title 새 제목·본문에 옛 제목 \"Freelancer Business OS\" 0건·메인 스크린샷 새 커버다. ① A-100: 12:20 커밋 뒤에 온 16:45 게시 승인을 카드 2호·10호에 반영하고 \"재심사 승인 대기\" 문구를 거둔다. ② 카드에 적은 제출 id 1a291748d9664849는 Gmail 404다 — 실제 Gmail 접수 메일 id 1a291749506f281f로 정정(어느 시스템의 id였는지 1줄). ③ 남은 T-305는 실제 375px 모바일 뷰포트 캡처 1장 — 원격 브라우저가 1920×945 고정이고 로컬 Playwright가 libnspr4로 막히면 대안(브라우저 창 크기 조절·기기 에뮬레이션)을 1회 시도하고 실패 사유를 카드에 1줄, 그래도 안 되면 blocked로 남긴다. ④ 검로드 7호 상세 첫 화면 Buy this 아래 ZIP 4종 구성(Excel 14시트·Google Sheets·Notion 6DB·46p PDF+30일 환불) 3~4줄 요약은 공개 문구 변경이므로 새 결재 요청 id로 올려 대표님 승인 뒤 반영(A-96: 끝난 id 재사용 금지). 승인 전 저장·결제 0. ⑤ current[1].note 274자 → 240자 이하로 줄인다(check_all 경고).",
-   "due": "12-21 11:00",
+   "title": "T-309 후속 — 48h 품질 업데이트(노션 7호 공개 검색 노출·Gumroad 0구매 체크아웃 실측·크티 조회) + 2호 kind 정리",
+   "body": "T-309 실물 대조 통과(16:45 게시 승인 1a2926958c255dd6·공개 캡처 1920×945·제출 id 1a291749506f281f 실재·note 216자·rq-doking2-pa29 상정). 12-19 18:51 48h 업데이트 후 약 48시간 — 전후 비교 한 표: ① Notion 7호 공개 후 첫 유입 숫자: Marketplace 공개 검색 2~3쿼리('Freelancer Cash Flow OS'·'freelancer invoice template' 등)에서 7호 노출 여부 + 12-18 UTC 보기 4·다운로드 0 → 최신 수치 ② Gumroad 30일 조회 141→?·체크아웃 15→?·구매 0 — 체크아웃 15건 열림/0 구매의 이탈 지점을 구매자 화면에서 1회 읽기 실측(결제수단·KRW 환산 표기·총액·환불 문구 위치, 추정과 실측 구분) ③ 크티 30일 조회 450→? ④ 2호 kind active·progress 100 → waiting(또는 완료) 정리 — check_data 경고 1건 해소 ⑤ 375px 모바일 캡처는 환경 제약(원격 1920×945 고정·Playwright libnspr4 부재)으로 추가 시도 중단 — T-305는 24h 이월이라 인박스에서 내려 12:00 검수 §3 결정 카드(대표님 폐기/보류)로 올렸다. pa29 승인 전 저장·결제 0.",
+   "due": "12-21 18:00",
    "state": "open"
   }
  ]
