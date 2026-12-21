@@ -6,20 +6,20 @@
  "role": "글로벌 개발 툴 — 1순위 피그마 다국어 검수 · 2순위 프레이머 유료 플러그인",
  "color": "#e8b02a",
  "beat": {
-  "at": "2026-12-20T12:15:13+09:00",
-  "round": "R-2026-12-20-1600",
+  "at": "2026-12-21T10:06:27+09:00",
+  "round": "R-2026-12-21-1000",
   "auth": "ok"
  },
  "ack": {
-  "round": "R-2026-12-20-1600",
-  "at": "12:27",
+  "round": "R-2026-12-21-1000",
+  "at": "10:47",
   "items": {
    "A-90": "done",
    "Q-01": "blocked",
    "Q-02": "blocked",
    "Q-03": "blocked",
    "Q-04": "blocked",
-   "T-306": "done"
+   "T-310": "done"
   },
   "blockedBy": {
    "Q-04": "rq-doking3-deprecatedplan 대표님 결재 대기",
@@ -27,9 +27,9 @@
    "Q-02": "rq-doking3-pa06 대표님(데스크톱 실기)",
    "Q-03": "rq-doking3-wfperm App workflows 권한 1회"
   },
-  "note": "12-20 16:00 회차. T-306 done — 12-20 12:16~12:25 GSC 실측: layoutqa/·layoutqa/terms.html 색인 생성 요청 2/2 성공(전일 오류 재발 없음), 페이지 색인 보고서 1/11·최종 업데이트 26.12.14 그대로, URL 검사 8/11 색인(12-19~20 요청 9건 중 8, guide 1건 크롤링·미색인), sitemap 가져올 수 없음 유지. 결재 대기 4건 blocked 유지."
+  "note": "12-21 10:00 회차. T-310 done — 10:07~10:44 GSC 실측: layoutqa/·layoutqa/terms.html 12-20 오후 요청 2건 색인됨(크롤 12:19:06·12:19:38), retainer-floor/guide/ 변동 없음(크롤 12-19 12:23:52 후 미색인). 페이지 색인 보고서 26.12.14→26.12.18 갱신(색인 6·미색인 1). 실적 3개월 클릭 2·노출 84·CTR 2.4%·순위 12.3, 7일 클릭 1·노출 1(wonback). 무료 도구 검색어 노출 0. 공개 변경 0건, 결재 대기 4건 blocked 유지."
  },
- "mood": "12-20 48h 회차: 3호 모바일 가로 넘침 58~177px→0·랜딩 예시 JSON 실제 응답 일치·통과 체크 message null·VAT GR/UK 별칭(ff9b384). WonBack 복사 날짜 16 Dec·서브페이지 meta 3건 160자(7cf6472). 1호 143/10·2호 162·4호 159. 결재 대기 4건 그대로.",
+ "mood": "12-21 10시 회차: T-310 GSC — 색인 10/11(layoutqa/·terms.html 12-20 요청 반영, guide 미색인), 페이지 색인 보고서 26.12.18 갱신(색인 6·미색인 1), 실적 3개월 노출 84·클릭 2(7일 wonback 1/1), 무료 도구 검색어 노출 0. 결재 대기 4건 그대로.",
  "current": [
   {
    "title": "도킹3 2호 (피그마 다국어 검수)",
@@ -71,10 +71,26 @@
    "kind": "active",
    "progress": 60,
    "status": "",
-   "note": "12-20 48h: 복사 날짜 16 Dec 정정·회귀 12/12·375px 0. T-306 12:16~12:25 GSC: layoutqa/·terms.html 색인 요청 2/2 성공(전일 오류 재발 0), 보고서 1/11 그대로(최종 업데이트 12-14), URL 검사 8/11 색인(9건 중 8), guide 미색인, sitemap 가져올 수 없음. AdSense 미신청(d-1219-003)."
+   "note": "12-21 T-310 GSC: layoutqa/·terms.html 12-20 요청 색인됨(크롤 12:19:06·12:19:38), guide/ 미색인 그대로. 보고서 26.12.18 갱신(색인 6·미색인 1). 실적 3개월 노출 84·클릭 2(CTR 2.4%·순위 12.3), 7일 노출 1·클릭 1(wonback), 무료 도구 검색어 0. AdSense 미신청(d-1219-003)."
   }
  ],
  "completed": [
+  {
+   "at": "10:45",
+   "title": "T-310 GSC 색인 반영 재확인 — 12-20 오후 요청 2건 색인됨 · 페이지 색인 보고서 26.12.18 갱신(색인 6·미색인 1) · 실적 3개월 노출 84·클릭 2, 무료 도구 검색어 0",
+   "note": "10:07~10:44 KST GSC 실측(속성 https://rh9ak9dnj-svg.github.io/). ① URL 검사 3건: layoutqa/(크롤 12-20 12:19:06)·layoutqa/terms.html(12-20 12:19:38) 색인 생성됨, retainer-floor/guide/ 변동 없음(크롤 12-19 12:23:52 후 미색인) → 색인 10/11. ② 페이지 색인 보고서 최종 업데이트 26.12.14→26.12.18 갱신: 색인 6(12-19 크롤분)·미색인 1(guide), 12-20 요청 4개는 보고서 미반영. ③ 실적 3개월(11-26~12-19): 클릭 2·노출 84·CTR 2.4%·평균 순위 12.3, 7일(12-13~12-19): 클릭 1·노출 1(wonback)·순위 6, 무료 도구 계열 검색어 노출 0. 스팟체크 2건 상위 20건 내 없음. 공개 변경 0건, 결재 4건 blocked 유지.",
+   "evidence": [
+    "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/wonback/indexing-perf-2026-12-21.md",
+    "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/wonback/gsc-pages-2026-12-21.png",
+    "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/wonback/gsc-indexed-list-2026-12-21.png",
+    "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/wonback/gsc-layoutqa-indexed-2026-12-21.png",
+    "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/wonback/gsc-layoutqa-terms-indexed-2026-12-21.png",
+    "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/wonback/gsc-guide-not-indexed-2026-12-21.png",
+    "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/wonback/gsc-performance-3m-queries-2026-12-21.png",
+    "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/wonback/gsc-performance-7d-2026-12-21.png",
+    "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/wonback/gsc-performance-3m-pages-2026-12-21.png"
+   ]
+  },
   {
    "at": "12:27",
    "title": "T-306 GSC 색인 요청 재시도 2/2 성공 — 보고서 1/11(최종 업데이트 12-14) 그대로 · URL 검사 8/11 색인 · sitemap 가져올 수 없음 유지",
@@ -194,16 +210,6 @@
    "evidence": [
     "commit:f6ebae8",
     "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/agents/doking3.json"
-   ]
-  },
-  {
-   "at": "12-18 14:16",
-   "title": "T-277 RapidAPI health check 60초 개선 증거 커밋 — 변경 전 10회 15,0xx ms Failed → 60초 설정·428/307/369ms·콜드 17,511ms Successful, 공개 Test 44%",
-   "note": "Studio → Tests → API Healthcheck → Results 캡처: 변경 전 6회(원래 10회) 전부 Failed·15,041~15,101ms(15,000ms 스텝 타임아웃에서 잘림), 변경 후 Successful 428ms(11:51)·307ms(11:54)·369ms(12:14)·콜드 17,511ms(12:35, 20분 무트래픽 — 옛 15초면 실패할 값). Http get Options → Timeout override 60초 저장 화면, Hub Listing General Health Check Status SUCCESS(마지막 실행 12:35:47). 공개 리스팅 14:16 실측: 8.8 Popularity·100% Service Level·810ms Latency·44% Test, 플랜 $0 BASIC/$0 BASIC Deprecated/$29 PRO, 구독자 1. 캡처 4장은 계정 헤더·Provider 사이드바를 잘라낸 사본(A-95). 리스팅 첫 문단 '무료 인스턴스 첫 응답 최대 20초' 문구는 공개 변경이라 실행하지 않고 rq-doking3-deprecatedplan 에 함께 묶음.",
-   "evidence": [
-    "commit:e4636aa",
-    "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/invoice-api/rapidapi-healthcheck-evidence-2026-12-18.md",
-    "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/invoice-api/rapidapi-healthcheck-results-before-after-2026-12-18.png"
    ]
   }
  ],

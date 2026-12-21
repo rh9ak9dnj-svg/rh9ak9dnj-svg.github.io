@@ -1,0 +1,18 @@
+{
+ "schema": 1,
+ "kind": "completed-archive",
+ "id": "doking3",
+ "note": "카드 completed 상한(12건) 때문에 12-21 10시 회차에서 내린 기록. 카드에서 지워도 근거는 남긴다. (12-21 10시 회차에서 1건 이관 — T-277)",
+ "items": [
+  {
+   "at": "12-18 14:16",
+   "title": "T-277 RapidAPI health check 60초 개선 증거 커밋 — 변경 전 10회 15,0xx ms Failed → 60초 설정·428/307/369ms·콜드 17,511ms Successful, 공개 Test 44%",
+   "note": "Studio → Tests → API Healthcheck → Results 캡처: 변경 전 6회(원래 10회) 전부 Failed·15,041~15,101ms(15,000ms 스텝 타임아웃에서 잘림), 변경 후 Successful 428ms(11:51)·307ms(11:54)·369ms(12:14)·콜드 17,511ms(12:35, 20분 무트래픽 — 옛 15초면 실패할 값). Http get Options → Timeout override 60초 저장 화면, Hub Listing General Health Check Status SUCCESS(마지막 실행 12:35:47). 공개 리스팅 14:16 실측: 8.8 Popularity·100% Service Level·810ms Latency·44% Test, 플랜 $0 BASIC/$0 BASIC Deprecated/$29 PRO, 구독자 1. 캡처 4장은 계정 헤더·Provider 사이드바를 잘라낸 사본(A-95). 리스팅 첫 문단 '무료 인스턴스 첫 응답 최대 20초' 문구는 공개 변경이라 실행하지 않고 rq-doking3-deprecatedplan 에 함께 묶음.",
+   "evidence": [
+    "commit:e4636aa",
+    "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/invoice-api/rapidapi-healthcheck-evidence-2026-12-18.md",
+    "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/invoice-api/rapidapi-healthcheck-results-before-after-2026-12-18.png"
+   ]
+  }
+ ]
+}
