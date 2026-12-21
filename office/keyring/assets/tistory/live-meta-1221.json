@@ -1,0 +1,121 @@
+{
+ "task": "T-304(이월) — 54번 라이브 P0 보강 + 저점 2편 + 티스토리 404 원인 규명 + live-meta-1221",
+ "status": "blocked (라이브 편집) · 오프라인 감사·준비 완료",
+ "checked_at": "2026-12-21 09:56 KST",
+ "login_log": [
+  {
+   "at": "09:31",
+   "event": "browser_navigate https://daily-saving-note.tistory.com/manage/post/54 → www.tistory.com/auth/login 리다이렉트(관리자 세션 없음)."
+  },
+  {
+   "at": "09:32",
+   "event": "카카오계정으로 로그인 클릭 → accounts.kakao.com → 아이디 입력(dohoons2@…) + browser_fill_secret(kakao.com) + [로그인] 1회 → DKAPTCHA 지도 캡챠 즉시 표시(태평2차아파트·쿠쿠서비스센터)."
+  },
+  {
+   "at": "09:32",
+   "event": "브리프 규칙에 따라 캡차 풀이·인계 대기 없이 로그인 시도 중단. 이후 로그인 없는 공개 화면·오프라인 작업만 수행."
+  }
+ ],
+ "tistory_public_1221": {
+  "public_posts": 36,
+  "sitemap_urls": 45,
+  "sitemap_non200": 0,
+  "all_posts_lint_avg": 46.7,
+  "score_100": [
+   35,
+   69,
+   67,
+   63,
+   57
+  ],
+  "score_distribution": {
+   "12": 1,
+   "25": 10,
+   "38": 13,
+   "50": 4,
+   "62": 1,
+   "75": 1,
+   "88": 1,
+   "100": 5
+  }
+ },
+ "post_35_live": {
+  "file": "09.html",
+  "score": 100,
+  "p0_failed": 0,
+  "p1_failed": 0,
+  "chars": 4678,
+  "desc_len": 400,
+  "published": "2026-12-21T07:00:21+09:00",
+  "title": "예금 이자 15.4% 세금, ISA로 옮기면 얼마나 아낄까",
+  "findings": []
+ },
+ "post_54_live": {
+  "file": "10.html",
+  "score": 75,
+  "p0_failed": 1,
+  "p1_failed": 1,
+  "chars": 3873,
+  "desc_len": 400,
+  "published": "2026-12-20T07:00:58+09:00",
+  "title": "전세보증금 반환보증, 계약기간 절반 지나면 신청 못 하는 이유",
+  "findings": [
+   {
+    "code": "S2",
+    "level": "P0",
+    "ok": false,
+    "msg": "S2 공식 1차 출처 링크 2개 이상(서로 다른 도메인)",
+    "detail": "공식링크 0건 · 도메인 []"
+   },
+   {
+    "code": "S4",
+    "level": "P1",
+    "ok": false,
+    "msg": "S4 이 글에만 있는 계산 예시 또는 체크리스트",
+    "detail": "계산예시=False · 체크리스트=False"
+   }
+  ]
+ },
+ "post_37_live": {
+  "file": "15.html",
+  "score": 88,
+  "p0_failed": 0,
+  "p1_failed": 1,
+  "chars": 4321,
+  "desc_len": 400,
+  "published": "2026-12-15T07:00:59+09:00",
+  "title": "자동차 검사 만료일 놓쳤을 때 과태료, 30일 안에 받으면 4만 원인 이유",
+  "findings": [
+   {
+    "code": "S1b",
+    "level": "P1",
+    "ok": false,
+    "msg": "S1b 메타 설명 156~400자에 문장 접합·목차·중간 절단이 없다",
+    "detail": "출처=meta[name=description] · 전체 400자 · 156~400자 접합 1건 [''] · 목차포함=True · 400자 중간절단=True · 절단앞끝='가지이 글의 근거 자료수치와 기준은 아래 1차' · 끝='결론: 오늘 확인할 두 가지이 글의 근거 자료수치와 기준은 아래 1차..'"
+   }
+  ]
+ },
+ "reserved_posts": {
+  "32": {
+   "due": "2026-12-22 07:00",
+   "note": "12-19 편집기 본문 계측 통과 예상(12-20 07:00 54·12-21 07:00 35 순차 공개 확인 — 35는 100점)"
+  },
+  "76": {
+   "due": "2026-12-23 07:00"
+  },
+  "29": {
+   "due": "2026-12-24 07:00"
+  }
+ },
+ "gsc_404": [
+  "① 글 49 「2단계 인증, 켜기 전에 정할 세 가지와 잠김 대비」의 실제 slug는 ...잠김-대비 이나, 공개 글 3편(16 구글 저장공간·52 휴대폰 분실·31 스미싱)의 내부 링크가 ...잠금-대비(오타) → 404.",
+  "② 스킨 사이드바 랜덤 태그 위젯이 공개 글이 없는 태그 17개를 36편 전부에 링크 → /tag/* 404."
+ ],
+ "prepared": {
+  "54": "office/keyring/assets/qa-1220/block-54.html + cap-54-law-rental32-1200.png (12-20 준비, 100점 시뮬)",
+  "entry_5": "qa-1220/intro-5-new.txt + block-5.html + cap-5-mohw-parentpay-1200.png",
+  "entry_3": "qa-1220/intro-3-new.txt + block-3.html + cap-3-law-localtax128-p3-1200.png",
+  "404_fix_pack": "office/keyring/assets/qa-1221/tistory-404-fix-pack.md"
+ },
+ "next_step": "로그인 가능 시: ① 404 링크 3편(16·31·52) slug 교체 + 사이드바 태그 위젯 정리(옵션 B) ② 54번 block-54 반영 ③ entry 5·3 반영 → 라이브 재검사·link_check → 완료"
+}

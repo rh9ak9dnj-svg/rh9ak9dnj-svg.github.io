@@ -2409,6 +2409,14 @@
       "url:https://www.threads.com/@doking.note/post/Dg_8RJpEtLF",
       "data:work/threads/1216-post/draft-2026-12-16-1500.md"
      ]
+    },
+    {
+     "at": "12-16 18:40",
+     "title": "T-253 publish_round.py 수정 — 공통 규칙 id 병합·같은 회차 재발행 중단·열린 T-* 이월",
+     "note": "샌드박스 사본 3케이스 실측: ①이전 공통 규칙 A-93 보존 ②같은 회차 id 재실행은 exit 3으로 중단(답한 사람이 무응답으로 다시 잡히는 일 방지) ③이전 인박스의 열린 T-*만 carriedFrom 표기로 승계(도킹2·도킹4 완료분 제외, 도킹3 T-246~248·내 T-252 이월). 실제 발행은 R-2026-12-17-1000에서 확인.",
+     "evidence": [
+      "data:office/publish_round.py"
+     ]
     }
    ]
   },

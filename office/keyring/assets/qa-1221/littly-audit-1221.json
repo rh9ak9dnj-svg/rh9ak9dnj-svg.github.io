@@ -1,0 +1,316 @@
+{
+ "url": "https://litt.ly/dokingnote",
+ "status": 200,
+ "load_sec": 3.91,
+ "errors": [],
+ "final_url": "https://litt.ly/dokingnote?utm_source=threads&utm_medium=social&utm_campaign=1218-hood-filter&utm_content=1218-hood-filter",
+ "title": "리틀리 | @doking.note · 도킹노트",
+ "meta": {
+  "description": "살림·가전 꿀템, 생활 지원금, 여행 기록",
+  "ogTitle": "리틀리 | @doking.note · 도킹노트",
+  "ogDesc": "살림·가전 꿀템, 생활 지원금, 여행 기록",
+  "ogImage": "https://cdn.litt.ly/images/NGWQ5ggzlBjnGr9e7VKnzX8dZ6yTXFCt?s=1200x630&m=inside",
+  "ogUrl": "https://litt.ly/dokingnote",
+  "canonical": "https://litt.ly/dokingnote",
+  "viewport": "width=device-width,initial-scale=1",
+  "theme": "#FFFFFF"
+ },
+ "page": {
+  "vw": 375,
+  "scrollW": 375,
+  "scrollH": 1567,
+  "bodyText": "@doking.note · 도킹노트\n살림·가전 꿀템, 생활 지원금, 여행 기록\n협업 제안\n이 페이지의 상품 링크는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n🛒 오늘의 추천템 · 필터보감 렌지 후드 필터\n22,020원\n🔥 지난 추천템 · 홈스타 바르는 곰팡이 싹\n8,850원\n🔥 지난 추천템 · 아이프리 신발건조기\n35,800원\n🔥 지난 추천템 · 계량기 동파방지 보온커버\n67%\n9,900원\n🔥 지난 추천템 · 창문 틈막이 문풍지 3m\n7,900원\n🔥 지난 추천템 · 샤오미 공기청정기4 컴팩트\n26%\n116,230원\n🔥 지난 추천템 · 필립스 핸디형 스팀다리미 1000\n56%\n28,400원\n🔥 지난 추천템 · 한일의료기 탄소매트 전기요\n65%\n28,900원\n💰 생활 지원금 · 절약 정보 모음 (티스토리)\n✈️ 도킹노트 여행 · 일상 기록 (네이버 블로그)\n1분만에 내  페이지 만들기\n무료",
+  "buttons": [
+   {
+    "tag": "BUTTON",
+    "text": "",
+    "href": "",
+    "y": 20,
+    "h": 38,
+    "w": 38,
+    "bg": "rgb(255, 255, 255)",
+    "color": "rgb(0, 0, 0)",
+    "font": "13px",
+    "img": null
+   },
+   {
+    "tag": "BUTTON",
+    "text": "",
+    "href": "",
+    "y": 20,
+    "h": 38,
+    "w": 38,
+    "bg": "rgb(255, 255, 255)",
+    "color": "rgb(0, 0, 0)",
+    "font": "13px",
+    "img": null
+   },
+   {
+    "tag": "BUTTON",
+    "text": "협업 제안",
+    "href": "",
+    "y": 251,
+    "h": 38,
+    "w": 95,
+    "bg": "rgb(255, 255, 255)",
+    "color": "rgb(207, 208, 215)",
+    "font": "16px",
+    "img": null
+   },
+   {
+    "tag": "A",
+    "text": "🛒 오늘의 추천템 · 필터보감 렌지 후드 필터 22,020원",
+    "href": "https://link.coupang.com/a/jzMkETlDAi",
+    "y": 379,
+    "h": 96,
+    "w": 345,
+    "bg": "rgba(0, 0, 0, 0)",
+    "color": "rgb(0, 0, 0)",
+    "font": "16px",
+    "img": "https://cdn.litt.ly/images/TDQbmRkUjWpHrACN02CTzpAKAqdjUrPr?s=240x240&f=webp"
+   },
+   {
+    "tag": "A",
+    "text": "🔥 지난 추천템 · 홈스타 바르는 곰팡이 싹 8,850원",
+    "href": "https://link.coupang.com/a/jx7foh2bMi",
+    "y": 489,
+    "h": 84,
+    "w": 345,
+    "bg": "rgba(0, 0, 0, 0)",
+    "color": "rgb(0, 0, 0)",
+    "font": "16px",
+    "img": "https://cdn.litt.ly/images/oe8r8fkCp1sbJC50w2C9EV5xSbjfOMwO?s=240x240&f=webp"
+   },
+   {
+    "tag": "A",
+    "text": "🔥 지난 추천템 · 아이프리 신발건조기 35,800원",
+    "href": "https://link.coupang.com/a/jwsvDUrih2",
+    "y": 587,
+    "h": 84,
+    "w": 345,
+    "bg": "rgba(0, 0, 0, 0)",
+    "color": "rgb(0, 0, 0)",
+    "font": "16px",
+    "img": "https://cdn.litt.ly/images/EQiKfdhly1G89VFzR5riIGEkx54aeBtH?s=240x240&f=webp"
+   },
+   {
+    "tag": "A",
+    "text": "🔥 지난 추천템 · 계량기 동파방지 보온커버 67% 9,900원",
+    "href": "https://link.coupang.com/a/juNQEaYW4a",
+    "y": 685,
+    "h": 96,
+    "w": 345,
+    "bg": "rgba(0, 0, 0, 0)",
+    "color": "rgb(0, 0, 0)",
+    "font": "16px",
+    "img": "https://cdn.litt.ly/images/FXuYlXQpDitbg4Bm20vt4ECryVzGZ9GN?s=240x240&f=webp"
+   },
+   {
+    "tag": "A",
+    "text": "🔥 지난 추천템 · 창문 틈막이 문풍지 3m 7,900원",
+    "href": "https://link.coupang.com/a/js8AhfJEOa",
+    "y": 795,
+    "h": 84,
+    "w": 345,
+    "bg": "rgba(0, 0, 0, 0)",
+    "color": "rgb(0, 0, 0)",
+    "font": "16px",
+    "img": "https://cdn.litt.ly/images/dNnP9ofxKsnhtBz3YI9hq54cG7JoPoBP?s=240x240&f=webp"
+   },
+   {
+    "tag": "A",
+    "text": "🔥 지난 추천템 · 샤오미 공기청정기4 컴팩트 26% 116,230원",
+    "href": "https://link.coupang.com/a/joalbBonCK",
+    "y": 893,
+    "h": 96,
+    "w": 345,
+    "bg": "rgba(0, 0, 0, 0)",
+    "color": "rgb(0, 0, 0)",
+    "font": "16px",
+    "img": "https://cdn.litt.ly/images/4h2oRRxe6LQvZmXLRahbV6JWToXCYbmi?s=240x240&f=webp"
+   },
+   {
+    "tag": "A",
+    "text": "🔥 지난 추천템 · 필립스 핸디형 스팀다리미 1000 56% 28,400원",
+    "href": "https://link.coupang.com/a/jmuNPQvLSS",
+    "y": 1003,
+    "h": 96,
+    "w": 345,
+    "bg": "rgba(0, 0, 0, 0)",
+    "color": "rgb(0, 0, 0)",
+    "font": "16px",
+    "img": "https://cdn.litt.ly/images/dorhJgZ91ZDoisVljyIjrJwR0gBhhWlE?s=240x240&f=webp"
+   },
+   {
+    "tag": "A",
+    "text": "🔥 지난 추천템 · 한일의료기 탄소매트 전기요 65% 28,900원",
+    "href": "https://link.coupang.com/a/jkyFAgghYy",
+    "y": 1113,
+    "h": 96,
+    "w": 345,
+    "bg": "rgba(0, 0, 0, 0)",
+    "color": "rgb(0, 0, 0)",
+    "font": "16px",
+    "img": "https://cdn.litt.ly/images/7TfhWIlQo73mgVHavClGjo2LKRIj0J70?s=240x240&f=webp"
+   },
+   {
+    "tag": "A",
+    "text": "💰 생활 지원금 · 절약 정보 모음 (티스토리)",
+    "href": "https://daily-saving-note.tistory.com/?utm_source=littly&utm_medium=linkinbio",
+    "y": 1223,
+    "h": 84,
+    "w": 345,
+    "bg": "rgba(0, 0, 0, 0)",
+    "color": "rgb(0, 0, 0)",
+    "font": "16px",
+    "img": "https://cdn.litt.ly/images/gM0Kh07lcGo391QIPKQ6bkQvRC4WEuHQ?s=240x240&f=webp"
+   },
+   {
+    "tag": "A",
+    "text": "✈️ 도킹노트 여행 · 일상 기록 (네이버 블로그)",
+    "href": "https://blog.naver.com/{블로그ID}?utm_source=littly&utm_medium=linkinbio",
+    "y": 1321,
+    "h": 84,
+    "w": 345,
+    "bg": "rgba(0, 0, 0, 0)",
+    "color": "rgb(0, 0, 0)",
+    "font": "16px",
+    "img": "https://cdn.litt.ly/images/VMqUoEqFXT2A7md9e4GlKGikCfwEioK8?s=240x240&f=webp"
+   },
+   {
+    "tag": "BUTTON",
+    "text": "1분만에 내 페이지 만들기 무료",
+    "href": "",
+    "y": 1465,
+    "h": 52,
+    "w": 230,
+    "bg": "rgba(255, 255, 255, 0.65)",
+    "color": "rgb(0, 0, 0)",
+    "font": "16px",
+    "img": "data:image/png;base64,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"
+   }
+  ],
+  "imgs": [
+   {
+    "src": "https://cdn.litt.ly/images/NGWQ5ggzlBjnGr9e7VKnzX8dZ6yTXFCt?s=180x180&f=webp",
+    "nw": 180,
+    "nh": 180,
+    "w": 90,
+    "h": 90,
+    "alt": ""
+   },
+   {
+    "src": "https://cdn.litt.ly/images/TDQbmRkUjWpHrACN02CTzpAKAqdjUrPr?s=240x240&f=webp",
+    "nw": 120,
+    "nh": 120,
+    "w": 64,
+    "h": 64,
+    "alt": ""
+   },
+   {
+    "src": "https://cdn.litt.ly/images/oe8r8fkCp1sbJC50w2C9EV5xSbjfOMwO?s=240x240&f=webp",
+    "nw": 120,
+    "nh": 120,
+    "w": 64,
+    "h": 64,
+    "alt": ""
+   },
+   {
+    "src": "https://cdn.litt.ly/images/EQiKfdhly1G89VFzR5riIGEkx54aeBtH?s=240x240&f=webp",
+    "nw": 120,
+    "nh": 120,
+    "w": 64,
+    "h": 64,
+    "alt": ""
+   },
+   {
+    "src": "https://cdn.litt.ly/images/FXuYlXQpDitbg4Bm20vt4ECryVzGZ9GN?s=240x240&f=webp",
+    "nw": 120,
+    "nh": 120,
+    "w": 64,
+    "h": 64,
+    "alt": ""
+   },
+   {
+    "src": "https://cdn.litt.ly/images/dNnP9ofxKsnhtBz3YI9hq54cG7JoPoBP?s=240x240&f=webp",
+    "nw": 120,
+    "nh": 120,
+    "w": 64,
+    "h": 64,
+    "alt": ""
+   },
+   {
+    "src": "https://cdn.litt.ly/images/4h2oRRxe6LQvZmXLRahbV6JWToXCYbmi?s=240x240&f=webp",
+    "nw": 240,
+    "nh": 240,
+    "w": 64,
+    "h": 64,
+    "alt": ""
+   },
+   {
+    "src": "https://cdn.litt.ly/images/dorhJgZ91ZDoisVljyIjrJwR0gBhhWlE?s=240x240&f=webp",
+    "nw": 240,
+    "nh": 240,
+    "w": 64,
+    "h": 64,
+    "alt": ""
+   },
+   {
+    "src": "https://cdn.litt.ly/images/7TfhWIlQo73mgVHavClGjo2LKRIj0J70?s=240x240&f=webp",
+    "nw": 240,
+    "nh": 240,
+    "w": 64,
+    "h": 64,
+    "alt": ""
+   },
+   {
+    "src": "https://cdn.litt.ly/images/gM0Kh07lcGo391QIPKQ6bkQvRC4WEuHQ?s=240x240&f=webp",
+    "nw": 120,
+    "nh": 120,
+    "w": 64,
+    "h": 64,
+    "alt": ""
+   },
+   {
+    "src": "https://cdn.litt.ly/images/VMqUoEqFXT2A7md9e4GlKGikCfwEioK8?s=240x240&f=webp",
+    "nw": 120,
+    "nh": 120,
+    "w": 64,
+    "h": 64,
+    "alt": ""
+   },
+   {
+    "src": "wByvTeJ/AiiXm+PWY44CUkWEcROClgVscM4TrPFEKF+St2mbtp7+B/04Jy2xXjk4AAAAAElFTkSuQmCC",
+    "nw": 51,
+    "nh": 48,
+    "w": 24,
+    "h": 24,
+    "alt": ""
+   }
+  ],
+  "h1": [
+   "@doking.note · 도킹노트",
+   "살림·가전 꿀템, 생활 지원금, 여행 기록",
+   "이 페이지의 상품 링크는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+   "🛒 오늘의 추천템 · 필터보감 렌지 후드 필터",
+   "🔥 지난 추천템 · 홈스타 바르는 곰팡이 싹",
+   "🔥 지난 추천템 · 아이프리 신발건조기",
+   "🔥 지난 추천템 · 계량기 동파방지 보온커버",
+   "🔥 지난 추천템 · 창문 틈막이 문풍지 3m",
+   "🔥 지난 추천템 · 샤오미 공기청정기4 컴팩트",
+   "🔥 지난 추천템 · 필립스 핸디형 스팀다리미 1000"
+  ]
+ },
+ "first_button": {
+  "tag": "BUTTON",
+  "text": "",
+  "href": "",
+  "y": 20,
+  "h": 38,
+  "w": 38,
+  "bg": "rgb(255, 255, 255)",
+  "color": "rgb(0, 0, 0)",
+  "font": "13px",
+  "img": null
+ }
+}

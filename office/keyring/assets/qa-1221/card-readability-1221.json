@@ -1,0 +1,53 @@
+{
+ "date": "2026-12-21",
+ "what": "4:5 카드 가독성 전수 실측(12-14~12-18 5장) + 12-21 최소 규격 데모 재렌더",
+ "display_assumption": "Threads 모바일 피드 표시 폭 375px / 카드 원본 1080px → 배율 0.347",
+ "before": {
+  "sources": [
+   "work/threads/1214-post/render_card_1214.py",
+   "1215",
+   "1216",
+   "1217",
+   "1218"
+  ],
+  "font_px_1080": {
+   "headline": [
+    60,
+    64
+   ],
+   "body_rows": [
+    27,
+    33
+   ],
+   "footnote": [
+    20
+   ]
+  },
+  "effective_px_375": {
+   "headline": "20.8~22.2",
+   "body_rows": "9.4~11.5",
+   "footnote": "6.9"
+  },
+  "muted_color": "(124,118,108) on (247,244,239) → 대비 4.1:1 (WCAG AA 4.5 미달)"
+ },
+ "after": {
+  "file": "work/qa-1221/card-1221-spec-after.png (사본 office/keyring/assets/qa-1221/)",
+  "font_px_1080": {
+   "headline": 72,
+   "body_rows": 40,
+   "box_body": 34,
+   "label": 30,
+   "footnote": 26
+  },
+  "effective_px_375": {
+   "headline": 25.0,
+   "body_rows": 13.9,
+   "box_body": 11.8,
+   "label": 10.4,
+   "footnote": 9.0
+  },
+  "muted_color": "(110,104,95) on (247,244,239) → 대비 5.03:1",
+  "layout": "footer bottom 1284px < 1350px, 넘침 0"
+ },
+ "applied_to": "scheduled-actions/🧵-스레드-평일-15시-자동-발행/action.md §6 (12-21부터 적용) + notes.md"
+}

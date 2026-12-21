@@ -1,0 +1,213 @@
+{
+ "checked_at": "2026-12-21",
+ "pages": [
+  {
+   "vw": 1440,
+   "scrollW": 1440,
+   "overflowPx": 0,
+   "title": "Korea Tax Refund Calculator (2026): What You Get Back",
+   "titleLen": 53,
+   "desc": "Enter each receipt and see the refund you actually get in Korea — after the ₩15,000 minimum, the in-store caps and the operator fee. Free, no sign-up.",
+   "descLen": 150,
+   "ogTitle": "Korea Tax Refund Calculator (2026)",
+   "ogImage": "https://rh9ak9dnj-svg.github.io/assets/og-tax-refund.png",
+   "canonical": "https://rh9ak9dnj-svg.github.io/",
+   "h1": [
+    "Korea tax refund calculator: what you actually get back"
+   ],
+   "h2count": 13,
+   "imgCount": 0,
+   "imgNoAlt": 0,
+   "jsonldTypes": [
+    [
+     "WebApplication",
+     "FAQPage"
+    ]
+   ],
+   "faqCount": 9,
+   "faqDom": 9,
+   "links": 23,
+   "sponsored": 8,
+   "twitterCard": "summary_large_image",
+   "bad": [],
+   "textLen": 11018,
+   "buttons": [
+    "×",
+    "＋ Add another receipt",
+    "Copy summary"
+   ],
+   "url": "https://rh9ak9dnj-svg.github.io/",
+   "vp": "desktop",
+   "status": 200,
+   "pageerrors": [],
+   "requestfailed": []
+  },
+  {
+   "vw": 1440,
+   "scrollW": 1440,
+   "overflowPx": 0,
+   "title": "Seoul Climate Card vs T-money (2026): Pass or Pay Per Ride?",
+   "titleLen": 59,
+   "desc": "Is a Seoul Climate Card short-term pass (1–7 days) cheaper than T-money? Enter your days and rides; uses 2026 fares and the October 2026 change.",
+   "descLen": 144,
+   "ogTitle": "Seoul Climate Card vs T-money (2026)",
+   "ogImage": "https://rh9ak9dnj-svg.github.io/assets/og-climate-card.png",
+   "canonical": "https://rh9ak9dnj-svg.github.io/climate-card.html",
+   "h1": [
+    "Seoul Climate Card vs T-money: is the unlimited pass worth it?"
+   ],
+   "h2count": 12,
+   "imgCount": 0,
+   "imgNoAlt": 0,
+   "jsonldTypes": [
+    [
+     "WebApplication",
+     "FAQPage"
+    ]
+   ],
+   "faqCount": 9,
+   "faqDom": 9,
+   "links": 22,
+   "sponsored": 10,
+   "twitterCard": "summary_large_image",
+   "bad": [],
+   "textLen": 14823,
+   "buttons": [
+    "Copy this plan"
+   ],
+   "url": "https://rh9ak9dnj-svg.github.io/climate-card.html",
+   "vp": "desktop",
+   "status": 200,
+   "pageerrors": [],
+   "requestfailed": []
+  },
+  {
+   "vw": 390,
+   "scrollW": 390,
+   "overflowPx": 0,
+   "title": "Korea Tax Refund Calculator (2026): What You Get Back",
+   "titleLen": 53,
+   "desc": "Enter each receipt and see the refund you actually get in Korea — after the ₩15,000 minimum, the in-store caps and the operator fee. Free, no sign-up.",
+   "descLen": 150,
+   "ogTitle": "Korea Tax Refund Calculator (2026)",
+   "ogImage": "https://rh9ak9dnj-svg.github.io/assets/og-tax-refund.png",
+   "canonical": "https://rh9ak9dnj-svg.github.io/",
+   "h1": [
+    "Korea tax refund calculator: what you actually get back"
+   ],
+   "h2count": 13,
+   "imgCount": 0,
+   "imgNoAlt": 0,
+   "jsonldTypes": [
+    [
+     "WebApplication",
+     "FAQPage"
+    ]
+   ],
+   "faqCount": 9,
+   "faqDom": 9,
+   "links": 23,
+   "sponsored": 8,
+   "twitterCard": "summary_large_image",
+   "bad": [],
+   "textLen": 10988,
+   "buttons": [
+    "×",
+    "＋ Add another receipt",
+    "Copy summary"
+   ],
+   "url": "https://rh9ak9dnj-svg.github.io/",
+   "vp": "mobile",
+   "status": 200,
+   "pageerrors": [],
+   "requestfailed": []
+  },
+  {
+   "vw": 390,
+   "scrollW": 390,
+   "overflowPx": 0,
+   "title": "Seoul Climate Card vs T-money (2026): Pass or Pay Per Ride?",
+   "titleLen": 59,
+   "desc": "Is a Seoul Climate Card short-term pass (1–7 days) cheaper than T-money? Enter your days and rides; uses 2026 fares and the October 2026 change.",
+   "descLen": 144,
+   "ogTitle": "Seoul Climate Card vs T-money (2026)",
+   "ogImage": "https://rh9ak9dnj-svg.github.io/assets/og-climate-card.png",
+   "canonical": "https://rh9ak9dnj-svg.github.io/climate-card.html",
+   "h1": [
+    "Seoul Climate Card vs T-money: is the unlimited pass worth it?"
+   ],
+   "h2count": 12,
+   "imgCount": 0,
+   "imgNoAlt": 0,
+   "jsonldTypes": [
+    [
+     "WebApplication",
+     "FAQPage"
+    ]
+   ],
+   "faqCount": 9,
+   "faqDom": 9,
+   "links": 22,
+   "sponsored": 10,
+   "twitterCard": "summary_large_image",
+   "bad": [
+    {
+     "tag": "TH",
+     "cls": "num",
+     "right": 408
+    },
+    {
+     "tag": "TH",
+     "cls": "num",
+     "right": 403
+    },
+    {
+     "tag": "TH",
+     "cls": "",
+     "right": 459
+    }
+   ],
+   "textLen": 14793,
+   "buttons": [
+    "Copy this plan"
+   ],
+   "url": "https://rh9ak9dnj-svg.github.io/climate-card.html",
+   "vp": "mobile",
+   "status": 200,
+   "pageerrors": [],
+   "requestfailed": []
+  }
+ ],
+ "index_interaction": {
+  "inputs": [
+   {
+    "id": "",
+    "type": "text",
+    "ph": "Amount on the receipt",
+    "val": ""
+   },
+   {
+    "id": "instant-used",
+    "type": "text",
+    "ph": "0",
+    "val": ""
+   },
+   {
+    "id": "fx-rate",
+    "type": "text",
+    "ph": "",
+    "val": "1350"
+   }
+  ],
+  "outText": null,
+  "selects": [
+   {
+    "id": "",
+    "opts": [
+     "instant",
+     "later"
+    ]
+   }
+  ]
+ }
+}

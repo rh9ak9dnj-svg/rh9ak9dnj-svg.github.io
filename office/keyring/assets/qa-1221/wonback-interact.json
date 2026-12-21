@@ -1,0 +1,103 @@
+{
+ "50000_instant": {
+  "total": "₩3,000",
+  "usd": "≈ $2.22",
+  "paid": "₩50,000",
+  "vat": "₩4,545",
+  "rate": "6.0%",
+  "cap": "₩50,000 of ₩5,000,000",
+  "empty": "none",
+  "note": ""
+ },
+ "50000_later": "₩3,000 | ₩0 of ₩5,000,000",
+ "5999999": {
+  "total": "₩480,000",
+  "body": "Receipt 1 · ₩5,999,999\n₩480,000\n8.0% of what you paid · claim at a counter or the airport\nSpend ₩1 more on this receipt (₩6,000,000) and the refund becomes ₩490,900 (+₩10,900). That receipt is over the in-store limit, so claim it at a counter or the airport."
+ },
+ "6000000": {
+  "total": "₩490,900",
+  "body": "Receipt 1 · ₩6,000,000\n₩490,900\n8.2% of what you paid · claim at a counter or the airport"
+ },
+ "1000000_instant": {
+  "total": "₩75,000",
+  "body": "Receipt 1 · ₩1,000,000\n₩75,000\nKRW 1,000,000 or more cannot be refunded in store. Claim it at a refund counter or the airport kiosk."
+ },
+ "14999": {
+  "total": "₩0",
+  "body": "Receipt 1 · ₩14,999\nNo refund\nBelow the KRW 15,000 minimum for one receipt."
+ },
+ "add_receipt_count": 2,
+ "two_receipts": {
+  "total": "₩19,000",
+  "paid": "₩300,000",
+  "cap": "₩100,000 of ₩5,000,000",
+  "rows": 2
+ },
+ "copy_button_disabled": false,
+ "tap_targets": [
+  {
+   "tag": "BUTTON",
+   "id": "",
+   "w": 44,
+   "h": 44
+  },
+  {
+   "tag": "INPUT",
+   "id": "",
+   "w": 238,
+   "h": 50
+  },
+  {
+   "tag": "SELECT",
+   "id": "",
+   "w": 282,
+   "h": 52
+  },
+  {
+   "tag": "BUTTON",
+   "id": "",
+   "w": 44,
+   "h": 44
+  },
+  {
+   "tag": "INPUT",
+   "id": "",
+   "w": 238,
+   "h": 50
+  },
+  {
+   "tag": "SELECT",
+   "id": "",
+   "w": 282,
+   "h": 52
+  },
+  {
+   "tag": "BUTTON",
+   "id": "add-receipt",
+   "w": 219,
+   "h": 50
+  },
+  {
+   "tag": "INPUT",
+   "id": "instant-used",
+   "w": 269,
+   "h": 50
+  },
+  {
+   "tag": "INPUT",
+   "id": "fx-rate",
+   "w": 313,
+   "h": 52
+  },
+  {
+   "tag": "BUTTON",
+   "id": "copy-summary",
+   "w": 313,
+   "h": 50
+  }
+ ],
+ "errors": [],
+ "climate_default": "Skip to the calculator\n₩\nWonBack\nTransit pass\nFAQ\nAbout\n\nSEOUL TRANSIT · FARES CHECKED 16 DEC 2026\n\nSeoul Climate Card vs T-money: is the unlimited pass worth it?\n\nTell the calculator how long you are in Seoul and how often you ride, and it works out the cheapest way to pay — including the mix of passes that big travel blogs never mention, and the ride that is not covered at Incheon Airport.\n\nBuil",
+ "climate_999": "7-day Climate Card × 8\n₩160,000\n3-day Climate Card\n₩10,000\n1-day Climate Card\n₩5,000\nPass and rides together\n₩175,000\nCovers Seoul subway and Seoul-licensed buses only. No Shinbundang Line, GTX, or buses licensed outside Seoul.\nYour stay is 999 days. The prices above cover the first 60 days only — a longer stay repeats the same pattern, so multiply the daily figures.",
+ "climate_errors": []
+}

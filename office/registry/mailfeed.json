@@ -1,17 +1,26 @@
 {
  "schema": 1,
  "kind": "mailfeed",
- "asOf": "2026-12-20T18:45:00+09:00",
+ "asOf": "2026-12-21T09:59:46+09:00",
  "note": "도킹1이 Gmail·네이버 메일을 대신 읽고 정산·승인·보안·반려·심사만 요약한다. 발신자 주소·제목 원문·본문·인증번호·계정 주소는 넣지 않는다. 원문은 각자 메일함에서 확인하고, ref 는 확인용 위치 표시다.",
  "source": {
   "mailboxes": [
    "Gmail",
    "네이버"
   ],
-  "window": "2026-12-17~12-20 18:40",
-  "note": "12-20 12:00 이후 새 업무 메일은 3건 — 12:17 Notion 7호 재제출 접수, 16:45 게시 승인, 18:35 KDP 3호(Scissor Skills) 재게시 라이브. 그 밖에는 AliExpress 배송·광고, Instagram 알림, 엠브레인·Netflix 설문, 네이버페이 결제 안내가 왔다. Etsy·OGQ·포토몬·Payoneer·CF 에서 온 신규 메일은 이 기간 0건이다."
+  "window": "2026-12-17~12-21 09:40",
+  "note": "12-20 18:40 이후 새 업무 메일은 1통 — 12-21 07:28 GSC 404 미해결 알림(도킹1). 그 밖에는 12-21 08:56 Instagram 알림, 08:07 Lounge.ai 홍보, 12-20 23:09 Epic Games 약관, 20:02 Reddit, 18:35 KDP 게시(이미 반영), 16:45 Notion 7호 게시 승인(이미 반영) 등. Etsy·OGQ·포토몬·Payoneer·CF 신규 0건."
  },
  "items": [
+  {
+   "at": "12-21 07:28",
+   "service": "Google Search Console",
+   "kind": "보안",
+   "owner": "도킹1",
+   "ref": "gmail:1a29591cebf90f4d",
+   "line": "「https://daily-saving-note.tistory.com/ 사이트의 페이지 색인 생성 문제가 일부 해결되지 않음」 메일 — 찾을 수 없음(404) 유효성 검사의 일부 페이지가 아직 영향권이라고 안내.",
+   "action": "도킹1: 공개 크롤링으로 404 18건 규명(글 16·31·52 옛 slug + 사이드바 태그 17개). 수정 팩·링크 검사기 준비, 라이브 편집은 DKAPTCHA로 차단(T-304)."
+  },
   {
    "at": "12-20 18:35",
    "service": "Amazon KDP",
