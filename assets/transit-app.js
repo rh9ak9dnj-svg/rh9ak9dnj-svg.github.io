@@ -98,11 +98,18 @@
       els.saveAmount.textContent = won(0);
       els.verdict.textContent = 'Skip the pass — pay per ride';
       els.verdictNote.textContent = 'At this many rides a day, no Seoul transit pass is cheaper than paying per ride.';
+    } else if (r.difference === 0) {
+      els.saveLabel.textContent = 'Same price either way';
+      els.saveAmount.textContent = won(0);
+      els.verdict.textContent = 'Either way costs the same';
+      els.verdictNote.textContent = 'The pass and paying per ride come to the same total for this stay. Take the pass if you would rather stop counting rides.';
     } else {
       els.saveLabel.textContent = 'T-money is cheaper by';
       els.saveAmount.textContent = won(r.savings);
       els.verdict.textContent = 'Pay per ride instead';
-      els.verdictNote.textContent = 'A pass still leaves you paying for some days, and the extra rides do not cover it.';
+      els.verdictNote.textContent = r.plan.tmoneyDays > 0
+        ? 'A pass still leaves you paying for some days, and the extra rides do not cover it.'
+        : 'With the card fee included, the pass costs more than tapping your card for every ride at this ride count.';
     }
 
     // Plan
@@ -192,7 +199,9 @@
     r.plan.segments.forEach(function (seg) { lines.push('· ' + segmentLabel(seg) + ': ' + won(seg.price)); });
     lines.push('Climate Card total: ' + won(r.costs.climate.total) + ' (' + won(r.costs.climate.perDay) + ' a day)');
     lines.push('T-money total: ' + won(r.costs.tmoney.total) + ' (' + won(r.costs.tmoney.perDay) + ' a day)');
-    lines.push(r.verdict === 'pass'
+    lines.push(r.difference === 0 && r.plan.passDays > 0
+      ? 'Same total with the Climate Card or paying per ride'
+      : r.verdict === 'pass'
       ? 'Cheaper with the Climate Card by ' + won(r.savings)
       : 'Cheaper paying per ride by ' + won(r.savings));
     lines.push('Fares checked 16 Dec 2026: subway ' + won(T.SUBWAY_FARE) + ', bus ' + won(T.BUS_FARE) + '. WonBack');

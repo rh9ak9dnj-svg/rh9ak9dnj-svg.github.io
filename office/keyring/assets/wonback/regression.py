@@ -281,6 +281,12 @@ def main():
                         for r in rows_t if max(r["inner"], r["outside"]) > 1)
                 record("C5 %s @320px%s" % (label, " 200%" if text200 else ""), worst <= 1, detail)
 
+        # C6 · 계산기 동률 안내 + 할증 문구 (2026-12-22)
+        check_calculator_tie(page, climate_url, record)
+        markup = fetch_markup(climate_url)
+        note_ok = "add 3%" in (markup or "") and "add 29%" in (markup or "") and "Add 30% to the count" not in (markup or "")
+        record("C6 break-even note", note_ok, "시내버스 3% · 마을버스 29% (옛 'Add 30%' 문구 없음)" if note_ok else "할증 문구가 아직 옛 값입니다")
+
         browser.close()
 
     passed = len([r for r in rows if r["ok"] and not r["check"].startswith("참고")])
@@ -298,6 +304,29 @@ def main():
     print("✓ WonBack 회귀 %d/%d 통과 — 320px 넘침 0px · 텍스트 200%% 넘침 0px · 표 내부 넘침 0px · 환급 경계 5,999,999→%s / 6,000,000→%s · FAQPage 9문항"
           % (passed, total, REFUND_AT_5999999, REFUND_AT_6000000))
     return 0
+
+
+def check_calculator_tie(page, url, record):
+    """동률(같은 금액) 안내 — 5일·2회·시내버스 ₩1,500·이미 T-money 보유 → 5일권 ₩15,000 = rides ₩15,000.
+
+    12-22 전에는 이 동률에서 "T-money is cheaper by ₩0" + "Pay per ride instead" +
+    "A pass still leaves you paying for some days…" 가 뜼고, 복사 문구도 "Cheaper paying per ride by ₩0" 이었다.
+    """
+    page.set_viewport_size({"width": WIDTH + 55, "height": 900})
+    page.goto(url, wait_until="load")
+    page.wait_for_timeout(250)
+    page.fill("#days", "5")
+    page.fill("#trips", "2")
+    page.select_option("#fare", "1500")
+    page.select_option("#climate-card", "mobile")
+    page.select_option("#tmoney-card", "have")
+    page.wait_for_timeout(200)
+    verdict = page.inner_text("#verdict").strip()
+    label = page.inner_text("#save-label").strip()
+    amount = page.inner_text("#save-amount").strip()
+    note = page.inner_text("#verdict-note").strip()
+    ok = verdict == "Either way costs the same" and label == "Same price either way" and amount == "₩0" and "same total" in note
+    record("C6 계산기 동률 안내", ok, "%s · %s %s · %s" % (verdict, label, amount, note[:70]))
 
 
 def check_browser_boundary(page, record):
