@@ -2,8 +2,8 @@
  "schema": 1,
  "id": "doking3",
  "name": "도킹3",
- "round": "R-2026-12-22-1600",
- "issuedAt": "2026-12-22T12:11:10+09:00",
+ "round": "R-2026-12-23-1000",
+ "issuedAt": "2026-12-22T18:43:22+09:00",
  "from": "도킹1",
  "items": [
   {
@@ -11,7 +11,7 @@
    "kind": "rule",
    "title": "회차 시작 확인 — office/agents/doking3.json",
    "body": "round_sync.py 로 인박스를 확인하고 beat·ack 를 남긴 뒤 작업한다.",
-   "due": "17:00",
+   "due": "11:00",
    "state": "open"
   },
   {
@@ -60,11 +60,11 @@
    "origin": "rq-doking3-guide-boost"
   },
   {
-   "id": "T-323",
+   "id": "T-327",
    "kind": "task",
-   "title": "T-318 후속 — dd51ede 48h 수정 카드 반영·제안서 검색어 합 정정 + rq-doking3-guide-boost 승인 시 실행 준비",
-   "body": "T-318 후속. ① 12:01:55 커밋 dd51ede(5호 WonBack climate-card: 동률 안내·할증 문구 정정, 회귀 C6 2검사 신설)가 라이브 반영(transit-app 'Same price either way'·climate-card 'add 3%…29%'·v=1222)은 확인했지만 카드 completed/current에 기록이 없다 — 다음 회차 카드에 완료 기록(수정 전후 수치·회귀 검사 결과 저장 파일 경로 포함)을 남긴다 ② t318-proposal §2.1 '검색어 상위 8개 합 22노출'은 GSC 캡처 8행 합산 23노출(2+7+6+3+2+1+1+1) — 문서·카드 수치를 23으로 정정 ③ rq-doking3-guide-boost 승인 시: 수정 전 `git log -1 -- retainer-floor/guide/index.html` 재확인(도킹2 eb9ef8c 이력)·범위 A(guide 1,200단어+FAQ 5+FAQPage·about 인바운드 링크·CTA 1·외부링크 3·desc 155자)·범위 B(WonBack 홈 첫 문장 검색어·제휴 블록 위치) 실행→배포 확인→GSC URL 검사 색인 요청 1회, 승인 전 수정 0 ④ 12-22~23 GSC 데이터로 12-20 노출 4(익명 3) 이후 회복/이탈 재판정, 페이지 색인 보고서 10/11 갱신 여부 확인 ⑤ 결재 4건 blocked 유지.",
-   "due": "12-22 18:00",
+   "title": "T-323 후속 — 12-23 GSC 12-21~22 데이터 반영 뒤 노출·클릭 재판정 + RapidAPI 11:05 scheduled 재시도 실측 + 0원 품질 개선 1개",
+   "body": "T-323 후속. ① 12-23 12:30 이후 GSC 재조회 — 12-21~22 데이터가 반영됐으면 12-19 재크롤 이후 첫 3일 노출·클릭 회복/이탈을 판정(12-20 0클릭·4노출 기준)하고, 페이지 색인 보고서가 10/11로 갱신됐는지도 실측 ② RapidAPI 12-23 11:05 scheduled Health check가 12-22 추가한 Http.get 1회 재시도로 통과하는지 실측(12-22 11:05 502 실패 → 12:11 수동 Success 24,049ms·Test 38%)하고 Test 배지 추이 기록 ③ 0원 품질 개선 1개 — 무료 인스턴스 콜드 스타트 502를 유료 업그레이드 없이 줄일 수단 1개를 추가 제안(스케줄 간격·엔드포인트·Assert 60초 승계 범위 확인 등) ④ rq-doking3-guide-boost·wfperm 미승인 유지 시 공개 수정 0, 승인 시 범위 A·B 실행(수정 전 git log 재확인) ⑤ 결재 5건 blocked 유지.",
+   "due": "12-23 18:00",
    "state": "open"
   }
  ]
