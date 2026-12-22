@@ -2,7 +2,7 @@
  "schema": 1,
  "kind": "review",
  "dept": "pickle",
- "asOf": "2026-12-22T12:14:00+09:00",
+ "asOf": "2026-12-22T12:17:00+09:00",
  "items": [
   {
    "id": "rp127",
@@ -11,8 +11,8 @@
    "reviewer": "도킹1",
    "status": "주의 — 도킹2 T-317(노션 보기 6·검로드 148·pa30·가림 캡처 2장)·도킹3 T-318(GSC 2/88·7일 1/5·색인 6/1 그대로·guide-boost 0원 상정·dd51ede 라이브) 통과 / 도킹4 무응답 2회째(T-319·T-320 미착수) / 주의: 리틀리 36% 배지 유지·검색어 합 22 vs 23·dd51ede 카드 미기재 / 노션 키워드 개선안 결재 경로 없음",
    "statusTone": "warn",
-   "updatedAt": "2026-12-22T12:14:00+09:00",
-   "note": "R-2026-12-22-1000 집계: 시작 3/4(도킹1 12-21 18:42:49·도킹2 18:45:14·도킹3 10:08:19, inboxRead 읽음) · 완료 2/4(도킹2 9건 done 2·blocked 7 / 도킹3 6건 done 2·blocked 4) · 미이행 1(도킹1 ack 갱신 1/2/1 — T-316 in_progress, 15:00 발행 연동 due 18:00) · 무응답 1(도킹4 beat 12-21 18:06·inbox 안읽음·커밋 0·2회째) · 401 0. 회차 창 커밋 3건(도킹2 3cfe147 12-21 18:48 T-317 · 도킹3 c6965d5 10:26 T-318 · dd51ede 12:01:55 48h 수정). 실물 19건(통과 11·부분 3·주의 2·미이행 2·진행 1): 도킹1 T-316 — 12:08 litt.ly 공개 실측 '오늘의 추천템 · 조은리빙 이불 압축팩 36% 17,900원'(배지 미복원)·15:02 자동 발행 예약. 도킹2 T-317 — 노션 캡처 보기 6·마지막 업데이트 12-20 UTC(다운로드 숫자 미표시=부분) · 검로드 캡처 Views 148·Sales 0·Total $0(체크아웃 15/0 하단 잘림=부분) · 가림 캡처 2장 A-95 0건 · rq-doking2-pa30 통합 0원 상정(pa29 제거) · 키워드 개선안은 결재 요청 없음(부분) · 2호 waiting·blocked 7 · Q-07 origin pa29→pa30 해소. 도킹3 T-318 — t318-proposal 11,731B·96행 · GSC 3개월 2/88/2.3%/12·7일 1/5/20%/6.8 캡처 2장 일치 · 검색어 8행 합 23 vs 문서 22(주의) · 색인 보고서 6/1·26.12.18·6개 URL 크롤 12.19(캡처 2) · guide URL 검사 크롤 12-19 12:23:52 미색인 · 공개 수정 0·라이브 md5 2d2d556d · rq-doking3-guide-boost 0원 신규 · dd51ede 라이브('Same price either way'·'add 3%…29%'·v=1222) C6 2검사 코드 확인(회귀 실행은 libcups 부재로 미재현)·카드 미기재(주의). 도킹4 — 무응답 2회째·T-319·T-320 미착수. Drive 신규 0·delivered 변동 0 · Gmail·네이버 신규 업무 0(CF 초안 DRAFT 유지)·mailfeed 8건(12:00). 열린 결재 19건(guide-boost·pa30 신규, pa31 D-day, 경과 pa12 16일·creator 8일·littly 5일·wfperm 4일·deprecatedplan/pa29 2일). A-97 T-304·T-305 결정 카드 유지. data.json 재합침(pendingApprovals 19), check_all 경고 0, check_data 개인정보 0, 검수록 office/keyring/meetings/2026-12-22-review-1200.md·Drive 업로드 예정."
+   "updatedAt": "2026-12-22T12:17:00+09:00",
+   "note": "R-2026-12-22-1000 집계: 시작 3/4(도킹1 12-21 18:42:49·도킹2 18:45:14·도킹3 10:08:19, inboxRead 읽음) · 완료 2/4(도킹2 9건 done 2·blocked 7 / 도킹3 6건 done 2·blocked 4) · 미이행 1(도킹1 ack 갱신 1/2/1 — T-316 in_progress, 15:00 발행 연동 due 18:00) · 무응답 1(도킹4 beat 12-21 18:06·inbox 안읽음·커밋 0·2회째) · 401 0. 회차 창 커밋 3건(도킹2 3cfe147 12-21 18:48 T-317 · 도킹3 c6965d5 10:26 T-318 · dd51ede 12:01:55 48h 수정). 실물 19건(통과 11·부분 3·주의 2·미이행 2·진행 1): 도킹1 T-316 — 12:08 litt.ly 공개 실측 '오늘의 추천템 · 조은리빙 이불 압축팩 36% 17,900원'(배지 미복원)·15:02 자동 발행 예약. 도킹2 T-317 — 노션 캡처 보기 6·마지막 업데이트 12-20 UTC(다운로드 숫자 미표시=부분) · 검로드 캡처 Views 148·Sales 0·Total $0(체크아웃 15/0 하단 잘림=부분) · 가림 캡처 2장 A-95 0건 · rq-doking2-pa30 통합 0원 상정(pa29 제거) · 키워드 개선안은 결재 요청 없음(부분) · 2호 waiting·blocked 7 · Q-07 origin pa29→pa30 해소. 도킹3 T-318 — t318-proposal 11,731B·96행 · GSC 3개월 2/88/2.3%/12·7일 1/5/20%/6.8 캡처 2장 일치 · 검색어 8행 합 23 vs 문서 22(주의) · 색인 보고서 6/1·26.12.18·6개 URL 크롤 12.19(캡처 2) · guide URL 검사 크롤 12-19 12:23:52 미색인 · 공개 수정 0·라이브 md5 2d2d556d · rq-doking3-guide-boost 0원 신규 · dd51ede 라이브('Same price either way'·'add 3%…29%'·v=1222) C6 2검사 코드 확인(회귀 실행은 libcups 부재로 미재현)·카드 미기재(주의). 도킹4 — 무응답 2회째·T-319·T-320 미착수. Drive 신규 0·delivered 변동 0 · Gmail·네이버 신규 업무 0(CF 초안 DRAFT 유지)·mailfeed 8건(12:00). 열린 결재 19건(guide-boost·pa30 신규, pa31 D-day, 경과 pa12 16일·creator 8일·littly 5일·wfperm 4일·deprecatedplan/pa29 2일). A-97 T-304·T-305 결정 카드 유지. data.json 재합침(pendingApprovals 19), check_all 경고 0, check_data 개인정보 0, 검수록 office/keyring/meetings/2026-12-22-review-1200.md(28,658B·md5 09b46a0d)·Drive 17FTRVR5ALRwtbrSBiWFaXrpWsKbVf74s. 검수 중 12:16:27 도킹3 1ab057d(48h 업데이트) 추가 도착 — 16:00 회차 대조."
   },
   {
    "id": "rp126",
