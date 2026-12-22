@@ -1,0 +1,17 @@
+{
+ "schema": 1,
+ "kind": "completed-archive",
+ "id": "doking3",
+ "note": "카드 completed 상한(12건) 때문에 12-22 10시 회차에서 내린 기록. 카드에서 지워도 근거는 남긴다. (12-22 10시 회차에서 1건 이관 — T-288)",
+ "items": [
+  {
+   "at": "12-18 20:14",
+   "title": "T-288 A-91 정합 — 5호 WonBack AdSense 결재 요청 rq-doking3-adsense 신설, note 와 requests 일치",
+   "note": "카드 5호 note 와 상시 note 의 '결재 대기: 5호 AdSense' 에 대응하는 요청이 requests 에 없던 문제(A-91). 공개 페이지 변경이라 새 id rq-doking3-adsense 로 요청 추가: ① AdSense 승인 상태 확인 ② 승인 시 ads.txt pub ID 교체·광고 스크립트 삽입 승인 ③ 미신청이면 AdSense 신청 여부. 12-18 라이브 실측 adsbygoogle 0개·ads.txt 주석만·분석 코드 0개. 결정 붙은 id 재사용 없음(A-96), 총 requests 5건(≤ 8).",
+   "evidence": [
+    "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/ads.txt",
+    "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/agents/doking3.json"
+   ]
+  }
+ ]
+}

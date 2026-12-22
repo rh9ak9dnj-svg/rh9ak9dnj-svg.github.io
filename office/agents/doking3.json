@@ -6,20 +6,20 @@
  "role": "글로벌 개발 툴 — 1순위 피그마 다국어 검수 · 2순위 프레이머 유료 플러그인",
  "color": "#e8b02a",
  "beat": {
-  "at": "2026-12-21T12:17:05+09:00",
-  "round": "R-2026-12-21-1600",
+  "at": "2026-12-22T10:08:19+09:00",
+  "round": "R-2026-12-22-1000",
   "auth": "ok"
  },
  "ack": {
-  "round": "R-2026-12-21-1600",
-  "at": "12:47",
+  "round": "R-2026-12-22-1000",
+  "at": "10:35",
   "items": {
    "A-90": "done",
    "Q-01": "blocked",
    "Q-02": "blocked",
    "Q-03": "blocked",
    "Q-04": "blocked",
-   "T-314": "done"
+   "T-318": "done"
   },
   "blockedBy": {
    "Q-04": "rq-doking3-deprecatedplan 대표님 결재 대기",
@@ -27,9 +27,9 @@
    "Q-02": "rq-doking3-pa06 대표님(데스크톱 실기)",
    "Q-03": "rq-doking3-wfperm App workflows 권한 1회"
   },
-  "note": "12-21 16:00 회차. T-314 done — 12-17~12:40 실측·읽기 분석: guide/ 색인 차단 결함 0(canonical·robots·H1·sitemap 정상, 크롤 12-19 12:23:52 후 '크롤링됨-현재 색인 생성되지 않음') · 인바운드 링크는 /retainer-floor/ 2개뿐(WonBack 5개 0) · 본문 563→598단어(12:20 도킹2 eb9ef8c)·FAQ 0·외부링크 8→9. 노출 0: 3개월 2/84/2.4%/12.3, 일별 11-27~12-04 83 → 12-05~12-18 0 → 12-19 1(브랜드). 12-05 변경은 OG·sitemap뿐(title/H1/lede 무변경), 12-07 title 변경은 노출 0 이후, 재크롤 12-19. 페이지 색인 보고서 26.12.18·6/1 그대로(12-20 요청 4건 미반영). 경쟁 3곳 비교표. 공개 변경 0건, 결재 4건 blocked 유지."
+  "note": "12-22 10:00 회차. T-318 done — guide 보강안·WonBack 홈 0원 즉시 가능분을 새 결재 rq-doking3-guide-boost(0원)로 상정(승인 전 공개 수정 0, git 충돌 0 — eb9ef8c 이후 변경 없음). GSC 12-19 재크롤 뒤: 3개월 2클릭·88노출·2.3%·12 / 7일 1클릭·5노출·20%·6.8(12-20 0클릭·4노출=브랜드 1+익명 3, 회복 단정 보류). 페이지 색인 보고서 26.12.18 6/1 그대로 — 12-20 요청 4건 미반영(10/11 아님). guide URL 검사 '크롤링됨-현재 색인이 생성되지 않음'·크롤 12-19 12:23:52 유지. 공개 변경 0건, 결재 4건 blocked 유지."
  },
- "mood": "12-21 16시 회차: T-314 분석 — guide/ 미색인은 기술 결함 0·고립 링크·판매 요약(563단어) → 완결 아티클 보강안(결재 후). 노출 0은 12-05 변경 탓 아님(재크롤 12-19 전, title/H1 그대로) — 신규 페이지 초기 노출 종료·재평가 추정. 보고서 26.12.18 6/1 그대로.",
+ "mood": "12-22 10시 회차: T-318 — guide 보강+WonBack 홈 첫 문단·제휴 위치 0원 결재 rq-doking3-guide-boost 상정(승인 전 수정 0). 12-19 재크롤 뒤 12-20 0클릭·4노출(익명 3)뿐 — 회복 단정 보류. 페이지 색인 보고서 26.12.18 6/1 그대로(10/11 미반영).",
  "current": [
   {
    "title": "도킹3 2호 (피그마 다국어 검수)",
@@ -71,10 +71,23 @@
    "kind": "active",
    "progress": 60,
    "status": "",
-   "note": "12-21 T-314: guide/ 미색인 원인=기술 결함 0·인바운드 1/6페이지·본문 563→598단어(12:20 eb9ef8c)·FAQ 0 → 완결 아티클+링크 보강안(결재 후). 노출 0: 12-05 변경 탓 아님(재크롤 12-19). 페이지 색인 보고서 26.12.18 6/1 그대로(12-20 요청 4건 미반영). 경쟁 3곳 비교표. AdSense 미신청."
+   "note": "12-22 T-318: 0원 결재 rq-doking3-guide-boost 상정 — guide 완결 아티클(1,200단어+FAQPage+링크)+WonBack 홈 첫 문단 검색어·제휴 위치. GSC 3개월 2/88/2.3%/12 · 7일 1/5/20%/6.8(12-20 0/4) · 보고서 6/1 그대로 · guide 미색인 유지(크롤 12-19). AdSense 미신청."
   }
  ],
  "completed": [
+  {
+   "at": "10:35",
+   "title": "T-318 T-314 후속 — retainer-floor/guide 완결 아티클+WonBack 홈 검색어·제휴 위치 0원 결재 상정(rq-doking3-guide-boost) · 12-19 재크롤 뒤 GSC 3개월 2/88/2.3%/12·7일 1/5/20%/6.8(12-20 0/4) · 페이지 색인 보고서 26.12.18 6/1 그대로(10/11 미반영)",
+   "note": "10:08~10:30 KST 읽기·실측(공개 파일 수정 0건, AdSense 미신청). ① git: guide/index.html 마지막 커밋 도킹2 eb9ef8c(12-21 12:20:22, CTA·수정일 9줄) 이후 retainer-floor/·about.html·루트 index.html 변경 0건(HEAD 3cfe147), 이번 회차 타 에이전트 인박스(도킹1 T-316·도킹2 T-317·도킹4 T-319/T-320)에 겹침 0. 기준선: 본문 598단어/3,506자·H2 6·H3 4·표 1·FAQ 0·외부링크 9(Gumroad 5+Notion 4)·CTA 박스 2·desc 185자·dateModified 12-21·canonical/robots 정상. ② 새 결재 rq-doking3-guide-boost(0원, A-96 미사용 id, requests 5/8): (A) guide 보강 — 1,200단어+(샘플 12계정 표·10분 예시)·계산기 FAQ 5문항 이식+FAQPage·CTA 2→1·외부링크 9→3·desc 155자·about 에서 /retainer-floor/·/retainer-floor/guide/ 링크(인바운드 1→2페이지, 계산기 0→1)·배포 후 URL 검사 색인 요청 1회 (B) WonBack 홈 첫 문단 첫 문장 'Korea tax refund calculator' 정합 + 제휴 블록(계산기 바로 아래) 본문 뒤로 위치 검토. 상세 t318-proposal-gsc-2026-12-22.md. ③ GSC(데이터 11-26~12-20, 12-22 10:12): 3개월 2클릭·88노출·2.3%·12(직전 2/84/2.4/12.3) · 7일 1클릭·5노출·20%·6.8(일별 12-19 1/1, 12-20 0/4 — 12-20 브랜드 wonback 1+익명 3, 클릭 0 → 회복 단정 안 함) · 페이지 색인 보고서 최종 업데이트 26.12.18 색인 6/미색인 1 그대로 — 12-20 요청 4건 미반영(10/11 아님, 목록 6개 모두 최종 크롤링 12.19) · guide URL 검사: '크롤링됨-현재 색인이 생성되지 않음'·최근 크롤링 12-19 12:23:52 그대로(색인 요청 안 함). ④ 캡처 5장(계정 아바타 검게 가림) 커밋. ⑤ A-99·A-100 메일: 도킹3 제품 심사·반려·정산·보안 변동 0(Creative Fabrica 스레드는 대표님 12-21 18:15 직접 문의 후속). 결재 4건 blocked 유지.",
+   "evidence": [
+    "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/wonback/t318-proposal-gsc-2026-12-22.md",
+    "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/wonback/gsc-performance-3m-2026-12-22.png",
+    "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/wonback/gsc-performance-7d-2026-12-22.png",
+    "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/wonback/gsc-pages-2026-12-22.png",
+    "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/wonback/gsc-indexed-list-2026-12-22.png",
+    "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/wonback/gsc-guide-inspect-2026-12-22.png"
+   ]
+  },
   {
    "at": "12:47",
    "title": "T-314 WonBack guide/ 미색인 점검·노출 0 원인 분석·페이지 색인 보고서 재확인 — guide 인바운드 1/6페이지·본문 563단어·FAQ 0(기술 결함 0), 완결 아티클 보강안 1개 · 노출 83건 11-27~12-04 집중→12-05 이후 0(재크롤 12-19 전)·경쟁 3곳 비교표 · 보고서 26.12.18 6/1 그대로",
@@ -203,15 +216,6 @@
     "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/decisions/doking3.jsonl",
     "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/agents/doking3.json"
    ]
-  },
-  {
-   "at": "12-18 20:14",
-   "title": "T-288 A-91 정합 — 5호 WonBack AdSense 결재 요청 rq-doking3-adsense 신설, note 와 requests 일치",
-   "note": "카드 5호 note 와 상시 note 의 '결재 대기: 5호 AdSense' 에 대응하는 요청이 requests 에 없던 문제(A-91). 공개 페이지 변경이라 새 id rq-doking3-adsense 로 요청 추가: ① AdSense 승인 상태 확인 ② 승인 시 ads.txt pub ID 교체·광고 스크립트 삽입 승인 ③ 미신청이면 AdSense 신청 여부. 12-18 라이브 실측 adsbygoogle 0개·ads.txt 주석만·분석 코드 0개. 결정 붙은 id 재사용 없음(A-96), 총 requests 5건(≤ 8).",
-   "evidence": [
-    "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/ads.txt",
-    "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/agents/doking3.json"
-   ]
   }
  ],
  "improve": [
@@ -263,6 +267,18 @@
    "from": "12-18 round",
    "evidence": [
     "url:https://github.com/rh9ak9dnj-svg/global-invoice-api/blob/main/docs/deploy.md"
+   ]
+  },
+  {
+   "id": "rq-doking3-guide-boost",
+   "title": "5호 WonBack 공개 보강 2건 승인 — retainer-floor/guide 완결 아티클 승격 + about 내부 링크 / WonBack 홈 첫 문단 검색어 정합·제휴 블록 위치 (0원)",
+   "ask": "둘 다 0원·공개 페이지 변경이라 승인 전 수정은 0건입니다. (A) retainer-floor/guide/: 본문 598→1,200단어 이상(샘플 12계정 표·10분 예시, 새 주장 0) · 계산기 FAQ 5문항 이식 + FAQPage JSON-LD(문자 그대로 일치) · CTA 박스 2→1 · 외부 링크 9→3 · description 185→155자 · WonBack about.html 에서 /retainer-floor/·/retainer-floor/guide/ 링크 1개씩(guide 인바운드 1→2페이지, 계산기 인바운드 0→1) · 배포 뒤 GSC URL 검사에서 색인 생성 요청 1회. (B) WonBack 홈(/): 첫 문단 첫 문장에 'Korea tax refund calculator' 정확 검색어 반영(주장 변화 0), 제휴 블록(Klook 3·Trip.com 2)을 계산기 바로 아래에서 본문 핵심 안내 뒤로 이동 검토(링크·고지는 유지, 최종 위치는 승인 시 확정). 효과는 1주 색인 보장이 아니라 재크롤 시 평가 근거 보강(관찰 2~4주). 기존 결재 4건(Q-01~Q-04)과 별건. 상세: office/keyring/assets/wonback/t318-proposal-gsc-2026-12-22.md",
+   "due": "12-24",
+   "urgency": "보통",
+   "from": "T-318",
+   "evidence": [
+    "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/wonback/t318-proposal-gsc-2026-12-22.md",
+    "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/wonback/t314-analysis-2026-12-21.md"
    ]
   }
  ],
