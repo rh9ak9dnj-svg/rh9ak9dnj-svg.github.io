@@ -1,0 +1,28 @@
+{
+ "schema": 1,
+ "kind": "agent-archive",
+ "agent": "doking4",
+ "movedAt": "2026-12-22T12:30:00+09:00",
+ "note": "12-22 12:30 회차(R-2026-12-22-1600) 갱신 때 completed 상한(12)·delivered 상한(20)을 넘은 항목을 원문 그대로 옮겨 두었다. completed 1건(12-19 18:35), delivered 1건(12-21 12:25 evidence_2026-12-21/kdp_orders_table_5books_0_2026-12-21.png). 화면은 읽지 않는다.",
+ "completed": [
+  {
+   "at": "12-19 18:35",
+   "title": "12-19 48h 회차 — Amazon 검색 밀도 실측·제목부제 판단(4호 유지·6호 재출간 후보)·KDP 5권 Live·OGQ 11일째·CF 만족도 메일",
+   "note": "kakuro extra large print 795건: 4호 유기 1번째($12.99, Previously viewed 표시—참고값). cut and paste… 6,000+건: 6호 1페이지 0건. 밀도: seniors 13/15·low vision 10/15·easy-to-read 10/15·8.5x11 10/15 vs 4호 0(제목 92 vs 145자); scissor skills 11/16·preschool 13/16·workbook 7/16 vs 6호 0(180 vs 149자). 판단: 4호 유지(12-24 재측정)·6호 0원 키워드 보완 후 재출간 후보 pa30. Bookshelf 5권 Live·시리즈 Live. OGQ 판매0·심사중1(11일)·반려0. CF 12-19 14:01 만족도 조사 메일만, 결과 0. 검증기 28·60·OK·OK·밴드 10/10.",
+   "evidence": [
+    "drive:1JtTf34C2stBU4sOt3BP4hvW_2b4T5ygC",
+    "drive:1aL_-3CS5EeC9Z9zONIdxdzi1cE-_PUZq",
+    "drive:1kPO6LnPlhuM7c_fm2Lg5NUHjAS_H2Jdg",
+    "data:office/keyring/assets/kdp/KDP_제목부제_개정판_검토_2026-12-19.md"
+   ]
+  }
+ ],
+ "delivered": [
+  {
+   "at": "12-21 12:25",
+   "drive": "evidence_2026-12-21/kdp_orders_table_5books_0_2026-12-21.png",
+   "bytes": 83536,
+   "id": "1-YKalC-J_Dfl7lUUCb6nSnIVI3I52PeK"
+  }
+ ]
+}
