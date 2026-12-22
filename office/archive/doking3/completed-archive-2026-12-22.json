@@ -2,7 +2,7 @@
  "schema": 1,
  "kind": "completed-archive",
  "id": "doking3",
- "note": "카드 completed 상한(12건) 때문에 12-22 10시 회차에서 내린 기록. 카드에서 지워도 근거는 남긴다. (12-22 10시 회차에서 1건 이관 — T-288) 12-22 오후 48h 회차에서 1건 추가 이관(T-286).",
+ "note": "카드 completed 상한(12건) 때문에 12-22 10시 회차에서 내린 기록. 카드에서 지워도 근거는 남긴다. (12-22 10시 회차에서 1건 이관 — T-288) 12-22 오후 48h 회차에서 1건 추가 이관(T-286). 12-22 16시 회차(T-323)에서 1건 추가 이관(T-287).",
  "items": [
   {
    "at": "12-18 20:14",
@@ -21,6 +21,18 @@
     "commit:924caec",
     "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/decisions/doking3.jsonl",
     "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/agents/doking3.json"
+   ]
+  },
+  {
+   "at": "12-19 11:18",
+   "title": "T-287 T-277 후속 — 12-19 11:05 scheduled Health check Successful 13,510ms · 공개 Test 44%→42%",
+   "note": "12-19 11:16~11:17 KST Studio·공개 리스팅 실측. ① 12-19 11:05 scheduled Health check Successful 13,510ms(Http.get 13,509.70ms 200 OK, Assert 0.07ms, 실행 ID testexecution_530c272d-4a7d-4481-8c16-711bc3586f41) — 12-18 60초 타임아웃 설정 뒤 첫 scheduled, 이전 6회 scheduled 전부 Failed 15,0xx ms. ② Hub Listing Health Check Status SUCCESS, 마지막 실행 2026. 12. 19. 오전 11:05:06. ③ 공개 리스팅 8.8 Popularity·100% Service Level·810ms Latency·42% Test(12-18 44% → -2%p)·평점 0·구독자 1, 플랜 $0.00 BASIC/$0.00 BASIC Deprecated/$29.00 PRO 그대로. ④ 캡처 4장은 헤더·Provider 사이드바 크롭(A-95), 증거 md rapidapi-healthcheck-evidence-2026-12-19.md. 공개 변경 2건(rq-doking3-deprecatedplan) 미실행 유지.",
+   "evidence": [
+    "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/invoice-api/rapidapi-healthcheck-evidence-2026-12-19.md",
+    "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/invoice-api/rapidapi-healthcheck-results-2026-12-19.png",
+    "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/invoice-api/rapidapi-healthcheck-exec-report-2026-12-19.png",
+    "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/invoice-api/rapidapi-hublisting-healthcheck-success-2026-12-19.png",
+    "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/invoice-api/rapidapi-public-listing-metrics-plans-2026-12-19.png"
    ]
   }
  ]
