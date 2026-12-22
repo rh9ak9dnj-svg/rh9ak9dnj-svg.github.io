@@ -6,7 +6,7 @@
  "role": "글로벌 개발 툴 — 1순위 피그마 다국어 검수 · 2순위 프레이머 유료 플러그인",
  "color": "#e8b02a",
  "beat": {
-  "at": "2026-12-22T10:08:19+09:00",
+  "at": "2026-12-22T11:44:44+09:00",
   "round": "R-2026-12-22-1000",
   "auth": "ok"
  },
@@ -50,31 +50,45 @@
    "kind": "active",
    "progress": 90,
    "status": "",
-   "note": "12-20 48h: 모바일 11개 URL×5폭 가로 넘침 0px(전 375px 58~177px)·랜딩 예시 JSON 실물 일치·통과 체크 message null·VAT GR/UK 별칭(ff9b384)·pytest 316. RapidAPI Test 42%·Health SUCCESS. keepalive·Deprecated 승인 대기."
+   "note": "12-22 48h: RapidAPI Healthcheck 11:05 scheduled 2회 중 1회 502(716ms·x-render-routing no-deploy) 실패 → 테스트 플로우 Http.get 재시도(apiResponse2) 추가 · 12:11 콜드 수동 502 551ms→200 23,496ms Success 24,049ms · Health SUCCESS · Test 35→38% · pytest 316."
   },
   {
    "title": "도킹3 1호 (VS코드 스니펫)",
    "kind": "active",
    "progress": 70,
    "status": "",
-   "note": "12-20 실측: 내려받기 143(12-18 140)·설치 10(9)·ratingcount 0·v0.3.3, 순위 2/50·1/50·4/50 그대로, 148/148·클레임 27. v0.3.4 업로드 경로 결재 대기 — 12-23~12-30 판정 유지."
+   "note": "12-22 실측: 내려받기 143·설치 10·updateCount 5·v0.3.3(12-07)·평점 0 · 148/148·클레임 27 · 검색순위 측정 불가(Marketplace extensionquery TF246018 timeout) · v0.3.4 업로드 결재 대기 — 12-23~12-30 정리 판정 구간."
   },
   {
    "title": "도킹3 상시 (48시간 주기 제품 퀄리티 업데이트)",
    "kind": "routine",
    "progress": null,
    "status": "",
-   "note": "12-20 48h 회차 완료(11:43~12:01): 3호 모바일 넘침 0·예시 JSON·message null·GR/UK 별칭, WonBack 복사 날짜·서브페이지 meta 160자. 다음 회차 12-22. 결재 대기 4건 그대로."
+   "note": "12-22 48h 회차 완료(11:43~12:20): 3호 헬스체크 502→재시도(콜드 Success 24,049ms)·Health SUCCESS·Test 38%, 5호 할증·동률 문구(dd51ede)·회귀 14/14. 다음 12-24. 결재 5건 대기."
   },
   {
    "title": "도킹3 5호 (WonBack 달러 애드센스 웹툴)",
    "kind": "active",
    "progress": 60,
    "status": "",
-   "note": "12-22 T-318: 0원 결재 rq-doking3-guide-boost 상정 — guide 완결 아티클(1,200단어+FAQPage+링크)+WonBack 홈 첫 문단 검색어·제휴 위치. GSC 3개월 2/88/2.3%/12 · 7일 1/5/20%/6.8(12-20 0/4) · 보고서 6/1 그대로 · guide 미색인 유지(크롤 12-19). AdSense 미신청."
+   "note": "12-22 48h: climate-card '시내버스 30%'→3%·마을버스 29% 정정 · 계산기 동률(₩0)에서 'T-money is cheaper by ₩0'→'Either way costs the same'·복사문구 수정(dd51ede) · 회귀 C6 신설 14/14 라이브 · AdSense 미신청 · rq-doking3-guide-boost 결재 대기."
   }
  ],
  "completed": [
+  {
+   "at": "12:20",
+   "title": "12-22 48시간 퀄리티 업데이트 — 3호 RapidAPI Health check 502(콜드 웨이크) 실패 → 테스트 플로우 1회 재시도·콜드 검증 Success 24,049ms · 5호 climate-card 할증 문구 30%→3%/29%·동률 안내 수정(dd51ede) · 회귀 C6 2검사(14/14)",
+   "note": "11:44~12:20 KST. ① 3호: 12-22 11:05 scheduled 두 번 중 하나 Failed 716ms — Http.get 714.35ms 502 Bad Gateway(x-render-routing: no-deploy, date 02:05:00 GMT). 11:46 직접 실측 첫 /health 502 0.29초(223,038B) → 다음 /demo 200 22.05초. 공개 Test 42%(12-20)→35%(8/23 — 12-08 성공 3건 창 이탈+오늘 성공 1·실패 1), Hub Listing Health FAILURE(11:05:01). 수정: 테스트 플로우 Http.get /health(apiResponse) → Http.get /health(apiResponse2, timeout 60초 승계) → Assert apiResponse2.status==200. 12:11 콜드 수동 실행: 1차 502 550.74ms → 2차 200 23,496.15ms → Success 24,049ms(ID testexecution_2778d90f-1eb7-4e13-882e-3672ceecb5d1). Health SUCCESS(12:11:30)·Test 38%(9/24). ② 5호(커밋 dd51ede): climate-card 'Add 30% to the count … bus at ₩1,500' → 시내버스 3%·마을버스 29%(1550/1500=+3.3%, 1550/1200=+29%). 동률(5일·2회·버스 ₩1,500·내 T-money: ₩15,000=₩15,000)에서 'T-money is cheaper by ₩0'·'Pay per ride instead'·복사 'Cheaper paying per ride by ₩0' → 'Either way costs the same'·'Same total with the Climate Card or paying per ride'. 카드비로 T-money가 싼 경우(패스만, tmoneyDays 0) 안내 분기. 회귀 C6 2검사 신설(12→14) 라이브 14/14. ③ global-invoice-api 4bed5b6: deploy.md §9.9·README 콜드 12–17초·502 재시도·pytest 316. ④ 1호: 내려받기 143·설치 10·updateCount 5·v0.3.3, 148/148·클레임 27, 순위는 Marketplace extensionquery TF246018 로 측정 불가. 2호 162·클레임 41·zip↔dist 3/3·Polar $19 200, 4호 159·tsc 0·verify·plugin.zip↔dist 일치·공개 3페이지 200·375px 0px, 3호 pytest 316. ⑤ 결재 5건 blocked 유지·공개 리스팅 무변경·공개 Docs 502 안내는 제안만.",
+   "evidence": [
+    "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/invoice-api/rapidapi-healthcheck-evidence-2026-12-22.md",
+    "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/invoice-api/rapidapi-healthcheck-exec-report-2026-12-22-failed502.png",
+    "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/invoice-api/rapidapi-healthcheck-exec-report-2026-12-22-retry-success.png",
+    "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/invoice-api/rapidapi-hublisting-healthcheck-success-2026-12-22.png",
+    "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/invoice-api/rapidapi-public-listing-metrics-plans-2026-12-22.png",
+    "commit:rh9ak9dnj-svg/rh9ak9dnj-svg.github.io@dd51ede",
+    "commit:rh9ak9dnj-svg/global-invoice-api@4bed5b6"
+   ]
+  },
   {
    "at": "10:35",
    "title": "T-318 T-314 후속 — retainer-floor/guide 완결 아티클+WonBack 홈 검색어·제휴 위치 0원 결재 상정(rq-doking3-guide-boost) · 12-19 재크롤 뒤 GSC 3개월 2/88/2.3%/12·7일 1/5/20%/6.8(12-20 0/4) · 페이지 색인 보고서 26.12.18 6/1 그대로(10/11 미반영)",
@@ -205,16 +219,6 @@
     "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/invoice-api/rapidapi-healthcheck-exec-report-2026-12-19.png",
     "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/invoice-api/rapidapi-hublisting-healthcheck-success-2026-12-19.png",
     "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/invoice-api/rapidapi-public-listing-metrics-plans-2026-12-19.png"
-   ]
-  },
-  {
-   "at": "12-18 20:14",
-   "title": "T-286 A-96 — 결정 d-1218-002 붙은 rq-doking3-archive 를 requests 에서 제거, check_all doking3 경고 0",
-   "note": "결정 d-1218-002(12-18 12:56:54, 마스킹 사본 교체)로 동결 파일 마스킹이 끝난 것을 확인(도킹1 924caec: archive/2026-12.json 2152·2162행·data.json 794행 마스킹, check_data 실패 0). 끝난 요청 rq-doking3-archive 를 카드 requests 에서 삭제했다. 이 id 는 새 결재에 다시 쓰지 않는다(A-96). 삭제 뒤 requests 4건 → rq-doking3-adsense 추가로 5건(≤ 8).",
-   "evidence": [
-    "commit:924caec",
-    "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/decisions/doking3.jsonl",
-    "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/agents/doking3.json"
    ]
   }
  ],

@@ -2,7 +2,7 @@
  "schema": 1,
  "kind": "completed-archive",
  "id": "doking3",
- "note": "카드 completed 상한(12건) 때문에 12-22 10시 회차에서 내린 기록. 카드에서 지워도 근거는 남긴다. (12-22 10시 회차에서 1건 이관 — T-288)",
+ "note": "카드 completed 상한(12건) 때문에 12-22 10시 회차에서 내린 기록. 카드에서 지워도 근거는 남긴다. (12-22 10시 회차에서 1건 이관 — T-288) 12-22 오후 48h 회차에서 1건 추가 이관(T-286).",
  "items": [
   {
    "at": "12-18 20:14",
@@ -10,6 +10,16 @@
    "note": "카드 5호 note 와 상시 note 의 '결재 대기: 5호 AdSense' 에 대응하는 요청이 requests 에 없던 문제(A-91). 공개 페이지 변경이라 새 id rq-doking3-adsense 로 요청 추가: ① AdSense 승인 상태 확인 ② 승인 시 ads.txt pub ID 교체·광고 스크립트 삽입 승인 ③ 미신청이면 AdSense 신청 여부. 12-18 라이브 실측 adsbygoogle 0개·ads.txt 주석만·분석 코드 0개. 결정 붙은 id 재사용 없음(A-96), 총 requests 5건(≤ 8).",
    "evidence": [
     "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/ads.txt",
+    "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/agents/doking3.json"
+   ]
+  },
+  {
+   "at": "12-18 20:14",
+   "title": "T-286 A-96 — 결정 d-1218-002 붙은 rq-doking3-archive 를 requests 에서 제거, check_all doking3 경고 0",
+   "note": "결정 d-1218-002(12-18 12:56:54, 마스킹 사본 교체)로 동결 파일 마스킹이 끝난 것을 확인(도킹1 924caec: archive/2026-12.json 2152·2162행·data.json 794행 마스킹, check_data 실패 0). 끝난 요청 rq-doking3-archive 를 카드 requests 에서 삭제했다. 이 id 는 새 결재에 다시 쓰지 않는다(A-96). 삭제 뒤 requests 4건 → rq-doking3-adsense 추가로 5건(≤ 8).",
+   "evidence": [
+    "commit:924caec",
+    "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/decisions/doking3.jsonl",
     "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/agents/doking3.json"
    ]
   }
