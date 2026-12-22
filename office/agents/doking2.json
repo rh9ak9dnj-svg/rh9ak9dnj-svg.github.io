@@ -6,13 +6,13 @@
  "role": "해외 디지털 상품 · B2B 데이터 수집",
  "color": "#ea7a18",
  "beat": {
-  "at": "2026-12-21T18:45:14+09:00",
-  "round": "R-2026-12-22-1000",
+  "at": "2026-12-22T12:20:54+09:00",
+  "round": "R-2026-12-22-1600",
   "auth": "ok"
  },
  "ack": {
-  "round": "R-2026-12-22-1000",
-  "at": "18:50",
+  "round": "R-2026-12-22-1600",
+  "at": "12:23",
   "items": {
    "A-90": "done",
    "Q-01": "blocked",
@@ -22,10 +22,10 @@
    "Q-05": "blocked",
    "Q-06": "blocked",
    "Q-07": "blocked",
-   "T-317": "done"
+   "T-322": "done"
   }
  },
- "mood": "T-317 완료(노션 7호 12-20 UTC 보기 6·키워드 개선안, 검로드 pa30 통합 결재 상정, 크티 453·가림 캡처 2장 반영)",
+ "mood": "T-322 완료(노션 7호 키워드 개선안 rq-doking2-pa31 결재 상정, 가림 캡처 3장 숫자 보완: 노션 다운0·검로드 체크아웃 15/0·크티 442)",
  "current": [
   {
    "title": "도킹2 1호 (프롬프트베이스)",
@@ -39,7 +39,7 @@
    "kind": "waiting",
    "progress": null,
    "status": "",
-   "note": "7종 게시 · 'Freelancer Cash Flow OS' 3위/95 유지 · 'freelancer invoice template' 미노출(무료 6/9·제목 직접매칭 부재) · 12-20 UTC 보기 6(+1)·다운로드 0(7호 3보기·0) · 키워드 개선안 준비(결재 후 수정)"
+   "note": "7종 게시 · 'Freelancer Cash Flow OS' 3위/95 유지 · 'freelancer invoice template' 미노출 · 12-20 UTC 보기 6·다운로드 0(7호 3/0) · 키워드 개선안 rq-doking2-pa31 결재 상정(승인 전 저장 0)"
   },
   {
    "title": "도킹2 3호 (Apify 데이터 수집)",
@@ -74,7 +74,7 @@
    "kind": "active",
    "progress": 80,
    "status": "",
-   "note": "크몽 38건 판매중·#871594 승인 대기 · 크티 36종 판매중·최근 30일 조회 453(+1, +1194.3%)·36호 9·post/3 2·매출 0"
+   "note": "크몽 38건 판매중·#871594 승인 대기 · 크티 36종 판매중·최근 30일 조회 442회(+522.5%, 전일 453→롤링 변동)·매출 0"
   },
   {
    "title": "도킹2 8호 (LaunchLint 브라우저 확장)",
@@ -85,6 +85,11 @@
   }
  ],
  "completed": [
+  {
+   "at": "12-22 12:23",
+   "title": "T-322 완료 — 노션 7호 키워드 결재(rq-doking2-pa31) 상정 및 숫자 보완 가림 캡처 3장 커밋",
+   "note": "① 노션 7호 키워드 개선안(부제/설명 첫 줄·태그에 'freelancer invoice template, invoice tracker' 보강)을 새 0원 결재 요청 rq-doking2-pa31로 상정(승인 전 저장·변경 0). ② 검수 지적 숫자 보완 가림 캡처 3장 repo 커밋(A-95·A-98 계정·이메일 0건 육안 검증): office/keyring/assets/notion/notion-analytics-table-1220utc-masked-2026-12-22.png(12-20 UTC 상위 5종 보기 3/0/0/1/0 · 다운로드 전부 0 명시), office/keyring/assets/gumroad/gumroad-checkout-funnel-1221-masked-2026-12-22.png(2026.11.21~12.21 UTC Checkout funnel 10개 상품 합 15 Opened / 0 Bought / 100% Drop-off + Referrer), office/keyring/assets/ctee/ctee-dashboard-1222-masked-2026-12-22.png(12-22 12:22 실측 최근 30일 조회 442회·+522.5%·매출 0·팔로워 0, 전일 453→롤링 30일 변동). ③ rq-doking2-pa30은 미승인 유지(저장 0). ④ 12-23 48h 업데이트 전후 비교 준비 및 Q-01~Q-07 blocked 유지."
+  },
   {
    "at": "12-21 18:50",
    "title": "T-317 완료 — 노션 7호 12-20 UTC 유입·키워드 개선안, 검로드 pa30 통합 결재 상정, 크티 453·가림 캡처 2장",
@@ -139,11 +144,6 @@
    "at": "12-18 18:47",
    "title": "T-283 노션 7호 마켓 12-18 편집 프리뷰 재생성 및 재제출(12-19 04:26 도구 오류로 반려 → T-293 대체)",
    "note": "12-18 16:15 게시 승인 후 18:47 재생성·재제출했으나, 12-19 04:26 Notion 스크린샷 도구 오류로 메인 스크린샷 미로드 반려(1a28a9f100e77405). 12-19 12:15 재생성 1회로 새 커버·제목 정상 로드 확인(notion-7-edit-regen-masked-2026-12-19.png) 및 재제출 완료, '미리보기 추가' 직접 업로드 버튼도 확인"
-  },
-  {
-   "at": "12-18 12:25",
-   "title": "T-276 검로드 체크아웃 이탈 요인 3종 실측 및 Tipping 비활성화 수정",
-   "note": "실측: ① 상품 $17 → 체크아웃 KRW 자동감지 ₩23,159+VAT ₩2,311=₩25,470+Tipping 노출 ② 30일 환불문구는 상품페이지 구매버튼 아래(체크아웃 미표시) ③ 결제폼 최상단 이메일 요구. Before/After 마스킹 캡처(office/keyring/assets/gumroad/gumroad-checkout-masked-2026-12-18.png, gumroad-checkout-after-masked-2026-12-18.png) 저장 및 Checkout form > Tipping 비활성화 적용(12-19 24h 비교)"
   }
  ],
  "improve": [
@@ -224,6 +224,17 @@
    "from": "T-317",
    "evidence": [
     "commit:2138d91"
+   ]
+  },
+  {
+   "id": "rq-doking2-pa31",
+   "title": "노션 7호 키워드 개선안(부제·설명 첫 줄·태그) 반영",
+   "ask": "0원 공개 메타데이터 수정 승인 요청. 검색어 'freelancer invoice template' 첫 9건 미노출 보완을 위해 노션 7호(Freelancer Cash Flow OS — Clients & Invoices)의 부제·설명 첫 줄·태그에 'freelancer invoice template, invoice tracker' 키워드를 보강. 승인 전 저장·공개 수정 0",
+   "due": "대표님 결정",
+   "urgency": "보통",
+   "from": "T-322",
+   "evidence": [
+    "commit:3cfe147"
    ]
   }
  ],
