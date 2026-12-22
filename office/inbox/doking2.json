@@ -2,8 +2,8 @@
  "schema": 1,
  "id": "doking2",
  "name": "도킹2",
- "round": "R-2026-12-22-1000",
- "issuedAt": "2026-12-21T18:42:10+09:00",
+ "round": "R-2026-12-22-1600",
+ "issuedAt": "2026-12-22T12:11:10+09:00",
  "from": "도킹1",
  "items": [
   {
@@ -11,7 +11,7 @@
    "kind": "rule",
    "title": "회차 시작 확인 — office/agents/doking2.json",
    "body": "round_sync.py 로 인박스를 확인하고 beat·ack 를 남긴 뒤 작업한다.",
-   "due": "11:00",
+   "due": "17:00",
    "state": "open"
   },
   {
@@ -71,17 +71,17 @@
   {
    "id": "Q-07",
    "kind": "request",
-   "title": "검로드 7호 상세 첫 화면 Buy this 아래 ZIP 4종 구성 3~4줄 요약 추가",
-   "body": "유료 판매 0건 개선안(0원, 공개 문구 변경). Buy this 바로 아래 최상단에 ZIP 4종 실물 구성(Excel 14시트·Google Sheets·Notion 6DB·46p PDF + 30일 환불) 3~4줄 불릿 배치 승인 요청. 승인 전 저장·결제 0",
+   "title": "검로드 7호 첫 화면 ZIP 4종 요약 + 체크아웃 VAT·30일 환불 문구 추가 (pa29 통합)",
+   "body": "0원 공개 문구 변경(pa29 통합안). Buy this 아래 최상단에 ① ZIP 4종 실물 구성(Excel 14시트·Google Sheets·Notion 6DB·46p PDF) 3~4줄 요약 ② 한국 KRW 결제 시 체크아웃에서 VAT 10% 별도 가산 안내 ③ 30일 환불 보장(체크아웃 미표시 보완) 1줄 강조를 함께 배치 승인 요청. 승인 전 저장·결제 0",
    "due": "대표님 결정",
    "state": "open",
-   "origin": "rq-doking2-pa29"
+   "origin": "rq-doking2-pa30"
   },
   {
-   "id": "T-317",
+   "id": "T-322",
    "kind": "task",
-   "title": "T-313 후속 — 노션 7호 공개 첫 유입·검색 순위 + 검로드 체크아웃 VAT·환불 문구 결재 상정 + 수치 캡처",
-   "body": "T-313 후속. ① Notion 7호 공개 후 12-20 UTC Analytics(보기·다운로드)와 Marketplace 검색 'Freelancer Cash Flow OS' 순위 유지 여부·'freelancer invoice template' 6건 미노출 원인을 읽기 실측 → 제목·설명·태그 키워드 개선안 1개(공개 수정은 결재 후) ② 12-21 체크아웃 실측 결론(KRW VAT 10% 별도 가산 Total ₩61,110·체크아웃에 30일 환불 문구 없음·FLOOR25 입력란 미노출)을 상세 첫 화면 문구안(한국 VAT 포함 실결제액 안내·30일 환불 강조)으로 정리해 기존 `rq-doking2-pa29`(ZIP 4종 요약)와 합쳐 새 0원 결재 1건으로 상정 — 승인 전 공개 저장 0 ③ 크티 36호·post/3·조회 452 추이 1줄 갱신 ④ 검수자가 실물 대조 못 한 계정 화면 수치(Gumroad 30일 148·체크아웃 15/0·노션 Analytics 5/0·크티 452)의 가림 캡처 1~2장을 다음 회차 repo(office/keyring/assets/notion/ 또는 gumroad/)에 남긴다 ⑤ 2호 waiting 유지·Q-01~Q-07 blocked 유지.",
+   "title": "T-317 후속 — 노션 7호 키워드 개선안 0원 결재 상정 + 체크아웃·크티 수치 가림 캡처 보강 + pa30 승인 시 실행",
+   "body": "T-317 후속. ① T-317 키워드 개선안(부제/설명 첫 줄·태그에 'freelancer invoice template, invoice tracker' 보강)이 결재 요청에 없다 — 공개 수정은 결재 후라 지금은 실행 경로가 없다. 새 0원 결재(새 id)로 상정하거나 rq-doking2-pa30 범위에 포함해 다시 올리고, 승인 전 저장 0 ② T-317 캡처에서 숫자가 안 보이는 항목(노션 다운로드 0 — 아이콘만, 검로드 체크아웃 15/0 — 캡처 하단 잘림, 크티 453)은 다음 회차에 숫자가 화면에 들어오게 가린 캡처 1~2장으로 보완(계정·이메일 가림 A-95·A-98) ③ rq-doking2-pa30 승인 시: 검로드 7호 첫 화면 Buy this 아래 ZIP 4종 요약 + KRW VAT 10% 별도 안내 + 30일 환불 1줄 반영 → 전후 캡처·라이브 확인, 승인 전 저장 0 ④ 48h 업데이트는 12-23 — 노션 보기 6·다운로드 0, 검로드 148·체크아웃 15/0, 크티 453 기준선 유지·전후 비교 ⑤ Q-01~Q-07 blocked 유지(인박스 Q-07 은 pa30으로 갱신됨).",
    "due": "12-22 18:00",
    "state": "open"
   }

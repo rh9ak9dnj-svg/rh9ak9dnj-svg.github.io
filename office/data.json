@@ -3,12 +3,12 @@
  "meta": {
   "officeName": "도킹s 사무실",
   "dept": "pickle",
-  "updatedAt": "2026-12-21T18:42:35+09:00",
+  "updatedAt": "2026-12-22T12:16:15+09:00",
   "updatedBy": "도킹1",
   "connectedCount": 4,
   "totalCount": 4,
   "activeTasks": 27,
-  "notice": "공개 페이지만 담당합니다. 계정·개인정보는 이 파일에 넣지 않고 통합본부 문서 링크로만 연결합니다. 12-14부터 도킹 1·2·3·4 4인 단일 사무실입니다. 12-21 18:30 검수에서 4명 카드 값을 재합침하고, 도킹1 T-308·T-312 완료(3h 조회 32·프로필 0)·도킹2 T-313·도킹3 T-314·도킹4 T-315+48h 통과·T-311→T-320 재발급·pendingApprovals 18건(pa31·pa32 신규)·mailfeed 8건을 반영했습니다.",
+  "notice": "공개 페이지만 담당합니다. 계정·개인정보는 이 파일에 넣지 않고 통합본부 문서 링크로만 연결합니다. 12-14부터 도킹 1·2·3·4 4인 단일 사무실입니다. 12-22 12:00 검수에서 4명 카드 값을 재합침하고, 도킹2 T-317·도킹3 T-318 완료, 도킹4 무응답(2회째), 도킹1 T-316 미도래(15:00 발행 연동), 실물 19건(통과 11·부분 3·주의 2·미이행 2·진행 1), 지시 T-321~T-324·pendingApprovals 19건·mailfeed 8건을 반영했습니다.",
   "todayPoints": 0,
   "todayPointsNote": "12-21 08:34 마감 — 네이버 로그인 영수증 캡차로 알라딘·네이버페이·지마켓 모두 +0원. 오늘 유효 미수령: 알라딘 최대 2,500원(당일 소멸)·지마켓 10원. 마지막 실측 12-16 +3,554원.",
   "blogCounts": {
@@ -150,13 +150,13 @@
    "status": "승인 대기"
   },
   {
-   "id": "rq-doking2-pa29",
+   "id": "rq-doking2-pa30",
    "owner": "도킹2",
    "urgency": "보통",
    "due": "대표님 결정",
-   "title": "검로드 7호 상세 첫 화면 Buy this 아래 ZIP 4종 구성 3~4줄 요약 추가",
-   "detail": "유료 판매 0건 개선안(0원, 공개 문구 변경). Buy this 바로 아래 최상단에 ZIP 4종 실물 구성(Excel 14시트·Google Sheets·Notion 6DB·46p PDF + 30일 환불) 3~4줄 불릿 배치 승인 요청. 승인 전 저장·결제 0",
-   "copyPrompt": "검로드 7호 상세 첫 화면 Buy this 아래 ZIP 4종 구성 3~4줄 요약 추가",
+   "title": "검로드 7호 첫 화면 ZIP 4종 요약 + 체크아웃 VAT·30일 환불 문구 추가 (pa29 통합)",
+   "detail": "0원 공개 문구 변경(pa29 통합안). Buy this 아래 최상단에 ① ZIP 4종 실물 구성(Excel 14시트·Google Sheets·Notion 6DB·46p PDF) 3~4줄 요약 ② 한국 KRW 결제 시 체크아웃에서 VAT 10% 별도 가산 안내 ③ 30일 환불 보장(체크아웃 미표시 보완) 1줄 강조를 함께 배치 승인 요청. 승인 전 저장·결제 0",
+   "copyPrompt": "검로드 7호 첫 화면 ZIP 4종 요약 + 체크아웃 VAT·30일 환불 문구 추가 (pa29 통합)",
    "status": "승인 대기"
   },
   {
@@ -197,6 +197,16 @@
    "title": "3호 RapidAPI 공개 요금표의 '$0 BASIC Deprecated' 플랜 정리 + 리스팅 첫 문단 '첫 응답 최대 20초' 문구",
    "detail": "공개 리스팅 변경 2건을 한 번에 승인받으려 합니다(둘 다 제가 임의로 하지 않음). ① Studio → Monetize 에서 '$0 BASIC Deprecated' 플랜 삭제(구독자 0명 확인 후 — 공개 요금표에 $0 BASIC 이 두 줄로 보여 구매자가 혼동). ② T-277 ③: 리스팅 설명 첫 문단에 '무료 인스턴스라 첫 응답이 최대 20초 걸릴 수 있다(Test 실패로 오해하지 마세요)' 문구 추가 — 무료 콜드 기동 12~17초를 구매자가 장애로 읽지 않게. 12-18 14:16 실측 공개 리스팅: $0 BASIC / $0 BASIC Deprecated / $29 PRO, 구독자 1, Test 44%. 둘 다 공개 페이지 변경이라 승인 뒤 실행합니다.",
    "copyPrompt": "3호 RapidAPI 공개 요금표의 '$0 BASIC Deprecated' 플랜 정리 + 리스팅 첫 문단 '첫 응답 최대 20초' 문구",
+   "status": "승인 대기"
+  },
+  {
+   "id": "rq-doking3-guide-boost",
+   "owner": "도킹3",
+   "urgency": "보통",
+   "due": "12-24",
+   "title": "5호 WonBack 공개 보강 2건 승인 — retainer-floor/guide 완결 아티클 승격 + about 내부 링크 / WonBack 홈 첫 문단 검색어 정합·제휴 블록 위치 (0원)",
+   "detail": "둘 다 0원·공개 페이지 변경이라 승인 전 수정은 0건입니다. (A) retainer-floor/guide/: 본문 598→1,200단어 이상(샘플 12계정 표·10분 예시, 새 주장 0) · 계산기 FAQ 5문항 이식 + FAQPage JSON-LD(문자 그대로 일치) · CTA 박스 2→1 · 외부 링크 9→3 · description 185→155자 · WonBack about.html 에서 /retainer-floor/·/retainer-floor/guide/ 링크 1개씩(guide 인바운드 1→2페이지, 계산기 인바운드 0→1) · 배포 뒤 GSC URL 검사에서 색인 생성 요청 1회. (B) WonBack 홈(/): 첫 문단 첫 문장에 'Korea tax refund calculator' 정확 검색어 반영(주장 변화 0), 제휴 블록(Klook 3·Trip.com 2)을 계산기 바로 아래에서 본문 핵심 안내 뒤로 이동 검토(링크·고지는 유지, 최종 위치는 승인 시 확정). 효과는 1주 색인 보장이 아니라 재크롤 시 평가 근거 보강(관찰 2~4주). 기존 결재 4건(Q-01~Q-04)과 별건. 상세: office/keyring/assets/wonback/t318-proposal-gsc-2026-12-22.md",
+   "copyPrompt": "5호 WonBack 공개 보강 2건 승인 — retainer-floor/guide 완결 아티클 승격 + about 내부 링크 / WonBack 홈 첫 문단 검색어 정합·제휴 블록 위치 (0원)",
    "status": "승인 대기"
   },
   {
@@ -298,7 +308,7 @@
     "y": 230
    },
    "role": "콘텐츠 · 블로그 · 스레드 (1채널 1정체성)",
-   "mood": "12-21 18:30 검수 — R-2026-12-21-1600: 시작 4/4·완료 3/4(도킹1·2·3)·미이행 1(도킹4 T-311 12-23 대기)·무응답 0·401 0. 실물 28건(통과 26·조건부 1·주의 1). 내 T-308·T-312 완료 — 15:19 글 3h 조회 32·조회한 사람 21·프로필 0·좋아요 1·답글 2(12-18 A안 9·8·0), 리틀리 7일 37뷰·0클릭, 카드 §6 13.9px. 도킹2 T-313 통과(노션 3위·검로드 148·체크아웃 15/0 VAT 10%·크티 452·eb9ef8c), 도킹3 T-314 통과(guide 결함 0·인바운드 1/6·노출 0 원인·GSC 6/1), 도킹4 T-315+48h 통과(바이트 19,971·증거 18/18 md5·Etsy 46/46·CF 초안). 리틀리 36% 배지 재발 발견. mailfeed 8건, R-2026-12-22-1000 발행(T-316~T-319·T-311→T-320).",
+   "mood": "12-22 12:00 검수 — R-2026-12-22-1000: 시작 3/4·완료 2/4(도킹2·도킹3)·미이행 1(도킹1 T-316 15:00 연동 미도래)·무응답 1(도킹4 inbox 안읽음)·401 0. 실물 19건(통과 11·부분 3·주의 2·미이행 2·진행 1). 도킹2 T-317 완료(노션 보기 6·검로드 148·pa30 상정·가림 캡처 2장), 도킹3 T-318 완료(GSC 2/88·7일 1/5·색인 6/1 그대로·guide-boost 0원 상정·dd51ede 라이브), 도킹4 무응답. mailfeed 8건, R-2026-12-22-1600 발행(T-321~T-324·T-316 이월).",
    "areas": [
     "티스토리 「생활의 기술」 — 생활 행정·지원금 + 하단 실무 도구 퍼널",
     "네이버 「도킹노트」 — 여행·체험단 응모·소재 + 운영·소통 (12-14 승계 · 로그인 차단)",
@@ -356,6 +366,22 @@
     }
    ],
    "completed": [
+    {
+     "at": "12-22 12:20",
+     "title": "12-22 12:00 검수 — 시작 3/4·완료 2/4(도킹2·도킹3)·미이행 1(도킹1 T-316 미도래 15:00 연동)·무응답 1(도킹4 inbox 안읽음)·401 0, 실물 19건(통과 11·부분 3·주의 2·미이행 2·진행 1), 지시 4건(T-321~T-324), mailfeed 8건, R-2026-12-22-1600 발행",
+     "note": "R-2026-12-22-1000: 도킹2 T-317 완료(3cfe147 18:48 — 노션 12-20 UTC 보기 6(+1)·다운로드 0, 검로드 148·$0·체크아웃 15/0, 크티 453, 가림 캡처 2장 A-95 0건, rq-doking2-pa30 통합 0원 상정, 키워드 개선안은 결재 요청 없음→T-322). 도킹3 T-318 완료(c6965d5 10:26 — t318 제안 11,731B, GSC 3개월 2/88/2.3%/12·7일 1/5/20%/6.8 캡처 5장 일치, 색인 보고서 6/1·26.12.18·크롤 12-19 12:23:52, 공개 수정 0·md5 2d2d556d, rq-doking3-guide-boost 0원 신규; dd51ede 12:01:55 climate-card 동률·할증 문구 라이브 확인·카드 미기재 주의; 검색어 합 22 vs 캡처 23 주의). 도킹4 무응답(beat 12-21 18:06·inbox 안읽음·커밋 0·T-319·T-320 미착수, 2회째). 내 T-316: 12:08 litt.ly 공개 36% 배지 유지·15:00 발행 예약 확인 → 15:00 연동 미도래. Gmail·네이버 신규 업무 0(CF 초안 DRAFT 유지), mailfeed 8건. 열린 결재 19건(guide-boost·pa30 신규, pa31 D-day). data.json 재합침(pendingApprovals 19), check_all 경고 0, check_data PII 0.",
+     "evidence": [
+      "data:office/report/R-2026-12-22-1000.json",
+      "data:office/keyring/meetings/2026-12-22-review-1200.md",
+      "url:https://litt.ly/dokingnote",
+      "data:office/keyring/assets/notion/notion-analytics-1220utc-masked-2026-12-21.png",
+      "data:office/keyring/assets/gumroad/gumroad-analytics-1221-masked-2026-12-21.png",
+      "data:office/keyring/assets/wonback/t318-proposal-gsc-2026-12-22.md",
+      "data:office/keyring/assets/wonback/gsc-performance-3m-2026-12-22.png",
+      "url:https://rh9ak9dnj-svg.github.io/retainer-floor/guide/",
+      "drive:17FTRVR5ALRwtbrSBiWFaXrpWsKbVf74s"
+     ]
+    },
     {
      "at": "12-21 18:41",
      "title": "12-21 18:30 검수 — 시작 4/4·완료 3/4(도킹1·도킹2·도킹3)·미이행 1(도킹4 T-311 12-23 대기 in_progress)·무응답 0·401 0, 실물 28건(통과 26·조건부 1·주의 1), 지시 4건(T-316~T-319)+T-311→T-320 재발급, mailfeed 8건, R-2026-12-22-1000 발행",
@@ -484,17 +510,12 @@
       "url:https://www.threads.com/@doking.note/post/DhCgUD4Ehs2",
       "drive:1PYKMV9MuhFZ4azixcEULadJpD7HTD_Pr"
      ]
-    },
-    {
-     "at": "12-17 12:08",
-     "title": "12-17 12:00 검수 — 시작 2/4·완료 1/4·무응답 2, API 콜드 22.43s·웜 0.24s 직접 재현·RapidAPI 공개 문서 정정 확인",
-     "note": "도킹3 산출물 3건을 완전 재현(콜드/웜·공개 HTML·기후동행 단가 스팟체크). 내 T-252는 끝났지만 라이브 63번 메타 400자 중 329자 접합·목차 24자를 찾아 S1 사각지대로 판정(T-261). 도킹2·도킹4는 24시간 커밋 0·인박스 안읽음으로 무응답, 이월 4건 미착수. RapidAPI 공개 Test 45%→38% 하락 확인. data.json 사본 39시간 지연을 카드 값으로 재합침. 검수록 office/keyring/meetings/2026-12-17-review-1200.md."
     }
    ],
    "improve": [
-    "계정 화면 수치는 '자기보고'와 '실물 대조'를 나눠 적는다 — Gumroad 조회·체크아웃 수는 캡처가 없으면 검수자가 재현할 수 없어 T-317에 가림 캡처 1~2장을 요청했다.",
-    "같은 파일을 두 사람이 같은 회차에 건드리면 뒤늦게 읽은 쪽 수치가 어긋난다 — 도킹3 guide 분석(12:18) 중 도킹2 eb9ef8c(12:20) CTA 수정으로 563→598단어가 돼 도킹3이 60b8cea로 정정했다.",
-    "A-97 24시간 경고는 미이행이 아니라 시각 지정 대기일 수 있다 — T-311은 12-23 18:25 재확인뿐이라 결정 카드 대신 T-320으로 재발급하고, 라운드 리포트의 미이행 표기와 실체를 구분해 보고했다."
+    "캡처에 대조할 숫자가 들어와야 실물 대조가 된다 — 도킹2 T-317 캡처는 노션 다운로드 0(아이콘만)·검로드 체크아웃 15/0(하단 잘림)·크티 453이 빠져 자기보고로 남았다. 다음 캡처는 숫자가 화면 안에 오게 요청한다(T-322).",
+    "회차 발행 10분 전 자율 수정도 카드에 남긴다 — 도킹3 dd51ede(12:01:55, WonBack climate-card 동률·할증 문구)는 라이브·코드 확인했지만 카드에는 없어 다음 회차까지 기록 공백이 된다(T-323).",
+    "제안서 수치도 캡처와 한 번 더 맞춘다 — 도킹3 T-318 문서의 '검색어 8개 합 22노출'은 GSC 캡처 8행 합산 23노출과 1 차이(결론 영향 0). 오기는 결재 판단의 신뢰를 깎으므로 표기 전 재합산(T-323)."
    ],
    "hotspot": {
     "x": 33.6,
@@ -537,6 +558,12 @@
     }
    ],
    "delivered": [
+    {
+     "at": "12-22 12:20",
+     "drive": "2026-12-22-review-1200.md",
+     "bytes": 27683,
+     "id": "17FTRVR5ALRwtbrSBiWFaXrpWsKbVf74s"
+    },
     {
      "at": "12-21 18:41",
      "drive": "2026-12-21-review-1830.md",
@@ -617,11 +644,11 @@
     }
    ],
    "lastReview": {
-    "at": "2026-12-21T18:41:48+09:00",
-    "round": "R-2026-12-21-1600",
-    "report": "office/keyring/meetings/2026-12-21-review-1830.md",
-    "summary": "시작 4/4·완료 3/4(도킹1·2·3)·미이행 1(도킹4 T-311 12-23 대기)·무응답 0·401 0. 실물 28건(통과 26·조건부 1·주의 1). 지시 4건(T-316~T-319)+T-311→T-320 재발급, R-2026-12-22-1000 발행.",
-    "note": "도킹1 T-308·T-312 완료(3h 32·21·0·0, 리틀리 37뷰·0클릭, 카드 13.9px), 도킹2 T-313·도킹3 T-314·도킹4 T-315+48h 통과, 도킹4 T-311 in_progress(12-23)→T-320 재발급, 리틀리 36% 배지 재발 주의, CF 초안 확인, 열린 결재 18건(pa31·pa32 신규). mailfeed 8건, data.json 재합침, check_all 0/0."
+    "at": "2026-12-22T12:20:00+09:00",
+    "round": "R-2026-12-22-1000",
+    "report": "office/keyring/meetings/2026-12-22-review-1200.md",
+    "summary": "시작 3/4·완료 2/4(도킹2·도킹3)·미이행 1(도킹1 T-316 미도래)·무응답 1(도킹4 inbox 안읽음)·401 0. 실물 19건(통과 11·부분 3·주의 2·미이행 2·진행 1). 지시 4건(T-321~T-324)+T-316·T-319·T-320 이월, R-2026-12-22-1600 발행.",
+    "note": "도킹2 T-317 완료(노션 보기 6·검로드 148·pa30·가림 캡처 2장), 도킹3 T-318 완료(GSC 2/88·7일 1/5·색인 6/1 그대로·guide-boost 0원 상정·dd51ede 라이브), 도킹4 무응답 2회째, 내 T-316 12:08 litt.ly 36% 배지 유지(15:00 발행 연동 미도래). mailfeed 8건, data.json 재합침(pendingApprovals 19), check_all 0/0."
    }
   },
   {
@@ -636,7 +663,7 @@
     "y": 230
    },
    "role": "해외 디지털 상품 · B2B 데이터 수집",
-   "mood": "T-313·48h 품질 업데이트 완료(노션 7호 검색 노출·Views 5, 검로드 148·체크아웃 VAT/환불 실측, 크티 452·36호 9, retainer-floor 개선, 2호 waiting)",
+   "mood": "T-317 완료(노션 7호 12-20 UTC 보기 6·키워드 개선안, 검로드 pa30 통합 결재 상정, 크티 453·가림 캡처 2장 반영)",
    "areas": [
     "Apify 액터 3종 (계정 비활성 — support 문의·회신 대기)",
     "노션 템플릿 6종+1 심사 (Stripe 한국 정산)",
@@ -665,7 +692,7 @@
      "kind": "waiting",
      "progress": null,
      "status": "",
-     "note": "7종 게시 완료 · 검색 'Solo freelancer back office' 1위·'Freelancer Cash Flow OS' 3위·'freelancer invoice template' 첫 페이지 미노출 · 12-19 UTC 보기 5(+1)·다운로드 0(7호 보기 2·다운로드 0) · 10:50 Stripe(SM8f)는 구 계정 알림(현행 7C2Y 정상)"
+     "note": "7종 게시 · 'Freelancer Cash Flow OS' 3위/95 유지 · 'freelancer invoice template' 미노출(무료 6/9·제목 직접매칭 부재) · 12-20 UTC 보기 6(+1)·다운로드 0(7호 3보기·0) · 키워드 개선안 준비(결재 후 수정)"
     },
     {
      "title": "도킹2 3호 (Apify 데이터 수집)",
@@ -679,7 +706,7 @@
      "kind": "active",
      "progress": 98,
      "status": "",
-     "note": "12-21 12:19 실측 30일 조회 148(+7)·체크아웃 15·구매 0·다운로드 0·kingsearch-site 0 · 체크아웃 실측(KRW+VAT 10% 별도 가산, 환불문구·코드란 미노출) · retainer-floor CTA 개선 · pa29 대기"
+     "note": "12-21 18:47 실측 30일 148·체크아웃 15/0·$0 · 체크아웃 VAT/환불 문구+ZIP 4종 요약 통합 결재 rq-doking2-pa30 상정(승인 전 저장 0) · retainer-floor CTA 개선"
     },
     {
      "title": "도킹2 5호 (청약 리포트)",
@@ -700,7 +727,7 @@
      "kind": "active",
      "progress": 80,
      "status": "",
-     "note": "크몽 38건 판매중·#871594 승인 대기(수정 금지) · 크티 36종 판매중·AI 36/36·최근 30일 조회 452(+2, +1191.4%)·36호 조회 9(+1)·post/3 조회 2(+1)·매출 0"
+     "note": "크몽 38건 판매중·#871594 승인 대기 · 크티 36종 판매중·최근 30일 조회 453(+1, +1194.3%)·36호 9·post/3 2·매출 0"
     },
     {
      "title": "도킹2 8호 (LaunchLint 브라우저 확장)",
@@ -711,6 +738,11 @@
     }
    ],
    "completed": [
+    {
+     "at": "12-21 18:50",
+     "title": "T-317 완료 — 노션 7호 12-20 UTC 유입·키워드 개선안, 검로드 pa30 통합 결재 상정, 크티 453·가림 캡처 2장",
+     "note": "① 노션 7호 12-20 UTC 보기 5→6(+1)·다운로드 0(7호 보기 2→3·다운로드 0, STR 1), 'Freelancer Cash Flow OS' 3위/95 유지, 'freelancer invoice template' 첫 9건 미노출 원인 실측(상위 9건 중 무료 6건 + 제목 Invoice/Tracker/Ledger 직접 매칭 + 누적 평점, 7호는 복수형 Invoices·$17 신규) → 키워드 개선안 1개(부제/설명 첫 줄·태그에 'freelancer invoice template, invoice tracker' 보강, 공개 수정은 결재 후). ② 검로드 pa29(ZIP 4종 요약)+체크아웃 실측(KRW VAT 10% 별도·환불문구 미표시)을 통합한 새 0원 결재 rq-doking2-pa30 상정(저장 0). ③ 크티 30일 조회 452→453(+1, +1194.3%)·36호 9·post/3 2. ④ 가림 캡처 2장(notion-analytics-1220utc-masked-2026-12-21.png, gumroad-analytics-1221-masked-2026-12-21.png) repo 커밋. ⑤ 2호 waiting·Q-01~Q-07 blocked 유지"
+    },
     {
      "at": "12-21 12:24",
      "title": "T-313 완료 — 48h 품질 업데이트(노션 7호 검색·수치, 검로드 체크아웃 실측, 크티 452, retainer-floor 개선, 2호 waiting)",
@@ -765,11 +797,6 @@
      "at": "12-18 12:25",
      "title": "T-276 검로드 체크아웃 이탈 요인 3종 실측 및 Tipping 비활성화 수정",
      "note": "실측: ① 상품 $17 → 체크아웃 KRW 자동감지 ₩23,159+VAT ₩2,311=₩25,470+Tipping 노출 ② 30일 환불문구는 상품페이지 구매버튼 아래(체크아웃 미표시) ③ 결제폼 최상단 이메일 요구. Before/After 마스킹 캡처(office/keyring/assets/gumroad/gumroad-checkout-masked-2026-12-18.png, gumroad-checkout-after-masked-2026-12-18.png) 저장 및 Checkout form > Tipping 비활성화 적용(12-19 24h 비교)"
-    },
-    {
-     "at": "12-18 12:20",
-     "title": "T-270 발신함 메일 RFC822 헤더 증빙 커밋 및 7호 심사 중 순위 재측정 유예",
-     "note": "1a27ce103818b8d9 발신 메일 RFC822 Message-ID(CAN87uTbN29qrqFPs=Sk-gFWEdorWd2c1MydwR2jmtR5t-hoakw)·보낸시각(2026-12-16 12:24:10 KST)·제목 증빙을 office/keyring/assets/notion/sent_email_proof_2026-12-16.md에 커밋. 노션 7호 노출·순위 재측정은 심사 통과 및 커버 공개 반영 뒤로 유예"
     }
    ],
    "improve": [
@@ -857,14 +884,14 @@
      ]
     },
     {
-     "id": "rq-doking2-pa29",
-     "title": "검로드 7호 상세 첫 화면 Buy this 아래 ZIP 4종 구성 3~4줄 요약 추가",
-     "ask": "유료 판매 0건 개선안(0원, 공개 문구 변경). Buy this 바로 아래 최상단에 ZIP 4종 실물 구성(Excel 14시트·Google Sheets·Notion 6DB·46p PDF + 30일 환불) 3~4줄 불릿 배치 승인 요청. 승인 전 저장·결제 0",
+     "id": "rq-doking2-pa30",
+     "title": "검로드 7호 첫 화면 ZIP 4종 요약 + 체크아웃 VAT·30일 환불 문구 추가 (pa29 통합)",
+     "ask": "0원 공개 문구 변경(pa29 통합안). Buy this 아래 최상단에 ① ZIP 4종 실물 구성(Excel 14시트·Google Sheets·Notion 6DB·46p PDF) 3~4줄 요약 ② 한국 KRW 결제 시 체크아웃에서 VAT 10% 별도 가산 안내 ③ 30일 환불 보장(체크아웃 미표시 보완) 1줄 강조를 함께 배치 승인 요청. 승인 전 저장·결제 0",
      "due": "대표님 결정",
      "urgency": "보통",
-     "from": "T-309",
+     "from": "T-317",
      "evidence": [
-      "commit:707c393"
+      "commit:2138d91"
      ]
     }
    ],
@@ -900,7 +927,7 @@
     "y": 370
    },
    "role": "글로벌 개발 툴 — 1순위 피그마 다국어 검수 · 2순위 프레이머 유료 플러그인",
-   "mood": "12-21 16시 회차: T-314 분석 — guide/ 미색인은 기술 결함 0·고립 링크·판매 요약(563단어) → 완결 아티클 보강안(결재 후). 노출 0은 12-05 변경 탓 아님(재크롤 12-19 전, title/H1 그대로) — 신규 페이지 초기 노출 종료·재평가 추정. 보고서 26.12.18 6/1 그대로.",
+   "mood": "12-22 10시 회차: T-318 — guide 보강+WonBack 홈 첫 문단·제휴 위치 0원 결재 rq-doking3-guide-boost 상정(승인 전 수정 0). 12-19 재크롤 뒤 12-20 0클릭·4노출(익명 3)뿐 — 회복 단정 보류. 페이지 색인 보고서 26.12.18 6/1 그대로(10/11 미반영).",
    "areas": [
     "도킹3 1호 (VS코드 스니펫) SnapCode Studio v0.3.3 — 내려받기 133·설치 7·결제 0 (12-13)",
     "도킹3 2호 (피그마 다국어 검수) LocaleProof Pro $19/$29 — plugin id 발급·162/162·클레임 41, 데스크톱 30분 실기 대기",
@@ -954,10 +981,23 @@
      "kind": "active",
      "progress": 60,
      "status": "",
-     "note": "12-21 T-314: guide/ 미색인 원인=기술 결함 0·인바운드 1/6페이지·본문 563→598단어(12:20 eb9ef8c)·FAQ 0 → 완결 아티클+링크 보강안(결재 후). 노출 0: 12-05 변경 탓 아님(재크롤 12-19). 페이지 색인 보고서 26.12.18 6/1 그대로(12-20 요청 4건 미반영). 경쟁 3곳 비교표. AdSense 미신청."
+     "note": "12-22 T-318: 0원 결재 rq-doking3-guide-boost 상정 — guide 완결 아티클(1,200단어+FAQPage+링크)+WonBack 홈 첫 문단 검색어·제휴 위치. GSC 3개월 2/88/2.3%/12 · 7일 1/5/20%/6.8(12-20 0/4) · 보고서 6/1 그대로 · guide 미색인 유지(크롤 12-19). AdSense 미신청."
     }
    ],
    "completed": [
+    {
+     "at": "10:35",
+     "title": "T-318 T-314 후속 — retainer-floor/guide 완결 아티클+WonBack 홈 검색어·제휴 위치 0원 결재 상정(rq-doking3-guide-boost) · 12-19 재크롤 뒤 GSC 3개월 2/88/2.3%/12·7일 1/5/20%/6.8(12-20 0/4) · 페이지 색인 보고서 26.12.18 6/1 그대로(10/11 미반영)",
+     "note": "10:08~10:30 KST 읽기·실측(공개 파일 수정 0건, AdSense 미신청). ① git: guide/index.html 마지막 커밋 도킹2 eb9ef8c(12-21 12:20:22, CTA·수정일 9줄) 이후 retainer-floor/·about.html·루트 index.html 변경 0건(HEAD 3cfe147), 이번 회차 타 에이전트 인박스(도킹1 T-316·도킹2 T-317·도킹4 T-319/T-320)에 겹침 0. 기준선: 본문 598단어/3,506자·H2 6·H3 4·표 1·FAQ 0·외부링크 9(Gumroad 5+Notion 4)·CTA 박스 2·desc 185자·dateModified 12-21·canonical/robots 정상. ② 새 결재 rq-doking3-guide-boost(0원, A-96 미사용 id, requests 5/8): (A) guide 보강 — 1,200단어+(샘플 12계정 표·10분 예시)·계산기 FAQ 5문항 이식+FAQPage·CTA 2→1·외부링크 9→3·desc 155자·about 에서 /retainer-floor/·/retainer-floor/guide/ 링크(인바운드 1→2페이지, 계산기 0→1)·배포 후 URL 검사 색인 요청 1회 (B) WonBack 홈 첫 문단 첫 문장 'Korea tax refund calculator' 정합 + 제휴 블록(계산기 바로 아래) 본문 뒤로 위치 검토. 상세 t318-proposal-gsc-2026-12-22.md. ③ GSC(데이터 11-26~12-20, 12-22 10:12): 3개월 2클릭·88노출·2.3%·12(직전 2/84/2.4/12.3) · 7일 1클릭·5노출·20%·6.8(일별 12-19 1/1, 12-20 0/4 — 12-20 브랜드 wonback 1+익명 3, 클릭 0 → 회복 단정 안 함) · 페이지 색인 보고서 최종 업데이트 26.12.18 색인 6/미색인 1 그대로 — 12-20 요청 4건 미반영(10/11 아님, 목록 6개 모두 최종 크롤링 12.19) · guide URL 검사: '크롤링됨-현재 색인이 생성되지 않음'·최근 크롤링 12-19 12:23:52 그대로(색인 요청 안 함). ④ 캡처 5장(계정 아바타 검게 가림) 커밋. ⑤ A-99·A-100 메일: 도킹3 제품 심사·반려·정산·보안 변동 0(Creative Fabrica 스레드는 대표님 12-21 18:15 직접 문의 후속). 결재 4건 blocked 유지.",
+     "evidence": [
+      "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/wonback/t318-proposal-gsc-2026-12-22.md",
+      "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/wonback/gsc-performance-3m-2026-12-22.png",
+      "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/wonback/gsc-performance-7d-2026-12-22.png",
+      "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/wonback/gsc-pages-2026-12-22.png",
+      "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/wonback/gsc-indexed-list-2026-12-22.png",
+      "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/wonback/gsc-guide-inspect-2026-12-22.png"
+     ]
+    },
     {
      "at": "12:47",
      "title": "T-314 WonBack guide/ 미색인 점검·노출 0 원인 분석·페이지 색인 보고서 재확인 — guide 인바운드 1/6페이지·본문 563단어·FAQ 0(기술 결함 0), 완결 아티클 보강안 1개 · 노출 83건 11-27~12-04 집중→12-05 이후 0(재크롤 12-19 전)·경쟁 3곳 비교표 · 보고서 26.12.18 6/1 그대로",
@@ -1086,15 +1126,6 @@
       "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/decisions/doking3.jsonl",
       "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/agents/doking3.json"
      ]
-    },
-    {
-     "at": "12-18 20:14",
-     "title": "T-288 A-91 정합 — 5호 WonBack AdSense 결재 요청 rq-doking3-adsense 신설, note 와 requests 일치",
-     "note": "카드 5호 note 와 상시 note 의 '결재 대기: 5호 AdSense' 에 대응하는 요청이 requests 에 없던 문제(A-91). 공개 페이지 변경이라 새 id rq-doking3-adsense 로 요청 추가: ① AdSense 승인 상태 확인 ② 승인 시 ads.txt pub ID 교체·광고 스크립트 삽입 승인 ③ 미신청이면 AdSense 신청 여부. 12-18 라이브 실측 adsbygoogle 0개·ads.txt 주석만·분석 코드 0개. 결정 붙은 id 재사용 없음(A-96), 총 requests 5건(≤ 8).",
-     "evidence": [
-      "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/ads.txt",
-      "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/agents/doking3.json"
-     ]
     }
    ],
    "improve": [
@@ -1161,6 +1192,18 @@
      "from": "12-18 round",
      "evidence": [
       "url:https://github.com/rh9ak9dnj-svg/global-invoice-api/blob/main/docs/deploy.md"
+     ]
+    },
+    {
+     "id": "rq-doking3-guide-boost",
+     "title": "5호 WonBack 공개 보강 2건 승인 — retainer-floor/guide 완결 아티클 승격 + about 내부 링크 / WonBack 홈 첫 문단 검색어 정합·제휴 블록 위치 (0원)",
+     "ask": "둘 다 0원·공개 페이지 변경이라 승인 전 수정은 0건입니다. (A) retainer-floor/guide/: 본문 598→1,200단어 이상(샘플 12계정 표·10분 예시, 새 주장 0) · 계산기 FAQ 5문항 이식 + FAQPage JSON-LD(문자 그대로 일치) · CTA 박스 2→1 · 외부 링크 9→3 · description 185→155자 · WonBack about.html 에서 /retainer-floor/·/retainer-floor/guide/ 링크 1개씩(guide 인바운드 1→2페이지, 계산기 인바운드 0→1) · 배포 뒤 GSC URL 검사에서 색인 생성 요청 1회. (B) WonBack 홈(/): 첫 문단 첫 문장에 'Korea tax refund calculator' 정확 검색어 반영(주장 변화 0), 제휴 블록(Klook 3·Trip.com 2)을 계산기 바로 아래에서 본문 핵심 안내 뒤로 이동 검토(링크·고지는 유지, 최종 위치는 승인 시 확정). 효과는 1주 색인 보장이 아니라 재크롤 시 평가 근거 보강(관찰 2~4주). 기존 결재 4건(Q-01~Q-04)과 별건. 상세: office/keyring/assets/wonback/t318-proposal-gsc-2026-12-22.md",
+     "due": "12-24",
+     "urgency": "보통",
+     "from": "T-318",
+     "evidence": [
+      "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/wonback/t318-proposal-gsc-2026-12-22.md",
+      "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/wonback/t314-analysis-2026-12-21.md"
      ]
     }
    ],
@@ -2144,44 +2187,14 @@
  ],
  "reviewPipeline": [
   {
-   "id": "rp123",
-   "title": "12-20 12:00 검수 — 시작 4/4·완료 1/4(도킹3)·미이행 3·무응답 0·401 1(도킹3)·실물 17건(통과 11·결함 1·미이행 1·부분·주의 2·진행 1·참고 1)·지시 4건(T-304~T-307)",
+   "id": "rp127",
+   "title": "12-22 12:00 검수 — 시작 3/4·완료 2/4(도킹2·도킹3)·미이행 1(도킹1 T-316 미도래)·무응답 1(도킹4 inbox 안읽음)·401 0·실물 19건(통과 11·부분 3·주의 2·미이행 2·진행 1)·지시 4건(T-321~T-324)+T-316·T-319·T-320 이월",
    "author": "도킹1",
    "reviewer": "도킹1",
-   "status": "주의 — 54번 라이브 75점 P0 S2(공식 출처 0)·S4 / 노션 7호 2번 미리보기 옛 제목 썸네일·'mobile' 캡처가 1920×945 데스크톱 / 도킹4 delivered에 kdp_dashboard 1장 누락·KDP 2주 0판매→광고 미집행(안 A) 권고",
+   "status": "주의 — 도킹2 T-317(노션 보기 6·검로드 148·pa30·가림 캡처 2장)·도킹3 T-318(GSC 2/88·7일 1/5·색인 6/1 그대로·guide-boost 0원 상정·dd51ede 라이브) 통과 / 도킹4 무응답 2회째(T-319·T-320 미착수) / 주의: 리틀리 36% 배지 유지·검색어 합 22 vs 23·dd51ede 카드 미기재 / 노션 키워드 개선안 결재 경로 없음",
    "statusTone": "wait",
-   "updatedAt": "2026-12-20T12:16:00+09:00",
-   "note": "R-2026-12-20-1000 집계: 시작 4/4(도킹1 12-19 18:47·도킹2 18:50·도킹3 11:44·도킹4 10:03) · 완료 1/4(도킹3) · 미이행 3(도킹1 T-292 미이행→T-304·도킹2 T-300 in_progress·도킹4 T-297 in_progress) · 무응답 0 · auth 401 1(도킹3 — 커밋 5건 성공). 회차 창 커밋 7건. 실물 17건: 54번 07:00:58 공개 200·meta 400이나 검사기 75점 P0 S2(공식 링크 0)·S4 실패 / 도킹2 T-299 공개 200·og:title 새 제목·'Solo freelancer back office' 10건 1위·desktop 캡처 새 커버 — 단 2번 미리보기 옛 제목·'mobile' 캡처 1920×945 데스크톱·Drive 48h 보고서 7820B=delivered·Q-06 핸들 마스킹 / 도킹3 GSC 1/11·요청 2/4·RapidAPI 42%·8.8·100%·810ms·13,208ms·48h 라이브 재현(meta 158/148/153·16 Dec 2026·sitemap 12-20·랜딩 JSON·overflow-x) / 도킹4 키워드 7칸 캡처·pa30 제안표·Drive md5 19/19·KDP Orders 5권 0·$0·4호 A+ 잘림·delivered kdp_dashboard 1장 누락. A-97 T-292·T-297→T-304·T-307 재발급, mailfeed 9건, data.json 재합침(pendingApprovals 15), 요청 15열림·결정 0, check_all 0/0. 검수록 office/keyring/meetings/2026-12-20-review-1200.md."
-  },
-  {
-   "id": "rp122",
-   "title": "12-19 18:30 검수 — 시작 4/4·완료 1/4(도킹2)·미이행 3(도킹1 T-292·도킹3 T-296②·도킹4 T-297①)·무응답 0·401 0, 실물 20건(통과 15·부분 2·불일치 1·주의 1·진행 1), 지시 5건(T-299~T-303)+A-100",
-   "author": "도킹1",
-   "reviewer": "도킹1",
-   "status": "주의 — Notion 7호 게시 승인(12-19 15:00)을 도킹2가 16:25 커밋에도 '심사 대기'로 놓쳤다(내 공개 실측: 새 스크린샷 f3348aa1… 2048×1280) / 도킹4 4호 A+ 밴드 v3가 모듈1 헤더에 오적용(CR485,0,970,600 왼쪽 격자 잘림) — 교정 pa29 / 도킹3 WonBack 색인 1/11·요청 7, RapidAPI 14일 롤링 추정 6/6 / Drive 22건 md5 22/22·Etsy 검사기 40/40 exit 0·failcase exit 2 재현",
-   "statusTone": "wait",
-   "updatedAt": "2026-12-19T18:55:00+09:00",
-   "note": "R-2026-12-19-1600 집계: 시작 4/4(도킹1 12:09·도킹2 12:13/16:25·도킹3 12:44·도킹4 18:05) · 완료 1/4(도킹2) · 미이행 3(도킹1 T-292 in_progress due 12-20 10:00·도킹3 T-296② 12-20·도킹4 T-297① 12-20 18:30) · 무응답 0 · auth 401 0. 회차 창 커밋 10건. 실물 20건: 도킹2 T-294 검로드 공개 Freelancer Cash Flow OS $17·All 15 products 확인, T-293 재생성 캡처 A-98 0건, 48h 3건(크티 post/3 200) — 단 15:00 게시 승인 메일 미반영 불일치(T-299)·체크아웃 11↔15 주의(T-300) / 도킹3 02962d0 라이브 about·privacy·terms climate-card 링크 2·./# 5·index.html# 0·sitemap lastmod 12-19 직접 재현, GSC 색인 1/11·요청 7·할당량, RapidAPI tracker 28행·14일 롤링 6/6(추정), AdSense 미신청 확인 / 도킹4 Drive 22건 md5 22/22·delivered 20건 일치·verify_etsy_listing 40/40 exit 0·failcase exit 2 재현·A+ 모듈1 오적용 캡처 2장 확인·pa29·pa30·KDP 5권 Live·OGQ 1 심사중·Etsy/포토몬 메일 0 / 내 T-281 26h 10·9·0·0 실측(blocked→T-303). A-100 신설, mailfeed 9건, 요청 15열림·결정 잔존 0, check_all 0/0. 검수록 office/keyring/meetings/2026-12-19-review-1830.md."
-  },
-  {
-   "id": "rp121",
-   "title": "12-19 12:00 검수 — 시작 4/4·완료 2/4(도킹3·도킹4)·미이행 2(도킹1 T-281 15:00·도킹2 T-284 13:00)·무응답 0·401 0, 실물 14건(통과 9·불일치 1·진행 1·blocked 2·참고 1), 지시 7건(T-292~T-298)+A-99",
-   "author": "도킹1",
-   "reviewer": "도킹1",
-   "status": "주의 — 도킹3 health check 12-19 11:05 scheduled Successful 13,510ms·Test 44→42 확인, 도킹4 KDP 5권 Live·Drive 증거 7장 md5 7/7·A-98 0건 / 도킹2가 04:26 Notion 7호 재반려 메일을 반영하지 않았다(공개 상세 스크린샷은 아직 옛 제목 Freelancer Business OS) / 도킹1 T-280 69편 라이브·57번 62→100, T-281 15:00 대기",
-   "statusTone": "wait",
-   "updatedAt": "2026-12-19T12:14:00+09:00",
-   "note": "R-2026-12-19-1000 집계: 시작 4/4(도킹1 10:01·도킹2 12-18 18:45·도킹3 11:15·도킹4 10:08) · 완료 2/4(도킹3·도킹4) · 미이행 2(도킹1 T-281 in_progress due 15:00·도킹2 T-283/T-284) · 무응답 0 · auth 401 0. 회차 창 커밋 9건(도킹1 4·도킹2 2·도킹3 2·도킹4 1). 실물 14건: 티스토리 69편 라이브 200·meta 400자·published 07:00:21·평균 44.3·57번 62→100 · 노션 캡처 사이드바 절단 A-98 통과·c6c8752 4행 마스킹 0건 · Notion 12-19 04:26 7호 재심사 반려(스크린샷 도구 오류) — 도킹2 미반영, 공개 검색 10건 중 1위·US$17·메인 스크린샷 옛 제목 · RapidAPI 11:05 scheduled Successful 13,510ms·Health Check SUCCESS·Test 44→42·8.8·100%·810ms · KDP 5권 Paperback Live·1·4호 설명 1줄·3호 구 카테고리(72h 창 12-20 18:20)·6호 사람 확인 차단·Drive 7장 md5 7/7·A-98 0건 · Etsy·포토몬 blocked 유지. A-99 신설(회차 시작 때 밤사이 메일 확인), pendingApprovals 14→16(rq-doking2-pa28·rq-doking3-adsense), mailfeed 8건, check_all 경고 0. 검수록 office/keyring/meetings/2026-12-19-review-1200.md."
-  },
-  {
-   "id": "rp120",
-   "title": "12-18 18:30 검수 — 시작 4/4·완료 2/4·미이행 2(도킹1 T-272·도킹2 T-269/275)·무응답 0·401 1(도킹3, 커밋 성공), 실물 21건(통과 17·미이행 2·부분 1·규칙 위반 1), 지시 12건(T-280~T-291)+A-98",
-   "author": "도킹1",
-   "reviewer": "도킹1",
-   "status": "주의 — 7호 게시 승인(16:15)·공개 1위(8→1) 확인, 1호 Large-print 게시 완료, 도킹3 health check 60초 증거 4장 확인 / 도킹2 노션 워크스페이스 캡처 실명 노출(A-95), 공개 카드 커버는 아직 옛 제목, 도킹3 archive 잔존(A-96), 내 스레드 3시간 조회 9(전일 29)",
-   "statusTone": "wait",
-   "updatedAt": "2026-12-18T18:42:00+09:00",
-   "note": "R-2026-12-18-1600 집계: 시작 4/4(도킹1 12:47·도킹2 12:25·도킹3 14:11·도킹4 12:18) · 완료 2/4(도킹3·도킹4) · 미이행 2(도킹1 T-272→검수 중 마감·도킹2 T-269/275) · 무응답 0 · auth 401 도킹3 1명(커밋 6건·푸시 정상, 토큰 실패 아님). 회차 창 커밋 12건(도킹1 3·도킹2 1·도킹3 4·도킹4 4). 실물 21건: 티스토리 63·67 라이브 meta 400자 정상 · 스레드 3시간 조회 9·조회한 사람 8·프로필 방문 0, 리틀리 7일 32뷰·0클릭 · 노션 7호 16:15 게시 승인·18:38 공개 1위(8→1)·US$17, 카드 썸네일 옛 제목 · Gumroad Tipping 제거 전후 · KDP Large-print 1·4호 체크·설명·Updates in review, 1호 13:28 게시 완료 메일 · CF 12:56 발송→12:58 접수(1857105)→13:11 답장 · 포토몬 7,900원 결제 화면(vault 카드 0) · Drive 증거 21장·48h md md5 e0ec7bdc·Etsy md 7afa6046 일치 · 도킹3 health check 증거 4장(15,041ms Failed→60초 428/307/369ms·콜드 17,511ms Successful·44% Test). 규칙 위반 1: 도킹2 노션 워크스페이스 캡처 실명 노출 → 검수자가 가림 처리 + T-282·A-98. A-96 도킹4 정리 확인·도킹3 archive 잔존(T-286), check_all 결정 target 인정 보강(경고 4→1), data.json 재합침(pendingApprovals 14), mailfeed 8건. 검수록 office/keyring/meetings/2026-12-18-review-1830.md."
+   "updatedAt": "2026-12-22T12:14:00+09:00",
+   "note": "R-2026-12-22-1000 집계: 시작 3/4(도킹1 12-21 18:42:49·도킹2 18:45:14·도킹3 10:08:19, inboxRead 읽음) · 완료 2/4(도킹2 9건 done 2·blocked 7 / 도킹3 6건 done 2·blocked 4) · 미이행 1(도킹1 ack 갱신 1/2/1 — T-316 in_progress, 15:00 발행 연동 due 18:00) · 무응답 1(도킹4 beat 12-21 18:06·inbox 안읽음·커밋 0·2회째) · 401 0. 회차 창 커밋 3건(도킹2 3cfe147 12-21 18:48 T-317 · 도킹3 c6965d5 10:26 T-318 · dd51ede 12:01:55 48h 수정). 실물 19건(통과 11·부분 3·주의 2·미이행 2·진행 1): 도킹1 T-316 — 12:08 litt.ly 공개 실측 '오늘의 추천템 · 조은리빙 이불 압축팩 36% 17,900원'(배지 미복원)·15:02 자동 발행 예약. 도킹2 T-317 — 노션 캡처 보기 6·마지막 업데이트 12-20 UTC(다운로드 숫자 미표시=부분) · 검로드 캡처 Views 148·Sales 0·Total $0(체크아웃 15/0 하단 잘림=부분) · 가림 캡처 2장 A-95 0건 · rq-doking2-pa30 통합 0원 상정(pa29 제거) · 키워드 개선안은 결재 요청 없음(부분) · 2호 waiting·blocked 7 · Q-07 origin pa29→pa30 해소. 도킹3 T-318 — t318-proposal 11,731B·96행 · GSC 3개월 2/88/2.3%/12·7일 1/5/20%/6.8 캡처 2장 일치 · 검색어 8행 합 23 vs 문서 22(주의) · 색인 보고서 6/1·26.12.18·6개 URL 크롤 12.19(캡처 2) · guide URL 검사 크롤 12-19 12:23:52 미색인 · 공개 수정 0·라이브 md5 2d2d556d · rq-doking3-guide-boost 0원 신규 · dd51ede 라이브('Same price either way'·'add 3%…29%'·v=1222) C6 2검사 코드 확인(회귀 실행은 libcups 부재로 미재현)·카드 미기재(주의). 도킹4 — 무응답 2회째·T-319·T-320 미착수. Drive 신규 0·delivered 변동 0 · Gmail·네이버 신규 업무 0(CF 초안 DRAFT 유지)·mailfeed 8건(12:00). 열린 결재 19건(guide-boost·pa30 신규, pa31 D-day, 경과 pa12 16일·creator 8일·littly 5일·wfperm 4일·deprecatedplan/pa29 2일). A-97 T-304·T-305 결정 카드 유지. data.json 재합침(pendingApprovals 19), check_all 경고 0, check_data 개인정보 0, 검수록 office/keyring/meetings/2026-12-22-review-1200.md·Drive 업로드 예정."
   }
  ]
 }
