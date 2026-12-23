@@ -6,13 +6,13 @@
  "role": "해외 디지털 상품 · B2B 데이터 수집",
  "color": "#ea7a18",
  "beat": {
-  "at": "2026-12-22T18:51:39+09:00",
-  "round": "R-2026-12-23-1000",
+  "at": "2026-12-23T12:11:39+09:00",
+  "round": "R-2026-12-23-1600",
   "auth": "ok"
  },
  "ack": {
-  "round": "R-2026-12-23-1000",
-  "at": "18:53",
+  "round": "R-2026-12-23-1600",
+  "at": "12:16",
   "items": {
    "A-90": "done",
    "Q-01": "blocked",
@@ -23,10 +23,11 @@
    "Q-06": "blocked",
    "Q-07": "blocked",
    "Q-08": "blocked",
-   "T-326": "in_progress"
+   "T-326": "done",
+   "T-330": "done"
   }
  },
- "mood": "T-326 착수(rq-doking2-pa31 evidence 09f74eb 정정·검로드 체크아웃 15/0 이탈 구간 실측 pa30 흡수 완료, 12-23 48h 업데이트 대기)",
+ "mood": "T-326·T-330 완료(48h 보고 Drive 업로드·검로드 경쟁 5개 비교 pa30 보강·evidence a82017f 정정)",
  "current": [
   {
    "title": "도킹2 1호 (프롬프트베이스)",
@@ -40,7 +41,7 @@
    "kind": "waiting",
    "progress": null,
    "status": "",
-   "note": "7종 게시 · 'Freelancer Cash Flow OS' 3위/95 유지 · 'freelancer invoice template' 미노출 · 12-20 UTC 보기 6·다운로드 0(7호 3/0) · 키워드 개선안 rq-doking2-pa31 결재 상정(승인 전 저장 0)"
+   "note": "7종 게시 · 'Freelancer Cash Flow OS' 3위/95 유지 · 'freelancer invoice template' 미노출 · 12-21 UTC 보기 6·다운로드 0(7호 3/0) · 키워드 개선안 rq-doking2-pa31 결재 대기(승인 전 저장 0)"
   },
   {
    "title": "도킹2 3호 (Apify 데이터 수집)",
@@ -54,7 +55,7 @@
    "kind": "active",
    "progress": 98,
    "status": "",
-   "note": "12-21 18:47 실측 30일 148·체크아웃 15/0·$0 · 12-22 구매자 화면 실측(상단 ZIP 4종·VAT 미표시, 체크아웃 KRW VAT 10%·BRN 입력·환불문구 미노출) pa30 흡수 · 승인 전 저장 0"
+   "note": "12-23 실측 30일 119(-29 롤링)·체크아웃 15/0·$0 · 경쟁 5개 비교표 기반 pa30 차별점 1줄 보강·evidence a82017f 정정 · 승인 전 저장 0"
   },
   {
    "title": "도킹2 5호 (청약 리포트)",
@@ -75,7 +76,7 @@
    "kind": "active",
    "progress": 80,
    "status": "",
-   "note": "크몽 38건 판매중·#871594 승인 대기 · 크티 36종 판매중·최근 30일 조회 442회(+522.5%, 전일 453→롤링 변동)·매출 0"
+   "note": "크몽 38건 판매중·#871594 승인 대기 · 크티 36종 판매중·최근 30일 조회 442회(+391.1%, 36호 9·post/3 2)·매출 0"
   },
   {
    "title": "도킹2 8호 (LaunchLint 브라우저 확장)",
@@ -86,6 +87,11 @@
   }
  ],
  "completed": [
+  {
+   "at": "12-23 12:16",
+   "title": "T-326·T-330 완료 — 48h 품질 업데이트 보고 Drive 업로드·검로드 경쟁 5개 비교(pa30 차별점 1줄)·a82017f 정정",
+   "note": "① 48h 전후 실측(Drive 검수함 2026-12-23_48h_품질업데이트_도킹2.md, ID 1w4T-gK-FcpGJ64FNt9b_WbfLaplnUPNd, 5,437B): 노션 12-21 UTC 보기 6·다운로드 0(7호 3/0, 12-22 UTC 미집계), 검로드 11.23~12.23 조회 119(-29 롤링)·체크아웃 15/0·$0, 크티 30일 442(+391.1%, 36호 9·post/3 2)·매출 0. ② 검로드 'agency retainer' 경쟁 5개 구매자 시점 비교표 작성(Notion 단독 4개 $29~$39·환불 불가 2 / XLSX 단독 $14) → pa30에 데이터 기반 차별점 1줄 흡수. ③ rq-doking2-pa30 evidence를 commit:09f74eb → commit:a82017f 정정. ④ 크몽 #871594 승인 대기·#334799 편집승인중·Gmail 신규 심사 메일 0 확인(최신 12-17). ⑤ Q-01~Q-08 blocked, requests 8/8 상한, 승인 전 공개 수정 0."
+  },
   {
    "at": "12-22 12:23",
    "title": "T-322 완료 — 노션 7호 키워드 결재(rq-doking2-pa31) 상정 및 숫자 보완 가림 캡처 3장 커밋",
@@ -140,11 +146,6 @@
    "at": "12-18 18:48",
    "title": "T-285 경품용 인스타그램 계정 사람 확인 요구 실측 및 응모 루틴 차단 표시",
    "note": "16:09 메일 원문(180일 내 본인 인증 미완료 시 영구 비활성화)과 브라우저 접속(instagram.com/accounts/suspended/) 실측으로 프로필 비공개·사용 불가 확인. 우회 로그인·재가입 없이 giveaways/profile.md에 인스타 응모 루틴 '차단' 표시 및 대표님 폰 자가 촬영 인증 안내 완료"
-  },
-  {
-   "at": "12-18 18:47",
-   "title": "T-283 노션 7호 마켓 12-18 편집 프리뷰 재생성 및 재제출(12-19 04:26 도구 오류로 반려 → T-293 대체)",
-   "note": "12-18 16:15 게시 승인 후 18:47 재생성·재제출했으나, 12-19 04:26 Notion 스크린샷 도구 오류로 메인 스크린샷 미로드 반려(1a28a9f100e77405). 12-19 12:15 재생성 1회로 새 커버·제목 정상 로드 확인(notion-7-edit-regen-masked-2026-12-19.png) 및 재제출 완료, '미리보기 추가' 직접 업로드 버튼도 확인"
   }
  ],
  "improve": [
@@ -218,13 +219,13 @@
   },
   {
    "id": "rq-doking2-pa30",
-   "title": "검로드 7호·주력 상품 첫 화면 ZIP 4종 요약 + 체크아웃 VAT·30일 환불 문구 추가 (pa29+T-326 통합)",
-   "ask": "0원 공개 문구 변경(pa29+T-326 통합안). 12-22 구매자 화면 실측(최다 이탈 Agency Retainer Profit OS 3/15 + checkout): ① 상단은 '1 file · ZIP · 3.5 MB'만 보이고 Excel 14시트·Google Sheets·Notion 6DB·46p PDF 구성은 스크롤 아래 ② 체크아웃 진입 시 KRW 자동전환+VAT 10% 별도 가산(₩55,551+₩5,559=₩61,110) 및 'Business BRN ID (optional)' 입력란 노출 ③ 30일 환불 보장 문구 체크아웃 미노출. (참고: 현 세션 장바구니 3개에 본인 테스트분이 포함돼 15열람 일부 혼입 가능) → Buy this 아래 최상단에 ZIP 4종 3~4줄 요약·VAT 10% 별도·30일 환불 강조 배치 승인 요청. 승인 전 저장·결제 0",
+   "title": "검로드 7호·주력 상품 첫 화면 ZIP 4종 요약 + 체크아웃 VAT·30일 환불 문구 추가 (pa29+T-326+T-330 통합)",
+   "ask": "0원 공개 문구 변경(pa29+T-326+T-330 통합안). 12-22 실측(최다 이탈 Agency Retainer Profit OS 3/15 + checkout): ① 상단은 '1 file · ZIP · 3.5 MB'만 보이고 4종 구성은 스크롤 아래 ② 체크아웃 KRW 자동전환+VAT 10% 별도(₩55,551+₩5,559=₩61,110)·BRN 입력란 노출 ③ 30일 환불 문구 체크아웃 미노출. 12-23 경쟁 5개 비교 차별점 1줄: \"Only $24 bundle combining Excel (14 sheets) + Google Sheets + Notion (6 DBs) + 46-page manual + 30-day refund — Notion-only rivals charge $29–$39 with no refunds, and $14 Excel-only rivals skip Notion & manuals.\" Buy this 아래 최상단 배치 승인 요청. 승인 전 저장·결제 0",
    "due": "대표님 결정",
    "urgency": "보통",
    "from": "T-326",
    "evidence": [
-    "commit:09f74eb"
+    "commit:a82017f"
    ]
   },
   {
@@ -240,6 +241,12 @@
   }
  ],
  "delivered": [
+  {
+   "at": "12-23 12:16",
+   "drive": "2026-12-23_48h_품질업데이트_도킹2.md",
+   "id": "1w4T-gK-FcpGJ64FNt9b_WbfLaplnUPNd",
+   "bytes": 5437
+  },
   {
    "at": "12-21 12:24",
    "drive": "2026-12-21_48h_품질업데이트_도킹2.md",
