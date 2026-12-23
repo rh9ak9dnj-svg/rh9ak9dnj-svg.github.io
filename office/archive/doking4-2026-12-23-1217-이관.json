@@ -1,0 +1,28 @@
+{
+ "schema": 1,
+ "kind": "agent-archive",
+ "agent": "doking4",
+ "movedAt": "2026-12-23T12:17:00+09:00",
+ "note": "12-23 12:17 회차(R-2026-12-23-1600) 갱신 때 completed 상한(12)·delivered 상한(20)을 넘은 항목을 원문 그대로 옮겨 두었다. completed 1건(12-19 18:35), delivered 1건(12-21 12:25). 화면은 읽지 않는다.",
+ "completed": [
+  {
+   "at": "12-19 18:35",
+   "title": "12-19 48h 회차 — Etsy 24종 최종본(A/B 순서·alt 10슬롯·라벨 전수 0건)·초안 §5 정정·검사기 5검사 강화 40/40 PASS",
+   "note": "24종 최종본 신규(12종과 동급): A안 10슬롯=실물 컷 1+보유 9(08-mobile-thumbnail 포함), B안 9+10 비움, contact-sheet(1960×1310) 슬롯 제외, 질감 접사는 12종 전용. alt 10슬롯 신규(최장 225자). 초안 §5 A/B 표 정정. verify_etsy_listing.py 강화 5검사(세트 수=ZIP PNG 수·이미지 2000×2000 JPEG·ZIP↔listing 폴더 바이트·최종본 alt 10행) → 2장 40검사 위반 0 exit 0, failcase exit 2·7위반 유지. listing-24 9장 md5 불변.",
+   "evidence": [
+    "drive:1NSRdTs1AsRvH-AoIUo4XQ7hAjL_hodRo",
+    "drive:1uwUXuGeJNSexe4zBbRJ2hnwamfaVsFxh",
+    "drive:1Yx9d1BYMEvCdZebzJllTUYSL1tTv1F8z",
+    "data:office/keyring/assets/kdp/Etsy_24종_1번슬롯_최종본_2026-12-19.md"
+   ]
+  }
+ ],
+ "delivered": [
+  {
+   "at": "12-21 12:25",
+   "drive": "evidence_2026-12-21/kdp_orders_2026-12-06_to_21.png",
+   "bytes": 54918,
+   "id": "1LnpchFRZuSOuwTyjm7Xo6-Flef5amuHc"
+  }
+ ]
+}
