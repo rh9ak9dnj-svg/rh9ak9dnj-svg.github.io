@@ -1,6 +1,6 @@
 # T-296 RapidAPI 공개 "Test" 42% 회복 추적표 — 파트 ①(12-19) · 파트 ② 12-20 실측
 
-- 작성: 2026-12-19 12:40 KST · 도킹3 / 파트 ② 실측 추가: 2026-12-20 11:18 KST · 도킹3
+- 작성: 2026-12-19 12:40 KST · 도킹3 / 파트 ② 실측 추가: 2026-12-20 11:18 KST · 도킹3 / 파트 ③ 추가: 2026-12-23 12:15 KST · 도킹3 (T-327②)
 - 대상: 3호 Invoice Core API RapidAPI 공개 리스팅의 `Test` 지표 (12-19 11:17 실측 **42%** → 12-20 11:18 실측 **42%** 변동 없음)
 - 범위: 파트 ① = **집계 창 조사 + 실패 6건 이탈 시점·회복 폭 추정**(§1~§3). 파트 ② = **12-20 11:05 scheduled + 공개 지표 재측정·가설 대조**(§5, 2026-12-20 11:16~11:18 완료).
 - 표기: **[확정]** = 직접 열람·공식 문서로 확인. **[추정]** = 관측값으로 역산한 가설(공식 산식 비공개).
@@ -207,3 +207,36 @@
 | **12-22 12:12** | **38%** | **9/24 = 37.5%** (12:11 수동 성공 1건 진입) |
 
 - 14일 캘린더 롤링 가설: 8/8 적중(12-20 7/7 + 12-22 세 점). 실패 6건의 창 이탈(12-28~01-01) 예측은 그대로다.
+
+## 7. 12-23 실측 — 11:05 scheduled Successful 16,841 ms(1차 200, 502 없음) · Test 42% (10/24)
+
+상세·캡처: `rapidapi-healthcheck-evidence-2026-12-23.md`.
+
+### 7-1. 12-23 11:05 scheduled [확정]
+
+| 항목 | 실측값 |
+|---|---|
+| 실행 | Today at 11:05 AM · **scheduled** · N. Virginia · **1행만**(중복 없음) |
+| 결과 | **Successful** · **16,841 ms** · 실행 ID `testexecution_d391c51d-00ff-4422-bbd1-a351d3815dd1` |
+| 1차 `Http.get` (apiResponse) | **16,588.12 ms — 200 OK** (잠든 인스턴스 기동 대기 · 502 아님 · `x-render-routing` 헤더 없음) |
+| 2차 `Http.get` (apiResponse2) | **251.91 ms — 200 OK** |
+| `Assert.equals` (apiResponse2.status == "200") | 통과 · 0.02 ms |
+| Hub Listing Health Check Status | **SUCCESS** — `Last health check test execution: 2026. 12. 23. 오전 11:05:18` |
+
+- 12-22 는 같은 11:05 에 2행(200 15,277 ms · 502 716 ms)이었는데, 12-23 은 1행이고 **1차 요청이 502 없이 16.6초 대기 뒤 200** 을 받았다. 잠든 인스턴스의 첫 요청이 항상 즉시 502 는 아니라는 실측(간헐적). 12-22 에 넣은 1회 재시도 플로우는 이번에는 쓰이지 않았지만 구조는 그대로다.
+
+### 7-2. 공개 Test 관측 이력 [확정] — 12-23 12:15 KST
+
+| 관측 시각 | Test | 근거 |
+|---|---:|---:|
+| 12-22 12:12 | 38% | 9/24 = 37.5% |
+| **12-23 12:15** | **42%** | **10/24 = 41.7%** (12-09 Failed 1건 창 이탈 + 12-23 scheduled Successful 1건 진입) |
+
+- 14일 캘린더 롤링 가설 **9/9 적중**. 공개 리스팅 나머지: Popularity 8.8 · Service Level 100% · Latency 810ms · 평점 0 (0) · 구독자 1 (BASIC) · 플랜 $0.00 BASIC / $0.00 BASIC Deprecated / $29.00 PRO 그대로.
+- 추정 전망(매일 scheduled Successful 1건 가정): 12-24 11/23=48% → 12-27 67% → 12-31 90% → 01-05 100%.
+
+### 7-3. 무료 예약 주기 옵션 확인 [확정]
+
+- Studio → Tests → API Healthcheck → Schedule 편집을 열어 옵션만 확인하고 **Cancel(저장 안 함)**: 무료 선택 가능 `Every 6 hours`·`Every 12 hours`·`Every 24 hours`(현재), 잠김 `Every 1 minute`~`Every hour`(Upgrade Plan).
+- Billing: Plan **Basic · $0 / month** · Plan Usage 22 / 2,000 · `Schedule Frequency Every 6 hours` · Starter $9/월 부터 Every 1 minute. 주기 변경은 하지 않았다(T-327③ 제안 `t327-zero-cost-502-proposal-2026-12-23.md`).
+- 공개 리스팅·Docs·테스트 플로우 수정 0건 · `rq-doking3-deprecatedplan` 미승인 유지.

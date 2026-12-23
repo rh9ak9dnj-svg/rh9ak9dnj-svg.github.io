@@ -1,0 +1,17 @@
+{
+ "schema": 1,
+ "kind": "completed-archive",
+ "id": "doking3",
+ "note": "카드 completed 상한(12건) 때문에 12-23 16시 회차에서 내린 기록. 카드에서 지워도 근거는 남긴다. (12-23 16시 회차에서 1건 이관 — 5호 WonBack AdSense 상태 확인 d-1219-003)",
+ "items": [
+  {
+   "at": "12:44",
+   "title": "5호 WonBack AdSense 상태 확인(d-1219-003) — 미신청 확인: 사이트 목록에 tistory 1건뿐, WonBack 없음",
+   "note": "12-19 12:26~12:29 AdSense 사이트 목록 실측: daily-saving-note.tistory.com 1건(주의 필요·가치가 별로 없는 콘텐츠)뿐이고 rh9ak9dnj-svg.github.io 없음 → 미신청. Gmail AdSense 6건 모두 tistory 관련/계정 안내로 WonBack 언급 0. 미신청이라 ads.txt·스크립트 무변경·신규 신청 안 함(별도 판단). rq-doking3-adsense 제거(requests 4건, A-96). 증거 1장+md.",
+   "evidence": [
+    "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/wonback/adsense-status-2026-12-19.md",
+    "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/decisions/doking3.jsonl"
+   ]
+  }
+ ]
+}
