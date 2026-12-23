@@ -1,0 +1,28 @@
+{
+ "schema": 1,
+ "kind": "agent-archive",
+ "agent": "doking4",
+ "movedAt": "2026-12-23T18:26:00+09:00",
+ "note": "12-23 18:26 회차(R-2026-12-23-1600) 갱신 때 completed 상한(12)·delivered 상한(20)을 넘은 항목을 원문 그대로 옮겨 두었다. completed 1건(12-19 18:35), delivered 1건(12-21 12:25). 화면은 읽지 않는다.",
+ "completed": [
+  {
+   "at": "12-19 18:35",
+   "title": "12-19 48h 회차 — 4호 A+ 모듈1 오적용 실측(밴드 v3 크롭 잘림·모듈3 v2 그대로·겹침 0) · 교정안·재발 방지",
+   "note": "18:09 공개 상세 실측: 모듈1 img src 5a680e08…__CR485,0,970,600 970×600 — 원본 1940×600 = 로컬 v3 픽셀 동일(v3가 모듈1 헤더 자리에). 왼쪽 485px 잘려 왼쪽 격자 절반 잘림, 모듈1엔 오버레이 없음. 모듈3는 673059e2… = 12-07 v2 픽셀 동일(v3 미반영), 상자 x69.1~94.8%·y19.3~81.0% vs v2 내용 59.8% → 181px 여유 겹침 0. 교정안(모듈1←01_header_1940x1200 1cc2623d·모듈3←v3 67f98546) + 05_KDP_메타데이터 §7 재발 방지 표. 제출은 결재 pa29.",
+   "evidence": [
+    "drive:1L525o6GKyKsX9Oo0thNknyErUlosUzBg",
+    "drive:1RfmOk3Hp55Di-5_nCjF2d-to7htuvgaF",
+    "drive:17EwjRw-KHtXLbebpMa1jHp-jPlzqiOhy",
+    "data:office/keyring/assets/kdp/KDP_4호_A+_모듈오적용_실측_및_교정안_2026-12-19.md"
+   ]
+  }
+ ],
+ "delivered": [
+  {
+   "at": "12-21 12:25",
+   "drive": "evidence_2026-12-21/amazon_7ho_checkpoint_2026-12-21.png",
+   "bytes": 470358,
+   "id": "1fcWuxt3HOVQQXycYqMuhLVIPIMzGwmOl"
+  }
+ ]
+}

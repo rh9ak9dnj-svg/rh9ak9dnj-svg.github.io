@@ -1,0 +1,6 @@
+== A-100 메일 확인 2026-12-23 18:19~18:22 KST (gog --readonly gmail · naver-mail search)
+Gmail 최근 3일(12-21~23) 15통: AliExpress·Agoda·ChatGPT·Nintendo·Instagram·Fly.io·Notion/Stripe·Adobe·Trip.com 등뿐 — CF/KDP/Etsy/포토몬/OGQ 신규 0
+Gmail 10일 플랫폼 검색: 최상단 = 내 CF 후속 초안(12-21 18:15, label DRAFT) → 12-20 18:35 KDP 게시 완료(기확인) → 12-19 14:01 CF 만족도 조사 → 12-19 12:19 KDP A+ 승인(기확인) → 12-18 CF 3통
+CF #1857105 스레드 1a2729aa20b718ee: 4통 그대로(발송 12-18 12:56 · 자동접수 12:58 · Alex 13:11 · 초안) · 새 답장 0
+CF 초안 r4676240120882769205: drafts get → labelIds ["DRAFT"] · message 1a297e2580b858b4 · To Creative Fabrica 지원팀 · 발송 0
+NAVER INBOX 12-21~23: 22통(기프티쇼·신한투자·현대차·Microsoft·쿠팡·네이버페이·KB국민은행·엠브레인·KICC·나이스정보통신 등) — OGQ/CF/KDP/Etsy/포토몬 0건

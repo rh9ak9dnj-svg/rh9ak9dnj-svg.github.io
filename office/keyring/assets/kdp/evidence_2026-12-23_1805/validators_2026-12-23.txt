@@ -1,0 +1,62 @@
+== validators 2026-12-23 18:10~18:19 KST (read-only)
+-- kakuro unittest
+Ran 31 tests in 0.954s
+
+OK
+-- scissor unittest
+Ran 63 tests in 2.257s
+
+OK
+-- pipeline unittest (1호)
+Ran 45 tests in 25.912s
+
+OK
+-- kakuro validate
+{'interior': (True, []), 'cover': (True, []), 'overlap': (True, []), 'claims': (True, [])}
+-- scissor validate
+/workspace/kdp-project/scissor-skills/build/validation.md
+OK
+ ~ SPINE: 7.9pt meets the KDP 7pt rule but is under the ~9pt needed once a 0.5 mm wrap shift is allowed for -> spine left without text on purpose
+-- cutpaste validate
+/workspace/kdp-project/cut-and-paste/build/validation.md
+OK
+-- mazes validate
+/workspace/kdp-project/cut-solve-mazes/build/validation.md
+OK
+-- aplus_band_check (work folder mode)
+[work/aplus_13]
+| `work/aplus_13/b1_03_band_1940x600.png` | 1940×600 | 1107 | **57.1%** | 93.7% | ✅ PASS (-57 px) |
+| `work/aplus_13/b1_03_band_preview_970x300.png` | 970×300 | 554 | **57.1%** | 94.0% | ✅ PASS (-28 px) |
+| `work/aplus_13/b3_03_band_1940x600.png` | 1940×600 | 1124 | **57.9%** | 96.3% | ✅ PASS (-40 px) |
+| `work/aplus_13/b3_03_band_preview_970x300.png` | 970×300 | 562 | **57.9%** | 96.3% | ✅ PASS (-20 px) |
+총 4개 · 통과 4 · 위반 0 · 한계 60.0%
+[kakuro/work/aplus_v5]
+| `kakuro/work/aplus_v5/03_band_1940x600.png` | 1940×600 | 1106 | **57.0%** | 93.3% | ✅ PASS (-58 px) |
+| `kakuro/work/aplus_v5/03_band_preview_970x300.png` | 970×300 | 553 | **57.0%** | 93.3% | ✅ PASS (-29 px) |
+총 2개 · 통과 2 · 위반 0 · 한계 60.0%
+[cut-and-paste/work/aplus_2]
+| `cut-and-paste/work/aplus_2/03_band_1940x600.png` | 1940×600 | 726 | **37.4%** | 93.2% | ✅ PASS (-438 px) |
+| `cut-and-paste/work/aplus_2/03_band_cutpaste_1940x600.png` | 1940×600 | 726 | **37.4%** | 93.2% | ✅ PASS (-438 px) |
+총 2개 · 통과 2 · 위반 0 · 한계 60.0%
+[cut-solve-mazes/work/aplus_5]
+| `cut-solve-mazes/work/aplus_5/05_03_band_1940x600.png` | 1940×600 | 1124 | **57.9%** | 91.5% | ✅ PASS (-40 px) |
+| `cut-solve-mazes/work/aplus_5/05_03_band_preview_970x300.png` | 970×300 | 563 | **58.0%** | 91.7% | ✅ PASS (-19 px) |
+총 2개 · 통과 2 · 위반 0 · 한계 60.0%
+-- aplus_chart_spec --check
+OK
+-- backmatter_check
+[PASS] 1호 워드서치                122쪽 · 리뷰 요청 쪽 없음     · —
+[PASS] 3호 가위놀이                104쪽 · 리뷰 요청 쪽 104    · If your child enjoyed this book, a short review helps other · ⚠ 혼재(T-240 추가 권고)
+[PASS] 2권 컷&페이스트              106쪽 · 리뷰 요청 쪽 106    · If your child enjoyed this book, a short review helps other · ⚠ 혼재(T-240 추가 권고)
+[PASS] 3권 미로                  106쪽 · 리뷰 요청 쪽 106    · If your child enjoyed this book, a short review helps other · ⚠ 혼재(T-240 추가 권고)
+[PASS] 4호 카쿠로                 146쪽 · 리뷰 요청 쪽 없음     · —
+[PASS] 1호 워드서치 개정판 샘플         123쪽 · 리뷰 요청 쪽 123    · If this book gave you a good hour or two, an honest review on Amazon helps other
+[PASS] 3호 가위놀이 개정판 샘플         105쪽 · 리뷰 요청 쪽 105    · If your child enjoyed this book, an honest review on Amazon helps other
+[PASS] 2권 컷&페이스트 개정판 샘플       107쪽 · 리뷰 요청 쪽 107    · If your child enjoyed this book, an honest review on Amazon helps other
+[PASS] 3권 미로 개정판 샘플           107쪽 · 리뷰 요청 쪽 107    · If your child enjoyed this book, an honest review on Amazon helps other
+[PASS] 4호 카쿠로 개정판 샘플          147쪽 · 리뷰 요청 쪽 147    · If this book gave you a good hour or two, an honest review on Amazon
+
+총 10권 · 통과 10 · 위반 0 · 혼재 경고 3
+-- etsy verify
+
+총 2장 · 검사 46개 · 위반 0개

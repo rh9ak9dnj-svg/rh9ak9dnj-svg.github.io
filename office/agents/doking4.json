@@ -6,14 +6,14 @@
  "role": "KDP 출판 · Creative Fabrica 다작",
  "color": "#62a02c",
  "beat": {
-  "at": "2026-12-23T12:11:29+09:00",
+  "at": "2026-12-23T18:08:08+09:00",
   "round": "R-2026-12-23-1600",
   "auth": "ok"
  },
- "mood": "12-23 16:00 회차(R-2026-12-23-1600·T-332) — 12:11 beat·OGQ 1호 10:03 실측(판매중 0·심사중 1·심사반려 0·판매중지 0, 심사 등록일 12-08, 14일째·다음 12-30 10:00)·12-24 3검색어 게이트 측정 기록표+판정표 사전 작성 완료·pa31 DRAFT 유지·발송 0. / 열린 결재: pa29·pa30·pa07·pa31(12-22 마감 경과)·pa32",
+ "mood": "12-23 18:05 48h 회차(T-328④·T-332②) — 3호·2권·3권 T-240 별도 1쪽 샘플 빌드(105/107/107쪽, Live PDF 불변)·backmatter_check 10/10 PASS·검증기 전수 PASS(63·45·31 OK·밴드 10/10·Etsy 46/46)·12-24 게이트 프로토콜 편입. T-329(18:25 3호 카테고리 재확인)는 별도 회차 대기. / 열린 결재: pa29·pa30·pa07·pa31(12-22 마감 경과)·pa32",
  "ack": {
   "round": "R-2026-12-23-1600",
-  "at": "12:17",
+  "at": "18:26",
   "items": {
    "A-90": "done",
    "Q-01": "blocked",
@@ -21,7 +21,7 @@
    "Q-03": "blocked",
    "Q-04": "blocked",
    "Q-05": "blocked",
-   "T-328": "in_progress",
+   "T-328": "done",
    "T-329": "open",
    "T-332": "in_progress"
   },
@@ -30,12 +30,11 @@
    "Q-02": "대표님 pa30 결정 — 6호 개정판 여부 + 6호·4호 백엔드 키워드 보완(제안표 첨부)",
    "Q-03": "CF 승인 후 대표님 본인 인증(신분증·OTP)",
    "Q-04": "대표님 pa31 미승인(12-22 마감 경과) — CF 후속 초안 r4676240120882769205 DRAFT 유지·발송 0",
-   "Q-05": "대표님 pa32 미승인 — 1호·4호 T-240 백매터 1쪽 개정판 반영",
-   "T-328": "18:05 예약 회차 대기 — ④ 48h 0원 업데이트·3호·2권·3권 T-240 샘플 빌드·backmatter_check 7/7만, KDP 업로드 0",
-   "T-329": "18:25 예약 회차 대기 — 3호 카테고리 반영 재확인·7호 공개 상세(체크포인트 시 blocked), 추가 Publish 금지",
-   "T-332": "18:05·18:25 예약 실행 후 마감 — ① beat·OGQ 1호 14일째·③ 12-24 게이트 기록표 사전 작성 완료"
+   "Q-05": "대표님 pa32 미승인 — 1호·4호 T-240 백매터 1쪽 개정판 반영(3호·2권·3권 분리는 보류·pa32 뒤 재개)",
+   "T-329": "18:25 별도 예약 회차 대기 — 3호 카테고리 반영 재확인·7호 공개 상세(체크포인트 시 blocked 1줄), 추가 Publish 금지",
+   "T-332": "18:25 T-329 별도 회차만 남음"
   },
-  "note": "12-23 16:00 회차(R-2026-12-23-1600·T-332). ① 12:11 round_sync --beat(auth ok) 기록 — 오전 10:03 beat 미푸시 무응답 복귀. ② OGQ 1호 10:03 실측: 판매중 0·심사중 1·심사반려 0·판매중지 0(리뷰하는 볼찌, 화면 표기 심사 등록일 2026년 12월 08일, 14일째), 다음 확인 2026-12-30 10:00으로 연기. ③ T-332 ③: 12-24 10:00 게이트(헤드 1+롱테일 L1~L3) 측정 기록표+§3-3 판정표(G-A/G-B/G-C/차단) 사전 작성 → office/keyring/assets/kdp/KDP_3호_12-24_게이트_측정기록표_2026-12-23.md 12,078B·md5 89957670, Drive 검수함 1I2H90AF… md5 일치. Amazon 검색 0·저장·제출 0. ④ A-100: CF 초안 r4676240120882769205 DRAFT 유지·발송 0(스레드 1a2729aa20b718ee 4통, 새 답장 0), Gmail 7일 KDP·Etsy·포토몬·OGQ 신규 0(최신 KDP 12-20 18:35 게시 완료·CF 만족도 12-19 14:01), NAVER 12-21~23 서비스 신규 0. ⑤ T-328 in_progress(① 완료·③ pa31 DRAFT 유지, ④ 18:05 예약)·T-329 open(18:25 예약, 추가 Publish 금지)·T-332 in_progress(② 18:05·18:25 예약 후 마감). Q-01~Q-05 blocked 유지(pa29·pa30·pa07·pa31·pa32 미승인)."
+  "note": "12-23 18:05 48h 회차(R-2026-12-23-1600·T-328④·T-332②). ① T-328 ④: 3호·2권·3권 T-240 별도 1쪽 샘플 빌드(review_page=True 옵션, 기본 False) — 3호 105쪽 495,139B 4d39a36a · 2권 107쪽 1,267,096B f3507e26 · 3권 107쪽 842,082B de04eaf3, Live 104/106/106쪽 md5 9eb58f54·d890acd3·96386a21 불변. ② backmatter_check 7→10 대상 확장+혼재 경고 → 10/10 PASS exit 0(혼재 경고 3=기존 Live 3호·2권·3권만). ③ 검증기 전수: kakuro 31 OK·scissor 63 OK(60→63)·pipeline 45 OK·validate 4종 OK·aplus 밴드 10/10 PASS·차트 OK·Etsy 46/46 PASS. ④ CF 포트폴리오 md5 c938a829=라이브·ZIP 3종/Etsy ZIP 4종 testzip 0. ⑤ A-100: CF 초안 r4676240120882769205 DRAFT·발송 0, 새 답장 0, Gmail·NAVER 플랫폼 신규 0. ⑥ T-329 open(18:25 별도 회차, 이번 Amazon/KDP 접속 0)·T-332 in_progress(18:25만 남음). Q-01~Q-05 blocked 유지. ⑦ 48h 보고서 17,757B 9739a925, Drive 1aNkyDuhhX9WdfWeipyi4KbWgW1rGTeK4 md5 일치, 증거 19건 Drive 1eNx8tR44P8W8EullcC4NK8CI9PffHJzQ md5 19/19."
  },
  "current": [
   {
@@ -43,7 +42,7 @@
    "kind": "waiting",
    "progress": null,
    "status": "",
-   "note": "104쪽·$9.99/$3.15 · 12-03 Live. 12-21 12:18 브레드크럼 구 카테고리(Papercrafts) 유지. 18:10 Amazon 검색 `scissor skills activity book for kids ages 3-5` 1·2쪽(32위) 0건. A+ 노출·리뷰 0. 다음 12-23 18:25(T-329) 재확인."
+   "note": "104쪽·$9.99/$3.15 · 12-03 Live · B0HVWBVF1F. 12-21 브레드크럼 구 카테고리 유지. T-240 별도 1쪽 샘플 107쪽 de04eaf3(Live 106쪽 96386a21 불변). A+ 노출·리뷰 0. 12-23 18:25(T-329) 7호 공개 상세 대기."
   },
   {
    "title": "도킹4 5호 (OGQ 리뷰하는 볼찌 24종)",
@@ -64,14 +63,14 @@
    "kind": "active",
    "progress": 65,
    "status": "",
-   "note": "CF 입점 신청 12-03 접수(#1857105). 12-23 12:1x 확인: 초안 r4676240120882769205 DRAFT 유지·발송 0, 새 답장 0(마지막 Alex 12-18 13:11·만족도 조사 12-19). pa31 12-22 마감 미승인 경과. 포트폴리오 375px 가로 스크롤 0·ZIP 3종 testzip 0."
+   "note": "CF 입점 신청 12-03 접수(#1857105). 12-23 18:22 확인: 초안 r4676240120882769205 DRAFT·발송 0, 새 답장 0(마지막 Alex 12-18 13:11). pa31 12-22 마감 미승인 경과. 포트폴리오 라이브 md5 c938a829=저장소·ZIP 3종 testzip 0."
   },
   {
    "title": "Book #1 — Scissor Skills (내부 3호) Live — ASIN B0HTZ9P3NM",
    "kind": "waiting",
    "progress": null,
    "status": "",
-   "note": "104쪽·$9.99/$3.15 · Live · B0HTZ9P3NM. 12-21 18:10 검색 1·2쪽 0건·BSR 없음·리뷰 0·A+ 노출·브레드크럼 Papercrafts. 12-23 18:25 카테고리 재확인(T-329, 추가 Publish 0). 12-24 게이트 측정 기록표 사전 작성."
+   "note": "104쪽·$9.99/$3.15 · Live · B0HTZ9P3NM. T-240 별도 1쪽 샘플 105쪽 4d39a36a(Live 104쪽 9eb58f54 불변, 분리 보류·pa32 뒤 재개). 12-23 18:25 카테고리 재확인(T-329 별도 회차, 추가 Publish 0). 12-24 10:00 게이트 측정기록표 작성 완료."
   },
   {
    "title": "Kakuro Extra Large Print (내부 4호) Live — ASIN B0HTZYS3YX",
@@ -85,7 +84,7 @@
    "kind": "routine",
    "progress": null,
    "status": "",
-   "note": "12-23 16:00 회차: OGQ 1호 10:03 실측(심사중 1·14일째)·T-332 ③ 12-24 3검색어 게이트 측정 기록표+판정표 사전 작성(읽기 전용)·A-100 확인(초안 DRAFT·신규 0). 18:05·18:25 예약 회차에서 T-328·T-329 마감 예정."
+   "note": "12-23 18:05 48h 회차: 3호·2권·3권 T-240 별도 1쪽 샘플 빌드(105/107/107쪽, Live 불변)·backmatter_check 10/10 PASS·검증기 전수 PASS·12-24 게이트 프로토콜 편입·A-100 신규 0. T-329(18:25)는 별도 회차 대기."
   },
   {
    "title": "도킹4 6호 (Etsy 디지털 패턴 12·24종)",
@@ -96,6 +95,16 @@
   }
  ],
  "completed": [
+  {
+   "at": "12-23 18:24",
+   "title": "12-23 18:05 48h 회차(T-328④·T-332②) — 3호·2권·3권 T-240 별도 1쪽 샘플 빌드(105/107/107쪽) · backmatter_check 10/10 · 검증기 전수 PASS · 12-24 게이트 프로토콜 편입",
+   "note": "① 3호·2권·3권 `review_page=False` 기본 옵션 신설, review_page=True 샘플 전용 경로 — 3호 105쪽 495,139B 4d39a36a · 2권 107쪽 1,267,096B f3507e26 · 3권 107쪽 842,082B de04eaf3. Live 104/106/106쪽 md5 9eb58f54·d890acd3·96386a21·plan.json 불변. ② `backmatter_check.py` 대상 7→10+`mixed_with_promotion` 경고 → 10/10 PASS exit 0(혼재 경고 3=기존 Live 3호·2권·3권만). ③ `build_review_note_samples.py` 신설·150dpi 육안·scissor 테스트 60→63 OK. ④ 검증기 전수: kakuro 31 OK·pipeline 45 OK·validate 4종 OK·aplus 밴드 10/10·차트 OK·Etsy 46/46. ⑤ CF 포트폴리오·ZIP 3종·Etsy ZIP 4종 무결성 통과, OGQ 14일째 유지(재접속 0), A-100 신규 0·초안 DRAFT. ⑥ 48h 보고서에 12-24 게이트 프로토콜 편입. T-329 18:25 별도 대기.",
+   "evidence": [
+    "drive:1aNkyDuhhX9WdfWeipyi4KbWgW1rGTeK4",
+    "drive:1eNx8tR44P8W8EullcC4NK8CI9PffHJzQ",
+    "data:office/keyring/assets/kdp/2026-12-23_48h_품질업데이트_도킹4.md"
+   ]
+  },
   {
    "at": "12-23 12:17",
    "title": "12-23 16:00 회차(T-332) — 12:11 beat·OGQ 1호 10:03 실측(심사중 1·14일째)·12-24 3검색어 게이트 측정 기록표+판정표 사전 작성(읽기 전용)·A-100(초안 DRAFT·신규 0)",
@@ -223,17 +232,6 @@
     "drive:1sBHAHUJlIxbYqqFjOY7NaycXyezxBKLp",
     "data:office/keyring/assets/kdp/KDP_유료광고_재검토_2026-12-20.md"
    ]
-  },
-  {
-   "at": "12-19 18:35",
-   "title": "12-19 48h 회차 — 4호 A+ 모듈1 오적용 실측(밴드 v3 크롭 잘림·모듈3 v2 그대로·겹침 0) · 교정안·재발 방지",
-   "note": "18:09 공개 상세 실측: 모듈1 img src 5a680e08…__CR485,0,970,600 970×600 — 원본 1940×600 = 로컬 v3 픽셀 동일(v3가 모듈1 헤더 자리에). 왼쪽 485px 잘려 왼쪽 격자 절반 잘림, 모듈1엔 오버레이 없음. 모듈3는 673059e2… = 12-07 v2 픽셀 동일(v3 미반영), 상자 x69.1~94.8%·y19.3~81.0% vs v2 내용 59.8% → 181px 여유 겹침 0. 교정안(모듈1←01_header_1940x1200 1cc2623d·모듈3←v3 67f98546) + 05_KDP_메타데이터 §7 재발 방지 표. 제출은 결재 pa29.",
-   "evidence": [
-    "drive:1L525o6GKyKsX9Oo0thNknyErUlosUzBg",
-    "drive:1RfmOk3Hp55Di-5_nCjF2d-to7htuvgaF",
-    "drive:17EwjRw-KHtXLbebpMa1jHp-jPlzqiOhy",
-    "data:office/keyring/assets/kdp/KDP_4호_A+_모듈오적용_실측_및_교정안_2026-12-19.md"
-   ]
   }
  ],
  "improve": [
@@ -310,6 +308,12 @@
   }
  ],
  "delivered": [
+  {
+   "at": "12-23 18:24",
+   "drive": "2026-12-23_48h_품질업데이트_도킹4.md",
+   "bytes": 17757,
+   "id": "1aNkyDuhhX9WdfWeipyi4KbWgW1rGTeK4"
+  },
   {
    "at": "12-23 12:17",
    "drive": "KDP_3호_12-24_게이트_측정기록표_2026-12-23.md",
@@ -423,12 +427,6 @@
    "drive": "evidence_2026-12-21/amazon_3ho_aplus_from_publisher_2026-12-21.png",
    "bytes": 220022,
    "id": "1AN7ne_UNhZfMqF762aJBx-Cc8QUZCkC7"
-  },
-  {
-   "at": "12-21 12:25",
-   "drive": "evidence_2026-12-21/amazon_7ho_checkpoint_2026-12-21.png",
-   "bytes": 470358,
-   "id": "1fcWuxt3HOVQQXycYqMuhLVIPIMzGwmOl"
   }
  ],
  "ui": {

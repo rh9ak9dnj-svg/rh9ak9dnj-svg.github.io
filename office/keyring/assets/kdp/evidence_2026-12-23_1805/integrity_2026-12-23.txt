@@ -1,0 +1,18 @@
+== 무결성 확인 2026-12-23 18:10~18:18 KST (읽기 전용)
+CF 포트폴리오 라이브 https://rh9ak9dnj-svg.github.io/cf-portfolio/index.html
+  - 라이브 30,624B md5 c938a82906c9c6822d550f9713f675b1 = 저장소 repo-doking4/cf-portfolio/index.html (curl 1회, 일치)
+  - 'ending in 53' 1회 존재
+CF ZIP 3종 (testzip None · 내부 혼입 0)
+  - Scissor_Skills_KDP_Interior_47_SVG.zip            2,680,715B md5 05453985 · 49항목
+  - Cut_and_Paste_KDP_Interior_106pages.zip           1,208,985B md5 fbaf899c · 2항목
+  - Cut_and_Solve_Mazes_KDP_Interior_106pages.zip       795,149B md5 a38b5cc2 · 2항목
+Etsy ZIP 4종 (testzip None)
+  - 배포 12종 GeometricDigitalPaper_12SeamlessPatterns_12x12_300dpi_PNG.zip 678,666B md5 4ad01886 · 14항목 (README.txt 1 = 정상 동봉)
+  - 배포 24종 GeometricDigitalPaper_24SeamlessPatterns_12x12_300dpi_PNG.zip 1,517,837B md5 479a8661 · 26항목 (README.txt 1)
+  - 리스팅 12종 etsy-listing-images-12.zip 2,806,680B md5 15554bf5 · 8항목
+  - 리스팅 24종 etsy-listing-images-24.zip 3,245,097B md5 3e4ed732 · 9항목
+기본 Live PDF 불변 (샘플 빌드 전후 md5 동일)
+  - 3호 scissor-skills/build/interior.pdf         104쪽 9eb58f54e31446e4b8bef3879e11c69b
+  - 2권 cut-and-paste/build/interior.pdf         106쪽 d890acd35ac33b7af13fa446dcfc5dfe
+  - 3권 cut-solve-mazes/build/interior.pdf       106쪽 96386a21ec0d87c18d6c6dfd2c06bc2e
+  - 3호/2권 plan.json md5 2c5a951a… / f4ee789a… 불변

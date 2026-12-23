@@ -1,0 +1,47 @@
+[
+ {
+  "book": "3호 가위놀이",
+  "sample": "scissor-skills/build/interior_review_note_sample.pdf",
+  "pages": 105,
+  "expected_pages": 105,
+  "bytes": 495139,
+  "md5": "4d39a36a430ba9baad0898c875297f70",
+  "last_page": 105,
+  "last_has_title": true,
+  "last_has_honest": true,
+  "live_live_pages": 104,
+  "live_md5": "9eb58f54e31446e4b8bef3879e11c69b",
+  "live_bytes": 494561,
+  "ok": true
+ },
+ {
+  "book": "2권 컷&페이스트",
+  "sample": "cut-and-paste/build/interior_review_note_sample.pdf",
+  "pages": 107,
+  "expected_pages": 107,
+  "bytes": 1267096,
+  "md5": "f3507e266d4a97979b8c945aade9c1f7",
+  "last_page": 107,
+  "last_has_title": true,
+  "last_has_honest": true,
+  "live_live_pages": 106,
+  "live_md5": "d890acd35ac33b7af13fa446dcfc5dfe",
+  "live_bytes": 1266248,
+  "ok": true
+ },
+ {
+  "book": "3권 미로",
+  "sample": "cut-solve-mazes/build/interior_review_note_sample.pdf",
+  "pages": 107,
+  "expected_pages": 107,
+  "bytes": 842082,
+  "md5": "de04eaf33e5a97ed3543ec735c4afc03",
+  "last_page": 107,
+  "last_has_title": true,
+  "last_has_honest": true,
+  "live_live_pages": 106,
+  "live_md5": "96386a21ec0d87c18d6c6dfd2c06bc2e",
+  "live_bytes": 841232,
+  "ok": true
+ }
+]
