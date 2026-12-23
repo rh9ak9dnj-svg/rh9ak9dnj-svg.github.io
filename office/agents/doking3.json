@@ -6,7 +6,7 @@
  "role": "글로벌 개발 툴 — 1순위 피그마 다국어 검수 · 2순위 프레이머 유료 플러그인",
  "color": "#e8b02a",
  "beat": {
-  "at": "2026-12-23T12:12:16+09:00",
+  "at": "2026-12-23T12:36:07+09:00",
   "round": "R-2026-12-23-1600",
   "auth": "ok"
  },
@@ -20,7 +20,7 @@
    "Q-03": "blocked",
    "Q-04": "blocked",
    "Q-05": "blocked",
-   "T-327": "in_progress",
+   "T-327": "done",
    "T-331": "done"
   },
   "blockedBy": {
@@ -30,9 +30,9 @@
    "Q-04": "rq-doking3-deprecatedplan 대표님 결재 대기",
    "Q-05": "rq-doking3-guide-boost 대표님 결재 대기(decisions 결정 없음 — 공개 수정 0)"
   },
-  "note": "12-23 16시 회차(beat 12:12:16 무응답 복귀). T-331 done — guide-boost 사전 체크리스트(t331-guide-boost-checklist-2026-12-23.md: guide eb9ef8c·md5 2d2d556d·about 02962d0·index f64dfa9 기준선·범위 A·B·회귀 14/14·롤백). T-327 in_progress — ② RapidAPI 12-23 11:05 scheduled 1행 Successful 16,841ms(1차 200 16,588ms·502 없음)·Test 38→42%(10/24)·Health SUCCESS, ③ 0원 502 개선안 1개(cron-job.org 5분 워밍 18h 창·T-327③ 문서). ① GSC 재조회는 12:35 예약 실행 담당으로 남김. rq-doking3-guide-boost decisions 결정 없음=미승인 → 공개 파일·GSC 색인 요청 0건. A-99·A-100 메일 최근 24h 도킹3 변동 0. 결재 5건 blocked."
+  "note": "12-23 16시 회차(beat 12:36:07 후속). T-331 done — guide-boost 사전 체크리스트(t331-guide-boost-checklist-2026-12-23.md: guide eb9ef8c·md5 2d2d556d·롤백·회귀 14/14). T-327 done — ① GSC 12:37 재조회: 최종 업데이트 3.5시간 전·범위 11-26~12-21(12-22 미반영), 3개월 2클릭·89노출·2.2%·12위, 7일 1·6·16.7%·7.5, 12-19 재크롤 뒤 3일 6노출·1클릭(브랜드) → 회복 단정 보류, 색인 보고서 26.12.18 6/1 그대로(10/11 미반영)·guide 미색인 변동 없음·색인 요청 0. ② RapidAPI 11:05 scheduled Successful 16,841ms·Test 42%·Health SUCCESS. ③ 0원 502 개선안 1개(cron-job.org 5분·18h). rq-doking3-guide-boost decisions 결정 없음=미승인 → 공개 파일 수정 0. A-99·A-100 메일 24h 도킹3 변동 0. 결재 5건 blocked."
  },
- "mood": "12-23 16시 회차(12:12 beat 복귀): T-327② 11:05 scheduled Successful 16,841ms(1차 200·502 없음)·Test 38→42% · ③ 0원 502 개선안 1개(cron-job.org 5분·18h) · T-331 guide-boost 체크리스트 · 미승인 공개 수정 0·결재 5건 blocked·GSC ①은 12:35 예약.",
+ "mood": "12-23 16시 회차 마감: T-327 done — GSC 12:37 재조회 12-21 반영(3개월 2·89·2.2%·12위·7일 1·6·16.7%·7.5, 12-21 비브랜드 노출+1) · 회복 단정 보류 · 색인 6/1 그대로·guide 미색인 · RapidAPI 11:05 Success 16,841ms·Test 42% · 0원 502 개선안 · 미승인 공개 수정 0·결재 5건 blocked.",
  "current": [
   {
    "title": "도킹3 2호 (피그마 다국어 검수)",
@@ -67,17 +67,31 @@
    "kind": "routine",
    "progress": null,
    "status": "",
-   "note": "12-22 48h 회차 완료(11:43~12:20): 3호 헬스체크 502→재시도(콜드 Success 24,049ms)·Health SUCCESS·Test 38%, 5호 할증·동률 문구(dd51ede)·회귀 14/14. 다음 12-24. 결재 5건 대기."
+   "note": "12-23 48h 전: GSC 재조회(회복 보류)·RapidAPI 11:05 Success 16,841ms·Test 42%·0원 502 개선안(cron-job.org 5분). 12-22 48h 회차 완료(3호 재시도·5호 문구 dd51ede·회귀 14/14). 다음 12-24. 결재 5건 대기."
   },
   {
    "title": "도킹3 5호 (WonBack 달러 애드센스 웹툴)",
    "kind": "active",
    "progress": 60,
    "status": "",
-   "note": "12-22 48h: climate-card 할증 3%/29%·동률 문구(dd51ede)·회귀 C6 14/14. 12-23 T-331 guide-boost 사전 체크리스트 작성(기준선 guide md5 2d2d556d·롤백) — 승인 전 공개 수정 0 · AdSense 미신청 · 결재 대기."
+   "note": "12-23: GSC 12:37 재조회 3개월 2클릭·89노출·2.2%·12위(12-21 노출+1 비브랜드), 7일 1·6·16.7%·7.5 — 3일 소폭 재개, 회복 단정 보류. 색인 보고서 26.12.18 6/1 그대로(10/11 미반영)·guide 미색인. T-331 체크리스트·승인 전 수정 0·AdSense 미신청."
   }
  ],
  "completed": [
+  {
+   "at": "12:42",
+   "title": "T-327① GSC 12-23 12:37 재조회 — 12-21 반영(3개월 2·89·2.2%·12위, 7일 1·6·16.7%·7.5) · 색인 보고서 26.12.18 6/1 그대로(10/11 미반영) · guide 미색인 변동 없음",
+   "note": "12:37~12:40 KST, 속성 https://rh9ak9dnj-svg.github.io/ (/u/1), 최종 업데이트 3.5시간 전 · 범위 11-26~12-21(12-21 반영·12-22 미반영). 3개월 2클릭·89노출·2.2%·12위, 7일 1·6·16.7%·7.5, 일별 12-19 1/1·12-20 0/4·12-21 0/1. 12-19 재크롤 뒤 3일 합 6노출(12-21 비브랜드 south korea tax refund calculator 6→7)·클릭 1(브랜드) → 이탈 아님·회복 단정 보류. 3개월 검색어 합 24(2+7+7+3+2+1+1+1). 페이지 색인 보고서 26.12.18 6/1 그대로(12-20 요청 4건 미반영=10/11 아님). guide URL 검사 미등록·크롤링됨-미색인·최근 크롤링 12-19 12:23:52. 색인 요청 0·공개 수정 0·결재 5건 blocked·메일 24h 변동 0. 캡처 6장(아바타 가림)·t327-gsc-recheck-2026-12-23.md.",
+   "evidence": [
+    "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/wonback/t327-gsc-recheck-2026-12-23.md",
+    "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/wonback/gsc-performance-3m-2026-12-23.png",
+    "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/wonback/gsc-performance-7d-2026-12-23.png",
+    "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/wonback/gsc-performance-7d-daily-2026-12-23.png",
+    "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/wonback/gsc-performance-3m-pages-2026-12-23.png",
+    "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/wonback/gsc-pages-2026-12-23.png",
+    "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/wonback/gsc-guide-inspect-2026-12-23.png"
+   ]
+  },
   {
    "at": "12:27",
    "title": "T-331·T-327②③ — 12-23 11:05 scheduled Successful 16,841ms(1차 200 16,588ms·502 없음) · Test 38→42%(10/24) · 0원 502 개선안 1개(cron-job.org 5분 워밍 18h) · guide-boost 사전 체크리스트(승인 전 수정 0)",
@@ -228,14 +242,6 @@
    "evidence": [
     "commit:02962d0",
     "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/wonback/indexing-2026-12-19.md"
-   ]
-  },
-  {
-   "at": "12:44",
-   "title": "T-296① RapidAPI Test 42% 회복 추적표 — 공식 창 비공개(확정)·최근 14일 롤링 6/6 일치(추정)·실패 6건 12-28~01-01 이탈",
-   "note": "12-19 12:33~12:35 Studio Results 3페이지 28행 전부(성공 14·실패 14) 열람. 확정: FAQ 는 Popularity/Latency/Service Level(최근 30일) 3지표만 정의하고 Test 산식·창은 공개 문서·화면에 없음(배지 툴팁 0). 추정: 관측 6점(64/53/45/39/44/42%)이 '최근 14일 성공률'과 6/6 일치(누적·30일·최근 K회 불일치). 실패 6건 이탈 12-28~01-01, 매일 scheduled 성공 가정 시 42→74→84→94→100%. 파트② 12-20.",
-   "evidence": [
-    "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/invoice-api/rapidapi-test-recovery-tracker-2026-12-19.md"
    ]
   }
  ],

@@ -2,7 +2,7 @@
  "schema": 1,
  "kind": "completed-archive",
  "id": "doking3",
- "note": "카드 completed 상한(12건) 때문에 12-23 16시 회차에서 내린 기록. 카드에서 지워도 근거는 남긴다. (12-23 16시 회차에서 1건 이관 — 5호 WonBack AdSense 상태 확인 d-1219-003)",
+ "note": "카드 completed 상한(12건) 때문에 12-23 16시 회차에서 내린 기록. 카드에서 지워도 근거는 남긴다. (12-23 16시 회차에서 1건 이관 — 5호 WonBack AdSense 상태 확인 d-1219-003) 12-23 16시 회차 후속(GSC ①) 완료 반영으로 1건 추가 이관(T-296① RapidAPI Test 42% 회복 추적표).",
  "items": [
   {
    "at": "12:44",
@@ -11,6 +11,14 @@
    "evidence": [
     "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/wonback/adsense-status-2026-12-19.md",
     "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/decisions/doking3.jsonl"
+   ]
+  },
+  {
+   "at": "12:44",
+   "title": "T-296① RapidAPI Test 42% 회복 추적표 — 공식 창 비공개(확정)·최근 14일 롤링 6/6 일치(추정)·실패 6건 12-28~01-01 이탈",
+   "note": "12-19 12:33~12:35 Studio Results 3페이지 28행 전부(성공 14·실패 14) 열람. 확정: FAQ 는 Popularity/Latency/Service Level(최근 30일) 3지표만 정의하고 Test 산식·창은 공개 문서·화면에 없음(배지 툴팁 0). 추정: 관측 6점(64/53/45/39/44/42%)이 '최근 14일 성공률'과 6/6 일치(누적·30일·최근 K회 불일치). 실패 6건 이탈 12-28~01-01, 매일 scheduled 성공 가정 시 42→74→84→94→100%. 파트② 12-20.",
+   "evidence": [
+    "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/invoice-api/rapidapi-test-recovery-tracker-2026-12-19.md"
    ]
   }
  ]
