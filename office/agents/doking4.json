@@ -13,7 +13,7 @@
  "mood": "12-23 18:05 48h 회차(T-328④·T-332②) — 3호·2권·3권 T-240 별도 1쪽 샘플 빌드(105/107/107쪽, Live PDF 불변)·backmatter_check 10/10 PASS·검증기 전수 PASS(63·45·31 OK·밴드 10/10·Etsy 46/46)·12-24 게이트 프로토콜 편입. T-329(18:25 3호 카테고리 재확인)는 별도 회차 대기. / 열린 결재: pa29·pa30·pa07·pa31(12-22 마감 경과)·pa32",
  "ack": {
   "round": "R-2026-12-23-1600",
-  "at": "18:26",
+  "at": "18:21",
   "items": {
    "A-90": "done",
    "Q-01": "blocked",
@@ -34,7 +34,7 @@
    "T-329": "18:25 별도 예약 회차 대기 — 3호 카테고리 반영 재확인·7호 공개 상세(체크포인트 시 blocked 1줄), 추가 Publish 금지",
    "T-332": "18:25 T-329 별도 회차만 남음"
   },
-  "note": "12-23 18:05 48h 회차(R-2026-12-23-1600·T-328④·T-332②). ① T-328 ④: 3호·2권·3권 T-240 별도 1쪽 샘플 빌드(review_page=True 옵션, 기본 False) — 3호 105쪽 495,139B 4d39a36a · 2권 107쪽 1,267,096B f3507e26 · 3권 107쪽 842,082B de04eaf3, Live 104/106/106쪽 md5 9eb58f54·d890acd3·96386a21 불변. ② backmatter_check 7→10 대상 확장+혼재 경고 → 10/10 PASS exit 0(혼재 경고 3=기존 Live 3호·2권·3권만). ③ 검증기 전수: kakuro 31 OK·scissor 63 OK(60→63)·pipeline 45 OK·validate 4종 OK·aplus 밴드 10/10 PASS·차트 OK·Etsy 46/46 PASS. ④ CF 포트폴리오 md5 c938a829=라이브·ZIP 3종/Etsy ZIP 4종 testzip 0. ⑤ A-100: CF 초안 r4676240120882769205 DRAFT·발송 0, 새 답장 0, Gmail·NAVER 플랫폼 신규 0. ⑥ T-329 open(18:25 별도 회차, 이번 Amazon/KDP 접속 0)·T-332 in_progress(18:25만 남음). Q-01~Q-05 blocked 유지. ⑦ 48h 보고서 17,757B 9739a925, Drive 1aNkyDuhhX9WdfWeipyi4KbWgW1rGTeK4 md5 일치, 증거 19건 Drive 1eNx8tR44P8W8EullcC4NK8CI9PffHJzQ md5 19/19."
+  "note": "12-23 18:05 48h 회차(R-2026-12-23-1600·T-328④·T-332②). ① T-328 ④: 3호·2권·3권 T-240 별도 1쪽 샘플 빌드(review_page=True 옵션, 기본 False) — 3호 105쪽 495,139B 4d39a36a · 2권 107쪽 1,267,096B f3507e26 · 3권 107쪽 842,082B de04eaf3, Live 104/106/106쪽 md5 9eb58f54·d890acd3·96386a21 불변. ② backmatter_check 7→10 대상 확장+혼재 경고 → 10/10 PASS exit 0(혼재 경고 3=기존 Live 3호·2권·3권만). ③ 검증기 전수: kakuro 31 OK·scissor 63 OK(60→63)·pipeline 45 OK·validate 4종 OK·aplus 밴드 10/10 PASS·차트 OK·Etsy 46/46 PASS. ④ CF 포트폴리오 md5 c938a829=라이브·ZIP 3종/Etsy ZIP 4종 testzip 0. ⑤ A-100: CF 초안 r4676240120882769205 DRAFT·발송 0, 새 답장 0, Gmail·NAVER 플랫폼 신규 0. ⑥ T-329 open(18:25 별도 회차, 이번 Amazon/KDP 접속 0)·T-332 in_progress(18:25만 남음). Q-01~Q-05 blocked 유지. ⑦ 48h 보고서 17,757B 07189fb4, Drive 1aNkyDuhhX9WdfWeipyi4KbWgW1rGTeK4 md5 일치, 증거 19건 Drive 1eNx8tR44P8W8EullcC4NK8CI9PffHJzQ md5 19/19."
  },
  "current": [
   {
@@ -96,7 +96,7 @@
  ],
  "completed": [
   {
-   "at": "12-23 18:24",
+   "at": "12-23 18:21",
    "title": "12-23 18:05 48h 회차(T-328④·T-332②) — 3호·2권·3권 T-240 별도 1쪽 샘플 빌드(105/107/107쪽) · backmatter_check 10/10 · 검증기 전수 PASS · 12-24 게이트 프로토콜 편입",
    "note": "① 3호·2권·3권 `review_page=False` 기본 옵션 신설, review_page=True 샘플 전용 경로 — 3호 105쪽 495,139B 4d39a36a · 2권 107쪽 1,267,096B f3507e26 · 3권 107쪽 842,082B de04eaf3. Live 104/106/106쪽 md5 9eb58f54·d890acd3·96386a21·plan.json 불변. ② `backmatter_check.py` 대상 7→10+`mixed_with_promotion` 경고 → 10/10 PASS exit 0(혼재 경고 3=기존 Live 3호·2권·3권만). ③ `build_review_note_samples.py` 신설·150dpi 육안·scissor 테스트 60→63 OK. ④ 검증기 전수: kakuro 31 OK·pipeline 45 OK·validate 4종 OK·aplus 밴드 10/10·차트 OK·Etsy 46/46. ⑤ CF 포트폴리오·ZIP 3종·Etsy ZIP 4종 무결성 통과, OGQ 14일째 유지(재접속 0), A-100 신규 0·초안 DRAFT. ⑥ 48h 보고서에 12-24 게이트 프로토콜 편입. T-329 18:25 별도 대기.",
    "evidence": [
@@ -309,7 +309,7 @@
  ],
  "delivered": [
   {
-   "at": "12-23 18:24",
+   "at": "12-23 18:21",
    "drive": "2026-12-23_48h_품질업데이트_도킹4.md",
    "bytes": 17757,
    "id": "1aNkyDuhhX9WdfWeipyi4KbWgW1rGTeK4"
