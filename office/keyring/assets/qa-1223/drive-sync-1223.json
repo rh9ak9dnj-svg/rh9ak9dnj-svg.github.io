@@ -1,0 +1,20 @@
+{
+ "asOf": "2026-12-23T10:06:00+09:00",
+ "docs": [
+  {
+   "id": "1NmhVFpTP7rdSNgfsbYxCe1t_AfmESs5mVAydM8m3X28",
+   "name": "01_도킹1234_전체현황판",
+   "modifiedTime": "2026-12-23T01:06:16.479Z",
+   "before": "2026-12-21T01:01:15.238Z",
+   "section": "drive-dashboard-1223-section.md"
+  },
+  {
+   "id": "1DUmbccXYVm6-qM-9J1eyRkE0elpiugQzUF0Jv8wlNqg",
+   "name": "04_보안·작업_로그",
+   "modifiedTime": "2026-12-23T01:06:22.321Z",
+   "before": "2026-12-21T01:01:26.610Z",
+   "section": "drive-log-1223-section.md"
+  }
+ ],
+ "note": "12-21 10:01 KST 이후 2일 만에 갱신. 두 문서 모두 「기준 시각: 2026-12-23 10:10 (KST)」·12-23 절 추가."
+}
