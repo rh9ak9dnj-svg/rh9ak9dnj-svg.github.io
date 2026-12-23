@@ -1,0 +1,188 @@
+{
+ "schema": 1,
+ "kind": "round-report",
+ "round": "R-2026-12-23-1600",
+ "note": "",
+ "at": "2026-12-23T18:32:54+09:00",
+ "summary": {
+  "started": 4,
+  "done": 3,
+  "partial": 1,
+  "noresponse": 0,
+  "total": 4
+ },
+ "rows": [
+  {
+   "id": "doking1",
+   "name": "도킹1",
+   "state": "미이행",
+   "started": true,
+   "beat": "2026-12-23T12:07:34+09:00",
+   "auth": "ok",
+   "authRound": "R-2026-12-23-1600",
+   "items": 4,
+   "done": 1,
+   "blocked": 2,
+   "open": 1,
+   "requests": 2,
+   "delivered": 16,
+   "commits": 5,
+   "inboxRead": true
+  },
+  {
+   "id": "doking2",
+   "name": "도킹2",
+   "state": "완료",
+   "started": true,
+   "beat": "2026-12-23T12:11:39+09:00",
+   "auth": "ok",
+   "authRound": "R-2026-12-23-1600",
+   "items": 11,
+   "done": 3,
+   "blocked": 8,
+   "open": 0,
+   "requests": 8,
+   "delivered": 4,
+   "commits": 1,
+   "inboxRead": true
+  },
+  {
+   "id": "doking3",
+   "name": "도킹3",
+   "state": "완료",
+   "started": true,
+   "beat": "2026-12-23T12:36:07+09:00",
+   "auth": "ok",
+   "authRound": "R-2026-12-23-1600",
+   "items": 8,
+   "done": 3,
+   "blocked": 5,
+   "open": 0,
+   "requests": 5,
+   "delivered": 0,
+   "commits": 3,
+   "inboxRead": true
+  },
+  {
+   "id": "doking4",
+   "name": "도킹4",
+   "state": "완료",
+   "started": true,
+   "beat": "2026-12-23T18:31:04+09:00",
+   "auth": "ok",
+   "authRound": "R-2026-12-23-1600",
+   "items": 9,
+   "done": 4,
+   "blocked": 5,
+   "open": 0,
+   "requests": 5,
+   "delivered": 20,
+   "commits": 5,
+   "inboxRead": true
+  }
+ ],
+ "items": {
+  "A-90": {
+   "title": "회차 시작 확인 — office/agents/doking1.json",
+   "done": 4,
+   "blocked": 0,
+   "none": 0
+  },
+  "Q-01": {
+   "title": "Zentor 콜라보(Jessica) 회신 — 4항목 결정",
+   "done": 0,
+   "blocked": 4,
+   "none": 0
+  },
+  "Q-02": {
+   "title": "리틀리 상품 링크 UTM 10건(utm_content) — 대표님 3분 작업",
+   "done": 0,
+   "blocked": 4,
+   "none": 0
+  },
+  "T-325": {
+   "title": "T-321 후속 — 3h 47·33·프로필 0 → 12-23 15:00 발행 전 36% 배",
+   "done": 0,
+   "blocked": 0,
+   "none": 1
+  },
+  "Q-03": {
+   "title": "검로드 첫 판매용 외부 채널 1건(Dev.to/Indie Hackers)",
+   "done": 0,
+   "blocked": 3,
+   "none": 0
+  },
+  "Q-04": {
+   "title": "스냅퓨즈 종결 방식 확인 (노션 Stripe KRW 연결은 12-11 완료)",
+   "done": 0,
+   "blocked": 3,
+   "none": 0
+  },
+  "Q-05": {
+   "title": "크몽 상품 6건 이미지 19→26장 보강 (T-179) — 재심사 7일 감수 여부",
+   "done": 0,
+   "blocked": 3,
+   "none": 0
+  },
+  "Q-06": {
+   "title": "검로드 소셜 계정 연결 + 프로필 체크리스트 완료(risk review 실마리)",
+   "done": 0,
+   "blocked": 1,
+   "none": 0
+  },
+  "Q-07": {
+   "title": "검로드 7호·주력 상품 첫 화면 ZIP 4종 요약 + 체크아웃 VAT·30일 환불 문구 추",
+   "done": 0,
+   "blocked": 1,
+   "none": 0
+  },
+  "Q-08": {
+   "title": "노션 7호 키워드 개선안(부제·설명 첫 줄·태그) 반영",
+   "done": 0,
+   "blocked": 1,
+   "none": 0
+  },
+  "T-326": {
+   "title": "T-322 후속 — 12-23 48h 품질 업데이트: 검로드 체크아웃 15열람 0구매 이탈",
+   "done": 1,
+   "blocked": 0,
+   "none": 0
+  },
+  "T-330": {
+   "title": "T-326 후속 — 48h 품질 업데이트 보고 마감 + 검로드 경쟁 상품 5개 구매자 시점",
+   "done": 1,
+   "blocked": 0,
+   "none": 0
+  },
+  "T-327": {
+   "title": "T-323 후속 — 12-23 GSC 12-21~22 데이터 반영 뒤 노출·클릭 재판정 +",
+   "done": 1,
+   "blocked": 0,
+   "none": 0
+  },
+  "T-331": {
+   "title": "무응답 복귀 + T-327 마감(12:30 이후 GSC 재조회·11:05 scheduled",
+   "done": 1,
+   "blocked": 0,
+   "none": 0
+  },
+  "T-328": {
+   "title": "T-324·T-319 후속 — 12-23 10:00 OGQ 심사 재확인 + T-329(18",
+   "done": 1,
+   "blocked": 0,
+   "none": 0
+  },
+  "T-329": {
+   "title": "T-320 재발급(A-97) — 12-23 18:25 이후 3호 카테고리 반영 재확인 + ",
+   "done": 1,
+   "blocked": 0,
+   "none": 0
+  },
+  "T-332": {
+   "title": "무응답 복귀 + T-328·T-329 마감(OGQ 10:00 재확인·18:25 3호 카테고",
+   "done": 1,
+   "blocked": 0,
+   "none": 0
+  }
+ }
+}
