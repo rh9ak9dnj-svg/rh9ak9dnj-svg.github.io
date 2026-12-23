@@ -1172,7 +1172,16 @@ function memberHTML() {
           (x.tk.note ? " — " + esc(x.tk.note) : "") + "</span></li>").join("") +
       "</ul></div>"
     : "";
-  const done = (m.completed || []).map((x) => "<li>" + esc(x) + "</li>").join("");
+  // 12-23: data.json 의 completed 는 카드(agents/*.json)에서 합친 객체 {at,title,note,evidence} 다 —
+  // 예전에는 문자열로 가정해 esc(x) 로만 찍어 화면에 [object Object] 가 12건씩 보였다.
+  const done = (m.completed || []).map((x) => {
+    if (x && typeof x === "object") {
+      const head = (x.at ? "[" + x.at + "] " : "") + (x.title || "");
+      const body = x.note ? " — " + esc(x.note) : "";
+      return "<li>" + esc(head) + body + "</li>";
+    }
+    return "<li>" + esc(x) + "</li>";
+  }).join("");
   const imp = (m.improve || []).map((x) => "<li>" + esc(x) + "</li>").join("");
 
   return '<div class="mcard" style="--c:' + esc(m.color) + ";--cd:" + esc(m.colorDark) + '">' +

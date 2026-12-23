@@ -1,0 +1,286 @@
+{
+ "asOf": "2026-12-23T09:58:00+09:00",
+ "source": "threads.com/@doking.note 인사이트 (최근 30일) · 게시물별 인사이트",
+ "insights30d": {
+  "views": 17143,
+  "people": 14900,
+  "netFollowers": 0,
+  "reactions": 202,
+  "prev_12_22_1522": {
+   "views": 16539,
+   "people": 14622,
+   "reactions": 184
+  },
+  "delta_vs_1222": {
+   "views": 604,
+   "people": 278,
+   "reactions": 18
+  }
+ },
+ "country": [
+  [
+   "대한민국",
+   96
+  ],
+  [
+   "미국",
+   2
+  ],
+  [
+   "캐나다",
+   0
+  ],
+  [
+   "일본",
+   0
+  ],
+  [
+   "호주",
+   0
+  ]
+ ],
+ "audience": {
+  "followers": 0,
+  "nonFollowers": "1.4만",
+  "interests": [
+   [
+    "AI Threads",
+    64
+   ],
+   [
+    "인테리어",
+    49
+   ],
+   [
+    "Investing",
+    49
+   ],
+   [
+    "Knitting",
+    47
+   ],
+   [
+    "여행",
+    43
+   ],
+   [
+    "BTS",
+    37
+   ],
+   [
+    "재테크",
+    34
+   ],
+   [
+    "일상",
+    32
+   ],
+   [
+    "강아지",
+    26
+   ],
+   [
+    "고양이",
+    23
+   ],
+   [
+    "살림 꿀팁",
+    23
+   ],
+   [
+    "쇼핑",
+    21
+   ]
+  ]
+ },
+ "activeTimes": [
+  [
+   "Monday 3-6PM",
+   3300
+  ],
+  [
+   "Sunday 9PM-12AM",
+   2600
+  ],
+  [
+   "Tuesday 12-3AM",
+   2300
+  ]
+ ],
+ "posts": [
+  {
+   "date": "12-22",
+   "id": "DhPYsUeEqME",
+   "topic": "세탁조 크리너",
+   "views": 52,
+   "likes": 2,
+   "replies": 2,
+   "at_3h": {
+    "views": 47,
+    "people": 33,
+    "profileVisits": 0,
+    "follows": 0
+   },
+   "at_18h30": {
+    "views": 52,
+    "people": 39,
+    "profileVisits": 0,
+    "follows": 0
+   }
+  },
+  {
+   "date": "12-21",
+   "id": "DhM0Y-nEnqJ",
+   "topic": "이불 압축팩",
+   "views": 48,
+   "likes": 1,
+   "replies": 2,
+   "at_3h": {
+    "views": 32,
+    "people": 21,
+    "profileVisits": 0,
+    "follows": 0
+   },
+   "at_42h30": {
+    "views": 48,
+    "people": 36,
+    "profileVisits": 0,
+    "follows": 0
+   }
+  },
+  {
+   "date": "12-18",
+   "id": "DhFF1xMkrRw",
+   "topic": "렌지후드 필터",
+   "views": 21,
+   "likes": 1,
+   "replies": 1,
+   "at_52h": {
+    "views": 21,
+    "people": 12,
+    "profileVisits": 0
+   }
+  },
+  {
+   "date": "12-17",
+   "id": "DhCgUD4Ehs2",
+   "topic": "창틀 실리콘 곰팡이",
+   "views": 45,
+   "likes": 1,
+   "replies": 2
+  },
+  {
+   "date": "12-16",
+   "id": "Dg_8RJpEtLF",
+   "topic": "신발건조기",
+   "views": 21,
+   "likes": 2
+  },
+  {
+   "date": "12-15",
+   "id": "Dg9W8twEmgW",
+   "topic": "수도계량기 동파",
+   "views": 137,
+   "likes": 1,
+   "replies": 2
+  },
+  {
+   "date": "12-14",
+   "id": "Dg6yNaHDg1v",
+   "topic": "보일러 외출모드",
+   "views": 5,
+   "likes": 1
+  },
+  {
+   "date": "12-13",
+   "id": null,
+   "topic": "공기청정기 필터",
+   "views": 8,
+   "likes": 1
+  },
+  {
+   "date": "12-12",
+   "id": null,
+   "topic": "스팀다리미",
+   "views": 7,
+   "likes": 1
+  },
+  {
+   "date": "12-11",
+   "id": "DgzHU_jkrbL",
+   "topic": "전기요",
+   "views": 6,
+   "likes": 1
+  }
+ ],
+ "littly7d": {
+  "asOf": "2026-12-23T09:52:00+09:00",
+  "pageViews": 28,
+  "clicks": 0,
+  "ctr": "0%",
+  "sources": [
+   [
+    "m.facebook.com",
+    3
+   ],
+   [
+    "l.threads.com/",
+    2
+   ],
+   [
+    "lm.facebook.com",
+    1
+   ]
+  ],
+  "countries": [
+   [
+    "대한민국",
+    14,
+    "재방문 5 (62%) · 27초"
+   ],
+   [
+    "미국",
+    9,
+    "13초"
+   ],
+   [
+    "아일랜드",
+    4,
+    "0초"
+   ],
+   [
+    "스페인",
+    1
+   ]
+  ],
+  "cities": [
+   [
+    "서울",
+    13
+   ],
+   [
+    "Boardman",
+    8
+   ],
+   [
+    "알수없음",
+    4
+   ],
+   [
+    "인천",
+    1
+   ]
+  ],
+  "devices": [
+   [
+    "데스크탑",
+    15
+   ],
+   [
+    "모바일",
+    13
+   ]
+  ],
+  "note": "12-22 18:34 35뷰(7일 창 12-15~12-22) → 12-23 09:52 28뷰(창 12-16~12-23)로 창이 밀려 감소. 유입 대부분 Meta 링크 미리보기 크롤러(미국·아일랜드·Boardman). 0클릭은 유입 모수 부족(프로필 방문 0)에서 옴."
+ }
+}

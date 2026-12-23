@@ -1,0 +1,52 @@
+{
+ "asOf": "2026-12-23T10:00:00+09:00",
+ "littly": {
+  "before": {
+   "cardHeights": {
+    "96": 5,
+    "84": 7
+   },
+   "twoLine": [
+    "🛒 오늘의 추천템 · 드럼닥터 세탁조 크리너 70% 5,900원",
+    "🔥 지난 추천템 · 계량기 동파방지 보온커버 67% 9,900원",
+    "🔥 지난 추천템 · 샤오미 공기청정기4 컴팩트 26% 116,230원",
+    "🔥 지난 추천템 · 필립스 핸디형 스팀다리미 1000 56% 28,400원",
+    "🔥 지난 추천템 · 한일의료기 탄소매트 전기요 65% 28,900원"
+   ],
+   "scrollH": 1763,
+   "loadSec": 3.84
+  },
+  "after": {
+   "cardHeights": {
+    "84": 12
+   },
+   "twoLine": [],
+   "scrollH": 1703,
+   "loadSec": 2.98
+  },
+  "changedLabels": [
+   "🛒 오늘의 추천템 · 드럼닥터 세탁조 크리너 → 🛒 오늘의 추천템 · 세탁조 크리너",
+   "🔥 지난 추천템 · 계량기 동파방지 보온커버 → 🔥 지난 추천템 · 계량기 보온커버",
+   "🔥 지난 추천템 · 샤오미 공기청정기4 컴팩트 → 🔥 지난 추천템 · 샤오미 공기청정기4",
+   "🔥 지난 추천템 · 필립스 핸디형 스팀다리미 1000 → 🔥 지난 추천템 · 필립스 스팀다리미",
+   "🔥 지난 추천템 · 한일의료기 탄소매트 전기요 → 🔥 지난 추천템 · 탄소매트 전기요",
+   "💰 생활 지원금 · 절약 정보 모음 (티스토리) → 💰 생활 지원금 · 절약 정보 모음",
+   "✈️ 도킹노트 여행 · 일상 기록 (네이버 블로그) → ✈️ 도킹노트 여행 · 일상 기록"
+  ],
+  "links": [
+   "https://link.coupang.com/a/jGpQvAwNeC",
+   "https://link.coupang.com/a/jELzwoqOiq",
+   "https://link.coupang.com/a/jzMkETlDAi",
+   "https://link.coupang.com/a/jx7foh2bMi",
+   "https://link.coupang.com/a/jwsvDUrih2",
+   "https://link.coupang.com/a/juNQEaYW4a",
+   "https://link.coupang.com/a/js8AhfJEOa",
+   "https://link.coupang.com/a/joalbBonCK",
+   "https://link.coupang.com/a/jmuNPQvLSS",
+   "https://link.coupang.com/a/jkyFAgghYy",
+   "https://daily-saving-note.tistory.com/?utm_source=littly&utm_medium=linkinbio",
+   "https://blog.naver.com/rh9ak9dnj?utm_source=littly&utm_medium=linkinbio"
+  ],
+  "unchanged": "링크·가격(70% 5,900원 등)·썸네일·순서 12건 모두 그대로"
+ }
+}

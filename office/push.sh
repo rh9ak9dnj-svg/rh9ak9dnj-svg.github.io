@@ -83,6 +83,10 @@ ALLOW="^(office/agents/${ID}\.json|office/registry/${ID}\.json|office/keyring/|o
 #    도킹1이 지울 수 없었다(고칠 수 있는 사람과 써야 하는 사람이 달랐다). 사본은 언제나 카드·보드에서 만든다.
 if [ "$ID" = "doking1" ]; then
   ALLOW="${ALLOW}|^office/board/|^office/decisions/|^office/report/|^office/registry/mailfeed\.json$|^office/summary\.json$|^office/data\.json$|^office/[a-z_]+\.py$|^office/push\.sh$"
+  # 12-23: 화면(index.html)도 도킹1 파일이다 — data.json 완료 목록이 [object Object] 로 렌더되던 결함을
+  # 12-21 까지 도킹1이 고칠 수 없어(허용 목록 밖) 3일 넘게 공개 화면에 남았다. data.json 의 소비자이므로
+  # data.json 과 같은 이유(12-15 주석)로 허용 목록에 넣는다. 다른 사람은 쓰지 않는다.
+  ALLOW="${ALLOW}|^office/index\.html$"
   if printf '%s' "$MSG" | grep -q "회차"; then
     ALLOW="${ALLOW}|^office/round\.json$|^office/inbox/[a-z0-9]+\.json$"
   fi
