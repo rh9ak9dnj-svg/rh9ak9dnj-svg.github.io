@@ -1,0 +1,4 @@
+== A-100 메일 확인 2026-12-23 18:31 KST (gog --readonly gmail, newer_than:1d, max 15)
+결과: 9통 반환 — 최신 12-23 17:35 AliExpress(주문 배송 완료 확인 대기). 그 다음 17:15 AliExpress 광고, 13:15 Agoda, 11:39 ChatGPT, 10:32 Nintendo, 09:04 Instagram, 06:53 Fly.io, 12-22 20:03 AliExpress, 12-22 18:42 Notion/Stripe.
+→ 18:19 이후 신규 메일 0건. KDP·Creative Fabrica·Etsy·OGQ·포토몬 관련 메일 0건.
+발신 주소·계정 식별자는 기록하지 않음(A-98).

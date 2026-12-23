@@ -6,14 +6,14 @@
  "role": "KDP 출판 · Creative Fabrica 다작",
  "color": "#62a02c",
  "beat": {
-  "at": "2026-12-23T18:08:08+09:00",
+  "at": "2026-12-23T18:31:04+09:00",
   "round": "R-2026-12-23-1600",
   "auth": "ok"
  },
- "mood": "12-23 18:05 48h 회차(T-328④·T-332②) — 3호·2권·3권 T-240 별도 1쪽 샘플 빌드(105/107/107쪽, Live PDF 불변)·backmatter_check 10/10 PASS·검증기 전수 PASS(63·45·31 OK·밴드 10/10·Etsy 46/46)·12-24 게이트 프로토콜 편입. T-329(18:25 3호 카테고리 재확인)는 별도 회차 대기. / 열린 결재: pa29·pa30·pa07·pa31(12-22 마감 경과)·pa32",
+ "mood": "12-23 18:25 T-329·T-311 마감 — 3호(B0HTZ9P3NM) 재제출 72h06m 경과 후 브레드크럼 구 카테고리(Crafts & Hobbies › Papercrafts) 유지 = Activity Books › General 미반영·$9.99·리뷰 0·BSR 없음·A+ 노출. 7호(B0HVWBVF1F)은 Amazon checkpoint 'I am human' 차단 — 우회 없이 중단·blocked. A-100 신규 0. 추가 Publish 0. / 열린 결재: pa29·pa30·pa07·pa31·pa32",
  "ack": {
   "round": "R-2026-12-23-1600",
-  "at": "18:21",
+  "at": "18:32",
   "items": {
    "A-90": "done",
    "Q-01": "blocked",
@@ -22,19 +22,17 @@
    "Q-04": "blocked",
    "Q-05": "blocked",
    "T-328": "done",
-   "T-329": "open",
-   "T-332": "in_progress"
+   "T-329": "done",
+   "T-332": "done"
   },
   "blockedBy": {
    "Q-01": "대표님 pa29 미승인 — 4호 A+ 모듈1 헤더 복원·모듈3 밴드 v3 교정 제출",
    "Q-02": "대표님 pa30 결정 — 6호 개정판 여부 + 6호·4호 백엔드 키워드 보완(제안표 첨부)",
    "Q-03": "CF 승인 후 대표님 본인 인증(신분증·OTP)",
    "Q-04": "대표님 pa31 미승인(12-22 마감 경과) — CF 후속 초안 r4676240120882769205 DRAFT 유지·발송 0",
-   "Q-05": "대표님 pa32 미승인 — 1호·4호 T-240 백매터 1쪽 개정판 반영(3호·2권·3권 분리는 보류·pa32 뒤 재개)",
-   "T-329": "18:25 별도 예약 회차 대기 — 3호 카테고리 반영 재확인·7호 공개 상세(체크포인트 시 blocked 1줄), 추가 Publish 금지",
-   "T-332": "18:25 T-329 별도 회차만 남음"
+   "Q-05": "대표님 pa32 미승인 — 1호·4호 T-240 백매터 1쪽 개정판 반영(3호·2권·3권 분리는 보류·pa32 뒤 재개)"
   },
-  "note": "12-23 18:05 48h 회차(R-2026-12-23-1600·T-328④·T-332②). ① T-328 ④: 3호·2권·3권 T-240 별도 1쪽 샘플 빌드(review_page=True 옵션, 기본 False) — 3호 105쪽 495,139B 4d39a36a · 2권 107쪽 1,267,096B f3507e26 · 3권 107쪽 842,082B de04eaf3, Live 104/106/106쪽 md5 9eb58f54·d890acd3·96386a21 불변. ② backmatter_check 7→10 대상 확장+혼재 경고 → 10/10 PASS exit 0(혼재 경고 3=기존 Live 3호·2권·3권만). ③ 검증기 전수: kakuro 31 OK·scissor 63 OK(60→63)·pipeline 45 OK·validate 4종 OK·aplus 밴드 10/10 PASS·차트 OK·Etsy 46/46 PASS. ④ CF 포트폴리오 md5 c938a829=라이브·ZIP 3종/Etsy ZIP 4종 testzip 0. ⑤ A-100: CF 초안 r4676240120882769205 DRAFT·발송 0, 새 답장 0, Gmail·NAVER 플랫폼 신규 0. ⑥ T-329 open(18:25 별도 회차, 이번 Amazon/KDP 접속 0)·T-332 in_progress(18:25만 남음). Q-01~Q-05 blocked 유지. ⑦ 48h 보고서 17,757B 07189fb4, Drive 1aNkyDuhhX9WdfWeipyi4KbWgW1rGTeK4 md5 일치, 증거 19건 Drive 1eNx8tR44P8W8EullcC4NK8CI9PffHJzQ md5 19/19."
+  "note": "12-23 18:25 회차(R-2026-12-23-1600·T-329·T-311 마감·T-332 완료). ① 3호(B0HTZ9P3NM) 18:29 공개 상세: 브레드크럼 구 카테고리(Crafts & Hobbies › Papercrafts) 그대로 — 12-20 18:23 재제출 72h06m 경과, Activity Books › General 미반영. $9.99·In Stock·104쪽·Book 1 of 3·리뷰 0·BSR 행 없음·A+ 노출. ② 7호(B0HVWBVF1F)는 checkpoint/continue('I am human') 차단 — 우회 없이 중단, 미실측 blocked 1줄. ③ A-100 18:31 Gmail 1일 9통 최신 17:35 AliExpress — 18:19 이후 신규 0·플랫폼 0. ④ 추가 Publish·수정·KDP 쓰기 0. ⑤ 증거 4건 Drive evidence_2026-12-23_1828(md5 일치)·요약 1Mu85LIeOilvWenX0KUz-SKb_K3qeyCk9. Q-01~Q-05 blocked 유지."
  },
  "current": [
   {
@@ -42,7 +40,7 @@
    "kind": "waiting",
    "progress": null,
    "status": "",
-   "note": "104쪽·$9.99/$3.15 · 12-03 Live · B0HVWBVF1F. 12-21 브레드크럼 구 카테고리 유지. T-240 별도 1쪽 샘플 107쪽 de04eaf3(Live 106쪽 96386a21 불변). A+ 노출·리뷰 0. 12-23 18:25(T-329) 7호 공개 상세 대기."
+   "note": "104쪽·$9.99/$3.15 · 12-03 Live · B0HVWBVF1F. 12-23 18:29 공개 상세는 Amazon checkpoint('I am human') 차단 — 우회 없이 중단, 가격·BSR·리뷰·A+ 미실측. 12-21 구 카테고리·리뷰 0·A+ 노출. T-240 샘플 107쪽 de04eaf3(Live 106쪽 96386a21 불변)."
   },
   {
    "title": "도킹4 5호 (OGQ 리뷰하는 볼찌 24종)",
@@ -70,7 +68,7 @@
    "kind": "waiting",
    "progress": null,
    "status": "",
-   "note": "104쪽·$9.99/$3.15 · Live · B0HTZ9P3NM. T-240 별도 1쪽 샘플 105쪽 4d39a36a(Live 104쪽 9eb58f54 불변, 분리 보류·pa32 뒤 재개). 12-23 18:25 카테고리 재확인(T-329 별도 회차, 추가 Publish 0). 12-24 10:00 게이트 측정기록표 작성 완료."
+   "note": "104쪽·$9.99/$3.15 · Live · B0HTZ9P3NM. 12-23 18:29 실측: 브레드크럼 구 카테고리(Crafts & Hobbies › Papercrafts) 그대로 — Activity Books › General 미반영(72h06m). 리뷰 0·BSR 없음·A+ 노출. 추가 Publish 0. 12-24 10:00 게이트 측정기록표 완료."
   },
   {
    "title": "Kakuro Extra Large Print (내부 4호) Live — ASIN B0HTZYS3YX",
@@ -95,6 +93,16 @@
   }
  ],
  "completed": [
+  {
+   "at": "12-23 18:32",
+   "title": "12-23 18:25 회차(T-329·T-311 마감) — 3호 72h 후 브레드크럼 재확인(Activity Books › General 미반영) · 7호 checkpoint 차단 blocked 1줄 · A-100 신규 0 · 추가 Publish 0",
+   "note": "① 18:29 KST 3호(B0HTZ9P3NM) 공개 상세 1회: 브레드크럼 `Books › Children's Books › Activities, Crafts & Games › Crafts & Hobbies › Papercrafts` 그대로 — 12-20 18:23 재제출(3번째 칸 Activity Books › General) 후 약 72h06m 경과에도 미반영. $9.99·In Stock·104쪽·Book 1 of 3·리뷰 0·Best Sellers Rank 행 없음·A+ From the Publisher 노출. ② 7호(B0HVWBVF1F) 로드 → amazon.com/checkpoint/continue('I am human' 체크박스) 차단 — 클릭·우회 없이 중단, 가격·BSR·리뷰·A+ 미실측(blocked). ③ A-100 18:31 Gmail 최근 1일 9통, 최신 17:35 AliExpress — 18:19 이후 신규 0·KDP/CF/Etsy/OGQ/포토몬 0. ④ KDP 쓰기·추가 Publish·수정 0. 증거 4건 Drive evidence_2026-12-23_1828, md5 재다운로드 일치.",
+   "evidence": [
+    "drive:1Mu85LIeOilvWenX0KUz-SKb_K3qeyCk9",
+    "drive:1fq5ed_8vqqL3Jdg0qztdk136V3r4kUF0",
+    "data:office/keyring/assets/kdp/KDP_3호_카테고리_72h후_재확인_2026-12-23.md"
+   ]
+  },
   {
    "at": "12-23 18:21",
    "title": "12-23 18:05 48h 회차(T-328④·T-332②) — 3호·2권·3권 T-240 별도 1쪽 샘플 빌드(105/107/107쪽) · backmatter_check 10/10 · 검증기 전수 PASS · 12-24 게이트 프로토콜 편입",
@@ -222,16 +230,6 @@
     "drive:1O138a3ukSPHP7_h64qDFrI64-sNdxVFo",
     "data:office/keyring/assets/kdp/KDP_6호_4호_백엔드키워드_제안표_2026-12-20.md"
    ]
-  },
-  {
-   "at": "12-20 10:15",
-   "title": "📊 KDP 유료광고 2주 재검토 — 12-06~12-20 5권 주문 0·로열티 $0.00, BSR 없음·리뷰 0·A+ 노출 확인 → 안 A 유지 권고(광고 생성·집행 0)",
-   "note": "KDP Reports 12/06–12/20 Orders Units Processed 0(책별 5권 0/0/0), MTD Paperback no sales, PMR Dec 2026 전 마켓 0.00. Amazon US 10:08~10:10: 1·3·4호 BSR 행 없음·리뷰 0·A+ From the Publisher 노출(4호 모듈1 CR485,0,970,600 잘림 지속·pa29 대기). 12-05 손익분기(CPA $7.31 → -$1.99/-$4.16/-$3.00) 대조 → 안 A 유지, 0원 개선(pa29·pa30·T-297①) 마무리 후 12-20~01-03 재확인, 그래도 0이면 1호 $1/일·입찰≤$0.47·상한 $14 조건부 테스트 승인 요청. 증거 17장 Drive md5 17/17.",
-   "evidence": [
-    "drive:1aYTid-YnJEs8rmwGC5bkjOq-hv4HBztz",
-    "drive:1sBHAHUJlIxbYqqFjOY7NaycXyezxBKLp",
-    "data:office/keyring/assets/kdp/KDP_유료광고_재검토_2026-12-20.md"
-   ]
   }
  ],
  "improve": [
@@ -308,6 +306,12 @@
   }
  ],
  "delivered": [
+  {
+   "at": "12-23 18:32",
+   "drive": "KDP_3호_카테고리_72h후_재확인_2026-12-23.md",
+   "bytes": 3765,
+   "id": "1Mu85LIeOilvWenX0KUz-SKb_K3qeyCk9"
+  },
   {
    "at": "12-23 18:21",
    "drive": "2026-12-23_48h_품질업데이트_도킹4.md",
@@ -421,12 +425,6 @@
    "drive": "evidence_2026-12-21/amazon_3ho_product_details_2026-12-21.png",
    "bytes": 56086,
    "id": "1e7yaPdLqbPD9a39la4Hgkmuy7mI1npLV"
-  },
-  {
-   "at": "12-21 12:25",
-   "drive": "evidence_2026-12-21/amazon_3ho_aplus_from_publisher_2026-12-21.png",
-   "bytes": 220022,
-   "id": "1AN7ne_UNhZfMqF762aJBx-Cc8QUZCkC7"
   }
  ],
  "ui": {
