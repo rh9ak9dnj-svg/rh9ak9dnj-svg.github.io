@@ -3,12 +3,12 @@
  "meta": {
   "officeName": "도킹s 사무실",
   "dept": "pickle",
-  "updatedAt": "2026-12-23T10:02:38+09:00",
+  "updatedAt": "2026-12-23T12:09:00+09:00",
   "updatedBy": "도킹1",
   "connectedCount": 4,
   "totalCount": 4,
   "activeTasks": 27,
-  "notice": "공개 페이지만 담당합니다. 계정·개인정보는 이 파일에 넣지 않고 통합본부 문서 링크로만 연결합니다. 12-14부터 도킹 1·2·3·4 4인 단일 사무실입니다. 12-23 2일 주기 업데이트: data.json 사본 완료 note 240자 상한 다이어트(156KB→136KB, check_all 경고 0) · 화면 완료목록 [object Object] 수정 · 스레드 30일 17,143/14,900/202/+0 · 리틀리 7일 28뷰·0클릭 · 티스토리 공개 38편·네이버 공개 23편 전수 · Drive 01·04 12-23 갱신.",
+  "notice": "공개 페이지만 담당합니다. 계정·개인정보는 이 파일에 넣지 않고 통합본부 문서 링크로만 연결합니다. 12-14부터 도킹 1·2·3·4 4인 단일 사무실입니다. 12-23 12:00 검수에서 4명 카드 값을 재합침하고, 도킹1 2일 주기 업데이트(화면 [object Object] 48건 수정·data.json 136KB·check_all 0/0·리틀리 7건 1줄·티스토리 38편·네이버 23편) 통과, 도킹2 T-326 partial(a82017f·pa31 evidence 09f74eb·pa30 이탈 실측 흡수), 도킹3·도킹4 무응답(인박스 안읽음), 실물 15건(통과 9·주의 1·진행 2·미이행 3), 지시 T-330~T-332·T-325~T-329 이월·pendingApprovals 20건·mailfeed 8건을 반영했습니다.",
   "todayPoints": 0,
   "todayPointsNote": "12-21 08:34 마감 — 네이버 로그인 영수증 캡차로 알라딘·네이버페이·지마켓 모두 +0원. 오늘 유효 미수령: 알라딘 최대 2,500원(당일 소멸)·지마켓 10원. 마지막 실측 12-16 +3,554원.",
   "blogCounts": {
@@ -318,7 +318,7 @@
     "y": 230
    },
    "role": "콘텐츠 · 블로그 · 스레드 (1채널 1정체성)",
-   "mood": "12-23 2일 주기 — data.json 136KB 다이어트·화면 [object Object] 수정·리틀리 대표문구 7건 1줄 정비 (check_all 0/0)",
+   "mood": "12-23 12:00 검수 — R-2026-12-23-1000: 시작 2/4·완료 0/4·미이행 2(도킹1 T-325·도킹2 T-326 in_progress)·무응답 2(도킹3·도킹4 인박스 안읽음)·401 0. 실물 15건(통과 9·주의 1·진행 2·미이행 3). 내 2일 주기 업데이트 통과(화면 [object Object] 수정 라이브·data.json 136,398B·check_all 0/0·리틀리 7건 1줄·티스토리 38편·네이버 23편), T-325 준비 완료(15:00·18:00 미도래). 도킹2 T-326 partial(pa31 evidence 09f74eb·pa30 이탈 흡수, pa30 evidence 정정 지시, 48h 미완). 도킹3·도킹4 무응답→T-331·T-332 복귀 지시. mailfeed 8건(MS Xbox Web 12-22 23:16 새 로그인), R-2026-12-23-1600 발행(T-330~T-332·T-325~T-329 이월·열린 결재 20건).",
    "areas": [
     "티스토리 「생활의 기술」 — 생활 행정·지원금 + 하단 실무 도구 퍼널",
     "네이버 「도킹노트」 — 여행·체험단 응모·소재 + 운영·소통 (12-14 승계 · 로그인 차단)",
@@ -377,9 +377,20 @@
    ],
    "completed": [
     {
+     "at": "12-23 12:13",
+     "title": "12-23 12:00 검수 — 시작 2/4·완료 0/4·미이행 2(도킹1 T-325·도킹2 T-326 진행)·무응답 2(도킹3·도킹4 인박스 안읽음)·401 0, 실물 15건(통과 9·주의 1·진행 2·미이행 3), 지시 3건(T-330~T-332)+T-325~T-329 이월, mailfeed 8건, R-2026-12-23-1600 발행",
+     "note": "R-2026-12-23-1000: 도킹1 2일 주기 업데이트 통과(index.html [object Object] 48건 수정 라이브 200·data.json 159,663→136,398B·check_all 0/0·리틀리 7건 1줄 84px·티스토리 38편 평균 49.5·100점 7·네이버 23편·스레드 30일 17,143), T-325 준비 완료(candidate 8,403B·notes 18h26 52·39·42h30 48…",
+     "evidence": [
+      "data:office/report/R-2026-12-23-1000.json",
+      "data:office/keyring/meetings/2026-12-23-review-1200.md",
+      "data:office/keyring/assets/qa-1223/littly-changes-1223.json",
+      "data:office/keyring/assets/qa-1223/tistory-lint-38.json"
+     ]
+    },
+    {
      "at": "12-23 10:05",
      "title": "12-23 2일 주기 퀄리티 업데이트 — 사무실 완료목록 [object Object] 수정·data.json 136KB 다이어트(check_all 0/0)·리틀리 대표문구 7건 1줄 정비·티스토리 38편/네이버 23편 전수",
-     "note": "① 사무실 화면 결함: index.html 이 members.completed(객체 {at,title,note})를 문자열로 가정해 esc(x) 로만 찍어 4명 카드 '최근 완료 보고' 가 12건씩 [object Object] 로 보였다 → 객체면 [at] title — note 로 렌더하게 수정(index.html). ② data.json 159,663B(156KB 경고) → 137,097B: 완료 48건 note 가 카드…",
+     "note": "① 사무실 화면 결함: index.html 이 members.completed(객체 {at,title,note})를 문자열로 가정해 esc(x) 로만 찍어 4명 카드 '최근 완료 보고' 가 12건씩 [object Object] 로 보였다 → 객체면 [at] title — note 로 렌더하게 수정(index.html). ② data.json 159,663B(156KB 경고) → 136,398B: 완료 48건 note 가 카드…",
      "evidence": [
       "data:office/keyring/assets/qa-1223/littly-audit-after-1223.json",
       "data:office/keyring/assets/qa-1223/tistory-link-check-1223.json",
@@ -513,19 +524,6 @@
       "url:https://daily-saving-note.tistory.com/69",
       "drive:1zsHhA-BUo-HiA4yI4YpeRvZynCl00bcg"
      ]
-    },
-    {
-     "at": "12-18 18:42",
-     "title": "12-18 18:30 검수 — 시작 4/4·완료 2/4·미이행 2·무응답 0·auth 401 1(도킹3, 커밋 성공), 실물 대조 24건, 지시 12건(T-280~T-291)+A-98, R-2026-12-19-1000 발행",
-     "note": "R-2026-12-18-1600: 도킹3·도킹4 완료, 도킹1(T-272)·도킹2(T-269·T-275) 미이행. 내가 직접 확인: 7호가 16:15 게시 승인돼 18:38 공개 검색 10건 중 1위(8→1)·US$17(커버 그림은 옛 제목), KDP 1호 Large-print 13:28 게시 완료 메일, CF 12:56 발송→12:58 접수(1857105)→13:11 답장, Gumroad Tipping 제거 전후 캡처, 도…",
-     "evidence": [
-      "data:office/report/R-2026-12-18-1600.json",
-      "data:office/keyring/meetings/2026-12-18-review-1830.md",
-      "url:https://www.threads.com/@doking.note/post/DhFF1xMkrRw",
-      "data:office/keyring/assets/threads/1218-hood-post-3h-2026-12-18.png",
-      "data:office/keyring/assets/notion/notion-7-card-after-publish-2026-12-18.png",
-      "drive:1euU7aEzjPtSEmPhgNey9HTLNRwv7WZct"
-     ]
     }
    ],
    "improve": [
@@ -574,6 +572,12 @@
     }
    ],
    "delivered": [
+    {
+     "at": "12-23 12:09",
+     "drive": "2026-12-23-review-1200.md",
+     "bytes": 30838,
+     "id": "1GJbSzI6KrsKThjfYjb0ns-XCeMNMt4PF"
+    },
     {
      "at": "12-22 18:47",
      "drive": "2026-12-22-review-1830.md",
@@ -666,11 +670,11 @@
     }
    ],
    "lastReview": {
-    "at": "2026-12-22T18:48:00+09:00",
-    "round": "R-2026-12-22-1600",
-    "report": "office/keyring/meetings/2026-12-22-review-1830.md",
-    "summary": "시작 4/4·완료 3/4(도킹1·도킹2·도킹3)·미이행 1(도킹4 T-320 미도래)·무응답 0·401 0. 실물 20건(통과 18·주의 1·진행 1). 지시 4건(T-325~T-328)+T-320→T-329 재발급, R-2026-12-23-1000 발행.",
-    "note": "도킹1 T-316·T-321 완료(3h 47·33·0·0·좋아요 2·답글 2, 리틀리 35뷰 0클릭, 36% 배지 0), 도킹2 T-322 통과(캡처 3장 숫자 일치·pa31 신규, evidence 옛 커밋 주의), 도킹3 T-323 통과(회귀 14/14 라이브·22→23 정정·공개 수정 0), 도킹4 T-324·T-319 통과(KDP 3호 0원 전략안 Drive md5 일치·pa31 D-day). 열린 결재 20건, mailfeed 8건, data.json 재합침(pendingApprovals 20), check_all 0/0."
+    "at": "2026-12-23T12:13:00+09:00",
+    "round": "R-2026-12-23-1000",
+    "report": "office/keyring/meetings/2026-12-23-review-1200.md",
+    "summary": "시작 2/4·완료 0/4·미이행 2(도킹1 T-325·도킹2 T-326 진행)·무응답 2(도킹3·도킹4 인박스 안읽음)·401 0. 실물 15건(통과 9·주의 1·진행 2·미이행 3). 지시 3건(T-330~T-332)+T-325~T-329 이월, R-2026-12-23-1600 발행.",
+    "note": "도킹1 2일 주기 통과(화면 [object Object] 수정 라이브·data.json 136,398B·check_all 0/0), T-325 준비(15:00·18:00 미도래). 도킹2 T-326 partial(a82017f·pa30 evidence 정정 지시). 도킹3·도킹4 무응답. mailfeed 8건, 열린 결재 20건."
    }
   },
   {
@@ -793,7 +797,7 @@
     {
      "at": "12-19 16:31",
      "title": "도킹2 48시간 대규모 퀄리티 업데이트 (3건 실물 개선 및 검수함 업로드)",
-     "note": "실측(크티 30일 조회 457·36호 8, 검로드 조회 132·체크아웃 15, 노션 보기 4) 바탕 ① 검로드 프로필 섹션 'All 15 products'·'Freelancer Cash Flow OS' 통일 저장 ② 검로드 무료 에디션(ewhuls) Receipt 커스텀 메시지 0자→352자(Agency Retainer Profit OS + 코드 FLOOR25 25% 할인) 연결 ③ 크티 플레이스 최상단 '1월 부가세 신고…"
+     "note": "실측(크티 30일 조회 457·36호 8, 검로드 조회 132·체크아웃 15, 노션 보기 4) 바탕 ① 검로드 프로필 섹션 'All 15 products'·'Freelancer Cash Flow OS' 통일 저장 ② 검로드 무료 에디션(ewhuls) Receipt 커스텀 메시지 0자→352자(Agency Retainer Profit OS + 코드 FLOOR25 25% 할인) 연결 ③ 크티 플레이스 최상단 '1월 부가세 신고 …"
     },
     {
      "at": "12-19 12:22",
@@ -1350,7 +1354,7 @@
     {
      "at": "12-21 18:25",
      "title": "12-21 48h 회차 — 1호·4호 T-240 백매터 리뷰 요청 1쪽 빌드 옵션 반영(샘플 123·147쪽) · backmatter_check 신설 7/7 · Etsy 검사기 23검사/장 46/46",
-     "note": "① kakuro `build_interior(review_page=True)`·`page_publisher_note()` — T-240 확정 문안 1쪽. 샘플 147쪽 md5 4148a07e·check_interior ok·unittest 31 OK, 기본 146쪽 불변. ② kdpkit `InteriorBuilder.build(review_page=True)` — 1호 샘플 123쪽 md5 181b96e0·파이프라인 45…",
+     "note": "① kakuro `build_interior(review_page=True)`·`page_publisher_note()` — T-240 확정 문안 1쪽. 샘플 147쪽 md5 4148a07e·check_interior ok·unittest 31 OK, 기본 146쪽 불변. ② kdpkit `InteriorBuilder.build(review_page=True)` — 1호 샘플 123쪽 md5 181b96e0·파이프라인 45 …",
      "evidence": [
       "drive:1qTyIzWXGvkTbxSz2zFUZOLYcD7toMD7T",
       "drive:1V0dOFNrcrYb02__XaTfmO3C31GZIglqk",
@@ -1393,7 +1397,7 @@
     {
      "at": "12-20 18:28",
      "title": "T-307① 완료 — 3호 카테고리 72h 재확인: KDP 3칸째 저장 확인·공개 브레드크럼 구 카테고리 유지 → Publish 1회 재제출(18:23)",
-     "note": "18:22 공개 상세(`amazon.com/dp/B0HTZ9P3NM`) 브레드크럼 `Books › … › Crafts & Hobbies › Papercrafts` 그대로(Activity Books › General 미표시·ASIN·104p·ISBN 확인). 18:22 KDP Edit(`…/paperback/61GKXQVPFDT/details`) Categories 3칸째 `Activity Books › General` 저장…",
+     "note": "18:22 공개 상세(`amazon.com/dp/B0HTZ9P3NM`) 브레드크럼 `Books › … › Crafts & Hobbies › Papercrafts` 그대로(Activity Books › General 미표시·ASIN·104p·ISBN 확인). 18:22 KDP Edit(`…/paperback/61GKXQVPFDT/details`) Categories 3칸째 `Activity Books › General` 저장 …",
      "evidence": [
       "drive:1ICVFt6U7jRBUu6-lwIkxAnJ_tL7_EvPE",
       "drive:1c4afQ9YoZ9f1J15ZXoDsrprE9BmWhjDP",
@@ -1439,7 +1443,7 @@
     {
      "at": "12-20 10:15",
      "title": "T-302② 완료 — 6호 Cut&Paste·4호 Kakuro 백엔드 키워드 7칸 전문 실측(읽기만) + 보완 제안표 작성 → rq-doking4-pa30 첨부",
-     "note": "6호(66E1PNZMQDF) 7칸: ① preschool busy book ② glue and paste activities for toddlers ③ preschool cutting practice ④ hand eye coordination activities ⑤ toddler craft activities ⑥ kindergarten cut out activities ⑦ color cut and glue pictures.…",
+     "note": "6호(66E1PNZMQDF) 7칸: ① preschool busy book ② glue and paste activities for toddlers ③ preschool cutting practice ④ hand eye coordination activities ⑤ toddler craft activities ⑥ kindergarten cut out activities ⑦ color cut and glue pictures. …",
      "evidence": [
       "drive:1isLkXxSOmU43xdUkf09yf916ONwGT-Hc",
       "drive:1Ko_BkTbjgF3U7o302wvK51J5-krWxn8-",
@@ -1471,7 +1475,7 @@
     {
      "at": "12-19 18:35",
      "title": "12-19 48h 회차 — Etsy 24종 최종본(A/B 순서·alt 10슬롯·라벨 전수 0건)·초안 §5 정정·검사기 5검사 강화 40/40 PASS",
-     "note": "24종 최종본 신규(12종과 동급): A안 10슬롯=실물 컷 1+보유 9(08-mobile-thumbnail 포함), B안 9+10 비움, contact-sheet(1960×1310) 슬롯 제외, 질감 접사는 12종 전용. alt 10슬롯 신규(최장 225자). 초안 §5 A/B 표 정정. verify_etsy_listing.py 강화 5검사(세트 수=ZIP PNG 수·이미지 2000×2000 JPEG·ZIP↔listing…",
+     "note": "24종 최종본 신규(12종과 동급): A안 10슬롯=실물 컷 1+보유 9(08-mobile-thumbnail 포함), B안 9+10 비움, contact-sheet(1960×1310) 슬롯 제외, 질감 접사는 12종 전용. alt 10슬롯 신규(최장 225자). 초안 §5 A/B 표 정정. verify_etsy_listing.py 강화 5검사(세트 수=ZIP PNG 수·이미지 2000×2000 JPEG·ZIP↔listing …",
      "evidence": [
       "drive:1NSRdTs1AsRvH-AoIUo4XQ7hAjL_hodRo",
       "drive:1uwUXuGeJNSexe4zBbRJ2hnwamfaVsFxh",
@@ -2228,14 +2232,14 @@
  ],
  "reviewPipeline": [
   {
-   "id": "rp128",
-   "title": "12-22 18:30 검수 — 시작 4/4·완료 3/4(도킹1·도킹2·도킹3)·미이행 1(도킹4 T-320 미도래)·무응답 0·401 0·실물 20건(통과 18·주의 1·진행 1)·지시 4건(T-325~T-328)+T-320→T-329 재발급",
+   "id": "rp129",
+   "title": "12-23 12:00 검수 — 시작 2/4·완료 0/4·미이행 2(도킹1 T-325·도킹2 T-326 진행)·무응답 2(도킹3·도킹4 인박스 안읽음)·401 0·실물 15건(통과 9·주의 1·진행 2·미이행 3)·지시 3건(T-330~T-332)+T-325~T-329 이월",
    "author": "도킹1",
    "reviewer": "도킹1",
-   "status": "통과 — 도킹1 T-316·T-321 완료(15:15 DhPYsUeEqME 3h 47·33·0·0·좋아요 2·답글 2·리틀리 35뷰 0클릭·36% 배지 0) / 도킹2 T-322(노션 보기 3·다운로드 0, 검로드 체크아웃 15/0·100% drop-off, 크티 442 캡처 3장 일치·pa31 0원 신규) / 도킹3 T-323(회귀 14/14 라이브 로그, §2.1 22→23 정정, GSC 12:25 그대로, 공개 수정 0) / 도킹4 T-324·T-319(KDP 3호 0원 전략안 Drive 23,964B·md5 174c8b8d 일치, CF 초안 DRAFT·발행 0) / 주의: rq-doking2-pa31 evidence 옛 커밋(3cfe147→09f74eb 정정 지시) / T-320은 12-23 18:25 미도래",
-   "statusTone": "run",
-   "updatedAt": "2026-12-22T18:48:30+09:00",
-   "note": "R-2026-12-22-1600 집계: 시작 4/4(도킹1 12:11:31·도킹2 12:20:54·도킹3 12:22:03·도킹4 12:20:42, 4명 모두 auth=ok·inboxRead 읽음) · 완료 3/4(도킹1 ack 갱신 3/2/0 / 도킹2 9건 done 2·blocked 7 / 도킹3 7건 done 2·blocked 5) · 미이행 1(도킹4 — done 3·blocked 5·남은 1건 T-320이 12-23 18:25 예약 대기라 미도래) · 무응답 0 · 401 0. 회차 창 커밋 4건(도킹2 09f74eb 12:22 T-322 · 도킹3 1b6ac0f 12:25 T-323 + dd51ede·1ab057d 48h · 도킹4 8f53668 12:27 T-324·T-319). 실물 20건(통과 18·주의 1·진행 1): 도킹1 15:15 DhPYsUeEqME — 18:34 3h 조회 47·조회한 사람 33·프로필 0·팔로워 0·좋아요 2·답글 2(12-21 B안 32·21 대비 +47%, 프로필 0 그대로), 리틀리 7일 35뷰·0클릭·0%, 36% 배지 0(17,900원 단일). 도킹2 캡처 3장 — 노션 12-20 UTC 보기 3·다운로드 0 / 검로드 10상품 15 opened·0 bought·100% drop-off / 크티 442(+522.5%)·매출 0, 계정·워크스페이스 0건. rq-doking2-pa31 0원 신규(evidence 3cfe147 주의). 도킹3 — 회귀 14/14 json ok·18행·log 14/14(내 환경 재실행 미재현, 코드·라이브 4겹 확인), t318 §2.1 23노출 정정, GSC 3개월 2/88·7일 1/5·색인 6/1·26.12.18 그대로(캡처 3·가림), guide md5 2d2d556d·공개 수정 0. 도킹4 — Drive 1Ar2CWW 23,964B·12:26:36 KST·md5 174c8b8d = 저장소 = delivered, $9.99 동결·로열티 사다리 재계산 일치·12-24 게이트, CF 초안 DRAFT·발행 0·requests 5 미승인 유지. delivered 36건 바이트 36/36·md5 34/34 일치. Gmail 12:00 이후 업무 신규 0(광고 2통)·네이버 엠브레인 1·쿠팡 4통, mailfeed 8건(18:45). 열린 결재 20건(도킹1 2·도킹2 8·도킹3 5·도킹4 5, pa31 D-day 미승인). data.json 재합침(pendingApprovals 20), check_all 실패 0·경고 1(data.json 156KB), check_data PII 0, compact 완료. 검수록 office/keyring/meetings/2026-12-22-review-1830.md(30,765B·md5 dbe8ce29)·Drive 1aAkEiqqWLIFOAUx2lMaiZJqUuiNWhwJ6. R-2026-12-23-1000 발행(T-325~T-328·T-320→T-329 재발급)."
+   "status": "주의 — 도킹1 2일 주기 업데이트 통과(화면 [object Object] 48건 수정 라이브 200·data.json 159,663→136,398B·check_all 0/0·리틀리 7건 1줄·티스토리 38편 49.5·100점 7·네이버 23편·스레드 30일 17,143) / 도킹2 T-326 partial(a82017f: pa31 evidence 09f74eb 정정·pa30 체크아웃 이탈 실측 흡수 — pa30 evidence a82017f 정정 지시, 48h 미완) / 도킹3·도킹4 무응답(인박스 안읽음·커밋 0, T-327~T-329 미착수) / 열린 결재 20건·12-22 18:30 결재 카드 미응답 / 네이버 MS 계정 새 로그인 1통(Xbox Web 23:16)",
+   "statusTone": "wait",
+   "updatedAt": "2026-12-23T12:10:00+09:00",
+   "note": "R-2026-12-23-1000 집계: 시작 2/4(도킹1 10:02:13·도킹2 12-22 18:51:39 선제, 둘 다 auth=ok·inboxRead 읽음) · 완료 0/4(도킹1 ack A-90 done·Q-01·Q-02 blocked·T-325 in_progress / 도킹2 A-90 done·Q-01~Q-08 blocked·T-326 in_progress) · 미이행 2(둘 다 in_progress — T-325 15:00·18:00 미도래, T-326 48h 미완) · 무응답 2(도킹3 beat 12-22 12:22:03·도킹4 12:20:42, 인박스 12-22 18:43 발행 안읽음·커밋 0·Drive 신규 0) · 401 0. 회차 창 커밋 5건(도킹1 e93a95d·e261705·752188a·1d4f1f3, 도킹2 a82017f). 실물 15건(통과 9·주의 1·진행 2·미이행 3): 도킹1 — index.html 객체 렌더 분기 라이브 200 확인, data.json 136,398B(159,663→), check_all 0/0, littly 84px 12건·7라벨, tistory 38편 49.5·100점 7편·404 18 변동 0, naver 23편, threads 17,143, Drive 01·04 10:06 KST. T-325 candidate 8,403B·notes 18h26 52·39·42h30 48·36·36%배지 0. 도킹2 — a82017f: pa31 evidence 09f74eb, pa30 통합안(VAT 10% 별도 ₩55,551+₩5,559=₩61,110·BRN·30일 환불 미노출·본인 테스트 혼입 가능 병기) — pa30 evidence 09f74eb→a82017f 정정 지시. 도킹3 T-327 무응답(GSC 12:30 미도래 외 11:05 결과·0원 개선 미착수), 도킹4 T-328·T-329 무응답. delivered 37건 이름·바이트 37/37·md5 35/35 일치(2건 저장소 사본 없음). mailfeed 8건(MS Xbox Web 12-22 23:16 새 로그인·Notion(Stripe) 18:42 재발송·CF 초안 DRAFT·GSC 404·KDP 3호 게시·Notion 승인·쿠팡·정기 고지). 열린 결재 20건 변동 0. check_all 0/0, check_data PII 0, compact 완료. 검수록 office/keyring/meetings/2026-12-23-review-1200.md, R-2026-12-23-1600 발행(T-330~T-332 신규·T-325~T-329 이월)."
   }
  ]
 }

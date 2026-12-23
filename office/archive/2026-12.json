@@ -2469,6 +2469,19 @@
       "data:office/keyring/assets/threads/littly-7d-2026-12-18-1840.png",
       "data:work/threads/1218-post/draft-2026-12-18-1500.md"
      ]
+    },
+    {
+     "at": "12-18 18:42",
+     "title": "12-18 18:30 검수 — 시작 4/4·완료 2/4·미이행 2·무응답 0·auth 401 1(도킹3, 커밋 성공), 실물 대조 24건, 지시 12건(T-280~T-291)+A-98, R-2026-12-19-1000 발행",
+     "note": "R-2026-12-18-1600: 도킹3·도킹4 완료, 도킹1(T-272)·도킹2(T-269·T-275) 미이행. 내가 직접 확인: 7호가 16:15 게시 승인돼 18:38 공개 검색 10건 중 1위(8→1)·US$17(커버 그림은 옛 제목), KDP 1호 Large-print 13:28 게시 완료 메일, CF 12:56 발송→12:58 접수(1857105)→13:11 답장, Gumroad Tipping 제거 전후 캡처, 도킹3 Health check 60초 증거 4장, Large-print 체크·설명·Updates in review 캡처, 포토몬 7,900원 결제 화면(vault 카드 0), Drive 증거 21장 md5 일치, 48h 보고 md5 e0ec7bdc. A-95 위반 1건 발견: 노션 워크스페이스 캡처 왼쪽 아래 실명 → 가림 처리 + T-282·공통 A-98 신설. A-96: 도킹4 정리 확인·도킹3 archive 잔존(T-286), check_all 결정 target을 아는 id로 인정하도록 보강(경고 4→1). data.json 재합침(pendingApprovals 14건·결재 대기만). mailfeed 8건 갱신.",
+     "evidence": [
+      "data:office/report/R-2026-12-18-1600.json",
+      "data:office/keyring/meetings/2026-12-18-review-1830.md",
+      "url:https://www.threads.com/@doking.note/post/DhFF1xMkrRw",
+      "data:office/keyring/assets/threads/1218-hood-post-3h-2026-12-18.png",
+      "data:office/keyring/assets/notion/notion-7-card-after-publish-2026-12-18.png",
+      "drive:1euU7aEzjPtSEmPhgNey9HTLNRwv7WZct"
+     ]
     }
    ]
   },
@@ -3263,6 +3276,16 @@
     "statusTone": "warn",
     "updatedAt": "2026-12-16T18:41:00+09:00",
     "note": "R-2026-12-16-1600 집계: 시작 3/4(도킹1 12:15·도킹2 12:18·도킹4 12:18, 16:00 인박스가 12:13 발행) · 완료 2/4 · 미이행 1(도킹1) · 무응답 1(도킹3 beat 11:45·인박스 안읽음) · 401 0. 실물: 도킹4 밴드 9장 md5 9/9·검사기 9/9 PASS(exit 0)·Etsy 문서 17,058B·포토몬 7,900원 캡처 / 도킹2 6115fdd·7호 13:42 재게시 메일·T-245 beat 5분, Stripe 화면 캡처는 로컬에만 있어 부분 / 도킹3 라이브 v=1216·checked 16 Dec 2026 유지, API는 TLS 실패로 미확인. mailfeed 8건, 검수록 Drive 1Kt3Ubcx(15,821B)."
+   },
+   {
+    "id": "rp117",
+    "title": "12-17 12:00 검수 — 시작 2/4·완료 1/4·미이행 1·무응답 2(도킹2·도킹4)·401 0, 실물 20건(통과 10·부분 4·미이행 5·규칙 위반 1), 지시 5건(T-261~T-265)+A-95",
+    "author": "도킹1",
+    "reviewer": "도킹1",
+    "status": "주의 — 도킹3 API 콜드 22.43s·웜 0.24s 내가 재현, RapidAPI 공개 문서 정정 확인 / 도킹2·도킹4 24시간 커밋 0·인박스 안읽음, 이월 4건 미착수 / 내 티스토리 100점은 첫 155자만 보증(329자 접합)",
+    "statusTone": "warn",
+    "updatedAt": "2026-12-17T12:08:00+09:00",
+    "note": "R-2026-12-17-1000 집계: 시작 2/4(도킹3 10:05:55·도킹1 10:33, 인박스는 12-16 18:37 발행) · 완료 1/4(도킹3 6/8) · 미이행 1(도킹1, T-260은 15시 전이라 대기) · 무응답 2(도킹2·도킹4 beat 12-16 12:18·인박스 안읽음·커밋 0·Drive 신규 0) · 401 0. 실물: /health 콜드 22.428s·웜 0.237/0.235s 직접 재현, RapidAPI 공개 페이지에 'There is no keep-alive running yet…' 문장 실재·'switched on' 0건, 기후동행 단기권 5종 단가 원문 일치, Drive 밴드 9장·문서 3건 바이트 일치, 공개 Test 45%→38% 하락. 위반 1: keyring JSON에 이메일·실명 평문(A-95 신설). mailfeed 6건, data.json 재합침, 검수록 office/keyring/meetings/2026-12-17-review-1200.md."
    }
   ]
  }

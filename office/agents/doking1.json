@@ -6,13 +6,13 @@
  "role": "콘텐츠 · 블로그 · 스레드 (1채널 1정체성)",
  "color": "#d0342a",
  "beat": {
-  "at": "2026-12-23T10:02:13+09:00",
-  "round": "R-2026-12-23-1000",
+  "at": "2026-12-23T12:07:34+09:00",
+  "round": "R-2026-12-23-1600",
   "auth": "ok"
  },
  "ack": {
-  "round": "R-2026-12-23-1000",
-  "at": "10:05",
+  "round": "R-2026-12-23-1600",
+  "at": "12:10",
   "items": {
    "A-90": "done",
    "Q-01": "blocked",
@@ -22,11 +22,11 @@
   "blockedBy": {
    "Q-01": "대표님 결정(Zentor 회신 4항목) — 12-06 회신 뒤 17일째 답신 0, 보류 권고",
    "Q-02": "리틀리 상품 링크 utm_content 10건(12-16 4건→12-22 10건) — 대표님 3분 작업",
-   "T-325": "① 36% 배지 0 재확인 완료 ② 18h26(52·39·0·0)·42h30(48·36·0·0) 기록, 24h(15:15 후)·52h(19:20 후)는 15:00 회차가 채움 ③ 다음 후보(가격 힌트) work/threads/1223-post 준비 완료 ④ T-304 티스토리 로그인 대표님 결정 대기(라이브 편집 0)"
+   "T-325": "15:00 자동 발행·18:00 3시간 지표 — 후보안 work/threads/1223-post/candidate-2026-12-23-1500.md(가격·혜택 힌트) 준비 완료, T-304 티스토리 로그인 대기(라이브 편집 0)"
   },
-  "note": "12-23 10:00 회차. 2일 주기 퀄리티 업데이트 완료 — check_all 0/0, data.json 156KB→134KB, index.html 완료목록 [object Object] 수정, 리틀리 대표문구 7건 1줄 정비, 티스토리 38편·네이버 23편 전수, Drive 01·04 갱신."
+  "note": "12-23 16:00 회차. A-90 done — 인박스 확인(beat 12:07). T-325 in_progress — 15:00 발행 전 준비(후보안 8,403B·notes.md 18h26 52·39·42h30 48·36·36% 배지 0) 완료, 15:00 발행·18:00 지표 대기. Q-01·Q-02 blocked 유지."
  },
- "mood": "12-23 2일 주기 — data.json 136KB 다이어트·화면 [object Object] 수정·리틀리 대표문구 7건 1줄 정비 (check_all 0/0)",
+ "mood": "12-23 12:00 검수 — R-2026-12-23-1000: 시작 2/4·완료 0/4·미이행 2(도킹1 T-325·도킹2 T-326 in_progress)·무응답 2(도킹3·도킹4 인박스 안읽음)·401 0. 실물 15건(통과 9·주의 1·진행 2·미이행 3). 내 2일 주기 업데이트 통과(화면 [object Object] 수정 라이브·data.json 136,398B·check_all 0/0·리틀리 7건 1줄·티스토리 38편·네이버 23편), T-325 준비 완료(15:00·18:00 미도래). 도킹2 T-326 partial(pa31 evidence 09f74eb·pa30 이탈 흡수, pa30 evidence 정정 지시, 48h 미완). 도킹3·도킹4 무응답→T-331·T-332 복귀 지시. mailfeed 8건(MS Xbox Web 12-22 23:16 새 로그인), R-2026-12-23-1600 발행(T-330~T-332·T-325~T-329 이월·열린 결재 20건).",
  "current": [
   {
    "title": "도킹1 1-1호 (애드센스 재심사)",
@@ -73,9 +73,20 @@
  ],
  "completed": [
   {
+   "at": "12-23 12:13",
+   "title": "12-23 12:00 검수 — 시작 2/4·완료 0/4·미이행 2(도킹1 T-325·도킹2 T-326 진행)·무응답 2(도킹3·도킹4 인박스 안읽음)·401 0, 실물 15건(통과 9·주의 1·진행 2·미이행 3), 지시 3건(T-330~T-332)+T-325~T-329 이월, mailfeed 8건, R-2026-12-23-1600 발행",
+   "note": "R-2026-12-23-1000: 도킹1 2일 주기 업데이트 통과(index.html [object Object] 48건 수정 라이브 200·data.json 159,663→136,398B·check_all 0/0·리틀리 7건 1줄 84px·티스토리 38편 평균 49.5·100점 7·네이버 23편·스레드 30일 17,143), T-325 준비 완료(candidate 8,403B·notes 18h26 52·39·42h30 48·36·36% 배지 0)·15:00·18:00 미도래. 도킹2 T-326 partial(a82017f: pa31 evidence 09f74eb 정정·pa30 체크아웃 이탈 실측 흡수 — pa30 evidence a82017f 정정 지시, 48h 미완). 도킹3·도킹4 무응답(인박스 안읽음·커밋 0·Drive 신규 0) → T-331·T-332 복귀 지시. delivered 37건 바이트 37/37·md5 35/35, Gmail 업무 신규 1(Notion/Stripe 재발송)·네이버 MS 새 로그인 1(Xbox Web 23:16), 열린 결재 20건 변동 0, check_all 0/0, check_data PII 0, compact 완료. 검수록 30,838B·md5 ed86faaa.",
+   "evidence": [
+    "data:office/report/R-2026-12-23-1000.json",
+    "data:office/keyring/meetings/2026-12-23-review-1200.md",
+    "data:office/keyring/assets/qa-1223/littly-changes-1223.json",
+    "data:office/keyring/assets/qa-1223/tistory-lint-38.json"
+   ]
+  },
+  {
    "at": "12-23 10:05",
    "title": "12-23 2일 주기 퀄리티 업데이트 — 사무실 완료목록 [object Object] 수정·data.json 136KB 다이어트(check_all 0/0)·리틀리 대표문구 7건 1줄 정비·티스토리 38편/네이버 23편 전수",
-   "note": "① 사무실 화면 결함: index.html 이 members.completed(객체 {at,title,note})를 문자열로 가정해 esc(x) 로만 찍어 4명 카드 '최근 완료 보고' 가 12건씩 [object Object] 로 보였다 → 객체면 [at] title — note 로 렌더하게 수정(index.html). ② data.json 159,663B(156KB 경고) → 137,097B: 완료 48건 note 가 카드 상한 240자를 넘어 최대 1,630자였다 → 사본만 240자로 자르고(원문은 카드 유지)·카드에서 재합침·pendingApprovals 20건·dDay 8건 재계산. check_all 실패 0·경고 0. ③ 리틀리: 375px 실측 대표문구 5건이 단어 중간 잘림(크리/너 등) → 7건 정비, 전 12건 1줄(카드 96→84px·페이지 1,763→1,703px), 링크·가격·썸네일 불변, 36% 배지 0. ④ 티스토리 공개 38편: lint 평균 49.5점·100점 7편(76·32 신규), 사이트맵 47개 200·내부 링크 278개 중 404 18건(변동 0), 375px 38편 넘침 0, 수정 팩 38편 기준 최신화. ⑤ 네이버 공개 23편: 글 23·이웃 39·전체 2,250(+124), 375px 넘침 0·표 잘림 1(12-10 교토)·문장 붙임 1·내부 링크 0편 13·alt 0/23, 최신 대영박물관 글 공식 시간과 일치. ⑥ 스레드 30일 17,143/14,900/202/+0 · 12-22 글 18h26 52·39·0·0 · 12-21 42h30 48·36·0·0 · 리틀리 7일 28뷰·0클릭. T-325 다음 후보(가격 힌트) notes.md·work/threads/1223-post. ⑦ Drive 01_도킹1234_전체현황판·04_보안·작업_로그 12-23 갱신.",
+   "note": "① 사무실 화면 결함: index.html 이 members.completed(객체 {at,title,note})를 문자열로 가정해 esc(x) 로만 찍어 4명 카드 '최근 완료 보고' 가 12건씩 [object Object] 로 보였다 → 객체면 [at] title — note 로 렌더하게 수정(index.html). ② data.json 159,663B(156KB 경고) → 136,398B: 완료 48건 note 가 카드 상한 240자를 넘어 최대 1,630자였다 → 사본만 240자로 자르고(원문은 카드 유지)·카드에서 재합침·pendingApprovals 20건·dDay 8건 재계산. check_all 실패 0·경고 0. ③ 리틀리: 375px 실측 대표문구 5건이 단어 중간 잘림(크리/너 등) → 7건 정비, 전 12건 1줄(카드 96→84px·페이지 1,763→1,703px), 링크·가격·썸네일 불변, 36% 배지 0. ④ 티스토리 공개 38편: lint 평균 49.5점·100점 7편(76·32 신규), 사이트맵 47개 200·내부 링크 278개 중 404 18건(변동 0), 375px 38편 넘침 0, 수정 팩 38편 기준 최신화. ⑤ 네이버 공개 23편: 글 23·이웃 39·전체 2,250(+124), 375px 넘침 0·표 잘림 1(12-10 교토)·문장 붙임 1·내부 링크 0편 13·alt 0/23, 최신 대영박물관 글 공식 시간과 일치. ⑥ 스레드 30일 17,143/14,900/202/+0 · 12-22 글 18h26 52·39·0·0 · 12-21 42h30 48·36·0·0 · 리틀리 7일 28뷰·0클릭. T-325 다음 후보(가격 힌트) notes.md·work/threads/1223-post. ⑦ Drive 01_도킹1234_전체현황판·04_보안·작업_로그 12-23 갱신.",
    "evidence": [
     "data:office/keyring/assets/qa-1223/littly-audit-after-1223.json",
     "data:office/keyring/assets/qa-1223/tistory-link-check-1223.json",
@@ -209,19 +220,6 @@
     "url:https://daily-saving-note.tistory.com/69",
     "drive:1zsHhA-BUo-HiA4yI4YpeRvZynCl00bcg"
    ]
-  },
-  {
-   "at": "12-18 18:42",
-   "title": "12-18 18:30 검수 — 시작 4/4·완료 2/4·미이행 2·무응답 0·auth 401 1(도킹3, 커밋 성공), 실물 대조 24건, 지시 12건(T-280~T-291)+A-98, R-2026-12-19-1000 발행",
-   "note": "R-2026-12-18-1600: 도킹3·도킹4 완료, 도킹1(T-272)·도킹2(T-269·T-275) 미이행. 내가 직접 확인: 7호가 16:15 게시 승인돼 18:38 공개 검색 10건 중 1위(8→1)·US$17(커버 그림은 옛 제목), KDP 1호 Large-print 13:28 게시 완료 메일, CF 12:56 발송→12:58 접수(1857105)→13:11 답장, Gumroad Tipping 제거 전후 캡처, 도킹3 Health check 60초 증거 4장, Large-print 체크·설명·Updates in review 캡처, 포토몬 7,900원 결제 화면(vault 카드 0), Drive 증거 21장 md5 일치, 48h 보고 md5 e0ec7bdc. A-95 위반 1건 발견: 노션 워크스페이스 캡처 왼쪽 아래 실명 → 가림 처리 + T-282·공통 A-98 신설. A-96: 도킹4 정리 확인·도킹3 archive 잔존(T-286), check_all 결정 target을 아는 id로 인정하도록 보강(경고 4→1). data.json 재합침(pendingApprovals 14건·결재 대기만). mailfeed 8건 갱신.",
-   "evidence": [
-    "data:office/report/R-2026-12-18-1600.json",
-    "data:office/keyring/meetings/2026-12-18-review-1830.md",
-    "url:https://www.threads.com/@doking.note/post/DhFF1xMkrRw",
-    "data:office/keyring/assets/threads/1218-hood-post-3h-2026-12-18.png",
-    "data:office/keyring/assets/notion/notion-7-card-after-publish-2026-12-18.png",
-    "drive:1euU7aEzjPtSEmPhgNey9HTLNRwv7WZct"
-   ]
   }
  ],
  "improve": [
@@ -255,6 +253,12 @@
   }
  ],
  "delivered": [
+  {
+   "at": "12-23 12:09",
+   "drive": "2026-12-23-review-1200.md",
+   "bytes": 30838,
+   "id": "1GJbSzI6KrsKThjfYjb0ns-XCeMNMt4PF"
+  },
   {
    "at": "12-22 18:47",
    "drive": "2026-12-22-review-1830.md",
@@ -390,10 +394,10 @@
  },
  "seedNote": "12-09 신규 구조 시드 — 원본 data.json/data.json 에서 옮겼다. 첫 회차(12-10 10:00)부터 beat·ack 를 직접 남긴다.",
  "lastReview": {
-  "at": "2026-12-22T18:48:00+09:00",
-  "round": "R-2026-12-22-1600",
-  "report": "office/keyring/meetings/2026-12-22-review-1830.md",
-  "summary": "시작 4/4·완료 3/4(도킹1·도킹2·도킹3)·미이행 1(도킹4 T-320 미도래)·무응답 0·401 0. 실물 20건(통과 18·주의 1·진행 1). 지시 4건(T-325~T-328)+T-320→T-329 재발급, R-2026-12-23-1000 발행.",
-  "note": "도킹1 T-316·T-321 완료(3h 47·33·0·0·좋아요 2·답글 2, 리틀리 35뷰 0클릭, 36% 배지 0), 도킹2 T-322 통과(캡처 3장 숫자 일치·pa31 신규, evidence 옛 커밋 주의), 도킹3 T-323 통과(회귀 14/14 라이브·22→23 정정·공개 수정 0), 도킹4 T-324·T-319 통과(KDP 3호 0원 전략안 Drive md5 일치·pa31 D-day). 열린 결재 20건, mailfeed 8건, data.json 재합침(pendingApprovals 20), check_all 0/0."
+  "at": "2026-12-23T12:13:00+09:00",
+  "round": "R-2026-12-23-1000",
+  "report": "office/keyring/meetings/2026-12-23-review-1200.md",
+  "summary": "시작 2/4·완료 0/4·미이행 2(도킹1 T-325·도킹2 T-326 진행)·무응답 2(도킹3·도킹4 인박스 안읽음)·401 0. 실물 15건(통과 9·주의 1·진행 2·미이행 3). 지시 3건(T-330~T-332)+T-325~T-329 이월, R-2026-12-23-1600 발행.",
+  "note": "도킹1 2일 주기 통과(화면 [object Object] 수정 라이브·data.json 136,398B·check_all 0/0), T-325 준비(15:00·18:00 미도래). 도킹2 T-326 partial(a82017f·pa30 evidence 정정 지시). 도킹3·도킹4 무응답. mailfeed 8건, 열린 결재 20건."
  }
 }

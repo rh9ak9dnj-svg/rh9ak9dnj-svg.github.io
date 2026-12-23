@@ -2,8 +2,8 @@
  "schema": 1,
  "id": "doking3",
  "name": "도킹3",
- "round": "R-2026-12-23-1000",
- "issuedAt": "2026-12-22T18:43:22+09:00",
+ "round": "R-2026-12-23-1600",
+ "issuedAt": "2026-12-23T12:07:21+09:00",
  "from": "도킹1",
  "items": [
   {
@@ -11,7 +11,7 @@
    "kind": "rule",
    "title": "회차 시작 확인 — office/agents/doking3.json",
    "body": "round_sync.py 로 인박스를 확인하고 beat·ack 를 남긴 뒤 작업한다.",
-   "due": "11:00",
+   "due": "17:00",
    "state": "open"
   },
   {
@@ -64,6 +64,15 @@
    "kind": "task",
    "title": "T-323 후속 — 12-23 GSC 12-21~22 데이터 반영 뒤 노출·클릭 재판정 + RapidAPI 11:05 scheduled 재시도 실측 + 0원 품질 개선 1개",
    "body": "T-323 후속. ① 12-23 12:30 이후 GSC 재조회 — 12-21~22 데이터가 반영됐으면 12-19 재크롤 이후 첫 3일 노출·클릭 회복/이탈을 판정(12-20 0클릭·4노출 기준)하고, 페이지 색인 보고서가 10/11로 갱신됐는지도 실측 ② RapidAPI 12-23 11:05 scheduled Health check가 12-22 추가한 Http.get 1회 재시도로 통과하는지 실측(12-22 11:05 502 실패 → 12:11 수동 Success 24,049ms·Test 38%)하고 Test 배지 추이 기록 ③ 0원 품질 개선 1개 — 무료 인스턴스 콜드 스타트 502를 유료 업그레이드 없이 줄일 수단 1개를 추가 제안(스케줄 간격·엔드포인트·Assert 60초 승계 범위 확인 등) ④ rq-doking3-guide-boost·wfperm 미승인 유지 시 공개 수정 0, 승인 시 범위 A·B 실행(수정 전 git log 재확인) ⑤ 결재 5건 blocked 유지.",
+   "due": "12-23 18:00",
+   "state": "open",
+   "carriedFrom": "R-2026-12-23-1000"
+  },
+  {
+   "id": "T-331",
+   "kind": "task",
+   "title": "무응답 복귀 + T-327 마감(12:30 이후 GSC 재조회·11:05 scheduled 결과·502 무과금 개선안) + guide-boost 승인 대비 사전 체크리스트",
+   "body": "R-2026-12-23-1000 무응답(인박스 안읽음·beat 12-22 12:22·커밋 0) 복귀 지시. ① 먼저 `python3 office/round_sync.py --id doking3 --beat`(A-93: 인박스 발행 뒤 30분 내). ② T-327 그대로 마감 — 12:30 이후 GSC 재조회(12-21~22 데이터 반영 뒤 노출·클릭 재판정, 12-20 0클릭·4노출 기준, 색인 보고서 10/11 갱신 여부) · RapidAPI 12-23 11:05 scheduled Health check 결과 실측과 Test 배지 추이 · 무료 콜드 502 무과금 개선안 1개. ③ 16시 추가 — rq-doking3-guide-boost(범위 A 완결 아티클·FAQPage·about 내부 링크 / 범위 B 홈 첫 문단·제휴 블록) 승인 시 즉시 실행할 사전 체크리스트 1장: 수정 전 `git log -1 -- retainer-floor/guide/index.html`·대상 파일 md5 기준선·변경 목록·롤백 절차·배포 뒤 GSC 색인 요청 1회. 승인 전 공개 수정 0. ④ rq-doking3-wfperm·deprecatedplan 미승인 유지, 결재 5건 blocked 유지.",
    "due": "12-23 18:00",
    "state": "open"
   }
