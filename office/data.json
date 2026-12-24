@@ -381,7 +381,7 @@
      "title": "12-24 12:00 검수 — 시작 4/4·완료 3/4(검수 중 도킹1 T-333 완료→실질 4/4)·미이행 1(읽음+미이행)·무응답 0·401 0, 실물 15건(통과 14·주의 1), 지시 4건(T-337~T-340), mailfeed 8건, R-2026-12-24-1600 발행",
      "note": "R-2026-12-24-1000: 도킹1 T-333 완료(12:07 18h+ 37·27·0·0·좋아요 1·답글 2, 12-21 69h 49·37·0·0 → 댓글 유도형 첫 줄 전환·후보안 작성). 도킹2 T-334 통과(Drive 16OfXm 11,517B md5 97bcc2c7·pa30 문구안 13tTmxs 7,984B md5 813993e7·노션 12-22 UTC 6/0·검로드 120뷰·15열람 0구매·크티 396·크몽 …",
      "evidence": [
-      "drive:197M2S9tLZl62yzbFeACbH9HoqPAvjE5o",
+      "drive:1j7ar3JWBPR1pUum2WTexgxSOXw8p_FWN",
       "data:office/keyring/meetings/2026-12-24-review-1200.md"
      ]
     },
@@ -564,8 +564,8 @@
     {
      "at": "12-24 12:22",
      "drive": "2026-12-24-review-1200.md",
-     "id": "197M2S9tLZl62yzbFeACbH9HoqPAvjE5o",
-     "bytes": 26818
+     "id": "1j7ar3JWBPR1pUum2WTexgxSOXw8p_FWN",
+     "bytes": 28165
     },
     {
      "at": "12-23 18:38",
@@ -983,7 +983,7 @@
     "y": 370
    },
    "role": "글로벌 개발 툴 — 1순위 피그마 다국어 검수 · 2순위 프레이머 유료 플러그인",
-   "mood": "12-24 11:15 후속: T-335 done — 11:05 RapidAPI scheduled 2행 모두 Successful(16,167·16,409 ms, 1차 502→재시도 200) · Test 42→50%(12/24, 롤링 모델 적중) · Health SUCCESS · 미승인 수정 0·결재 5건 blocked.",
+   "mood": "12-24 12:15: 48시간 회차 완료 — 3호 JSON 본문 오류 500→422 INVALID_BODY(pytest 324) · 5호 복사 문구 by ₩0 수정·회귀 16/16 · 1호 테스트 경쟁 수정 · favicon 7페이지. 결재 5건 blocked·미승인 공개 수정 0.",
    "areas": [
     "도킹3 1호 (VS코드 스니펫) SnapCode Studio v0.3.3 — 내려받기 133·설치 7·결제 0 (12-13)",
     "도킹3 2호 (피그마 다국어 검수) LocaleProof Pro $19/$29 — plugin id 발급·162/162·클레임 41, 데스크톱 30분 실기 대기",
@@ -1016,31 +1016,41 @@
      "kind": "active",
      "progress": 90,
      "status": "",
-     "note": "12-24: 11:05 scheduled 2행 모두 Successful(16,167·16,409 ms, 둘 다 1차 502→재시도 200)·스케줄 1개(중복 트리거)·공개 리스팅 8.8·100%·810ms·Test 50%·구독자 1(본인·12-03)·Health SUCCESS 11:05:20·카드 3장(BASIC Deprecated 포함, 미승인)."
+     "note": "12-24: 잘못된 JSON 본문 500 INTERNAL→422 INVALID_BODY 봉투 통일(pytest 324·1ce5c3d, 라이브 확인) · 11:05 scheduled 2행 Successful·Test 50%·Health SUCCESS · Polar $29 200 · 11 URL 320~414px 0px."
     },
     {
      "title": "도킹3 1호 (VS코드 스니펫)",
      "kind": "active",
      "progress": 70,
      "status": "",
-     "note": "12-22 실측: 내려받기 143·설치 10·updateCount 5·v0.3.3(12-07)·평점 0 · 148/148·클레임 27 · 검색순위 측정 불가(Marketplace extensionquery TF246018 timeout) · v0.3.4 업로드 결재 대기 — 12-23~12-30 정리 판정 구간."
+     "note": "12-24: 내려받기 143·설치 11·v0.3.3·평점 0 · 순위 API 회복(2/50·1/50·4/50·6/50) · 148/148·클레임 27 · 테스트 경쟁 수정 47a9e30(동시 2회 각 148) — 12-23~12-30 정리 판정 구간."
     },
     {
      "title": "도킹3 상시 (48시간 주기 제품 퀄리티 업데이트)",
      "kind": "routine",
      "progress": null,
      "status": "",
-     "note": "12-24 11:15: T-335 done — 라이브 회귀 14/14·GSC 12-22 반영·11:05 RapidAPI 2행 Successful(16,167·16,409 ms)·Test 50%·Health SUCCESS·guide-boost/deprecatedplan/cron 최종본. 결재 5건 blocked·공개 수정 0."
+     "note": "12-24 12:15: 48h 회차 완료 — 3호 INVALID_BODY 422(324)·5호 복사 문구·C7(16/16)·1호 테스트 경쟁(148)·favicon 7페이지. 결재 5건 blocked·미승인 공개 수정 0."
     },
     {
      "title": "도킹3 5호 (WonBack 달러 애드센스 웹툴)",
      "kind": "active",
      "progress": 60,
      "status": "",
-     "note": "12-24: GSC 10:10 재조회 12-22 반영(0/0)·3개월 2·89·2.2%·12위·7일 1·6·16.7%·7.5 그대로 — 회복 보류(이탈 아님). 색인 26.12.18 6/1·guide 미색인 · 회귀 14/14 · 승인 전 수정 0·결재 blocked."
+     "note": "12-24: 복사 문구 'Cheaper paying per ride by ₩0'→'No pass is cheaper…' 수정·회귀 C7 2검사(16/16 라이브) · favicon 404 7페이지 제거·climate-card lastmod 12-24(a9ca713) · GSC 12-22 반영(0/0·3개월 2·89·2.2%·12위) · guide-boost 결재 대기."
     }
    ],
    "completed": [
+    {
+     "at": "12:15",
+     "title": "12-24 48시간 퀄리티 업데이트 — 3호 잘못된 JSON 본문 500 INTERNAL→422 INVALID_BODY(봉투 통일·pytest 324) · 5호 복사 문구 'by ₩0' 수정·회귀 C7 2검사(16/16) · 1호 테스트 경쟁(143/5→동시 2회 148/148) · 공개 7페이지 favicon 404·sitemap lastmod",
+     "note": "11:43~12:15 KST. beat 11:44:40+11:59 재확인. 실측: 1호 내려받기 143·설치 11·순위 API 회복(2/50·1/50·4/50·6/50)·148/27·vsix↔dist 일치 / 2호 162·41·zip 3/3·Polar $19 200 / 3호 pytest 316→324·라이브 콜드 502→/v1/formats 21.46s·Polar $29 200·11 URL 320~414px 0px / 4호 …",
+     "evidence": [
+      "url:https://github.com/rh9ak9dnj-svg/global-invoice-api/commit/1ce5c3d",
+      "url:https://github.com/rh9ak9dnj-svg/snapcode-studio/commit/47a9e30",
+      "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/commit/a9ca713"
+     ]
+    },
     {
      "at": "11:30",
      "title": "T-335⑤ (마감) — 12-24 11:05 scheduled Health check 2행 모두 Successful 16,167·16,409 ms(둘 다 1차 502→재시도 200) · Test 42→50%(12/24) · Health SUCCESS · 스케줄 1개(중복 트리거)",
@@ -1203,19 +1213,6 @@
       "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/invoice-api/invoice-landing-pricing-375-2026-12-20.png",
       "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/invoice-api/invoice-demo-broken-checks-375-2026-12-20.png",
       "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/wonback/quality-2026-12-20.md"
-     ]
-    },
-    {
-     "at": "11:20",
-     "title": "T-296② 12-20 11:05 scheduled Health check Successful 13,208ms · 공개 Test 42% 유지(14일 롤링 기대 42% 적중 7/7)",
-     "note": "12-20 11:16~11:18 KST Studio·공개 리스팅 실측. ① 12-20 11:05 scheduled Successful 13,208ms(실행 ID testexecution_658acf5b-9b2e-4719-9833-7caa2ccd981c, Http.get 13,207.95ms 200 OK, Assert 0.01ms) — 60초 설정 뒤 2연속 Successful. ② Hub Listing Health Check…",
-     "evidence": [
-      "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/invoice-api/rapidapi-test-recovery-tracker-2026-12-19.md",
-      "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/invoice-api/rapidapi-healthcheck-evidence-2026-12-20.md",
-      "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/invoice-api/rapidapi-healthcheck-results-2026-12-20.png",
-      "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/invoice-api/rapidapi-healthcheck-exec-report-2026-12-20.png",
-      "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/invoice-api/rapidapi-hublisting-healthcheck-success-2026-12-20.png",
-      "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/invoice-api/rapidapi-public-listing-metrics-plans-2026-12-20.png"
      ]
     }
    ],
@@ -2287,7 +2284,7 @@
    "status": "통과 — 도킹1 T-333(18h+ 37·27·0·0 → 댓글 유도형 첫 줄 전환) / 도킹2 T-334(48h 11,517B·pa30 문구안 7,984B; 크티·크몽 라이브 재측정 주의) / 도킹3 T-335(GSC 12-22 반영 0/0·RapidAPI 11:05 2행 Successful·Test 50%) / 도킹4 T-336(blocked·증거 8/8 md5·L3 I am human) / 열린 결재 20건 변동 0",
    "statusTone": "run",
    "updatedAt": "2026-12-24T12:22:00+09:00",
-   "note": "R-2026-12-24-1000 집계: 시작 4/4·완료 3/4·미이행 1(도킹1, inboxRead 읽음+미이행)·무응답 0·auth 401 0. 회차 창 커밋 4건(도킹2 c1a39e0·도킹3 c1a8335·5aad1d1·도킹4 f953076). 실물 15건(통과 14·주의 1): 도킹1 T-333 12:07 실측 — 12-23 글 DhR9iYwEiHx 20h52 37·27·프로필 0·0·좋아요 1·답글 2(3h 22·17 대비 +15/+10), 12-21 글 69h 49·37·0·0 → 댓글 유도형 첫 줄 전환·후보안 작성·리틀리 36% 0·대표문구 12건 1줄. 도킹2 T-334 — Drive 16OfXm 11,517B md5 97bcc2c7(노션 12-22 UTC 6/0·검로드 120뷰·15열람 0구매·크티 396), pa30 문구안 13tTmxs 7,984B md5 813993e7, 크몽 #871594 승인 대기 — 크티·크몽 라이브 재측정 불가 주의. 도킹3 T-335 — GSC 12-22 반영(3개월 2·89·2.2%·12위·7일 1·6·16.7%·7.5·색인 6/1·guide 미색인), RapidAPI 11:05 scheduled 2행 Successful 16,167·16,409ms(1차 502→재시도 200)·Test 42→50%·Health SUCCESS·회귀 14/14·실행 최종본 18,120B. 도킹4 T-336 — L3 I am human 체크포인트로 blocked 판정(G-C 아님)·게이트 22,753B md5 b75d3a1b·증거 8/8 md5·KDP Reports 5권 12-01~24 0/$0.00·가격 재계산표. mailfeed 8건(12:15), decisions 변동 0·열린 결재 20건, data.json 재합침(pendingApprovals 20·rp131), check_all 실패 0·check_data PII 0, compact 완료, 검수록 2026-12-24-review-1200.md(26,818B·md5 e5fb8d4a·Drive 197M2S9tLZl62yzbFeACbH9HoqPAvjE5o). R-2026-12-24-1600 발행(T-337~T-340)."
+   "note": "R-2026-12-24-1000 집계: 시작 4/4·완료 3/4·미이행 1(도킹1, inboxRead 읽음+미이행)·무응답 0·auth 401 0. 회차 창 커밋 4건(도킹2 c1a39e0·도킹3 c1a8335·5aad1d1·도킹4 f953076). 실물 15건(통과 14·주의 1): 도킹1 T-333 12:07 실측 — 12-23 글 DhR9iYwEiHx 20h52 37·27·프로필 0·0·좋아요 1·답글 2(3h 22·17 대비 +15/+10), 12-21 글 69h 49·37·0·0 → 댓글 유도형 첫 줄 전환·후보안 작성·리틀리 36% 0·대표문구 12건 1줄. 도킹2 T-334 — Drive 16OfXm 11,517B md5 97bcc2c7(노션 12-22 UTC 6/0·검로드 120뷰·15열람 0구매·크티 396), pa30 문구안 13tTmxs 7,984B md5 813993e7, 크몽 #871594 승인 대기 — 크티·크몽 라이브 재측정 불가 주의. 도킹3 T-335 — GSC 12-22 반영(3개월 2·89·2.2%·12위·7일 1·6·16.7%·7.5·색인 6/1·guide 미색인), RapidAPI 11:05 scheduled 2행 Successful 16,167·16,409ms(1차 502→재시도 200)·Test 42→50%·Health SUCCESS·회귀 14/14·실행 최종본 18,120B. 도킹4 T-336 — L3 I am human 체크포인트로 blocked 판정(G-C 아님)·게이트 22,753B md5 b75d3a1b·증거 8/8 md5·KDP Reports 5권 12-01~24 0/$0.00·가격 재계산표. mailfeed 8건(12:15), decisions 변동 0·열린 결재 20건, data.json 재합침(pendingApprovals 20·rp131), check_all 실패 0·check_data PII 0, compact 완료, 검수록 2026-12-24-review-1200.md(28,165B·md5 714e33fb·Drive 1j7ar3JWBPR1pUum2WTexgxSOXw8p_FWN). R-2026-12-24-1600 발행(T-337~T-340)."
   }
  ]
 }
