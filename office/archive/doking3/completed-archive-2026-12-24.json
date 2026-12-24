@@ -2,7 +2,7 @@
  "schema": 1,
  "kind": "completed-archive",
  "id": "doking3",
- "note": "카드 completed 상한(12건) 때문에 12-24 10시 회차에서 내린 기록. 카드에서 지워도 근거는 남긴다.",
+ "note": "카드 completed 상한(12건) 때문에 12-24 회차(10시·11시)에서 내린 기록. 카드에서 지워도 근거는 남긴다.",
  "items": [
   {
    "at": "12:44",
@@ -11,6 +11,20 @@
    "evidence": [
     "commit:02962d0",
     "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/wonback/indexing-2026-12-19.md"
+   ]
+  },
+  {
+   "at": "10:40",
+   "title": "T-301 GSC 색인 재확인 — 1/11 변동 없음 · 남은 4개 URL 색인 요청 2/4 성공(privacy 2)·2 실패(layoutqa/·terms.html)",
+   "note": "12-20 10:10~10:40 GSC 실측(속성 https://rh9ak9dnj-svg.github.io/). 페이지 색인: 1/11 그대로(색인됨 / 1건 최종 크롤링 2026.11.27, 색인 안 됨 0, 보고서 최종 업데이트 26.12.14) — 12-19 요청 7건·sitemap 재제출은 아직 비동기 미반영. sitemap: 제출 26.12.19·마지막 읽음 26.12.19·가져올 수 없음·발견 0 그대로. 색인 생성 요청: layoutqa/privacy.html(10:19) 성공·localeproof/privacy.html(10:29) 성공, layoutqa/(5회)·layoutqa/terms.html(2회)는 '색인 생성 요청을 제출하는 중에 문제가 발생했습니다' 오류로 미요청 — 같은 시각대에 다른 URL은 성공, 두 URL 모두 Googlebot 200·robots index,follow·canonical 정상. 할당량 초과 메시지는 없었음(리셋). 증거 6장+md, 사이트 파일 수정 0건.",
+   "evidence": [
+    "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/wonback/indexing-2026-12-20.md",
+    "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/wonback/gsc-pages-2026-12-20.png",
+    "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/wonback/gsc-indexed-list-2026-12-20.png",
+    "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/wonback/gsc-sitemap-detail-2026-12-20.png",
+    "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/wonback/gsc-layoutqa-privacy-requested-2026-12-20.png",
+    "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/wonback/gsc-localeproof-privacy-requested-2026-12-20.png",
+    "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/wonback/gsc-inspect-error-2026-12-20.png"
    ]
   }
  ]

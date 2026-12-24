@@ -1,363 +1,365 @@
 {
- "schema": 1,
- "id": "doking3",
- "name": "도킹3",
- "dept": "pickle",
- "role": "글로벌 개발 툴 — 1순위 피그마 다국어 검수 · 2순위 프레이머 유료 플러그인",
- "color": "#e8b02a",
- "beat": {
-  "at": "2026-12-24T10:07:10+09:00",
-  "round": "R-2026-12-24-1000",
-  "auth": "ok"
- },
- "ack": {
-  "round": "R-2026-12-24-1000",
-  "at": "10:07",
-  "items": {
-   "A-90": "done",
-   "Q-01": "blocked",
-   "Q-02": "blocked",
-   "Q-03": "blocked",
-   "Q-04": "blocked",
-   "Q-05": "blocked",
-   "T-335": "in_progress"
-  },
-  "blockedBy": {
-   "Q-01": "rq-doking3-creator 대표님 결재 대기",
-   "Q-02": "rq-doking3-pa06 대표님(데스크톱 실기)",
-   "Q-03": "rq-doking3-wfperm App workflows 권한 1회",
-   "Q-04": "rq-doking3-deprecatedplan 대표님 결재 대기",
-   "Q-05": "rq-doking3-guide-boost 대표님 결재 대기(decisions 결정 없음 — 공개 수정 0)"
-  },
-  "note": "12-24 10시 회차 beat 10:07:10(A-90·A-93). T-335 in_progress — ① 라이브 회귀 14/14(10:07:48, dd51ede·1ab057d 뒤, 라이브 md5=HEAD) ② GSC 10:10~10:18 재조회: 최종 업데이트 3시간 전·범위 11-26~12-22(12-22 반영 0클릭·0노출), 3개월 2·89·2.2%·12위, 7일 1·6·16.7%·7.5, 12-19 재크롤 뒤 4일 6노출·1클릭(브랜드) → 이탈 아님·회복 보류, 색인 보고서 26.12.18 6/1 그대로(10/11 미반영), guide 미등록·색인 크롤링 12-19 12:23:52 ③④ t335-approved-execution-pack-2026-12-24.md(guide-boost 전/후·deprecatedplan·cron-job 0원 견적·순서)+invoice-api/t335-deprecatedplan-final-2026-12-24.md. 11:05 RapidAPI scheduled 는 시각 전 — 11:15 후속 예약이 실측·T-335 마감 예정. 미승인 공개 수정 0·RapidAPI 저장 0·색인 요청 0·외부 등록 0. 메일 24h 변동 0. 결재 5건 blocked."
- },
- "mood": "12-24 10시 회차: T-335 in_progress(11:05 RapidAPI 는 11:15) — 라이브 회귀 14/14 · GSC 12-22 반영(0/0·3개월 2·89·2.2%·12위) 회복 보류 · 색인 6/1·guide 미색인 · guide-boost·deprecatedplan·cron 최종본 · 미승인 수정 0·결재 5건 blocked.",
- "current": [
-  {
-   "title": "도킹3 2호 (피그마 다국어 검수)",
-   "kind": "waiting",
-   "progress": null,
-   "status": "",
-   "note": "12-20: verify 162/162·클레임 41·oneclick zip↔dist md5 3/3·Polar $19 200. privacy meta 199→153자·375px 0px. 남은 것 = 데스크톱 30분 실기·GIF·게시(2FA)."
-  },
-  {
-   "title": "도킹3 4호 (프레이머 유료 플러그인)",
-   "kind": "waiting",
-   "progress": null,
-   "status": "",
-   "note": "12-20: vitest 159·tsc 0·verify 통과·plugin.zip↔dist 5파일 일치. privacy/terms meta 203/195→158/148자·375px 0px. 남은 병목 = 제출 승인 + 마켓 이미지(Polar Archive 유지)."
-  },
-  {
-   "title": "도킹3 3호 (인보이스 API)",
-   "kind": "active",
-   "progress": 90,
-   "status": "",
-   "note": "12-24: 공개 리스팅 8.8·100%·810ms·Test 42%·구독자 1(본인·12-03)·카드 3장(BASIC Deprecated 포함). Studio 실측 Deprecated 는 편집 항목 없음(구독이 옛 BASIC 플랜) · 11:05 scheduled 는 11:15 후속 예약 · cron 0원 최종본."
-  },
-  {
-   "title": "도킹3 1호 (VS코드 스니펫)",
-   "kind": "active",
-   "progress": 70,
-   "status": "",
-   "note": "12-22 실측: 내려받기 143·설치 10·updateCount 5·v0.3.3(12-07)·평점 0 · 148/148·클레임 27 · 검색순위 측정 불가(Marketplace extensionquery TF246018 timeout) · v0.3.4 업로드 결재 대기 — 12-23~12-30 정리 판정 구간."
-  },
-  {
-   "title": "도킹3 상시 (48시간 주기 제품 퀄리티 업데이트)",
-   "kind": "routine",
-   "progress": null,
-   "status": "",
-   "note": "12-24 10:07: 라이브 회귀 14/14(dd51ede·1ab057d 뒤)·GSC 12-22 반영 확인·guide-boost/deprecatedplan/cron 최종본. 11:05 RapidAPI scheduled 는 11:15 후속 예약(T-335 in_progress). 결재 5건 blocked."
-  },
-  {
-   "title": "도킹3 5호 (WonBack 달러 애드센스 웹툴)",
-   "kind": "active",
-   "progress": 60,
-   "status": "",
-   "note": "12-24: GSC 10:10 재조회 12-22 반영(0/0)·3개월 2·89·2.2%·12위·7일 1·6·16.7%·7.5 그대로 — 회복 보류(이탈 아님). 색인 26.12.18 6/1·guide 미색인 · 회귀 14/14 · 승인 전 수정 0·결재 blocked."
-  }
- ],
- "completed": [
-  {
-   "at": "10:47",
-   "title": "T-335 ①③④ (11:05 RapidAPI 는 11:15 후속) — 라이브 회귀 14/14(12-24 10:07) · GSC 12-24 재조회(12-22 반영 0/0·3개월 2·89·2.2%·12위·색인 6/1·guide 미색인) · 승인 시 실행 최종본(guide-boost·deprecatedplan·cron) · 미승인 수정 0",
-   "note": "① 10:07:48 KST 라이브 회귀 14/14(exit 0) — dd51ede·1ab057d 뒤, climate-card md5 09dac626·retainer-floor 8b52bcc2·guide 2d2d556d 모두 라이브=HEAD. ② GSC 10:10~10:18, 속성 /u/1, 최종 업데이트 3시간 전·범위 11-26~12-22(12-22 반영·12-23 미반영), 3개월 2·89·2.2%·12위, 7일 1·6·16.7%·7.5(12-22 0/0·12-21 0/1·12-20 0/4·12-19 1/1), 검색어 합 24 그대로, 페이지 / 1·87 about 1·2. 12-19 재크롤 뒤 4일 6노출·1클릭(브랜드) → 이탈 아님·회복 보류. 색인 보고서 26.12.18 6/1 그대로(12-20 요청 4건 미반영=10/11 아님), guide 미등록·크롤링됨-미색인·최근 크롤링 12-19 12:23:52. 색인 요청 0. ③④ 최종본: guide-boost 전/후 문구(desc 185→149자·FAQ 5문항 원문·링크 9→3·CTA 2→1·dateModified 3곳)·about 링크 2·홈 lede·제휴 블록 이동·배포/검증/롤백 / deprecatedplan 전/후 첫 문단 + Studio 실측(Deprecated 는 편집 항목 없음 — 구독 1명=본인 계정이 옛 BASIC 플랜, 전환 순서) / cron-job.org 5분·06~24 KST·558h/750h·0원·계정 1개 순서. ⑤ 결재 5건 blocked. 메일 24h 도킹3 변동 0(CF #1857105 회신 0).",
-   "evidence": [
-    "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/wonback/t335-gsc-recheck-2026-12-24.md",
-    "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/wonback/t335-approved-execution-pack-2026-12-24.md",
-    "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/invoice-api/t335-deprecatedplan-final-2026-12-24.md",
-    "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/wonback/regression-14-live-2026-12-24.log",
-    "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/wonback/gsc-performance-3m-2026-12-24.png",
-    "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/wonback/gsc-performance-7d-2026-12-24.png",
-    "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/wonback/gsc-performance-7d-daily-2026-12-24.png",
-    "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/wonback/gsc-performance-3m-pages-2026-12-24.png",
-    "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/wonback/gsc-pages-2026-12-24.png",
-    "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/wonback/gsc-guide-inspect-2026-12-24.png",
-    "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/invoice-api/rapidapi-monetize-public-plans-2026-12-24.png"
-   ]
-  },
-  {
-   "at": "12:42",
-   "title": "T-327① GSC 12-23 12:37 재조회 — 12-21 반영(3개월 2·89·2.2%·12위, 7일 1·6·16.7%·7.5) · 색인 보고서 26.12.18 6/1 그대로(10/11 미반영) · guide 미색인 변동 없음",
-   "note": "12:37~12:40 KST, 속성 https://rh9ak9dnj-svg.github.io/ (/u/1), 최종 업데이트 3.5시간 전 · 범위 11-26~12-21(12-21 반영·12-22 미반영). 3개월 2클릭·89노출·2.2%·12위, 7일 1·6·16.7%·7.5, 일별 12-19 1/1·12-20 0/4·12-21 0/1. 12-19 재크롤 뒤 3일 합 6노출(12-21 비브랜드 south korea tax refund calculator 6→7)·클릭 1(브랜드) → 이탈 아님·회복 단정 보류. 3개월 검색어 합 24(2+7+7+3+2+1+1+1). 페이지 색인 보고서 26.12.18 6/1 그대로(12-20 요청 4건 미반영=10/11 아님). guide URL 검사 미등록·크롤링됨-미색인·최근 크롤링 12-19 12:23:52. 색인 요청 0·공개 수정 0·결재 5건 blocked·메일 24h 변동 0. 캡처 6장(아바타 가림)·t327-gsc-recheck-2026-12-23.md.",
-   "evidence": [
-    "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/wonback/t327-gsc-recheck-2026-12-23.md",
-    "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/wonback/gsc-performance-3m-2026-12-23.png",
-    "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/wonback/gsc-performance-7d-2026-12-23.png",
-    "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/wonback/gsc-performance-7d-daily-2026-12-23.png",
-    "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/wonback/gsc-performance-3m-pages-2026-12-23.png",
-    "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/wonback/gsc-pages-2026-12-23.png",
-    "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/wonback/gsc-guide-inspect-2026-12-23.png"
-   ]
-  },
-  {
-   "at": "12:27",
-   "title": "T-331·T-327②③ — 12-23 11:05 scheduled Successful 16,841ms(1차 200 16,588ms·502 없음) · Test 38→42%(10/24) · 0원 502 개선안 1개(cron-job.org 5분 워밍 18h) · guide-boost 사전 체크리스트(승인 전 수정 0)",
-   "note": "12:12~12:28 KST. ① beat 12:12:16(R-2026-12-23-1600 복귀·A-93 30분 내) — 인박스 T-327 이월·T-331 신규 ack(GSC ①은 12:35 예약 실행 담당이라 건너뜀). ② T-327② RapidAPI 12-23 11:05 scheduled: 1행만 Successful 16,841ms — 1차 Http.get 16,588.12ms 200(application/json·x-render-origin-server uvicorn·x-render-routing 없음), 2차 251.91ms 200, Assert 0.02ms 통과 → 잠든 인스턴스 첫 요청이 이번엔 502 없이 16.6초 기다려 200. Hub Listing Health SUCCESS(11:05:18). 공개 Test 38%→42%(10/24, 14일 캘린더 롤링 9/9 적중) · Popularity 8.8·SL 100%·Latency 810ms·플랜 그대로. 증거 rapidapi-healthcheck-evidence-2026-12-23.md + 캡처 9장 · tracker §7 추가. ③ T-327③ 0원 502 개선안 1개: cron-job.org 무료 5분 핑·한국 06~24시 18h 창(558h/월≤750h·wfperm 없이 가능·새 계정 1개 승인 필요) — t327-zero-cost-502-proposal-2026-12-23.md. 비교: RapidAPI 무료 최대 Every 6h 확인(Basic $0·변경 0)·24/7 모니터는 744h 예산 위반. ④ T-331 t331-guide-boost-checklist-2026-12-23.md: 기준선 guide eb9ef8c·md5 2d2d556d·14,581B(라이브 md5 동일)·about 02962d0·index f64dfa9, 범위 A·B 변경 목록·실행·회귀 14/14·GSC 색인 요청 1회·revert 롤백. ⑤ rq-doking3-guide-boost decisions 결정 0=미승인 → 공개 수정·GSC 요청 0건. A-99·A-100 메일: 최근 24h 도킹3 제품 심사·반려·정산·변동 0(Creative Fabrica #1857105 회신 0). 결재 5건 blocked.",
-   "evidence": [
-    "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/invoice-api/rapidapi-healthcheck-evidence-2026-12-23.md",
-    "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/invoice-api/rapidapi-test-recovery-tracker-2026-12-19.md",
-    "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/invoice-api/t327-zero-cost-502-proposal-2026-12-23.md",
-    "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/invoice-api/rapidapi-healthcheck-results-2026-12-23.png",
-    "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/invoice-api/rapidapi-healthcheck-exec-report-2026-12-23-success.png",
-    "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/invoice-api/rapidapi-hublisting-healthcheck-success-2026-12-23.png",
-    "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/invoice-api/rapidapi-public-listing-metrics-plans-2026-12-23.png",
-    "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/invoice-api/rapidapi-schedule-frequency-options-2026-12-23.png",
-    "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/invoice-api/rapidapi-testing-billing-basic-plan-2026-12-23.png",
-    "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/wonback/t331-guide-boost-checklist-2026-12-23.md"
-   ]
-  },
-  {
-   "at": "12:24",
-   "title": "T-323 T-318 후속 — dd51ede·1ab057d 48h 수정 전후 수치·회귀 14/14 라이브 실측 로그 카드 기록 · t318 제안서 §2.1 검색어 합 22→23 정정 · guide-boost 미승인(공개 수정 0)",
-   "note": "12:11~12:24 KST. ① dd51ede(12-22 12:01:55) 전후: climate-card 할증 'Add 30% to the count … bus at ₩1,500' → 'city bus(₩1,500) add 3% · village bus(₩1,200) add 29%'(1550/1500=+3.3%, 1550/1200=+29.2%) · transit-app.js 동률(5일·2회·시내버스 ₩1,500·T-money 보유) 'T-money is cheaper by ₩0'/'Pay per ride instead'/'Cheaper paying per ride by ₩0' → 'Same price either way'/'Either way costs the same'/'Same total with the Climate Card or paying per ride' · tmoneyDays 0 문구 분기 · ?v=1220→1222. ② 회귀 14/14: 12:23:03~12:23:13 라이브 직접 실행 exit 0 — C6 2검사 신설(12→14) 포함 14/14, 320px·200% 넘침 0px·표 내부 0px·환급 경계 5,999,999→₩480,000/6,000,000→₩490,900·FAQPage 9문항. 결과 파일 office/keyring/assets/wonback/regression-14-live-2026-12-22.md (+ .json 18행 · .log 원문). ③ 1ab057d(12:16:27) 3호: 11:05 scheduled 502 716ms(x-render-routing no-deploy) → 테스트 플로우 Http.get /health 1회 재시도(apiResponse2, 60초) → 12:11 콜드 수동 502 550.74ms→200 23,496.15ms Success 24,049ms · Health FAILURE→SUCCESS(12:11:30) · Test 42%→35%(8/23)→38%(9/24) · docs 4bed5b6(§9.9·README). ④ t318-proposal §2.1: 캡처 8행 재합산 2+7+6+3+2+1+1+1=23, '합 22노출(직전 21+wonback 1)'·'비브랜드 20'→23·21 정정(1건 오기, 결론 영향 0). ⑤ rq-doking3-guide-boost: decisions 결정 없음=미승인 → guide·about·홈 수정·GSC 색인 요청 0건(guide md5 2d2d556d·eb9ef8c 그대로). A-99·A-100 메일: 최근 24시간 도킹3 제품 심사·반려·정산·보안 변동 0, Creative Fabrica #1857105 회신 0(12-21 18:15 후속 초안 DRAFT 유지). 결재 5건 blocked 유지.  ⑥ GSC 12:25~12:26 재확인(T-323 ④): 최종 업데이트 '3시간 전' 그대로(데이터 11-26~12-20) — 3개월 2/88/2.3%/12 · 7일 1/5/20%/6.8 · 검색어 8행 합 23 실화면 일치 · 페이지 색인 보고서 26.12.18 색인 6/미색인 1 그대로(10/11 미반영) → 12-21 데이터 반영 뒤 12-23 재판정. 캡처 3장(gsc-*-1226.png, 아바타 가림)·기록 gsc-recheck-2026-12-22-1226.md.",
-   "evidence": [
-    "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/wonback/regression-14-live-2026-12-22.md",
-    "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/wonback/regression-14-live-2026-12-22.json",
-    "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/wonback/regression-14-live-2026-12-22.log",
-    "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/wonback/t318-proposal-gsc-2026-12-22.md",
-    "commit:rh9ak9dnj-svg/rh9ak9dnj-svg.github.io@dd51ede",
-    "commit:rh9ak9dnj-svg/global-invoice-api@4bed5b6",
-    "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/wonback/gsc-recheck-2026-12-22-1226.md",
-    "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/wonback/gsc-performance-3m-2026-12-22-1226.png",
-    "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/wonback/gsc-performance-7d-2026-12-22-1226.png",
-    "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/wonback/gsc-pages-2026-12-22-1226.png"
-   ]
-  },
-  {
-   "at": "12:20",
-   "title": "12-22 48시간 퀄리티 업데이트 — 3호 RapidAPI Health check 502(콜드 웨이크) 실패 → 테스트 플로우 1회 재시도·콜드 검증 Success 24,049ms · 5호 climate-card 할증 문구 30%→3%/29%·동률 안내 수정(dd51ede) · 회귀 C6 2검사(14/14)",
-   "note": "11:44~12:20 KST. ① 3호: 12-22 11:05 scheduled 두 번 중 하나 Failed 716ms — Http.get 714.35ms 502 Bad Gateway(x-render-routing: no-deploy, date 02:05:00 GMT). 11:46 직접 실측 첫 /health 502 0.29초(223,038B) → 다음 /demo 200 22.05초. 공개 Test 42%(12-20)→35%(8/23 — 12-08 성공 3건 창 이탈+오늘 성공 1·실패 1), Hub Listing Health FAILURE(11:05:01). 수정: 테스트 플로우 Http.get /health(apiResponse) → Http.get /health(apiResponse2, timeout 60초 승계) → Assert apiResponse2.status==200. 12:11 콜드 수동 실행: 1차 502 550.74ms → 2차 200 23,496.15ms → Success 24,049ms(ID testexecution_2778d90f-1eb7-4e13-882e-3672ceecb5d1). Health SUCCESS(12:11:30)·Test 38%(9/24). ② 5호(커밋 dd51ede): climate-card 'Add 30% to the count … bus at ₩1,500' → 시내버스 3%·마을버스 29%(1550/1500=+3.3%, 1550/1200=+29%). 동률(5일·2회·버스 ₩1,500·내 T-money: ₩15,000=₩15,000)에서 'T-money is cheaper by ₩0'·'Pay per ride instead'·복사 'Cheaper paying per ride by ₩0' → 'Either way costs the same'·'Same total with the Climate Card or paying per ride'. 카드비로 T-money가 싼 경우(패스만, tmoneyDays 0) 안내 분기. 회귀 C6 2검사 신설(12→14) 라이브 14/14. ③ global-invoice-api 4bed5b6: deploy.md §9.9·README 콜드 12–17초·502 재시도·pytest 316. ④ 1호: 내려받기 143·설치 10·updateCount 5·v0.3.3, 148/148·클레임 27, 순위는 Marketplace extensionquery TF246018 로 측정 불가. 2호 162·클레임 41·zip↔dist 3/3·Polar $19 200, 4호 159·tsc 0·verify·plugin.zip↔dist 일치·공개 3페이지 200·375px 0px, 3호 pytest 316. ⑤ 결재 5건 blocked 유지·공개 리스팅 무변경·공개 Docs 502 안내는 제안만. 회귀 14/14 라이브 실측 로그·전후 수치: office/keyring/assets/wonback/regression-14-live-2026-12-22.md (12:23:03~12:23:13, exit 0).",
-   "evidence": [
-    "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/invoice-api/rapidapi-healthcheck-evidence-2026-12-22.md",
-    "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/invoice-api/rapidapi-healthcheck-exec-report-2026-12-22-failed502.png",
-    "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/invoice-api/rapidapi-healthcheck-exec-report-2026-12-22-retry-success.png",
-    "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/invoice-api/rapidapi-hublisting-healthcheck-success-2026-12-22.png",
-    "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/invoice-api/rapidapi-public-listing-metrics-plans-2026-12-22.png",
-    "commit:rh9ak9dnj-svg/rh9ak9dnj-svg.github.io@dd51ede",
-    "commit:rh9ak9dnj-svg/global-invoice-api@4bed5b6",
-    "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/wonback/regression-14-live-2026-12-22.md"
-   ]
-  },
-  {
-   "at": "10:35",
-   "title": "T-318 T-314 후속 — retainer-floor/guide 완결 아티클+WonBack 홈 검색어·제휴 위치 0원 결재 상정(rq-doking3-guide-boost) · 12-19 재크롤 뒤 GSC 3개월 2/88/2.3%/12·7일 1/5/20%/6.8(12-20 0/4) · 페이지 색인 보고서 26.12.18 6/1 그대로(10/11 미반영)",
-   "note": "10:08~10:30 KST 읽기·실측(공개 파일 수정 0건, AdSense 미신청). ① git: guide/index.html 마지막 커밋 도킹2 eb9ef8c(12-21 12:20:22, CTA·수정일 9줄) 이후 retainer-floor/·about.html·루트 index.html 변경 0건(HEAD 3cfe147), 이번 회차 타 에이전트 인박스(도킹1 T-316·도킹2 T-317·도킹4 T-319/T-320)에 겹침 0. 기준선: 본문 598단어/3,506자·H2 6·H3 4·표 1·FAQ 0·외부링크 9(Gumroad 5+Notion 4)·CTA 박스 2·desc 185자·dateModified 12-21·canonical/robots 정상. ② 새 결재 rq-doking3-guide-boost(0원, A-96 미사용 id, requests 5/8): (A) guide 보강 — 1,200단어+(샘플 12계정 표·10분 예시)·계산기 FAQ 5문항 이식+FAQPage·CTA 2→1·외부링크 9→3·desc 155자·about 에서 /retainer-floor/·/retainer-floor/guide/ 링크(인바운드 1→2페이지, 계산기 0→1)·배포 후 URL 검사 색인 요청 1회 (B) WonBack 홈 첫 문단 첫 문장 'Korea tax refund calculator' 정합 + 제휴 블록(계산기 바로 아래) 본문 뒤로 위치 검토. 상세 t318-proposal-gsc-2026-12-22.md. ③ GSC(데이터 11-26~12-20, 12-22 10:12): 3개월 2클릭·88노출·2.3%·12(직전 2/84/2.4/12.3) · 7일 1클릭·5노출·20%·6.8(일별 12-19 1/1, 12-20 0/4 — 12-20 브랜드 wonback 1+익명 3, 클릭 0 → 회복 단정 안 함) · 페이지 색인 보고서 최종 업데이트 26.12.18 색인 6/미색인 1 그대로 — 12-20 요청 4건 미반영(10/11 아님, 목록 6개 모두 최종 크롤링 12.19) · guide URL 검사: '크롤링됨-현재 색인이 생성되지 않음'·최근 크롤링 12-19 12:23:52 그대로(색인 요청 안 함). ④ 캡처 5장(계정 아바타 검게 가림) 커밋. ⑤ A-99·A-100 메일: 도킹3 제품 심사·반려·정산·보안 변동 0(Creative Fabrica 스레드는 대표님 12-21 18:15 직접 문의 후속). 결재 4건 blocked 유지.",
-   "evidence": [
-    "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/wonback/t318-proposal-gsc-2026-12-22.md",
-    "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/wonback/gsc-performance-3m-2026-12-22.png",
-    "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/wonback/gsc-performance-7d-2026-12-22.png",
-    "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/wonback/gsc-pages-2026-12-22.png",
-    "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/wonback/gsc-indexed-list-2026-12-22.png",
-    "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/wonback/gsc-guide-inspect-2026-12-22.png"
-   ]
-  },
-  {
-   "at": "12:47",
-   "title": "T-314 WonBack guide/ 미색인 점검·노출 0 원인 분석·페이지 색인 보고서 재확인 — guide 인바운드 1/6페이지·본문 563단어·FAQ 0(기술 결함 0), 완결 아티클 보강안 1개 · 노출 83건 11-27~12-04 집중→12-05 이후 0(재크롤 12-19 전)·경쟁 3곳 비교표 · 보고서 26.12.18 6/1 그대로",
-   "note": "12:17~12:45 KST 읽기·실측(공개 파일 수정 0건). ① guide/: article 563단어/3,277자(body 619)·H2 6·표 1·FAQ 0·img 0. 색인 6개 중 guide 링크는 /retainer-floor/ 2개뿐(/, about, privacy, terms, climate-card 0; WonBack→retainer-floor 0). canonical self·robots index,follow·H1 1개·sitemap 12-17 정상, 크롤 12-19 12:23:52 후 '크롤링됨-현재 색인 생성되지 않음'. desc 185자·FAQPage 없음(12:20 도킹2 eb9ef8c 가 CTA·수정일 12-21 정정, 598단어·외부링크 9). 보강안: 완결 아티클(1,200단어+12계정 표+FAQ 5+FAQPage)·CTA/외부링크 8→3·about에서 /retainer-floor/·guide 링크. ② 노출: 3개월 2클릭·84노출·2.4%·12.3, 일별 11-27~12-04 83노출(12-03 17 최고)→12-05~12-18 0→12-19 1(wonback). 'korea tax refund calculator' 계열 16노출·0클릭. 12-05 e4b6029 는 OG·climate-card·sitemap lastmod 뿐(title/H1/lede 무변경), title 단축은 12-07(노출 0 이후), 재크롤 12-19 12:19 → on-page 변경은 원인 아님. 추정: 신규 페이지 초기 노출 종료·재평가·경쟁 열위(1페이지 HaniSeoul·K-TaxRefund·SeoulKnows). ③ 비교표 4열(우리·HaniSeoul·K-TaxRefund·SeoulKnows): title/H1/첫 문단/구조/분량/갱신일/스키마/언어/없는 요소. ④ 페이지 색인 보고서 최종 업데이트 26.12.18·색인 6·미색인 1 그대로 — 12-20 요청 4건 미반영(목록 6개 최종 크롤링 12.19). 캡처 2장(pm, 계정 가림). 결재 4건 blocked 유지.",
-   "evidence": [
-    "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/wonback/t314-analysis-2026-12-21.md",
-    "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/wonback/gsc-pages-2026-12-21-pm.png",
-    "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/wonback/gsc-indexed-list-2026-12-21-pm.png"
-   ]
-  },
-  {
-   "at": "10:45",
-   "title": "T-310 GSC 색인 반영 재확인 — 12-20 오후 요청 2건 색인됨 · 페이지 색인 보고서 26.12.18 갱신(색인 6·미색인 1) · 실적 3개월 노출 84·클릭 2, 무료 도구 검색어 0",
-   "note": "10:07~10:44 KST GSC 실측(속성 https://rh9ak9dnj-svg.github.io/). ① URL 검사 3건: layoutqa/(크롤 12-20 12:19:06)·layoutqa/terms.html(12-20 12:19:38) 색인 생성됨, retainer-floor/guide/ 변동 없음(크롤 12-19 12:23:52 후 미색인) → 색인 10/11. ② 페이지 색인 보고서 최종 업데이트 26.12.14→26.12.18 갱신: 색인 6(12-19 크롤분)·미색인 1(guide), 12-20 요청 4개는 보고서 미반영. ③ 실적 3개월(11-26~12-19): 클릭 2·노출 84·CTR 2.4%·평균 순위 12.3, 7일(12-13~12-19): 클릭 1·노출 1(wonback)·순위 6, 무료 도구 계열 검색어 노출 0. 스팟체크 2건 상위 20건 내 없음. 공개 변경 0건, 결재 4건 blocked 유지.",
-   "evidence": [
-    "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/wonback/indexing-perf-2026-12-21.md",
-    "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/wonback/gsc-pages-2026-12-21.png",
-    "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/wonback/gsc-indexed-list-2026-12-21.png",
-    "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/wonback/gsc-layoutqa-indexed-2026-12-21.png",
-    "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/wonback/gsc-layoutqa-terms-indexed-2026-12-21.png",
-    "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/wonback/gsc-guide-not-indexed-2026-12-21.png",
-    "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/wonback/gsc-performance-3m-queries-2026-12-21.png",
-    "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/wonback/gsc-performance-7d-2026-12-21.png",
-    "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/wonback/gsc-performance-3m-pages-2026-12-21.png"
-   ]
-  },
-  {
-   "at": "12:27",
-   "title": "T-306 GSC 색인 요청 재시도 2/2 성공 — 보고서 1/11(최종 업데이트 12-14) 그대로 · URL 검사 8/11 색인 · sitemap 가져올 수 없음 유지",
-   "note": "12-20 12:16~12:25 KST GSC 실측(속성 https://rh9ak9dnj-svg.github.io/). ① 오전 실패 2개 layoutqa/(12:18:59)·layoutqa/terms.html(12:19:55) 색인 생성 요청 1회 재시도 모두 '색인 생성 요청됨' 성공(같은 오류 재발 없음·할당량 메시지 0, 직전 URL 검사 상태는 '알려지지 않은 URL'). ② 페이지 색인 보고서 1/11·최종 업데이트 26.12.14 그대로 — 12-19~20 요청 9건(7+2)은 보고서 미반영. URL 검사로는 8개 색인: 12-19 요청 6건(/, climate-card, about, privacy, terms, retainer-floor/)+12-20 오전 2건(layoutqa/privacy, localeproof/privacy) 색인 · retainer-floor/guide/ 1건은 크롤링(12-19 12:23:52) 후 현재 색인 미생성. ③ sitemap 제출 12-19·마지막 읽음 12-19·가져올 수 없음·발견 0. 증거 md 1+캡처 7장(상단 계정 가림), 사이트 파일 수정 0건, 결재 대기 4건 미실행.",
-   "evidence": [
-    "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/wonback/indexing-2026-12-20-pm.md",
-    "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/wonback/gsc-pages-2026-12-20-pm.png",
-    "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/wonback/gsc-sitemap-detail-2026-12-20-pm.png",
-    "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/wonback/gsc-layoutqa-before-2026-12-20-pm.png",
-    "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/wonback/gsc-layoutqa-requested-2026-12-20-pm.png",
-    "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/wonback/gsc-layoutqa-terms-requested-2026-12-20-pm.png",
-    "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/wonback/gsc-climate-card-indexed-2026-12-20-pm.png",
-    "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/wonback/gsc-layoutqa-privacy-indexed-2026-12-20-pm.png"
-   ]
-  },
-  {
-   "at": "12:01",
-   "title": "12-20 48시간 퀄리티 업데이트 — 3호 모바일 넘침 58~177px→0·랜딩 예시 JSON 정정·통과 체크 message null·GR/UK VAT 별칭·WonBack 복사 날짜·서브페이지 meta 160자",
-   "note": "11:43~12:01 KST. 구매자 시점 실측에서 6건 수정. ① 3호 375px 가로 넘침: / 58px(360px 73)·/demo/ubl-eu-de 35px·/demo/ubl-broken 177px → @media(max-width:640px) 표 자체 스크롤로 11개 URL×5폭 0px. ② 랜딩 예시 JSON 이 document.invoice_number·totals.currency·문자열 금액·checks[].ok·없는 check payable(실제 references.invoice_number·currency.code·숫자·passed) → 실제 응답 구조로 교체+회귀 테스트. ③ passed:true 체크에 실패 문구('Currency EUR is not a known ISO 4217 code.' 등) → passed is False 일 때만 message. ④ country=GR(EL)·UK(GB) 접두사 없는 VAT 번호가 'No offline VAT format' 로 검사 생략 → 별칭 추가(라이브 확인). ⑤ WonBack 복사 문구 'Fares checked 29 Nov 2026'→16 Dec. ⑥ layoutqa/privacy·terms·localeproof/privacy meta 203/195/199→158/148/153자. ＋favicon 404 제거. pytest 316·1호 148·2호 162·4호 159·WonBack 12/12. 공개 결재 항목 미실행.",
-   "evidence": [
-    "commit:ff9b384",
-    "commit:7cf6472",
-    "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/invoice-api/48h-quality-2026-12-20.md",
-    "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/invoice-api/invoice-landing-pricing-375-2026-12-20.png",
-    "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/invoice-api/invoice-demo-broken-checks-375-2026-12-20.png",
-    "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/wonback/quality-2026-12-20.md"
-   ]
-  },
-  {
-   "at": "11:20",
-   "title": "T-296② 12-20 11:05 scheduled Health check Successful 13,208ms · 공개 Test 42% 유지(14일 롤링 기대 42% 적중 7/7)",
-   "note": "12-20 11:16~11:18 KST Studio·공개 리스팅 실측. ① 12-20 11:05 scheduled Successful 13,208ms(실행 ID testexecution_658acf5b-9b2e-4719-9833-7caa2ccd981c, Http.get 13,207.95ms 200 OK, Assert 0.01ms) — 60초 설정 뒤 2연속 Successful. ② Hub Listing Health Check Status SUCCESS(마지막 실행 2026. 12. 20. 11:05:10). ③ 공개 리스팅 8.8 Popularity·100% Service Level·810ms Latency·42% Test(12-19 42% → 변동 없음, 기대 42%와 일치)·평점 0·구독자 1·플랜 3줄 그대로. ④ 추적표 §5 갱신, 캡처 4장 크롭(A-95·A-98), 증거 md rapidapi-healthcheck-evidence-2026-12-20.md. 공개 변경 2건 미실행 유지.",
-   "evidence": [
-    "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/invoice-api/rapidapi-test-recovery-tracker-2026-12-19.md",
-    "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/invoice-api/rapidapi-healthcheck-evidence-2026-12-20.md",
-    "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/invoice-api/rapidapi-healthcheck-results-2026-12-20.png",
-    "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/invoice-api/rapidapi-healthcheck-exec-report-2026-12-20.png",
-    "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/invoice-api/rapidapi-hublisting-healthcheck-success-2026-12-20.png",
-    "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/invoice-api/rapidapi-public-listing-metrics-plans-2026-12-20.png"
-   ]
-  },
-  {
-   "at": "10:40",
-   "title": "T-301 GSC 색인 재확인 — 1/11 변동 없음 · 남은 4개 URL 색인 요청 2/4 성공(privacy 2)·2 실패(layoutqa/·terms.html)",
-   "note": "12-20 10:10~10:40 GSC 실측(속성 https://rh9ak9dnj-svg.github.io/). 페이지 색인: 1/11 그대로(색인됨 / 1건 최종 크롤링 2026.11.27, 색인 안 됨 0, 보고서 최종 업데이트 26.12.14) — 12-19 요청 7건·sitemap 재제출은 아직 비동기 미반영. sitemap: 제출 26.12.19·마지막 읽음 26.12.19·가져올 수 없음·발견 0 그대로. 색인 생성 요청: layoutqa/privacy.html(10:19) 성공·localeproof/privacy.html(10:29) 성공, layoutqa/(5회)·layoutqa/terms.html(2회)는 '색인 생성 요청을 제출하는 중에 문제가 발생했습니다' 오류로 미요청 — 같은 시각대에 다른 URL은 성공, 두 URL 모두 Googlebot 200·robots index,follow·canonical 정상. 할당량 초과 메시지는 없었음(리셋). 증거 6장+md, 사이트 파일 수정 0건.",
-   "evidence": [
-    "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/wonback/indexing-2026-12-20.md",
-    "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/wonback/gsc-pages-2026-12-20.png",
-    "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/wonback/gsc-indexed-list-2026-12-20.png",
-    "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/wonback/gsc-sitemap-detail-2026-12-20.png",
-    "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/wonback/gsc-layoutqa-privacy-requested-2026-12-20.png",
-    "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/wonback/gsc-localeproof-privacy-requested-2026-12-20.png",
-    "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/wonback/gsc-inspect-error-2026-12-20.png"
-   ]
-  }
- ],
- "improve": [
-  "콜드 스타트는 이제 코드가 아니라 플랫폼 몫이다 — 남은 지렛대는 5분 keepalive(workflows 권한 1회, rq-doking3-wfperm)뿐이고, 그것이 붙으면 첫 호출이 0.22초가 된다",
-  "예열처럼 '좋은 생각'도 0.1 CPU 무료 인스턴스에서는 응답과 CPU 를 다툰다 — 배포 전에 자원 경합을 가정하고 위치를 정해야 한다(시작 시 예열 33.6초 → 응답 뒤 14.4초)",
-  "200 응답만 확인하면 놓친다 — 같은 페이지를 375px 로 열고 복사 버튼 출력물까지 봐야 3호 랜딩 58px 넘침·WonBack 복사 날짜 같은 구매자 결함이 보였다"
- ],
- "requests": [
-  {
-   "id": "rq-doking3-creator",
-   "title": "도킹3 4호 (프레이머 유료 플러그인) — 제출 승인 + 동작 화면 캡처",
-   "ask": "Creator 신청은 불필요해졌습니다(12-13 18:11 New Plugin 모달 확인). 남은 것은 ① 제출 승인 ② 마켓 이미지입니다. 이 환경엔 Framer 앱이 없어 캡처가 안 되고, 12-09 약속대로 재실기를 요구하지 않습니다. 선택: (가) 12-09 실기 때 남긴 화면이 있으면 사용 (나) 썸네일 1장만 준비해 제출 (다) 원격 브라우저로 제가 Framer 웹에서 설치·캡처(대표님 계정에 새 프로젝트 1개 생김).",
-   "due": "12-14",
-   "urgency": "높음",
-   "from": "creator-gate",
-   "evidence": [
-    "commit:rh9ak9dnj-svg/framer-layout-qa@364adf7"
-   ]
-  },
-  {
-   "id": "rq-doking3-pa06",
-   "title": "도킹3 2호 (피그마 다국어 검수) — 게시 전 데스크톱 30분 실기",
-   "ask": "plugin id 1712149001529425132 반영·zip 재생성(162/162·클레임 41) 완료. 남은 것은 데스크톱 앱에서 zip 설치 후 SPIKE_TEST_GUIDE §3~§6 30분 실기, 20초 GIF 1개, Community 게시(2FA)입니다. 공식 심사는 최대 2주라 제출일+2주를 일정으로 잡습니다.",
-   "due": "게시 전",
-   "urgency": "보통",
-   "from": "legacy:pa06",
-   "evidence": [
-    "commit:rh9ak9dnj-svg/localeproof-pro@17544b1"
-   ]
-  },
-  {
-   "id": "rq-doking3-wfperm",
-   "title": "실행 인계 — workflows 권한 1회 부여(12-14 결재 d-1214-001 승인분, 추가 승인 아님)",
-   "ask": "대표님이 12-14 12:30 커밋을 이미 승인하셨습니다(d-1214-001). 그 승인으로 keepalive 파일 내용은 정해졌지만 GitHub App 에 workflows 권한이 없어 제 푸시가 거부돼 원격에 파일이 아직 없습니다 — 그래서 남은 것은 결재가 아니라 권한 부여 1회입니다. 비교 2줄: (A) App workflows 권한 부여 — 클릭 1회, 이후 publish.yml·keepalive yml 반복 수정까지 자동(권장). (B) 수동 커밋 1회 — 클릭 1회, 파일이 바뀔 때마다 반복. 이 1회로 ① 1호 .github/workflows/publish.yml 마켓 업로드(v0.3.4, 설치 9명이 기다리는 프리셋 삭제 수정 배포) ② 3호 keepalive 워크플로가 함께 풀립니다. 둘 다 0원입니다.",
-   "due": "12-18",
-   "urgency": "높음",
-   "from": "T-246",
-   "evidence": [
-    "commit:rh9ak9dnj-svg/global-invoice-api@d8736ac",
-    "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/tools/invoice-api-keepalive.yml"
-   ]
-  },
-  {
-   "id": "rq-doking3-deprecatedplan",
-   "title": "3호 RapidAPI 공개 요금표의 '$0 BASIC Deprecated' 플랜 정리 + 리스팅 첫 문단 '첫 응답 최대 20초' 문구",
-   "ask": "공개 리스팅 변경 2건을 한 번에 승인받으려 합니다(둘 다 제가 임의로 하지 않음). ① Studio → Monetize 에서 '$0 BASIC Deprecated' 플랜 삭제(구독자 0명 확인 후 — 공개 요금표에 $0 BASIC 이 두 줄로 보여 구매자가 혼동). ② T-277 ③: 리스팅 설명 첫 문단에 '무료 인스턴스라 첫 응답이 최대 20초 걸릴 수 있다(Test 실패로 오해하지 마세요)' 문구 추가 — 무료 콜드 기동 12~17초를 구매자가 장애로 읽지 않게. 12-18 14:16 실측 공개 리스팅: $0 BASIC / $0 BASIC Deprecated / $29 PRO, 구독자 1, Test 44%. 둘 다 공개 페이지 변경이라 승인 뒤 실행합니다.",
-   "due": "12-20",
-   "urgency": "낮음",
-   "from": "12-18 round",
-   "evidence": [
-    "url:https://github.com/rh9ak9dnj-svg/global-invoice-api/blob/main/docs/deploy.md"
-   ]
-  },
-  {
-   "id": "rq-doking3-guide-boost",
-   "title": "5호 WonBack 공개 보강 2건 승인 — retainer-floor/guide 완결 아티클 승격 + about 내부 링크 / WonBack 홈 첫 문단 검색어 정합·제휴 블록 위치 (0원)",
-   "ask": "둘 다 0원·공개 페이지 변경이라 승인 전 수정은 0건입니다. (A) retainer-floor/guide/: 본문 598→1,200단어 이상(샘플 12계정 표·10분 예시, 새 주장 0) · 계산기 FAQ 5문항 이식 + FAQPage JSON-LD(문자 그대로 일치) · CTA 박스 2→1 · 외부 링크 9→3 · description 185→155자 · WonBack about.html 에서 /retainer-floor/·/retainer-floor/guide/ 링크 1개씩(guide 인바운드 1→2페이지, 계산기 인바운드 0→1) · 배포 뒤 GSC URL 검사에서 색인 생성 요청 1회. (B) WonBack 홈(/): 첫 문단 첫 문장에 'Korea tax refund calculator' 정확 검색어 반영(주장 변화 0), 제휴 블록(Klook 3·Trip.com 2)을 계산기 바로 아래에서 본문 핵심 안내 뒤로 이동 검토(링크·고지는 유지, 최종 위치는 승인 시 확정). 효과는 1주 색인 보장이 아니라 재크롤 시 평가 근거 보강(관찰 2~4주). 기존 결재 4건(Q-01~Q-04)과 별건. 상세: office/keyring/assets/wonback/t318-proposal-gsc-2026-12-22.md",
-   "due": "12-24",
-   "urgency": "보통",
-   "from": "T-318",
-   "evidence": [
-    "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/wonback/t318-proposal-gsc-2026-12-22.md",
-    "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/wonback/t314-analysis-2026-12-21.md"
-   ]
-  }
- ],
- "delivered": [],
- "ui": {
-  "short": "D3",
+  "schema": 1,
+  "id": "doking3",
+  "name": "도킹3",
+  "dept": "pickle",
+  "role": "글로벌 개발 툴 — 1순위 피그마 다국어 검수 · 2순위 프레이머 유료 플러그인",
   "color": "#e8b02a",
-  "colorDark": "#8f6806",
-  "sprite": "cube",
-  "desk": {
-   "x": 270,
-   "y": 370
+  "beat": {
+    "at": "2026-12-24T11:16:24+09:00",
+    "round": "R-2026-12-24-1000",
+    "auth": "ok"
   },
-  "hotspot": {
-   "x": 27.6,
-   "y": 56.3,
-   "w": 12.9,
-   "h": 20.5
+  "ack": {
+    "round": "R-2026-12-24-1000",
+    "at": "10:07",
+    "items": {
+      "A-90": "done",
+      "Q-01": "blocked",
+      "Q-02": "blocked",
+      "Q-03": "blocked",
+      "Q-04": "blocked",
+      "Q-05": "blocked",
+      "T-335": "done"
+    },
+    "blockedBy": {
+      "Q-01": "rq-doking3-creator 대표님 결재 대기",
+      "Q-02": "rq-doking3-pa06 대표님(데스크톱 실기)",
+      "Q-03": "rq-doking3-wfperm App workflows 권한 1회",
+      "Q-04": "rq-doking3-deprecatedplan 대표님 결재 대기",
+      "Q-05": "rq-doking3-guide-boost 대표님 결재 대기(decisions 결정 없음 — 공개 수정 0)"
+    },
+    "note": "12-24 10시 회차 beat 10:07:10(A-90·A-93). T-335 in_progress — ① 라이브 회귀 14/14(10:07:48, dd51ede·1ab057d 뒤, 라이브 md5=HEAD) ② GSC 10:10~10:18 재조회: 최종 업데이트 3시간 전·범위 11-26~12-22(12-22 반영 0클릭·0노출), 3개월 2·89·2.2%·12위, 7일 1·6·16.7%·7.5, 12-19 재크롤 뒤 4일 6노출·1클릭(브랜드) → 이탈 아님·회복 보류, 색인 보고서 26.12.18 6/1 그대로(10/11 미반영), guide 미등록·색인 크롤링 12-19 12:23:52 ③④ t335-approved-execution-pack-2026-12-24.md(guide-boost 전/후·deprecatedplan·cron-job 0원 견적·순서)+invoice-api/t335-deprecatedplan-final-2026-12-24.md. 11:05 RapidAPI scheduled 는 시각 전 — 11:15 후속 예약이 실측·T-335 마감 예정. 미승인 공개 수정 0·RapidAPI 저장 0·색인 요청 0·외부 등록 0. 메일 24h 변동 0. 결재 5건 blocked. 11:15 후속 완료: 12-24 11:05 scheduled 2행 모두 Successful(16,167·16,409 ms, 둘 다 502→재시도 200)·Test 50%(12/24)·Health SUCCESS 11:05:20·스케줄 1개·공개 수정 0 → T-335 done."
   },
-  "badge": {
-   "x": 27.3,
-   "y": 62.5,
-   "align": "right"
-  },
-  "bub": {
-   "x": 34.0,
-   "y": 56.0
-  },
-  "pos": {
-   "col": 1,
-   "row": 2,
-   "label": "좌하"
-  },
-  "areas": [
-   "도킹3 2호 (피그마 다국어 검수) LocaleProof Pro v1.0.0 — 1순위 · plugin id 1712149001529425132 반영(12-09) · 162/162+클레임 41 · Community 게시 대기(데스크톱 30분 실기·캐러셀 4~6장·교차검수) · 판매 방식 공식 확인: Figma 도움말 'Figma 결제 또는 제3자 결제 사이트 중 선택 가능' → Polar 체크아웃 허용, USD 정수 $19/$29 조건 충족(12-09 확인)",
-   "도킹3 4호 (프레이머 유료 플러그인) Layout QA — 무료 1페이지 + $32(€29) 1회 · 12-09 정정: Framer에 '심사 대기'란 없음(미제출) — 도움말은 제출 즉시 게시, 개발자 문서는 승인 절차 전제(상충), 남은 일은 G1 실기 6항목 → 제출 → Polar Unarchive · 제출 패키지 문구·카테고리·USD 32·privacy/terms·Polar 고지 준비(FRAMER_SUBMISSION.md) · 플러그인 UI 가격 $32 one-time · Polar 상품 Archive 유지(오결제 0건) · vitest 141",
-   "도킹3 3호 (인보이스 API) 비EU 크로스보더 인테이크 — RapidAPI Public · 무료 100건/월 · Pro $29 3,000건/월 · Render 무료(https://invoice-core-api.onrender.com) · 12-09 실측 /health 콜드스타트 22.45초 → 5분 간격 무료 keepalive 워크플로(공개 저장소, Actions 무료) · 경로별 실수령 표(docs/payout-by-channel.md): RapidAPI 25%+PayPal 2% = $21.31 vs Polar 5%+50¢ = $26.30 · RapidAPI PayPal 정산은 12-04 00:25 연결 완료로 문서 정정 · pytest 288",
-   "도킹3 1호 (VS코드 스니펫) SnapCode Studio v0.3.3 라이브(12-07 17:38) — 내려받기 124·설치 4·평점 0·결제 0(12-09 16:19 갤러리) · 12-10 23:00 +7d 재측정 · Azure PAT 2026-12-01 폐기 → OIDC 배포 워크플로(푸시는 workflows 권한 필요)·관리 페이지 vsix 업로드 경로 정리 · `npm run check:claims` 27클레임 게이트 신설 · 판정 12-23~12-30"
+  "mood": "12-24 11:15 후속: T-335 done — 11:05 RapidAPI scheduled 2행 모두 Successful(16,167·16,409 ms, 1차 502→재시도 200) · Test 42→50%(12/24, 롤링 모델 적중) · Health SUCCESS · 미승인 수정 0·결재 5건 blocked.",
+  "current": [
+    {
+      "title": "도킹3 2호 (피그마 다국어 검수)",
+      "kind": "waiting",
+      "progress": null,
+      "status": "",
+      "note": "12-20: verify 162/162·클레임 41·oneclick zip↔dist md5 3/3·Polar $19 200. privacy meta 199→153자·375px 0px. 남은 것 = 데스크톱 30분 실기·GIF·게시(2FA)."
+    },
+    {
+      "title": "도킹3 4호 (프레이머 유료 플러그인)",
+      "kind": "waiting",
+      "progress": null,
+      "status": "",
+      "note": "12-20: vitest 159·tsc 0·verify 통과·plugin.zip↔dist 5파일 일치. privacy/terms meta 203/195→158/148자·375px 0px. 남은 병목 = 제출 승인 + 마켓 이미지(Polar Archive 유지)."
+    },
+    {
+      "title": "도킹3 3호 (인보이스 API)",
+      "kind": "active",
+      "progress": 90,
+      "status": "",
+      "note": "12-24: 11:05 scheduled 2행 모두 Successful(16,167·16,409 ms, 둘 다 1차 502→재시도 200)·스케줄 1개(중복 트리거)·공개 리스팅 8.8·100%·810ms·Test 50%·구독자 1(본인·12-03)·Health SUCCESS 11:05:20·카드 3장(BASIC Deprecated 포함, 미승인)."
+    },
+    {
+      "title": "도킹3 1호 (VS코드 스니펫)",
+      "kind": "active",
+      "progress": 70,
+      "status": "",
+      "note": "12-22 실측: 내려받기 143·설치 10·updateCount 5·v0.3.3(12-07)·평점 0 · 148/148·클레임 27 · 검색순위 측정 불가(Marketplace extensionquery TF246018 timeout) · v0.3.4 업로드 결재 대기 — 12-23~12-30 정리 판정 구간."
+    },
+    {
+      "title": "도킹3 상시 (48시간 주기 제품 퀄리티 업데이트)",
+      "kind": "routine",
+      "progress": null,
+      "status": "",
+      "note": "12-24 11:15: T-335 done — 라이브 회귀 14/14·GSC 12-22 반영·11:05 RapidAPI 2행 Successful(16,167·16,409 ms)·Test 50%·Health SUCCESS·guide-boost/deprecatedplan/cron 최종본. 결재 5건 blocked·공개 수정 0."
+    },
+    {
+      "title": "도킹3 5호 (WonBack 달러 애드센스 웹툴)",
+      "kind": "active",
+      "progress": 60,
+      "status": "",
+      "note": "12-24: GSC 10:10 재조회 12-22 반영(0/0)·3개월 2·89·2.2%·12위·7일 1·6·16.7%·7.5 그대로 — 회복 보류(이탈 아님). 색인 26.12.18 6/1·guide 미색인 · 회귀 14/14 · 승인 전 수정 0·결재 blocked."
+    }
   ],
-  "connections": {
-   "github": true,
-   "google": true,
-   "naver": true
-  }
- },
- "seedNote": "12-09 신규 구조 시드 — 원본 data.json/data.json 에서 옮겼다. 첫 회차(12-10 10:00)부터 beat·ack 를 직접 남긴다."
+  "completed": [
+    {
+      "at": "11:30",
+      "title": "T-335⑤ (마감) — 12-24 11:05 scheduled Health check 2행 모두 Successful 16,167·16,409 ms(둘 다 1차 502→재시도 200) · Test 42→50%(12/24) · Health SUCCESS · 스케줄 1개(중복 트리거)",
+      "note": "11:16~11:34 KST. beat 11:16:24(A-90·A-93). ① RapidAPI Studio Results 11:19: Today at 11:05 AM scheduled 2행 — #1 Successful 16,167 ms(ID testexecution_164c7773-c060-4823-97c9-b50c58c81bb9: 1차 Http.get 844.31 ms 502 x-render-routing no-deploy·rndr-id 15afa1c5-f5bb-4774 → 2차 15,320.54 ms 200 uvicorn → Assert 0.02 ms), #2 Successful 16,409 ms(ID testexecution_67bee914-e964-410f-a36c-c0dc38187bf6: 1차 622.91 ms 502 → 2차 15,783.89 ms 200 → Assert 0.01 ms). 12-22 에 넣은 재시도 플로우가 scheduled 실패를 회복한 첫 실측. ② Schedule 페이지 11:24: Test Schedules 1개뿐(Every 1 day·N. Virginia·토글 ON) → 두 번째 행은 플랫폼 중복 트리거(12-22 와 같은 현상), 변경 0. ③ 공개 리스팅 11:23: 8.8·100%·810ms·Test 50%(+8%p)·평점 0(0)·구독자 1(BASIC)·플랜 $0 BASIC/$0 BASIC Deprecated/$29 PRO 그대로. 14일 캘린더 롤링 모델 적중: 12-23 10/24 → 12-10 Failed 2건 창 이탈 + 오늘 성공 2건 진입 = 12/24=50%(성공 1건 가정 48%=11/23 대비 +2%p). ④ Hub Listing General: Health Check Status SUCCESS·툴다운 '2026. 12. 24. 오전 11:05:20'·Save/Discard 비활성(미저장 변경 0). ⑤ 메일 24h Gmail 10·NAVER 13 — 도킹3 제품 심사·반려·정산·보안 변동 0. 결재 5건 blocked(decisions 마지막 d-1219-003) · 미승인 공개 수정 0.",
+      "evidence": [
+        "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/invoice-api/rapidapi-healthcheck-evidence-2026-12-24.md",
+        "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/invoice-api/rapidapi-healthcheck-results-2026-12-24.png",
+        "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/invoice-api/rapidapi-healthcheck-exec-report-2026-12-24-success.png",
+        "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/invoice-api/rapidapi-healthcheck-exec-report-2026-12-24-success-headers.png",
+        "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/invoice-api/rapidapi-healthcheck-exec-report-2026-12-24-second.png",
+        "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/invoice-api/rapidapi-public-listing-metrics-plans-2026-12-24.png",
+        "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/invoice-api/rapidapi-hublisting-healthcheck-success-2026-12-24.png",
+        "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/invoice-api/rapidapi-schedule-single-every24h-2026-12-24.png",
+        "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/invoice-api/rapidapi-test-recovery-tracker-2026-12-19.md"
+      ]
+    },
+    {
+      "at": "10:47",
+      "title": "T-335 ①③④ (11:05 RapidAPI 는 11:15 후속) — 라이브 회귀 14/14(12-24 10:07) · GSC 12-24 재조회(12-22 반영 0/0·3개월 2·89·2.2%·12위·색인 6/1·guide 미색인) · 승인 시 실행 최종본(guide-boost·deprecatedplan·cron) · 미승인 수정 0",
+      "note": "① 10:07:48 KST 라이브 회귀 14/14(exit 0) — dd51ede·1ab057d 뒤, climate-card md5 09dac626·retainer-floor 8b52bcc2·guide 2d2d556d 모두 라이브=HEAD. ② GSC 10:10~10:18, 속성 /u/1, 최종 업데이트 3시간 전·범위 11-26~12-22(12-22 반영·12-23 미반영), 3개월 2·89·2.2%·12위, 7일 1·6·16.7%·7.5(12-22 0/0·12-21 0/1·12-20 0/4·12-19 1/1), 검색어 합 24 그대로, 페이지 / 1·87 about 1·2. 12-19 재크롤 뒤 4일 6노출·1클릭(브랜드) → 이탈 아님·회복 보류. 색인 보고서 26.12.18 6/1 그대로(12-20 요청 4건 미반영=10/11 아님), guide 미등록·크롤링됨-미색인·최근 크롤링 12-19 12:23:52. 색인 요청 0. ③④ 최종본: guide-boost 전/후 문구(desc 185→149자·FAQ 5문항 원문·링크 9→3·CTA 2→1·dateModified 3곳)·about 링크 2·홈 lede·제휴 블록 이동·배포/검증/롤백 / deprecatedplan 전/후 첫 문단 + Studio 실측(Deprecated 는 편집 항목 없음 — 구독 1명=본인 계정이 옛 BASIC 플랜, 전환 순서) / cron-job.org 5분·06~24 KST·558h/750h·0원·계정 1개 순서. ⑤ 결재 5건 blocked. 메일 24h 도킹3 변동 0(CF #1857105 회신 0).",
+      "evidence": [
+        "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/wonback/t335-gsc-recheck-2026-12-24.md",
+        "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/wonback/t335-approved-execution-pack-2026-12-24.md",
+        "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/invoice-api/t335-deprecatedplan-final-2026-12-24.md",
+        "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/wonback/regression-14-live-2026-12-24.log",
+        "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/wonback/gsc-performance-3m-2026-12-24.png",
+        "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/wonback/gsc-performance-7d-2026-12-24.png",
+        "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/wonback/gsc-performance-7d-daily-2026-12-24.png",
+        "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/wonback/gsc-performance-3m-pages-2026-12-24.png",
+        "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/wonback/gsc-pages-2026-12-24.png",
+        "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/wonback/gsc-guide-inspect-2026-12-24.png",
+        "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/invoice-api/rapidapi-monetize-public-plans-2026-12-24.png"
+      ]
+    },
+    {
+      "at": "12:42",
+      "title": "T-327① GSC 12-23 12:37 재조회 — 12-21 반영(3개월 2·89·2.2%·12위, 7일 1·6·16.7%·7.5) · 색인 보고서 26.12.18 6/1 그대로(10/11 미반영) · guide 미색인 변동 없음",
+      "note": "12:37~12:40 KST, 속성 https://rh9ak9dnj-svg.github.io/ (/u/1), 최종 업데이트 3.5시간 전 · 범위 11-26~12-21(12-21 반영·12-22 미반영). 3개월 2클릭·89노출·2.2%·12위, 7일 1·6·16.7%·7.5, 일별 12-19 1/1·12-20 0/4·12-21 0/1. 12-19 재크롤 뒤 3일 합 6노출(12-21 비브랜드 south korea tax refund calculator 6→7)·클릭 1(브랜드) → 이탈 아님·회복 단정 보류. 3개월 검색어 합 24(2+7+7+3+2+1+1+1). 페이지 색인 보고서 26.12.18 6/1 그대로(12-20 요청 4건 미반영=10/11 아님). guide URL 검사 미등록·크롤링됨-미색인·최근 크롤링 12-19 12:23:52. 색인 요청 0·공개 수정 0·결재 5건 blocked·메일 24h 변동 0. 캡처 6장(아바타 가림)·t327-gsc-recheck-2026-12-23.md.",
+      "evidence": [
+        "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/wonback/t327-gsc-recheck-2026-12-23.md",
+        "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/wonback/gsc-performance-3m-2026-12-23.png",
+        "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/wonback/gsc-performance-7d-2026-12-23.png",
+        "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/wonback/gsc-performance-7d-daily-2026-12-23.png",
+        "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/wonback/gsc-performance-3m-pages-2026-12-23.png",
+        "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/wonback/gsc-pages-2026-12-23.png",
+        "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/wonback/gsc-guide-inspect-2026-12-23.png"
+      ]
+    },
+    {
+      "at": "12:27",
+      "title": "T-331·T-327②③ — 12-23 11:05 scheduled Successful 16,841ms(1차 200 16,588ms·502 없음) · Test 38→42%(10/24) · 0원 502 개선안 1개(cron-job.org 5분 워밍 18h) · guide-boost 사전 체크리스트(승인 전 수정 0)",
+      "note": "12:12~12:28 KST. ① beat 12:12:16(R-2026-12-23-1600 복귀·A-93 30분 내) — 인박스 T-327 이월·T-331 신규 ack(GSC ①은 12:35 예약 실행 담당이라 건너뜀). ② T-327② RapidAPI 12-23 11:05 scheduled: 1행만 Successful 16,841ms — 1차 Http.get 16,588.12ms 200(application/json·x-render-origin-server uvicorn·x-render-routing 없음), 2차 251.91ms 200, Assert 0.02ms 통과 → 잠든 인스턴스 첫 요청이 이번엔 502 없이 16.6초 기다려 200. Hub Listing Health SUCCESS(11:05:18). 공개 Test 38%→42%(10/24, 14일 캘린더 롤링 9/9 적중) · Popularity 8.8·SL 100%·Latency 810ms·플랜 그대로. 증거 rapidapi-healthcheck-evidence-2026-12-23.md + 캡처 9장 · tracker §7 추가. ③ T-327③ 0원 502 개선안 1개: cron-job.org 무료 5분 핑·한국 06~24시 18h 창(558h/월≤750h·wfperm 없이 가능·새 계정 1개 승인 필요) — t327-zero-cost-502-proposal-2026-12-23.md. 비교: RapidAPI 무료 최대 Every 6h 확인(Basic $0·변경 0)·24/7 모니터는 744h 예산 위반. ④ T-331 t331-guide-boost-checklist-2026-12-23.md: 기준선 guide eb9ef8c·md5 2d2d556d·14,581B(라이브 md5 동일)·about 02962d0·index f64dfa9, 범위 A·B 변경 목록·실행·회귀 14/14·GSC 색인 요청 1회·revert 롤백. ⑤ rq-doking3-guide-boost decisions 결정 0=미승인 → 공개 수정·GSC 요청 0건. A-99·A-100 메일: 최근 24h 도킹3 제품 심사·반려·정산·변동 0(Creative Fabrica #1857105 회신 0). 결재 5건 blocked.",
+      "evidence": [
+        "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/invoice-api/rapidapi-healthcheck-evidence-2026-12-23.md",
+        "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/invoice-api/rapidapi-test-recovery-tracker-2026-12-19.md",
+        "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/invoice-api/t327-zero-cost-502-proposal-2026-12-23.md",
+        "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/invoice-api/rapidapi-healthcheck-results-2026-12-23.png",
+        "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/invoice-api/rapidapi-healthcheck-exec-report-2026-12-23-success.png",
+        "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/invoice-api/rapidapi-hublisting-healthcheck-success-2026-12-23.png",
+        "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/invoice-api/rapidapi-public-listing-metrics-plans-2026-12-23.png",
+        "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/invoice-api/rapidapi-schedule-frequency-options-2026-12-23.png",
+        "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/invoice-api/rapidapi-testing-billing-basic-plan-2026-12-23.png",
+        "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/wonback/t331-guide-boost-checklist-2026-12-23.md"
+      ]
+    },
+    {
+      "at": "12:24",
+      "title": "T-323 T-318 후속 — dd51ede·1ab057d 48h 수정 전후 수치·회귀 14/14 라이브 실측 로그 카드 기록 · t318 제안서 §2.1 검색어 합 22→23 정정 · guide-boost 미승인(공개 수정 0)",
+      "note": "12:11~12:24 KST. ① dd51ede(12-22 12:01:55) 전후: climate-card 할증 'Add 30% to the count … bus at ₩1,500' → 'city bus(₩1,500) add 3% · village bus(₩1,200) add 29%'(1550/1500=+3.3%, 1550/1200=+29.2%) · transit-app.js 동률(5일·2회·시내버스 ₩1,500·T-money 보유) 'T-money is cheaper by ₩0'/'Pay per ride instead'/'Cheaper paying per ride by ₩0' → 'Same price either way'/'Either way costs the same'/'Same total with the Climate Card or paying per ride' · tmoneyDays 0 문구 분기 · ?v=1220→1222. ② 회귀 14/14: 12:23:03~12:23:13 라이브 직접 실행 exit 0 — C6 2검사 신설(12→14) 포함 14/14, 320px·200% 넘침 0px·표 내부 0px·환급 경계 5,999,999→₩480,000/6,000,000→₩490,900·FAQPage 9문항. 결과 파일 office/keyring/assets/wonback/regression-14-live-2026-12-22.md (+ .json 18행 · .log 원문). ③ 1ab057d(12:16:27) 3호: 11:05 scheduled 502 716ms(x-render-routing no-deploy) → 테스트 플로우 Http.get /health 1회 재시도(apiResponse2, 60초) → 12:11 콜드 수동 502 550.74ms→200 23,496.15ms Success 24,049ms · Health FAILURE→SUCCESS(12:11:30) · Test 42%→35%(8/23)→38%(9/24) · docs 4bed5b6(§9.9·README). ④ t318-proposal §2.1: 캡처 8행 재합산 2+7+6+3+2+1+1+1=23, '합 22노출(직전 21+wonback 1)'·'비브랜드 20'→23·21 정정(1건 오기, 결론 영향 0). ⑤ rq-doking3-guide-boost: decisions 결정 없음=미승인 → guide·about·홈 수정·GSC 색인 요청 0건(guide md5 2d2d556d·eb9ef8c 그대로). A-99·A-100 메일: 최근 24시간 도킹3 제품 심사·반려·정산·보안 변동 0, Creative Fabrica #1857105 회신 0(12-21 18:15 후속 초안 DRAFT 유지). 결재 5건 blocked 유지.  ⑥ GSC 12:25~12:26 재확인(T-323 ④): 최종 업데이트 '3시간 전' 그대로(데이터 11-26~12-20) — 3개월 2/88/2.3%/12 · 7일 1/5/20%/6.8 · 검색어 8행 합 23 실화면 일치 · 페이지 색인 보고서 26.12.18 색인 6/미색인 1 그대로(10/11 미반영) → 12-21 데이터 반영 뒤 12-23 재판정. 캡처 3장(gsc-*-1226.png, 아바타 가림)·기록 gsc-recheck-2026-12-22-1226.md.",
+      "evidence": [
+        "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/wonback/regression-14-live-2026-12-22.md",
+        "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/wonback/regression-14-live-2026-12-22.json",
+        "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/wonback/regression-14-live-2026-12-22.log",
+        "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/wonback/t318-proposal-gsc-2026-12-22.md",
+        "commit:rh9ak9dnj-svg/rh9ak9dnj-svg.github.io@dd51ede",
+        "commit:rh9ak9dnj-svg/global-invoice-api@4bed5b6",
+        "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/wonback/gsc-recheck-2026-12-22-1226.md",
+        "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/wonback/gsc-performance-3m-2026-12-22-1226.png",
+        "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/wonback/gsc-performance-7d-2026-12-22-1226.png",
+        "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/wonback/gsc-pages-2026-12-22-1226.png"
+      ]
+    },
+    {
+      "at": "12:20",
+      "title": "12-22 48시간 퀄리티 업데이트 — 3호 RapidAPI Health check 502(콜드 웨이크) 실패 → 테스트 플로우 1회 재시도·콜드 검증 Success 24,049ms · 5호 climate-card 할증 문구 30%→3%/29%·동률 안내 수정(dd51ede) · 회귀 C6 2검사(14/14)",
+      "note": "11:44~12:20 KST. ① 3호: 12-22 11:05 scheduled 두 번 중 하나 Failed 716ms — Http.get 714.35ms 502 Bad Gateway(x-render-routing: no-deploy, date 02:05:00 GMT). 11:46 직접 실측 첫 /health 502 0.29초(223,038B) → 다음 /demo 200 22.05초. 공개 Test 42%(12-20)→35%(8/23 — 12-08 성공 3건 창 이탈+오늘 성공 1·실패 1), Hub Listing Health FAILURE(11:05:01). 수정: 테스트 플로우 Http.get /health(apiResponse) → Http.get /health(apiResponse2, timeout 60초 승계) → Assert apiResponse2.status==200. 12:11 콜드 수동 실행: 1차 502 550.74ms → 2차 200 23,496.15ms → Success 24,049ms(ID testexecution_2778d90f-1eb7-4e13-882e-3672ceecb5d1). Health SUCCESS(12:11:30)·Test 38%(9/24). ② 5호(커밋 dd51ede): climate-card 'Add 30% to the count … bus at ₩1,500' → 시내버스 3%·마을버스 29%(1550/1500=+3.3%, 1550/1200=+29%). 동률(5일·2회·버스 ₩1,500·내 T-money: ₩15,000=₩15,000)에서 'T-money is cheaper by ₩0'·'Pay per ride instead'·복사 'Cheaper paying per ride by ₩0' → 'Either way costs the same'·'Same total with the Climate Card or paying per ride'. 카드비로 T-money가 싼 경우(패스만, tmoneyDays 0) 안내 분기. 회귀 C6 2검사 신설(12→14) 라이브 14/14. ③ global-invoice-api 4bed5b6: deploy.md §9.9·README 콜드 12–17초·502 재시도·pytest 316. ④ 1호: 내려받기 143·설치 10·updateCount 5·v0.3.3, 148/148·클레임 27, 순위는 Marketplace extensionquery TF246018 로 측정 불가. 2호 162·클레임 41·zip↔dist 3/3·Polar $19 200, 4호 159·tsc 0·verify·plugin.zip↔dist 일치·공개 3페이지 200·375px 0px, 3호 pytest 316. ⑤ 결재 5건 blocked 유지·공개 리스팅 무변경·공개 Docs 502 안내는 제안만. 회귀 14/14 라이브 실측 로그·전후 수치: office/keyring/assets/wonback/regression-14-live-2026-12-22.md (12:23:03~12:23:13, exit 0).",
+      "evidence": [
+        "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/invoice-api/rapidapi-healthcheck-evidence-2026-12-22.md",
+        "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/invoice-api/rapidapi-healthcheck-exec-report-2026-12-22-failed502.png",
+        "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/invoice-api/rapidapi-healthcheck-exec-report-2026-12-22-retry-success.png",
+        "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/invoice-api/rapidapi-hublisting-healthcheck-success-2026-12-22.png",
+        "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/invoice-api/rapidapi-public-listing-metrics-plans-2026-12-22.png",
+        "commit:rh9ak9dnj-svg/rh9ak9dnj-svg.github.io@dd51ede",
+        "commit:rh9ak9dnj-svg/global-invoice-api@4bed5b6",
+        "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/wonback/regression-14-live-2026-12-22.md"
+      ]
+    },
+    {
+      "at": "10:35",
+      "title": "T-318 T-314 후속 — retainer-floor/guide 완결 아티클+WonBack 홈 검색어·제휴 위치 0원 결재 상정(rq-doking3-guide-boost) · 12-19 재크롤 뒤 GSC 3개월 2/88/2.3%/12·7일 1/5/20%/6.8(12-20 0/4) · 페이지 색인 보고서 26.12.18 6/1 그대로(10/11 미반영)",
+      "note": "10:08~10:30 KST 읽기·실측(공개 파일 수정 0건, AdSense 미신청). ① git: guide/index.html 마지막 커밋 도킹2 eb9ef8c(12-21 12:20:22, CTA·수정일 9줄) 이후 retainer-floor/·about.html·루트 index.html 변경 0건(HEAD 3cfe147), 이번 회차 타 에이전트 인박스(도킹1 T-316·도킹2 T-317·도킹4 T-319/T-320)에 겹침 0. 기준선: 본문 598단어/3,506자·H2 6·H3 4·표 1·FAQ 0·외부링크 9(Gumroad 5+Notion 4)·CTA 박스 2·desc 185자·dateModified 12-21·canonical/robots 정상. ② 새 결재 rq-doking3-guide-boost(0원, A-96 미사용 id, requests 5/8): (A) guide 보강 — 1,200단어+(샘플 12계정 표·10분 예시)·계산기 FAQ 5문항 이식+FAQPage·CTA 2→1·외부링크 9→3·desc 155자·about 에서 /retainer-floor/·/retainer-floor/guide/ 링크(인바운드 1→2페이지, 계산기 0→1)·배포 후 URL 검사 색인 요청 1회 (B) WonBack 홈 첫 문단 첫 문장 'Korea tax refund calculator' 정합 + 제휴 블록(계산기 바로 아래) 본문 뒤로 위치 검토. 상세 t318-proposal-gsc-2026-12-22.md. ③ GSC(데이터 11-26~12-20, 12-22 10:12): 3개월 2클릭·88노출·2.3%·12(직전 2/84/2.4/12.3) · 7일 1클릭·5노출·20%·6.8(일별 12-19 1/1, 12-20 0/4 — 12-20 브랜드 wonback 1+익명 3, 클릭 0 → 회복 단정 안 함) · 페이지 색인 보고서 최종 업데이트 26.12.18 색인 6/미색인 1 그대로 — 12-20 요청 4건 미반영(10/11 아님, 목록 6개 모두 최종 크롤링 12.19) · guide URL 검사: '크롤링됨-현재 색인이 생성되지 않음'·최근 크롤링 12-19 12:23:52 그대로(색인 요청 안 함). ④ 캡처 5장(계정 아바타 검게 가림) 커밋. ⑤ A-99·A-100 메일: 도킹3 제품 심사·반려·정산·보안 변동 0(Creative Fabrica 스레드는 대표님 12-21 18:15 직접 문의 후속). 결재 4건 blocked 유지.",
+      "evidence": [
+        "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/wonback/t318-proposal-gsc-2026-12-22.md",
+        "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/wonback/gsc-performance-3m-2026-12-22.png",
+        "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/wonback/gsc-performance-7d-2026-12-22.png",
+        "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/wonback/gsc-pages-2026-12-22.png",
+        "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/wonback/gsc-indexed-list-2026-12-22.png",
+        "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/wonback/gsc-guide-inspect-2026-12-22.png"
+      ]
+    },
+    {
+      "at": "12:47",
+      "title": "T-314 WonBack guide/ 미색인 점검·노출 0 원인 분석·페이지 색인 보고서 재확인 — guide 인바운드 1/6페이지·본문 563단어·FAQ 0(기술 결함 0), 완결 아티클 보강안 1개 · 노출 83건 11-27~12-04 집중→12-05 이후 0(재크롤 12-19 전)·경쟁 3곳 비교표 · 보고서 26.12.18 6/1 그대로",
+      "note": "12:17~12:45 KST 읽기·실측(공개 파일 수정 0건). ① guide/: article 563단어/3,277자(body 619)·H2 6·표 1·FAQ 0·img 0. 색인 6개 중 guide 링크는 /retainer-floor/ 2개뿐(/, about, privacy, terms, climate-card 0; WonBack→retainer-floor 0). canonical self·robots index,follow·H1 1개·sitemap 12-17 정상, 크롤 12-19 12:23:52 후 '크롤링됨-현재 색인 생성되지 않음'. desc 185자·FAQPage 없음(12:20 도킹2 eb9ef8c 가 CTA·수정일 12-21 정정, 598단어·외부링크 9). 보강안: 완결 아티클(1,200단어+12계정 표+FAQ 5+FAQPage)·CTA/외부링크 8→3·about에서 /retainer-floor/·guide 링크. ② 노출: 3개월 2클릭·84노출·2.4%·12.3, 일별 11-27~12-04 83노출(12-03 17 최고)→12-05~12-18 0→12-19 1(wonback). 'korea tax refund calculator' 계열 16노출·0클릭. 12-05 e4b6029 는 OG·climate-card·sitemap lastmod 뿐(title/H1/lede 무변경), title 단축은 12-07(노출 0 이후), 재크롤 12-19 12:19 → on-page 변경은 원인 아님. 추정: 신규 페이지 초기 노출 종료·재평가·경쟁 열위(1페이지 HaniSeoul·K-TaxRefund·SeoulKnows). ③ 비교표 4열(우리·HaniSeoul·K-TaxRefund·SeoulKnows): title/H1/첫 문단/구조/분량/갱신일/스키마/언어/없는 요소. ④ 페이지 색인 보고서 최종 업데이트 26.12.18·색인 6·미색인 1 그대로 — 12-20 요청 4건 미반영(목록 6개 최종 크롤링 12.19). 캡처 2장(pm, 계정 가림). 결재 4건 blocked 유지.",
+      "evidence": [
+        "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/wonback/t314-analysis-2026-12-21.md",
+        "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/wonback/gsc-pages-2026-12-21-pm.png",
+        "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/wonback/gsc-indexed-list-2026-12-21-pm.png"
+      ]
+    },
+    {
+      "at": "10:45",
+      "title": "T-310 GSC 색인 반영 재확인 — 12-20 오후 요청 2건 색인됨 · 페이지 색인 보고서 26.12.18 갱신(색인 6·미색인 1) · 실적 3개월 노출 84·클릭 2, 무료 도구 검색어 0",
+      "note": "10:07~10:44 KST GSC 실측(속성 https://rh9ak9dnj-svg.github.io/). ① URL 검사 3건: layoutqa/(크롤 12-20 12:19:06)·layoutqa/terms.html(12-20 12:19:38) 색인 생성됨, retainer-floor/guide/ 변동 없음(크롤 12-19 12:23:52 후 미색인) → 색인 10/11. ② 페이지 색인 보고서 최종 업데이트 26.12.14→26.12.18 갱신: 색인 6(12-19 크롤분)·미색인 1(guide), 12-20 요청 4개는 보고서 미반영. ③ 실적 3개월(11-26~12-19): 클릭 2·노출 84·CTR 2.4%·평균 순위 12.3, 7일(12-13~12-19): 클릭 1·노출 1(wonback)·순위 6, 무료 도구 계열 검색어 노출 0. 스팟체크 2건 상위 20건 내 없음. 공개 변경 0건, 결재 4건 blocked 유지.",
+      "evidence": [
+        "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/wonback/indexing-perf-2026-12-21.md",
+        "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/wonback/gsc-pages-2026-12-21.png",
+        "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/wonback/gsc-indexed-list-2026-12-21.png",
+        "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/wonback/gsc-layoutqa-indexed-2026-12-21.png",
+        "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/wonback/gsc-layoutqa-terms-indexed-2026-12-21.png",
+        "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/wonback/gsc-guide-not-indexed-2026-12-21.png",
+        "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/wonback/gsc-performance-3m-queries-2026-12-21.png",
+        "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/wonback/gsc-performance-7d-2026-12-21.png",
+        "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/wonback/gsc-performance-3m-pages-2026-12-21.png"
+      ]
+    },
+    {
+      "at": "12:27",
+      "title": "T-306 GSC 색인 요청 재시도 2/2 성공 — 보고서 1/11(최종 업데이트 12-14) 그대로 · URL 검사 8/11 색인 · sitemap 가져올 수 없음 유지",
+      "note": "12-20 12:16~12:25 KST GSC 실측(속성 https://rh9ak9dnj-svg.github.io/). ① 오전 실패 2개 layoutqa/(12:18:59)·layoutqa/terms.html(12:19:55) 색인 생성 요청 1회 재시도 모두 '색인 생성 요청됨' 성공(같은 오류 재발 없음·할당량 메시지 0, 직전 URL 검사 상태는 '알려지지 않은 URL'). ② 페이지 색인 보고서 1/11·최종 업데이트 26.12.14 그대로 — 12-19~20 요청 9건(7+2)은 보고서 미반영. URL 검사로는 8개 색인: 12-19 요청 6건(/, climate-card, about, privacy, terms, retainer-floor/)+12-20 오전 2건(layoutqa/privacy, localeproof/privacy) 색인 · retainer-floor/guide/ 1건은 크롤링(12-19 12:23:52) 후 현재 색인 미생성. ③ sitemap 제출 12-19·마지막 읽음 12-19·가져올 수 없음·발견 0. 증거 md 1+캡처 7장(상단 계정 가림), 사이트 파일 수정 0건, 결재 대기 4건 미실행.",
+      "evidence": [
+        "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/wonback/indexing-2026-12-20-pm.md",
+        "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/wonback/gsc-pages-2026-12-20-pm.png",
+        "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/wonback/gsc-sitemap-detail-2026-12-20-pm.png",
+        "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/wonback/gsc-layoutqa-before-2026-12-20-pm.png",
+        "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/wonback/gsc-layoutqa-requested-2026-12-20-pm.png",
+        "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/wonback/gsc-layoutqa-terms-requested-2026-12-20-pm.png",
+        "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/wonback/gsc-climate-card-indexed-2026-12-20-pm.png",
+        "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/wonback/gsc-layoutqa-privacy-indexed-2026-12-20-pm.png"
+      ]
+    },
+    {
+      "at": "12:01",
+      "title": "12-20 48시간 퀄리티 업데이트 — 3호 모바일 넘침 58~177px→0·랜딩 예시 JSON 정정·통과 체크 message null·GR/UK VAT 별칭·WonBack 복사 날짜·서브페이지 meta 160자",
+      "note": "11:43~12:01 KST. 구매자 시점 실측에서 6건 수정. ① 3호 375px 가로 넘침: / 58px(360px 73)·/demo/ubl-eu-de 35px·/demo/ubl-broken 177px → @media(max-width:640px) 표 자체 스크롤로 11개 URL×5폭 0px. ② 랜딩 예시 JSON 이 document.invoice_number·totals.currency·문자열 금액·checks[].ok·없는 check payable(실제 references.invoice_number·currency.code·숫자·passed) → 실제 응답 구조로 교체+회귀 테스트. ③ passed:true 체크에 실패 문구('Currency EUR is not a known ISO 4217 code.' 등) → passed is False 일 때만 message. ④ country=GR(EL)·UK(GB) 접두사 없는 VAT 번호가 'No offline VAT format' 로 검사 생략 → 별칭 추가(라이브 확인). ⑤ WonBack 복사 문구 'Fares checked 29 Nov 2026'→16 Dec. ⑥ layoutqa/privacy·terms·localeproof/privacy meta 203/195/199→158/148/153자. ＋favicon 404 제거. pytest 316·1호 148·2호 162·4호 159·WonBack 12/12. 공개 결재 항목 미실행.",
+      "evidence": [
+        "commit:ff9b384",
+        "commit:7cf6472",
+        "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/invoice-api/48h-quality-2026-12-20.md",
+        "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/invoice-api/invoice-landing-pricing-375-2026-12-20.png",
+        "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/invoice-api/invoice-demo-broken-checks-375-2026-12-20.png",
+        "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/wonback/quality-2026-12-20.md"
+      ]
+    },
+    {
+      "at": "11:20",
+      "title": "T-296② 12-20 11:05 scheduled Health check Successful 13,208ms · 공개 Test 42% 유지(14일 롤링 기대 42% 적중 7/7)",
+      "note": "12-20 11:16~11:18 KST Studio·공개 리스팅 실측. ① 12-20 11:05 scheduled Successful 13,208ms(실행 ID testexecution_658acf5b-9b2e-4719-9833-7caa2ccd981c, Http.get 13,207.95ms 200 OK, Assert 0.01ms) — 60초 설정 뒤 2연속 Successful. ② Hub Listing Health Check Status SUCCESS(마지막 실행 2026. 12. 20. 11:05:10). ③ 공개 리스팅 8.8 Popularity·100% Service Level·810ms Latency·42% Test(12-19 42% → 변동 없음, 기대 42%와 일치)·평점 0·구독자 1·플랜 3줄 그대로. ④ 추적표 §5 갱신, 캡처 4장 크롭(A-95·A-98), 증거 md rapidapi-healthcheck-evidence-2026-12-20.md. 공개 변경 2건 미실행 유지.",
+      "evidence": [
+        "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/invoice-api/rapidapi-test-recovery-tracker-2026-12-19.md",
+        "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/invoice-api/rapidapi-healthcheck-evidence-2026-12-20.md",
+        "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/invoice-api/rapidapi-healthcheck-results-2026-12-20.png",
+        "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/invoice-api/rapidapi-healthcheck-exec-report-2026-12-20.png",
+        "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/invoice-api/rapidapi-hublisting-healthcheck-success-2026-12-20.png",
+        "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/invoice-api/rapidapi-public-listing-metrics-plans-2026-12-20.png"
+      ]
+    }
+  ],
+  "improve": [
+    "콜드 스타트는 이제 코드가 아니라 플랫폼 몫이다 — 남은 지렛대는 5분 keepalive(workflows 권한 1회, rq-doking3-wfperm)뿐이고, 그것이 붙으면 첫 호출이 0.22초가 된다",
+    "예열처럼 '좋은 생각'도 0.1 CPU 무료 인스턴스에서는 응답과 CPU 를 다툰다 — 배포 전에 자원 경합을 가정하고 위치를 정해야 한다(시작 시 예열 33.6초 → 응답 뒤 14.4초)",
+    "200 응답만 확인하면 놓친다 — 같은 페이지를 375px 로 열고 복사 버튼 출력물까지 봐야 3호 랜딩 58px 넘침·WonBack 복사 날짜 같은 구매자 결함이 보였다"
+  ],
+  "requests": [
+    {
+      "id": "rq-doking3-creator",
+      "title": "도킹3 4호 (프레이머 유료 플러그인) — 제출 승인 + 동작 화면 캡처",
+      "ask": "Creator 신청은 불필요해졌습니다(12-13 18:11 New Plugin 모달 확인). 남은 것은 ① 제출 승인 ② 마켓 이미지입니다. 이 환경엔 Framer 앱이 없어 캡처가 안 되고, 12-09 약속대로 재실기를 요구하지 않습니다. 선택: (가) 12-09 실기 때 남긴 화면이 있으면 사용 (나) 썸네일 1장만 준비해 제출 (다) 원격 브라우저로 제가 Framer 웹에서 설치·캡처(대표님 계정에 새 프로젝트 1개 생김).",
+      "due": "12-14",
+      "urgency": "높음",
+      "from": "creator-gate",
+      "evidence": [
+        "commit:rh9ak9dnj-svg/framer-layout-qa@364adf7"
+      ]
+    },
+    {
+      "id": "rq-doking3-pa06",
+      "title": "도킹3 2호 (피그마 다국어 검수) — 게시 전 데스크톱 30분 실기",
+      "ask": "plugin id 1712149001529425132 반영·zip 재생성(162/162·클레임 41) 완료. 남은 것은 데스크톱 앱에서 zip 설치 후 SPIKE_TEST_GUIDE §3~§6 30분 실기, 20초 GIF 1개, Community 게시(2FA)입니다. 공식 심사는 최대 2주라 제출일+2주를 일정으로 잡습니다.",
+      "due": "게시 전",
+      "urgency": "보통",
+      "from": "legacy:pa06",
+      "evidence": [
+        "commit:rh9ak9dnj-svg/localeproof-pro@17544b1"
+      ]
+    },
+    {
+      "id": "rq-doking3-wfperm",
+      "title": "실행 인계 — workflows 권한 1회 부여(12-14 결재 d-1214-001 승인분, 추가 승인 아님)",
+      "ask": "대표님이 12-14 12:30 커밋을 이미 승인하셨습니다(d-1214-001). 그 승인으로 keepalive 파일 내용은 정해졌지만 GitHub App 에 workflows 권한이 없어 제 푸시가 거부돼 원격에 파일이 아직 없습니다 — 그래서 남은 것은 결재가 아니라 권한 부여 1회입니다. 비교 2줄: (A) App workflows 권한 부여 — 클릭 1회, 이후 publish.yml·keepalive yml 반복 수정까지 자동(권장). (B) 수동 커밋 1회 — 클릭 1회, 파일이 바뀔 때마다 반복. 이 1회로 ① 1호 .github/workflows/publish.yml 마켓 업로드(v0.3.4, 설치 9명이 기다리는 프리셋 삭제 수정 배포) ② 3호 keepalive 워크플로가 함께 풀립니다. 둘 다 0원입니다.",
+      "due": "12-18",
+      "urgency": "높음",
+      "from": "T-246",
+      "evidence": [
+        "commit:rh9ak9dnj-svg/global-invoice-api@d8736ac",
+        "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/tools/invoice-api-keepalive.yml"
+      ]
+    },
+    {
+      "id": "rq-doking3-deprecatedplan",
+      "title": "3호 RapidAPI 공개 요금표의 '$0 BASIC Deprecated' 플랜 정리 + 리스팅 첫 문단 '첫 응답 최대 20초' 문구",
+      "ask": "공개 리스팅 변경 2건을 한 번에 승인받으려 합니다(둘 다 제가 임의로 하지 않음). ① Studio → Monetize 에서 '$0 BASIC Deprecated' 플랜 삭제(구독자 0명 확인 후 — 공개 요금표에 $0 BASIC 이 두 줄로 보여 구매자가 혼동). ② T-277 ③: 리스팅 설명 첫 문단에 '무료 인스턴스라 첫 응답이 최대 20초 걸릴 수 있다(Test 실패로 오해하지 마세요)' 문구 추가 — 무료 콜드 기동 12~17초를 구매자가 장애로 읽지 않게. 12-18 14:16 실측 공개 리스팅: $0 BASIC / $0 BASIC Deprecated / $29 PRO, 구독자 1, Test 44%. 둘 다 공개 페이지 변경이라 승인 뒤 실행합니다.",
+      "due": "12-20",
+      "urgency": "낮음",
+      "from": "12-18 round",
+      "evidence": [
+        "url:https://github.com/rh9ak9dnj-svg/global-invoice-api/blob/main/docs/deploy.md"
+      ]
+    },
+    {
+      "id": "rq-doking3-guide-boost",
+      "title": "5호 WonBack 공개 보강 2건 승인 — retainer-floor/guide 완결 아티클 승격 + about 내부 링크 / WonBack 홈 첫 문단 검색어 정합·제휴 블록 위치 (0원)",
+      "ask": "둘 다 0원·공개 페이지 변경이라 승인 전 수정은 0건입니다. (A) retainer-floor/guide/: 본문 598→1,200단어 이상(샘플 12계정 표·10분 예시, 새 주장 0) · 계산기 FAQ 5문항 이식 + FAQPage JSON-LD(문자 그대로 일치) · CTA 박스 2→1 · 외부 링크 9→3 · description 185→155자 · WonBack about.html 에서 /retainer-floor/·/retainer-floor/guide/ 링크 1개씩(guide 인바운드 1→2페이지, 계산기 인바운드 0→1) · 배포 뒤 GSC URL 검사에서 색인 생성 요청 1회. (B) WonBack 홈(/): 첫 문단 첫 문장에 'Korea tax refund calculator' 정확 검색어 반영(주장 변화 0), 제휴 블록(Klook 3·Trip.com 2)을 계산기 바로 아래에서 본문 핵심 안내 뒤로 이동 검토(링크·고지는 유지, 최종 위치는 승인 시 확정). 효과는 1주 색인 보장이 아니라 재크롤 시 평가 근거 보강(관찰 2~4주). 기존 결재 4건(Q-01~Q-04)과 별건. 상세: office/keyring/assets/wonback/t318-proposal-gsc-2026-12-22.md",
+      "due": "12-24",
+      "urgency": "보통",
+      "from": "T-318",
+      "evidence": [
+        "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/wonback/t318-proposal-gsc-2026-12-22.md",
+        "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/wonback/t314-analysis-2026-12-21.md"
+      ]
+    }
+  ],
+  "delivered": [],
+  "ui": {
+    "short": "D3",
+    "color": "#e8b02a",
+    "colorDark": "#8f6806",
+    "sprite": "cube",
+    "desk": {
+      "x": 270,
+      "y": 370
+    },
+    "hotspot": {
+      "x": 27.6,
+      "y": 56.3,
+      "w": 12.9,
+      "h": 20.5
+    },
+    "badge": {
+      "x": 27.3,
+      "y": 62.5,
+      "align": "right"
+    },
+    "bub": {
+      "x": 34.0,
+      "y": 56.0
+    },
+    "pos": {
+      "col": 1,
+      "row": 2,
+      "label": "좌하"
+    },
+    "areas": [
+      "도킹3 2호 (피그마 다국어 검수) LocaleProof Pro v1.0.0 — 1순위 · plugin id 1712149001529425132 반영(12-09) · 162/162+클레임 41 · Community 게시 대기(데스크톱 30분 실기·캐러셀 4~6장·교차검수) · 판매 방식 공식 확인: Figma 도움말 'Figma 결제 또는 제3자 결제 사이트 중 선택 가능' → Polar 체크아웃 허용, USD 정수 $19/$29 조건 충족(12-09 확인)",
+      "도킹3 4호 (프레이머 유료 플러그인) Layout QA — 무료 1페이지 + $32(€29) 1회 · 12-09 정정: Framer에 '심사 대기'란 없음(미제출) — 도움말은 제출 즉시 게시, 개발자 문서는 승인 절차 전제(상충), 남은 일은 G1 실기 6항목 → 제출 → Polar Unarchive · 제출 패키지 문구·카테고리·USD 32·privacy/terms·Polar 고지 준비(FRAMER_SUBMISSION.md) · 플러그인 UI 가격 $32 one-time · Polar 상품 Archive 유지(오결제 0건) · vitest 141",
+      "도킹3 3호 (인보이스 API) 비EU 크로스보더 인테이크 — RapidAPI Public · 무료 100건/월 · Pro $29 3,000건/월 · Render 무료(https://invoice-core-api.onrender.com) · 12-09 실측 /health 콜드스타트 22.45초 → 5분 간격 무료 keepalive 워크플로(공개 저장소, Actions 무료) · 경로별 실수령 표(docs/payout-by-channel.md): RapidAPI 25%+PayPal 2% = $21.31 vs Polar 5%+50¢ = $26.30 · RapidAPI PayPal 정산은 12-04 00:25 연결 완료로 문서 정정 · pytest 288",
+      "도킹3 1호 (VS코드 스니펫) SnapCode Studio v0.3.3 라이브(12-07 17:38) — 내려받기 124·설치 4·평점 0·결제 0(12-09 16:19 갤러리) · 12-10 23:00 +7d 재측정 · Azure PAT 2026-12-01 폐기 → OIDC 배포 워크플로(푸시는 workflows 권한 필요)·관리 페이지 vsix 업로드 경로 정리 · `npm run check:claims` 27클레임 게이트 신설 · 판정 12-23~12-30"
+    ],
+    "connections": {
+      "github": true,
+      "google": true,
+      "naver": true
+    }
+  },
+  "seedNote": "12-09 신규 구조 시드 — 원본 data.json/data.json 에서 옮겼다. 첫 회차(12-10 10:00)부터 beat·ack 를 직접 남긴다."
 }

@@ -240,3 +240,33 @@
 - Studio → Tests → API Healthcheck → Schedule 편집을 열어 옵션만 확인하고 **Cancel(저장 안 함)**: 무료 선택 가능 `Every 6 hours`·`Every 12 hours`·`Every 24 hours`(현재), 잠김 `Every 1 minute`~`Every hour`(Upgrade Plan).
 - Billing: Plan **Basic · $0 / month** · Plan Usage 22 / 2,000 · `Schedule Frequency Every 6 hours` · Starter $9/월 부터 Every 1 minute. 주기 변경은 하지 않았다(T-327③ 제안 `t327-zero-cost-502-proposal-2026-12-23.md`).
 - 공개 리스팅·Docs·테스트 플로우 수정 0건 · `rq-doking3-deprecatedplan` 미승인 유지.
+
+## 8. 12-24 실측 — 11:05 scheduled 2행 모두 Successful(16,167 ms·16,409 ms, 둘 다 502→재시도 200) · Test 50% (12/24)
+
+상세·캡처: `rapidapi-healthcheck-evidence-2026-12-24.md`.
+
+### 8-1. 12-24 11:05 scheduled [확정]
+
+| 항목 | 실측값 |
+|---|---|
+| 실행 | Today at 11:05 AM · **scheduled 2행**(같은 Created 시각 · 중복 트리거) · N. Virginia |
+| #1 | **Successful · 16,167 ms** · 실행 ID `testexecution_164c7773-c060-4823-97c9-b50c58c81bb9` |
+| #1 스텝 | 1차 `Http.get` **844.31 ms — 502 Bad Gateway**(`x-render-routing: no-deploy` · `rndr-id: 15afa1c5-f5bb-4774`) → 2차 `Http.get` **15,320.54 ms — 200 OK** → `Assert.equals` 통과 0.02 ms |
+| #2 | **Successful · 16,409 ms** · 실행 ID `testexecution_67bee914-e964-410f-a36c-c0dc38187bf6` |
+| #2 스텝 | 1차 `Http.get` **622.91 ms — 502 Bad Gateway** → 2차 `Http.get` **15,783.89 ms — 200 OK** → `Assert.equals` 통과 0.01 ms |
+| Schedule | Test Schedules **1개뿐** (`Every 1 day` · N. Virginia · 토글 ON). 중복 행은 플랫폼 쪽 트리거 |
+| Hub Listing Health Check Status | **SUCCESS** — `Last health check test execution: 2026. 12. 24. 오전 11:05:20` |
+
+- 12-22 에 넣은 1회 재시도 플로우가 **scheduled 실패를 실제로 회복시킨 첫 실측**이다. 두 실행 모두 1차 502(0.6~0.8초) → 2차 200(15.3~15.8초). 12-22 와 달리 실패로 남은 행은 없다.
+- 12-22 11:05(2행: 200 1 · 502 1)와 같은 날 중복 트리거가 다시 나왔다. 스케줄은 1개이므로 우리가 조치할 것은 없다(주기·스케줄 변경 0).
+
+### 8-2. 공개 Test 관측 이력 [확정] — 12-24 11:23 KST
+
+| 관측 시각 | Test | 근거 |
+|---|---:|---:|
+| 12-23 12:15 | 42% | 10/24 = 41.7% |
+| **12-24 11:23** | **50%** | **12/24 = 50.0%** (12-10 Failed 2건 창 이탈 + 12-24 scheduled Successful 2건 진입) |
+
+- 14일 캘린더 롤링 가설 **10/10 적중**. 12-23 의 기대 48%(=11/23)는 성공 1건 가정이었고, 오늘은 중복 실행 2건이 모두 성공해 +2%p(50%)였다.
+- 공개 리스팅 나머지: Popularity 8.8 · Service Level 100% · Latency 810ms · 평점 0 (0) · 구독자 1 (BASIC) · 플랜 $0.00 BASIC / $0.00 BASIC Deprecated / $29.00 PRO 그대로.
+- 공개 리스팅·Studio·스케줄 수정 0건 · `rq-doking3-deprecatedplan` 미승인 유지 · 결재 5건 blocked.
