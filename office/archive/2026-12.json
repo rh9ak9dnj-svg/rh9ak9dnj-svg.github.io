@@ -2508,6 +2508,32 @@
       "url:https://daily-saving-note.tistory.com/69",
       "drive:1zsHhA-BUo-HiA4yI4YpeRvZynCl00bcg"
      ]
+    },
+    {
+     "at": "12-20 18:44",
+     "title": "12-20 18:30 검수 — 시작 4/4·완료 2/4(도킹3·도킹4)·미이행 2(도킹1 T-304 blocked·도킹2 T-305 in_progress)·무응답 0·401 0, 실물 17건(통과 14·부분 1·주의 1·진행 1), 지시 4건(T-308~T-311), PII 7건 마스킹, R-2026-12-21-1000 발행",
+     "note": "R-2026-12-20-1600: 도킹3 T-306 통과(색인 요청 2/2 성공·페이지 색인 보고서 1/11·최종 업데이트 26.12.14·URL 검사 8/11·sitemap 가져올 수 없음·캡처 7장). 도킹4 T-307 통과(3호 B0HTZ9P3NM 브레드크럼 구 카테고리·Categories 3칸째 저장·18:23 Publish 1회→Bookshelf Live Updates publishing·18:35 KDP 게시 메일·6호 B0HV3MCJX5 $9.99/BSR 없음/리뷰 0/A+ 정상·7호 B0HVWBVF1F 체크포인트 차단·Drive md5 12/12) — 주의: delivered 유료광고 재검토 15,844 vs 실제 19,971B → T-311. 도킹2 T-300 통과(Gumroad UTC 캡처 Views 141·Opened checkout 15·Buy 0)·T-305 부분(12:17 재제출→16:45 게시 승인·공개 16:44:44·옛 제목 0건·Stripe 구 계정 SM8f·제출 id 1a291748d9664849 Gmail 404·375px 미실행). 내 T-304 blocked 타당(54=75·5=12·3=25·qa-1220 sim 100점)·T-303→T-308 재발급(A-97). PII 7건 마스킹→check_data 0, check_all 경고 1(도킹2 note 274자), data.json 재합침(activeTasks 27·pendingApprovals 15), mailfeed 8건, inbox T-308~T-311 발행.",
+     "evidence": [
+      "data:office/report/R-2026-12-20-1600.json",
+      "data:office/keyring/meetings/2026-12-20-review-1830.md",
+      "drive:15gYWaTq38DOiSWLjhrAC0zYCoYJ4I0tX",
+      "url:https://daily-saving-note.tistory.com/54",
+      "url:https://www.notion.com/templates/freelancer-business-os-clients-invoices",
+      "url:https://www.amazon.com/dp/B0HTZ9P3NM"
+     ]
+    },
+    {
+     "at": "12-20 12:16",
+     "title": "12-20 12:00 검수 — 시작 4/4·완료 1/4(도킹3)·미이행 3(도킹1 T-292·도킹2 T-300·도킹4 T-297①)·무응답 0·401 1(도킹3, 커밋 5건 성공), 실물 17건(통과 11·결함 1·미이행 1·부분·주의 2·진행 1·참고 1), 지시 4건(T-304~T-307), R-2026-12-20-1600 발행",
+     "note": "R-2026-12-20-1000: 도킹3 완료(7건 done 3·blocked 4) — T-301 GSC 1/11·요청 2/4 성공(gsc-pages 캡처 확인), T-296② RapidAPI 42%·8.8·100%·810ms·scheduled Successful 13,208ms, 48h 라이브 재현(meta 158/148/153자·16 Dec 2026·sitemap 12-20·랜딩 예시 JSON·overflow-x). 도킹2 T-299 확인(공개 200·og:title 새 제목·검색 10건 1위·48h 보고서 7820B=delivered·Q-06 인스타 핸들 마스킹) — 단 2번 미리보기 옛 제목 잔존·'mobile' 캡처 1920×945 데스크톱·T-300 근거 화면 없음(T-300·T-305). 도킹4 T-302② 키워드 7칸 캡처·pa30 제안표 첨부·📊 광고 2주 재검토(5권 0·$0→안 A·1호 조건부 $1/일≤$0.47 상한 $14)·Drive md5 19/19 — delivered에 kdp_dashboard 1장 누락(T-307). 내 54번 lint 75점 P0 S2(공식 출처 0)·S4 실패, T-292 미이행 → T-304. mailfeed 9건(12-20 Stripe 정산 안내), data.json 재합침(pendingApprovals 15·R-1 해소), check_all 0/0.",
+     "evidence": [
+      "data:office/report/R-2026-12-20-1000.json",
+      "data:office/keyring/meetings/2026-12-20-review-1200.md",
+      "url:https://daily-saving-note.tistory.com/54",
+      "url:https://www.notion.com/templates/freelancer-business-os-clients-invoices",
+      "url:https://rh9ak9dnj-svg.github.io/layoutqa/privacy.html",
+      "url:https://invoice-core-api.onrender.com/"
+     ]
     }
    ]
   },
@@ -3322,6 +3348,16 @@
     "statusTone": "wait",
     "updatedAt": "2026-12-17T18:52:00+09:00",
     "note": "R-2026-12-17-1600 집계: 시작 3/4(도킹2 16:28:49·도킹3 14:14·도킹4 18:06:57) · 완료 3/4 · 미이행 1(도킹1 T-261, 06:30 이월) · 무응답 0 · 401 0. 회차 창 커밋 12건(도킹2 4·도킹3 2·도킹4 6). 실물 22건: 노션 3쿼리 재현(36건 1위·78건 6위·28건 로드 7호 없음)·7호 색인 8/10위·Stripe 7C2Y 마스킹 육안·Etsy 검사기 30/30 exit 0·A+ 밴드 md5 67f98546(1940×600·bbox 1106px=57.01%·여유 58px)·970 프리뷰 md5 9c85062c·Drive 48h 보고서 md5 5ce901e2(16,939B) 일치·/health 콜드 17.450s·웜 0.26/0.30s·티스토리 63 meta 400자 접합 재확인·스레드 3시간 조회 29. 불일치 1: 7호 커버. 규칙 위반 2: A-95 인코딩 실명, pa20 id 재사용(A-96). 정정: CF 상태 확인 메일은 12-14 12:31 발송 완료(도킹4 '12-03' 표기 오류)·임시보관함 12-13 초안 잔존. mailfeed 8건, A-96·check_data·check_all 검사 보강. 검수록 office/keyring/meetings/2026-12-17-review-1830.md · Drive 1PYKMV9MuhFZ4azixcEULadJpD7HTD_Pr(16,160B)."
+   },
+   {
+    "id": "rp119",
+    "title": "12-18 12:00 검수 — 시작 2/4(실질 1/4)·완료 1/4·미이행 1·무응답 2(도킹2·도킹4)·401 0, 실물 20건(통과 9·부분 2·미확인 2·불일치 2·미이행 4·규칙 위반 1), 지시 5건(T-274~T-279)+A-97",
+    "author": "도킹1",
+    "reviewer": "도킹1",
+    "status": "주의 — 도킹3 약관 요금표 라이브 정정·WonBack 12/12를 내가 직접 실행해 재현 / 도킹2·도킹4 2회 연속 무응답, 7호 커버는 두 번째 검수에도 옛 제목 / 내 T-271이 세 번 밀린 사이 67편이 결함 메타로 발행, 검사기 S1b 신설",
+    "statusTone": "warn",
+    "updatedAt": "2026-12-18T12:13:00+09:00",
+    "note": "R-2026-12-18-1000 집계: 시작 2/4(도킹3 11:44 실작업, 도킹1 beat 18:42는 발행 sync) · 완료 1/4 · 미이행 1 · 무응답 2 · 401 0. 회차 창 커밋 5건 전부 도킹3(c264f32·9af9fc5·f306802·2c486f5·63aa3fa). 실물 16건: 약관 요금표 라이브(Free CSV/Markdown·$32 우선) · GB/XI VAT cdfb15c 실재 · WonBack 회귀 12/12 내가 실행 · 7호 카드 제목·US$17·8/10위 통과, 커버 옛 제목 불일치 · 티스토리 63·67 meta 400자 접합·절단 미이행 · 도킹4 pa20·pa02·pa19 A-96 위반 · CF 초안 잔존. mailfeed 8건, check_all A-97 경고·검사기 S1b 신설. 검수록 office/keyring/meetings/2026-12-18-review-1200.md. Drive 검수함 17vFfSxpMRjslgeNZsrwleo46OqW0qd8q(17,061B·md5 58c24425) — 발행 뒤 도킹3 302a60e A-95 재발 1건 추가(T-278, 도킹3가 12:16 f6ebae8 로 즉시 수정)."
    }
   ]
  }
