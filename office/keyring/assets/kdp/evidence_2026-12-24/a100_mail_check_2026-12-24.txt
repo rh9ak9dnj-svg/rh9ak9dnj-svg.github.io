@@ -1,0 +1,7 @@
+== A-100 메일 확인 2026-12-24 10:15 KST (gog --readonly gmail search "newer_than:2d" --max 25, 1회)
+결과: 13통 반환.
+- 최신: 12-24 09:45 Spotify(혜택 마지막 기회), 12-23 19:53 AliExpress(광고), 12-23 17:35 AliExpress(주문 배송 완료 확인 대기), 12-23 17:15 AliExpress(광고), 13:15 Agoda, 11:39 ChatGPT, 10:32 Nintendo, 09:04 Instagram, 06:53 Fly.io, 12-22 20:03 AliExpress(광고), 18:42 Notion/Stripe, 14:22 AliExpress(광고), 14:15 Adobe Creative Cloud(광고).
+- 12-23 18:19(전 회차 확인 시각) 이후 신규 2통(12-23 19:53 AliExpress 광고, 12-24 09:45 Spotify)뿐. KDP·Creative Fabrica·Etsy·OGQ·포토몬 관련 메일 0건.
+- CF 스레드 1a2729aa20b718ee: 메시지 4통(내 문의 12-17 · 자동접수 12-18 12:58 KST · Alex 회신 12-18 13:11 KST · 내 초안 12-21 18:15 KST). Alex 회신 이후 CF 새 답장 0건.
+- CF 후속 초안 r4676240120882769205: gog gmail drafts get → labelIds ["DRAFT"] 유지(발송 0), 메시지 1a297e2580b858b4, 스레드 1a2729aa20b718ee.
+발신 주소·계정 식별자는 기록하지 않음(A-98).

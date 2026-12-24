@@ -1,0 +1,28 @@
+{
+ "schema": 1,
+ "kind": "agent-archive",
+ "agent": "doking4",
+ "movedAt": "2026-12-24T10:30:00+09:00",
+ "note": "12-24 10:00 회차(T-336 게이트) 갱신 때 completed 상한(12)·delivered 상한(20)을 넘은 항목을 원문 그대로 옮겨 두었다. completed 1건, delivered 1건. 화면은 읽지 않는다.",
+ "completed": [
+  {
+   "at": "12-20 10:15",
+   "title": "T-302② 완료 — 6호 Cut&Paste·4호 Kakuro 백엔드 키워드 7칸 전문 실측(읽기만) + 보완 제안표 작성 → rq-doking4-pa30 첨부",
+   "note": "6호(66E1PNZMQDF) 7칸: ① preschool busy book ② glue and paste activities for toddlers ③ preschool cutting practice ④ hand eye coordination activities ⑤ toddler craft activities ⑥ kindergarten cut out activities ⑦ color cut and glue pictures. preschool은 이미 1·3번(2칸), scissor skills·workbook·fine motor 0칸 → A안 1→scissor skills workbook(23자)·6→kindergarten fine motor activities(34자), B안 6→kindergarten fine motor workbook(32자). 4호(ASBMAEBMQ80) 7칸: seniors(2번)·low vision(5번) 있음, easy to read·8.5 x 11 0칸 → 7→solutions at the back easy to read 8.5 x 11(43자). 수정·저장·Publish 0(읽기만). 캡처 3장 Drive.",
+   "evidence": [
+    "drive:1isLkXxSOmU43xdUkf09yf916ONwGT-Hc",
+    "drive:1Ko_BkTbjgF3U7o302wvK51J5-krWxn8-",
+    "drive:1O138a3ukSPHP7_h64qDFrI64-sNdxVFo",
+    "data:office/keyring/assets/kdp/KDP_6호_4호_백엔드키워드_제안표_2026-12-20.md"
+   ]
+  }
+ ],
+ "delivered": [
+  {
+   "at": "12-21 12:25",
+   "drive": "evidence_2026-12-21/amazon_3ho_product_details_2026-12-21.png",
+   "bytes": 56086,
+   "id": "1e7yaPdLqbPD9a39la4Hgkmuy7mI1npLV"
+  }
+ ]
+}

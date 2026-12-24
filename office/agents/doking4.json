@@ -6,14 +6,14 @@
  "role": "KDP 출판 · Creative Fabrica 다작",
  "color": "#62a02c",
  "beat": {
-  "at": "2026-12-23T18:31:04+09:00",
-  "round": "R-2026-12-23-1600",
+  "at": "2026-12-24T10:05:34+09:00",
+  "round": "R-2026-12-24-1000",
   "auth": "ok"
  },
- "mood": "12-23 18:25 T-329·T-311 마감 — 3호(B0HTZ9P3NM) 재제출 72h06m 경과 후 브레드크럼 구 카테고리(Crafts & Hobbies › Papercrafts) 유지 = Activity Books › General 미반영·$9.99·리뷰 0·BSR 없음·A+ 노출. 7호(B0HVWBVF1F)은 Amazon checkpoint 'I am human' 차단 — 우회 없이 중단·blocked. A-100 신규 0. 추가 Publish 0. / 열린 결재: pa29·pa30·pa07·pa31·pa32",
+ "mood": "12-24 10:00 T-336 게이트 — 헤드 H·L1·L2 32위 0건, L3 검색에서 amazon checkpoint('I am human') 차단 → 클릭·우회 없이 중단·blocked 판정(상세 5권 blocked). KDP Reports 5권 12-01~24 주문 0·$0.00. 가격 $9.99 동결·인하 금지($9.98→$2.15·$5.99→$0.16). A-100 신규 2통·CF 초안 DRAFT. 저장·Publish 0 / 열린 결재: pa29·pa30·pa07·pa31·pa32",
  "ack": {
-  "round": "R-2026-12-23-1600",
-  "at": "18:32",
+  "round": "R-2026-12-24-1000",
+  "at": "10:28",
   "items": {
    "A-90": "done",
    "Q-01": "blocked",
@@ -21,9 +21,7 @@
    "Q-03": "blocked",
    "Q-04": "blocked",
    "Q-05": "blocked",
-   "T-328": "done",
-   "T-329": "done",
-   "T-332": "done"
+   "T-336": "done"
   },
   "blockedBy": {
    "Q-01": "대표님 pa29 미승인 — 4호 A+ 모듈1 헤더 복원·모듈3 밴드 v3 교정 제출",
@@ -32,7 +30,7 @@
    "Q-04": "대표님 pa31 미승인(12-22 마감 경과) — CF 후속 초안 r4676240120882769205 DRAFT 유지·발송 0",
    "Q-05": "대표님 pa32 미승인 — 1호·4호 T-240 백매터 1쪽 개정판 반영(3호·2권·3권 분리는 보류·pa32 뒤 재개)"
   },
-  "note": "12-23 18:25 회차(R-2026-12-23-1600·T-329·T-311 마감·T-332 완료). ① 3호(B0HTZ9P3NM) 18:29 공개 상세: 브레드크럼 구 카테고리(Crafts & Hobbies › Papercrafts) 그대로 — 12-20 18:23 재제출 72h06m 경과, Activity Books › General 미반영. $9.99·In Stock·104쪽·Book 1 of 3·리뷰 0·BSR 행 없음·A+ 노출. ② 7호(B0HVWBVF1F)는 checkpoint/continue('I am human') 차단 — 우회 없이 중단, 미실측 blocked 1줄. ③ A-100 18:31 Gmail 1일 9통 최신 17:35 AliExpress — 18:19 이후 신규 0·플랫폼 0. ④ 추가 Publish·수정·KDP 쓰기 0. ⑤ 증거 4건 Drive evidence_2026-12-23_1828(md5 일치)·요약 1Mu85LIeOilvWenX0KUz-SKb_K3qeyCk9. Q-01~Q-05 blocked 유지."
+  "note": "12-24 10:00 회차(R-2026-12-24-1000·T-336 완료·A-90 done). ① 게이트: H 1·2쪽(32위) 0건·L1 0건·L2 0건, L3 검색(`one sided activity book for kids`)에서 amazon checkpoint('I am human') → 클릭·우회·재시도 0, 즉시 중단. ② 상세 3호·7호·1호·4호·6호 미실측 blocked → 판정 `blocked`(측정 실패, G-C 아님). ③ KDP Reports 5권 12-01~24 주문 0·로열티 $0.00(Dashboard·Orders·MTD Paperback). ④ A-100 10:15 Gmail 13통·신규 2통(광고·Spotify)·CF 초안 DRAFT·새 답장 0. ⑤ T-329 3호 카테고리 72h06m 미반영 병기. ⑥ 가격 $9.99 동결·인하 금지 재계산($9.98 $2.15·$7.99 $1.16·$5.99 $0.16). ⑦ 저장·Publish·발송 0. Q-01~Q-05 blocked 유지."
  },
  "current": [
   {
@@ -40,7 +38,7 @@
    "kind": "waiting",
    "progress": null,
    "status": "",
-   "note": "104쪽·$9.99/$3.15 · 12-03 Live · B0HVWBVF1F. 12-23 18:29 공개 상세는 Amazon checkpoint('I am human') 차단 — 우회 없이 중단, 가격·BSR·리뷰·A+ 미실측. 12-21 구 카테고리·리뷰 0·A+ 노출. T-240 샘플 107쪽 de04eaf3(Live 106쪽 96386a21 불변)."
+   "note": "104쪽·$9.99/$3.15 · 12-03 Live · B0HVWBVF1F. 12-24 게이트는 L3 검색 checkpoint('I am human')로 측정 중단 — 7호 상세 미실측(blocked). 12-21·12-23 모두 checkpoint 차단. 12-21 구 카테고리·리뷰 0·A+ 노출. T-240 샘플 107쪽 de04eaf3(Live 106쪽 96386a21 불변)."
   },
   {
    "title": "도킹4 5호 (OGQ 리뷰하는 볼찌 24종)",
@@ -54,35 +52,35 @@
    "kind": "waiting",
    "progress": null,
    "status": "",
-   "note": "122쪽·100퍼즐·$13.99/$5.32(12-05 Live). 12-06~21 주문 0·로열티 $0.00. T-240 백매터 리뷰 노트 1쪽 빌드 옵션(`review_page=True`) 추가·샘플 123쪽 md5 181b96e0 검증(승인 대기 pa32)."
+   "note": "122쪽·100퍼즐·$13.99/$5.32(12-05 Live). 12-01~24 주문 0·로열티 $0.00(12-24 KDP Reports). 12-24 상세 blocked(L3 검색 checkpoint). T-240 백매터 리뷰 노트 1쪽 빌드 옵션(`review_page=True`) 추가·샘플 123쪽 md5 181b96e0 검증(승인 대기 pa32)."
   },
   {
    "title": "도킹4 2호 (크리에이티브 패브리카)",
    "kind": "active",
    "progress": 65,
    "status": "",
-   "note": "CF 입점 신청 12-03 접수(#1857105). 12-23 18:22 확인: 초안 r4676240120882769205 DRAFT·발송 0, 새 답장 0(마지막 Alex 12-18 13:11). pa31 12-22 마감 미승인 경과. 포트폴리오 라이브 md5 c938a829=저장소·ZIP 3종 testzip 0."
+   "note": "CF 입점 신청 12-03 접수(#1857105). 12-24 10:15 확인: 초안 r4676240120882769205 DRAFT·발송 0, 새 답장 0(마지막 Alex 12-18 13:11). pa31 12-22 마감 미승인 경과. 포트폴리오 라이브 md5 c938a829=저장소·ZIP 3종 testzip 0."
   },
   {
    "title": "Book #1 — Scissor Skills (내부 3호) Live — ASIN B0HTZ9P3NM",
    "kind": "waiting",
    "progress": null,
    "status": "",
-   "note": "104쪽·$9.99/$3.15 · Live · B0HTZ9P3NM. 12-23 18:29 실측: 브레드크럼 구 카테고리(Crafts & Hobbies › Papercrafts) 그대로 — Activity Books › General 미반영(72h06m). 리뷰 0·BSR 없음·A+ 노출. 추가 Publish 0. 12-24 10:00 게이트 측정기록표 완료."
+   "note": "104쪽·$9.99/$3.15 · Live · B0HTZ9P3NM. 12-24 게이트: 헤드 H·L1·L2 32위 0건, L3 검색에서 checkpoint('I am human') 차단 → 즉시 중단·blocked 판정(3호 상세 미실측). 12-23 18:29 브레드크럼 구 카테고리 유지(Activity Books › General 미반영 72h06m)·리뷰 0·BSR 없음·A+ 노출. 추가 Publish 0."
   },
   {
    "title": "Kakuro Extra Large Print (내부 4호) Live — ASIN B0HTZYS3YX",
    "kind": "waiting",
    "progress": null,
    "status": "",
-   "note": "146쪽·$12.99/$4.31 · 12-06 Live. A+ 모듈1 잘림·모듈3 v2 그대로(교정 pa29 대기). 12-21 T-240 백매터 리뷰 노트 1쪽 빌드 옵션·샘플 147쪽 md5 4148a07e 검증(승인 대기 pa32)."
+   "note": "146쪽·$12.99/$4.31 · 12-06 Live. 12-01~24 주문 0·로열티 $0.00. 12-24 상세 blocked. A+ 모듈1 잘림·모듈3 v2 그대로(교정 pa29 대기). 12-21 T-240 백매터 리뷰 노트 1쪽 빌드 옵션·샘플 147쪽 md5 4148a07e 검증(승인 대기 pa32)."
   },
   {
    "title": "도킹4 상시 (48시간 책·디자인 품질 점검)",
    "kind": "routine",
    "progress": null,
    "status": "",
-   "note": "12-23 18:05 48h 회차: 3호·2권·3권 T-240 별도 1쪽 샘플 빌드(105/107/107쪽, Live 불변)·backmatter_check 10/10 PASS·검증기 전수 PASS·12-24 게이트 프로토콜 편입·A-100 신규 0. T-329(18:25)는 별도 회차 대기."
+   "note": "12-24 10:00 T-336 게이트: H·L1·L2 0건, L3에서 Amazon checkpoint 차단 → blocked 판정·상세 5권 blocked. KDP Reports 5권 12-01~24 주문 0·로열티 $0.00. A-100 신규 2통(광고·Spotify)·CF 초안 DRAFT. 가격 인하 50% 구간 로열티 $2.15~$0.16 재계산 포함 판정 문서 작성."
   },
   {
    "title": "도킹4 6호 (Etsy 디지털 패턴 12·24종)",
@@ -93,6 +91,24 @@
   }
  ],
  "completed": [
+  {
+   "at": "12-24 10:28",
+   "title": "12-24 10:00 T-336 게이트 — 측정 3/4 0건·L3 checkpoint blocked 판정 · 5권 상세 blocked · KDP Reports 12-01~24 0/$0.00 · 가격 인하 로열티 재계산",
+   "note": "① 깨끗한 세션 미확보(저장 프로필 로그인·최근검색 노출) 한계 병기, A-98 마스킹. ② Amazon US 10:07~10:09: H `scissor skills activity book for kids ages 3-5` 1쪽 1-16 of over 10,000·2쪽 17-32 of over 10,000 → 유기 32위 안 3호/Doking 0건; L1 `cutting practice for preschoolers` 370·32위 0건; L2 `kindergarten cutting workbook` 648·32위 0건; L3 `one sided activity book for kids` → amazon.com/checkpoint/continue(I am human) → 클릭·우회·재시도 0, 측정 중단. ③ 3호·7호·1호·4호·6호 상세 로드 미실시 blocked → 판정 `blocked`(측정 실패, G-C 근거로 쓰지 않음). 12-23 18:29 T-329: 3호 브레드크럼 구 카테고리 유지(72h06m, Activity Books › General 미반영)·$9.99·리뷰 0·BSR 없음·A+ 노출. ④ KDP Reports 10:10~10:11: Dashboard This month Orders 0·KENP 0, Orders 12/01~12/24 All 5 books 0/0/0(각 권 0), MTD Paperback no sales → 12-01~24 주문 0·로열티 $0.00. ⑤ A-100 10:15: Gmail newer_than:2d 13통, 12-23 18:19 이후 신규 2통(12-23 19:53 AliExpress 광고·12-24 09:45 Spotify), KDP·CF·Etsy·OGQ·포토몬 0; CF 스레드 1a2729aa20b718ee 4통·Alex 회신 뒤 새 답장 0; 초안 r4676240120882769205 DRAFT·발송 0. ⑥ 문서: KDP_3호_12-24_게이트_실측판정_2026-12-24.md(22,753B·md5 b75d3a1b) — §2 측정표·§3 blocked 판정·§4 판정별 다음 행동+가격 인하 로열티 재계산($9.99 60% $3.15 / $9.98 50% $2.15 / $7.99 $1.16 / $5.99 $0.16, 인쇄비 $2.84 고정)·§5 5권 키워드 변경 효과(12-17→12-24) 표. ⑦ 저장·Publish·가격·키워드·메일 발송 0, pa29·pa30·pa31·pa32·pa07 blocked 유지.",
+   "evidence": [
+    "drive:1Q1RbjacNf3gmTVGDTPfyVupgvaMBm9Dx",
+    "drive:1JVbouZTfu6b-dBLaBqPcoshf5jmCnFIk",
+    "drive:1m_41BCATvObC_MeBcfGkvhru0QPN-EiW",
+    "drive:1VisXgTdvQPXZPsU6aYB_BX0v81fGXdqf",
+    "drive:1ZP5iGinWHHGUOgY2PoA4G5jlMqzb6Epl",
+    "drive:1QFXPc1bfYUBIYM233NMvp_7O2fmXfxCV",
+    "drive:1xUnNdpVp1ILCojNV5IVVXhxVhU9FAiVm",
+    "drive:1_kb4mT7j9IYJzEvTB8ANnVMPQ4Nn70lq",
+    "drive:1KcdJm5wl0NxdZgP8fTiAXfeI9XQcFMai",
+    "drive:1CkMbSMFXvvmpa6VN8udNhNMwMOJjv34k",
+    "data:office/keyring/assets/kdp/KDP_3호_12-24_게이트_실측판정_2026-12-24.md"
+   ]
+  },
   {
    "at": "12-23 18:32",
    "title": "12-23 18:25 회차(T-329·T-311 마감) — 3호 72h 후 브레드크럼 재확인(Activity Books › General 미반영) · 7호 checkpoint 차단 blocked 1줄 · A-100 신규 0 · 추가 Publish 0",
@@ -219,17 +235,6 @@
     "drive:1HtWV0GL5zppCRRUZI5MGJeuOWlLMoSzn",
     "drive:1nDmdugDtlV2WLAx7lTOBb6ldlJGgGfQm"
    ]
-  },
-  {
-   "at": "12-20 10:15",
-   "title": "T-302② 완료 — 6호 Cut&Paste·4호 Kakuro 백엔드 키워드 7칸 전문 실측(읽기만) + 보완 제안표 작성 → rq-doking4-pa30 첨부",
-   "note": "6호(66E1PNZMQDF) 7칸: ① preschool busy book ② glue and paste activities for toddlers ③ preschool cutting practice ④ hand eye coordination activities ⑤ toddler craft activities ⑥ kindergarten cut out activities ⑦ color cut and glue pictures. preschool은 이미 1·3번(2칸), scissor skills·workbook·fine motor 0칸 → A안 1→scissor skills workbook(23자)·6→kindergarten fine motor activities(34자), B안 6→kindergarten fine motor workbook(32자). 4호(ASBMAEBMQ80) 7칸: seniors(2번)·low vision(5번) 있음, easy to read·8.5 x 11 0칸 → 7→solutions at the back easy to read 8.5 x 11(43자). 수정·저장·Publish 0(읽기만). 캡처 3장 Drive.",
-   "evidence": [
-    "drive:1isLkXxSOmU43xdUkf09yf916ONwGT-Hc",
-    "drive:1Ko_BkTbjgF3U7o302wvK51J5-krWxn8-",
-    "drive:1O138a3ukSPHP7_h64qDFrI64-sNdxVFo",
-    "data:office/keyring/assets/kdp/KDP_6호_4호_백엔드키워드_제안표_2026-12-20.md"
-   ]
   }
  ],
  "improve": [
@@ -306,6 +311,12 @@
   }
  ],
  "delivered": [
+  {
+   "at": "12-24 10:28",
+   "drive": "KDP_3호_12-24_게이트_실측판정_2026-12-24.md",
+   "bytes": 22753,
+   "id": "1Q1RbjacNf3gmTVGDTPfyVupgvaMBm9Dx"
+  },
   {
    "at": "12-23 18:32",
    "drive": "KDP_3호_카테고리_72h후_재확인_2026-12-23.md",
@@ -419,12 +430,6 @@
    "drive": "evidence_2026-12-21/amazon_3ho_detail_masked_2026-12-21.png",
    "bytes": 314140,
    "id": "1SMKW3OxDQe1u4LHZ1iQoOeuyQwZpLMOH"
-  },
-  {
-   "at": "12-21 12:25",
-   "drive": "evidence_2026-12-21/amazon_3ho_product_details_2026-12-21.png",
-   "bytes": 56086,
-   "id": "1e7yaPdLqbPD9a39la4Hgkmuy7mI1npLV"
   }
  ],
  "ui": {
