@@ -1,0 +1,21 @@
+{
+ "schema": 1,
+ "kind": "completed-archive",
+ "id": "doking3",
+ "note": "카드 completed 상한(12건) 때문에 12-24 16시 회차(T-339)에서 내린 기록. 카드에서 지워도 근거는 남긴다.",
+ "items": [
+  {
+   "at": "12:01",
+   "title": "12-20 48시간 퀄리티 업데이트 — 3호 모바일 넘침 58~177px→0·랜딩 예시 JSON 정정·통과 체크 message null·GR/UK VAT 별칭·WonBack 복사 날짜·서브페이지 meta 160자",
+   "note": "11:43~12:01 KST. 구매자 시점 실측에서 6건 수정. ① 3호 375px 가로 넘침: / 58px(360px 73)·/demo/ubl-eu-de 35px·/demo/ubl-broken 177px → @media(max-width:640px) 표 자체 스크롤로 11개 URL×5폭 0px. ② 랜딩 예시 JSON 이 document.invoice_number·totals.currency·문자열 금액·checks[].ok·없는 check payable(실제 references.invoice_number·currency.code·숫자·passed) → 실제 응답 구조로 교체+회귀 테스트. ③ passed:true 체크에 실패 문구('Currency EUR is not a known ISO 4217 code.' 등) → passed is False 일 때만 message. ④ country=GR(EL)·UK(GB) 접두사 없는 VAT 번호가 'No offline VAT format' 로 검사 생략 → 별칭 추가(라이브 확인). ⑤ WonBack 복사 문구 'Fares checked 29 Nov 2026'→16 Dec. ⑥ layoutqa/privacy·terms·localeproof/privacy meta 203/195/199→158/148/153자. ＋favicon 404 제거. pytest 316·1호 148·2호 162·4호 159·WonBack 12/12. 공개 결재 항목 미실행.",
+   "evidence": [
+    "commit:ff9b384",
+    "commit:7cf6472",
+    "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/invoice-api/48h-quality-2026-12-20.md",
+    "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/invoice-api/invoice-landing-pricing-375-2026-12-20.png",
+    "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/invoice-api/invoice-demo-broken-checks-375-2026-12-20.png",
+    "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/wonback/quality-2026-12-20.md"
+   ]
+  }
+ ]
+}

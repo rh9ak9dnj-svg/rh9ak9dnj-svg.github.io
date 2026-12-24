@@ -6,13 +6,13 @@
  "role": "글로벌 개발 툴 — 1순위 피그마 다국어 검수 · 2순위 프레이머 유료 플러그인",
  "color": "#e8b02a",
  "beat": {
-  "at": "2026-12-24T11:59:00+09:00",
-  "round": "R-2026-12-24-1000",
-  "auth": "401"
+  "at": "2026-12-24T12:23:53+09:00",
+  "round": "R-2026-12-24-1600",
+  "auth": "ok"
  },
  "ack": {
-  "round": "R-2026-12-24-1000",
-  "at": "10:07",
+  "round": "R-2026-12-24-1600",
+  "at": "12:23",
   "items": {
    "A-90": "done",
    "Q-01": "blocked",
@@ -20,7 +20,7 @@
    "Q-03": "blocked",
    "Q-04": "blocked",
    "Q-05": "blocked",
-   "T-335": "done"
+   "T-339": "done"
   },
   "blockedBy": {
    "Q-01": "rq-doking3-creator 대표님 결재 대기",
@@ -29,9 +29,9 @@
    "Q-04": "rq-doking3-deprecatedplan 대표님 결재 대기",
    "Q-05": "rq-doking3-guide-boost 대표님 결재 대기(decisions 결정 없음 — 공개 수정 0)"
   },
-  "note": "12-24 10시 회차 beat 10:07:10(A-90·A-93). T-335 in_progress — ① 라이브 회귀 14/14(10:07:48, dd51ede·1ab057d 뒤, 라이브 md5=HEAD) ② GSC 10:10~10:18 재조회: 최종 업데이트 3시간 전·범위 11-26~12-22(12-22 반영 0클릭·0노출), 3개월 2·89·2.2%·12위, 7일 1·6·16.7%·7.5, 12-19 재크롤 뒤 4일 6노출·1클릭(브랜드) → 이탈 아님·회복 보류, 색인 보고서 26.12.18 6/1 그대로(10/11 미반영), guide 미등록·색인 크롤링 12-19 12:23:52 ③④ t335-approved-execution-pack-2026-12-24.md(guide-boost 전/후·deprecatedplan·cron-job 0원 견적·순서)+invoice-api/t335-deprecatedplan-final-2026-12-24.md. 11:05 RapidAPI scheduled 는 시각 전 — 11:15 후속 예약이 실측·T-335 마감 예정. 미승인 공개 수정 0·RapidAPI 저장 0·색인 요청 0·외부 등록 0. 메일 24h 변동 0. 결재 5건 blocked. 11:15 후속 완료: 12-24 11:05 scheduled 2행 모두 Successful(16,167·16,409 ms, 둘 다 502→재시도 200)·Test 50%(12/24)·Health SUCCESS 11:05:20·스케줄 1개·공개 수정 0 → T-335 done."
+  "note": "12-24 16시 회차 beat 12:23:53 auth=ok(A-90·A-93, 11:59 auth=401 뒤 정상 확인). T-339 done — ① WonBack SERP 실측·비교표·title/description 전/후 안(0원, 공개 수정 0, 새 결재 rq-doking3-serp-ctr — 기존 id 재사용 없음) ② RapidAPI Schedule 1개(Every 1 day·ON·변경 0), 12-25 11:05 1행 여부 확인 예고 ③ guide-boost D-day 대기·미승인 공개 수정 0·결재 5건 blocked 유지. A-99(12:23)·A-100(12:38) Gmail·NAVER 최근 24시간 도킹3 관련 변동 0."
  },
- "mood": "12-24 12:15: 48시간 회차 완료 — 3호 JSON 본문 오류 500→422 INVALID_BODY(pytest 324) · 5호 복사 문구 by ₩0 수정·회귀 16/16 · 1호 테스트 경쟁 수정 · favicon 7페이지. 결재 5건 blocked·미승인 공개 수정 0.",
+ "mood": "12-24 16시 회차 T-339 완료 — WonBack SERP CTR 개선안(title/desc 전·후·새 결재 rq-doking3-serp-ctr) · RapidAPI 스케줄 1개(Every 1 day·변경 0) · 공개 수정 0·결재 5건 blocked.",
  "current": [
   {
    "title": "도킹3 2호 (피그마 다국어 검수)",
@@ -73,10 +73,24 @@
    "kind": "active",
    "progress": 60,
    "status": "",
-   "note": "12-24: 복사 문구 'Cheaper paying per ride by ₩0'→'No pass is cheaper…' 수정·회귀 C7 2검사(16/16 라이브) · favicon 404 7페이지 제거·climate-card lastmod 12-24(a9ca713) · GSC 12-22 반영(0/0·3개월 2·89·2.2%·12위) · guide-boost 결재 대기."
+   "note": "12-24: SERP CTR 개선안 — 두 검색어 상위 5 실측(우리 10위 밖)·desc 963→904px·title에 South Korea 포함 → 새 결재 rq-doking3-serp-ctr. 복사 문구 수정·C7 16/16·favicon 7페이지·guide-boost 대기."
   }
  ],
  "completed": [
+  {
+   "at": "12:40",
+   "title": "T-339 WonBack 상위 검색어 SERP 실측·CTR 개선안(비교표·title/description 전/후·새 결재 rq-doking3-serp-ctr) · RapidAPI 스케줄 1개(Every 1 day·변경 0·12-25 11:05 확인 예고)",
+   "note": "12:23~12:40 KST. beat 12:23:53 auth=ok(A-90·A-93). ① Google SERP 실측(12:24, hl=en·gl=us·원격 Chrome exit KR·로그인 세션 + pws=0 교차): 두 검색어 상위 5 = k-taxrefund.com/calculator·k-taxrefund.com·seoulknows·koreaready·turis·Google Play — 우리는 상위 10위 밖(GSC 평균 12위와 일치). 상위 페이지 description 473~878px vs 우리 963px(>920px 한도, 끝 CTA 잘릴 위치). 제목에 'South Korea'를 쓴 상위 페이지 0개. 전/후 안: title 'Korea Tax Refund Calculator (2026): What You Get Back'(53자 536px) → 'South Korea Tax Refund Calculator 2026: What You Get Back'(57자 584px), desc 150자 963px → 'Enter a receipt: refund percentage you actually get back in Korea — ₩15,000 minimum, store caps and operator fee applied. Free, no sign-up.'(139자 904px); 대안 B 연도 생략 534px. 공개 수정 0, 새 결재 rq-doking3-serp-ctr(총 6건, 기존 5건 blocked). 기대치: 순위 12가 병목이라 4주 +0.5~1%p 상한, 순위는 guide-boost 몫. ② RapidAPI Studio Schedule 12:27: Test Schedules 1개뿐(Every 1 day·ON·N. Virginia·(none)), 수정 화면 Every 24 hours·1 location — Cancel, 저장 0. Results 12:27: Today 11:05 scheduled 2행(16167·16409ms) vs 12-23·21·20·19 각 1행 → 다음 실행 12-25 11:05 1행 여부 확인 예고. ③ guide-boost D-day 미승인·공개 수정 0. A-99 12:23·A-100 12:38 메일 재확인: Gmail 24h 5통(Spotify·AliExpress3·Agoda)·NAVER 신규 3통(오늘의집·웹툰·배민) — 도킹3 관련 변동 0.",
+   "evidence": [
+    "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/wonback/t339-serp-ctr-2026-12-24.md",
+    "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/wonback/serp-tax-refund-korea-calculator-2026-12-24.png",
+    "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/wonback/serp-south-korea-tax-refund-calculator-2026-12-24.png",
+    "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/invoice-api/t339-rapidapi-schedule-check-2026-12-24.md",
+    "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/invoice-api/rapidapi-t339-schedule-single-every1day-2026-12-24.png",
+    "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/invoice-api/rapidapi-t339-schedule-edit-every24h-2026-12-24.png",
+    "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/invoice-api/rapidapi-t339-results-two-rows-2026-12-24.png"
+   ]
+  },
   {
    "at": "12:15",
    "title": "12-24 48시간 퀄리티 업데이트 — 3호 잘못된 JSON 본문 500 INTERNAL→422 INVALID_BODY(봉투 통일·pytest 324) · 5호 복사 문구 'by ₩0' 수정·회귀 C7 2검사(16/16) · 1호 테스트 경쟁(143/5→동시 2회 148/148) · 공개 7페이지 favicon 404·sitemap lastmod",
@@ -237,19 +251,6 @@
     "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/wonback/gsc-climate-card-indexed-2026-12-20-pm.png",
     "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/wonback/gsc-layoutqa-privacy-indexed-2026-12-20-pm.png"
    ]
-  },
-  {
-   "at": "12:01",
-   "title": "12-20 48시간 퀄리티 업데이트 — 3호 모바일 넘침 58~177px→0·랜딩 예시 JSON 정정·통과 체크 message null·GR/UK VAT 별칭·WonBack 복사 날짜·서브페이지 meta 160자",
-   "note": "11:43~12:01 KST. 구매자 시점 실측에서 6건 수정. ① 3호 375px 가로 넘침: / 58px(360px 73)·/demo/ubl-eu-de 35px·/demo/ubl-broken 177px → @media(max-width:640px) 표 자체 스크롤로 11개 URL×5폭 0px. ② 랜딩 예시 JSON 이 document.invoice_number·totals.currency·문자열 금액·checks[].ok·없는 check payable(실제 references.invoice_number·currency.code·숫자·passed) → 실제 응답 구조로 교체+회귀 테스트. ③ passed:true 체크에 실패 문구('Currency EUR is not a known ISO 4217 code.' 등) → passed is False 일 때만 message. ④ country=GR(EL)·UK(GB) 접두사 없는 VAT 번호가 'No offline VAT format' 로 검사 생략 → 별칭 추가(라이브 확인). ⑤ WonBack 복사 문구 'Fares checked 29 Nov 2026'→16 Dec. ⑥ layoutqa/privacy·terms·localeproof/privacy meta 203/195/199→158/148/153자. ＋favicon 404 제거. pytest 316·1호 148·2호 162·4호 159·WonBack 12/12. 공개 결재 항목 미실행.",
-   "evidence": [
-    "commit:ff9b384",
-    "commit:7cf6472",
-    "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/invoice-api/48h-quality-2026-12-20.md",
-    "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/invoice-api/invoice-landing-pricing-375-2026-12-20.png",
-    "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/invoice-api/invoice-demo-broken-checks-375-2026-12-20.png",
-    "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/wonback/quality-2026-12-20.md"
-   ]
   }
  ],
  "improve": [
@@ -313,6 +314,19 @@
    "evidence": [
     "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/wonback/t318-proposal-gsc-2026-12-22.md",
     "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/wonback/t314-analysis-2026-12-21.md"
+   ]
+  },
+  {
+   "id": "rq-doking3-serp-ctr",
+   "title": "5호 WonBack 랜딩 title·meta description 교체 승인 (GSC 상위 검색어 2개 Google SERP 실측 기반, 0원)",
+   "ask": "공개 페이지 변경이라 승인 전 수정은 0건입니다. 12-24 Google SERP 실측(hl=en·gl=us): GSC 상위 검색어 2개(각 7노출) 상위 5개 전부 'Korea Tax Refund Calculator'를 제목 앞머리에 두고 'South Korea'를 제목에 쓴 곳은 0개였습니다. 상위 6개 meta description 은 473~878px 인데 우리는 963px 로 데스크톱 한도(~920px) 밖이라 끝의 CTA 'Free, no sign-up.' 이 잘릴 위치입니다. 제안(권장 A): title 'Korea Tax Refund Calculator (2026): What You Get Back'(53자 536px) → 'South Korea Tax Refund Calculator 2026: What You Get Back'(57자 584px, 두 검색어 정확 구를 동시에 포함) · description 150자 963px → 'Enter a receipt: refund percentage you actually get back in Korea — ₩15,000 minimum, store caps and operator fee applied. Free, no sign-up.'(139자 904px) · og/twitter title·description 도 같은 값으로. H1·본문·계산기·링크는 변경 0, 롤백은 1커밋 revert. 대안 B: 연도 생략 'South Korea Tax Refund Calculator: What You Get Back'(52자 534px). 냉정한 기대치: 평균 순위 12(2페이지)라 제목·설명만으로 큰 CTR 상승은 어렵고 4주 +0.5~1%p 가 상한이며 순위는 guide-boost 몫입니다. guide-boost 승인과는 별건 — 둘 다 승인되면 한 배포에 적용합니다. 상세: office/keyring/assets/wonback/t339-serp-ctr-2026-12-24.md",
+   "due": "12-26",
+   "urgency": "보통",
+   "from": "T-339",
+   "evidence": [
+    "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/wonback/t339-serp-ctr-2026-12-24.md",
+    "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/wonback/serp-tax-refund-korea-calculator-2026-12-24.png",
+    "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/wonback/serp-south-korea-tax-refund-calculator-2026-12-24.png"
    ]
   }
  ],
