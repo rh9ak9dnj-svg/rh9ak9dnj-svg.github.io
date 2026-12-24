@@ -1,0 +1,21 @@
+{
+ "schema": 1,
+ "kind": "completed-archive",
+ "id": "doking3",
+ "note": "카드 completed 상한(12건) 때문에 12-24 11:43 48시간 회차에서 내린 기록. 카드에서 지워도 근거는 남긴다.",
+ "items": [
+  {
+   "at": "11:20",
+   "title": "T-296② 12-20 11:05 scheduled Health check Successful 13,208ms · 공개 Test 42% 유지(14일 롤링 기대 42% 적중 7/7)",
+   "note": "12-20 11:16~11:18 KST Studio·공개 리스팅 실측. ① 12-20 11:05 scheduled Successful 13,208ms(실행 ID testexecution_658acf5b-9b2e-4719-9833-7caa2ccd981c, Http.get 13,207.95ms 200 OK, Assert 0.01ms) — 60초 설정 뒤 2연속 Successful. ② Hub Listing Health Check Status SUCCESS(마지막 실행 2026. 12. 20. 11:05:10). ③ 공개 리스팅 8.8 Popularity·100% Service Level·810ms Latency·42% Test(12-19 42% → 변동 없음, 기대 42%와 일치)·평점 0·구독자 1·플랜 3줄 그대로. ④ 추적표 §5 갱신, 캡처 4장 크롭(A-95·A-98), 증거 md rapidapi-healthcheck-evidence-2026-12-20.md. 공개 변경 2건 미실행 유지.",
+   "evidence": [
+    "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/invoice-api/rapidapi-test-recovery-tracker-2026-12-19.md",
+    "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/invoice-api/rapidapi-healthcheck-evidence-2026-12-20.md",
+    "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/invoice-api/rapidapi-healthcheck-results-2026-12-20.png",
+    "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/invoice-api/rapidapi-healthcheck-exec-report-2026-12-20.png",
+    "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/invoice-api/rapidapi-hublisting-healthcheck-success-2026-12-20.png",
+    "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/invoice-api/rapidapi-public-listing-metrics-plans-2026-12-20.png"
+   ]
+  }
+ ]
+}
