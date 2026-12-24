@@ -199,8 +199,10 @@
     r.plan.segments.forEach(function (seg) { lines.push('· ' + segmentLabel(seg) + ': ' + won(seg.price)); });
     lines.push('Climate Card total: ' + won(r.costs.climate.total) + ' (' + won(r.costs.climate.perDay) + ' a day)');
     lines.push('T-money total: ' + won(r.costs.tmoney.total) + ' (' + won(r.costs.tmoney.perDay) + ' a day)');
-    lines.push(r.difference === 0 && r.plan.passDays > 0
-      ? 'Same total with the Climate Card or paying per ride'
+    lines.push(r.difference === 0
+      ? (r.plan.passDays > 0
+        ? 'Same total with the Climate Card or paying per ride'
+        : 'No pass is cheaper at this ride count \u2014 pay per ride')
       : r.verdict === 'pass'
       ? 'Cheaper with the Climate Card by ' + won(r.savings)
       : 'Cheaper paying per ride by ' + won(r.savings));

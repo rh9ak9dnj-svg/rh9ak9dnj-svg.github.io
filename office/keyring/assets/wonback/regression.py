@@ -287,6 +287,9 @@ def main():
         note_ok = "add 3%" in (markup or "") and "add 29%" in (markup or "") and "Add 30% to the count" not in (markup or "")
         record("C6 break-even note", note_ok, "시내버스 3% · 마을버스 29% (옛 'Add 30%' 문구 없음)" if note_ok else "할증 문구가 아직 옛 값입니다")
 
+        # C7 · 복사 문구 (2026-12-24) — 패스가 더 싼 조합이 없는 흔한 경우에 "Cheaper paying per ride by ₩0"
+        check_calculator_copy(page, climate_url, record)
+
         browser.close()
 
     passed = len([r for r in rows if r["ok"] and not r["check"].startswith("참고")])
@@ -327,6 +330,45 @@ def check_calculator_tie(page, url, record):
     note = page.inner_text("#verdict-note").strip()
     ok = verdict == "Either way costs the same" and label == "Same price either way" and amount == "₩0" and "same total" in note
     record("C6 계산기 동률 안내", ok, "%s · %s %s · %s" % (verdict, label, amount, note[:70]))
+
+
+def check_calculator_copy(page, url, record):
+    """복사 문구가 화면과 같은 말을 하는지 — 2026-12-24 신설.
+
+    T-money 카드를 이미 쓰는 경우(“have”·“contactless”)에 패스가 더 싼 조합이 없으면
+    difference=0·passDays=0 인데, 화면은 "Skip the pass — pay per ride" 로 맞고
+    복사 문구만 "Cheaper paying per ride by ₩0" 로 나갔다(3일·하루 1회·지하철 ₩1,550).
+    패스가 섞인 동률(5일·2회·시내버스 ₩1,500)의 "Same total …" 도 함께 확인한다.
+    """
+    page.add_init_script(
+        "Object.defineProperty(navigator, 'clipboard', { value: { writeText: function(t){"
+        " window.__copied = t; return Promise.resolve(); } }, configurable: true });"
+    )
+    page.set_viewport_size({"width": WIDTH + 55, "height": 900})
+    page.goto(url, wait_until="load")
+    page.wait_for_timeout(250)
+
+    def copied_for(days, trips, fare, tmoney):
+        page.fill("#days", days)
+        page.fill("#trips", trips)
+        page.select_option("#fare", fare)
+        page.select_option("#tmoney-card", tmoney)
+        page.select_option("#climate-card", "mobile")
+        page.wait_for_timeout(120)
+        page.evaluate("window.__copied = ''")
+        page.click("#copy-plan")
+        page.wait_for_timeout(120)
+        return page.evaluate("window.__copied || ''")
+
+    text = copied_for("3", "1", "1550", "have")
+    last = text.split("\n")[-2] if text else ""
+    ok = "No pass is cheaper at this ride count" in last and "by \u20a90" not in text
+    record("C7 복사 문구 (패스 없음)", ok, ("%s" % last)[:80] if ok else "복사 문구: %r" % last[:80])
+
+    text = copied_for("5", "2", "1500", "have")
+    last = text.split("\n")[-2] if text else ""
+    ok = last.startswith("Same total with the Climate Card or paying per ride")
+    record("C7 복사 문구 (동률)", ok, ("%s" % last)[:80] if ok else "복사 문구: %r" % last[:80])
 
 
 def check_browser_boundary(page, record):
