@@ -1,0 +1,56 @@
+{
+ "schema": 1,
+ "kind": "agent-archive",
+ "agent": "doking4",
+ "movedAt": "2026-12-24T12:30:00+09:00",
+ "note": "12-24 T-340 회차 갱신 때 completed 상한(12)·delivered 상한(20)을 넘은 항목을 원문 그대로 옮겨 두었다. completed 1건, delivered 6건. 화면은 읽지 않는다.",
+ "completed": [
+  {
+   "at": "12-20 10:20",
+   "title": "12-19 18:30 검수 지적 보완 — delivered[] 미등재 2건(failcase txt·ogq_review png) 등재 + A-100 메일함 마지막 확인",
+   "note": "등재 2건: etsy_verify_failcase_result_2026-12-19_1805.txt(2,039B·id 1HtWV0GL…) · ogq_review_2026-12-19.png(98,433B·id 1nDmdug…, evidence_2026-12-19_1805). delivered 상한 20이라 이전 20건은 office/archive/doking4-2026-12-20-1015-이관.json 이관. A-100: Gmail 최신 CF 만족도 조사 #1857105(12-19 14:01)·KDP A+ 승인(12-19 12:19) 이후 신규 0, NAVER 최신 12-19 19:04 설문뿐 CF/KDP/Etsy/포토몬 0.",
+   "evidence": [
+    "drive:1HtWV0GL5zppCRRUZI5MGJeuOWlLMoSzn",
+    "drive:1nDmdugDtlV2WLAx7lTOBb6ldlJGgGfQm"
+   ]
+  }
+ ],
+ "delivered": [
+  {
+   "at": "12-21 18:25",
+   "drive": "evidence_2026-12-21_1805/amazon_search_scissor_p1_organic.png",
+   "bytes": 434493,
+   "id": "1LAK0KNuK8mxGFHe04E4DE5ddMUOtsRfc"
+  },
+  {
+   "at": "12-21 18:25",
+   "drive": "evidence_2026-12-21_1805/amazon_search_scissor_p1_sponsored_masked.png",
+   "bytes": 143853,
+   "id": "1gWVAMQrts6jUtYvgyQG-62G9YztEwI3F"
+  },
+  {
+   "at": "12-21 18:25",
+   "drive": "evidence_2026-12-21_1805/ogq_review_counts_masked.png",
+   "bytes": 39305,
+   "id": "1ED8lE8Hz2ra5Ho7l01AY625cKLd-afFN"
+  },
+  {
+   "at": "12-21 12:25",
+   "drive": "KDP_3호_7호_실측_KDP실적_2026-12-21.md",
+   "bytes": 7500,
+   "id": "1B6phx_hgieYTBDiwfdbyHr6ng2mQxb5r"
+  },
+  {
+   "at": "12-21 12:25",
+   "drive": "evidence_2026-12-21/amazon_3ho_breadcrumb_2026-12-21.png",
+   "bytes": 22015,
+   "id": "1QnZn5Nj6PGGpD6S5PCSEvo6dv7vuer2U"
+  },
+  {
+   "at": "12-21 12:25",
+   "drive": "evidence_2026-12-21/amazon_3ho_detail_masked_2026-12-21.png",
+   "bytes": 314140,
+   "id": "1SMKW3OxDQe1u4LHZ1iQoOeuyQwZpLMOH"
+  }
+ ]
+}

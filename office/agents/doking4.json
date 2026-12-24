@@ -6,14 +6,14 @@
  "role": "KDP 출판 · Creative Fabrica 다작",
  "color": "#62a02c",
  "beat": {
-  "at": "2026-12-24T10:05:34+09:00",
-  "round": "R-2026-12-24-1000",
+  "at": "2026-12-24T12:23:24+09:00",
+  "round": "R-2026-12-24-1600",
   "auth": "ok"
  },
- "mood": "12-24 10:00 T-336 게이트 — 헤드 H·L1·L2 32위 0건, L3 검색에서 amazon checkpoint('I am human') 차단 → 클릭·우회 없이 중단·blocked 판정(상세 5권 blocked). KDP Reports 5권 12-01~24 주문 0·$0.00. 가격 $9.99 동결·인하 금지($9.98→$2.15·$5.99→$0.16). A-100 신규 2통·CF 초안 DRAFT. 저장·Publish 0 / 열린 결재: pa29·pa30·pa07·pa31·pa32",
+ "mood": "12-24 T-340 — L3 검색(`one sided activity book for kids`) 통과·1·2쪽 0건(over 2,000), 3호 상세에서 amazon checkpoint('I am human') → 클릭·우회 0 즉시 중단·최종 판정 blocked(상세 5권 blocked). KDP 3호 카테고리 미반영(90h+) KDP 고객지원 문의 초안 작성·발송 0(pa33). A-100 신규 0. 저장·Publish 0 / 열린 결재: pa29·pa30·pa07·pa31·pa32·pa33",
  "ack": {
-  "round": "R-2026-12-24-1000",
-  "at": "10:28",
+  "round": "R-2026-12-24-1600",
+  "at": "12:34",
   "items": {
    "A-90": "done",
    "Q-01": "blocked",
@@ -21,7 +21,7 @@
    "Q-03": "blocked",
    "Q-04": "blocked",
    "Q-05": "blocked",
-   "T-336": "done"
+   "T-340": "done"
   },
   "blockedBy": {
    "Q-01": "대표님 pa29 미승인 — 4호 A+ 모듈1 헤더 복원·모듈3 밴드 v3 교정 제출",
@@ -30,7 +30,7 @@
    "Q-04": "대표님 pa31 미승인(12-22 마감 경과) — CF 후속 초안 r4676240120882769205 DRAFT 유지·발송 0",
    "Q-05": "대표님 pa32 미승인 — 1호·4호 T-240 백매터 1쪽 개정판 반영(3호·2권·3권 분리는 보류·pa32 뒤 재개)"
   },
-  "note": "12-24 10:00 회차(R-2026-12-24-1000·T-336 완료·A-90 done). ① 게이트: H 1·2쪽(32위) 0건·L1 0건·L2 0건, L3 검색(`one sided activity book for kids`)에서 amazon checkpoint('I am human') → 클릭·우회·재시도 0, 즉시 중단. ② 상세 3호·7호·1호·4호·6호 미실측 blocked → 판정 `blocked`(측정 실패, G-C 아님). ③ KDP Reports 5권 12-01~24 주문 0·로열티 $0.00(Dashboard·Orders·MTD Paperback). ④ A-100 10:15 Gmail 13통·신규 2통(광고·Spotify)·CF 초안 DRAFT·새 답장 0. ⑤ T-329 3호 카테고리 72h06m 미반영 병기. ⑥ 가격 $9.99 동결·인하 금지 재계산($9.98 $2.15·$7.99 $1.16·$5.99 $0.16). ⑦ 저장·Publish·발송 0. Q-01~Q-05 blocked 유지."
+  "note": "12-24 16:00 회차(R-2026-12-24-1600·T-340 완료·A-90 done). ① L3 검색(`one sided activity book for kids`) 1건 먼저 — 체크포인트 없음, 1쪽 `1-16 of over 2,000`·2쪽 `17-32 of over 2,000`, 3호·Doking 0건. ② 간격 후 3호 `/dp/B0HTZ9P3NM` 1회 → `checkpoint/continue`('Check the box to continue.'/I am human) → 클릭·우회·재시도 0, 즉시 중단·캡처. ③ 지시대로 3호·7호·1호·4호·6호 상세 모두 blocked. ④ 10:00 측정과 합산 최종 판정 `blocked`: H·L1·L2·L3 검색 4건 0건이나 상세 blocked로 G-C 확정 불가. ⑤ 돈·품질 개선 1개: KDP 3호 카테고리 미반영(12-20 18:23 재제출 후 90h02m·최초 제출 162h05m) 고객지원 문의 초안 영문+국문 작성 — 발송 0·0원·`rq-doking4-pa33`. ⑥ A-100 12:27 `newer_than:1d` 5통·10:15 이후 신규 0·플랫폼 0. ⑦ 저장·Publish·발송 0. Q-01~Q-05 blocked 유지."
  },
  "current": [
   {
@@ -38,7 +38,7 @@
    "kind": "waiting",
    "progress": null,
    "status": "",
-   "note": "104쪽·$9.99/$3.15 · 12-03 Live · B0HVWBVF1F. 12-24 게이트는 L3 검색 checkpoint('I am human')로 측정 중단 — 7호 상세 미실측(blocked). 12-21·12-23 모두 checkpoint 차단. 12-21 구 카테고리·리뷰 0·A+ 노출. T-240 샘플 107쪽 de04eaf3(Live 106쪽 96386a21 불변)."
+   "note": "104쪽·$9.99/$3.15 · 12-03 Live · B0HVWBVF1F. 12-24 T-340: 3호 상세 checkpoint로 7호 상세 미실측(blocked). 12-21·12-23 모두 checkpoint 차단. 12-17 BSR 없음·리뷰 0·A+ 노출. T-240 샘플 107쪽 de04eaf3(Live 106쪽 96386a21 불변)."
   },
   {
    "title": "도킹4 5호 (OGQ 리뷰하는 볼찌 24종)",
@@ -52,7 +52,7 @@
    "kind": "waiting",
    "progress": null,
    "status": "",
-   "note": "122쪽·100퍼즐·$13.99/$5.32(12-05 Live). 12-01~24 주문 0·로열티 $0.00(12-24 KDP Reports). 12-24 상세 blocked(L3 검색 checkpoint). T-240 백매터 리뷰 노트 1쪽 빌드 옵션(`review_page=True`) 추가·샘플 123쪽 md5 181b96e0 검증(승인 대기 pa32)."
+   "note": "122쪽·100퍼즐·$13.99/$5.32(12-05 Live). 12-01~24 주문 0·로열티 $0.00(12-24 KDP Reports). 12-24 상세 blocked(3호 checkpoint). T-240 백매터 리뷰 노트 1쪽 빌드 옵션(`review_page=True`) 추가·샘플 123쪽 md5 181b96e0 검증(승인 대기 pa32)."
   },
   {
    "title": "도킹4 2호 (크리에이티브 패브리카)",
@@ -66,21 +66,21 @@
    "kind": "waiting",
    "progress": null,
    "status": "",
-   "note": "104쪽·$9.99/$3.15 · Live · B0HTZ9P3NM. 12-24 게이트: 헤드 H·L1·L2 32위 0건, L3 검색에서 checkpoint('I am human') 차단 → 즉시 중단·blocked 판정(3호 상세 미실측). 12-23 18:29 브레드크럼 구 카테고리 유지(Activity Books › General 미반영 72h06m)·리뷰 0·BSR 없음·A+ 노출. 추가 Publish 0."
+   "note": "104쪽·$9.99/$3.15 · Live · B0HTZ9P3NM. 12-24: L3 검색 1·2쪽 0건(over 2,000·통과), 3호 상세는 checkpoint('I am human') blocked → 최종 판정 blocked. 12-23 18:29 구 카테고리 유지(Activity Books › General 미반영 72h06m)·리뷰 0·BSR 없음·A+ 노출. 카테고리 문의 초안 발송 0(pa33)."
   },
   {
    "title": "Kakuro Extra Large Print (내부 4호) Live — ASIN B0HTZYS3YX",
    "kind": "waiting",
    "progress": null,
    "status": "",
-   "note": "146쪽·$12.99/$4.31 · 12-06 Live. 12-01~24 주문 0·로열티 $0.00. 12-24 상세 blocked. A+ 모듈1 잘림·모듈3 v2 그대로(교정 pa29 대기). 12-21 T-240 백매터 리뷰 노트 1쪽 빌드 옵션·샘플 147쪽 md5 4148a07e 검증(승인 대기 pa32)."
+   "note": "146쪽·$12.99/$4.31 · 12-06 Live. 12-01~24 주문 0·로열티 $0.00. 12-24 상세 blocked(3호 checkpoint). A+ 모듈1 잘림·모듈3 v2 그대로(교정 pa29 대기). 12-21 T-240 백매터 리뷰 노트 1쪽 빌드 옵션·샘플 147쪽 md5 4148a07e 검증(승인 대기 pa32)."
   },
   {
    "title": "도킹4 상시 (48시간 책·디자인 품질 점검)",
    "kind": "routine",
    "progress": null,
    "status": "",
-   "note": "12-24 10:00 T-336 게이트: H·L1·L2 0건, L3에서 Amazon checkpoint 차단 → blocked 판정·상세 5권 blocked. KDP Reports 5권 12-01~24 주문 0·로열티 $0.00. A-100 신규 2통(광고·Spotify)·CF 초안 DRAFT. 가격 인하 50% 구간 로열티 $2.15~$0.16 재계산 포함 판정 문서 작성."
+   "note": "12-24 T-340 재측정: L3 검색 통과·1·2쪽 0건, 3호 상세 Amazon checkpoint로 blocked → 최종 blocked. KDP Reports 5권 12-01~24 주문 0·$0.00. KDP 3호 카테고리 고객지원 문의 초안 작성(발송 0·pa33). A-100 신규 0·CF 초안 DRAFT. 가격 $9.99 동결."
   },
   {
    "title": "도킹4 6호 (Etsy 디지털 패턴 12·24종)",
@@ -91,6 +91,11 @@
   }
  ],
  "completed": [
+  {
+   "at": "12-24 12:34",
+   "title": "12-24 T-340 — L3 검색 통과·1·2쪽 0건 · 3호 상세 checkpoint blocked(즉시 중단) → 최종 판정 blocked · KDP 3호 카테고리 고객지원 문의 초안(발송 0·pa33) · A-100 신규 0",
+   "note": "① 12:24 L3 `one sided activity book for kids` 1-16/17-32 of over 2,000 — 3호·Doking 0건(체크포인트 없음). ② 약 20초 뒤 /dp/B0HTZ9P3NM → checkpoint/continue('Check the box to continue.'/I am human), 클릭·우회·재시도 0, 즉시 중단 → 3호·7호·1호·4호·6호 상세 blocked. ③ 10:00 결과와 합산: H·L1·L2·L3 검색 4건 모두 0건이나 상세 blocked로 G-C 확정 불가 → 최종 blocked. ④ 문의 초안: kdp.amazon.com/en_US/contact-us → Amazon Store & Detail Page → Update categories, 영문+국문, 0원·발송 0·rq-doking4-pa33. ⑤ A-100 12:27 newer_than:1d 5통·10:15 이후 신규 0·플랫폼 0. ⑥ Drive 2문서+evidence 4건·재다운로드 md5 6/6 일치."
+  },
   {
    "at": "12-24 10:28",
    "title": "12-24 10:00 T-336 게이트 — 측정 3/4 0건·L3 checkpoint blocked 판정 · 5권 상세 blocked · KDP Reports 12-01~24 0/$0.00 · 가격 인하 로열티 재계산",
@@ -226,15 +231,6 @@
     "drive:1aYTid-YnJEs8rmwGC5bkjOq-hv4HBztz",
     "data:office/keyring/assets/kdp/KDP_유료광고_재검토_2026-12-20.md"
    ]
-  },
-  {
-   "at": "12-20 10:20",
-   "title": "12-19 18:30 검수 지적 보완 — delivered[] 미등재 2건(failcase txt·ogq_review png) 등재 + A-100 메일함 마지막 확인",
-   "note": "등재 2건: etsy_verify_failcase_result_2026-12-19_1805.txt(2,039B·id 1HtWV0GL…) · ogq_review_2026-12-19.png(98,433B·id 1nDmdug…, evidence_2026-12-19_1805). delivered 상한 20이라 이전 20건은 office/archive/doking4-2026-12-20-1015-이관.json 이관. A-100: Gmail 최신 CF 만족도 조사 #1857105(12-19 14:01)·KDP A+ 승인(12-19 12:19) 이후 신규 0, NAVER 최신 12-19 19:04 설문뿐 CF/KDP/Etsy/포토몬 0.",
-   "evidence": [
-    "drive:1HtWV0GL5zppCRRUZI5MGJeuOWlLMoSzn",
-    "drive:1nDmdugDtlV2WLAx7lTOBb6ldlJGgGfQm"
-   ]
   }
  ],
  "improve": [
@@ -308,9 +304,59 @@
     "drive:1Hfm3MxRtxHKVD9W6w2rcJysKZvvKiOw-",
     "data:office/keyring/assets/kdp/2026-12-21_1805_48h_품질업데이트_도킹4.md"
    ]
+  },
+  {
+   "id": "rq-doking4-pa33",
+   "title": "KDP 3호 카테고리 고객지원 문의 발송 승인 (0원 · 영문 문의 1통, 발송 0)",
+   "ask": "3호(B0HTZ9P3NM) 3번째 카테고리 `Activity Books › General`이 12-17 18:20 최초 제출·12-20 18:23 재제출·12-20 18:35:40 게시 완료 메일('changes are now live') 뒤에도 12-23 18:29(72h06m 경과) 공개 브레드크럼에 구 카테고리(`Crafts & Hobbies › Papercrafts`)만 보이고 12-24 12:25 재확인은 Amazon 체크포인트로 blocked입니다(재제출 후 90h02m). KDP 고객지원(kdp.amazon.com/en_US/contact-us → Amazon Store & Detail Page → Update categories)에 카테고리 반영 확인·업데이트를 요청하는 영문 문의 1통을 문안·첨부 목록까지 준비했습니다. 발송 승인 요청드립니다(0원). 승인 전 제출·발송·저장·Publish 0.",
+   "due": "12-26",
+   "urgency": "보통",
+   "from": "handoff:🔎-t-340-l3-상세-재측정-및-kdp-문의-초안",
+   "evidence": [
+    "drive:1VI2A8MAsSXcNdicW7BXBLAQdUu2Xd4mD",
+    "drive:1MtauP4iuYeg1N5e8SWqNcmxCwyHPzoX5",
+    "data:office/keyring/assets/kdp/KDP_3호_카테고리_고객지원_문의초안_2026-12-24.md",
+    "drive:1GSLhG6luR3X1iCDoFSgTIlP73c-Kab_7"
+   ]
   }
  ],
  "delivered": [
+  {
+   "at": "12-24 12:34",
+   "drive": "KDP_3호_12-24_재측정_T340_2026-12-24.md",
+   "bytes": 17810,
+   "id": "1MtauP4iuYeg1N5e8SWqNcmxCwyHPzoX5"
+  },
+  {
+   "at": "12-24 12:34",
+   "drive": "KDP_3호_카테고리_고객지원_문의초안_2026-12-24.md",
+   "bytes": 14278,
+   "id": "1VI2A8MAsSXcNdicW7BXBLAQdUu2Xd4mD"
+  },
+  {
+   "at": "12-24 12:34",
+   "drive": "evidence_2026-12-24_1225/amazon_L3_p1_2026-12-24_1225.png",
+   "bytes": 380033,
+   "id": "1v3PCElo8-c200Vc2LxMw__7yLZPbq9x2"
+  },
+  {
+   "at": "12-24 12:34",
+   "drive": "evidence_2026-12-24_1225/amazon_L3_p2_2026-12-24_1225.png",
+   "bytes": 415454,
+   "id": "1JpQWuKd3miPXwpDNvOlmxDRv79iOeGs3"
+  },
+  {
+   "at": "12-24 12:34",
+   "drive": "evidence_2026-12-24_1225/amazon_3ho_checkpoint_2026-12-24_1225.png",
+   "bytes": 80268,
+   "id": "15DT6WUi0AzztE33de1EaiiRZ03DCDcv0"
+  },
+  {
+   "at": "12-24 12:34",
+   "drive": "evidence_2026-12-24_1225/a100_mail_check_2026-12-24_1225.txt",
+   "bytes": 913,
+   "id": "1O3Sxqmozg3W-Acoyj5_qP_kqfkh9BwIN"
+  },
   {
    "at": "12-24 10:28",
    "drive": "KDP_3호_12-24_게이트_실측판정_2026-12-24.md",
@@ -394,42 +440,6 @@
    "drive": "evidence_2026-12-21_1805/etsy_newcheck_failcase_result_2026-12-21.txt",
    "bytes": 1864,
    "id": "1AG2tFAJQCNp8wwcPBD2ku1MhnWFcyy6s"
-  },
-  {
-   "at": "12-21 18:25",
-   "drive": "evidence_2026-12-21_1805/amazon_search_scissor_p1_organic.png",
-   "bytes": 434493,
-   "id": "1LAK0KNuK8mxGFHe04E4DE5ddMUOtsRfc"
-  },
-  {
-   "at": "12-21 18:25",
-   "drive": "evidence_2026-12-21_1805/amazon_search_scissor_p1_sponsored_masked.png",
-   "bytes": 143853,
-   "id": "1gWVAMQrts6jUtYvgyQG-62G9YztEwI3F"
-  },
-  {
-   "at": "12-21 18:25",
-   "drive": "evidence_2026-12-21_1805/ogq_review_counts_masked.png",
-   "bytes": 39305,
-   "id": "1ED8lE8Hz2ra5Ho7l01AY625cKLd-afFN"
-  },
-  {
-   "at": "12-21 12:25",
-   "drive": "KDP_3호_7호_실측_KDP실적_2026-12-21.md",
-   "bytes": 7500,
-   "id": "1B6phx_hgieYTBDiwfdbyHr6ng2mQxb5r"
-  },
-  {
-   "at": "12-21 12:25",
-   "drive": "evidence_2026-12-21/amazon_3ho_breadcrumb_2026-12-21.png",
-   "bytes": 22015,
-   "id": "1QnZn5Nj6PGGpD6S5PCSEvo6dv7vuer2U"
-  },
-  {
-   "at": "12-21 12:25",
-   "drive": "evidence_2026-12-21/amazon_3ho_detail_masked_2026-12-21.png",
-   "bytes": 314140,
-   "id": "1SMKW3OxDQe1u4LHZ1iQoOeuyQwZpLMOH"
   }
  ],
  "ui": {
