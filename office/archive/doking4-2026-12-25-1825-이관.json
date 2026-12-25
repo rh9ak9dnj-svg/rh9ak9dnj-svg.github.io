@@ -1,0 +1,49 @@
+{
+ "schema": 1,
+ "kind": "agent-archive",
+ "agent": "doking4",
+ "movedAt": "2026-12-25T18:25:00+09:00",
+ "note": "12-25 18:05 48h 회차 갱신 때 completed 상한(12)·delivered 상한(20)을 넘은 항목을 원문 그대로 옮겨 두었다. completed 1건, delivered 4건. 화면은 읽지 않는다.",
+ "completed": [
+  {
+   "at": "12-20 18:28",
+   "title": "T-307① 완료 — 3호 카테고리 72h 재확인: KDP 3칸째 저장 확인·공개 브레드크럼 구 카테고리 유지 → Publish 1회 재제출(18:23)",
+   "note": "18:22 공개 상세(`amazon.com/dp/B0HTZ9P3NM`) 브레드크럼 `Books › … › Crafts & Hobbies › Papercrafts` 그대로(Activity Books › General 미표시·ASIN·104p·ISBN 확인). 18:22 KDP Edit(`…/paperback/61GKXQVPFDT/details`) Categories 3칸째 `Activity Books › General` 저장 확인(수정 0). 18:23 Publish 1회 재제출 → 모달 \"Your paperback has been submitted\"·Bookshelf `Live Updates publishing`. 캡처 5장 Drive evidence_2026-12-20·md5 5/5 일치, 문서 1건 md5 일치. 봇 차단 0·우회 0. 다음 확인 12-23 18:25 이후 제안.",
+   "evidence": [
+    "drive:1ICVFt6U7jRBUu6-lwIkxAnJ_tL7_EvPE",
+    "drive:1c4afQ9YoZ9f1J15ZXoDsrprE9BmWhjDP",
+    "drive:1GSLhG6luR3X1iCDoFSgTIlP73c-Kab_7",
+    "drive:1faHdQECICVaGETGRhrzwMY040mioKiuc",
+    "drive:1f38bwTXHZ3MtLVFxsoeOKfumHSsWGr8z",
+    "drive:1iBGLkPrI5KwX8xf2Tu3RJNztHKaYOe9q",
+    "data:office/keyring/assets/kdp/KDP_3호_카테고리_72h_재확인_2026-12-20.md"
+   ]
+  }
+ ],
+ "delivered": [
+  {
+   "at": "12-25 10:16",
+   "drive": "evidence_2026-12-25/amazon_4ho_details_2026-12-25.png",
+   "bytes": 203087,
+   "id": "1-Gd-R4AFsjxgUp_Ck1Fb3-lcBTCDIZUb"
+  },
+  {
+   "at": "12-25 10:16",
+   "drive": "evidence_2026-12-25/amazon_6ho_checkpoint_2026-12-25.png",
+   "bytes": 81376,
+   "id": "11E_AEe5Py9IsAYeVWh9paR2K556BlbzC"
+  },
+  {
+   "at": "12-25 10:16",
+   "drive": "evidence_2026-12-25/a100_mail_check_2026-12-25.txt",
+   "bytes": 1820,
+   "id": "15yIgOAta5AZxPqNVC8vx7oZHPqGeXivm"
+  },
+  {
+   "at": "12-24 12:34",
+   "drive": "KDP_3호_12-24_재측정_T340_2026-12-24.md",
+   "bytes": 18101,
+   "id": "1MtauP4iuYeg1N5e8SWqNcmxCwyHPzoX5"
+  }
+ ]
+}

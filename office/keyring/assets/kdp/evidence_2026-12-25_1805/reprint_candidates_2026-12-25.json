@@ -1,0 +1,251 @@
+{
+ "schema": 1,
+ "generated_at": "2026-12-25T18:20:00+09:00",
+ "note": "KDP 3호·7호 새 판(개정판) 재출간 후보 메타데이터 — rq-doking4-pa34 승인 대기(발행 0). 현행 라이브 값은 12-25 10:01·10:03 공개 상세 실측 + 12-17 18:10 KDP Bookshelf 키워드 7칸 실측(2026-12-17 48h 보고서 §2-5). 라이브 키워드는 upload_v4/v3 메타데이터 문서(12-03·12-09 작성)와 4칸(3호)·3칸(7호) 다르므로 이 파일의 books.*.keywords_live를 기준으로 한다.",
+ "author": "Doking Press",
+ "kdp_rule": {
+  "title_plus_subtitle_max": 200,
+  "recommended_max": 199,
+  "auto_colon": 1,
+  "keywords": 7,
+  "keyword_max": 50,
+  "weekly_new_titles_per_format": 2
+ },
+ "forbidden_words": [
+  "bestselling", "best seller", "best-seller", "bestseller", "#1", "number one",
+  "amazon's choice", "amazons choice", "award", "award-winning", "free",
+  "highlights", "crayola", "school zone", "evan-moor", "melissa & doug",
+  "new york times", "usborne", "thompson"
+ ],
+ "books": {
+  "k1": {
+   "label": "1호 워드서치",
+   "asin": "B0HTZ7XBQY",
+   "isbn13": "979-81-48413-94-7",
+   "title_live": "Large Print Word Search for Seniors",
+   "subtitle_live": "100 Relaxing Themed Puzzles, One Puzzle per Page",
+   "pages": 122,
+   "activities": 100,
+   "levels": null,
+   "age": null,
+   "single_sided": null,
+   "series_number": null,
+   "keywords_live": [
+    "puzzle gifts for assisted living",
+    "easy puzzles for tired eyes",
+    "senior activity book",
+    "puzzle book for dementia patients",
+    "gift for grandma",
+    "large type puzzle gift for mom dad",
+    "brain games for elderly adults"
+   ],
+   "keywords_source": "12-17 12:27 KDP Bookshelf (변경 없음)"
+  },
+  "k3": {
+   "label": "3호 가위놀이 (Book #1)",
+   "asin": "B0HTZ9P3NM",
+   "isbn13": "979-81-48413-17-2",
+   "title_live": "Scissor Skills Activity Book for Kids Ages 3-5",
+   "subtitle_live": "Cut, Color & Paste: 47 Fun Cutting Practice Pages with 4 Skill Levels, from First Snips to Paper Crafts",
+   "pages": 104,
+   "activities": 47,
+   "levels": 4,
+   "age": "3-5",
+   "single_sided": true,
+   "series_number": 1,
+   "cover_pdf": "kdp-project/scissor-skills/build/cover.pdf",
+   "cover_md5_live": "3fa1dfcbcf2a171b10e49427fda153b0",
+   "validation_json": "kdp-project/scissor-skills/build/validation.json",
+   "keywords_live": [
+    "cutting practice for 4 year olds",
+    "cutting practice for preschoolers",
+    "cutting activities for toddlers",
+    "preschool scissor practice sheets",
+    "fine motor skills activities",
+    "kindergarten cutting workbook",
+    "single sided pages for preschoolers"
+   ],
+   "keywords_source": "12-17 18:10 KDP Bookshelf 반영 확인 (KDP_5권_판매_BSR_리뷰_2026-12-17 §2-2·12-17 48h 보고서 §2-5)"
+  },
+  "k6": {
+   "label": "2권 컷&페이스트 (Book #2)",
+   "asin": "B0HV3MCJX5",
+   "isbn13": "979-81-49633-01-2",
+   "title_live": "Cut and Paste Activity Book for Kids Ages 3-5",
+   "subtitle_live": "48 Cut-and-Paste Picture Scenes in 4 Skill Levels — Animals, Vehicles, Food and Story Scenes to Cut, Glue and Finish, One-Sided Pages",
+   "pages": 106,
+   "activities": 48,
+   "levels": 4,
+   "age": "3-5",
+   "single_sided": true,
+   "series_number": 2,
+   "keywords_live": [
+    "preschool busy book",
+    "glue and paste activities for toddlers",
+    "preschool cutting practice",
+    "hand eye coordination activities",
+    "toddler craft activities",
+    "kindergarten cut out activities",
+    "color cut and glue pictures"
+   ],
+   "keywords_source": "12-17 18:10 KDP Bookshelf 반영 확인"
+  },
+  "k7": {
+   "label": "7호 미로 (Book #3)",
+   "asin": "B0HVWBVF1F",
+   "isbn13": "979-81-51639-77-4",
+   "title_live": "Cut and Solve Mazes for Kids Ages 4-7",
+   "subtitle_live": "48 Cut-Out Maze Cards in 4 Skill Levels — Cut the Card, Walk Your Runner from Start to Finish, and Color the Path, Printed Card Backs",
+   "pages": 106,
+   "activities": 48,
+   "levels": 4,
+   "age": "4-7",
+   "single_sided": false,
+   "series_number": 3,
+   "cover_pdf": "kdp-project/cut-solve-mazes/build/cover.pdf",
+   "cover_md5_live": "ca65bd6521024ea1c4f495d2b899de23",
+   "validation_json": "kdp-project/cut-solve-mazes/build/validation.json",
+   "keywords_live": [
+    "easy mazes for preschoolers",
+    "logic puzzles for kids ages 4-7",
+    "screen free activity book",
+    "kindergarten maze puzzles",
+    "travel activity book for kids",
+    "brain teaser book for kids",
+    "one sided activity pages"
+   ],
+   "keywords_source": "12-17 18:10 KDP Bookshelf 반영 확인 (2·3·6번 교체, 7번은 12-09 문서 값 그대로)"
+  },
+  "k4": {
+   "label": "4호 카쿠로",
+   "asin": "B0HTZYS3YX",
+   "isbn13": "9798149075454",
+   "title_live": "Kakuro Extra Large Print",
+   "subtitle_live": "120 Cross Sum Puzzles, One Puzzle per Page, Cells up to 1.2 Inches",
+   "pages": 146,
+   "activities": 120,
+   "levels": null,
+   "age": null,
+   "single_sided": null,
+   "series_number": null,
+   "keywords_live": [
+    "logic puzzle books for adults",
+    "brain teasers for seniors",
+    "gift for grandpa who loves numbers",
+    "japanese number grid",
+    "big numbers for low vision",
+    "no guessing needed",
+    "solutions at the back"
+   ],
+   "keywords_source": "12-17 18:11~18:20 KDP Bookshelf 반영 확인"
+  }
+ },
+ "candidates": [
+  {
+   "id": "k3-A",
+   "book": "k3",
+   "label": "3호 개정안 A (권장) — 제목 유지, 부제만 교체",
+   "title": "Scissor Skills Activity Book for Kids Ages 3-5",
+   "subtitle": "Cut, Color & Paste: 47 One-Sided Cutting Practice Pages with 4 Skill Levels — Preschool Workbook, from First Snips to Paper Crafts",
+   "edition": 2,
+   "series_number": 1,
+   "front_cover_changed": false,
+   "previously_published_as": "Previously published as Scissor Skills Activity Book for Kids Ages 3-5 by Doking Press.",
+   "description_head": "Previously published as Scissor Skills Activity Book for Kids Ages 3-5 by Doking Press.\n\n✂️ Little hands, big skills — one happy page at a time.",
+   "keywords": [
+    "cutting practice for 4 year olds",
+    "cutting practice for preschoolers",
+    "cutting activities for toddlers",
+    "preschool scissor practice sheets",
+    "fine motor skills activities",
+    "kindergarten cutting workbook",
+    "single sided pages for preschoolers"
+   ],
+   "isbn": "ASSIGN_AT_D1_KDP_FREE_ISBN",
+   "source": "KDP_L3_상위8권_제목문법_및_개정안_2026-12-25.md §6-1 · KDP_3호_A안_새판_재출간_체크리스트_2026-12-25.md §1-2"
+  },
+  {
+   "id": "k3-B",
+   "book": "k3",
+   "label": "3호 개정안 B — Cut, Color & Paste를 제목으로 승격",
+   "title": "Scissor Skills Activity Book for Kids Ages 3-5: Cut, Color & Paste",
+   "subtitle": "47 One-Sided Cutting Practice Pages with 4 Skill Levels — Preschool Workbook, from First Snips to Paper Crafts",
+   "edition": 2,
+   "series_number": 1,
+   "front_cover_changed": true,
+   "previously_published_as": "Previously published as Scissor Skills Activity Book for Kids Ages 3-5 by Doking Press.",
+   "description_head": "Previously published as Scissor Skills Activity Book for Kids Ages 3-5 by Doking Press.\n\n✂️ Little hands, big skills — one happy page at a time.",
+   "keywords": [
+    "cutting practice for 4 year olds",
+    "cutting practice for preschoolers",
+    "cutting activities for toddlers",
+    "preschool scissor practice sheets",
+    "fine motor skills activities",
+    "kindergarten cutting workbook",
+    "single sided pages for preschoolers"
+   ],
+   "isbn": "ASSIGN_AT_D1_KDP_FREE_ISBN",
+   "source": "KDP_L3_상위8권_제목문법_및_개정안_2026-12-25.md §6-1 B안"
+  },
+  {
+   "id": "k7-A",
+   "book": "k7",
+   "label": "7호 개정안 A (권장) — 제목 유지, 부제에 Maze Activity Book 삽입",
+   "title": "Cut and Solve Mazes for Kids Ages 4-7",
+   "subtitle": "48 Cut-Out Maze Cards in 4 Skill Levels — Maze Activity Book, Cut the Card, Walk Your Runner from Start to Finish, Color the Path, Printed Card Backs",
+   "edition": 2,
+   "series_number": 3,
+   "front_cover_changed": false,
+   "previously_published_as": "Previously published as Cut and Solve Mazes for Kids Ages 4-7 by Doking Press.",
+   "description_head": "Previously published as Cut and Solve Mazes for Kids Ages 4-7 by Doking Press.\n\n<h4>Cut it out. Walk the path. Color it in.</h4>",
+   "keywords": [
+    "easy mazes for preschoolers",
+    "logic puzzles for kids ages 4-7",
+    "screen free activity book",
+    "kindergarten maze puzzles",
+    "travel activity book for kids",
+    "brain teaser book for kids",
+    "birthday gift for kids ages 4-7"
+   ],
+   "keyword_changes": {
+    "7": {
+     "from": "one sided activity pages",
+     "to": "birthday gift for kids ages 4-7",
+     "reason": "7호는 카드 앞뒤 인쇄(단면 아님)라 'one sided'가 실사양과 불일치하고, 3호 라이브 7번(`single sided pages for preschoolers`)·6호 부제(`One-Sided Pages`)와 같은 축이라 자매 잠식. 1호 백엔드의 gift 축(`gift for grandma`)과 같은 관행."
+    }
+   },
+   "isbn": "ASSIGN_AT_D1_KDP_FREE_ISBN",
+   "source": "KDP_L3_상위8권_제목문법_및_개정안_2026-12-25.md §6-2"
+  },
+  {
+   "id": "k7-B",
+   "book": "k7",
+   "label": "7호 개정안 B — 제목에 Maze Activity Book 통합",
+   "title": "Cut and Solve Mazes: Maze Activity Book for Kids Ages 4-7",
+   "subtitle": "48 Cut-Out Maze Cards in 4 Skill Levels — Cut the Card, Walk Your Runner from Start to Finish, Color the Path, Printed Card Backs",
+   "edition": 2,
+   "series_number": 3,
+   "front_cover_changed": true,
+   "previously_published_as": "Previously published as Cut and Solve Mazes for Kids Ages 4-7 by Doking Press.",
+   "description_head": "Previously published as Cut and Solve Mazes for Kids Ages 4-7 by Doking Press.\n\n<h4>Cut it out. Walk the path. Color it in.</h4>",
+   "keywords": [
+    "easy mazes for preschoolers",
+    "logic puzzles for kids ages 4-7",
+    "screen free activity book",
+    "kindergarten maze puzzles",
+    "travel activity book for kids",
+    "brain teaser book for kids",
+    "birthday gift for kids ages 4-7"
+   ],
+   "keyword_changes": {
+    "7": {
+     "from": "one sided activity pages",
+     "to": "birthday gift for kids ages 4-7",
+     "reason": "7호는 카드 앞뒤 인쇄(단면 아님)라 'one sided'가 실사양과 불일치하고, 3호 라이브 7번(`single sided pages for preschoolers`)·6호 부제(`One-Sided Pages`)와 같은 축이라 자매 잠식."
+    }
+   },
+   "isbn": "ASSIGN_AT_D1_KDP_FREE_ISBN",
+   "source": "KDP_L3_상위8권_제목문법_및_개정안_2026-12-25.md §6-2 B안"
+  }
+ ]
+}

@@ -1,0 +1,489 @@
+{
+ "ran_at": "2026-12-25T18:20:00+09:00",
+ "candidates_file": "kdp-project/configs/reprint_candidates_2026-12-25.json",
+ "summary": {
+  "total": 4,
+  "pass": 4,
+  "fail": 0
+ },
+ "candidates": [
+  {
+   "id": "k3-A",
+   "book": "k3",
+   "label": "3호 개정안 A (권장) — 제목 유지, 부제만 교체",
+   "title": "Scissor Skills Activity Book for Kids Ages 3-5",
+   "subtitle": "Cut, Color & Paste: 47 One-Sided Cutting Practice Pages with 4 Skill Levels — Preschool Workbook, from First Snips to Paper Crafts",
+   "rule_len": 177,
+   "pdf_len": 178,
+   "checks": [
+    {
+     "code": "C1",
+     "check": "제목+부제 ≤ 200 (KDP 콜론 1자)",
+     "ok": true,
+     "severity": "PASS",
+     "detail": "46+130+1 = 177자 (여유 23자)"
+    },
+    {
+     "code": "C1w",
+     "check": "199자 권장 여유",
+     "ok": true,
+     "severity": "PASS",
+     "detail": "177자 ≤ 199"
+    },
+    {
+     "code": "C2",
+     "check": "PDF 제목(T+\": \"+S) ≤ 200",
+     "ok": true,
+     "severity": "PASS",
+     "detail": "46+2+130 = 178자 (여유 22자)"
+    },
+    {
+     "code": "C3",
+     "check": "제목 유지 ↔ 앞표지 무변경 표시",
+     "ok": true,
+     "severity": "PASS",
+     "detail": "제목 동일·앞표지 무변경"
+    },
+    {
+     "code": "C4",
+     "check": "앞표지 실물 md5 = 라이브 표지",
+     "ok": true,
+     "severity": "PASS",
+     "detail": "cover.pdf md5 3fa1dfcb · 라이브 3fa1dfcb"
+    },
+    {
+     "code": "C4b",
+     "check": "새 ISBN 바코드 자리 clean",
+     "ok": true,
+     "severity": "PASS",
+     "detail": "barcode_zone: clean"
+    },
+    {
+     "code": "C5",
+     "check": "Previously published as 문구",
+     "ok": true,
+     "severity": "PASS",
+     "detail": "87자 · 기대 문구와 일치"
+    },
+    {
+     "code": "C5b",
+     "check": "설명 필드 맨 첫 줄",
+     "ok": true,
+     "severity": "PASS",
+     "detail": "첫 줄 87자 · 빈 줄 뒤 본문 있음"
+    },
+    {
+     "code": "C6",
+     "check": "Edition number ≥ 2",
+     "ok": true,
+     "severity": "PASS",
+     "detail": "edition=2"
+    },
+    {
+     "code": "C7",
+     "check": "시리즈 번호 유지",
+     "ok": true,
+     "severity": "PASS",
+     "detail": "후보 1 · 현행 1"
+    },
+    {
+     "code": "C8",
+     "check": "금지 문구 0",
+     "ok": true,
+     "severity": "PASS",
+     "detail": "0건"
+    },
+    {
+     "code": "C9",
+     "check": "사실 정합(수·연령·단면)",
+     "ok": true,
+     "severity": "PASS",
+     "detail": "숫자·연령·단면 표기 일치"
+    },
+    {
+     "code": "C10",
+     "check": "키워드 7칸·≤50자·중복/자매 0",
+     "ok": true,
+     "severity": "PASS",
+     "detail": "7칸 · 최장 35자"
+    },
+    {
+     "code": "C11",
+     "check": "ISBN",
+     "ok": true,
+     "severity": "PASS",
+     "detail": "ASSIGN_AT_D1_KDP_FREE_ISBN — D+1 KDP 무료 ISBN 발급 예약(새 번호 기록)"
+    }
+   ],
+   "pass": true
+  },
+  {
+   "id": "k3-B",
+   "book": "k3",
+   "label": "3호 개정안 B — Cut, Color & Paste를 제목으로 승격",
+   "title": "Scissor Skills Activity Book for Kids Ages 3-5: Cut, Color & Paste",
+   "subtitle": "47 One-Sided Cutting Practice Pages with 4 Skill Levels — Preschool Workbook, from First Snips to Paper Crafts",
+   "rule_len": 177,
+   "pdf_len": 178,
+   "checks": [
+    {
+     "code": "C1",
+     "check": "제목+부제 ≤ 200 (KDP 콜론 1자)",
+     "ok": true,
+     "severity": "PASS",
+     "detail": "66+110+1 = 177자 (여유 23자)"
+    },
+    {
+     "code": "C1w",
+     "check": "199자 권장 여유",
+     "ok": true,
+     "severity": "PASS",
+     "detail": "177자 ≤ 199"
+    },
+    {
+     "code": "C2",
+     "check": "PDF 제목(T+\": \"+S) ≤ 200",
+     "ok": true,
+     "severity": "PASS",
+     "detail": "66+2+110 = 178자 (여유 22자)"
+    },
+    {
+     "code": "C3",
+     "check": "제목 유지 ↔ 앞표지 무변경 표시",
+     "ok": true,
+     "severity": "PASS",
+     "detail": "제목 변경·표지 재제작 표시"
+    },
+    {
+     "code": "C5",
+     "check": "Previously published as 문구",
+     "ok": true,
+     "severity": "PASS",
+     "detail": "87자 · 기대 문구와 일치"
+    },
+    {
+     "code": "C5b",
+     "check": "설명 필드 맨 첫 줄",
+     "ok": true,
+     "severity": "PASS",
+     "detail": "첫 줄 87자 · 빈 줄 뒤 본문 있음"
+    },
+    {
+     "code": "C6",
+     "check": "Edition number ≥ 2",
+     "ok": true,
+     "severity": "PASS",
+     "detail": "edition=2"
+    },
+    {
+     "code": "C7",
+     "check": "시리즈 번호 유지",
+     "ok": true,
+     "severity": "PASS",
+     "detail": "후보 1 · 현행 1"
+    },
+    {
+     "code": "C8",
+     "check": "금지 문구 0",
+     "ok": true,
+     "severity": "PASS",
+     "detail": "0건"
+    },
+    {
+     "code": "C9",
+     "check": "사실 정합(수·연령·단면)",
+     "ok": true,
+     "severity": "PASS",
+     "detail": "숫자·연령·단면 표기 일치"
+    },
+    {
+     "code": "C10",
+     "check": "키워드 7칸·≤50자·중복/자매 0",
+     "ok": true,
+     "severity": "PASS",
+     "detail": "7칸 · 최장 35자"
+    },
+    {
+     "code": "C11",
+     "check": "ISBN",
+     "ok": true,
+     "severity": "PASS",
+     "detail": "ASSIGN_AT_D1_KDP_FREE_ISBN — D+1 KDP 무료 ISBN 발급 예약(새 번호 기록)"
+    }
+   ],
+   "pass": true
+  },
+  {
+   "id": "k7-A",
+   "book": "k7",
+   "label": "7호 개정안 A (권장) — 제목 유지, 부제에 Maze Activity Book 삽입",
+   "title": "Cut and Solve Mazes for Kids Ages 4-7",
+   "subtitle": "48 Cut-Out Maze Cards in 4 Skill Levels — Maze Activity Book, Cut the Card, Walk Your Runner from Start to Finish, Color the Path, Printed Card Backs",
+   "rule_len": 187,
+   "pdf_len": 188,
+   "checks": [
+    {
+     "code": "C1",
+     "check": "제목+부제 ≤ 200 (KDP 콜론 1자)",
+     "ok": true,
+     "severity": "PASS",
+     "detail": "37+149+1 = 187자 (여유 13자)"
+    },
+    {
+     "code": "C1w",
+     "check": "199자 권장 여유",
+     "ok": true,
+     "severity": "PASS",
+     "detail": "187자 ≤ 199"
+    },
+    {
+     "code": "C2",
+     "check": "PDF 제목(T+\": \"+S) ≤ 200",
+     "ok": true,
+     "severity": "PASS",
+     "detail": "37+2+149 = 188자 (여유 12자)"
+    },
+    {
+     "code": "C3",
+     "check": "제목 유지 ↔ 앞표지 무변경 표시",
+     "ok": true,
+     "severity": "PASS",
+     "detail": "제목 동일·앞표지 무변경"
+    },
+    {
+     "code": "C4",
+     "check": "앞표지 실물 md5 = 라이브 표지",
+     "ok": true,
+     "severity": "PASS",
+     "detail": "cover.pdf md5 ca65bd65 · 라이브 ca65bd65"
+    },
+    {
+     "code": "C4b",
+     "check": "새 ISBN 바코드 자리 clean",
+     "ok": true,
+     "severity": "PASS",
+     "detail": "barcode_zone: clean"
+    },
+    {
+     "code": "C5",
+     "check": "Previously published as 문구",
+     "ok": true,
+     "severity": "PASS",
+     "detail": "78자 · 기대 문구와 일치"
+    },
+    {
+     "code": "C5b",
+     "check": "설명 필드 맨 첫 줄",
+     "ok": true,
+     "severity": "PASS",
+     "detail": "첫 줄 78자 · 빈 줄 뒤 본문 있음"
+    },
+    {
+     "code": "C6",
+     "check": "Edition number ≥ 2",
+     "ok": true,
+     "severity": "PASS",
+     "detail": "edition=2"
+    },
+    {
+     "code": "C7",
+     "check": "시리즈 번호 유지",
+     "ok": true,
+     "severity": "PASS",
+     "detail": "후보 3 · 현행 3"
+    },
+    {
+     "code": "C8",
+     "check": "금지 문구 0",
+     "ok": true,
+     "severity": "PASS",
+     "detail": "0건"
+    },
+    {
+     "code": "C9",
+     "check": "사실 정합(수·연령·단면)",
+     "ok": true,
+     "severity": "PASS",
+     "detail": "숫자·연령·단면 표기 일치"
+    },
+    {
+     "code": "C10",
+     "check": "키워드 7칸·≤50자·중복/자매 0",
+     "ok": true,
+     "severity": "PASS",
+     "detail": "7칸 · 최장 31자"
+    },
+    {
+     "code": "C11",
+     "check": "ISBN",
+     "ok": true,
+     "severity": "PASS",
+     "detail": "ASSIGN_AT_D1_KDP_FREE_ISBN — D+1 KDP 무료 ISBN 발급 예약(새 번호 기록)"
+    }
+   ],
+   "pass": true
+  },
+  {
+   "id": "k7-B",
+   "book": "k7",
+   "label": "7호 개정안 B — 제목에 Maze Activity Book 통합",
+   "title": "Cut and Solve Mazes: Maze Activity Book for Kids Ages 4-7",
+   "subtitle": "48 Cut-Out Maze Cards in 4 Skill Levels — Cut the Card, Walk Your Runner from Start to Finish, Color the Path, Printed Card Backs",
+   "rule_len": 187,
+   "pdf_len": 188,
+   "checks": [
+    {
+     "code": "C1",
+     "check": "제목+부제 ≤ 200 (KDP 콜론 1자)",
+     "ok": true,
+     "severity": "PASS",
+     "detail": "57+129+1 = 187자 (여유 13자)"
+    },
+    {
+     "code": "C1w",
+     "check": "199자 권장 여유",
+     "ok": true,
+     "severity": "PASS",
+     "detail": "187자 ≤ 199"
+    },
+    {
+     "code": "C2",
+     "check": "PDF 제목(T+\": \"+S) ≤ 200",
+     "ok": true,
+     "severity": "PASS",
+     "detail": "57+2+129 = 188자 (여유 12자)"
+    },
+    {
+     "code": "C3",
+     "check": "제목 유지 ↔ 앞표지 무변경 표시",
+     "ok": true,
+     "severity": "PASS",
+     "detail": "제목 변경·표지 재제작 표시"
+    },
+    {
+     "code": "C5",
+     "check": "Previously published as 문구",
+     "ok": true,
+     "severity": "PASS",
+     "detail": "78자 · 기대 문구와 일치"
+    },
+    {
+     "code": "C5b",
+     "check": "설명 필드 맨 첫 줄",
+     "ok": true,
+     "severity": "PASS",
+     "detail": "첫 줄 78자 · 빈 줄 뒤 본문 있음"
+    },
+    {
+     "code": "C6",
+     "check": "Edition number ≥ 2",
+     "ok": true,
+     "severity": "PASS",
+     "detail": "edition=2"
+    },
+    {
+     "code": "C7",
+     "check": "시리즈 번호 유지",
+     "ok": true,
+     "severity": "PASS",
+     "detail": "후보 3 · 현행 3"
+    },
+    {
+     "code": "C8",
+     "check": "금지 문구 0",
+     "ok": true,
+     "severity": "PASS",
+     "detail": "0건"
+    },
+    {
+     "code": "C9",
+     "check": "사실 정합(수·연령·단면)",
+     "ok": true,
+     "severity": "PASS",
+     "detail": "숫자·연령·단면 표기 일치"
+    },
+    {
+     "code": "C10",
+     "check": "키워드 7칸·≤50자·중복/자매 0",
+     "ok": true,
+     "severity": "PASS",
+     "detail": "7칸 · 최장 31자"
+    },
+    {
+     "code": "C11",
+     "check": "ISBN",
+     "ok": true,
+     "severity": "PASS",
+     "detail": "ASSIGN_AT_D1_KDP_FREE_ISBN — D+1 KDP 무료 ISBN 발급 예약(새 번호 기록)"
+    }
+   ],
+   "pass": true
+  }
+ ],
+ "live": [
+  {
+   "id": "k1",
+   "label": "1호 워드서치",
+   "title_len": 35,
+   "subtitle_len": 48,
+   "rule_len": 84,
+   "pdf_len": 85,
+   "keywords": 7,
+   "keyword_max": 34,
+   "notes": [],
+   "kw_fail": []
+  },
+  {
+   "id": "k3",
+   "label": "3호 가위놀이 (Book #1)",
+   "title_len": 46,
+   "subtitle_len": 103,
+   "rule_len": 150,
+   "pdf_len": 151,
+   "keywords": 7,
+   "keyword_max": 35,
+   "notes": [
+    "⚠ 단면 책인데 제목·부제에 one-sided 표기 없음"
+   ],
+   "kw_fail": []
+  },
+  {
+   "id": "k6",
+   "label": "2권 컷&페이스트 (Book #2)",
+   "title_len": 45,
+   "subtitle_len": 133,
+   "rule_len": 179,
+   "pdf_len": 180,
+   "keywords": 7,
+   "keyword_max": 38,
+   "notes": [],
+   "kw_fail": []
+  },
+  {
+   "id": "k7",
+   "label": "7호 미로 (Book #3)",
+   "title_len": 37,
+   "subtitle_len": 133,
+   "rule_len": 171,
+   "pdf_len": 172,
+   "keywords": 7,
+   "keyword_max": 31,
+   "notes": [
+    "⚠ one-sided 키워드(카드 앞뒤 인쇄 책): ['one sided activity pages']"
+   ],
+   "kw_fail": []
+  },
+  {
+   "id": "k4",
+   "label": "4호 카쿠로",
+   "title_len": 24,
+   "subtitle_len": 66,
+   "rule_len": 91,
+   "pdf_len": 92,
+   "keywords": 7,
+   "keyword_max": 34,
+   "notes": [],
+   "kw_fail": []
+  }
+ ]
+}

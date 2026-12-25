@@ -1,0 +1,73 @@
+
+== k3-A · 3호 개정안 A (권장) — 제목 유지, 부제만 교체 — PASS
+   제목 46자 · 부제 130자 · 합계 177자(KDP 콜론 1) / 178자(": ")
+   [PASS] C1  제목+부제 ≤ 200 (KDP 콜론 1자)        46+130+1 = 177자 (여유 23자)
+   [PASS] C1w 199자 권장 여유                     177자 ≤ 199
+   [PASS] C2  PDF 제목(T+": "+S) ≤ 200         46+2+130 = 178자 (여유 22자)
+   [PASS] C3  제목 유지 ↔ 앞표지 무변경 표시             제목 동일·앞표지 무변경
+   [PASS] C4  앞표지 실물 md5 = 라이브 표지            cover.pdf md5 3fa1dfcb · 라이브 3fa1dfcb
+   [PASS] C4b 새 ISBN 바코드 자리 clean            barcode_zone: clean
+   [PASS] C5  Previously published as 문구     87자 · 기대 문구와 일치
+   [PASS] C5b 설명 필드 맨 첫 줄                    첫 줄 87자 · 빈 줄 뒤 본문 있음
+   [PASS] C6  Edition number ≥ 2             edition=2
+   [PASS] C7  시리즈 번호 유지                      후보 1 · 현행 1
+   [PASS] C8  금지 문구 0                        0건
+   [PASS] C9  사실 정합(수·연령·단면)                 숫자·연령·단면 표기 일치
+   [PASS] C10 키워드 7칸·≤50자·중복/자매 0            7칸 · 최장 35자
+   [PASS] C11 ISBN                           ASSIGN_AT_D1_KDP_FREE_ISBN — D+1 KDP 무료 ISBN 발급 예약(새 번호 기록)
+
+== k3-B · 3호 개정안 B — Cut, Color & Paste를 제목으로 승격 — PASS
+   제목 66자 · 부제 110자 · 합계 177자(KDP 콜론 1) / 178자(": ")
+   [PASS] C1  제목+부제 ≤ 200 (KDP 콜론 1자)        66+110+1 = 177자 (여유 23자)
+   [PASS] C1w 199자 권장 여유                     177자 ≤ 199
+   [PASS] C2  PDF 제목(T+": "+S) ≤ 200         66+2+110 = 178자 (여유 22자)
+   [PASS] C3  제목 유지 ↔ 앞표지 무변경 표시             제목 변경·표지 재제작 표시
+   [PASS] C5  Previously published as 문구     87자 · 기대 문구와 일치
+   [PASS] C5b 설명 필드 맨 첫 줄                    첫 줄 87자 · 빈 줄 뒤 본문 있음
+   [PASS] C6  Edition number ≥ 2             edition=2
+   [PASS] C7  시리즈 번호 유지                      후보 1 · 현행 1
+   [PASS] C8  금지 문구 0                        0건
+   [PASS] C9  사실 정합(수·연령·단면)                 숫자·연령·단면 표기 일치
+   [PASS] C10 키워드 7칸·≤50자·중복/자매 0            7칸 · 최장 35자
+   [PASS] C11 ISBN                           ASSIGN_AT_D1_KDP_FREE_ISBN — D+1 KDP 무료 ISBN 발급 예약(새 번호 기록)
+
+== k7-A · 7호 개정안 A (권장) — 제목 유지, 부제에 Maze Activity Book 삽입 — PASS
+   제목 37자 · 부제 149자 · 합계 187자(KDP 콜론 1) / 188자(": ")
+   [PASS] C1  제목+부제 ≤ 200 (KDP 콜론 1자)        37+149+1 = 187자 (여유 13자)
+   [PASS] C1w 199자 권장 여유                     187자 ≤ 199
+   [PASS] C2  PDF 제목(T+": "+S) ≤ 200         37+2+149 = 188자 (여유 12자)
+   [PASS] C3  제목 유지 ↔ 앞표지 무변경 표시             제목 동일·앞표지 무변경
+   [PASS] C4  앞표지 실물 md5 = 라이브 표지            cover.pdf md5 ca65bd65 · 라이브 ca65bd65
+   [PASS] C4b 새 ISBN 바코드 자리 clean            barcode_zone: clean
+   [PASS] C5  Previously published as 문구     78자 · 기대 문구와 일치
+   [PASS] C5b 설명 필드 맨 첫 줄                    첫 줄 78자 · 빈 줄 뒤 본문 있음
+   [PASS] C6  Edition number ≥ 2             edition=2
+   [PASS] C7  시리즈 번호 유지                      후보 3 · 현행 3
+   [PASS] C8  금지 문구 0                        0건
+   [PASS] C9  사실 정합(수·연령·단면)                 숫자·연령·단면 표기 일치
+   [PASS] C10 키워드 7칸·≤50자·중복/자매 0            7칸 · 최장 31자
+   [PASS] C11 ISBN                           ASSIGN_AT_D1_KDP_FREE_ISBN — D+1 KDP 무료 ISBN 발급 예약(새 번호 기록)
+
+== k7-B · 7호 개정안 B — 제목에 Maze Activity Book 통합 — PASS
+   제목 57자 · 부제 129자 · 합계 187자(KDP 콜론 1) / 188자(": ")
+   [PASS] C1  제목+부제 ≤ 200 (KDP 콜론 1자)        57+129+1 = 187자 (여유 13자)
+   [PASS] C1w 199자 권장 여유                     187자 ≤ 199
+   [PASS] C2  PDF 제목(T+": "+S) ≤ 200         57+2+129 = 188자 (여유 12자)
+   [PASS] C3  제목 유지 ↔ 앞표지 무변경 표시             제목 변경·표지 재제작 표시
+   [PASS] C5  Previously published as 문구     78자 · 기대 문구와 일치
+   [PASS] C5b 설명 필드 맨 첫 줄                    첫 줄 78자 · 빈 줄 뒤 본문 있음
+   [PASS] C6  Edition number ≥ 2             edition=2
+   [PASS] C7  시리즈 번호 유지                      후보 3 · 현행 3
+   [PASS] C8  금지 문구 0                        0건
+   [PASS] C9  사실 정합(수·연령·단면)                 숫자·연령·단면 표기 일치
+   [PASS] C10 키워드 7칸·≤50자·중복/자매 0            7칸 · 최장 31자
+   [PASS] C11 ISBN                           ASSIGN_AT_D1_KDP_FREE_ISBN — D+1 KDP 무료 ISBN 발급 예약(새 번호 기록)
+
+== 현행 라이브 5권 점검
+   1호 워드서치                제목+부제  84자 · 키워드 7칸(최장 34자)
+   3호 가위놀이 (Book #1)      제목+부제 150자 · 키워드 7칸(최장 35자) · ⚠ 단면 책인데 제목·부제에 one-sided 표기 없음
+   2권 컷&페이스트 (Book #2)    제목+부제 179자 · 키워드 7칸(최장 38자)
+   7호 미로 (Book #3)        제목+부제 171자 · 키워드 7칸(최장 31자) · ⚠ one-sided 키워드(카드 앞뒤 인쇄 책): ['one sided activity pages']
+   4호 카쿠로                 제목+부제  91자 · 키워드 7칸(최장 34자)
+
+총 후보 4건 · 통과 4 · 위반 0

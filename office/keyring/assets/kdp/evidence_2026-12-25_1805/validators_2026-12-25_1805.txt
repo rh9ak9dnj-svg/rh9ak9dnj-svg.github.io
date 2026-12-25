@@ -1,0 +1,44 @@
+== validators 2026-12-25 18:1x~18:3x KST (read-only)
+-- kakuro unittest
+----------------------------------------------------------------------
+Ran 31 tests in 1.156s
+
+OK
+-- scissor unittest
+----------------------------------------------------------------------
+Ran 64 tests in 2.869s
+
+OK
+-- pipeline unittest (1호)
+----------------------------------------------------------------------
+Ran 45 tests in 35.032s
+
+OK
+-- kakuro validate
+  interior·cover·overlap·claims = 모두 True, [] (exit 0 · 18:10 실행)
+-- scissor validate
+/workspace/kdp-project/scissor-skills/build/validation.md
+OK
+ ~ SPINE: 7.9pt meets the KDP 7pt rule but is under the ~9pt needed once a 0.5 mm wrap shift is allowed for -> spine left without text on purpose
+-- cutpaste validate
+/workspace/kdp-project/cut-and-paste/build/validation.md
+OK
+-- mazes validate
+/workspace/kdp-project/cut-solve-mazes/build/validation.md
+OK
+-- aplus_band_check
+
+총 10개 · 통과 10 · 위반 0 · 한계 60.0%
+보관본 11개는 기본 제외(측정 대상 아님) — 필요하면 --include-archive
+-- aplus_chart_spec --check
+OK
+-- backmatter_check
+[PASS] 3권 미로 개정판 샘플           107쪽 · 리뷰 요청 쪽 107    · If your child enjoyed this book, an honest review on Amazon helps other
+[PASS] 4호 카쿠로 개정판 샘플          147쪽 · 리뷰 요청 쪽 147    · If this book gave you a good hour or two, an honest review on Amazon
+
+총 10권 · 통과 10 · 위반 0 · 혼재 경고 3
+-- kdp_title_len (신규 12-25 가드 · validation.json)
+3호: {'kdp_rule_colon1': 150, 'pdf_title_with_sep': 151, 'limit': 200} · ok=True issues=[]
+2권: {'kdp_rule_colon1': 179, 'pdf_title_with_sep': 180, 'limit': 200} · ok=True issues=[]
+3권: {'kdp_rule_colon1': 171, 'pdf_title_with_sep': 172, 'limit': 200} · ok=True issues=[]
+-- etsy verify (별도 파일 etsy_verify_result_2026-12-25.*): 총 2장 · 검사 46개 · 위반 0개 exit 0
