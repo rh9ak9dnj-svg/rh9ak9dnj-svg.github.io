@@ -2,7 +2,7 @@
  "schema": 1,
  "kind": "completed-archive",
  "id": "doking1",
- "note": "카드 상한(12건) 때문에 12-15 18:30 검수에서 내린 기록. 카드에서 지워도 근거는 남긴다. 12-16 12:13 검수 시 상한 초과분 2건 추가 이관. 12-18 T-274 완료 기록 추가 시 상한(12건)으로 12-15 18:30 건 이관. 12-19 2일 주기 업데이트에서 completed 1건·improve 1건 추가 이관(상한 유지). 12-24 18:30 검수에서 T-337·검수 완료 기록 추가로 12-21 09:59 건·12-21 12:13 건 이관.",
+ "note": "카드 상한(12건) 때문에 12-15 18:30 검수에서 내린 기록. 카드에서 지워도 근거는 남긴다. 12-16 12:13 검수 시 상한 초과분 2건 추가 이관. 12-18 T-274 완료 기록 추가 시 상한(12건)으로 12-15 18:30 건 이관. 12-19 2일 주기 업데이트에서 completed 1건·improve 1건 추가 이관(상한 유지). 12-24 18:30 검수에서 T-337·검수 완료 기록 추가로 12-21 09:59 건·12-21 12:13 건 이관. 12-25 2일 주기 업데이트에서 T-341 완료 기록 추가로 상한(12건) 초과분 1건 이관.",
  "items": [
   {
    "at": "12-13 18:45",
@@ -90,6 +90,23 @@
     "data:office/keyring/assets/wonback/indexing-perf-2026-12-21.md",
     "data:office/keyring/assets/qa-1221/tistory-404-audit-1221.json",
     "drive:1G41uiZ-G_OufHjnjULZuygewco2xjaxw"
+   ]
+  },
+  {
+   "at": "12-21 18:41",
+   "title": "12-21 18:30 검수 — 시작 4/4·완료 3/4(도킹1·도킹2·도킹3)·미이행 1(도킹4 T-311 12-23 대기 in_progress)·무응답 0·401 0, 실물 28건(통과 26·조건부 1·주의 1), 지시 4건(T-316~T-319)+T-311→T-320 재발급, mailfeed 8건, R-2026-12-22-1000 발행",
+   "note": "R-2026-12-21-1600: 도킹1 T-308·T-312 완료 — DhM0Y-nEnqJ 3시간 지표 조회 32·조회한 사람 21·프로필 방문 0·좋아요 1·답글 2(12-18 A안 9·8·0 대비 조회 3.6배·프로필 0), 리틀리 7일 37뷰·0클릭(15:18 35→+2), 카드 72/40/34/30/26px→375px 25.0/13.9/11.8/10.4/9.0·5.03:1 §6 충족, 프로필 0 가설·후보 notes.md. 도킹2 T-313 통과(Drive 48h 5,932B md5 c9eff0b7 · Notion 검색 캡처 'Freelancer Cash Flow OS' 3위 US$17 · eb9ef8c retainer-floor CTA 4종·30일 환불·비구독·guide dateModified 12-21·sitemap 12-21 · 2호 waiting·progress 경고 해소 · 검로드 148·체크아웃 15/0 VAT 10% ₩61,110·크티 452는 자기보고). 도킹3 T-314 통과(guide 라이브 md5 2d2d556d=저장소 · canonical·robots 정상·H1 The retainer floor·description 185·dateModified 12-21·FAQPage 0·외부링크 9·인바운드 /retainer-floor/ 2개뿐 · GSC 캡처 색인 6·미색인 1·26.12.18·크롤 12.19 · 노출 0 원인 분석·경쟁 3곳 비교표 · 60b8cea eb9ef8c 반영 정정). 도킹4 T-315+48h 통과(34ffbf2 bytes 15,844→19,971 · 252eab8 보고서 15,507B md5 120c8172=Drive · 증거 18/18 md5 · delivered 20/20 바이트 · backmatter_check 7/7 · Etsy 46/46+failcase exit 2 · CF 초안 r4676240120882769205 DRAFT 18:15 · Amazon 1·2쪽 0건·경쟁 $3.99·4.9K · OGQ 0/1/0/0 · T-311 in_progress 12-23 → T-320 재발급). Gmail 신규 업무 메일 0(CF 초안 DRAFT 1) · 네이버 도메인 0. mailfeed 8건(18:45). 열린 결재 18건(pa31 CF 메일·pa32 백매터 개정판 신규·중복 0·0원·권장). data.json 재합침(pendingApprovals 18), check_all 0/0, check_data 0. 리틀리 36% 배지 재발 주의.",
+   "evidence": [
+    "data:office/report/R-2026-12-21-1600.json",
+    "data:office/keyring/meetings/2026-12-21-review-1830.md",
+    "url:https://www.threads.com/@doking.note/post/DhM0Y-nEnqJ",
+    "url:https://litt.ly/dokingnote",
+    "url:https://rh9ak9dnj-svg.github.io/retainer-floor/guide/",
+    "url:https://rh9ak9dnj-svg.github.io/retainer-floor/",
+    "data:office/keyring/assets/qa-1221/threads-1221-post-insights-3h-2026-12-21-1834.png",
+    "data:office/keyring/assets/qa-1221/littly-1221-report-7d-2026-12-21-1837.png",
+    "data:office/keyring/assets/wonback/t314-analysis-2026-12-21.md",
+    "drive:1JzbS00E7yMOOdZzHsDJxbiTl8OrpGqdC"
    ]
   }
  ],
