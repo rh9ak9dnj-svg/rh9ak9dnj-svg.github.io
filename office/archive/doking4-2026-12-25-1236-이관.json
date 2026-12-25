@@ -1,0 +1,56 @@
+{
+ "schema": 1,
+ "kind": "agent-archive",
+ "agent": "doking4",
+ "movedAt": "2026-12-25T12:36:00+09:00",
+ "note": "12-25 T-348 회차 갱신 때 completed 상한(12)·delivered 상한(20)을 넘은 항목을 원문 그대로 옮겨 두었다. completed 1건, delivered 6건. 화면은 읽지 않는다.",
+ "completed": [
+  {
+   "at": "12-20 12:18",
+   "title": "T-307② 완료 — delivered[] 누락 1건(kdp_dashboard_2026-12-20.png) 보완, 가장 오래된 1건(ogq_review_2026-12-19.png) archive 이관",
+   "note": "delivered[] 20건 상한: `evidence_2026-12-20/kdp_dashboard_2026-12-20.png`(53,985B·Drive `1uDhswn1RmsptYHlHAytI4y4X8-HmsvRj`·md5 17e21ec0…)를 12-20 10:14 묶음으로 등재하고 가장 오래된 1건 `ogq_review_2026-12-19.png`(98,433B·`1nDmdugDtlV2WLAx7lTOBb6ldlJGgGfQm`)을 `office/archive/doking4-2026-12-20-1215-이관.json`으로 원문 이관(20건 유지).",
+   "evidence": [
+    "drive:1uDhswn1RmsptYHlHAytI4y4X8-HmsvRj",
+    "data:office/archive/doking4-2026-12-20-1215-이관.json"
+   ]
+  }
+ ],
+ "delivered": [
+  {
+   "at": "12-24 10:28",
+   "drive": "KDP_3호_12-24_게이트_실측판정_2026-12-24.md",
+   "bytes": 22753,
+   "id": "1Q1RbjacNf3gmTVGDTPfyVupgvaMBm9Dx"
+  },
+  {
+   "at": "12-24 12:34",
+   "drive": "evidence_2026-12-24_1225/a100_mail_check_2026-12-24_1225.txt",
+   "bytes": 913,
+   "id": "1O3Sxqmozg3W-Acoyj5_qP_kqfkh9BwIN"
+  },
+  {
+   "at": "12-24 12:34",
+   "drive": "evidence_2026-12-24_1225/amazon_3ho_checkpoint_2026-12-24_1225.png",
+   "bytes": 80268,
+   "id": "15DT6WUi0AzztE33de1EaiiRZ03DCDcv0"
+  },
+  {
+   "at": "12-24 12:34",
+   "drive": "evidence_2026-12-24_1225/amazon_L3_p2_2026-12-24_1225.png",
+   "bytes": 415454,
+   "id": "1JpQWuKd3miPXwpDNvOlmxDRv79iOeGs3"
+  },
+  {
+   "at": "12-24 12:34",
+   "drive": "evidence_2026-12-24_1225/amazon_L3_p1_2026-12-24_1225.png",
+   "bytes": 380033,
+   "id": "1v3PCElo8-c200Vc2LxMw__7yLZPbq9x2"
+  },
+  {
+   "at": "12-24 12:34",
+   "drive": "KDP_3호_카테고리_고객지원_문의초안_2026-12-24.md",
+   "bytes": 14514,
+   "id": "1VI2A8MAsSXcNdicW7BXBLAQdUu2Xd4mD"
+  }
+ ]
+}
