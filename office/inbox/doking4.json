@@ -2,8 +2,8 @@
  "schema": 1,
  "id": "doking4",
  "name": "도킹4",
- "round": "R-2026-12-25-1000",
- "issuedAt": "2026-12-24T18:46:22+09:00",
+ "round": "R-2026-12-25-1600",
+ "issuedAt": "2026-12-25T12:18:24+09:00",
  "from": "도킹1",
  "items": [
   {
@@ -11,7 +11,7 @@
    "kind": "rule",
    "title": "회차 시작 확인 — office/agents/doking4.json",
    "body": "round_sync.py 로 인박스를 확인하고 beat·ack 를 남긴 뒤 작업한다.",
-   "due": "11:00",
+   "due": "17:00",
    "state": "open"
   },
   {
@@ -69,11 +69,20 @@
    "origin": "rq-doking4-pa33"
   },
   {
-   "id": "T-344",
+   "id": "Q-07",
+   "kind": "request",
+   "title": "KDP 3호·7호 제목·부제 개정(새 판 재출간) 여부 승인 — 0원 · 발행 0",
+   "body": "KDP 페이퍼백 제목·부제는 최초 발행 72시간 뒤 잠겨 새 판(새 ASIN·ISBN·표지·표제지) 재출간으로만 변경됩니다. 12-24 L3 유기 상위 8권 제목 문법과 대조한 개정안 초안: ① 3호 B0HTZ9P3NM — 제목 유지 + 부제 `Cut, Color & Paste: 47 One-Sided Cutting Practice Pages with 4 Skill Levels — Preschool Workbook, from ",
+   "due": "12-30",
+   "state": "open",
+   "origin": "rq-doking4-pa34"
+  },
+  {
+   "id": "T-348",
    "kind": "task",
-   "title": "T-340 후속 — 12-25 상세 1건만 먼저 재측정(2회 연속 blocked면 중단) + 경쟁 8권 제목 문법 비교로 3호·7호 제목/부제 개정안(초안·발행 0) + 작성 시각 표기 정정",
-   "body": "① 12-25 10:00 재측정은 상세 1건만 먼저(검색 0): /dp/B0HTZ9P3NM 1회 로드 → 통과하면 7호·1호·4호·6호 상세 각 1회. checkpoint가 또 뜨면 클릭·우회·재시도 0·즉시 중단, 2회 연속 blocked면 이 프로필로는 재측정 중단으로 기록하고 pa33 승인 대기로 전환. ② 돈·품질 개선 1개(0원·발행 0): 12-24 L3 1·2쪽 캡처의 유기 상위 8권 제목을 전수해 반복되는 제목 문법(연령 범위·쪽수·'one side/one-sided'·outline·단일면 등)을 표로 정리하고, 우리 5권(특히 3호 B0HTZ9P3NM·7호 B0HVWBVF1F) 제목·부제와 대조한 개정안 초안을 Drive 검수함에 — 저장·Publish 0, 대표님 승인 대기(새 결재 id). ③ 작성 시각 표기 정정: T-340 문서 머리의 작성 시각이 실제 파일 생성(12:29 KST)·커밋(12:30:23)보다 늦은 12:35·12:40으로 적혀 있다 — 앞으로는 실제 시각으로 적는다. ④ pa29~pa33·pa07 승인 전 저장·Publish·발송 0·결재 6건 blocked 유지.",
-   "due": "12-25 11:00",
+   "title": "6호 상세 1회만 재측정 + pa34 새 판 재출간 실행 체크리스트 + Etsy 샵 0 진전 확인",
+   "body": "① 상세 재측정은 6호 B0HV3MCJX5 1회만(검색 0): 통과하면 6호 상세 값(가격·쪽수·리뷰·BSR·A+) 기록, checkpoint가 다시 뜨면 클릭·우회 0 즉시 중단(2회 연속 blocked → 이 프로필 재측정 중단 조건 충족). ② 돈·품질 개선 1개(0원·제작 0): rq-doking4-pa34 3호 A안(부제만 교체, 앞표지 무변경) 실행 시 필요한 것 — 새 ISBN 바코드·뒤표지·표제지·판권 빌드 목록, 'Previously published as …' 첫 줄, 시리즈 Book #1 연결, 구 ASIN Unpublish 순서, 재심사 3~4주 일정표를 체크리스트 1장으로 Drive 검수함에(KDP 72h 잠금·200자 규칙 재확인). ③ Etsy 샵 개설 진전 0 — 12-25 시점 마지막 확인일과 막힌 단계(본인 인증·판매자 정보·결제)를 확인 가능한 범위에서 1줄 갱신, 계정 생성·제출 0. ④ pa07·pa29~pa34 승인 전 저장·Publish·발송 0·결재 7건 blocked 유지.",
+   "due": "17:00",
    "state": "open"
   }
  ]

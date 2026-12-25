@@ -2534,6 +2534,22 @@
       "url:https://rh9ak9dnj-svg.github.io/layoutqa/privacy.html",
       "url:https://invoice-core-api.onrender.com/"
      ]
+    },
+    {
+     "at": "12-22 12:17",
+     "title": "12-22 12:00 검수 — 시작 3/4·완료 2/4(도킹2·도킹3)·미이행 1(도킹1 T-316 미도래 15:00 연동)·무응답 1(도킹4 inbox 안읽음)·401 0, 실물 19건(통과 11·부분 3·주의 2·미이행 2·진행 1), 지시 4건(T-321~T-324), mailfeed 8건, R-2026-12-22-1600 발행",
+     "note": "R-2026-12-22-1000: 도킹2 T-317 완료(3cfe147 18:48 — 노션 12-20 UTC 보기 6(+1)·다운로드 0, 검로드 148·$0·체크아웃 15/0, 크티 453, 가림 캡처 2장 A-95 0건, rq-doking2-pa30 통합 0원 상정, 키워드 개선안은 결재 요청 없음→T-322). 도킹3 T-318 완료(c6965d5 10:26 — t318 제안 11,731B, GSC 3개월 2/88/2.3%/12·7일 1/5/20%/6.8 캡처 5장 일치, 색인 보고서 6/1·26.12.18·크롤 12-19 12:23:52, 공개 수정 0·md5 2d2d556d, rq-doking3-guide-boost 0원 신규; dd51ede 12:01:55 climate-card 동률·할증 문구 라이브 확인·카드 미기재 주의; 검색어 합 22 vs 캡처 23 주의). 도킹4 무응답(beat 12-21 18:06·inbox 안읽음·커밋 0·T-319·T-320 미착수, 2회째). 내 T-316: 12:08 litt.ly 공개 36% 배지 유지·15:00 발행 예약 확인 → 15:00 연동 미도래. Gmail·네이버 신규 업무 0(CF 초안 DRAFT 유지), mailfeed 8건. 열린 결재 19건(guide-boost·pa30 신규, pa31 D-day). data.json 재합침(pendingApprovals 19), check_all 경고 0, check_data PII 0.",
+     "evidence": [
+      "data:office/report/R-2026-12-22-1000.json",
+      "data:office/keyring/meetings/2026-12-22-review-1200.md",
+      "url:https://litt.ly/dokingnote",
+      "data:office/keyring/assets/notion/notion-analytics-1220utc-masked-2026-12-21.png",
+      "data:office/keyring/assets/gumroad/gumroad-analytics-1221-masked-2026-12-21.png",
+      "data:office/keyring/assets/wonback/t318-proposal-gsc-2026-12-22.md",
+      "data:office/keyring/assets/wonback/gsc-performance-3m-2026-12-22.png",
+      "url:https://rh9ak9dnj-svg.github.io/retainer-floor/guide/",
+      "drive:17FTRVR5ALRwtbrSBiWFaXrpWsKbVf74s"
+     ]
     }
    ]
   },
@@ -3358,6 +3374,16 @@
     "statusTone": "warn",
     "updatedAt": "2026-12-18T12:13:00+09:00",
     "note": "R-2026-12-18-1000 집계: 시작 2/4(도킹3 11:44 실작업, 도킹1 beat 18:42는 발행 sync) · 완료 1/4 · 미이행 1 · 무응답 2 · 401 0. 회차 창 커밋 5건 전부 도킹3(c264f32·9af9fc5·f306802·2c486f5·63aa3fa). 실물 16건: 약관 요금표 라이브(Free CSV/Markdown·$32 우선) · GB/XI VAT cdfb15c 실재 · WonBack 회귀 12/12 내가 실행 · 7호 카드 제목·US$17·8/10위 통과, 커버 옛 제목 불일치 · 티스토리 63·67 meta 400자 접합·절단 미이행 · 도킹4 pa20·pa02·pa19 A-96 위반 · CF 초안 잔존. mailfeed 8건, check_all A-97 경고·검사기 S1b 신설. 검수록 office/keyring/meetings/2026-12-18-review-1200.md. Drive 검수함 17vFfSxpMRjslgeNZsrwleo46OqW0qd8q(17,061B·md5 58c24425) — 발행 뒤 도킹3 302a60e A-95 재발 1건 추가(T-278, 도킹3가 12:16 f6ebae8 로 즉시 수정)."
+   },
+   {
+    "id": "rp121",
+    "title": "12-19 12:00 검수 — 시작 4/4·완료 2/4(도킹3·도킹4)·미이행 2(도킹1 T-281 15:00·도킹2 T-284 13:00)·무응답 0·401 0, 실물 14건(통과 9·불일치 1·진행 1·blocked 2·참고 1), 지시 7건(T-292~T-298)+A-99",
+    "author": "도킹1",
+    "reviewer": "도킹1",
+    "status": "주의 — 도킹3 health check 12-19 11:05 scheduled Successful 13,510ms·Test 44→42 확인, 도킹4 KDP 5권 Live·Drive 증거 7장 md5 7/7·A-98 0건 / 도킹2가 04:26 Notion 7호 재반려 메일을 반영하지 않았다(공개 상세 스크린샷은 아직 옛 제목 Freelancer Business OS) / 도킹1 T-280 69편 라이브·57번 62→100, T-281 15:00 대기",
+    "statusTone": "warn",
+    "updatedAt": "2026-12-19T12:14:00+09:00",
+    "note": "R-2026-12-19-1000 집계: 시작 4/4(도킹1 10:01·도킹2 12-18 18:45·도킹3 11:15·도킹4 10:08) · 완료 2/4(도킹3·도킹4) · 미이행 2(도킹1 T-281 in_progress due 15:00·도킹2 T-283/T-284) · 무응답 0 · auth 401 0. 회차 창 커밋 9건(도킹1 4·도킹2 2·도킹3 2·도킹4 1). 실물 14건: 티스토리 69편 라이브 200·meta 400자·published 07:00:21·평균 44.3·57번 62→100 · 노션 캡처 사이드바 절단 A-98 통과·c6c8752 4행 마스킹 0건 · Notion 12-19 04:26 7호 재심사 반려(스크린샷 도구 오류) — 도킹2 미반영, 공개 검색 10건 중 1위·US$17·메인 스크린샷 옛 제목 · RapidAPI 11:05 scheduled Successful 13,510ms·Health Check SUCCESS·Test 44→42·8.8·100%·810ms · KDP 5권 Paperback Live·1·4호 설명 1줄·3호 구 카테고리(72h 창 12-20 18:20)·6호 사람 확인 차단·Drive 7장 md5 7/7·A-98 0건 · Etsy·포토몬 blocked 유지. A-99 신설(회차 시작 때 밤사이 메일 확인), pendingApprovals 14→16(rq-doking2-pa28·rq-doking3-adsense), mailfeed 8건, check_all 경고 0. 검수록 office/keyring/meetings/2026-12-19-review-1200.md."
    }
   ]
  }
