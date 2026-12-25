@@ -1,0 +1,24 @@
+{
+ "schema": 1,
+ "kind": "completed-archive",
+ "id": "doking3",
+ "note": "카드 completed 상한(12건) 때문에 12-25 11:15 후속 회차(T-343① 마감)에서 내린 기록. 카드에서 지워도 근거는 남긴다.",
+ "items": [
+  {
+   "at": "10:45",
+   "title": "T-310 GSC 색인 반영 재확인 — 12-20 오후 요청 2건 색인됨 · 페이지 색인 보고서 26.12.18 갱신(색인 6·미색인 1) · 실적 3개월 노출 84·클릭 2, 무료 도구 검색어 0",
+   "note": "10:07~10:44 KST GSC 실측(속성 https://rh9ak9dnj-svg.github.io/). ① URL 검사 3건: layoutqa/(크롤 12-20 12:19:06)·layoutqa/terms.html(12-20 12:19:38) 색인 생성됨, retainer-floor/guide/ 변동 없음(크롤 12-19 12:23:52 후 미색인) → 색인 10/11. ② 페이지 색인 보고서 최종 업데이트 26.12.14→26.12.18 갱신: 색인 6(12-19 크롤분)·미색인 1(guide), 12-20 요청 4개는 보고서 미반영. ③ 실적 3개월(11-26~12-19): 클릭 2·노출 84·CTR 2.4%·평균 순위 12.3, 7일(12-13~12-19): 클릭 1·노출 1(wonback)·순위 6, 무료 도구 계열 검색어 노출 0. 스팟체크 2건 상위 20건 내 없음. 공개 변경 0건, 결재 4건 blocked 유지.",
+   "evidence": [
+    "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/wonback/indexing-perf-2026-12-21.md",
+    "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/wonback/gsc-pages-2026-12-21.png",
+    "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/wonback/gsc-indexed-list-2026-12-21.png",
+    "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/wonback/gsc-layoutqa-indexed-2026-12-21.png",
+    "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/wonback/gsc-layoutqa-terms-indexed-2026-12-21.png",
+    "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/wonback/gsc-guide-not-indexed-2026-12-21.png",
+    "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/wonback/gsc-performance-3m-queries-2026-12-21.png",
+    "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/wonback/gsc-performance-7d-2026-12-21.png",
+    "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/wonback/gsc-performance-3m-pages-2026-12-21.png"
+   ]
+  }
+ ]
+}
