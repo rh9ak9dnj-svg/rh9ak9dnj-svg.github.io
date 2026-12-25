@@ -6,13 +6,13 @@
  "role": "글로벌 개발 툴 — 1순위 피그마 다국어 검수 · 2순위 프레이머 유료 플러그인",
  "color": "#e8b02a",
  "beat": {
-  "at": "2026-12-25T11:15:58+09:00",
-  "round": "R-2026-12-25-1000",
+  "at": "2026-12-25T12:23:34+09:00",
+  "round": "R-2026-12-25-1600",
   "auth": "ok"
  },
  "ack": {
-  "round": "R-2026-12-25-1000",
-  "at": "10:07",
+  "round": "R-2026-12-25-1600",
+  "at": "12:28",
   "items": {
    "A-90": "done",
    "Q-01": "blocked",
@@ -21,7 +21,7 @@
    "Q-04": "blocked",
    "Q-05": "blocked",
    "Q-06": "blocked",
-   "T-343": "done"
+   "T-347": "done"
   },
   "blockedBy": {
    "Q-01": "rq-doking3-creator 대표님 결재 대기",
@@ -31,9 +31,9 @@
    "Q-05": "rq-doking3-guide-boost 대표님 결재 대기(decisions 없음 — D+1·공개 수정 0)",
    "Q-06": "rq-doking3-serp-ctr 대표님 결재 대기(최종 문안 확정 — 공개 수정 0)"
   },
-  "note": "12-25 10시 회차 beat 10:07:44 auth=ok(A-90·A-93). T-343 in_progress — ② WonBack 계산기 % 실측: 라이브에 ₩50,000 입력 → ₩3,000 · Your rate 6.0% · '6.0% of what you paid' 출력 확인 → rq-doking3-serp-ctr 권장안 A description 'refund percentage you actually get back' 확정(최종 title 57자 584px · desc 139자 904px, 공개 수정 0) ③ 48h 2차 수정 라이브 확인: transit-app.js 'No pass is cheaper' 분기·인라인 SVG favicon 8페이지(404 0)·climate-card sitemap lastmod 2026-12-24 · 회귀 16/16 통과 ④ guide-boost(D+1)·serp-ctr 승인 대기·결재 6건 blocked 유지. ① RapidAPI 12-25 11:05 scheduled 행 확인은 11:15 후속 예약이 처리. A-99(10:07) Gmail 24h 8통·NAVER 15통 — 도킹3 관련 심사·반려·정산·보안 변동 0. 11:15 후속 완료: 11:15:58 beat auth=ok(A-90·A-93) · A-99(11:15) Gmail 신규 0·NAVER 신규 0 · RapidAPI 12-25 11:05 scheduled 2행 모두 Successful(14,850·14,596 ms, 둘 다 1차 200 14.5초·502 없음·재시도 미사용) · Health SUCCESS 11:05:19 · Test 58%(14/24, 14일 롤링 11/11 적중) · 12-22·24·25 3일 2행(스케줄 1개·변경 0) → T-343 done. A-100(11:23) 메일 변동 0·결재 6건 blocked·공개 수정 0."
+  "note": "12-25 16시 회차 beat 12:23:34 auth=ok(A-90·A-93). T-347 ① 카드: 12-25 11:05 scheduled 2행 확인 완료·스케줄 1개 유지·설정 변경 0·12-26 11:05 확인 예약 = scheduled-actions/🏢-통합본부-12-26-11시15분-rapidapi-점검(12-26 11:15·flexible false) ② RapidAPI 중복 트리거 문의 영문 초안 1건(발송 0, t347-rapidapi-dup-trigger-inquiry-draft-2026-12-25.md, 플레이스홀더 마스킹) ③ serp-ctr head 6줄 패치 t347-serp-ctr-head.patch git apply --check exit 0(적용 0·index.html md5 4e8463df 그대로·H1·본문 0) ④ 48h 준비 2·4·1호 잔여 병목 1줄(t347-48h-prep-2026-12-25.md). 결재 6건 blocked·공개 수정 0. A-99(12:25) Gmail 신규 1통(Klook 광고)·NAVER 신규 0 — 도킹3 심사·반려·정산·보안 변동 0. 별도 의견: RapidAPI 문의 새 결재(0원)는 이번 상정 안 함 — 12-26 11:05 또 2행이면 rq-doking3-rapidapi-support 상정 권고."
  },
- "mood": "12-25 11:15 후속: T-343 done — 11:05 RapidAPI scheduled 2행 모두 Successful(14,850·14,596 ms, 1차 200) · Test 50→58%(14/24, 롤링 적중) · Health SUCCESS 11:05:19 · 12-22·24·25 3일 중복(스케줄 1개) · 결재 6건 blocked·공개 수정 0.",
+ "mood": "12-25 16시: T-347 done — RapidAPI 중복 트리거 문의 영문 초안(발송 0)·serp-ctr <head> 패치 6줄 check 통과(적용 0)·12-26 11:05 확인 예약 반영·48h 2·4·1호 병목 1줄. 결재 6건 blocked·공개 수정 0.",
  "current": [
   {
    "title": "도킹3 2호 (피그마 다국어 검수)",
@@ -54,7 +54,7 @@
    "kind": "active",
    "progress": 90,
    "status": "",
-   "note": "12-25: 11:05 scheduled 2행 모두 Successful(14,850·14,596 ms, 둘 다 1차 200·502 없음)·스케줄 1개(12-22·24·25 중복 트리거)·공개 리스팅 8.8·100%·810ms·Test 58%·구독자 1(BASIC)·Health SUCCESS 11:05:19·플랜 3줄(BASIC Deprecated 포함, 미승인)."
+   "note": "12-25: 11:05 scheduled 2행 모두 Successful(14,850·14,596 ms, 1차 200)·스케줄 1개 유지·설정 변경 0·Test 58%·Health SUCCESS·12-22·24·25 3일 중복. 12-26 11:05 행 수 확인 예약(12-26 11:15·flexible false) 대기. 공개 8.8·100%·810ms·평점 0(0)·구독 1(BASIC)·플랜 3줄(미승인)."
   },
   {
    "title": "도킹3 1호 (VS코드 스니펫)",
@@ -68,17 +68,29 @@
    "kind": "routine",
    "progress": null,
    "status": "",
-   "note": "12-24 12:15: 48h 회차 완료 — 3호 INVALID_BODY 422(324)·5호 복사 문구·C7(16/16)·1호 테스트 경쟁(148)·favicon 7페이지. 12-25 10:13: 48h 2차 라이브 확인·회귀 16/16·5호 % 실측. 12-25 11:15: T-343 done — RapidAPI 2행 Successful·Test 58%·결재 6건 blocked."
+   "note": "12-24 12:15: 48h 회차 완료 — 3호 INVALID_BODY 422(324)·5호 복사 문구·C7(16/16)·1호 테스트 경쟁(148)·favicon 7페이지. 12-25 10:13: 48h 2차 라이브 확인·회귀 16/16·5호 % 실측. 12-25 16시: T-347 done — RapidAPI 문의 초안(발송 0)·serp-ctr 패치 check 통과·48h 병목 1줄."
   },
   {
    "title": "도킹3 5호 (WonBack 달러 애드센스 웹툴)",
    "kind": "active",
    "progress": 60,
    "status": "",
-   "note": "12-25: 계산기 % 실측(₩50,000→6.0%) → serp-ctr 문안 확정(desc 139자 904px·title 57자 584px)·48h 라이브 확인(transit-app·favicon 8페이지·lastmod 12-24)·회귀 16/16. guide-boost·serp-ctr 승인 대기·공개 수정 0."
+   "note": "12-25: 계산기 % 실측(₩50,000→6.0%) → serp-ctr 문안 확정(title 57자 584px·desc 139자 904px)·승인 즉시 적용 head 패치 t347-serp-ctr-head.patch git apply --check 통과(적용 0)·48h 라이브 확인·회귀 16/16. guide-boost·serp-ctr 승인 대기·공개 수정 0."
   }
  ],
  "completed": [
+  {
+   "at": "12:28",
+   "title": "T-347 ①~④ — RapidAPI 중복 트리거 문의 영문 초안(발송 0·4일 중 3일 2행) · serp-ctr <head> 6줄 패치 git apply --check 통과(적용 0) · 12-26 11:05 확인 예약 카드 반영 · 48h 2·4·1호 잔여 병목 1줄",
+   "note": "12:23~12:28 KST. beat 12:23:34 auth=ok(A-90·A-93, 첫 실행 401 → 재실행 ok). ① 카드: 12-25 11:05 scheduled 2행 확인 완료(둘 다 Successful 14,850·14,596 ms)·스케줄 1개(Every 1 day) 유지·설정 변경 0·12-26 11:05 행 수 확인 예약 = scheduled-actions/🏢-통합본부-12-26-11시15분-rapidapi-점검(2026-12-26 11:15·flexible false·next_run 02:15Z). ② RapidAPI 지원 문의 영문 초안 1건(t347-rapidapi-dup-trigger-inquiry-draft-2026-12-25.md) — 12-22·24·25 3일 2행(4일 중 3일)·실행 ID 2개·질문 4개(플랫폼 이슈 여부·쿼터·Test 점수 중복 집계·조치), 실명/이메일/ID/키 플레이스홀더, 접수 경로 support.rapidapi.com, 발송 0. ③ serp-ctr 최종 문안 head 6줄 교체 패치 t347-serp-ctr-head.patch(2,838B·md5 c399bf29) — git apply --check exit 0·numstat 6/6 index.html·임시 사본 적용 시 6·7·12·13·22·23줄만 변경(</head> 이후 동일)·라이브 index.html md5 4e8463df 그대로, 적용 0. ④ 48h 준비 t347-48h-prep-2026-12-25.md — 2호(실기·GIF·게시 pa06)·4호(제출 승인+마켓 이미지 creator)·1호(12-23~12-30 판정 구간·wfperm) 잔여 병목 1줄씩. A-99(12:25)·A-100(12:28): Gmail 신규 1통(Klook 광고 12:00)·NAVER 신규 0 — 도킹3 심사·반려·정산·보안 변동 0. 결재 6건 blocked·공개 수정 0. 별도 의견(② 새 결재 0원): 이번 회차 상정 안 함, 12-26 11:05 또 2행이면 rq-doking3-rapidapi-support 상정 권고.",
+   "evidence": [
+    "https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/invoice-api/t347-rapidapi-dup-trigger-inquiry-draft-2026-12-25.md",
+    "https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/wonback/t347-serp-ctr-head.patch",
+    "https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/wonback/t347-serp-ctr-head-patch-2026-12-25.md",
+    "https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/t347-48h-prep-2026-12-25.md",
+    "drive:2026-12-25_도킹3_T-347_RapidAPI-중복트리거-문의초안_v1.md"
+   ]
+  },
   {
    "at": "11:22",
    "title": "T-343① (마감) — 12-25 11:05 scheduled Health check 또 2행 모두 Successful 14,850·14,596 ms(둘 다 1차 200·502 없음) · Test 50→58%(14/24) · Health SUCCESS 11:05:19 · 12-22·24·25 3일 중복(스케줄 1개)",
@@ -238,16 +250,6 @@
     "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/wonback/gsc-indexed-list-2026-12-22.png",
     "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/wonback/gsc-guide-inspect-2026-12-22.png"
    ]
-  },
-  {
-   "at": "12:47",
-   "title": "T-314 WonBack guide/ 미색인 점검·노출 0 원인 분석·페이지 색인 보고서 재확인 — guide 인바운드 1/6페이지·본문 563단어·FAQ 0(기술 결함 0), 완결 아티클 보강안 1개 · 노출 83건 11-27~12-04 집중→12-05 이후 0(재크롤 12-19 전)·경쟁 3곳 비교표 · 보고서 26.12.18 6/1 그대로",
-   "note": "12:17~12:45 KST 읽기·실측(공개 파일 수정 0건). ① guide/: article 563단어/3,277자(body 619)·H2 6·표 1·FAQ 0·img 0. 색인 6개 중 guide 링크는 /retainer-floor/ 2개뿐(/, about, privacy, terms, climate-card 0; WonBack→retainer-floor 0). canonical self·robots index,follow·H1 1개·sitemap 12-17 정상, 크롤 12-19 12:23:52 후 '크롤링됨-현재 색인 생성되지 않음'. desc 185자·FAQPage 없음(12:20 도킹2 eb9ef8c 가 CTA·수정일 12-21 정정, 598단어·외부링크 9). 보강안: 완결 아티클(1,200단어+12계정 표+FAQ 5+FAQPage)·CTA/외부링크 8→3·about에서 /retainer-floor/·guide 링크. ② 노출: 3개월 2클릭·84노출·2.4%·12.3, 일별 11-27~12-04 83노출(12-03 17 최고)→12-05~12-18 0→12-19 1(wonback). 'korea tax refund calculator' 계열 16노출·0클릭. 12-05 e4b6029 는 OG·climate-card·sitemap lastmod 뿐(title/H1/lede 무변경), title 단축은 12-07(노출 0 이후), 재크롤 12-19 12:19 → on-page 변경은 원인 아님. 추정: 신규 페이지 초기 노출 종료·재평가·경쟁 열위(1페이지 HaniSeoul·K-TaxRefund·SeoulKnows). ③ 비교표 4열(우리·HaniSeoul·K-TaxRefund·SeoulKnows): title/H1/첫 문단/구조/분량/갱신일/스키마/언어/없는 요소. ④ 페이지 색인 보고서 최종 업데이트 26.12.18·색인 6·미색인 1 그대로 — 12-20 요청 4건 미반영(목록 6개 최종 크롤링 12.19). 캡처 2장(pm, 계정 가림). 결재 4건 blocked 유지.",
-   "evidence": [
-    "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/wonback/t314-analysis-2026-12-21.md",
-    "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/wonback/gsc-pages-2026-12-21-pm.png",
-    "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/wonback/gsc-indexed-list-2026-12-21-pm.png"
-   ]
   }
  ],
  "improve": [
@@ -329,7 +331,14 @@
    ]
   }
  ],
- "delivered": [],
+ "delivered": [
+  {
+   "at": "12-25 12:29",
+   "drive": "2026-12-25_도킹3_T-347_RapidAPI-중복트리거-문의초안_v1.md",
+   "id": "1vdNI0XepMftkDrYywjQJ3fjViJynT1b9",
+   "bytes": 7036
+  }
+ ],
  "ui": {
   "short": "D3",
   "color": "#e8b02a",
