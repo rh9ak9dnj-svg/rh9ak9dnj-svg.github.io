@@ -1,0 +1,103 @@
+{
+ "schema": 1,
+ "kind": "agent-archive",
+ "agent": "doking4",
+ "movedAt": "2026-12-25T10:16:00+09:00",
+ "note": "12-25 T-344 회차 갱신 때 completed 상한(12)·delivered 상한(20)을 넘은 항목을 원문 그대로 옮겨 두었다. completed 1건, delivered 13건. 화면은 읽지 않는다.",
+ "completed": [
+  {
+   "at": "12-20 12:18",
+   "title": "T-307③ 부분 완료 — 6호 Cut & Paste 공개 상세 실측(BSR 없음·리뷰 0·A+ 정상·비교표 노출) · 7호는 Amazon 체크포인트로 차단 미실측",
+   "note": "6호(B0HV3MCJX5) 12:16~12:18: $9.99·Product details 10필드에 BSR 행 없음·리뷰 0·A+ From the Publisher+5권 비교표($9.99·48 강조) 노출·브레드크럼 Papercrafts. 7호(B0HVWBVF1F) 12:17 `/checkpoint/continue` `Check the box to continue.`/`I am human` → 우회 금지 규칙대로 조작·재시도 0, 60초 대기 후 차단 화면만 캡처하고 중단(가격·BSR·리뷰·A+ 미실측). 캡처 5장(6호 4·7호 차단 1) Drive 업로드 md5 5/5 일치, 문서·Drive 사본 교체 md5 일치.",
+   "evidence": [
+    "drive:18jkhm7KT_kb3rvgXy-CV-fgOfVIXFFsV",
+    "drive:1N8PtjJPEnWj-ypScpjx-OLiPRlE3XdEV",
+    "drive:1HTYvn3eCR5Vyal6UDsPF_iqUhfuszYJn",
+    "drive:1ga4ZoEEvbluo3RLjIrXd_hfHf-wWIonP",
+    "drive:1uUBrwKNh5K4FH07XmpDsOH0Fi3gzIc70",
+    "drive:1aYTid-YnJEs8rmwGC5bkjOq-hv4HBztz",
+    "data:office/keyring/assets/kdp/KDP_유료광고_재검토_2026-12-20.md"
+   ]
+  }
+ ],
+ "delivered": [
+  {
+   "at": "12-23 18:32",
+   "drive": "KDP_3호_카테고리_72h후_재확인_2026-12-23.md",
+   "bytes": 3765,
+   "id": "1Mu85LIeOilvWenX0KUz-SKb_K3qeyCk9"
+  },
+  {
+   "at": "12-23 18:21",
+   "drive": "2026-12-23_48h_품질업데이트_도킹4.md",
+   "bytes": 17757,
+   "id": "1aNkyDuhhX9WdfWeipyi4KbWgW1rGTeK4"
+  },
+  {
+   "at": "12-23 12:17",
+   "drive": "KDP_3호_12-24_게이트_측정기록표_2026-12-23.md",
+   "bytes": 12078,
+   "id": "1I2H90AF5TpYTDZFC9NmpnudHcXEF5XBJ"
+  },
+  {
+   "at": "12-22 12:30",
+   "drive": "KDP_3호_가격리뷰_0원전략안_2026-12-22.md",
+   "bytes": 23964,
+   "id": "1Ar2CWWqnQuyZKKgqkzmeovHrwnMdPapd"
+  },
+  {
+   "at": "12-21 18:25",
+   "drive": "2026-12-21_1805_48h_품질업데이트_도킹4.md",
+   "bytes": 15507,
+   "id": "1Wg-N2euUuOr0NgbIybgPHj7BzFE8H0lH"
+  },
+  {
+   "at": "12-21 18:25",
+   "drive": "evidence_2026-12-21_1805/kakuro_interior_review_note_sample_147p.pdf",
+   "bytes": 338173,
+   "id": "1qTyIzWXGvkTbxSz2zFUZOLYcD7toMD7T"
+  },
+  {
+   "at": "12-21 18:25",
+   "drive": "evidence_2026-12-21_1805/kakuro_review_note_page147_150dpi.png",
+   "bytes": 68524,
+   "id": "1xT7xWusOF1xxoKubaRqIZa_b49nasero"
+  },
+  {
+   "at": "12-21 18:25",
+   "drive": "evidence_2026-12-21_1805/book1_interior_review_note_sample_123p.pdf",
+   "bytes": 590998,
+   "id": "1V0dOFNrcrYb02__XaTfmO3C31GZIglqk"
+  },
+  {
+   "at": "12-21 18:25",
+   "drive": "evidence_2026-12-21_1805/book1_review_note_page123_150dpi.png",
+   "bytes": 65447,
+   "id": "1ZBH5vC6QjjBSXM9bAJVsS2s5PA9WpsRM"
+  },
+  {
+   "at": "12-21 18:25",
+   "drive": "evidence_2026-12-21_1805/backmatter_check.py",
+   "bytes": 4755,
+   "id": "1Hfm3MxRtxHKVD9W6w2rcJysKZvvKiOw-"
+  },
+  {
+   "at": "12-21 18:25",
+   "drive": "evidence_2026-12-21_1805/backmatter_check_2026-12-21.json",
+   "bytes": 1688,
+   "id": "1YngFjTpHOrJluFrUP_jQOD2j0SuPKDvx"
+  },
+  {
+   "at": "12-21 18:25",
+   "drive": "evidence_2026-12-21_1805/etsy_verify_result_2026-12-21.json",
+   "bytes": 6715,
+   "id": "1xFjk-ZPJxpOADJtj6iW0QJ5z4KrtI6iE"
+  },
+  {
+   "at": "12-21 18:25",
+   "drive": "evidence_2026-12-21_1805/etsy_newcheck_failcase_result_2026-12-21.txt",
+   "bytes": 1864,
+   "id": "1AG2tFAJQCNp8wwcPBD2ku1MhnWFcyy6s"
+  }
+ ]
+}
