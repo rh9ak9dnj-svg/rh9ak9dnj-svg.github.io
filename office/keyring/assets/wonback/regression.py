@@ -27,6 +27,13 @@ C5  표 내부 가로 넘침 0 — 두 페이지 모든 <table> 을 320px·100% 
                           주의: 표 자신의 scrollWidth-clientWidth 만 보면 0 이 나온다(표는 자기
                           내용만큼 넓어진 채 clientWidth=scrollWidth). 그래서 '표 폭 - 상자 폭'과
                           '상자 scrollWidth-clientWidth' 를 함께 재고, 셋 중 큰 값을 판정에 쓴다.
+C8  기준·최소 미달 케이스 — index.html 계산기에서 (2026-12-26 신설 · T-351③)
+                          ₩50,000 → 환급 ₩3,000 · VAT inside ₩4,545 · Your rate 6.0% · 다음 구간 팁
+                          'Spend ₩25,000 more on this receipt (₩75,000) and the refund becomes
+                          ₩5,000 (+₩2,000).'
+                          ₩14,900 → 환급 ₩0 · 0.0% · 'Below the KRW 15,000 minimum for one receipt.'
+                          (12-26 10:10 라이브 실측을 고정한 값. C3 의 5,999,999·6,000,000 경계와
+                          C6·C7 의 동률·복사 옆에 일상 금액 기준선이 비어 있던 사각을 망는다.)
 
 사용법
 ------
@@ -290,6 +297,9 @@ def main():
         # C7 · 복사 문구 (2026-12-24) — 패스가 더 싼 조합이 없는 흔한 경우에 "Cheaper paying per ride by ₩0"
         check_calculator_copy(page, climate_url, record)
 
+        # C8 · 기준·최소 미달 케이스 (2026-12-26) — T-351③ 라이브 실측을 고정
+        check_calculator_reference(page, index_url, record)
+
         browser.close()
 
     passed = len([r for r in rows if r["ok"] and not r["check"].startswith("참고")])
@@ -369,6 +379,58 @@ def check_calculator_copy(page, url, record):
     last = text.split("\n")[-2] if text else ""
     ok = last.startswith("Same total with the Climate Card or paying per ride")
     record("C7 복사 문구 (동률)", ok, ("%s" % last)[:80] if ok else "복사 문구: %r" % last[:80])
+
+
+def check_calculator_reference(page, index_url, record):
+    """기준 ₩50,000 과 최소 미달 ₩14,900 — 2026-12-26 T-351③ 라이브 실측을 고정한다.
+
+    C3 은 5,999,999·6,000,000 경계만, C6·C7 은 동률과 복사 문구만 본다. 가장 흔한
+    일상 금액(₩50,000)의 환급액·VAT·실효율과, ₩15,000 미만에서 환급 0 안내가
+    나오는지는 어느 검사에도 없었다.
+    """
+    page.set_viewport_size({"width": WIDTH + 55, "height": 900})
+    page.goto(index_url, wait_until="load")
+    page.wait_for_timeout(250)
+    field = '#receipts input[aria-label^="Amount on receipt 1"]'
+
+    page.fill(field, "")
+    page.fill(field, "50,000")
+    page.wait_for_timeout(150)
+    total = page.inner_text("#total-refund").strip()
+    vat = page.inner_text("#stat-vat").strip()
+    rate = page.inner_text("#stat-rate").strip()
+    tip = " ".join(
+        page.eval_on_selector_all("#breakdown .tip", "els => els.map(e => e.textContent.trim())")
+    )
+    ok = (
+        total == "₩3,000"
+        and vat == "₩4,545"
+        and rate == "6.0%"
+        and "Spend ₩25,000 more on this receipt (₩75,000)" in tip
+        and "₩5,000 (+₩2,000)" in tip
+    )
+    record(
+        "C8 기준 ₩50,000",
+        ok,
+        "환급 %s · VAT %s · 요율 %s · 팁 %s" % (total, vat, rate, "있음" if tip else "없음"),
+    )
+
+    page.fill(field, "")
+    page.fill(field, "14,900")
+    page.wait_for_timeout(150)
+    total = page.inner_text("#total-refund").strip()
+    rate = page.inner_text("#stat-rate").strip()
+    breakdown = page.inner_text("#breakdown")
+    ok = (
+        total == "₩0"
+        and rate == "0.0%"
+        and "Below the KRW 15,000 minimum for one receipt." in breakdown
+    )
+    record(
+        "C8 최소 미달 ₩14,900",
+        ok,
+        "환급 %s · 요율 %s · 안내 %s" % (total, rate, "있음" if "Below the KRW 15,000" in breakdown else "없음"),
+    )
 
 
 def check_browser_boundary(page, record):
