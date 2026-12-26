@@ -1,0 +1,38 @@
+KDP 7호(B0HVWBVF1F) Paperback Details — 필드 상태 읽기 전용 확인 (2026-12-26 12:21~12:22 KST)
+경로: KDP Bookshelf(https://kdp.amazon.com/en_US/bookshelf) → 7호 Cut and Solve Mazes row → more actions → Edit paperback details
+      → https://kdp.amazon.com/en_US/title-setup/paperback/M9NBKR8WST3/details?ref_=kdp_BS_D_ta_de
+방식: 브라우저 DOM 읽기(browser_evaluate — 읽기만, 입력·클릭·저장 0). 체크포인트 없음.
+
+[잠금 필드 — disabled + 잠금 문구]
+- Language  : English (disabled) — "Language cannot be edited after your book has been published."
+- Book Title : "Cut and Solve Mazes for Kids Ages 4-7" — disabled=true, bg rgb(240,242,242), color rgb(86,89,89), cursor not-allowed
+               문구 "Book Title can no longer be edited. To make changes, please publish a new edition of the book."
+- Subtitle   : "48 Cut-Out Maze Cards in 4 Skill Levels — Cut the Card, Walk Your Runner from Start to Finish, and Color the Path, Printed Card Backs" — disabled=true
+               문구 "Subtitle can no longer be edited. To make changes, please publish a new edition of the book."
+- Edition number : disabled — "Edition number cannot be edited after your book has been published."
+- Primary Author : Doking / Press — disabled — "Primary Author or Contributor can no longer be edited..."
+- Low-content book checkbox : disabled
+
+[활성 필드 — 편집 가능]
+- Keywords 7칸: input#data-print-book-keywords-0..6, name data[print_book][keywords][0..6], maxLength=50,
+               disabled=false · readOnly=false · aria-disabled=null · tabIndex=0 · bg rgb(255,255,255) · color rgb(15,17,17) · cursor text · pointer-events auto
+  k0 (27자) easy mazes for preschoolers
+  k1 (31자) logic puzzles for kids ages 4-7
+  k2 (25자) screen free activity book
+  k3 (25자) kindergarten maze puzzles
+  k4 (29자) travel activity book for kids
+  k5 (26자) brain teaser book for kids
+  k6 (23자) one sided activity pages   ← 교체 후보
+  (class "lock-needs-hidden"는 잠긴 Book Title 입력에도 함께 붙어 있어 잠금 표지가 아님 — 실제 잠금은 disabled·배경·cursor·잠금 문구로 구분)
+- Description: CKEditor application "Rich Text Editor, editor1" — iframe body contenteditable="true" (isContentEditable=true), 툴바(B/I/U·목록·Format·Source) 표시,
+               hidden 입력 data[print_book][description] disabled=false (3,027자, 화면 표시 "973 remaining characters"), 잠금 문구 없음.
+- Categories(현재) 3칸: Books › Children's Books › Activities, Crafts & Games › Activity Books › General
+                          Books › Children's Books › Activities, Crafts & Games › Games › Puzzles
+                          Books › Children's Books › Activities, Crafts & Games › Crafts & Hobbies › Papercrafts
+- Large-print book checkbox: 미체크
+- 버튼: "Save as Draft" · "Save and Continue" 표시됨(disabled=false) — 클릭 0
+- Publication Date: 12/13/2026
+
+[하지 않은 것]
+- 타이핑·붙여넣기·필드 클릭·Save as Draft·Save and Continue·Publish·카테고리/키워드 변경 0.
+- 저장 허용 여부(서버가 저장을 받아들이는지)는 저장 0 지시에 따라 미검증.

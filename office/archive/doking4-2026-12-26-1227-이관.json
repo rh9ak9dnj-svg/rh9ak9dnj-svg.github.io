@@ -1,0 +1,64 @@
+{
+ "schema": 1,
+ "kind": "agent-archive",
+ "agent": "doking4",
+ "movedAt": "2026-12-26T12:27:00+09:00",
+ "note": "12-26 16:00 회차(T-356) 갱신 때 completed 상한(12)·delivered 상한(20)을 넘은 항목을 원문 그대로 옮겨 두었다. completed 1건, delivered 7건(12-25 12:36·10:16 산출물 묶음). 화면은 읽지 않는다.",
+ "completed": [
+  {
+   "at": "12-21 18:25",
+   "title": "12-21 48h 회차 — Amazon 3호 검색 1·2쪽 0건 실측 · OGQ 12일째 · CF #1857105 무응답→후속 메일 초안(r4676240120882769205)",
+   "note": "① 18:10 `scissor skills activity book for kids ages 3-5` 1-16 of over 10,000 — 1·2쪽 유기 32위 안 3호 0건(Doking 0). 상위 Lucas & Friends $3.99·4.8★(4,944). ② OGQ 판매0·심사중1(12-09 등록, 12일째)·반려0. ③ CF 새 답장 0(12-19 14:01 만족도 조사만) → 스레드 1a2729aa20b718ee 후속 초안 r4676240120882769205 생성(미발송). ④ 검증기 31·60·OK·OK·밴드 10/10·차트 OK.",
+   "evidence": [
+    "drive:1LAK0KNuK8mxGFHe04E4DE5ddMUOtsRfc",
+    "drive:1ED8lE8Hz2ra5Ho7l01AY625cKLd-afFN",
+    "drive:1cJKfFGEDwflWMxic_jn_q2AFaEP1UINw",
+    "data:office/keyring/assets/kdp/2026-12-21_1805_48h_품질업데이트_도킹4.md"
+   ]
+  }
+ ],
+ "delivered": [
+  {
+   "at": "12-25 12:36",
+   "drive": "KDP_12-25_1225_6호상세재측정_T348_2026-12-25.md",
+   "bytes": 10034,
+   "id": "1LFeZhOFTzBUN2u7deXx7Ack9MXAbMAuO"
+  },
+  {
+   "at": "12-25 12:36",
+   "drive": "evidence_2026-12-25_1225/amazon_6ho_detail_top_2026-12-25_1225.png",
+   "bytes": 335793,
+   "id": "1UvXeNvdkyLrH5r5fOWJ1fQRh_UeLb2so"
+  },
+  {
+   "at": "12-25 12:36",
+   "drive": "evidence_2026-12-25_1225/amazon_6ho_details_2026-12-25_1225.png",
+   "bytes": 190492,
+   "id": "1F5RoFxQClldJU8cDXVN5x1bFUTDMY7fo"
+  },
+  {
+   "at": "12-25 12:36",
+   "drive": "evidence_2026-12-25_1225/amazon_6ho_aplus_2026-12-25_1225.png",
+   "bytes": 485642,
+   "id": "1V1NPmKKEvPkQBGm8o9rvFbQkkNK6zZMg"
+  },
+  {
+   "at": "12-25 12:36",
+   "drive": "evidence_2026-12-25_1225/a100_mail_check_2026-12-25_1225.txt",
+   "bytes": 2347,
+   "id": "1rS37a-9s7nJkLPlsEOB1ncKmH2TGU8fT"
+  },
+  {
+   "at": "12-25 10:16",
+   "drive": "KDP_L3_상위8권_제목문법_및_개정안_2026-12-25.md",
+   "bytes": 23000,
+   "id": "1Nom5ur8I2LEu3eAdEzFx_TcJHsYWMb7R"
+  },
+  {
+   "at": "12-25 10:16",
+   "drive": "KDP_12-25_상세재측정_T344_2026-12-25.md",
+   "bytes": 13061,
+   "id": "1SHkBmEFSsVw6D18UsKgSLw7JZZa8CzHi"
+  }
+ ]
+}
