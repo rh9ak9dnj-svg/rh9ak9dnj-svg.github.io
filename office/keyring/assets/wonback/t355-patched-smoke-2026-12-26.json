@@ -1,0 +1,92 @@
+{
+ "14900_instant": {
+  "refund": "₩0",
+  "rate": "0.0%",
+  "bd": [
+   "Receipt 1 · ₩14,900 No refund Below the KRW 15,000 minimum for one receipt. Spend ₩100 more on this receipt (₩15,000) and the refund becomes ₩1,000 (+₩1,000)."
+  ],
+  "tips": [
+   "Spend ₩100 more on this receipt (₩15,000) and the refund becomes ₩1,000 (+₩1,000)."
+  ]
+ },
+ "10000_instant": {
+  "refund": "₩0",
+  "rate": "0.0%",
+  "bd": [
+   "Receipt 1 · ₩10,000 No refund Below the KRW 15,000 minimum for one receipt. Spend ₩5,000 more on this receipt (₩15,000) and the refund becomes ₩1,000 (+₩1,000)."
+  ],
+  "tips": [
+   "Spend ₩5,000 more on this receipt (₩15,000) and the refund becomes ₩1,000 (+₩1,000)."
+  ]
+ },
+ "14999_instant": {
+  "refund": "₩0",
+  "rate": "0.0%",
+  "bd": [
+   "Receipt 1 · ₩14,999 No refund Below the KRW 15,000 minimum for one receipt. Spend ₩1 more on this receipt (₩15,000) and the refund becomes ₩1,000 (+₩1,000)."
+  ],
+  "tips": [
+   "Spend ₩1 more on this receipt (₩15,000) and the refund becomes ₩1,000 (+₩1,000)."
+  ]
+ },
+ "15000_instant": {
+  "refund": "₩1,000",
+  "rate": "6.7%",
+  "bd": [
+   "Receipt 1 · ₩15,000 ₩1,000 6.7% of what you paid · refund at the store Spend ₩15,000 more on this receipt (₩30,000) and the refund becomes ₩2,000 (+₩1,000)."
+  ],
+  "tips": [
+   "Spend ₩15,000 more on this receipt (₩30,000) and the refund becomes ₩2,000 (+₩1,000)."
+  ]
+ },
+ "50000_instant": {
+  "refund": "₩3,000",
+  "rate": "6.0%",
+  "bd": [
+   "Receipt 1 · ₩50,000 ₩3,000 6.0% of what you paid · refund at the store Spend ₩25,000 more on this receipt (₩75,000) and the refund becomes ₩5,000 (+₩2,000)."
+  ],
+  "tips": [
+   "Spend ₩25,000 more on this receipt (₩75,000) and the refund becomes ₩5,000 (+₩2,000)."
+  ]
+ },
+ "1000000_instant": {
+  "refund": "₩75,000",
+  "rate": "7.5%",
+  "bd": [
+   "Receipt 1 · ₩1,000,000 ₩75,000 KRW 1,000,000 or more cannot be refunded in store. Claim it at a refund counter or the airport kiosk."
+  ],
+  "tips": []
+ },
+ "6000000_instant": {
+  "refund": "₩490,900",
+  "rate": "8.2%",
+  "bd": [
+   "Receipt 1 · ₩6,000,000 ₩490,900 KRW 1,000,000 or more cannot be refunded in store. Claim it at a refund counter or the airport kiosk."
+  ],
+  "tips": []
+ },
+ "6000000_later": {
+  "refund": "₩490,900",
+  "rate": "8.2%",
+  "bd": [
+   "Receipt 1 · ₩6,000,000 ₩490,900 8.2% of what you paid · claim at a counter or the airport"
+  ],
+  "tips": []
+ },
+ "6000001_instant": {
+  "refund": "₩490,900",
+  "rate": "8.2%",
+  "bd": [
+   "Receipt 1 · ₩6,000,001 ₩490,900 KRW 1,000,000 or more cannot be refunded in store, and over KRW 6,000,000 is above the per-receipt counter limit too. Use the airport kiosk and customs desk."
+  ],
+  "tips": []
+ },
+ "6000001_later": {
+  "refund": "₩490,900",
+  "rate": "8.2%",
+  "bd": [
+   "Receipt 1 · ₩6,000,001 ₩490,900 Over KRW 6,000,000 is above the per-receipt agent limit. Use the airport kiosk and customs desk."
+  ],
+  "tips": []
+ }
+}

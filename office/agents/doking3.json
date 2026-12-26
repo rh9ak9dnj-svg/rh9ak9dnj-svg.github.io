@@ -6,8 +6,8 @@
  "role": "글로벌 개발 툴 — 1순위 피그마 다국어 검수 · 2순위 프레이머 유료 플러그인",
  "color": "#e8b02a",
  "beat": {
-  "at": "2026-12-26T11:45:25+09:00",
-  "round": "R-2026-12-26-1000",
+  "at": "2026-12-26T12:19:36+09:00",
+  "round": "R-2026-12-26-1600",
   "auth": "ok"
  },
  "ack": {
@@ -33,7 +33,7 @@
   },
   "note": "12-26 11시 회차 beat 11:16:04 auth=ok. ① RapidAPI 12-26 11:05 scheduled 1행 Successful 12,786 ms·Test 58→63%·Health SUCCESS → 지원 문의 상정 0(25f4fa9). ②③ 12-26 10시 WonBack 엣지 3케이스 라이브 재확인·패치 3개 적용 0·회귀 16/16(5781c42). ② 12-26 11:43 48h 회차(b76be98) — 3호 HTTPException 401/403/404/405/503 오류 봉투(45ab566·pytest 324→329·라이브 403 FORBIDDEN)·1호 vsix .github/workflows 유출 제거(890bdec·21→20파일)·5호 회귀 C8(18/18)·2호 verify accuracy.json(44531bf). 결재 6건 blocked·공개 수정 0·승인 전 외부 발송 0. A-100 Gmail 24h 11통·NAVER 1통 중 도킹3 제품 0."
  },
- "mood": "12-26 11:43 48h: T-351 done — 3호 HTTPException 오류 봉투(45ab566·329·라이브 확인)·1호 vsix .github 유출 제거(890bdec·claims 30)·5호 회귀 C8(18/18)·2호 verify accuracy.json(44531bf). 결재 6건 blocked.",
+ "mood": "12-26 16:00 회차: T-355 ①③ 완료 — WonBack 엣지 패치 3건 rq-doking3-wonback-edge 상정(requests 7·0원·적용 0) · ② 12-27 11:15 예약 대기. 승인 0·공개 수정 0.",
  "current": [
   {
    "title": "도킹3 2호 (피그마 다국어 검수)",
@@ -68,14 +68,14 @@
    "kind": "routine",
    "progress": null,
    "status": "",
-   "note": "12-26 11:43: 48h 회차 + T-351 마감 — 3호 HTTPException 오류 봉투(45ab566·pytest 329·라이브 403)·1호 vsix .github 유출(890bdec·20파일)·5호 회귀 C8(18/18)·2호 verify accuracy.json(44531bf). 6건 blocked."
+   "note": "12-26 11:43: 48h 회차 + T-351 마감 — 3호 HTTPException 오류 봉투(45ab566·pytest 329·라이브 403)·1호 vsix .github 유출(890bdec·20파일)·5호 회귀 C8(18/18)·2호 verify accuracy.json(44531bf). 16:00: 결재 7건 blocked(0원)."
   },
   {
    "title": "도킹3 5호 (WonBack 달러 애드센스 웹툴)",
    "kind": "active",
    "progress": 60,
    "status": "",
-   "note": "12-26: T-351③ 엣지 3케이스 라이브(기준 ₩50,000→₩3,000·6.0% 일치, 미달 팁·면세 안내·6,000,001 즉시환급 문구 불일치 → 패치 3개 적용 0). 회귀 C8 2검사 신설 → 18/18. guide-boost·serp-ctr 승인 대기."
+   "note": "12-26 16:00: 엣지 불일치 3건 패치 3개를 rq-doking3-wonback-edge(0원)로 상정(requests 7·적용 0·git apply --check 3/3·패치본 회귀 18/18). 회귀 18/18(C8 신설). guide-boost·serp-ctr·edge 승인 대기, 공개 수정 0."
   }
  ],
  "completed": [
@@ -320,6 +320,24 @@
     "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/wonback/serp-south-korea-tax-refund-calculator-2026-12-24.png",
     "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/wonback/t343-calc-rate-serp-ctr-final-2026-12-25.md",
     "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/wonback/wonback-calc-50000-rate-2026-12-25.png"
+   ]
+  },
+  {
+   "id": "rq-doking3-wonback-edge",
+   "title": "5호 WonBack 계산기 엣지 패치 3건 승인 — 미달 ₩14,900 팁·면세 안내 1줄·₩6,000,001 즉시환급 문구 (0원, 공개 수정 0)",
+   "ask": "공개 페이지 변경이라 승인 전 적용은 0건입니다(패치 3개 파일만 준비, git apply --check 3/3·함께 exit 0). 12-26 10:10 T-351③ 라이브 실측에서 나온 불일치 3건을 패치 3개로 묶어 결재 1건으로 올립니다(모두 0원·공개 정적 페이지 문구/분기만). ① 미달 팁 누락 — assets/calc.js 216행 `var tier = eligible ? nextTier(amount) : null;` → `var tier = nextTier(amount);`(+주석 2줄). 전: ₩14,900 입력 시 `No refund`·`Below the KRW 15,000 minimum for one receipt.`만 표시(팁 없음) / 후: 기존 문구 + `Spend ₩100 more on this receipt (₩15,000) and the refund becomes ₩1,000 (+₩1,000).`(₩10,000→`Spend ₩5,000 more …`, ₩14,999→`Spend ₩1 more …`). 근거: nextTier()(154~156행)는 15,000 미만에서 이미 다음 구간 안내를 반환하는데 evaluate()의 eligible 분기가 막아 죽은 분기였다. ② 면세·비환급 안내 — index.html 172행(영수증 추가 버튼) 바로 아래 173행에 `<p class=\"hint\" id=\"receipt-eligibility-hint\">Only receipts from tax-refund shops count. Duty-free purchases and meals, hotels or transport are not eligible — leave them out, because the calculator treats every amount here as a VAT-included purchase.</p>` 1줄 추가(JS·계산 로직 변경 0). 전: 입력부 안내 0 — ₩50,000 넣으면 ₩3,000·6.0% 산출 / 후: 같은 결과 + 안내 1줄 표시. 근거: FAQ `Is this the same as duty free?`는 `No. Duty-free shops sell without VAT, so there is nothing to claim.`라고 안내하는데 계산기 입력부엔 그 안내가 없었다. ③ ₩6,000,001 즉시환급 문구 — assets/calc.js 203~205행 `amount >= INSTANT_MAX_PER_PURCHASE` 분기에서 `amount > AGENT_MAX_PER_RECEIPT`(6,000,000)이면 `KRW 1,000,000 or more cannot be refunded in store, and over KRW 6,000,000 is above the per-receipt counter limit too. Use the airport kiosk and customs desk.`로 분기(전: `KRW 1,000,000 or more cannot be refunded in store. Claim it at a refund counter or the airport kiosk.` 그대로 — 페이지 규칙표 `Refund through a downtown counter, per receipt — ₩6,000,000 or less`와 모순). ₩1,000,000·₩6,000,000 store 문구는 불변. ② 회귀 18/18 유지 조건: 패치 3개 적용본에 현재 regression.py(--local) 실행 → 18/18 통과(판정 18+참고 4·실패 0): C8 ₩50,000(₩3,000·VAT ₩4,545·6.0%·팁)과 ₩14,900(₩0·0.0%·미달 안내) 그대로, C3 경계·FAQPage·320px/200% 넘침 0px 불변. 적용 뒤에도 라이브 regression.py 18/18을 유지 조건으로 합니다(승인 후 적용 시 index.html 493행 캐시 쿼리 assets/calc.js?v=1215→v=1226 1줄 동반). ③ 적용 뒤 라이브 확인 절차: https://rh9ak9dnj-svg.github.io/ 에서 ㉠ ₩14,900 → `Below the KRW 15,000 minimum for one receipt.` + `Spend ₩100 more on this receipt (₩15,000) and the refund becomes ₩1,000 (+₩1,000).` ㉡ ₩50,000 → 입력부 `#receipt-eligibility-hint` 1줄(면세 안내) 표시, 결과 ₩3,000·6.0% ㉢ ₩6,000,001 + Refund at the store → 새 카운터 초과 문구(공항 키오스크·세관), ₩1,000,000·₩6,000,000 store 기존 문구 유지 → 회귀 18/18 → 카드 completed 기록. ④ 승인 전 적용 0: index.html md5 4e8463df861364079ec2458416e7c7db · assets/calc.js md5 ea029ee0af24748a0e3eb43225952022 그대로, 공개 수정 0. 상세 근거: office/keyring/assets/wonback/t355-wonback-edge-request-2026-12-26.md",
+   "due": "12-28",
+   "urgency": "보통",
+   "from": "T-355",
+   "evidence": [
+    "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/wonback/t355-wonback-edge-request-2026-12-26.md",
+    "commit:rh9ak9dnj-svg/rh9ak9dnj-svg.github.io@5781c42",
+    "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/wonback/t351-edge-cases-2026-12-26.md",
+    "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/wonback/t351-patch-calc-belowmin-tip.patch",
+    "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/wonback/t351-patch-dutyfree-hint.patch",
+    "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/wonback/t351-patch-calc-over6m-message.patch",
+    "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/wonback/t355-patched-regression-18-local-2026-12-26.json",
+    "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/wonback/t355-patched-smoke-2026-12-26.json"
    ]
   }
  ],
