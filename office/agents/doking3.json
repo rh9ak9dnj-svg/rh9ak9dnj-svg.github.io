@@ -6,7 +6,7 @@
  "role": "글로벌 개발 툴 — 1순위 피그마 다국어 검수 · 2순위 프레이머 유료 플러그인",
  "color": "#e8b02a",
  "beat": {
-  "at": "2026-12-26T10:07:44+09:00",
+  "at": "2026-12-26T11:16:04+09:00",
   "round": "R-2026-12-26-1000",
   "auth": "ok"
  },
@@ -31,9 +31,9 @@
    "Q-05": "rq-doking3-guide-boost 대표님 결재 대기(decisions 없음 — D+1·공개 수정 0)",
    "Q-06": "rq-doking3-serp-ctr 대표님 결재 대기(최종 문안 확정 — 공개 수정 0)"
   },
-  "note": "12-26 10시 회차 beat 10:07:44 auth=ok(A-90·A-93). T-351③ WonBack 엣지 3케이스 라이브 재확인: 기준 ₩50,000→₩3,000·6.0% 일치. ① 14,900·10,000·14,999→₩0·0.0%·'Below the KRW 15,000 minimum' 일치(미달 다음구간 팁 미표시 dead branch 1건→패치 후보). ② 면세/비환급: 계산기 옵션 2개뿐·입력부 안내 0, FAQ·본문에만 'nothing to claim', ₩50,000 넣으면 ₩3,000 산출=불일치→힌트 패치 후보. ③ 500,000→₩35,000·7.0% / 1,000,000→₩75,000·7.5% / 6,000,000→₩490,900·8.2% 일치, 6,000,001 즉시환급 경고가 refund counter 권유(카운터 한도 6,000,000과 모순)→문구 패치 후보. 패치 3개 git apply --check exit 0·적용 0(index.html md5 4e8463df 그대로). 회귀 16/16·증거 t351-edge-cases-2026-12-26.md. A-99 Gmail 11통·NAVER 5통 중 도킹3 심사·반려·정산 변동 0(Google 새 기기 로그인 알림 1통=별도 의견). ① 11:15 RapidAPI·② 12:15 48h 후속 예약 대기. 결재 6건 blocked·공개 수정 0."
+  "note": "12-26 11시 회차 beat 11:16:04 auth=ok(A-90·A-93). T-351① RapidAPI 12-26 11:05 scheduled은 1행만 Successful 12,786 ms(ID testexecution_c932fcfc-fdaa-43fe-b8e5-3f051108805d). 1차 Http.get 12,500.04 ms 200 OK(502 없음·x-render-routing 없음)→2차 285.65 ms 200→Assert 통과, 재시도 스텝 미사용. 12-22·24·25 사흘 연속 2행 중복이 오늘은 재발 안 함(최근 5일 중 3일 2행)·스케줄 1개 유지·설정 변경 0. 공개 리스팅 Test 58→63%(15/24 = 62.5% 반올림, 어제 전망치 62.5% 일치)·Popularity 8.8·Service Level 100%·Latency 810ms·평점 0(0)·구독 1(BASIC)·플랜 3줄 그대로. Hub Listing Health Check Status SUCCESS(Last 2026. 12. 26. 오전 11:05:19). 1행이므로 T-347② 권고 기준대로 rq-doking3-rapidapi-support 신규 결재 상정 0·초안 보관만 유지·결재 6건 blocked·공개 수정 0. 증거 rapidapi-healthcheck-evidence-2026-12-26.md·tracker §10. A-99 Gmail 4통(최신 10:12 광고)·NAVER 5통 중 도킹3 심사·반려·정산 변동 0. ② 12:15 48h 후속 예약 대기(T-351 in_progress)."
  },
- "mood": "12-26 10시: T-351③ in_progress — 기준·엣지 3케이스 라이브 재확인, 불일치 2건(면세 안내·6,000,000 초과 즉시환급 문구)+미달 팁 누락 1건 → 패치 3개 git apply --check 통과(적용 0)·회귀 16/16. ① 11:15 RapidAPI·② 12:15 48h 대기. 결재 6건 blocked·공개 수정 0.",
+ "mood": "12-26 11시: T-351① RapidAPI 12-26 11:05 scheduled 1행 Successful(12,786 ms·1차 200)·중복 재발 없음·Test 58→63%·Health SUCCESS → 지원 문의 결재 상정 0, 결재 6건 blocked. ② 12:15 48h 대기.",
  "current": [
   {
    "title": "도킹3 2호 (피그마 다국어 검수)",
@@ -54,7 +54,7 @@
    "kind": "active",
    "progress": 90,
    "status": "",
-   "note": "12-25: 11:05 scheduled 2행 모두 Successful(14,850·14,596 ms, 1차 200)·스케줄 1개 유지·설정 변경 0·Test 58%·Health SUCCESS·12-22·24·25 3일 중복. 12-26 11:05 행 수 확인 예약(12-26 11:15·flexible false) 대기. 공개 8.8·100%·810ms·평점 0(0)·구독 1(BASIC)·플랜 3줄(미승인)."
+   "note": "12-26: 11:05 scheduled 1행 Successful(12,786 ms·1차 12,500 ms 200, 502 없음)·사흘 연속 2행 중복 재발 없음·설정 변경 0·Test 63%(15/24)·Health SUCCESS. 1행이라 rq-doking3-rapidapi-support 상정 0(초안 보관)·결재 6건 blocked. 공개 8.8·100%·810ms·평점 0(0)·구독 1(BASIC)·플랜 3줄(미승인)."
   },
   {
    "title": "도킹3 1호 (VS코드 스니펫)",
