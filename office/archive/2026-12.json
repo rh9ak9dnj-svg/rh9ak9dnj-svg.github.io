@@ -2573,6 +2573,17 @@
       "data:office/keyring/assets/qa-1222/littly-1222-report-7d-2026-12-22-1840.png",
       "url:https://litt.ly/dokingnote"
      ]
+    },
+    {
+     "at": "12-23 10:05",
+     "title": "12-23 2일 주기 퀄리티 업데이트 — 사무실 완료목록 [object Object] 수정·data.json 136KB 다이어트(check_all 0/0)·리틀리 대표문구 7건 1줄 정비·티스토리 38편/네이버 23편 전수",
+     "note": "① 사무실 화면 결함: index.html 이 members.completed(객체 {at,title,note})를 문자열로 가정해 esc(x) 로만 찍어 4명 카드 '최근 완료 보고' 가 12건씩 [object Object] 로 보였다 → 객체면 [at] title — note 로 렌더하게 수정(index.html). ② data.json 159,663B(156KB 경고) → 136,398B: 완료 48건 note 가 카드 상한 240자를 넘어 최대 1,630자였다 → 사본만 240자로 자르고(원문은 카드 유지)·카드에서 재합침·pendingApprovals 20건·dDay 8건 재계산. check_all 실패 0·경고 0. ③ 리틀리: 375px 실측 대표문구 5건이 단어 중간 잘림(크리/너 등) → 7건 정비, 전 12건 1줄(카드 96→84px·페이지 1,763→1,703px), 링크·가격·썸네일 불변, 36% 배지 0. ④ 티스토리 공개 38편: lint 평균 49.5점·100점 7편(76·32 신규), 사이트맵 47개 200·내부 링크 278개 중 404 18건(변동 0), 375px 38편 넘침 0, 수정 팩 38편 기준 최신화. ⑤ 네이버 공개 23편: 글 23·이웃 39·전체 2,250(+124), 375px 넘침 0·표 잘림 1(12-10 교토)·문장 붙임 1·내부 링크 0편 13·alt 0/23, 최신 대영박물관 글 공식 시간과 일치. ⑥ 스레드 30일 17,143/14,900/202/+0 · 12-22 글 18h26 52·39·0·0 · 12-21 42h30 48·36·0·0 · 리틀리 7일 28뷰·0클릭. T-325 다음 후보(가격 힌트) notes.md·work/threads/1223-post. ⑦ Drive 01_도킹1234_전체현황판·04_보안·작업_로그 12-23 갱신.",
+     "evidence": [
+      "data:office/keyring/assets/qa-1223/littly-audit-after-1223.json",
+      "data:office/keyring/assets/qa-1223/tistory-link-check-1223.json",
+      "data:office/keyring/assets/qa-1223/naver-audit-23.json",
+      "data:office/keyring/assets/qa-1223/threads-funnel-1223.json"
+     ]
     }
    ],
    "delivered": [
