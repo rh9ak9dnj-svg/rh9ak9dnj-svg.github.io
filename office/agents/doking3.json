@@ -31,7 +31,7 @@
    "Q-05": "rq-doking3-guide-boost 대표님 결재 대기(decisions 없음 — D+1·공개 수정 0)",
    "Q-06": "rq-doking3-serp-ctr 대표님 결재 대기(최종 문안 확정 — 공개 수정 0)"
   },
-  "note": "12-26 11시 회차 beat 11:16:04 auth=ok. ① RapidAPI 12-26 11:05 scheduled 1행 Successful 12,786 ms·Test 58→63%·Health SUCCESS → 지원 문의 상정 0(25f4fa9). ②③ 12-26 10시 WonBack 엣지 3케이스 라이브 재확인·패치 3개 적용 0·회귀 16/16(5781c42). ② 12-26 11:43 48h 회차 — 3호 HTTPException 401/403/404/405/503 오류 봉투(45ab566·pytest 324→329·라이브 403 FORBIDDEN)·1호 vsix .github/workflows 유출 제거(890bdec·21→20파일)·5호 회귀 C8(18/18)·2호 verify accuracy.json(44531bf). 결재 6건 blocked·공개 수정 0·승인 전 외부 발송 0. A-100 Gmail 24h 11통·NAVER 1통 중 도킹3 제품 0."
+  "note": "12-26 11시 회차 beat 11:16:04 auth=ok. ① RapidAPI 12-26 11:05 scheduled 1행 Successful 12,786 ms·Test 58→63%·Health SUCCESS → 지원 문의 상정 0(25f4fa9). ②③ 12-26 10시 WonBack 엣지 3케이스 라이브 재확인·패치 3개 적용 0·회귀 16/16(5781c42). ② 12-26 11:43 48h 회차(b76be98) — 3호 HTTPException 401/403/404/405/503 오류 봉투(45ab566·pytest 324→329·라이브 403 FORBIDDEN)·1호 vsix .github/workflows 유출 제거(890bdec·21→20파일)·5호 회귀 C8(18/18)·2호 verify accuracy.json(44531bf). 결재 6건 blocked·공개 수정 0·승인 전 외부 발송 0. A-100 Gmail 24h 11통·NAVER 1통 중 도킹3 제품 0."
  },
  "mood": "12-26 11:43 48h: T-351 done — 3호 HTTPException 오류 봉투(45ab566·329·라이브 확인)·1호 vsix .github 유출 제거(890bdec·claims 30)·5호 회귀 C8(18/18)·2호 verify accuracy.json(44531bf). 결재 6건 blocked.",
  "current": [
@@ -81,8 +81,8 @@
  "completed": [
   {
    "at": "12:07",
-   "title": "T-351 마감 (12-26 48h) — 3호 HTTPException(401/403/404/405/503) 오류 봉투(45ab566·pytest 324→329·라이브 403 FORBIDDEN) · 1호 0.3.4 vsix .github/workflows 유출 제거(890bdec·21→20파일·claims 27→30) · 5호 회귀 C8 기준·미달(18/18) · 2호 verify accuracy.json 더럽힘 수정(44531bf)",
-   "note": "11:43~12:10 KST. beat 11:45:25 auth=ok(첫 실행 401 → 재실행 ok). 실측: 1호 내려받기 143·설치 12·v0.3.3·평점 0·148/148·순위 2/50·1/50·3/50·40/50 / 2호 162/162·claims 41·zip↔dist 3/3 / 3호 pytest 324→329·콜드 13.45초 200·11 URL 200·320/375/414px 0px / 4호 vitest 159·tsc 0·zip↔dist 5파일 / 5호 회귀 16→18/18. M1 3호 api.py StarletteHTTPException 핸들러(401/403/404/405/429/503 봉투·hint·Allow 헤더·retryable 429/503) — 직접 403 FORBIDDEN 봉투 라이브 확인 · M2 1호 .vscodeignore .github/** + 재패키징(1,322,174→1,320,536 B, extension.js md5 e8532fe396 유지) + check-claims vsix 중앙 디렉터리 검사(옛 vsix FAIL 실증) · M3 5호 regression.py C8(₩50,000→₩3,000·₩4,545·6.0%·팁 / ₩14,900→₩0·0.0%·미달 안내) · M4 2호 accuracy.test.ts stableReport(타이밍만 다르면 유지). 결재 6건 blocked·공개 수정 0. A-100 Gmail 11통·NAVER 1통 도킹3 0. 증거 t351-2-round-48h-2026-12-26.md."
+   "title": "T-351 마감 ① 25f4fa9 · ② b76be98 · ③ 5781c42 — 3호 HTTPException(401/403/404/405/503) 오류 봉투(45ab566·pytest 324→329·라이브 403 FORBIDDEN) · 1호 0.3.4 vsix .github/workflows 유출 제거(890bdec·21→20파일·claims 27→30) · 5호 회귀 C8 기준·미달(18/18) · 2호 verify accuracy.json 더럽힘(44531bf)",
+   "note": "① 25f4fa9(11:05 scheduled 1행 12,786 ms·Test 63%·Health SUCCESS) · ② b76be98(이 회차 48h: 45ab566·890bdec·44531bf) · ③ 5781c42(WonBack 엣지 3케이스·패치 3개 적용 0·회귀 16/16). 11:43~12:10 KST. beat 11:45:25 auth=ok(첫 실행 401 → 재실행 ok). 실측: 1호 내려받기 143·설치 12·v0.3.3·평점 0·148/148·순위 2/50·1/50·3/50·40/50 / 2호 162/162·claims 41·zip↔dist 3/3 / 3호 pytest 324→329·콜드 13.45초 200·11 URL 200·320/375/414px 0px / 4호 vitest 159·tsc 0·zip↔dist 5파일 / 5호 회귀 16→18/18. M1 3호 api.py StarletteHTTPException 핸들러(401/403/404/405/429/503 봉투·hint·Allow 헤더·retryable 429/503) — 직접 403 FORBIDDEN 봉투 라이브 확인 · M2 1호 .vscodeignore .github/** + 재패키징(1,322,174→1,320,536 B, extension.js md5 e8532fe396 유지) + check-claims vsix 중앙 디렉터리 검사(옛 vsix FAIL 실증) · M3 5호 regression.py C8(₩50,000→₩3,000·₩4,545·6.0%·팁 / ₩14,900→₩0·0.0%·미달 안내) · M4 2호 accuracy.test.ts stableReport(타이밍만 다르면 유지). 결재 6건 blocked·공개 수정 0. A-100 Gmail 11통·NAVER 1통 도킹3 0. 증거 t351-2-round-48h-2026-12-26.md."
   },
   {
    "at": "12:28",
