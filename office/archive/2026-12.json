@@ -2562,6 +2562,25 @@
       "drive:1Ar2CWWqnQuyZKKgqkzmeovHrwnMdPapd",
       "data:office/keyring/assets/qa-1222/threads-1222-post-insights-3h-2026-12-22-1835.png"
      ]
+    },
+    {
+     "at": "12-22 18:37",
+     "title": "T-316·T-321 완료 — 15:15 스레드 세탁조 클리너 DhPYsUeEqME 3시간 지표(47·33·0·0·좋아요 2·답글 2) + 리틀리 36% 배지 0 복원 + 프로필 힌트 실험",
+     "note": "15:15 게시 DhPYsUeEqME(본문 225자·무링크·프로필 힌트 1줄+질문 1줄·첫 답글 B안 ASCII UTM). 18:34 실측(게시 3시간 19분): 조회 47·조회한 사람 33·프로필 방문 0·팔로우 0·좋아요 2·답글 2(외부 답글 lkjhpoiu13 1) — 12-21 B안(32·21·0·0) 대비 조회 +47%·조회한 사람 +57%, 프로필 0 그대로. 리틀리 7일 18:34 35뷰·0클릭·0%(15:13 33뷰→+2) · 36% 배지 15:11 복원·18:34까지 0(이불 압축팩 17,900원 단일). notes.md T-308 표에 12-22 행·결과 반영. 52시간 비교는 12-23 19:20 이후.",
+     "evidence": [
+      "url:https://www.threads.com/@doking.note/post/DhPYsUeEqME",
+      "data:office/keyring/assets/qa-1222/threads-1222-post-insights-3h-2026-12-22-1835.png",
+      "data:office/keyring/assets/qa-1222/littly-1222-report-7d-2026-12-22-1840.png",
+      "url:https://litt.ly/dokingnote"
+     ]
+    }
+   ],
+   "delivered": [
+    {
+     "at": "12-19 12:10",
+     "drive": "2026-12-19-review-1200.md",
+     "bytes": 21115,
+     "id": "1zsHhA-BUo-HiA4yI4YpeRvZynCl00bcg"
     }
    ]
   },
@@ -3396,6 +3415,16 @@
     "statusTone": "warn",
     "updatedAt": "2026-12-19T12:14:00+09:00",
     "note": "R-2026-12-19-1000 집계: 시작 4/4(도킹1 10:01·도킹2 12-18 18:45·도킹3 11:15·도킹4 10:08) · 완료 2/4(도킹3·도킹4) · 미이행 2(도킹1 T-281 in_progress due 15:00·도킹2 T-283/T-284) · 무응답 0 · auth 401 0. 회차 창 커밋 9건(도킹1 4·도킹2 2·도킹3 2·도킹4 1). 실물 14건: 티스토리 69편 라이브 200·meta 400자·published 07:00:21·평균 44.3·57번 62→100 · 노션 캡처 사이드바 절단 A-98 통과·c6c8752 4행 마스킹 0건 · Notion 12-19 04:26 7호 재심사 반려(스크린샷 도구 오류) — 도킹2 미반영, 공개 검색 10건 중 1위·US$17·메인 스크린샷 옛 제목 · RapidAPI 11:05 scheduled Successful 13,510ms·Health Check SUCCESS·Test 44→42·8.8·100%·810ms · KDP 5권 Paperback Live·1·4호 설명 1줄·3호 구 카테고리(72h 창 12-20 18:20)·6호 사람 확인 차단·Drive 7장 md5 7/7·A-98 0건 · Etsy·포토몬 blocked 유지. A-99 신설(회차 시작 때 밤사이 메일 확인), pendingApprovals 14→16(rq-doking2-pa28·rq-doking3-adsense), mailfeed 8건, check_all 경고 0. 검수록 office/keyring/meetings/2026-12-19-review-1200.md."
+   },
+   {
+    "id": "rp123",
+    "title": "12-20 12:00 검수 — 시작 4/4·완료 1/4(도킹3)·미이행 3·무응답 0·401 1(도킹3)·실물 17건(통과 11·결함 1·미이행 1·부분·주의 2·진행 1·참고 1)·지시 4건(T-304~T-307)",
+    "author": "도킹1",
+    "reviewer": "도킹1",
+    "status": "주의 — 54번 라이브 75점 P0 S2(공식 출처 0)·S4 / 노션 7호 2번 미리보기 옛 제목 썸네일·'mobile' 캡처가 1920×945 데스크톱 / 도킹4 delivered에 kdp_dashboard 1장 누락·KDP 2주 0판매→광고 미집행(안 A) 권고",
+    "statusTone": "warn",
+    "updatedAt": "2026-12-20T12:16:00+09:00",
+    "note": "R-2026-12-20-1000 집계: 시작 4/4(도킹1 12-19 18:47·도킹2 18:50·도킹3 11:44·도킹4 10:03) · 완료 1/4(도킹3) · 미이행 3(도킹1 T-292 미이행→T-304·도킹2 T-300 in_progress·도킹4 T-297 in_progress) · 무응답 0 · auth 401 1(도킹3 — 커밋 5건 성공). 회차 창 커밋 7건. 실물 17건: 54번 07:00:58 공개 200·meta 400이나 검사기 75점 P0 S2(공식 링크 0)·S4 실패 / 도킹2 T-299 공개 200·og:title 새 제목·'Solo freelancer back office' 10건 1위·desktop 캡처 새 커버 — 단 2번 미리보기 옛 제목·'mobile' 캡처 1920×945 데스크톱·Drive 48h 보고서 7820B=delivered·Q-06 핸들 마스킹 / 도킹3 GSC 1/11·요청 2/4·RapidAPI 42%·8.8·100%·810ms·13,208ms·48h 라이브 재현(meta 158/148/153·16 Dec 2026·sitemap 12-20·랜딩 JSON·overflow-x) / 도킹4 키워드 7칸 캡처·pa30 제안표·Drive md5 19/19·KDP Orders 5권 0·$0·4호 A+ 잘림·delivered kdp_dashboard 1장 누락. A-97 T-292·T-297→T-304·T-307 재발급, mailfeed 9건, data.json 재합침(pendingApprovals 15), 요청 15열림·결정 0, check_all 0/0. 검수록 office/keyring/meetings/2026-12-20-review-1200.md."
    }
   ]
  }
