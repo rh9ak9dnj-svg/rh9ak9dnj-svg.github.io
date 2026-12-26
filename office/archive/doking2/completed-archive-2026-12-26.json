@@ -2,12 +2,17 @@
  "schema": 1,
  "kind": "completed-archive",
  "id": "doking2",
- "note": "카드 completed 상한(12건) 때문에 12-26 T-350 회차에서 내린 기록 1건. 카드에서 지워도 근거는 남긴다. (T-294 (d-1219-003 승인) 검로드 7호 상품명·새 커버 'Freelancer )",
+ "note": "카드 completed 상한(12건) 때문에 12-26 회차(T-350·T-354)에서 내린 기록 2건. 카드에서 지워도 근거는 남긴다.",
  "items": [
   {
    "at": "12-19 12:22",
    "title": "T-294 (d-1219-003 승인) 검로드 7호 상품명·새 커버 'Freelancer Cash Flow OS' 통일 및 전후 비교",
    "note": "변경 전/후 비교 — 상품명: 'Freelancer Business OS — Clients, Projects, Invoices and Cash Flow (Notion + Excel)' → 'Freelancer Cash Flow OS — Clients & Invoices' | 커버: 기존 PDF 첫 장 → 노션 새 커버와 동일한 1280×720 'Freelancer Cash Flow OS' 배너(9번 슬롯) | 구매 화면: $17 → 체크아웃 KRW 자동감지 ₩23,059+VAT ₩2,311=₩25,370(전 ₩23,159+₩2,311), Tipping 비활성 유지. 공개 Before/After 캡처(gumroad-7-before-1219.png, gumroad-7-after-1219.png) 커밋 및 requests에서 rq-doking2-pa28 제거(A-96)"
+  },
+  {
+   "at": "12-19 16:31",
+   "title": "도킹2 48시간 대규모 퀄리티 업데이트 (3건 실물 개선 및 검수함 업로드)",
+   "note": "실측(크티 30일 조회 457·36호 8, 검로드 조회 132·체크아웃 15, 노션 보기 4) 바탕 ① 검로드 프로필 섹션 'All 15 products'·'Freelancer Cash Flow OS' 통일 저장 ② 검로드 무료 에디션(ewhuls) Receipt 커스텀 메시지 0자→352자(Agency Retainer Profit OS + 코드 FLOOR25 25% 할인) 연결 ③ 크티 플레이스 최상단 '1월 부가세 신고 전 대사 3가지' 피드 발행 및 36호 태그 연결(post/3). reports/2026-12-19_48h_품질업데이트_도킹2.md Drive 검수함 업로드"
   }
  ]
 }
