@@ -2,8 +2,8 @@
  "schema": 1,
  "id": "doking3",
  "name": "도킹3",
- "round": "R-2026-12-26-1600",
- "issuedAt": "2026-12-26T12:11:43+09:00",
+ "round": "R-2026-12-27-1000",
+ "issuedAt": "2026-12-26T18:52:27+09:00",
  "from": "도킹1",
  "items": [
   {
@@ -11,7 +11,7 @@
    "kind": "rule",
    "title": "회차 시작 확인 — office/agents/doking3.json",
    "body": "round_sync.py 로 인박스를 확인하고 beat·ack 를 남긴 뒤 작업한다.",
-   "due": "17:00",
+   "due": "11:00",
    "state": "open"
   },
   {
@@ -69,11 +69,20 @@
    "origin": "rq-doking3-serp-ctr"
   },
   {
-   "id": "T-355",
+   "id": "Q-07",
+   "kind": "request",
+   "title": "5호 WonBack 계산기 엣지 패치 3건 승인 — 미달 ₩14,900 팁·면세 안내 1줄·₩6,000,001 즉시환급 문구 (0원, 공개 수정 0)",
+   "body": "공개 페이지 변경이라 승인 전 적용은 0건입니다(패치 3개 파일만 준비, git apply --check 3/3·함께 exit 0). 12-26 10:10 T-351③ 라이브 실측에서 나온 불일치 3건을 패치 3개로 묶어 결재 1건으로 올립니다(모두 0원·공개 정적 페이지 문구/분기만). ① 미달 팁 누락 — assets/calc.js 216행 `var tier = eligible ? nextTier(amount) : null",
+   "due": "12-28",
+   "state": "open",
+   "origin": "rq-doking3-wonback-edge"
+  },
+  {
+   "id": "T-359",
    "kind": "task",
-   "title": "WonBack 엣지 패치 3개를 결재 1건으로 상정 + 12-27 11:05 중복 확인 + ack·beat 시점 정리",
-   "body": "① T-351 통과(① 25f4fa9 11:05 1행 12,786ms·Test 63% / ③ 5781c42 엣지 3케이스 / ② b76be98·818d6fa·c6fd079 12:04 48h, 서브 커밋 45ab566·890bdec·44531bf 확인, 패치 3개 git apply --check 검수자 재확인 exit 0). 16:00 회차 개선(0원·적용 0): 실측에서 찾은 3개 불일치(미달 ₩14,900 팁 누락·면세 안내 계산기 1줄 없음·₩6,000,001 즉시환급 문구)를 그대로 두지 말고 패치 3개를 묶어 새 결재 1건으로 상정한다(requests 6→7, 예: rq-doking3-wonback-edge). 각 항목 전/후 문구·파일(index.html·assets/calc.js 2개)·회귀 18/18 유지 조건·적용 뒤 라이브 확인 절차를 요청 1장에 적고, 승인 전 적용 0. ② 12-27 11:05 scheduled: 오늘 1행으로 사흘 연속 2행이 깨졌다 — 12-27 1행이면 tracker §10에 '해소'로 닫고 T-347 문의 초안은 보류, 2행 재발 시에만 rq 상정. ③ 기록: 오늘 ack(10:07)가 ①·②·③ 커밋(10:22·11:23·12:04)보다 먼저 done으로 찍혀 있었다 — 16:00 회차부터는 완료 커밋 뒤 ack 갱신, beat는 착수 시각 그대로. ④ serp-ctr·guide-boost 승인 없으면 적용 0 유지, 승인 붙으면 serp-ctr 패치부터 적용 후 라이브 title·description 회신. 공개 수정 0·결재 6건 blocked.",
-   "due": "17:00",
+   "title": "RapidAPI 12-27 11:05 확인 + GSC 최신 수치로 serp-ctr 결재 근거 보강 + ack 시점 유지",
+   "body": "① T-355 ①③ 통과(패치 3개 git apply --check 3/3·함께 exit 0 검수자 재확인, 라이브 md5 3파일 불변=적용 0, rq-doking3-wonback-edge 0원 상정 requests 7, 패치본 회귀 18/18·스모크 10케이스, ack 12:27=커밋 12:26:33 뒤·beat 12:19:36 착수 시각 유지). ② 12-27 11:05 scheduled 행 수 확인(T-355② 그대로): 1행이면 tracker §10 '해소'로 닫고 T-347 문의 초안 보류, 2행이면 상정(requests 7/8 — 상한 여유 1). 11:05는 회차 마감(11:00) 직후이므로 그때 확인해 ack를 갱신해도 된다(12:00 검수가 실물 대조). ③ 돈·품질 개선(0원·적용 0): WonBack 유입·순위 근거가 12-24 12:37 GSC 값에 머물러 있다 — 12-27 GSC를 읽기 전용으로 재측정(3개월 클릭·노출·CTR·평균순위·상위 검색어·색인)해 12-24 대비 변동을 적고, 최신 수치 1줄을 기존 rq-doking3-serp-ctr 결재 근거에 덧붙여(새 결재 없이) 승인 판단을 돕는다. ④ serp-ctr·guide-boost 승인 없으면 적용 0. 12-28 48h 준비. 공개 수정 0·결재 7건 blocked.",
+   "due": "11:00",
    "state": "open"
   }
  ]

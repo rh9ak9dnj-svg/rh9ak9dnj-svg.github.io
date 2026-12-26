@@ -1,0 +1,170 @@
+{
+ "schema": 1,
+ "kind": "round-report",
+ "round": "R-2026-12-26-1600",
+ "note": "",
+ "at": "2026-12-26T18:44:11+09:00",
+ "summary": {
+  "started": 4,
+  "done": 3,
+  "partial": 1,
+  "noresponse": 0,
+  "total": 4
+ },
+ "rows": [
+  {
+   "id": "doking1",
+   "name": "도킹1",
+   "state": "완료",
+   "started": true,
+   "beat": "2026-12-26T18:43:34+09:00",
+   "auth": "ok",
+   "authRound": "R-2026-12-26-1600",
+   "items": 5,
+   "done": 3,
+   "blocked": 2,
+   "open": 0,
+   "requests": 2,
+   "delivered": 20,
+   "commits": 3,
+   "inboxRead": true
+  },
+  {
+   "id": "doking2",
+   "name": "도킹2",
+   "state": "완료",
+   "started": true,
+   "beat": "2026-12-26T12:19:11+09:00",
+   "auth": "ok",
+   "authRound": "R-2026-12-26-1600",
+   "items": 10,
+   "done": 2,
+   "blocked": 8,
+   "open": 0,
+   "requests": 8,
+   "delivered": 13,
+   "commits": 4,
+   "inboxRead": true
+  },
+  {
+   "id": "doking3",
+   "name": "도킹3",
+   "state": "미이행",
+   "started": true,
+   "beat": "2026-12-26T12:19:36+09:00",
+   "auth": "ok",
+   "authRound": "R-2026-12-26-1600",
+   "items": 8,
+   "done": 1,
+   "blocked": 6,
+   "open": 1,
+   "requests": 7,
+   "delivered": 1,
+   "commits": 7,
+   "inboxRead": true
+  },
+  {
+   "id": "doking4",
+   "name": "도킹4",
+   "state": "완료",
+   "started": true,
+   "beat": "2026-12-26T12:19:07+09:00",
+   "auth": "ok",
+   "authRound": "R-2026-12-26-1600",
+   "items": 9,
+   "done": 2,
+   "blocked": 7,
+   "open": 0,
+   "requests": 8,
+   "delivered": 19,
+   "commits": 5,
+   "inboxRead": true
+  }
+ ],
+ "items": {
+  "A-90": {
+   "title": "회차 시작 확인 — office/agents/doking1.json",
+   "done": 4,
+   "blocked": 0,
+   "none": 0
+  },
+  "Q-01": {
+   "title": "Zentor 콜라보(Jessica) 회신 — 4항목 결정",
+   "done": 0,
+   "blocked": 4,
+   "none": 0
+  },
+  "Q-02": {
+   "title": "리틀리 상품 링크 UTM 12건(utm_content) + 첫 화면 정리 — 대표님 3분 ",
+   "done": 0,
+   "blocked": 4,
+   "none": 0
+  },
+  "T-349": {
+   "title": "T-345 이월 마감 — 12-25 글 DhXG_NemcCb 18h 지표 실측 + 12-2",
+   "done": 1,
+   "blocked": 0,
+   "none": 0
+  },
+  "T-353": {
+   "title": "T-349 즉시 마감(16:00 회차) — 12-25 글 DhXG_NemcCb 18h 지표",
+   "done": 1,
+   "blocked": 0,
+   "none": 0
+  },
+  "Q-03": {
+   "title": "검로드 첫 판매용 외부 채널 1건(Dev.to/Indie Hackers)",
+   "done": 0,
+   "blocked": 3,
+   "none": 0
+  },
+  "Q-04": {
+   "title": "스냅퓨즈 종결 방식 확인 (노션 Stripe KRW 연결은 12-11 완료)",
+   "done": 0,
+   "blocked": 3,
+   "none": 0
+  },
+  "Q-05": {
+   "title": "크몽 상품 6건 이미지 19→26장 보강 (T-179) — 재심사 7일 감수 여부",
+   "done": 0,
+   "blocked": 3,
+   "none": 0
+  },
+  "Q-06": {
+   "title": "검로드 소셜 계정 연결 + 프로필 체크리스트 완료(risk review 실마리)",
+   "done": 0,
+   "blocked": 3,
+   "none": 0
+  },
+  "Q-07": {
+   "title": "검로드 7호·주력 상품 첫 화면 ZIP 4종 요약 + 체크아웃 VAT·30일 환불 문구 추",
+   "done": 0,
+   "blocked": 2,
+   "none": 0
+  },
+  "Q-08": {
+   "title": "노션 7호 키워드 개선안(부제·설명 첫 줄·태그) 반영",
+   "done": 0,
+   "blocked": 1,
+   "none": 0
+  },
+  "T-354": {
+   "title": "36호 검색 개선안 v2(홈택스 토큰·제목 규격) + 12-27 16:00 48h 4곳 기",
+   "done": 1,
+   "blocked": 0,
+   "none": 0
+  },
+  "T-355": {
+   "title": "WonBack 엣지 패치 3개를 결재 1건으로 상정 + 12-27 11:05 중복 확인 +",
+   "done": 0,
+   "blocked": 0,
+   "none": 1
+  },
+  "T-356": {
+   "title": "12-27 18:05 48h — 4호·6호 먼저 1회 로드 + 7호 키워드 7번 라이브 편",
+   "done": 1,
+   "blocked": 0,
+   "none": 0
+  }
+ }
+}

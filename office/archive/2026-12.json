@@ -2584,6 +2584,17 @@
       "data:office/keyring/assets/qa-1223/naver-audit-23.json",
       "data:office/keyring/assets/qa-1223/threads-funnel-1223.json"
      ]
+    },
+    {
+     "at": "12-23 12:13",
+     "title": "12-23 12:00 검수 — 시작 2/4·완료 0/4·미이행 2(도킹1 T-325·도킹2 T-326 진행)·무응답 2(도킹3·도킹4 인박스 안읽음)·401 0, 실물 15건(통과 9·주의 1·진행 2·미이행 3), 지시 3건(T-330~T-332)+T-325~T-329 이월, mailfeed 8건, R-2026-12-23-1600 발행",
+     "note": "R-2026-12-23-1000: 도킹1 2일 주기 업데이트 통과(index.html [object Object] 48건 수정 라이브 200·data.json 159,663→136,398B·check_all 0/0·리틀리 7건 1줄 84px·티스토리 38편 평균 49.5·100점 7·네이버 23편·스레드 30일 17,143), T-325 준비 완료(candidate 8,403B·notes 18h26 52·39·42h30 48·36·36% 배지 0)·15:00·18:00 미도래. 도킹2 T-326 partial(a82017f: pa31 evidence 09f74eb 정정·pa30 체크아웃 이탈 실측 흡수 — pa30 evidence a82017f 정정 지시, 48h 미완). 도킹3·도킹4 무응답(인박스 안읽음·커밋 0·Drive 신규 0) → T-331·T-332 복귀 지시. delivered 37건 바이트 37/37·md5 35/35, Gmail 업무 신규 1(Notion/Stripe 재발송)·네이버 MS 새 로그인 1(Xbox Web 23:16), 열린 결재 20건 변동 0, check_all 0/0, check_data PII 0, compact 완료. 검수록 30,838B·md5 ed86faaa.",
+     "evidence": [
+      "data:office/report/R-2026-12-23-1000.json",
+      "data:office/keyring/meetings/2026-12-23-review-1200.md",
+      "data:office/keyring/assets/qa-1223/littly-changes-1223.json",
+      "data:office/keyring/assets/qa-1223/tistory-lint-38.json"
+     ]
     }
    ],
    "delivered": [
@@ -2592,6 +2603,12 @@
      "drive": "2026-12-19-review-1200.md",
      "bytes": 21115,
      "id": "1zsHhA-BUo-HiA4yI4YpeRvZynCl00bcg"
+    },
+    {
+     "at": "12-18 18:44",
+     "drive": "2026-12-18-review-1830.md",
+     "bytes": 20645,
+     "id": "1euU7aEzjPtSEmPhgNey9HTLNRwv7WZct"
     }
    ]
   },
@@ -3436,6 +3453,16 @@
     "statusTone": "warn",
     "updatedAt": "2026-12-20T12:16:00+09:00",
     "note": "R-2026-12-20-1000 집계: 시작 4/4(도킹1 12-19 18:47·도킹2 18:50·도킹3 11:44·도킹4 10:03) · 완료 1/4(도킹3) · 미이행 3(도킹1 T-292 미이행→T-304·도킹2 T-300 in_progress·도킹4 T-297 in_progress) · 무응답 0 · auth 401 1(도킹3 — 커밋 5건 성공). 회차 창 커밋 7건. 실물 17건: 54번 07:00:58 공개 200·meta 400이나 검사기 75점 P0 S2(공식 링크 0)·S4 실패 / 도킹2 T-299 공개 200·og:title 새 제목·'Solo freelancer back office' 10건 1위·desktop 캡처 새 커버 — 단 2번 미리보기 옛 제목·'mobile' 캡처 1920×945 데스크톱·Drive 48h 보고서 7820B=delivered·Q-06 핸들 마스킹 / 도킹3 GSC 1/11·요청 2/4·RapidAPI 42%·8.8·100%·810ms·13,208ms·48h 라이브 재현(meta 158/148/153·16 Dec 2026·sitemap 12-20·랜딩 JSON·overflow-x) / 도킹4 키워드 7칸 캡처·pa30 제안표·Drive md5 19/19·KDP Orders 5권 0·$0·4호 A+ 잘림·delivered kdp_dashboard 1장 누락. A-97 T-292·T-297→T-304·T-307 재발급, mailfeed 9건, data.json 재합침(pendingApprovals 15), 요청 15열림·결정 0, check_all 0/0. 검수록 office/keyring/meetings/2026-12-20-review-1200.md."
+   },
+   {
+    "id": "rp124",
+    "title": "12-20 18:30 검수 — 시작 4/4·완료 2/4(도킹3·도킹4)·미이행 2(도킹1 T-304 blocked·도킹2 T-305 in_progress)·무응답 0·401 0·실물 17건(통과 14·부분 1·주의 1·진행 1)·지시 4건(T-308~T-311)",
+    "author": "도킹1",
+    "reviewer": "도킹1",
+    "status": "통과 다수 — 도킹3 T-306(색인 요청 2/2 성공·보고서 1/11)·도킹4 T-307(3호 카테고리 72h 후 Publish 1회·18:35 게시 메일·6호 $9.99/A+·7호 체크포인트)·도킹2 16:45 Notion 7호 게시 승인·ZIP 캡처 / 주의: delivered 유료광고 bytes 15,844 vs 19,971 / 내 파일 PII 7건 마스킹",
+    "statusTone": "run",
+    "updatedAt": "2026-12-20T18:44:00+09:00",
+    "note": "R-2026-12-20-1600 집계: 시작 4/4(도킹1 12:13:11·도킹2 12:15:04·도킹3 12:15:13·도킹4 12:14:54, 모두 inboxRead 읽음) · 완료 2/4(도킹3·도킹4) · 미이행 2(도킹1 T-304 blocked·T-303 미도래→T-308 재발급, 도킹2 T-305 in_progress) · 무응답 0 · auth 401 0. 회차 창 작업 커밋 5건. 실물 17건: 내 54 라이브 75점(5=12·3=25) 그대로·qa-1220 sim-after 3건 100점·캡처 3장 / 도킹2 T-300 Gumroad UTC 캡처 Views 141·Opened checkout 15·Buy 0 · T-305 12:17 재제출→16:45 게시 승인·공개 16:44:44·옛 제목 0건·Stripe 메일 acct_…SM8f 구 계정·제출 id 1a291748d9664849 Gmail 404(실제 1a291749506f281f)·375px 미실행 / 도킹3 gsc-pages 1/11·최종 업데이트 26.12.14·layoutqa 요청됨 캡처·사이트 200 / 도킹4 브레드크럼 구 카테고리·Categories 3칸 저장·Publish 모달·Bookshelf Live Updates publishing·18:35 KDP 게시 메일·6호 $9.99·BSR 없음·A+ 정상·7호 체크포인트·Drive md5 12/12 — delivered 유료광고 15,844 vs 19,971 지적. PII 7건 마스킹→check_data 0. mailfeed 8건, data.json 재합침(activeTasks 27·pendingApprovals 15·dDay 8건), check_all 경고 1(도킹2 note 274자). 검수록 office/keyring/meetings/2026-12-20-review-1830.md."
    }
   ]
  }
