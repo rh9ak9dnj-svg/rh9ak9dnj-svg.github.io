@@ -1,0 +1,105 @@
+{
+ "ok": true,
+ "rows": [
+  {
+   "check": "C1 index @320px",
+   "ok": true,
+   "detail": "0px 넘침 (clientWidth 320)"
+  },
+  {
+   "check": "C1 climate-card @320px",
+   "ok": true,
+   "detail": "0px 넘침 (clientWidth 320)"
+  },
+  {
+   "check": "C2 index @320px 200%",
+   "ok": true,
+   "detail": "0px 넘침 (clientWidth 320)"
+  },
+  {
+   "check": "참고 index @360px 200%",
+   "ok": true,
+   "detail": "0px 넘침"
+  },
+  {
+   "check": "참고 index @390px 200%",
+   "ok": true,
+   "detail": "0px 넘침"
+  },
+  {
+   "check": "C2 climate-card @320px 200%",
+   "ok": true,
+   "detail": "0px 넘침 (clientWidth 320)"
+  },
+  {
+   "check": "참고 climate-card @360px 200%",
+   "ok": true,
+   "detail": "0px 넘침"
+  },
+  {
+   "check": "참고 climate-card @390px 200%",
+   "ok": true,
+   "detail": "0px 넘침"
+  },
+  {
+   "check": "C3 경계 5,999,999",
+   "ok": true,
+   "detail": "환급 ₩480,000 · 안내 ‘₩10,900’ 포함"
+  },
+  {
+   "check": "C3 경계 6,000,000",
+   "ok": true,
+   "detail": "환급 ₩490,900 · 안내 없음"
+  },
+  {
+   "check": "C4 index FAQPage JSON-LD",
+   "ok": true,
+   "detail": "FAQPage 9문항이 화면 FAQ 와 일치"
+  },
+  {
+   "check": "C4 climate-card FAQPage JSON-LD",
+   "ok": true,
+   "detail": "FAQPage 9문항이 화면 FAQ 와 일치"
+  },
+  {
+   "check": "C5 index @320px",
+   "ok": true,
+   "detail": "5개 표 · 최대 0px · 1열 카드"
+  },
+  {
+   "check": "C5 index @320px 200%",
+   "ok": true,
+   "detail": "5개 표 · 최대 0px · 1열 카드"
+  },
+  {
+   "check": "C5 climate-card @320px",
+   "ok": true,
+   "detail": "3개 표 · 최대 0px · 1열 카드"
+  },
+  {
+   "check": "C5 climate-card @320px 200%",
+   "ok": true,
+   "detail": "3개 표 · 최대 0px · 1열 카드"
+  },
+  {
+   "check": "C6 계산기 동률 안내",
+   "ok": true,
+   "detail": "Either way costs the same · Same price either way ₩0 · The pass and paying per ride come to the same total for this stay. Tak"
+  },
+  {
+   "check": "C6 break-even note",
+   "ok": true,
+   "detail": "시내버스 3% · 마을버스 29% (옛 'Add 30%' 문구 없음)"
+  },
+  {
+   "check": "C7 복사 문구 (패스 없음)",
+   "ok": true,
+   "detail": "No pass is cheaper at this ride count — pay per ride"
+  },
+  {
+   "check": "C7 복사 문구 (동률)",
+   "ok": true,
+   "detail": "Same total with the Climate Card or paying per ride"
+  }
+ ]
+}

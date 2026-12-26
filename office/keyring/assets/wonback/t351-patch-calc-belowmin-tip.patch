@@ -1,0 +1,15 @@
+diff --git a/assets/calc.js b/assets/calc.js
+index b98d7c4..2d1e1c6 100644
+--- a/assets/calc.js
++++ b/assets/calc.js
+@@ -213,7 +213,9 @@
+ 
+       if (eligible && wantsInstant && instantAllowed) running += amount;
+ 
+-      var tier = eligible ? nextTier(amount) : null;
++      // Below the minimum nextTier() returns the nudge up to ₩15,000 (gap = 15,000 - amount,
++      // gain ₩1,000), so keep it instead of forcing null for ineligible receipts.
++      var tier = nextTier(amount);
+       // A nudge the chosen method cannot use is a contradiction: at ₩999,999
+       // refunded in store the next tier starts at ₩1,000,000, which the in-store
+       // cap excludes. Mark that jump so the UI can name the claim route.

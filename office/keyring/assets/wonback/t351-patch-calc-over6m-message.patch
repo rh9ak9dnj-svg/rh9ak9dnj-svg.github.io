@@ -1,0 +1,15 @@
+diff --git a/assets/calc.js b/assets/calc.js
+index b98d7c4..712fa38 100644
+--- a/assets/calc.js
++++ b/assets/calc.js
+@@ -201,7 +201,9 @@
+         reason = 'Below the KRW 15,000 minimum for one receipt.';
+       } else if (wantsInstant) {
+         if (amount >= INSTANT_MAX_PER_PURCHASE) {
+-          reason = 'KRW 1,000,000 or more cannot be refunded in store. Claim it at a refund counter or the airport kiosk.';
++          reason = amount > AGENT_MAX_PER_RECEIPT
++            ? 'KRW 1,000,000 or more cannot be refunded in store, and over KRW 6,000,000 is above the per-receipt counter limit too. Use the airport kiosk and customs desk.'
++            : 'KRW 1,000,000 or more cannot be refunded in store. Claim it at a refund counter or the airport kiosk.';
+         } else if (running + amount > INSTANT_MAX_PER_TRIP) {
+           reason = 'This would push your instant refunds past the KRW 5,000,000 trip limit. Claim it later instead.';
+         } else {

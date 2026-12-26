@@ -1,0 +1,12 @@
+diff --git a/index.html b/index.html
+index 0388ede..54af823 100644
+--- a/index.html
++++ b/index.html
+@@ -170,6 +170,7 @@
+       </noscript>
+       <div id="receipts"></div>
+       <button type="button" id="add-receipt" class="btn btn-ghost add-btn">＋ Add another receipt</button>
++      <p class="hint" id="receipt-eligibility-hint">Only receipts from tax-refund shops count. Duty-free purchases and meals, hotels or transport are not eligible — leave them out, because the calculator treats every amount here as a VAT-included purchase.</p>
+ 
+       <div class="trip-settings">
+         <div class="full">
