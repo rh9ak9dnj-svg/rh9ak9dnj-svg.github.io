@@ -1,0 +1,28 @@
+A-100 메일 확인 기록 — 2026-12-26 10:06~10:07 KST (도킹4 · R-2026-12-26-1000 · T-352 ④)
+방법: gog --readonly gmail messages search "newer_than:1d" --max 30 (1회)
+      + gog --readonly gmail messages search "newer_than:3d (from:creativefabrica.com OR from:amazon.com OR from:etsy.com OR from:ogq.me OR from:photomon.com OR from:payoneer.com OR from:stripe.com OR from:adsense.com OR from:rapidapi.com OR subject:Creative Fabrica OR subject:OGQ OR subject:Etsy OR subject:KDP)" --max 20 (1회, 0건)
+      + gog --readonly gmail thread get 1a2729aa20b718ee --sanitize-content (1회)
+      + gog --readonly gmail drafts get r4676240120882769205 (1회)
+      + naver-mail search --folder INBOX --since 2026-12-25 --limit 50 (1회)
+      + naver-mail search --folder INBOX --since 2026-12-01 --subject "Etsy" (1회, 0건) · --since 2026-12-24 --subject "KDP" (0건) · --subject "OGQ" (0건)
+결과: Gmail newer_than:1d 10통 (has_more=false). 발신자 주소·계정 식별자 미기재(A-98). 수신자 이름이 든 제목은 가림.
+
+| # | 시각(KST) | 발신 표시 | 제목 | 분류 |
+| --- | --- | --- | --- | --- |
+| 1 | 12-26 09:54 | Google | (계정) 기기에서 Google 설정 완료 안내 (수신자 이름 가림) | 계정 알림(신규) |
+| 2 | 12-26 09:53 | Google | Google 계정 데이터 일부를 퀘이사존에 공유하셨습니다 | 계정 알림(신규) |
+| 3 | 12-26 09:53 | Google | 보안 알림 | 계정 보안 알림(신규) |
+| 4 | 12-26 07:09 | Trip.com | (프로모션) Unwrap This Week's Travel Deals | 프로모션(신규) |
+| 5 | 12-25 19:58 | AliExpress | (광고) 스크롤을 멈추게 하는 발견 | 광고(신규) |
+| 6 | 12-25 15:21 | (본인) | 국민추천제 누리집 오류찾기 이벤트 참여 서식 | 본인 발송(SENT) — 대표님 직접 |
+| 7 | 12-25 13:34 | Rockstar Games | Welcome to Rockstar Games | 가입 확인(18:08 회차 기록) |
+| 8 | 12-25 13:33 | Rockstar Games | Your Rockstar Games verification code | 인증 코드(18:08 회차 기록) |
+| 9 | 12-25 13:12 | Agoda Price Alerts | (프로모션) top price drops in Osaka, selected for you (수신자 이름 가림) | 프로모션(18:08 회차 기록) |
+| 10 | 12-25 12:00 | Klook Affiliates | (프로모션) 크리스마스 호텔 포스팅 챌린지 | 프로모션(18:08 회차 기록) |
+
+- 12-25 18:29 이후 신규: **5통** — AliExpress 광고(19:58)·Trip.com 프로모션(07:09)·Google 계정 알림 3통(09:53·09:53·09:54).
+- 플랫폼 관련 신규(KDP · Amazon · Creative Fabrica · Etsy · OGQ · 포토몬 · Payoneer · RapidAPI · AdSense · Stripe): **0통** (3일 발신자·제목 필터 검색 0건).
+- CF 스레드 `1a2729aa20b718ee` **4통 그대로** — 마지막 실제 답장 Alex 12-18 13:11, 새 답장 0.
+- CF 초안 `r4676240120882769205` **DRAFT 유지 · 발송 0** (labelIds DRAFT).
+- NAVER INBOX 12-25~26 **5통**: Google 보안 경고(12-26 09:53) · 토스뱅크 금융거래정보 제공내역(12-25 16:18) · Microsoft 새 로그인(12-25 13:31 KST 환산) · 금융결제원 인증서 개인정보 이용내역(12-25 00:52) · Riot Games 개인정보 이용 내역(12-25 03:07 KST 환산) — 플랫폼(OGQ·CF·KDP·Etsy·포토몬 등) 0통. `Etsy` 12-01~ 0통 · `KDP` 0통 · `OGQ` 0통.
+- 안내(참고, 업무 변동 아님): 12-26 09:53~09:54 Google 계정 보안 알림·제3자(커뮤니티) 데이터 공유 안내·기기 설정 안내 3통은 대표님 직접 계정 활동과 관련된 일반 계정 메일(조치 필요 여부는 대표님 판단). 플랫폼 업무 변동 없음.
