@@ -11,8 +11,8 @@
   "auth": "ok"
  },
  "ack": {
-  "round": "R-2026-12-26-1000",
-  "at": "10:07",
+  "round": "R-2026-12-26-1600",
+  "at": "12:27",
   "items": {
    "A-90": "done",
    "Q-01": "blocked",
@@ -21,17 +21,17 @@
    "Q-04": "blocked",
    "Q-05": "blocked",
    "Q-06": "blocked",
-   "T-351": "done"
+   "T-355": "in_progress"
   },
   "blockedBy": {
    "Q-01": "rq-doking3-creator 대표님 결재 대기",
    "Q-02": "rq-doking3-pa06 대표님(데스크톱 실기)",
    "Q-03": "rq-doking3-wfperm App workflows 권한 1회",
    "Q-04": "rq-doking3-deprecatedplan 대표님 결재 대기",
-   "Q-05": "rq-doking3-guide-boost 대표님 결재 대기(decisions 없음 — D+1·공개 수정 0)",
-   "Q-06": "rq-doking3-serp-ctr 대표님 결재 대기(최종 문안 확정 — 공개 수정 0)"
+   "Q-05": "rq-doking3-guide-boost 대표님 결재 대기(decisions 없음 — D+2·공개 수정 0)",
+   "Q-06": "rq-doking3-serp-ctr 대표님 결재 대기(D-day·최종 문안 확정 — 공개 수정 0)"
   },
-  "note": "12-26 11시 회차 beat 11:16:04 auth=ok. ① RapidAPI 12-26 11:05 scheduled 1행 Successful 12,786 ms·Test 58→63%·Health SUCCESS → 지원 문의 상정 0(25f4fa9). ②③ 12-26 10시 WonBack 엣지 3케이스 라이브 재확인·패치 3개 적용 0·회귀 16/16(5781c42). ② 12-26 11:43 48h 회차(b76be98) — 3호 HTTPException 401/403/404/405/503 오류 봉투(45ab566·pytest 324→329·라이브 403 FORBIDDEN)·1호 vsix .github/workflows 유출 제거(890bdec·21→20파일)·5호 회귀 C8(18/18)·2호 verify accuracy.json(44531bf). 결재 6건 blocked·공개 수정 0·승인 전 외부 발송 0. A-100 Gmail 24h 11통·NAVER 1통 중 도킹3 제품 0."
+  "note": "12-26 16:00 회차. beat 12:19:36 auth=ok(첫 호출 401→gh api user 후 재실행 ok, 착수 시각 그대로). ① T-351③ 실측 불일치 3건 패치 3개 → rq-doking3-wonback-edge(0원) 상정, requests 6→7(상한 8) — git apply --check 3/3·함께 exit 0, 패치 적용 사본 회귀 18/18, 라이브 적용 0·공개 수정 0(5d30676·근거 t355-wonback-edge-request-2026-12-26.md). ③ ack는 완료 커밋(5d30676 12:26:34) 뒤 갱신. ② 12-27 11:05 중복 확인은 12-27 11:15 일회성 예약으로 대기(in_progress) — 1행이면 tracker §10 '해소', 2행 재발 시에만 rq 상정. A-99·A-100: Gmail 24h 13통(in:anywhere, 스팸 2 포함·INBOX 11)·NAVER INBOX 12-25 이후 5통+정크 2통 중 도킹3 제품 심사·반려·정산 0. 보안 3통은 12-26 09:53~54 SM-F966N(본인 휴대폰 모델) Google 새 로그인·퀘이사존 데이터 공유(mailfeed 8건과 동일). decisions/doking3.jsonl 신규 0 → serp-ctr·guide-boost 미승인 → 승인 전 적용 0, 결재 7건 blocked(Q-01~Q-06 blocked 유지)."
  },
  "mood": "12-26 16:00 회차: T-355 ①③ 완료 — WonBack 엣지 패치 3건 rq-doking3-wonback-edge 상정(requests 7·0원·적용 0) · ② 12-27 11:15 예약 대기. 승인 0·공개 수정 0.",
  "current": [
