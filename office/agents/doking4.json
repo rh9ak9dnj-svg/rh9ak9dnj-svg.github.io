@@ -34,7 +34,7 @@
    "Q-06": "대표님 pa33 미승인 — KDP 3호 카테고리 고객지원 문의(발송 0). 12-26 10:02 실측 135h39m 경과에도 구 카테고리(Papercrafts) 한 줄. 초안 14,514B 124508a2 그대로 유효",
    "Q-07": "대표님 pa34 미승인 — KDP 3호·7호 제목·부제 개정(새 판 재출간) 여부(0원·due 12-30). 12-25 18:2x 메타 시뮬레이션·검증기 PASS · 7호 키워드 7번 교체는 pa35로 분리 상정"
   },
-  "note": "12-26 16:00 회차(R-2026-12-26-1600·A-90 done·T-356 done·Q-01~Q-07 blocked·신규 rq-doking4-pa35 추가). ① KDP Bookshelf→7호 B0HVWBVF1F Edit paperback details 12:20~12:22 읽기 전용(체크포인트 없음): 제목·부제 disabled+72h 잠금 문구, 키워드 7칸 disabled=false·readOnly=false·maxLength 50(7번 one sided activity pages 23자), 설명 contenteditable=true — 입력·저장·Publish 0. ② 7호 키워드 7번→birthday gift for kids ages 4-7(31자) 0원 단독 교체 rq-doking4-pa35 상정(신규 requests 추가·검색량 비교 미실시). ③ pa33 초안 14,514B 124508a2 그대로 유효·발송 0(135h39m 미반영은 초안 미추기). ④ 12-27 18:05 첫 로드 4호·6호(25초↑·각 1회)·1호 재시도 0 지침 doking4.json·notes.md 기록. ⑤ A-100 Gmail 1d 11통(10:07 후 신규 2: Amazon Fashion 프로모션·AliExpress 광고)·플랫폼 0·CF 4통·초안 DRAFT·Etsy 0. ⑥ 보고 1DJ0WLsv 14,060B 65ae962f·증거 5건 1s-eAPQ… md5 5/5·재다운 5/5."
+  "note": "12-26 16:00 회차(R-2026-12-26-1600·A-90 done·T-356 done·Q-01~Q-07 blocked·신규 rq-doking4-pa35 추가). ① KDP Bookshelf→7호 B0HVWBVF1F Edit paperback details 12:20~12:22 읽기 전용(체크포인트 없음): 제목·부제 disabled+72h 잠금 문구, 키워드 7칸 disabled=false·readOnly=false·maxLength 50(7번 one sided activity pages 23자), 설명 contenteditable=true — 입력·저장·Publish 0. ② 7호 키워드 7번→birthday gift for kids ages 4-7(31자) 0원 단독 교체 rq-doking4-pa35 상정(신규 requests 추가·검색량 비교 미실시). ③ pa33 초안 14,514B 124508a2 그대로 유효·발송 0(135h39m 미반영은 초안 미추기). ④ 12-27 18:05 첫 로드 4호·6호(25초↑·각 1회)·1호 재시도 0 지침 doking4.json·notes.md 기록. ⑤ A-100 Gmail 1d 11통(10:07 후 신규 2: Amazon Fashion 프로모션·AliExpress 광고)·플랫폼 0·CF 4통·초안 DRAFT·Etsy 0. ⑥ 보고 1DJ0WLsv 14,568B bc99c126·증거 5건 1s-eAPQ… md5 5/5·재다운 5/5."
  },
  "current": [
   {
@@ -98,7 +98,7 @@
   {
    "at": "12-26 12:27",
    "title": "12-26 T-356 — KDP Edit 읽기 전용: 7호 키워드 7칸·설명 활성 확인(제목·부제 잠김·저장 0) → pa35 상정 · pa33 초안 유효 · 12-27 18:05 첫 로드 4호·6호 지침",
-   "note": "① KDP Bookshelf→7호 B0HVWBVF1F Edit paperback details 12:20~12:22 읽기 전용(체크포인트 없음): 제목·부제 disabled+72h 잠금 문구, 키워드 7칸 disabled=false·readOnly=false·maxLength 50(7번 one sided activity pages 23자), 설명 contenteditable=true — 입력·저장·Publish 0. ② 키워드 7번→birthday gift for kids ages 4-7(31자) 0원 단독 교체 rq-doking4-pa35 상정(Q-08 blocked)·검색량 비교 미실시. ③ pa33 초안 14,514B 124508a2 그대로 유효·발송 0. ④ 12-27 18:05 첫 로드 4호·6호·1호 재시도 0 지침 doking4.json·notes.md 기록. ⑤ A-100 신규 2통(Amazon Fashion 프로모션·AliExpress 광고)·플랫폼 0·CF 4통·초안 DRAFT·Etsy 0. ⑥ 보고 1DJ0WLsv 14,060B 65ae962f·증거 5건 1s-eAPQ… md5 5/5·재다운 5/5.",
+   "note": "① KDP Bookshelf→7호 B0HVWBVF1F Edit paperback details 12:20~12:22 읽기 전용(체크포인트 없음): 제목·부제 disabled+72h 잠금 문구, 키워드 7칸 disabled=false·readOnly=false·maxLength 50(7번 one sided activity pages 23자), 설명 contenteditable=true — 입력·저장·Publish 0. ② 키워드 7번→birthday gift for kids ages 4-7(31자) 0원 단독 교체 rq-doking4-pa35 상정(Q-08 blocked)·검색량 비교 미실시. ③ pa33 초안 14,514B 124508a2 그대로 유효·발송 0. ④ 12-27 18:05 첫 로드 4호·6호·1호 재시도 0 지침 doking4.json·notes.md 기록. ⑤ A-100 신규 2통(Amazon Fashion 프로모션·AliExpress 광고)·플랫폼 0·CF 4통·초안 DRAFT·Etsy 0. ⑥ 보고 1DJ0WLsv 14,568B bc99c126·증거 5건 1s-eAPQ… md5 5/5·재다운 5/5.",
    "evidence": [
     "drive:1DJ0WLsvFOPPGi4y2yLbboil5M_dkqLqh",
     "drive:1s-eAPQ-4JXClJhIjntrmoiXJt4lZQjKH",
@@ -338,7 +338,7 @@
   {
    "at": "12-26 12:24",
    "drive": "KDP_12-26_T356_7호키워드편집확인_2026-12-26.md",
-   "bytes": 14060,
+   "bytes": 14568,
    "id": "1DJ0WLsvFOPPGi4y2yLbboil5M_dkqLqh"
   },
   {
