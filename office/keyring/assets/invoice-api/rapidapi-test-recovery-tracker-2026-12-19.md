@@ -331,25 +331,30 @@
 - 남은 실패(창 14일 안) 9건: 12-13 2 · 12-14 1 · 12-15 1 · 12-16 1 · 12-17 2 · 12-18 1 · 12-22 1. 내일(12-27) 12-13 2건이 빠진다(1행 Successful 가정 16/23=69.6%).
 - 공개 리스팅·Studio·스케줄 수정 0건 · `rq-doking3-deprecatedplan` 미승인 유지 · 결재 6건 blocked.
 
-## 11. 12-27 11:05 — **미확인**(원격 브라우저 프록시 장애) · 공개 Test 68% · 중복 트리거 해소 판정 보류
+## 11. 12-27 11:05 — **1행 Successful 12,767 ms**(1차 200·502 없음) · 중복 트리거 **해소** · 공개 Test 70% (12-27 12:43~12:45 재조회)
 
 상세: `rapidapi-healthcheck-evidence-2026-12-27.md`.
 
-### 11-1. 12-27 11:05 scheduled [미확인]
+### 11-1. 12-27 11:05 scheduled [확정 — 원격 브라우저 12:43 KST Studio]
 
-| 항목 | 값 |
+| 항목 | 실측값 |
 |---|---|
-| 실행 이력(행 수·결과·ms·1차 502) | **미확인** — 원격 브라우저 전 사이트 `ERR_TUNNEL_CONNECTION_FAILED`(11:17~11:58 KST 27회 시도·새 탭·`browser_close` 새 세션 포함) |
-| Hub Listing Health Check Status | 미확인(Studio 전용 화면) · 캡처 0장 |
-| 공개 리스팅 score (직접 HTTPS 조회 11:21:34·11:23:48·11:49:02·11:58:03 네 번 동일) | Service Level 100% · Latency 580ms(810→580) · avgSuccessRate 68(63→68) · Popularity 8.8 |
+| 실행 | Today at 11:05 AM · **scheduled 1행만** · N. Virginia (어제 11:05 1행·12-25 2행) |
+| 결과 | **Successful · 12,767 ms** · 실행 ID `testexecution_d0304421-a93c-4c43-8e84-1a9c3a440a26` |
+| 스텝 | 1차 `Http.get` **12,507.42 ms — 200 OK**(502 없음 · `x-render-routing` 없음 · `rndr-id: 7bc8f462-a9d7-4d10` · date 02:05:20 GMT) → 2차 `Http.get` **258.55 ms — 200 OK** → `Assert.equals` 0.01 ms 통과 |
+| Hub Listing Health Check Status | **SUCCESS** — `Last health check test execution: 2026. 12. 27. 오전 11:05:20` |
+| Schedule | 변경 0 (12-24 12:27 확인 1개 그대로) |
 
-- 68% 로는 행 수를 가릴 수 없다(오늘 실행 미반영 조합으로도, 1행 성공 조합으로도 맞출 수 있음). → **해소/재발 판정 보류.** `T-355`·`T-359` done 처리 안 함 · `requests 7` blocked · T-347 초안 보관 · 공개 수정 0 · 스케줄 변경 0.
+- 11:17~11:58 원격 브라우저 `ERR_TUNNEL_CONNECTION_FAILED`(27회)로 보류했던 판정을, 터널 복구(검수자 12:20 `example.com` 정상) 뒤 12:43 Studio 재진입으로 확정했다.
+- **1행 유지 → 중복 트리거 해소.** 12-22·24·25 2행 → 12-26·27 **2일 연속 1행**. `T-347` 문의 초안(`1vdNI0XepMftkDrYywjQJ3fjViJynT1b9`)은 **발송 없이 보관** · 새 `rq-doking3-rapidapi-support` 상정 0 · `requests 7` 유지 · 공개 수정 0.
 
-### 11-2. 공개 Test 관측 이력 [확정 — 리스팅 HTML score 객체]
+### 11-2. 공개 Test 관측 이력 [확정 — 12:45 화면 배지 + HTML score]
 
 | 관측 시각 | Test | 비고 |
 |---|---:|---|
 | 12-26 11:20 | 63% | 15/24 = 62.5% |
-| **12-27 11:21~11:58** | **68** | 14일 롤링 가설의 어제 전망(1행 Successful 가정 69.6%)과 2%p 차 — 미확인 유지 |
+| 12-27 11:21~11:58 (HTML score) | 68 | 갱신 전 값 |
+| **12-27 12:45 (화면 배지)** | **70%** | **16/23 = 69.6% — 1행 Successful 가정 적중(13/13)** |
 
-- 화면의 `Test %` 배지(클라이언트 렌더)는 브라우저 장애로 보지 못했다. 리스팅 HTML 의 `score.avgSuccessRate` 필드값이다.
+- 공개 리스팅 화면에서 `70% Test` 배지 직접 확인. Latency 580ms(810→)·Service Level 100%·Popularity 8.8 유지 · 플랜 `$0.00 BASIC` / `$0.00 BASIC Deprecated` / `$29.00 PRO` 그대로(수정 0).
+- 남은 실패(14일 창) 7건: 12-14 1 · 12-15 1 · 12-16 1 · 12-17 2 · 12-18 1 · 12-22 1. 내일(12-28) 12-14 1건 창 이탈 — 1행 Successful 가정 17/22 = 77.3%.
