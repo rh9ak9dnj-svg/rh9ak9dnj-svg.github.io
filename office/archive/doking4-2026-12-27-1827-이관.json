@@ -1,0 +1,146 @@
+{
+ "schema": 1,
+ "kind": "agent-archive",
+ "agent": "doking4",
+ "movedAt": "2026-12-27T18:27:00+09:00",
+ "note": "12-27 18:05 48h 회차 갱신 때 completed 상한(12)·delivered 상한(20)을 넘은 항목을 원문 그대로 옮겨 두었다. completed 1건, delivered 21건. 화면은 읽지 않는다.",
+ "completed": [
+  {
+   "at": "12-23 12:17",
+   "title": "12-23 16:00 회차(T-332) — 12:11 beat·OGQ 1호 10:03 실측(심사중 1·14일째)·12-24 3검색어 게이트 측정 기록표+판정표 사전 작성(읽기 전용)·A-100(초안 DRAFT·신규 0)",
+   "note": "① 12:11 round_sync --beat(auth ok) 기록 — 오전 10:03 beat 미푸시 무응답 복귀. ② OGQ 1호 10:03 실측: 판매중 0·심사중 1·심사반려 0·판매중지 0(리뷰하는 볼찌, 화면 표기 심사 등록일 2026년 12월 08일, 14일째), 다음 확인 2026-12-30 10:00 연기. ③ T-332 ③: KDP_3호_12-24_게이트_측정기록표_2026-12-23.md 신규(12,078B·md5 89957670) — 전략안 §3-2 헤드·롱테일 L1~L3 검색어와 측정 열(결과 수·순위·가격·BSR·리뷰·A+·세션·blocked 1줄) + §3-3 판정표 G-A/G-B/G-C/차단 통합, 12-21 기준선 병기, Drive 검수함 1I2H90AF… md5 일치. Amazon 검색 0·KDP 저장·Publish 0·메일 발송 0. ④ A-100: CF 초안 r4676240120882769205 DRAFT 유지·발송 0, 새 답장 0, Gmail·NAVER 서비스 신규 0. ⑤ 실패 없음.",
+   "evidence": [
+    "drive:1I2H90AF5TpYTDZFC9NmpnudHcXEF5XBJ",
+    "data:office/keyring/assets/kdp/KDP_3호_12-24_게이트_측정기록표_2026-12-23.md"
+   ]
+  }
+ ],
+ "delivered": [
+  {
+   "at": "12-27 18:19",
+   "drive": "evidence_2026-12-27_1805/validators_2026-12-27_1805.txt",
+   "bytes": 4568,
+   "id": "17KIXqGl28YwNnajFnwDq1HGc9mKrPj-B"
+  },
+  {
+   "at": "12-27 10:15",
+   "drive": "KDP_12-27_T360_3호LookInside_Etsy_2026-12-27.md",
+   "bytes": 14052,
+   "id": "1oIULMSlYb2IeuWE04eXWeos1Ne_Lf45b"
+  },
+  {
+   "at": "12-27 10:12",
+   "drive": "evidence_2026-12-27_1000/amazon_3ho_neterror_2026-12-27_1000.png",
+   "bytes": 14962,
+   "id": "1v347hG8D8PLiQQyEMP-xq7OnboLU79qU"
+  },
+  {
+   "at": "12-27 10:12",
+   "drive": "evidence_2026-12-27_1000/amazon_3ho_webfetch_2026-12-27_1000.txt",
+   "bytes": 2551,
+   "id": "11ZPR7IQAvKGYXiIANrMfV6HJ0VWCmdKH"
+  },
+  {
+   "at": "12-27 10:12",
+   "drive": "evidence_2026-12-27_1000/keyword7_alternatives_google_2026-12-27_1000.txt",
+   "bytes": 3049,
+   "id": "149QC6-GdQzvXiLsRLPc99vfxzqDNpfOd"
+  },
+  {
+   "at": "12-27 10:12",
+   "drive": "evidence_2026-12-27_1000/a100_mail_check_2026-12-27_1000.txt",
+   "bytes": 3188,
+   "id": "167ejXewQqiosD-vXLOuK6JNqRHCuE2Vp"
+  },
+  {
+   "at": "12-26 12:24",
+   "drive": "KDP_12-26_T356_7호키워드편집확인_2026-12-26.md",
+   "bytes": 14568,
+   "id": "1DJ0WLsvFOPPGi4y2yLbboil5M_dkqLqh"
+  },
+  {
+   "at": "12-26 12:23",
+   "drive": "evidence_2026-12-26_1220/kdp_7ho_edit_keywords_2026-12-26_1220.png",
+   "bytes": 99197,
+   "id": "1kHzyoulw21O5cCTpL17IxMtrX0ji4urZ"
+  },
+  {
+   "at": "12-26 12:23",
+   "drive": "evidence_2026-12-26_1220/kdp_7ho_edit_description_2026-12-26_1220.png",
+   "bytes": 88116,
+   "id": "1xQmXSzQFXByQLctU5iRnM7m6q9eOobYR"
+  },
+  {
+   "at": "12-26 12:23",
+   "drive": "evidence_2026-12-26_1220/kdp_7ho_edit_title_locked_2026-12-26_1220.png",
+   "bytes": 81144,
+   "id": "12ygQRpWKJE4t5rDz-HJXfN8xS3Hci3Bs"
+  },
+  {
+   "at": "12-26 12:23",
+   "drive": "evidence_2026-12-26_1220/kdp_7ho_edit_fields_state_2026-12-26_1220.txt",
+   "bytes": 3265,
+   "id": "14L4opFqWrsODrALkEuXvlMX81hwOEUSb"
+  },
+  {
+   "at": "12-26 12:23",
+   "drive": "evidence_2026-12-26_1220/a100_mail_check_2026-12-26_1220.txt",
+   "bytes": 3534,
+   "id": "1WizKq6LTortkThlK13hpMbNeUWyniw2J"
+  },
+  {
+   "at": "12-26 10:11",
+   "drive": "KDP_12-26_상세재측정_T352_2026-12-26.md",
+   "bytes": 16822,
+   "id": "1LeVrGKIWx7KoM6O7gsz0L9S4L34Ytzco"
+  },
+  {
+   "at": "12-26 10:09",
+   "drive": "evidence_2026-12-26_1000/amazon_3ho_detail_top_2026-12-26_1000.png",
+   "bytes": 374489,
+   "id": "16xAs34OlR6p1B0PV8C3DwqreAXscT5BG"
+  },
+  {
+   "at": "12-26 10:09",
+   "drive": "evidence_2026-12-26_1000/amazon_3ho_details_2026-12-26_1000.png",
+   "bytes": 195339,
+   "id": "1otMrDVLwkuxiYtyMACHLYHn_Qk_YQaMx"
+  },
+  {
+   "at": "12-26 10:09",
+   "drive": "evidence_2026-12-26_1000/amazon_3ho_aplus_2026-12-26_1000.png",
+   "bytes": 332503,
+   "id": "1U-S-rGwu87EC340v-VQ5EvQqIW2d9o8w"
+  },
+  {
+   "at": "12-26 10:09",
+   "drive": "evidence_2026-12-26_1000/amazon_7ho_detail_top_2026-12-26_1000.png",
+   "bytes": 345534,
+   "id": "1Y1EN3cidBMa1f92Jp4mciSyZZqgFWLDq"
+  },
+  {
+   "at": "12-26 10:09",
+   "drive": "evidence_2026-12-26_1000/amazon_7ho_details_2026-12-26_1000.png",
+   "bytes": 188632,
+   "id": "1ITa_YMpETlE3EzcmeNXMKQ5ax4E_MDAr"
+  },
+  {
+   "at": "12-26 10:09",
+   "drive": "evidence_2026-12-26_1000/amazon_1ho_checkpoint_2026-12-26_1000.png",
+   "bytes": 88378,
+   "id": "1fTWOJVWWiGy54H8fP6aiV5-ZGoJj7LPn"
+  },
+  {
+   "at": "12-26 10:09",
+   "drive": "evidence_2026-12-26_1000/a100_mail_check_2026-12-26_1000.txt",
+   "bytes": 3577,
+   "id": "1FW_ynpWL6gMJ0BYbCDeLCv4PfAlH1sfR"
+  },
+  {
+   "at": "12-25 18:25",
+   "drive": "2026-12-25_48h_품질업데이트_도킹4.md",
+   "bytes": 12914,
+   "id": "1iLgusZbb1eOxg-c-dW1qWd4BNOjAiE5q"
+  }
+ ]
+}

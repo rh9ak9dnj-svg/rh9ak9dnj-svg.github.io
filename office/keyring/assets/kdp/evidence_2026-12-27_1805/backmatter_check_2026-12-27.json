@@ -1,0 +1,118 @@
+[
+ {
+  "book": "1호 워드서치",
+  "path": "kdp-project/build/book1/interior.pdf",
+  "pages": 122,
+  "review_pages": [],
+  "wording": "",
+  "problems": [],
+  "mixed_with_promotion": false,
+  "ok": true
+ },
+ {
+  "book": "3호 가위놀이",
+  "path": "kdp-project/scissor-skills/build/interior.pdf",
+  "pages": 104,
+  "review_pages": [
+   104
+  ],
+  "wording": "If your child enjoyed this book, a short review helps other",
+  "problems": [],
+  "mixed_with_promotion": true,
+  "ok": true
+ },
+ {
+  "book": "2권 컷&페이스트",
+  "path": "kdp-project/cut-and-paste/build/interior.pdf",
+  "pages": 106,
+  "review_pages": [
+   106
+  ],
+  "wording": "If your child enjoyed this book, a short review helps other",
+  "problems": [],
+  "mixed_with_promotion": true,
+  "ok": true
+ },
+ {
+  "book": "3권 미로",
+  "path": "kdp-project/cut-solve-mazes/build/interior.pdf",
+  "pages": 106,
+  "review_pages": [
+   106
+  ],
+  "wording": "If your child enjoyed this book, a short review helps other",
+  "problems": [],
+  "mixed_with_promotion": true,
+  "ok": true
+ },
+ {
+  "book": "4호 카쿠로",
+  "path": "kdp-project/kakuro/build/interior.pdf",
+  "pages": 146,
+  "review_pages": [],
+  "wording": "",
+  "problems": [],
+  "mixed_with_promotion": false,
+  "ok": true
+ },
+ {
+  "book": "1호 워드서치 개정판 샘플",
+  "path": "kdp-project/build/book1/interior_review_note_sample.pdf",
+  "pages": 123,
+  "review_pages": [
+   123
+  ],
+  "wording": "If this book gave you a good hour or two, an honest review on Amazon helps other",
+  "problems": [],
+  "mixed_with_promotion": false,
+  "ok": true
+ },
+ {
+  "book": "3호 가위놀이 개정판 샘플",
+  "path": "kdp-project/scissor-skills/build/interior_review_note_sample.pdf",
+  "pages": 105,
+  "review_pages": [
+   105
+  ],
+  "wording": "If your child enjoyed this book, an honest review on Amazon helps other",
+  "problems": [],
+  "mixed_with_promotion": false,
+  "ok": true
+ },
+ {
+  "book": "2권 컷&페이스트 개정판 샘플",
+  "path": "kdp-project/cut-and-paste/build/interior_review_note_sample.pdf",
+  "pages": 107,
+  "review_pages": [
+   107
+  ],
+  "wording": "If your child enjoyed this book, an honest review on Amazon helps other",
+  "problems": [],
+  "mixed_with_promotion": false,
+  "ok": true
+ },
+ {
+  "book": "3권 미로 개정판 샘플",
+  "path": "kdp-project/cut-solve-mazes/build/interior_review_note_sample.pdf",
+  "pages": 107,
+  "review_pages": [
+   107
+  ],
+  "wording": "If your child enjoyed this book, an honest review on Amazon helps other",
+  "problems": [],
+  "mixed_with_promotion": false,
+  "ok": true
+ },
+ {
+  "book": "4호 카쿠로 개정판 샘플",
+  "path": "kdp-project/kakuro/build/interior_review_note_sample.pdf",
+  "pages": 147,
+  "review_pages": [
+   147
+  ],
+  "wording": "If this book gave you a good hour or two, an honest review on Amazon",
+  "problems": [],
+  "mixed_with_promotion": false,
+  "ok": true
+ }
+]
