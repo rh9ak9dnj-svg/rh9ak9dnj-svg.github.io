@@ -11,8 +11,8 @@
   "auth": "ok"
  },
  "ack": {
-  "round": "R-2026-12-26-1600",
-  "at": "12:27",
+  "round": "R-2026-12-27-1000",
+  "at": "10:21",
   "items": {
    "A-90": "done",
    "Q-01": "blocked",
@@ -21,17 +21,19 @@
    "Q-04": "blocked",
    "Q-05": "blocked",
    "Q-06": "blocked",
-   "T-355": "in_progress"
+   "Q-07": "blocked",
+   "T-359": "in_progress"
   },
   "blockedBy": {
    "Q-01": "rq-doking3-creator 대표님 결재 대기",
    "Q-02": "rq-doking3-pa06 대표님(데스크톱 실기)",
    "Q-03": "rq-doking3-wfperm App workflows 권한 1회",
    "Q-04": "rq-doking3-deprecatedplan 대표님 결재 대기",
-   "Q-05": "rq-doking3-guide-boost 대표님 결재 대기(decisions 없음 — D+2·공개 수정 0)",
-   "Q-06": "rq-doking3-serp-ctr 대표님 결재 대기(D-day·최종 문안 확정 — 공개 수정 0)"
+   "Q-05": "rq-doking3-guide-boost 대표님 결재 대기(decisions 없음 — D+3·공개 수정 0)",
+   "Q-06": "rq-doking3-serp-ctr 대표님 결재 대기(D+1·최종 문안 확정·12-27 GSC 근거 보강 — 공개 수정 0)",
+   "Q-07": "rq-doking3-wonback-edge 대표님 결재 대기(12-28 마감·패치 3개 적용 0)"
   },
-  "note": "12-26 16:00 회차. beat 12:19:36 auth=ok(첫 호출 401→gh api user 후 재실행 ok, 착수 시각 그대로). ① T-351③ 실측 불일치 3건 패치 3개 → rq-doking3-wonback-edge(0원) 상정, requests 6→7(상한 8) — git apply --check 3/3·함께 exit 0, 패치 적용 사본 회귀 18/18, 라이브 적용 0·공개 수정 0(5d30676·근거 t355-wonback-edge-request-2026-12-26.md). ③ ack는 완료 커밋(5d30676 12:26:34) 뒤 갱신. ② 12-27 11:05 중복 확인은 12-27 11:15 일회성 예약으로 대기(in_progress) — 1행이면 tracker §10 '해소', 2행 재발 시에만 rq 상정. A-99·A-100: Gmail 24h 13통(in:anywhere, 스팸 2 포함·INBOX 11)·NAVER INBOX 12-25 이후 5통+정크 2통 중 도킹3 제품 심사·반려·정산 0. 보안 3통은 12-26 09:53~54 SM-F966N(본인 휴대폰 모델) Google 새 로그인·퀘이사존 데이터 공유(mailfeed 8건과 동일). decisions/doking3.jsonl 신규 0 → serp-ctr·guide-boost 미승인 → 승인 전 적용 0, 결재 7건 blocked(Q-01~Q-06 blocked 유지)."
+  "note": "12-27 10:00 회차. beat 10:06:32 auth=ok(첫 호출 401→gh api user 후 재실행 ok). ③ T-359③ GSC 12-27 10:08~10:17 읽기 전용 재측정: 3개월(11-26~12-25) 2클릭·97노출·2.1%·11.7위(12-24 2·89·2.2%·12 대비 노출 +8·순위 0.3 개선), 7일(12-19~25) 1·14·7.1%·7.9위(1·6·16.7%·7.5 대비 노출 +8·CTR −9.5%p), 신규 12-23~25 0클릭·8노출(전부 비브랜드), 3개월 검색어 9행 합 28(신규 'korean tax refund calculator' 1), 페이지 색인 10/1(26.12.21·12-18 6/1 대비 +4), guide 미색인 그대로(최근 크롤링 12-19 12:23:52). rq-doking3-serp-ctr ask에 최신 수치 1줄·evidence에 t359-gsc-recheck-2026-12-27.md 추가(새 결재 0·requests 7·색인 요청 0·공개 수정 0, 작업 커밋 9b37572 10:20:40). ② RapidAPI 12-27 11:05 확인은 11:15 일회성 예약 대기(in_progress). A-99·A-100: Gmail 24h 7통(in:anywhere·스팸 1 포함)·NAVER INBOX 12-26 이후 2통+Junk 1통 중 도킹3 제품 심사·반려·정산 0. Google 보안 경고 1통은 12-26 09:53 SM-F966N 새 로그인(직전 회차 확인분). decisions/doking3.jsonl 신규 0 → serp-ctr·guide-boost·edge 미승인 → 결재 7건 blocked."
  },
  "mood": "12-27 10:00 회차: T-359③ GSC 12-27 재측정 — 3개월 2·97·2.1%·11.7(노출 +8)·7일 1·14·7.1%·7.9·색인 10/1(12-21, +4)·guide 미색인. rq-doking3-serp-ctr 근거 1줄 보강(새 결재 0·공개 수정 0). ② 12-27 11:15 RapidAPI 예약 대기(in_progress).",
  "current": [
