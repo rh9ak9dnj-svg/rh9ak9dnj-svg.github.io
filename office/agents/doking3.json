@@ -11,8 +11,8 @@
   "auth": "ok"
  },
  "ack": {
-  "round": "R-2026-12-27-1000",
-  "at": "10:21",
+  "round": "R-2026-12-27-1600",
+  "at": "12:50",
   "items": {
    "A-90": "done",
    "Q-01": "blocked",
@@ -22,7 +22,7 @@
    "Q-05": "blocked",
    "Q-06": "blocked",
    "Q-07": "blocked",
-   "T-359": "in_progress"
+   "T-363": "done"
   },
   "blockedBy": {
    "Q-01": "rq-doking3-creator 대표님 결재 대기",
@@ -31,9 +31,9 @@
    "Q-04": "rq-doking3-deprecatedplan 대표님 결재 대기",
    "Q-05": "rq-doking3-guide-boost 대표님 결재 대기(decisions 없음 — D+3·공개 수정 0)",
    "Q-06": "rq-doking3-serp-ctr 대표님 결재 대기(D+1·최종 문안 확정·12-27 GSC 근거 보강 — 공개 수정 0)",
-   "Q-07": "rq-doking3-wonback-edge 대표님 결재 대기(12-28 마감·패치 3개 적용 0)"
+   "Q-07": "rq-doking3-wonback-edge 대표님 결재 대기(12-28 마감 D-1·패치 3개 적용 0)"
   },
-  "note": "12-27 10:00 회차. beat 10:06:32 auth=ok(첫 호출 401→gh api user 후 재실행 ok). ③ T-359③ GSC 12-27 10:08~10:17 읽기 전용 재측정: 3개월(11-26~12-25) 2클릭·97노출·2.1%·11.7위(12-24 2·89·2.2%·12 대비 노출 +8·순위 0.3 개선), 7일(12-19~25) 1·14·7.1%·7.9위(1·6·16.7%·7.5 대비 노출 +8·CTR −9.5%p), 신규 12-23~25 0클릭·8노출(전부 비브랜드), 3개월 검색어 9행 합 28(신규 'korean tax refund calculator' 1), 페이지 색인 10/1(26.12.21·12-18 6/1 대비 +4), guide 미색인 그대로(최근 크롤링 12-19 12:23:52). rq-doking3-serp-ctr ask에 최신 수치 1줄·evidence에 t359-gsc-recheck-2026-12-27.md 추가(새 결재 0·requests 7·색인 요청 0·공개 수정 0, 작업 커밋 9b37572 10:20:40). ② RapidAPI 12-27 11:05 확인은 11:15 일회성 예약 대기(in_progress). A-99·A-100: Gmail 24h 7통(in:anywhere·스팸 1 포함)·NAVER INBOX 12-26 이후 2통+Junk 1통 중 도킹3 제품 심사·반려·정산 0. Google 보안 경고 1통은 12-26 09:53 SM-F966N 새 로그인(직전 회차 확인분). decisions/doking3.jsonl 신규 0 → serp-ctr·guide-boost·edge 미승인 → 결재 7건 blocked."
+  "note": "12-27 16:00 회차. beat 12:41:09 auth=ok(첫 호출 401→gh api user 후 재실행 ok). ② T-363 = T-359 ② 재시도 — 12:43~12:45 원격 브라우저(터널 복구)로 RapidAPI Studio → Tests → API Healthcheck → Results 확인: Today at 11:05 AM scheduled 1행뿐 Successful 12,767 ms(실행 ID testexecution_d0304421-a93c-4c43-8e84-1a9c3a440a26), 1차 Http.get 12,507.42 ms 200 OK(502 없음·x-render-routing 없음)→2차 258.55 ms 200 OK→Assert.equals 0.01 ms. Hub Listing General Health Check Status SUCCESS·Last health check test execution 2026. 12. 27. 오전 11:05:20. 공개 리스팅 화면 70% Test 배지(63→70·16/23=69.6% 적중)·Latency 580ms(810→)·SL 100%·Pop 8.8. → 1행 유지 = 중복 트리거 해소: tracker §11 '해소'로 닫음·T-347 문의 초안 발송 0 보관·rq-doking3-rapidapi-support 상정 0·requests 7 유지·공개 수정 0. ③ 12-28 48h 사전 점검 1줄: 3호 deprecatedplan·wfperm / 5호 guide-boost·serp-ctr·wonback-edge(12-28 마감) / 1호 12-30 정리 판정·wfperm / 2호 데스크톱 30분 실기·게시(pa06) — 오늘 투자 0·공개 수정 0(t363-48h-prep-2026-12-27.md, 다음 48h 12-28 11:43 KST). ④ serp-ctr·guide-boost·wonback-edge 미승인 → 공개 수정·색인 요청 0. T-355·T-359·T-363 done(작업 커밋 0479f73 12:49:07 뒤 ack). A-99·A-100: Gmail 12-27 0통(12-26 10통 전부 광고·안내)·NAVER INBOX 변동 0·Junk 옥션 광고 1통 신규 — 도킹3 제품 심사·반려·정산·보안 변동 0. decisions 신규 0 → 결재 7건 blocked."
  },
  "mood": "12-27 16:00: RapidAPI 11:05 1행 Successful 12,767 ms · 중복 트리거 해소 · 공개 Test 70%. T-355·T-359·T-363 done · requests 7 · 공개 수정 0.",
  "current": [
