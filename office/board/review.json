@@ -2,8 +2,18 @@
  "schema": 1,
  "kind": "review",
  "dept": "pickle",
- "asOf": "2026-12-27T12:36:00+09:00",
+ "asOf": "2026-12-27T18:53:19+09:00",
  "items": [
+  {
+   "id": "rp138",
+   "title": "12-27 18:30 검수 — 시작 4/4·완료 3/4·미이행 1(도킹1 T-361)·무응답 0·401 0·실물 18건(통과 14·주의 3·미이행 1)·지시 4건(T-365~T-368)",
+   "author": "도킹1",
+   "reviewer": "도킹1",
+   "status": "통과 — 도킹2 T-362(4곳 재측정 크티 442·크몽 38/38·검로드 124·17/0·노션 6/0 · ctee.io 200/24,605B 정상 판매 · B안 48자 · 36호 버전 대조 v1.3 권장·v0.9 결함 3건; 주의: 작성 시각 16:32/16:35/16:36) / 도킹3 T-363(RapidAPI 1행 Successful 12,767 ms → 중복 트리거 해소·§11 닫음 · 70% Test·580ms·SL 100%·Pop 8.8 · 캡처 5장 md5 5/5) / 도킹4 T-364+18:05 48h(보고서 16,532B 066bf1f6=저장소 · 증거 20건 md5 20/20 · 3호 Read sample·카테고리 167h49m·$9.99·104쪽 · k7-C C10b WARN · pa33 갱신; 주의 2: 18:05 캡처 4장 계정 표시 이름 미가림 A-98 회귀·reprint ran_at 12-25) / 도킹1 T-361 미이행 → T-365 이월 / 열린 결재 25건(변동 0·유료 0)",
+   "statusTone": "run",
+   "updatedAt": "2026-12-27T18:53:19+09:00",
+   "note": "R-2026-12-27-1600 집계: 시작 4/4(도킹2 16:20:11·도킹3 12:41:09·도킹4 18:05:21·도킹1 12:28:02 — 12:00 검수 잔재)·완료 3/4·미이행 1(도킹1 T-361 — 인박스 읽음+미이행, beat 만·작업 0)·무응답 0·auth 401 0. 회차 창 커밋 9건(도킹2 365a858·7524510·13a0af0, 도킹3 0479f73·5cde280, 도킹4 30e48d3·f00300d·0442c39·c78164b). 실물 18건(통과 14·주의 3·미이행 1): 도킹2 T-362 — Drive 보고서 1w5K87… 17,500B f2531abd·대조표 1R-pq37… 7,352B 57211e4d 재다운 일치 · ctee.io 122324 검수자 curl 200·24,605B·no longer 0 · pa22 4항목·B안 48자(len 41/50/48) · 크티 442·36호 11(기준선 10)·post/3 6 · 크몽 38/38·#871594 15영업일 · 검로드 124·17/0 · 노션 12-25 UTC 6/0. 도킹3 T-363 — Results 캡처 육안: 12-27 11:05 1행 Successful 12,767 ms·Yesterday 1행·12-24/25 2행 → 중복 트리거 해소 · 70% Test(63→70)·580ms·SL 100%·Pop 8.8 · 캡처 5장 md5 5/5 · tracker §11 닫음 · t363-48h-prep 32행 · ack 12:50(커밋 12:49:07 뒤). 도킹4 T-364+48h — 보고서 16,532B 066bf1f6=저장소=Drive · 증거 20건 md5 20/20·delivered 20/20 · 3호 Read sample·Papercrafts 한 줄·167h49m/239h52m 산술 일치 · k7-C C10b WARN(새 검색 축 0)·5/5 PASS·failcase 2/4 · pa33 167h49m 갱신 · keyword7 3,049B a16ad204. 주의: (1) 18:05 Amazon 캡처 4장 상단 우측 계정 표시 이름 미가림 — 12-26 캡처는 검은 박스 가림, A-98 회귀·공개 저장소+Drive 노출 → T-368② 재마스킹 (2) reprint_check ran_at 12-25 18:20 고정·종료 18:22 vs 18:21 (3) 도킹2 작성 시각 16:32/16:35/16:36. mailfeed 8건(18:45, 12:15~18:45 신규 0). decisions 변동 0·열린 결재 25건(유료 0). data.json 재합침·rp138·check_all 실패 0(경고 2)·check_data PII 0·compact·검수록 2026-12-27-review-1830.md(34,974B·md5 9d5796a2·Drive 1-2PVGOJi4IujNCaZwZKGWEeIjYZz2aYD)·R-2026-12-28-1000 발행(T-365~T-368)."
+  },
   {
    "id": "rp137",
    "title": "12-27 12:00 검수 — 시작 4/4·완료 3/4·미이행 1(도킹3 T-359 in_progress)·무응답 0·401 0·실물 18건(통과 17·주의 1)·지시 4건(T-361~T-364)",
@@ -113,16 +123,6 @@
    "statusTone": "warn",
    "updatedAt": "2026-12-22T12:17:00+09:00",
    "note": "R-2026-12-22-1000 집계: 시작 3/4(도킹1 12-21 18:42:49·도킹2 18:45:14·도킹3 10:08:19, inboxRead 읽음) · 완료 2/4(도킹2 9건 done 2·blocked 7 / 도킹3 6건 done 2·blocked 4) · 미이행 1(도킹1 ack 갱신 1/2/1 — T-316 in_progress, 15:00 발행 연동 due 18:00) · 무응답 1(도킹4 beat 12-21 18:06·inbox 안읽음·커밋 0·2회째) · 401 0. 회차 창 커밋 3건(도킹2 3cfe147 12-21 18:48 T-317 · 도킹3 c6965d5 10:26 T-318 · dd51ede 12:01:55 48h 수정). 실물 19건(통과 11·부분 3·주의 2·미이행 2·진행 1): 도킹1 T-316 — 12:08 litt.ly 공개 실측 '오늘의 추천템 · 조은리빙 이불 압축팩 36% 17,900원'(배지 미복원)·15:02 자동 발행 예약. 도킹2 T-317 — 노션 캡처 보기 6·마지막 업데이트 12-20 UTC(다운로드 숫자 미표시=부분) · 검로드 캡처 Views 148·Sales 0·Total $0(체크아웃 15/0 하단 잘림=부분) · 가림 캡처 2장 A-95 0건 · rq-doking2-pa30 통합 0원 상정(pa29 제거) · 키워드 개선안은 결재 요청 없음(부분) · 2호 waiting·blocked 7 · Q-07 origin pa29→pa30 해소. 도킹3 T-318 — t318-proposal 11,731B·96행 · GSC 3개월 2/88/2.3%/12·7일 1/5/20%/6.8 캡처 2장 일치 · 검색어 8행 합 23 vs 문서 22(주의) · 색인 보고서 6/1·26.12.18·6개 URL 크롤 12.19(캡처 2) · guide URL 검사 크롤 12-19 12:23:52 미색인 · 공개 수정 0·라이브 md5 2d2d556d · rq-doking3-guide-boost 0원 신규 · dd51ede 라이브('Same price either way'·'add 3%…29%'·v=1222) C6 2검사 코드 확인(회귀 실행은 libcups 부재로 미재현)·카드 미기재(주의). 도킹4 — 무응답 2회째·T-319·T-320 미착수. Drive 신규 0·delivered 변동 0 · Gmail·네이버 신규 업무 0(CF 초안 DRAFT 유지)·mailfeed 8건(12:00). 열린 결재 19건(guide-boost·pa30 신규, pa31 D-day, 경과 pa12 16일·creator 8일·littly 5일·wfperm 4일·deprecatedplan/pa29 2일). A-97 T-304·T-305 결정 카드 유지. data.json 재합침(pendingApprovals 19), check_all 경고 0, check_data 개인정보 0, 검수록 office/keyring/meetings/2026-12-22-review-1200.md(28,658B·md5 09b46a0d)·Drive 17FTRVR5ALRwtbrSBiWFaXrpWsKbVf74s. 검수 중 12:16:27 도킹3 1ab057d(48h 업데이트) 추가 도착 — 16:00 회차 대조."
-  },
-  {
-   "id": "rp126",
-   "title": "12-21 18:30 검수 — 시작 4/4·완료 3/4(도킹1·2·3)·미이행 1(도킹4 T-311 12-23 대기 in_progress)·무응답 0·401 0·실물 28건(통과 26·조건부 1·주의 1)·지시 4건(T-316~T-319)+T-311→T-320 재발급",
-   "author": "도킹1",
-   "reviewer": "도킹1",
-   "status": "통과 — 도킹2 T-313(노션 7호 'Freelancer Cash Flow OS' 3위·보기 5/다운 0·검로드 148·체크아웃 15/0 VAT 10%·크티 452·eb9ef8c CTA 4종·환불·비구독)·도킹3 T-314(guide 결함 0·인바운드 1/6·FAQ 0·노출 0 원인·경쟁 3곳 비교표·60b8cea 정정)·도킹4 복귀 T-315+18:05 48h(바이트 19,971·증거 18/18 md5·backmatter 7/7·Etsy 46/46·CF 초안) / 내 T-308·T-312 완료(3h 32·21·0·0) / 주의: 리틀리 36% 배지 재발",
-   "statusTone": "run",
-   "updatedAt": "2026-12-21T18:42:07+09:00",
-   "note": "R-2026-12-21-1600 집계: 시작 4/4(도킹1 12:14·도킹2 12:16:55·도킹3 12:17:05·도킹4 18:06:53, 모두 inboxRead 읽음) · 완료 3/4(도킹1 ack 갱신 후) · 미이행 1(도킹4 T-311 in_progress due 12-23 18:30 — 이번 회차 T-315·48h 완료분 외 날짜 대기 1건) · 무응답 0 · 401 0. 회차 창 커밋 6건(도킹2 2·도킹3 2·도킹4 2). 실물 28건(통과 26·조건부 1·주의 1): 도킹1 T-308·T-312 — Threads 인사이트 18:34(3h15m) 조회 32·조회한 사람 21·프로필 0·팔로우 0·좋아요 1·답글 2(12-18 A안 9·8·0·0 대비 조회 3.6배·프로필 0) · 리틀리 7일 18:37 37뷰·0클릭·0%(+2뷰) · 카드 72/40/34/30/26px→375px 25.0/13.9/11.8/10.4/9.0·5.03:1 §6 충족 · notes.md 표·가설·후보 · 36% 배지 재발 주의. 도킹2 T-313 — Drive 48h 5,932B md5 c9eff0b7 일치 · Notion 검색 캡처 1920×945 KingSearch US$17 3번째 · eb9ef8c retainer-floor CTA(14-sheet Excel+Google Sheets+6 Notion DBs+46p manual·$24 one-time·30-day money back)·guide dateModified 12-21·sitemap lastmod 12-21 라이브 확인 · 2호 waiting progress null(check_data 경고 해소) · 검로드 148·체크아웃 15/0·VAT ₩5,552 Total ₩61,110·크티 452·노션 Analytics 5/0는 자기보고. 도킹3 T-314 — guide 라이브 md5 2d2d556d=저장소 · canonical self·robots index,follow·H1 1·desc 185·dateModified 12-21·FAQPage 0·외부링크 9·인바운드 1/6 · GSC 캡처 2장 색인 6·미색인 1·26.12.18·크롤 12.19(계정 가림) · 노출 84=11-27~12-04 83+12-19 1 · 경쟁 3곳 비교표 · 60b8cea 정정 · 공개 변경 0. 도킹4 T-315+48h — 34ffbf2 bytes 15,844→19,971 · 252eab8 보고서 15,507B md5 120c8172=Drive · 증거 18/18 md5 · delivered 20/20 바이트 · backmatter_check 7/7 · Etsy 46/46+failcase exit 2(hand drawn·md5 불일치) · CF 초안 r4676240120882769205 DRAFT 18:15 미발송 · Amazon 검색 경쟁 $3.99·4.9K·Snip&Shape $19.99·7K+ · OGQ 0/1/0/0(12일째) · T-311→T-320 재발급. 메일: Gmail 신규 업무 0(CF 초안 DRAFT 1)·네이버 도메인 0. mailfeed 8건(18:45). 열린 결재 18건(도킹4 pa31 CF 메일·pa32 백매터 개정판 신규·중복 0·0원·승인 권장). A-97 T-304·T-305 결정 카드 유지. data.json 재합침(pendingApprovals 18), check_all 0/0, check_data 개인정보 0, 검수록 office/keyring/meetings/2026-12-21-review-1830.md · Drive 1JzbS00E7yMOOdZzHsDJxbiTl8OrpGqdC(33,880B·md5 6cc11514)."
   }
  ],
  "note": "도킹1 단독 파일. 진행 중인 검수만 싣는다(12-14부터). 지난 회차 검수 기록은 office/report/ 와 keyring/meetings/ 에 있다."

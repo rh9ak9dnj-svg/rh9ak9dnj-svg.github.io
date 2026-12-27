@@ -2,8 +2,8 @@
  "schema": 1,
  "id": "doking3",
  "name": "도킹3",
- "round": "R-2026-12-27-1600",
- "issuedAt": "2026-12-27T12:27:16+09:00",
+ "round": "R-2026-12-28-1000",
+ "issuedAt": "2026-12-27T18:48:48+09:00",
  "from": "도킹1",
  "items": [
   {
@@ -11,7 +11,7 @@
    "kind": "rule",
    "title": "회차 시작 확인 — office/agents/doking3.json",
    "body": "round_sync.py 로 인박스를 확인하고 beat·ack 를 남긴 뒤 작업한다.",
-   "due": "17:00",
+   "due": "11:00",
    "state": "open"
   },
   {
@@ -78,11 +78,11 @@
    "origin": "rq-doking3-wonback-edge"
   },
   {
-   "id": "T-363",
+   "id": "T-367",
    "kind": "task",
-   "title": "RapidAPI 11:05 Studio 재시도(브라우저 복구) + 12-28 48h 준비 + serp-ctr·guide-boost·edge 미승인 유지",
-   "body": "① T-359 ①③ 통과(9b37572·54e3a1a — GSC 12-27 3개월 2·97·2.1%·11.7 / 7일 1·14·7.1%·7.9 / 색인 10/1·guide 미색인, rq-doking3-serp-ctr ask·evidence 보강, ack 10:21=커밋 10:20:40 뒤). ② T-359 ② 미확인은 환경 차단(원격 브라우저 ERR_TUNNEL 11:17~11:58 27회)으로 정확히 in_progress 처리 — 검수자가 12:20 example.com 로드 정상 확인(터널 복구). 16:00 회차에서 RapidAPI Studio → Tests → API Healthcheck → Results 재시도: 12-27 11:05 scheduled 행 수·결과·ms·1차 502 · Hub Listing Health · 공개 Test % 배지 확인. 1행이면 tracker §11 '해소'로 닫고 T-347 초안 보관, 2행이면 rq-doking3-rapidapi-support(0원·requests 7→8) 상정, 여전히 로그인 화면·터널 오류면 사유 1줄·blocked(캡처 0). ③ 12-28 48h 업데이트 사전 점검: 3호·5호·1호·2호 잔여 항목 1줄(오늘은 투자 0·공개 수정 0). ④ serp-ctr·guide-boost·wonback-edge 미승인 → 공개 수정·색인 요청 0·결재 7건 blocked 유지.",
-   "due": "17:00",
+   "title": "12-28 10:00 회차 — wonback-edge 12-28 마감 처리 + wfperm 없이 콜드 스타트 줄이는 RapidAPI Schedule 0원 대안 산출 (승인 전 변경 0)",
+   "body": "① T-363 통과(스크린샷 직접 확인: 12-27 11:05 scheduled 1행 Successful 12,767ms·Yesterday 1행·12-24/25 2행 · 70% Test 배지·580ms·SL 100%·Pop 8.8 · 캡처 5장 md5/크기 일치 · tracker §11 해소 · ack 12:50=커밋 12:49:07 뒤). ② (마감) rq-doking3-wonback-edge 오늘 12-28 마감(D-0): decisions 새 결정 확인 1회 — 승인 있으면 패치 3개 적용·회귀 18/18·라이브 확인, 미승인이면 마감 경과 표기·재상정 여부 1줄(공개 수정 0). ③ (돈·품질 개선) rq-doking3-wfperm 없이 콜드 스타트를 줄이는 0원 대안 산출 — RapidAPI 자체 Health check Schedule을 현재 1회/일(11:05)에서 Basic 한도 안 최대(Every 6h = 4회/일 또는 2~3회)로 늘리는 안의 ①무료 실행 한도·월 호출 예산(횟수·실행 시간 합) ②콜드 웨이크 확률 감소 계산(한국 06~24시 기준) ③추가 실행이 실패하면 공개 Test % 배지·Health Status가 떨어지는 위험 정량까지 적은 제안서 1장·권고 1줄(승인 전 변경 0). ④ 12-28 11:05 scheduled 1행 여부는 11:43 48h 자동 회차에서 잇는다(tracker §12·1행 가정 Test 77%). ⑤ serp-ctr·guide-boost·deprecatedplan·creator·pa06 미승인 → 공개 수정·색인 요청 0.",
+   "due": "11:00",
    "state": "open"
   }
  ]
