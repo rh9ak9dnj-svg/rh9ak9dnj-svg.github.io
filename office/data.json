@@ -3,7 +3,7 @@
  "meta": {
   "officeName": "도킹s 사무실",
   "dept": "pickle",
-  "updatedAt": "2026-12-27T09:57:41+09:00",
+  "updatedAt": "2026-12-27T10:00:55+09:00",
   "updatedBy": "도킹1",
   "connectedCount": 4,
   "totalCount": 4,
@@ -440,7 +440,11 @@
       "data:office/keyring/assets/qa-1227/fix-39-inner-v2.html",
       "data:office/keyring/assets/qa-1227/tistory-100-fix-pack-v2-1227.md",
       "data:office/keyring/assets/qa-1227/littly-improvement-plan-1227.md",
-      "data:office/keyring/assets/qa-1227/crosscheck-1227.md"
+      "data:office/keyring/assets/qa-1227/crosscheck-1227.md",
+      "drive:13OFSPef6F8jWF-IDJ9mQO8Phoblv-1X-",
+      "commit:4a1f286",
+      "drive:1okUyolySPNB-UCuPG47wpzWzQ3YHnMLx",
+      "drive:1Gyv0lSND3PSysJ-zJKlQPrlZtVwM1QRO"
      ]
     },
     {
