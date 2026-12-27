@@ -339,9 +339,9 @@
 
 | 항목 | 값 |
 |---|---|
-| 실행 이력(행 수·결과·ms·1차 502) | **미확인** — 원격 브라우저 전 사이트 `ERR_TUNNEL_CONNECTION_FAILED`(11:17~11:41 KST 20회 시도·새 탭·`browser_close` 새 세션 포함) |
+| 실행 이력(행 수·결과·ms·1차 502) | **미확인** — 원격 브라우저 전 사이트 `ERR_TUNNEL_CONNECTION_FAILED`(11:17~11:58 KST 27회 시도·새 탭·`browser_close` 새 세션 포함) |
 | Hub Listing Health Check Status | 미확인(Studio 전용 화면) · 캡처 0장 |
-| 공개 리스팅 score (직접 HTTPS 조회 11:21:34·11:23:48) | Service Level 100% · Latency 580ms(810→580) · avgSuccessRate 68(63→68) · Popularity 8.8 |
+| 공개 리스팅 score (직접 HTTPS 조회 11:21:34·11:23:48·11:49:02·11:58:03 네 번 동일) | Service Level 100% · Latency 580ms(810→580) · avgSuccessRate 68(63→68) · Popularity 8.8 |
 
 - 68% 로는 행 수를 가릴 수 없다(오늘 실행 미반영 조합으로도, 1행 성공 조합으로도 맞출 수 있음). → **해소/재발 판정 보류.** `T-355`·`T-359` done 처리 안 함 · `requests 7` blocked · T-347 초안 보관 · 공개 수정 0 · 스케줄 변경 0.
 
@@ -350,6 +350,6 @@
 | 관측 시각 | Test | 비고 |
 |---|---:|---|
 | 12-26 11:20 | 63% | 15/24 = 62.5% |
-| **12-27 11:21·11:23** | **68** | 14일 롤링 가설의 어제 전망(1행 Successful 가정 69.6%)과 2%p 차 — 미확인 유지 |
+| **12-27 11:21~11:58** | **68** | 14일 롤링 가설의 어제 전망(1행 Successful 가정 69.6%)과 2%p 차 — 미확인 유지 |
 
 - 화면의 `Test %` 배지(클라이언트 렌더)는 브라우저 장애로 보지 못했다. 리스팅 HTML 의 `score.avgSuccessRate` 필드값이다.

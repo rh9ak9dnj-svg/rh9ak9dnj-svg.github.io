@@ -56,7 +56,7 @@
    "kind": "active",
    "progress": 90,
    "status": "",
-   "note": "12-27: 11:05 scheduled 실행 이력 미확인 — 원격 브라우저 프록시 ERR_TUNNEL(11:17~11:41, 새 세션 포함 20회). 공개 리스팅 score 직접 조회 Test 68%(63→68)·Latency 580ms(810→)·SL 100%·Pop 8.8. 해소/재발 판정 보류·requests 7·공개 수정 0."
+   "note": "12-27: 11:05 scheduled 실행 이력 미확인 — 원격 브라우저 프록시 ERR_TUNNEL(11:17~11:58, 새 세션 포함 27회). 공개 리스팅 score 직접 조회 Test 68%(63→68)·Latency 580ms(810→)·SL 100%·Pop 8.8. 해소/재발 판정 보류·requests 7·공개 수정 0."
   },
   {
    "title": "도킹3 1호 (VS코드 스니펫)",

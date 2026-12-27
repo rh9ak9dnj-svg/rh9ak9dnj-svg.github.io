@@ -1,25 +1,25 @@
 # T-355②·T-359② — 12-27 11:05 scheduled Health check **미확인**(원격 브라우저 프록시 장애) · 공개 리스팅 직접 조회 Test 68% (2026-12-27)
 
-2026-12-27 11:15~11:41 KST, 3호 Invoice Core API 의 RapidAPI **12-27 11:05 scheduled Health check 실행 이력(행 수·각 행 결과·소요 ms·1차 502 여부)** 을 확인하려 했으나 **원격 브라우저가 전 사이트에 대해 `ERR_TUNNEL_CONNECTION_FAILED`** 로 막혀 Studio 에 들어가지 못했다. RapidAPI Studio 는 로그인 세션이 원격 브라우저 프로필에만 있어 셸·직접 HTTPS 로는 대체 경로가 없다(로그인 방식 google, vault 에 비밀번호 없음).
+2026-12-27 11:15~11:58 KST, 3호 Invoice Core API 의 RapidAPI **12-27 11:05 scheduled Health check 실행 이력(행 수·각 행 결과·소요 ms·1차 502 여부)** 을 확인하려 했으나 **원격 브라우저가 전 사이트에 대해 `ERR_TUNNEL_CONNECTION_FAILED`** 로 막혀 Studio 에 들어가지 못했다. RapidAPI Studio 는 로그인 세션이 원격 브라우저 프로필에만 있어 셸·직접 HTTPS 로는 대체 경로가 없다(로그인 방식 google, vault 에 비밀번호 없음).
 
 그래서 **중복 트리거 해소/재발 판정은 보류**한다. 근거 없는 완료 금지(A-92)에 따라 `T-355`·`T-359` 는 `done` 으로 닫지 않았고, 새 결재 상정 0(`requests 7` 유지)·T-347 문의 초안 발송 0·공개 수정 0·스케줄 변경 0이다.
 
 ## 1. 원격 브라우저 장애 기록
 
-- 11:17~11:41 KST 사이 `https://rapidapi.com/studio` 를 포함해 20회 열람 시도(새 탭 1회·`browser_close` 후 새 세션 2회 포함) → 전부 `ERR_TUNNEL_CONNECTION_FAILED` (크롬 오류 화면 "사이트에 연결할 수 없음").
+- 11:17~11:58 KST 사이 `https://rapidapi.com/studio` 를 포함해 27회 열람 시도(새 탭 1회·`browser_close` 후 새 세션 2회 포함) → 전부 `ERR_TUNNEL_CONNECTION_FAILED` (크롬 오류 화면 "사이트에 연결할 수 없음").
 - 사이트 특정 장애가 아님을 확인: `https://rapidapi.com/`·`https://example.com/` 도 같은 터널 오류, `http://example.com/` 은 프록시가 `HTTP ERROR 502`, `https://www.google.com/` 은 `ERR_CONNECTION_CLOSED`.
 - 셸에서의 직접 HTTPS 는 정상이었다: `https://rapidapi.com/<provider>/api/invoice-core-api` 200(287KB), `https://invoice-core-api.onrender.com/health` 200(0.19초). → 막힌 것은 원격 브라우저의 네트워크 경로뿐.
 - 원격 브라우저가 막혀 **캡처(A-95·A-98 마스킹/크롭)는 한 장도 얻지 못했다.** Studio Results·Execution Report·Hub Listing General·공개 리스팅 화면 캡처 전부 없음.
 
 ## 2. 확인한 것 — 공개 리스팅 HTML 내 score 객체 (직접 HTTPS 조회, 로그인 없음)
 
-공개 리스팅 HTML(Next.js 응답)의 `score` 객체를 11:21:34 와 11:23:48 KST 두 번 조회해 동일함을 확인했다(셸 curl, HTTP 200).
+공개 리스팅 HTML(Next.js 응답)의 `score` 객체를 11:21:34·11:23:48·11:49:02·11:58:03 KST 네 번 조회해 동일함을 확인했다(셸 curl, HTTP 200).
 
 ```
 "score":{"avgServiceLevel":100,"avgLatency":580,"avgSuccessRate":68,"popularityScore":8.8}
 ```
 
-| 지표 | 12-26 11:20 (전일 문서) | **12-27 11:21·11:23 (직접 조회)** | 변화 |
+| 지표 | 12-26 11:20 (전일 문서) | **12-27 11:21~11:58 (직접 조회 4회)** | 변화 |
 |---|---:|---:|---:|
 | Popularity (`popularityScore`) | 8.8 | **8.8** | 그대로 |
 | Service Level (`avgServiceLevel`) | 100% | **100%** | 그대로 |
