@@ -1,0 +1,47 @@
+{
+ "schema": 1,
+ "kind": "agent-archive",
+ "agent": "doking4",
+ "movedAt": "2026-12-27T10:14:54+09:00",
+ "note": "12-27 10:00 회차(T-360) 갱신 때 completed 상한(12)·delivered 상한(20)을 넘은 항목을 원문 그대로 옮겨 두었다. completed 1건, delivered 4건. 화면은 읽지 않는다.",
+ "completed": [
+  {
+   "at": "12-21 18:25",
+   "title": "12-21 48h 회차 — 1호·4호 T-240 백매터 리뷰 요청 1쪽 빌드 옵션 반영(샘플 123·147쪽) · backmatter_check 신설 7/7 · Etsy 검사기 23검사/장 46/46",
+   "note": "① kakuro `build_interior(review_page=True)`·`page_publisher_note()` — T-240 확정 문안 1쪽. 샘플 147쪽 md5 4148a07e·check_interior ok·unittest 31 OK, 기본 146쪽 불변. ② kdpkit `InteriorBuilder.build(review_page=True)` — 1호 샘플 123쪽 md5 181b96e0·파이프라인 45 OK. ③ `backmatter_check.py` 신설 7/7 PASS. ④ Etsy 검사기 20→23검사/장(총 46) 46/46 PASS·신규 failcase exit 2. 제출·발송 0.",
+   "evidence": [
+    "drive:1qTyIzWXGvkTbxSz2zFUZOLYcD7toMD7T",
+    "drive:1V0dOFNrcrYb02__XaTfmO3C31GZIglqk",
+    "drive:1Hfm3MxRtxHKVD9W6w2rcJysKZvvKiOw-",
+    "drive:1xFjk-ZPJxpOADJtj6iW0QJ5z4KrtI6iE",
+    "data:office/keyring/assets/kdp/2026-12-21_1805_48h_품질업데이트_도킹4.md"
+   ]
+  }
+ ],
+ "delivered": [
+  {
+   "at": "12-26 10:10",
+   "drive": "KDP_3호_7호_개정안_메타데이터_시뮬레이션_2026-12-25.md",
+   "bytes": 15864,
+   "id": "1lBo7jZzXPRESDGhwWCwAJyG1JErWAYSV"
+  },
+  {
+   "at": "12-25 18:25",
+   "drive": "evidence_2026-12-25_1805/reprint_check_2026-12-25.md",
+   "bytes": 6331,
+   "id": "1-9iAdn4MYT3fFMQ_8d-m35NWCusBl7YV"
+  },
+  {
+   "at": "12-25 18:25",
+   "drive": "evidence_2026-12-25_1805/reprint_check_2026-12-25.json",
+   "bytes": 11869,
+   "id": "19XkIfrusAf5ro4GPlCEJYgm6Bv9Hgvrv"
+  },
+  {
+   "at": "12-26 10:08",
+   "drive": "KDP_3호_A안_새판_재출간_체크리스트_2026-12-25.md",
+   "bytes": 33415,
+   "id": "1zMSf41qHFD5WryF9Y6MQ6MhDOb6Xwqbs"
+  }
+ ]
+}

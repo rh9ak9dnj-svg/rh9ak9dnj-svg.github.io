@@ -1,0 +1,25 @@
+A-100 메일 확인 기록 — 2026-12-27 10:08~10:10 KST (도킹4 · R-2026-12-27-1000 · T-360 ③)
+방법: gog --readonly gmail messages search "newer_than:1d" --max 30 (1회, 6통·has_more=false)
+      + gog --readonly gmail messages search "newer_than:1d (from:creativefabrica.com OR from:amazon.com OR from:etsy.com OR from:ogq.me OR from:photomon.com OR from:payoneer.com OR from:stripe.com OR from:adsense.com OR from:rapidapi.com OR subject:Creative Fabrica OR subject:OGQ OR subject:Etsy OR subject:KDP OR subject:Amazon)" --max 20 (1회, 1통 — Amazon Fashion 프로모션)
+      + gog --readonly gmail messages search "Etsy OR etsy" --max 15 (1회, 0통)
+      + gog --readonly gmail thread get 1a2729aa20b718ee --sanitize-content (1회, 4통)
+      + gog --readonly gmail drafts get r4676240120882769205 (1회, labelIds ["DRAFT"])
+      + naver-mail search --folder INBOX --since 2026-12-26 --limit 50 (1회, 2통)
+      + naver-mail search --folder INBOX --since 2026-12-01 --subject "Etsy" (0통) · --since 2026-12-24 --subject "KDP" (0통) · --subject "OGQ" (0통)
+결과: Gmail newer_than:1d 6통. 발신자 주소·계정 식별자 미기재(A-98). 수신자 실명·계정 주소가 든 제목은 가림.
+
+| # | 시각(KST) | 발신 표시 | 제목 | 분류 |
+| --- | --- | --- | --- | --- |
+| 1 | 12-26 23:11 | AliExpress | (광고) 소소하지만 가치 있는 발견 | 광고(신규·12:24 이후) |
+| 2 | 12-26 20:24 | AliExpress | (광고) 당신을 위해 숨겨둔 것이 있어요 | 광고(신규·12:24 이후) |
+| 3 | 12-26 17:29 | Agoda Deals | [AD] (수신자 이름 가림), pack your bags - new deals just landed! | 프로모션(신규·12:24 이후) |
+| 4 | 12-26 15:26 | AliExpress | (광고) 장바구니가 방금 저렴해졌어요 | 광고(신규·12:24 이후) |
+| 5 | 12-26 11:59 | AliExpress | (광고) 천천히 둘러보세요 | 광고(12-26 12:22 기록) |
+| 6 | 12-26 10:12 | Amazon.com (store-news) | Amazon Fashion: Everyday style starts here | 아마존 프로모션 마케팅(12-26 12:22 기록, KDP 업무 메일 아님) |
+
+- 12-26 12:24(전 회차 확인) 이후 신규: **4통** — AliExpress 광고 3(15:26·20:24·23:11) · Agoda 프로모션 1(17:29).
+- 플랫폼 업무 관련 신규(KDP · Amazon KDP · Creative Fabrica · Etsy · OGQ · 포토몬 · Payoneer · RapidAPI · AdSense · Stripe): **0통**. Amazon 발신 1통은 store-news 프로모션(Fashion)으로 KDP·주문·정산·심사 메일 아님.
+- CF 스레드 `1a2729aa20b718ee` **4통 그대로** — 12-18 12:56(본인)·12:58·13:11(Alex 답장)·12-21 18:15(DRAFT). 새 답장 **0**.
+- CF 초안 `r4676240120882769205` **DRAFT 유지 · 발송 0** (labelIds ["DRAFT"]).
+- NAVER INBOX 12-26~27 **2통**: ① 12-27 09:46 Brawl Stars(게임 프로모션) ② 12-26 09:53 Google 보안 경고((계정 주소 가림) 관련, 12-26 12:22 기록). 12-26 12:24 이후 신규 1통(게임 프로모션). `Etsy` 12-01~ 0통 · `KDP` 0통 · `OGQ` 0통 → 플랫폼 0통.
+- Etsy 샵 개설 **0 진전** — 12-27 10:10 확인: Gmail `Etsy` 0통 · 플랫폼 필터 0통 · NAVER `Etsy` 0통 · 마지막 확인 12-19 18:10 이후 변동 0. 계정 생성·제출 0.

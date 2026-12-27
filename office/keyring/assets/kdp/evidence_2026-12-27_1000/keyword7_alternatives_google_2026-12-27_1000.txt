@@ -1,0 +1,22 @@
+7호(B0HVWBVF1F) 백엔드 키워드 7번 대안 3개 — Amazon 검색 0회, Google 자동완성·web_search 대체 근거
+확인 시각: 2026-12-27 10:09 KST · 도킹4 · T-360 ② · 읽기 전용(0원·저장 0)
+
+방법 1) Google Autocomplete 공개 엔드포인트 (suggestqueries.google.com/complete/search?client=firefox&hl=en&gl=us)
+- 후보 A "birthday gift for kids ages 4-7" →
+  반환 자동완성: birthday gift for boys ages 4 7 / birthday gift for boys age 4 years / birthday gift for boys age 4 /
+  birthday gifts for kids ages 3 4 / birthday presents for boys age 4 / best birthday gift for boys age 4 /
+  birthday gift ideas for boys age 4 / birthday gift for boys age 3 4 / kids birthday gifts age 4 / birthday toys for 7 year old
+  "birthday gift for kids ages" → birthday gifts for kids ages 8 10 / 5 7 / 3 4 · birthday gift for boys ages 8 12 … (10개)
+- 후보 B "homeschool kindergarten activity book" →
+  반환 자동완성 4개: kindergarten homeschool.work.books / how do you homeschool a 5 year old / how to homeschool kindergarten / how many hours of homeschool for kindergarten
+  "homeschool kindergarten activity" → kindergarten homeschool activity / homeschool kindergarten ideas / printables / lesson plans / crafts / lessons / unit study / lesson plan template / preschool homeschool activity / kindergarten homeschool activities near me
+- 후보 C "maze activity book for kids ages 4-7" →
+  반환 자동완성: mazes for kids maze activity book for ages 4 8 / activity books for 7 year olds / activity books for 5 year olds / activity books for 7 year old boy
+  "maze activity book for kids ages" → mazes for kids maze activity book for ages 4 8 / activity books for 5 year olds / activity books for 7 year olds / activity books for 10 year olds / maze books for 10 year olds
+
+방법 2) web_search(1회씩, 10:09 KST)
+- A: 검색 결과가 국내 쇼핑·액티비티북 위주 — 정확 일치 상품명 근거 약함. 자동완성은 선물(gift) 수요 어휘(ages 3 4 / 5 7 / 4 7 / boys age 4 / 7 year old)로만 이어짐.
+- B: School Zone "Homeschool Kindergarten Workbook" $12.99·224쪽, Sourcebooks "The Essential Homeschool Kindergarten Workbook" 4.7★(407)·166쪽, Carson Dellosa 4.9★(43)·256쪽 — 커리큘럼 워크북(읽기·쓰기·수학) 강세, 미로/액티비티북 단독 키워드로는 약함.
+- C: Amazon.co.jp "…Maze Activity Book for Kids Ages 4–7" B0H3KN8W96(80쪽·2026-05-29) / Amazon.com.au "…Mazes Activity Book for Kids Ages 4–8" B0HMFP3T43(53쪽·5.0★ 8) — "Maze Activity Book for Kids Ages 4–7" 문구를 제목에 그대로 쓰는 경쟁 상품 실재.
+
+1줄 결론: A는 자동완성 10개가 전부 선물(Gift) 어휘로 이어지고 B는 자동완성 4개·근접 일치 0으로 검색어로 인식되지 않으며 C만 "mazes for kids maze activity book for ages 4 8" 자동완성과 동일 문구 경쟁 상품(아마존 2건)이 확인됨 → 대체 근거상 C가 가장 직접(검색량 수치는 미확인, Amazon 검색 0회).

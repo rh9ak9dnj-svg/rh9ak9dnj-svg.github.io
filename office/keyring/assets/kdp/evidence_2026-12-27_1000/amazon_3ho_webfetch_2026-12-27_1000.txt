@@ -1,0 +1,22 @@
+Amazon 3호(B0HTZ9P3NM) 공개 상세 — 2026-12-27 10:00 회차(T-360 ①) 조회 기록
+- 브라우저 시도: 2026-12-27 10:02~10:08 KST. https://www.amazon.com/dp/B0HTZ9P3NM 로드 →
+  "사이트에 연결할 수 없음 / ERR_FAILED" (chrome-error). 브라우저 새 세션 재시도·세션 재개 뒤에도 동일.
+  대조: 같은 브라우저 세션에서 https://www.google.com/ → ERR_TUNNEL_CONNECTION_FAILED, https://example.com/ → chrome-error.
+  → Amazon 차단(checkpoint/continue)이 아니라 브라우저 원격 세션의 외부 네트워크 터널 장애. 체크포인트/캡차 화면 없음.
+  증거 캡처: amazon_3ho_neterror_2026-12-27_1000.png (1920×945, PII 없음).
+- 대체 경로(읽기 전용 1회): web_fetch(https://www.amazon.com/dp/B0HTZ9P3NM) 10:07~10:08 KST 성공(크롤러 스냅샷·캐시).
+  ※ 동적 렌더링 영역(브레드크럼 카테고리·리뷰 수·BSR 행·Look Inside/Read sample 버튼)은 추출 텍스트에 없음 → 미확인.
+
+web_fetch 추출 텍스트에서 확인된 값
+- 제목: Scissor Skills Activity Book for Kids Ages 3-5: Cut, Color & Paste: 47 Fun Cutting Practice Pages with 4 Skill Levels, from First Snips to Paper Crafts (Cut, Color & Play!)
+- 저자: Doking Press (Author) · Paperback
+- 가격: $9.99 (Paperback from $9.99 · FREE delivery Thursday, December 31 on orders over $35 · Usually ships within 5 days)
+- From the Publisher(A+): 노출 — "Cutting practice that grows with the child", "Three to five, four levels, no tears", "Inside the book" 표(Activities 47 · Levels 4 · Pages 104, 8.5 x 11 in · Printing One-sided · Certificate Yes · Ages 3 to 5 · Publisher Doking Press)
+- Product details: ASIN B0HTZ9P3NM · Publisher Independently published · Publication date December 3, 2026 · Language English · Print length 104 pages · ISBN-13 979-8148413172 · Item Weight 11.7 ounces · Reading age 3 - 5 years · Dimensions 8.5 x 0.24 x 11 inches · Book 1 of 3 Cut, Color & Play!
+- About the author / Doking Press 소개 문단 정상 노출.
+
+확인 못 한 항목(web_fetch 추출에 없음 — 미확인)
+- ① Look Inside / Read sample 미리보기 노출 여부
+- ② 브레드크럼 3번째 카테고리(Activity Books › General) 반영 여부 → 경과 시간 갱신 불가
+     (직전 실측 12-26 10:02 = 재제출 후 135h39m · 최초 제출 후 207h41m. 12-27 10:0x 기준 경과는 산술값으로만 병기: 재제출 기준 159h46m·최초 기준 231h47m — 실측 아님)
+- ③ 리뷰 수 · Best Sellers Rank 행 유무
