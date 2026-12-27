@@ -1,0 +1,23 @@
+A-100 메일 확인 기록 — 2026-12-27 12:42~12:43 KST (도킹4 · R-2026-12-27-1600 · T-364 ③)
+방법: gog --readonly gmail messages search "newer_than:1d" --max 30 (1회, 4통·has_more=false)
+      + gog --readonly gmail messages search "newer_than:1d (from:creativefabrica.com OR from:amazon.com OR from:etsy.com OR from:ogq.me OR from:photomon.com OR from:payoneer.com OR from:stripe.com OR from:adsense.com OR from:rapidapi.com OR subject:Creative Fabrica OR subject:OGQ OR subject:Etsy OR subject:KDP OR subject:Amazon)" --max 20 (1회, 0통)
+      + gog --readonly gmail messages search "Etsy OR etsy" --max 15 (1회, 0통)
+      + gog --readonly gmail thread get 1a2729aa20b718ee --sanitize-content (1회, 4통)
+      + gog --readonly gmail drafts get r4676240120882769205 (1회, labelIds ["DRAFT"])
+      + naver-mail search --folder INBOX --since 2026-12-26 --limit 50 (1회, 2통)
+      + naver-mail search --folder INBOX --since 2026-12-01 --subject "Etsy" (0통) · --subject "KDP" (0통) · --subject "OGQ" (1통: 12-04 06:50 UTC OGQ 크리에이터 스튜디오 환영 메일 — 신규 아님)
+결과: 12-27 10:10(전 회차 확인) 이후 신규 메일 0통 — 변동 0. 발신자 주소·계정 식별자 미기재(A-98). 수신자 실명이 든 제목은 가림.
+
+| # | 시각(KST) | 발신 표시 | 제목 | 분류 |
+| --- | --- | --- | --- | --- |
+| 1 | 12-26 23:11 | AliExpress | (광고) 소소하지만 가치 있는 발견 | 광고(12-27 10:00 회차 기록) |
+| 2 | 12-26 20:24 | AliExpress | (광고) 당신을 위해 숨겨둔 것이 있어요 | 광고(10:00 회차 기록) |
+| 3 | 12-26 17:29 | Agoda Deals | [AD] (수신자 이름 가림), pack your bags - new deals just landed! | 프로모션(10:00 회차 기록) |
+| 4 | 12-26 15:26 | AliExpress | (광고) 장바구니가 방금 저렴해졌어요 | 광고(10:00 회차 기록) |
+
+- Gmail `newer_than:1d` 4통 전부 12-26 메일(AliExpress 광고 3·Agoda 프로모션 1) — 12-27 10:10 이후 신규 **0통**.
+- 플랫폼 업무 메일 필터(KDP·Amazon KDP·Creative Fabrica·Etsy·OGQ·포토몬·Payoneer·RapidAPI·AdSense·Stripe) **0통** · Gmail `Etsy OR etsy` **0통**.
+- CF 스레드 `1a2729aa20b718ee` **4통 그대로**(12-17 19:56 SENT·12-18 03:58·12-18 04:11·12-21 01:15 DRAFT) — 새 답장 **0**.
+- CF 초안 `r4676240120882769205` **DRAFT 유지 · 발송 0**(labelIds ["DRAFT"]).
+- NAVER INBOX 12-26~27 **2통**: ① 12-27 09:46 KST Brawl Stars(게임 프로모션) ② 12-26 09:53 KST Google 보안 경고(계정 주소 가림, 10:00 회차 기록) — 12-27 10:10 이후 신규 **0통**. NAVER `Etsy` 0통 · `KDP` 0통 · `OGQ` 1통(12-04 환영 메일·신규 아님).
+- Etsy 샵 개설 **변동 0** — 12-27 12:43 확인: Gmail 0·NAVER 0·12-19 18:10 이후 8일째 새 메일 0. A-97 결정 대기 카드 1줄(폐기·보류·직접 처리) 유지. 계정 생성·제출·결제 0.

@@ -6,14 +6,14 @@
  "role": "KDP 출판 · Creative Fabrica 다작",
  "color": "#62a02c",
  "beat": {
-  "at": "2026-12-27T10:00:53+09:00",
-  "round": "R-2026-12-27-1000",
+  "at": "2026-12-27T12:40:50+09:00",
+  "round": "R-2026-12-27-1600",
   "auth": "ok"
  },
- "mood": "12-27 10:00 회차(T-360) — 3호 상세 브라우저 로드 blocked(브라우저 터널 장애·체크포인트 아님), web_fetch로 $9.99·104쪽·A+ 확인·Look Inside/카테고리/리뷰/BSR 미확인. 7호 키워드 대안 C 자동완성 가장 직접. A-100 플랫폼 0·CF DRAFT·Etsy 0(A-97 카드 준비). 18:05 첫 로드 4호→6호 유지. 저장·Publish·발송 0",
+ "mood": "12-27 16:00 회차(T-364) — pa35 ask에 C안 maze activity book for kids ages 4-7 대안 병기·evidence 추가(저장 0). 18:05 48h 로드 순서(브라우저 연결 확인→4호→6호→3호·7호) notes·current 반영. A-100 신규 0(변동 0)·Etsy A-97 1줄 유지. 저장·Publish·발송 0",
  "ack": {
-  "round": "R-2026-12-27-1000",
-  "at": "12-27 10:15",
+  "round": "R-2026-12-27-1600",
+  "at": "12-27 12:45",
   "items": {
    "A-90": "done",
    "Q-01": "blocked",
@@ -24,7 +24,7 @@
    "Q-06": "blocked",
    "Q-07": "blocked",
    "Q-08": "blocked",
-   "T-360": "done"
+   "T-364": "done"
   },
   "blockedBy": {
    "Q-01": "대표님 pa29 미승인 — 4호 A+ 모듈1 헤더 복원·모듈3 밴드 v3 교정 제출",
@@ -34,9 +34,9 @@
    "Q-05": "대표님 pa32 미승인 — 1호·4호 T-240 백매터 1쪽 개정판 반영(3호·2권·3권 분리는 보류·pa32 뒤 재개)",
    "Q-06": "대표님 pa33 미승인 — KDP 3호 카테고리 고객지원 문의(발송 0). 12-27 상세 브라우저 blocked(터널 장애)로 재실측 불가 — 최신 실측 12-26 10:02 135h39m 미반영(구 카테고리 Papercrafts 한 줄). 초안 14,514B 124508a2 그대로 유효",
    "Q-07": "대표님 pa34 미승인 — KDP 3호·7호 제목·부제 개정(새 판 재출간) 여부(0원·due 12-30). 12-25 18:2x 메타 시뮬레이션·검증기 PASS · 7호 키워드 7번 교체는 pa35로 분리 상정",
-   "Q-08": "대표님 pa35 미승인 — 7호 키워드 7번 단독 교체(one sided activity pages → birthday gift for kids ages 4-7, 0원). 12-27 Google 자동완성 대체 근거는 C안이 가장 직접(검색량 미확인·Amazon 검색 0) · KDP 저장 0"
+   "Q-08": "대표님 pa35 미승인 — 7호 키워드 7번 단독 교체(0원). A birthday gift for kids ages 4-7 · C maze activity book for kids ages 4-7 대안 병기(Google 자동완성·web_search 대체 근거상 C가 가장 직접·월간 검색량 수치 미확인·Amazon 검색 0회) · KDP 저장 0"
   },
-  "note": "12-27 10:00 회차(R-2026-12-27-1000·A-90 done·T-360 done·Q-01~Q-08 blocked). ① 3호 B0HTZ9P3NM 공개 상세 브라우저 로드 blocked — 브라우저 원격 세션 외부 네트워크 터널 장애(Amazon ERR_FAILED·Google ERR_TUNNEL_CONNECTION_FAILED·example.com 실패), Amazon 체크포인트 아님(캡처 1v347hG8). web_fetch 1회 대체: $9.99·104쪽·A+ From the Publisher·ISBN 979-8148413172·Dec 3 2026·Book 1 of 3. Look Inside·브레드크럼(3번째 Activity Books › General)·리뷰·BSR 미확인(12-26 실측 135h39m·12-27 산술 159h37m). ② 7호 키워드 7번 대안: Google 자동완성·web_search — C maze activity book for kids ages 4-7 가장 직접(mazes for kids maze activity book for ages 4 8·경쟁 2건), A 선물 어휘만, B 근접 0(검색량 미확인·Amazon 검색 0). ③ A-100 Gmail 1d 6통(신규 4: AliExpress 3·Agoda 1)·플랫폼 0·CF 4통·새 답장 0·초안 DRAFT·Etsy 0 → A-97 카드(폐기·보류·직접 처리) 준비 1줄 기록. ④ 12-27 18:05 48h 첫 로드 4호→6호·1호 재시도 0 유지. ⑤ 보고 1oIULMSl 14,052B d2cc12df·증거 4건 1PlG4Hyz… md5 4/4·재다운 4/4."
+  "note": "12-27 16:00 회차(R-2026-12-27-1600·A-90 done·T-364 done·Q-01~Q-08 blocked). ① rq-doking4-pa35 ask에 C안 `maze activity book for kids ages 4-7`(36자) 대안 병기 — Google 자동완성·web_search 대체 근거상 C가 가장 직접(A `birthday gift for kids ages 4-7`는 선물 어휘만·B는 근접 자동완성 0), evidence에 keyword7 대안 txt(149QC6…) 추가, requests 8건 유지. ② 18:05 48h 첫 로드 순서 반영(notes.md 최상단 절·current 「도킹4 상시」): 로드 전 브라우저 연결 1회 확인(example.com)→4호 B0HTZYS3YX→(25초↑) 6호 B0HV3MCJX5 각 1회(checkpoint 즉시 중단·캡처·blocked·1호 재시도 0)→통과 시 3호 Look Inside·브레드크럼 3번째 카테고리(12-20 18:23 기준 12-27 10:00 산술 159h37m)·리뷰·BSR + 7호 변동 재확인. ③ A-100 Gmail·NAVER 12-27 10:10 이후 신규 0 → 변동 0, CF 스레드 4통·새 답장 0·초안 DRAFT, Etsy A-97 카드(폐기·보류·직접 처리) 1줄 유지. ④ KDP 저장·Publish·메일 발송·결제 0·data.json 미수정·check_agent 경고 0·check_data PII 0."
  },
  "current": [
   {
@@ -44,7 +44,7 @@
    "kind": "waiting",
    "progress": null,
    "status": "",
-   "note": "106쪽·$9.99/$3.15 · 12-13 Live · B0HVWBVF1F. 12-26 12:21 KDP Edit: 제목·부제 잠김, 키워드 7칸·설명 활성(7번 one sided activity pages) — 저장 0. pa35 상정. 12-27 키워드 대안 자동완성: C 가장 직접(검색량 미확인). pa34 대기. 12-26 상세 $9.99·리뷰 0·BSR 없음·A+."
+   "note": "106쪽·$9.99/$3.15 · 12-13 Live · B0HVWBVF1F. 12-26 12:21 KDP Edit: 제목·부제 잠김, 키워드 7칸·설명 활성(7번 one sided activity pages) — 저장 0. pa35 상정(A·C 대안 병기). 12-27 키워드 대안 자동완성: C 가장 직접(검색량 미확인). pa34 대기. 12-26 상세 $9.99·리뷰 0·BSR 없음·A+."
   },
   {
    "title": "도킹4 5호 (OGQ 리뷰하는 볼찌 24종)",
@@ -86,7 +86,7 @@
    "kind": "routine",
    "progress": null,
    "status": "",
-   "note": "12-27 10:00(T-360): 3호 상세 blocked(브라우저 터널 장애)·web_fetch $9.99/104쪽/A+, 7호 대안 C 자동완성, A-100 플랫폼 0·Etsy 0. 12-27 18:05 48h 첫 로드 4호 B0HTZYS3YX→(25초↑) 6호 B0HV3MCJX5 각 1회·checkpoint 즉시 중단→통과 시 3호·7호 변동 확인. 1호 재시도 0. 저장·Publish·발송 0."
+   "note": "12-27 T-364: 18:05 48h 첫 로드 전 브라우저 연결 1회 확인(example.com)→4호 B0HTZYS3YX→(25초↑) 6호 B0HV3MCJX5 각 1회(checkpoint 즉시 중단·캡처·blocked·1호 재시도 0)→통과 시 3호 B0HTZ9P3NM Look Inside·브레드크럼 3번째 카테고리(12-20 18:23 기준 159h37m)·리뷰·BSR + 7호 B0HVWBVF1F 변동 확인·저장 0"
   },
   {
    "title": "도킹4 6호 (Etsy 디지털 패턴 12·24종)",
@@ -97,6 +97,15 @@
   }
  ],
  "completed": [
+  {
+   "at": "12-27 12:45",
+   "title": "12-27 T-364 — pa35 ask에 C안(maze activity book for kids ages 4-7) 대안 병기·evidence 추가 · 18:05 48h 로드 순서(브라우저 연결 확인→4호→6호→3호·7호) 반영 · A-100 신규 0·Etsy A-97 유지",
+   "note": "① rq-doking4-pa35 ask에 C안 `maze activity book for kids ages 4-7`(36자) 대안 병기: Google 자동완성·web_search 대체 근거상 C가 가장 직접(`mazes for kids maze activity book for ages 4 8` 자동완성·동일 문구 Amazon 경쟁 2건), A는 선물 어휘만, B는 근접 자동완성 0 — 대표님이 A 대신 C 선택 가능(승인 전 KDP 저장 0·월간 검색량 수치 미확인·Amazon 검색 0회). evidence에 drive:149QC6-GdQzvXiLsRLPc99vfxzqDNpfOd(keyword7 대안 txt) 추가·requests 8건 유지. ② notes.md 최상단 절·current 「도킹4 상시」에 18:05 48h 로드 순서 반영: 로드 전 브라우저 연결 1회 확인(example.com)→4호 B0HTZYS3YX→(25초↑) 6호 B0HV3MCJX5 각 1회(checkpoint 즉시 중단·캡처·blocked·1호 재시도 0)→통과 시 3호 B0HTZ9P3NM Look Inside·브레드크럼 3번째 카테고리(12-20 18:23 기준 12-27 10:00 산술 159h37m)·리뷰·BSR + 7호 B0HVWBVF1F 변동 재확인. ③ A-100 12-27 12:42~12:43 Gmail·NAVER 읽기 전용: 12-27 10:10 이후 신규 0(변동 0)·플랫폼 필터 0·Gmail Etsy 0·CF 스레드 1a2729aa20b718ee 4통·새 답장 0·초안 r4676240120882769205 DRAFT·NAVER 2통(12-26~27·신규 0) → Etsy A-97 카드(폐기·보류·직접 처리) 1줄 유지. ④ KDP 저장·Publish·메일 발송·결제 0·office/data.json 미수정.",
+   "evidence": [
+    "drive:149QC6-GdQzvXiLsRLPc99vfxzqDNpfOd",
+    "data:office/keyring/assets/kdp/evidence_2026-12-27_1245/a100_mail_check_2026-12-27_1245.txt"
+   ]
+  },
   {
    "at": "12-27 10:15",
    "title": "12-27 T-360 — 3호 상세 브라우저 로드 blocked(브라우저 터널 장애·web_fetch $9.99·104쪽·A+ 대체 확인) · 7호 키워드 7번 대안 자동완성 근거 · A-100 플랫폼 0·Etsy A-97 카드 준비",
@@ -209,15 +218,6 @@
     "drive:1I2H90AF5TpYTDZFC9NmpnudHcXEF5XBJ",
     "data:office/keyring/assets/kdp/KDP_3호_12-24_게이트_측정기록표_2026-12-23.md"
    ]
-  },
-  {
-   "at": "12-22 12:30",
-   "title": "12-22 16:00 회차(T-324·T-319) — A-100 메일 확인(초안 DRAFT·신규 0) + KDP 3호 가격·리뷰 0원 전략안 작성·T-240 분리 보류 판단·Drive md5 일치",
-   "note": "① A-100: CF 초안 r4676240120882769205 DRAFT 유지·발송 0(스레드 1a2729aa20b718ee 4통, 마지막 실제 답장 Alex 12-18 13:11), Gmail 신규 KDP·Etsy·포토몬 0, NAVER 12-14~22 OGQ·CF·KDP·Etsy·포토몬 0. ② 3호 0원 전략안: $9.99 동결(인하 시 50% 구간 로열티 $2.15~약 $0.16, 상위 5권 $3.99~$6.51 중앙 $5.99·평점 26,883 vs 3호 리뷰 0), 12-24 헤드1+롱테일3 게이트 재측정, 정직한 리뷰는 책 안 T-240 1쪽 경로만. ③ 3호·2권·3권 백매터 혼재는 T-240 별도 1쪽 분리 보류(구매자 0·재심사 3~4주·책등 +0.0023in·3호 카테고리 72h 창 12-23 18:25 충돌). ④ T-320 in_progress(12-23 18:25 예약 대기). pa29·pa30·pa07·pa31·pa32 미승인 대기, KDP 저장·Publish·발송 0.",
-   "evidence": [
-    "drive:1Ar2CWWqnQuyZKKgqkzmeovHrwnMdPapd",
-    "data:office/keyring/assets/kdp/KDP_3호_가격리뷰_0원전략안_2026-12-22.md"
-   ]
   }
  ],
  "improve": [
@@ -322,7 +322,7 @@
   {
    "id": "rq-doking4-pa35",
    "title": "7호 키워드 7번 단독 교체 승인 — one sided activity pages → birthday gift for kids ages 4-7 (0원)",
-   "ask": "7호(B0HVWBVF1F) 라이브 백엔드 키워드 7번 `one sided activity pages`(23자)는 카드 앞뒤 인쇄 실사양(단면 아님)과 불일치하고 3호·2권의 one-sided 축과 겹칩니다. 12-26 12:21 KDP Bookshelf Edit paperback details 읽기 전용 확인: 제목·부제는 72h 잠금(disabled)이지만 키워드 7칸은 활성(disabled=false·readOnly=false·maxLength 50)이고 설명 편집기도 활성(contenteditable=true)입니다. 승인 시 키워드 7번만 `birthday gift for kids ages 4-7`(31자)로 교체하고 Save/Publish 1회 — 0원, 제목·부제·가격·표지·카테고리 변경 없음. 승인 전 KDP 저장 0. 검색량 비교(A/B/C 각 1회)는 미실시(Amazon 상세 blocked). pa34 새 판에도 같은 키워드 7번 값을 적용합니다.",
+   "ask": "7호(B0HVWBVF1F) 라이브 백엔드 키워드 7번 `one sided activity pages`(23자)는 카드 앞뒤 인쇄 실사양(단면 아님)과 불일치하고 3호·2권의 one-sided 축과 겹칩니다. 12-26 12:21 KDP Bookshelf Edit paperback details 읽기 전용 확인: 제목·부제는 72h 잠금(disabled)이지만 키워드 7칸은 활성(disabled=false·readOnly=false·maxLength 50)이고 설명 편집기도 활성(contenteditable=true)입니다. 승인 시 키워드 7번만 `birthday gift for kids ages 4-7`(31자)로 교체하고 Save/Publish 1회 — 0원, 제목·부제·가격·표지·카테고리 변경 없음. 승인 전 KDP 저장 0. 검색량 비교(A/B/C 각 1회)는 미실시(Amazon 상세 blocked). pa34 새 판에도 같은 키워드 7번 값을 적용합니다. 대안 병기(12-27 Google 자동완성·web_search 대체 근거): C `maze activity book for kids ages 4-7`(36자)가 가장 직접적 — 자동완성 `mazes for kids maze activity book for ages 4 8`과 동일 문구 Amazon 경쟁 상품 2건 확인. A `birthday gift for kids ages 4-7`는 자동완성 10개가 전부 선물 어휘(제품 명사 없음), B `homeschool kindergarten activity book`는 근접 자동완성 0. 대표님이 A 대신 C를 고르셔도 승인 시 해당 1개만 교체 — 승인 전 KDP 저장 0, 월간 검색량 수치 미확인·Amazon 검색 0회.",
    "due": "12-27",
    "urgency": "보통",
    "from": "handoff:🔎-t-356-7호-키워드-편집확인-pa33-48h계획",
@@ -330,7 +330,9 @@
     "drive:1DJ0WLsvFOPPGi4y2yLbboil5M_dkqLqh",
     "drive:1kHzyoulw21O5cCTpL17IxMtrX0ji4urZ",
     "drive:12ygQRpWKJE4t5rDz-HJXfN8xS3Hci3Bs",
-    "data:office/keyring/assets/kdp/KDP_12-26_T356_7호키워드편집확인_2026-12-26.md"
+    "data:office/keyring/assets/kdp/KDP_12-26_T356_7호키워드편집확인_2026-12-26.md",
+    "drive:149QC6-GdQzvXiLsRLPc99vfxzqDNpfOd",
+    "data:office/keyring/assets/kdp/evidence_2026-12-27_1000/keyword7_alternatives_google_2026-12-27_1000.txt"
    ]
   }
  ],

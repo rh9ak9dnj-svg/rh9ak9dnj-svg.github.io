@@ -1,0 +1,19 @@
+{
+ "schema": 1,
+ "kind": "agent-archive",
+ "agent": "doking4",
+ "movedAt": "2026-12-27T12:45:00+09:00",
+ "note": "12-27 16:00 회차(T-364) 갱신 때 completed 상한(12)을 넘은 항목을 원문 그대로 옮겨 두었다. completed 1건, delivered 0건. 화면은 읽지 않는다.",
+ "completed": [
+  {
+   "at": "12-22 12:30",
+   "title": "12-22 16:00 회차(T-324·T-319) — A-100 메일 확인(초안 DRAFT·신규 0) + KDP 3호 가격·리뷰 0원 전략안 작성·T-240 분리 보류 판단·Drive md5 일치",
+   "note": "① A-100: CF 초안 r4676240120882769205 DRAFT 유지·발송 0(스레드 1a2729aa20b718ee 4통, 마지막 실제 답장 Alex 12-18 13:11), Gmail 신규 KDP·Etsy·포토몬 0, NAVER 12-14~22 OGQ·CF·KDP·Etsy·포토몬 0. ② 3호 0원 전략안: $9.99 동결(인하 시 50% 구간 로열티 $2.15~약 $0.16, 상위 5권 $3.99~$6.51 중앙 $5.99·평점 26,883 vs 3호 리뷰 0), 12-24 헤드1+롱테일3 게이트 재측정, 정직한 리뷰는 책 안 T-240 1쪽 경로만. ③ 3호·2권·3권 백매터 혼재는 T-240 별도 1쪽 분리 보류(구매자 0·재심사 3~4주·책등 +0.0023in·3호 카테고리 72h 창 12-23 18:25 충돌). ④ T-320 in_progress(12-23 18:25 예약 대기). pa29·pa30·pa07·pa31·pa32 미승인 대기, KDP 저장·Publish·발송 0.",
+   "evidence": [
+    "drive:1Ar2CWWqnQuyZKKgqkzmeovHrwnMdPapd",
+    "data:office/keyring/assets/kdp/KDP_3호_가격리뷰_0원전략안_2026-12-22.md"
+   ]
+  }
+ ],
+ "delivered": []
+}
