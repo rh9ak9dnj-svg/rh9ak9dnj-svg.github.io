@@ -1,0 +1,13 @@
+{
+ "schema": 1,
+ "kind": "completed-archive",
+ "id": "doking2",
+ "note": "카드 completed 상한(12건) 때문에 12-27 T-362·48h 회차에서 내린 기록 1건. 카드에서 지워도 근거는 남긴다.",
+ "items": [
+  {
+   "at": "12-20 12:20",
+   "title": "T-300 완료 및 T-305 조치 — 48h 24h 실측 표·체크아웃 UTC 캡처·노션 2번 삭제 재제출·Stripe 구 계정 확인",
+   "note": "전후 실측(12-19 16:25 → 12-20 12:18): 검로드 조회 132→141(+9)·체크아웃 15→15·구매 0→0·무료 다운로드 0→0·FLOOR25 0/25→0/25 | 크티 30일 조회 457→450(-7, 롤링 30일)·36호 8→8·post/3 0→1(+1) | 노션 보기 4→4(12-18 UTC). 체크아웃 11↔15 근거: gumroad-analytics-utc-top-2026-12-20.png·gumroad-checkout-funnel-utc-2026-12-20.png(2026.11.19.~12.20. UTC 기준 Opened checkout 15건, A-98 0건). 유료 0 개선안(승인 후 실행): 검로드 상세 첫 화면 Buy this 아래에 ZIP 4종 구성(Excel 14시트·Google Sheets·Notion 6DB·46p PDF+30일 환불) 3~4줄 최상단 요약. 노션 7호 2번 옛 제목 미리보기 삭제 후 12-20 12:17 재제출(1a291749506f281f(포워딩 Gmail 수신함 포워딩 수신함 ID, 기존 1a291748d9664849 오기 정정) → 16:45 게시 승인(1a2926958c255dd6)). 12-20 10:50 Stripe 메일(1a2912460a0bca1e)은 구 계정(acct_1UeOXCERhC0aSM8f) 자동 알림으로 확인(현행 acct_1UlOa6CtwcX67C2Y 정상). 미실행: 375px 모바일 캡처(원격 브라우저 1920×945 고정·로컬 Playwright libnspr4 부재)"
+  }
+ ]
+}
