@@ -6,7 +6,7 @@
  "role": "글로벌 개발 툴 — 1순위 피그마 다국어 검수 · 2순위 프레이머 유료 플러그인",
  "color": "#e8b02a",
  "beat": {
-  "at": "2026-12-27T10:06:32+09:00",
+  "at": "2026-12-27T11:15:50+09:00",
   "round": "R-2026-12-27-1000",
   "auth": "ok"
  },
@@ -35,7 +35,7 @@
   },
   "note": "12-27 10:00 회차. beat 10:06:32 auth=ok(첫 호출 401→gh api user 후 재실행 ok). ③ T-359③ GSC 12-27 10:08~10:17 읽기 전용 재측정: 3개월(11-26~12-25) 2클릭·97노출·2.1%·11.7위(12-24 2·89·2.2%·12 대비 노출 +8·순위 0.3 개선), 7일(12-19~25) 1·14·7.1%·7.9위(1·6·16.7%·7.5 대비 노출 +8·CTR −9.5%p), 신규 12-23~25 0클릭·8노출(전부 비브랜드), 3개월 검색어 9행 합 28(신규 'korean tax refund calculator' 1), 페이지 색인 10/1(26.12.21·12-18 6/1 대비 +4), guide 미색인 그대로(최근 크롤링 12-19 12:23:52). rq-doking3-serp-ctr ask에 최신 수치 1줄·evidence에 t359-gsc-recheck-2026-12-27.md 추가(새 결재 0·requests 7·색인 요청 0·공개 수정 0, 작업 커밋 9b37572 10:20:40). ② RapidAPI 12-27 11:05 확인은 11:15 일회성 예약 대기(in_progress). A-99·A-100: Gmail 24h 7통(in:anywhere·스팸 1 포함)·NAVER INBOX 12-26 이후 2통+Junk 1통 중 도킹3 제품 심사·반려·정산 0. Google 보안 경고 1통은 12-26 09:53 SM-F966N 새 로그인(직전 회차 확인분). decisions/doking3.jsonl 신규 0 → serp-ctr·guide-boost·edge 미승인 → 결재 7건 blocked."
  },
- "mood": "12-27 10:00 회차: T-359③ GSC 12-27 재측정 — 3개월 2·97·2.1%·11.7(노출 +8)·7일 1·14·7.1%·7.9·색인 10/1(12-21, +4)·guide 미색인. rq-doking3-serp-ctr 근거 1줄 보강(새 결재 0·공개 수정 0). ② 12-27 11:15 RapidAPI 예약 대기(in_progress).",
+ "mood": "12-27 11:15 후속: ② 11:05 RapidAPI 실행 이력 미확인(원격 브라우저 프록시 장애) — 공개 score Test 68%만 확인, 해소/재발 판정 보류. T-355·T-359 done 아님·requests 7.",
  "current": [
   {
    "title": "도킹3 2호 (피그마 다국어 검수)",
@@ -56,7 +56,7 @@
    "kind": "active",
    "progress": 90,
    "status": "",
-   "note": "12-26: 11:05 scheduled 1행 Successful(12,786 ms)·Test 63%·Health SUCCESS. 48h: HTTPException 401/403/404/405/503 → 오류 봉투 통일(45ab566, pytest 329, 라이브 403 FORBIDDEN)·INVALID_BODY 422·경유 200 유지·11 URL 200·모바일 0px·콜드 13.45초."
+   "note": "12-27: 11:05 scheduled 실행 이력 미확인 — 원격 브라우저 프록시 ERR_TUNNEL(11:17~11:41, 새 세션 포함 20회). 공개 리스팅 score 직접 조회 Test 68%(63→68)·Latency 580ms(810→)·SL 100%·Pop 8.8. 해소/재발 판정 보류·requests 7·공개 수정 0."
   },
   {
    "title": "도킹3 1호 (VS코드 스니펫)",
