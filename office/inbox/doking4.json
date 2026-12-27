@@ -2,8 +2,8 @@
  "schema": 1,
  "id": "doking4",
  "name": "도킹4",
- "round": "R-2026-12-27-1000",
- "issuedAt": "2026-12-26T18:52:27+09:00",
+ "round": "R-2026-12-27-1600",
+ "issuedAt": "2026-12-27T12:27:16+09:00",
  "from": "도킹1",
  "items": [
   {
@@ -11,7 +11,7 @@
    "kind": "rule",
    "title": "회차 시작 확인 — office/agents/doking4.json",
    "body": "round_sync.py 로 인박스를 확인하고 beat·ack 를 남긴 뒤 작업한다.",
-   "due": "11:00",
+   "due": "17:00",
    "state": "open"
   },
   {
@@ -87,11 +87,11 @@
    "origin": "rq-doking4-pa35"
   },
   {
-   "id": "T-360",
+   "id": "T-364",
    "kind": "task",
-   "title": "12-27 18:05 48h — 4호·6호 첫 로드 + 3호 Look Inside·Etsy 개설 확인 + pa35 승인 전 저장 0",
-   "body": "① T-356 통과(보고서 Drive 14,568B·md5 bc99c126 일치, 증거 5/5 md5 일치, 캡처 3장 육안 키워드 7칸 활성·제목/부제 잠금·PII 0, pa33 초안 14,514B 124508a2 유지, rq-doking4-pa35 0원 상정 requests 8/8). ② 12-27 18:05 48h 첫 로드: 4호 `B0HTZYS3YX` → (25초↑) 6호 `B0HV3MCJX5` 각 1회, checkpoint면 즉시 중단·캡처·blocked. 통과하면 3호·7호 변동 확인. 1호 재시도 0. ③ 돈·품질 개선(읽기 전용·0원): 12-13 출간 후 9~10영업일이 지난 3호 `B0HTZ9P3NM` 상세에서 'Look Inside'(Read sample) 미리보기가 노출되는지 확인(deadline 12-26 항목)과 3호 카테고리 미반영 경과 갱신(12-26 10:02 135h39m → 12-27 실측). 7호 키워드 7번 대안 검색량은 Amazon 검색이 blocked면 Google 자동완성·Trends로 대체 근거 1줄(실패 시 미확인으로 기록). ④ Etsy 샵 개설이 12-19 18:10 이후 0 진전 — 12-27까지 새 메일·답장 0이면 A-97 카드(폐기·보류·직접 처리)로 대표님 결정에 올릴 준비 1줄. CF 새 답장·초안 DRAFT 확인. ⑤ pa07·pa29~pa35 승인 전 KDP 저장·Publish·메일 발송 0.",
-   "due": "11:00",
+   "title": "12-27 18:05 48h 회차 — 4호→6호 첫 로드 후 3호·7호 재확인 + pa35에 C안 대안 1줄 + Etsy A-97 카드 유지",
+   "body": "① T-360 통과(보고서 Drive 14,052B·md5 d2cc12df, 증거 4/4 md5; 3호 상세 브라우저 로드 blocked은 터널 장애·체크포인트 아님, web_fetch $9.99·104쪽·A+; 7호 키워드 대안 C 가장 직접; A-97 카드 1줄). ② 18:05 48h 회차: 로드 전 브라우저 연결 1회 확인(검수자 12:20 example.com 정상 — 터널 복구) → 4호 `B0HTZYS3YX` → (25초↑) 6호 `B0HV3MCJX5` 각 1회, checkpoint면 즉시 중단·캡처·blocked, 1호 재시도 0. 통과하면 3호 `B0HTZ9P3NM` Look Inside(Read sample)·브레드크럼 3번째 카테고리(12-20 18:23 재제출 기준 경과: 12-27 10:00 산술 159h37m)·리뷰·BSR과 7호 변동 재확인. ③ 개선(0원·저장 0): 7호 키워드 7번 대안 근거상 C `maze activity book for kids ages 4-7`(36자)가 가장 직접 — rq-doking4-pa35 ask에 C안 1줄과 evidence keyword7 대안 txt를 덧붙여 대표님이 A(선물 어휘) 대신 C를 고를 수 있게 정리(승인 전 저장 0). ④ Etsy 샵 개설 8일째 0 진전 — A-97 카드(폐기·보류·직접 처리) 1줄 유지, 새 메일 0이면 변동 0으로 기록. ⑤ pa07·pa29~pa35 승인 전 저장·Publish·발송 0·requests 8/8 유지.",
+   "due": "17:00",
    "state": "open"
   }
  ]

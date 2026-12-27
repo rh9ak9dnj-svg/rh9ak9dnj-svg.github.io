@@ -1,0 +1,164 @@
+{
+ "schema": 1,
+ "kind": "round-report",
+ "round": "R-2026-12-27-1000",
+ "note": "",
+ "at": "2026-12-27T12:11:26+09:00",
+ "summary": {
+  "started": 4,
+  "done": 3,
+  "partial": 1,
+  "noresponse": 0,
+  "total": 4
+ },
+ "rows": [
+  {
+   "id": "doking1",
+   "name": "도킹1",
+   "state": "완료",
+   "started": true,
+   "beat": "2026-12-27T09:27:58+09:00",
+   "auth": "ok",
+   "authRound": "R-2026-12-27-1000",
+   "items": 4,
+   "done": 2,
+   "blocked": 2,
+   "open": 0,
+   "requests": 2,
+   "delivered": 20,
+   "commits": 4,
+   "inboxRead": true
+  },
+  {
+   "id": "doking2",
+   "name": "도킹2",
+   "state": "완료",
+   "started": true,
+   "beat": "2026-12-27T10:13:05+09:00",
+   "auth": "ok",
+   "authRound": "R-2026-12-27-1000",
+   "items": 10,
+   "done": 2,
+   "blocked": 8,
+   "open": 0,
+   "requests": 8,
+   "delivered": 14,
+   "commits": 2,
+   "inboxRead": true
+  },
+  {
+   "id": "doking3",
+   "name": "도킹3",
+   "state": "미이행",
+   "started": true,
+   "beat": "2026-12-27T11:15:50+09:00",
+   "auth": "ok",
+   "authRound": "R-2026-12-27-1000",
+   "items": 9,
+   "done": 1,
+   "blocked": 7,
+   "open": 1,
+   "requests": 7,
+   "delivered": 1,
+   "commits": 4,
+   "inboxRead": true
+  },
+  {
+   "id": "doking4",
+   "name": "도킹4",
+   "state": "완료",
+   "started": true,
+   "beat": "2026-12-27T10:00:53+09:00",
+   "auth": "ok",
+   "authRound": "R-2026-12-27-1000",
+   "items": 10,
+   "done": 2,
+   "blocked": 8,
+   "open": 0,
+   "requests": 8,
+   "delivered": 20,
+   "commits": 1,
+   "inboxRead": true
+  }
+ ],
+ "items": {
+  "A-90": {
+   "title": "회차 시작 확인 — office/agents/doking1.json",
+   "done": 4,
+   "blocked": 0,
+   "none": 0
+  },
+  "Q-01": {
+   "title": "Zentor 콜라보(Jessica) 회신 — 4항목 결정",
+   "done": 0,
+   "blocked": 4,
+   "none": 0
+  },
+  "Q-02": {
+   "title": "리틀리 상품 링크 UTM 12건(utm_content) + 첫 화면 정리 — 대표님 3분 ",
+   "done": 0,
+   "blocked": 4,
+   "none": 0
+  },
+  "T-357": {
+   "title": "12-27 2일 주기 업데이트(09:26) 반영 + 12-28 질문 줄 제거 실험 준비 +",
+   "done": 1,
+   "blocked": 0,
+   "none": 0
+  },
+  "Q-03": {
+   "title": "검로드 첫 판매용 외부 채널 1건(Dev.to/Indie Hackers)",
+   "done": 0,
+   "blocked": 3,
+   "none": 0
+  },
+  "Q-04": {
+   "title": "스냅퓨즈 종결 방식 확인 (노션 Stripe KRW 연결은 12-11 완료)",
+   "done": 0,
+   "blocked": 3,
+   "none": 0
+  },
+  "Q-05": {
+   "title": "크몽 상품 6건 이미지 19→26장 보강 (T-179) — 재심사 7일 감수 여부",
+   "done": 0,
+   "blocked": 3,
+   "none": 0
+  },
+  "Q-06": {
+   "title": "검로드 소셜 계정 연결 + 프로필 체크리스트 완료(risk review 실마리)",
+   "done": 0,
+   "blocked": 3,
+   "none": 0
+  },
+  "Q-07": {
+   "title": "검로드 7호·주력 상품 첫 화면 ZIP 4종 요약 + 체크아웃 VAT·30일 환불 문구 추",
+   "done": 0,
+   "blocked": 3,
+   "none": 0
+  },
+  "Q-08": {
+   "title": "노션 7호 키워드 개선안(부제·설명 첫 줄·태그) 반영",
+   "done": 0,
+   "blocked": 2,
+   "none": 0
+  },
+  "T-358": {
+   "title": "A/B안 원문 분리·외부 검색 실측 + 크몽 #871594 1:1 문의 초안(0원·발송 0",
+   "done": 1,
+   "blocked": 0,
+   "none": 0
+  },
+  "T-359": {
+   "title": "RapidAPI 12-27 11:05 확인 + GSC 최신 수치로 serp-ctr 결재 근",
+   "done": 0,
+   "blocked": 0,
+   "none": 1
+  },
+  "T-360": {
+   "title": "12-27 18:05 48h — 4호·6호 첫 로드 + 3호 Look Inside·Etsy",
+   "done": 1,
+   "blocked": 0,
+   "none": 0
+  }
+ }
+}
