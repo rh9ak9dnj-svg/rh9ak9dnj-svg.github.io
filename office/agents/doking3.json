@@ -11,8 +11,8 @@
   "auth": "ok"
  },
  "ack": {
-  "round": "R-2026-12-27-1600",
-  "at": "12:50",
+  "round": "R-2026-12-28-1000",
+  "at": "10:18",
   "items": {
    "A-90": "done",
    "Q-01": "blocked",
@@ -22,18 +22,18 @@
    "Q-05": "blocked",
    "Q-06": "blocked",
    "Q-07": "blocked",
-   "T-363": "done"
+   "T-367": "in_progress"
   },
   "blockedBy": {
-   "Q-01": "rq-doking3-creator 대표님 결재 대기",
+   "Q-01": "rq-doking3-creator 대표님 결재 대기(D+14)",
    "Q-02": "rq-doking3-pa06 대표님(데스크톱 실기)",
-   "Q-03": "rq-doking3-wfperm App workflows 권한 1회",
-   "Q-04": "rq-doking3-deprecatedplan 대표님 결재 대기",
-   "Q-05": "rq-doking3-guide-boost 대표님 결재 대기(decisions 없음 — D+3·공개 수정 0)",
-   "Q-06": "rq-doking3-serp-ctr 대표님 결재 대기(D+1·최종 문안 확정·12-27 GSC 근거 보강 — 공개 수정 0)",
-   "Q-07": "rq-doking3-wonback-edge 대표님 결재 대기(12-28 마감 D-1·패치 3개 적용 0)"
+   "Q-03": "rq-doking3-wfperm App workflows 권한 1회(D+10)",
+   "Q-04": "rq-doking3-deprecatedplan 대표님 결재 대기(D+8)",
+   "Q-05": "rq-doking3-guide-boost 대표님 결재 대기(decisions 없음 — D+4·공개 수정 0)",
+   "Q-06": "rq-doking3-serp-ctr 대표님 결재 대기(D+2·최종 문안 확정·공개 수정 0)",
+   "Q-07": "rq-doking3-wonback-edge 대표님 결재 대기(12-28 마감 D-0 미승인 경과·decisions 신규 0·패치 3개 적용 0·재상정 없음)"
   },
-  "note": "12-27 16:00 회차. beat 12:41:09 auth=ok(첫 호출 401→gh api user 후 재실행 ok). ② T-363 = T-359 ② 재시도 — 12:43~12:45 원격 브라우저(터널 복구)로 RapidAPI Studio → Tests → API Healthcheck → Results 확인: Today at 11:05 AM scheduled 1행뿐 Successful 12,767 ms(실행 ID testexecution_d0304421-a93c-4c43-8e84-1a9c3a440a26), 1차 Http.get 12,507.42 ms 200 OK(502 없음·x-render-routing 없음)→2차 258.55 ms 200 OK→Assert.equals 0.01 ms. Hub Listing General Health Check Status SUCCESS·Last health check test execution 2026. 12. 27. 오전 11:05:20. 공개 리스팅 화면 70% Test 배지(63→70·16/23=69.6% 적중)·Latency 580ms(810→)·SL 100%·Pop 8.8. → 1행 유지 = 중복 트리거 해소: tracker §11 '해소'로 닫음·T-347 문의 초안 발송 0 보관·rq-doking3-rapidapi-support 상정 0·requests 7 유지·공개 수정 0. ③ 12-28 48h 사전 점검 1줄: 3호 deprecatedplan·wfperm / 5호 guide-boost·serp-ctr·wonback-edge(12-28 마감) / 1호 12-30 정리 판정·wfperm / 2호 데스크톱 30분 실기·게시(pa06) — 오늘 투자 0·공개 수정 0(t363-48h-prep-2026-12-27.md, 다음 48h 12-28 11:43 KST). ④ serp-ctr·guide-boost·wonback-edge 미승인 → 공개 수정·색인 요청 0. T-355·T-359·T-363 done(작업 커밋 0479f73 12:49:07 뒤 ack). A-99·A-100: Gmail 12-27 0통(12-26 10통 전부 광고·안내)·NAVER INBOX 변동 0·Junk 옥션 광고 1통 신규 — 도킹3 제품 심사·반려·정산·보안 변동 0. decisions 신규 0 → 결재 7건 blocked."
+  "note": "12-28 10:00 회차. beat 10:06:30 auth=ok. ① rq-doking3-wonback-edge 12-28 마감(D-0): decisions 신규 0(마지막 d-1219-003) → 미승인 경과 표기·패치 3개 적용 0·재상정 없음(대표님 결정 대기 유지). ② T-367 RapidAPI 자체 Schedule 주기 증설 0원 대안 제안서 1장(office/keyring/assets/invoice-api/t367-rapidapi-schedule-0won-proposal-2026-12-28.md): 4회/일(Every 6h)도 API 248/2,000(12.4%)·Render 31.5h/750h(4.2%)로 한도 여유 · 06~24시 웜 커버리지 1.39%→2.78%(2회/일)→4.17%(4회/일)·콜드 확률 98.6→95.8%(−2.8%p) · Test% 14일 롤링 14/14 재현·12-28 1행 가정 17/23=73.9%(tracker §11-2 77.3% 분모 누락 정정) · 1회 실패 −3.8~−4.3%p(01-05 −2.3~−6.2%p)·Health FAILURE 최대 24h→6h이나 월 기대 노출 744q 동일 · 1회 재시도는 테스트만 보호 → 권고 현행 1회/일 유지·변경 0. ③ 기타 6건 미승인 blocked·공개 수정·색인 요청·초안 발송 0. ④ 12-28 11:05 scheduled 행 수 확인(tracker §12·1행 가정 Test 74%)은 11:43 48h 자동 회차로 이관 — T-367 in_progress. A-99·A-100: Gmail 24h 2통(Reddit·AliExpress 광고)·NAVER INBOX 2통(쿠팡 주문확인 12-28 01:22·Brawl Stars 12-27 09:46)·Junk 최신 옥션 광고(12-27 12:05·전 회차 확인분) — 도킹3 제품 심사·반려·정산·보안 변동 0. decisions 신규 0 → 결재 7건 blocked. T-367 작업 커밋 e021555(10:18:08) 뒤 ack."
  },
  "mood": "12-27 16:00: RapidAPI 11:05 1행 Successful 12,767 ms · 중복 트리거 해소 · 공개 Test 70%. T-355·T-359·T-363 done · requests 7 · 공개 수정 0.",
  "current": [
