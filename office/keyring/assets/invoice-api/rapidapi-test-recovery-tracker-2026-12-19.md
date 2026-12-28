@@ -359,3 +359,30 @@
 - 공개 리스팅 화면에서 `70% Test` 배지 직접 확인. Latency 580ms(810→)·Service Level 100%·Popularity 8.8 유지 · 플랜 `$0.00 BASIC` / `$0.00 BASIC Deprecated` / `$29.00 PRO` 그대로(수정 0).
 - 남은 실패(14일 창) 7건: 12-14 1 · 12-15 1 · 12-16 1 · 12-17 2 · 12-18 1 · 12-22 1. 내일(12-28) 12-14 1건 창 이탈 — 1행 Successful 가정 17/22 = 77.3%.
 - **정정 메모(12-28 10:20, T-367)**: 12-28 1행 Successful 가정 기대값은 **17/23 = 73.9%(배지 74%)**다. 위 `17/22 = 77.3%`는 분모에 당일 새 실행 1행(+1)을 넣지 않은 계산 오류다 — 12-26→12-27의 `15/24 → 16/23`과 같은 방식으로 `23 − 1 + 1 = 23`. 상세: `t367-rapidapi-schedule-0won-proposal-2026-12-28.md` §3-1.
+
+## 12. 12-28 실측 — 11:05 scheduled **1행** Successful(13,835 ms, 1차 200·502 없음) · 중복 트리거 재발 없음(3일 연속 1행) · Test **74%** (17/23)
+
+상세·캡처: `rapidapi-healthcheck-evidence-2026-12-28.md`.
+
+### 12-1. 12-28 11:05 scheduled [확정 — 원격 브라우저 11:45~11:50 KST Studio]
+
+| 항목 | 실측값 |
+|---|---|
+| 실행 | Today at 11:05 AM · **scheduled 1행만** · complete · (none) · N. Virginia (어제 1행·토요일 1행) |
+| 결과 | **Successful · 13,835 ms** · 실행 ID `testexecution_d9f52d44-fdb4-4e31-a1ba-590dd3876f48` (Timeout 300,000 ms) |
+| 스텝 | 1차 `Http.get` **13,504.86 ms — 200 OK**(502 없음 · `x-render-routing` 없음 · `rndr-id: 3c8a0e4c-cd0f-4fcd` · `x-render-origin-server: uvicorn` · `cf-ray: a70cff90c9478269-IAD` · date Mon, 28 Dec 2026 02:05:22 GMT) → 2차 `Http.get` **329.11 ms — 200 OK** → `Assert.equals` 0.01 ms 통과 |
+| Hub Listing General | **Health Check Status SUCCESS** · 툴팁 `Last health check test execution: 2026. 12. 28. 오전 11:05:22` · Save/Discard 비활성(변경 0) |
+| Schedule | Tests 표 `Every 1440 minutes` 1개 그대로 (오늘 편집·변경 0) |
+
+- 1차 요청이 502 없이 13.5초 대기 뒤 200(12-23·12-25·12-26·12-27 과 같은 유형). 재시도 스텝은 오늘 쓰이지 않았다(스텝 2는 0.33초 정상 후속 호출).
+- **중복 트리거 추이**: 12-22 2행 · 12-23 1행 · 12-24 2행 · 12-25 2행 · 12-26 1행 · 12-27 1행 · **12-28 1행** → 3일 연속 1행. `§11` 의 「해소」 판정 유지 · `T-347` 초안(Drive `1vdNI0XepMftkDrYywjQJ3fjViJynT1b9`) 발송 0 보관 · `rq-doking3-rapidapi-support` 상정 0 · 결재 7건 blocked.
+
+### 12-2. 공개 Test 관측 이력 [확정 — 11:50 화면 배지]
+
+| 관측 시각 | Test | 비고 |
+|---|---:|---|
+| 12-27 12:45 | 70% | 16/23 = 69.6% |
+| **12-28 11:50** | **74%** | **17/23 = 73.9% — 1행 Successful 가정 적중(15/15)** |
+
+- 공개 리스팅 화면에서 `74% Test` 배지 직접 확인. Latency 580ms·Service Level 100%·Popularity 8.8·평점 0 (0) 유지 · 플랜 `$0.00 BASIC` / `$0.00 BASIC Deprecated` / `$29.00 PRO` 그대로(수정 0) · 구독자 1(BASIC).
+- 남은 실패(14일 창) 6건: 12-15 1 · 12-16 1 · 12-17 2 · 12-18 1 · 12-22 1. 내일(12-29) 12-15 1건 창 이탈 — 1행 Successful 가정 **18/22 = 81.8%(배지 82%)**.

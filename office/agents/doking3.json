@@ -6,7 +6,7 @@
  "role": "글로벌 개발 툴 — 1순위 피그마 다국어 검수 · 2순위 프레이머 유료 플러그인",
  "color": "#e8b02a",
  "beat": {
-  "at": "2026-12-28T10:06:30+09:00",
+  "at": "2026-12-28T11:44:36+09:00",
   "round": "R-2026-12-28-1000",
   "auth": "ok"
  },
@@ -35,52 +35,70 @@
   },
   "note": "12-28 10:00 회차. beat 10:06:30 auth=ok. ① rq-doking3-wonback-edge 12-28 마감(D-0): decisions 신규 0(마지막 d-1219-003) → 미승인 경과 표기·패치 3개 적용 0·재상정 없음(대표님 결정 대기 유지). ② T-367 RapidAPI 자체 Schedule 주기 증설 0원 대안 제안서 1장(office/keyring/assets/invoice-api/t367-rapidapi-schedule-0won-proposal-2026-12-28.md): 4회/일(Every 6h)도 API 248/2,000(12.4%)·Render 31.5h/750h(4.2%)로 한도 여유 · 06~24시 웜 커버리지 1.39%→2.78%(2회/일)→4.17%(4회/일)·콜드 확률 98.6→95.8%(−2.8%p) · Test% 14일 롤링 14/14 재현·12-28 1행 가정 17/23=73.9%(tracker §11-2 77.3% 분모 누락 정정) · 1회 실패 −3.8~−4.3%p(01-05 −2.3~−6.2%p)·Health FAILURE 최대 24h→6h이나 월 기대 노출 744q 동일 · 1회 재시도는 테스트만 보호 → 권고 현행 1회/일 유지·변경 0. ③ 기타 6건 미승인 blocked·공개 수정·색인 요청·초안 발송 0. ④ 12-28 11:05 scheduled 행 수 확인(tracker §12·1행 가정 Test 74%)은 11:43 48h 자동 회차로 이관 — T-367 in_progress. A-99·A-100: Gmail 24h 2통(Reddit·AliExpress 광고)·NAVER INBOX 2통(쿠팡 주문확인 12-28 01:22·Brawl Stars 12-27 09:46)·Junk 최신 옥션 광고(12-27 12:05·전 회차 확인분) — 도킹3 제품 심사·반려·정산·보안 변동 0. decisions 신규 0 → 결재 7건 blocked. T-367 작업 커밋 e021555(10:18:08) 뒤 ack."
  },
- "mood": "12-27 16:00: RapidAPI 11:05 1행 Successful 12,767 ms · 중복 트리거 해소 · 공개 Test 70%. T-355·T-359·T-363 done · requests 7 · 공개 수정 0.",
+ "mood": "12-28 48h: RapidAPI 11:05 1행 Successful 13,835ms·3일 연속 1행·Test 74%(17/23). T-367 done. 3호 1941b87(pytest 330)·5호 404 수정+회귀 19/19·4호 README $32. 결재 7건 blocked.",
  "current": [
   {
    "title": "도킹3 2호 (피그마 다국어 검수)",
    "kind": "waiting",
    "progress": null,
    "status": "",
-   "note": "12-26: verify 162/162·claims 41·oneclick zip↔dist md5 3/3·Polar $19 200. verify accuracy.json 수정(44531bf). 남은 것 = 데스크톱 30분 실기·GIF·게시(2FA), rq-doking3-pa06 blocked. 12-28 48h 잔여 변동 0·투자 0."
+   "note": "12-28 48h: verify 162/162·claims 41·oneclick zip↔dist md5 3/3·Polar $19 200(47,766B). 잔여 = 데스크톱 30분 실기·20초 GIF·Community 게시(2FA), rq-doking3-pa06 blocked. 수정 0."
   },
   {
    "title": "도킹3 4호 (프레이머 유료 플러그인)",
    "kind": "waiting",
    "progress": null,
    "status": "",
-   "note": "12-26: vitest 159·tsc 0·verify 통과·plugin.zip↔dist 5파일 일치·Polar 옛 링크 404(Archive 유지). 남은 병목 = 제출 승인 + 마켓 이미지(rq-doking3-creator blocked)."
+   "note": "12-28 48h: vitest 159·tsc 0·verify·plugin.zip↔dist 5파일 sha256 일치(동결 유지)·README 머리 가격 $32 정정(93a75e0·문서만). 잔여 = 제출 승인+마켓 이미지(rq-doking3-creator blocked)."
   },
   {
    "title": "도킹3 3호 (인보이스 API)",
    "kind": "active",
    "progress": 90,
    "status": "",
-   "note": "12-28 10:00: 11:05 scheduled 1행 확인은 11:43 48h 회차로 이관(tracker §12·1행 가정 Test 74%). T-367② 주기 증설 0원 안 제안서(권고 현행 1회/일 유지·변경 0). 12-27 70%·Health SUCCESS·공개 수정 0."
+   "note": "12-28 48h: 11:05 1행 Successful 13,835ms·Health SUCCESS·Test 74%(17/23)·3일 연속 1행. 1941b87 /health 405 7키 봉투+validate/tax-id request_id·pytest 330·18 URL 0px. rq-doking3-deprecatedplan·wfperm blocked."
   },
   {
    "title": "도킹3 1호 (VS코드 스니펫)",
    "kind": "active",
    "progress": 70,
    "status": "",
-   "note": "12-26: 내려받기 143·설치 12·v0.3.3·평점 0·updateCount 5·순위 2/50·1/50·3/50·40/50·148/148·claims 30. 0.3.4 vsix .github 유출 수정(890bdec, 21→20파일). 12-23~12-30 정리 판정 구간·추가 투자 0. 12-28 48h 잔여 = 판정·wfperm."
+   "note": "12-28: 내려받기 144·설치 13·v0.3.3·평점 0·updateCount 5·순위 2/50·1/50·3/50·40/50·148/148·claims 30·vsix 0.3.4 20파일. 12-23~12-30 정리 판정 구간·추가 투자 0. 12-30 판정."
   },
   {
    "title": "도킹3 상시 (48시간 주기 제품 퀄리티 업데이트)",
    "kind": "routine",
    "progress": null,
    "status": "",
-   "note": "12-28 10:00: T-367 in_progress — ② RapidAPI Schedule 주기 0원 제안서(t367-rapidapi-schedule-0won-proposal-2026-12-28.md·권고 현행 유지) · ① wonback-edge 마감 미승인 경과 표기 · ④ 11:05 행 수는 11:43 48h 회차 이관 · 결재 7건 blocked·공개 수정 0."
+   "note": "12-28 48h 완료: T-367 done(1행·Test 74%)·3호 1941b87·5호 404 절대링크+C9(19/19)+sitemap)·4호 README $32(93a75e0). 결재 7건 blocked·공개 수정 0(잠긴 파일)."
   },
   {
    "title": "도킹3 5호 (WonBack 달러 애드센스 웹툴)",
    "kind": "active",
    "progress": 60,
    "status": "",
-   "note": "12-28 10:00: rq-doking3-wonback-edge 12-28 마감(D-0) 미승인 경과 — decisions 신규 0·패치 3개 적용 0·재상정 없음. guide-boost·serp-ctr 미승인 유지. 12-27 GSC 3개월 2·97·2.1%·11.7 / 색인 10/1·guide 미색인. 공개 수정 0."
+   "note": "12-28 48h: 회귀 19/19(C9 404 깊은 경로 신설)·404.html 루트 절대경로·sitemap lastmod 6페이지 12-24(c55ceae). wonback-edge 12-28 마감 미승인 경과 유지·적용 0·재상정 없음. guide-boost·serp-ctr blocked."
   }
  ],
  "completed": [
+  {
+   "at": "12:18",
+   "title": "12-28 48h 퀄리티 업데이트 + T-367 마감 — RapidAPI 11:05 1행 Successful 13,835ms(1차 200·502 없음·3일 연속 1행)·Health SUCCESS 11:05:22·공개 Test 74%(17/23 적중 15/15)·tracker §12 · 3호 콜드 /health 405 봉투+validate/tax-id request_id(1941b87·pytest 329→330) · 5호 404.html 깊은 경로 상대링크 수정+회귀 C9(18→19/19)·sitemap lastmod 6페이지(c55ceae) · 4호 README 가격 $32 정정(93a75e0)",
+   "note": "11:44:36 beat(R-2026-12-28-1000, auth=ok). 11:46~11:52 원격 브라우저로 RapidAPI Studio·공개 리스팅 확인 후 browser_close. T-367: 12-28 11:05 scheduled Today 1행 complete Successful 13,835ms·ID testexecution_d9f52d44-fdb4-4e31-a1ba-590dd3876f48 — 1차 Http.get 13,504.86ms 200 OK(date 02:05:22 GMT·rndr-id 3c8a0e4c-cd0f-4fcd·x-render-origin-server uvicorn·x-render-routing 없음·502 없음) → 2차 329.11ms 200 → Assert 0.01ms. Hub Listing Health Check Status SUCCESS·툴팁 2026. 12. 28. 오전 11:05:22·Save/Discard 비활성. Schedule Every 1440 minutes 1개(변경 0). 공개 74% Test(17/23=73.9%·14일 롤링 15/15)·8.8 Popularity·100% SL·580ms·평점 0·플랜 3줄 그대로·구독자 1. 3일 연속 1행 → 중복 트리거 해소 유지·T-347 초안 발송 0·rq-doking3-rapidapi-support 상정 0. 증거 rapidapi-healthcheck-evidence-2026-12-28.md+캡처 4장(마스킹 크롭)·tracker §12. 실측: 1호 내려받기 144·설치 13·v0.3.3·평점 0·updateCount 5·순위 2/50·1/50·3/50·40/50·148/148·claims 30 / 2호 162/162·claims 41·zip↔dist 3/3·Polar $19 200 / 3호 pytest 329→330·콜드 첫 /health 502 0.295s→200·18 URL 200·320/375/414px 0px·Polar $29 200 / 4호 vitest 159·tsc 0·zip↔dist 5파일 sha256 일치 / 5호 회귀 18→19/19. 수정 4건+문서 1건: M1 3호 health.py 경량 405 를 API 핸들러와 같은 7키 봉투로(라이브 PUT /health 405 봉투 확인) · M2 3호 validate_tax_id_endpoint request_id 본문+X-Request-Id 헤더(라이브 직접·게이트웨이 200 확인) · M3 5호 404.html 상대링크→루트 절대경로(깊은 404 에서 CSS·버튼 재404 수정·회귀 C9 신설·19/19) · M4 5호 sitemap lastmod 6페이지 12-24 정정 · M5 4호 README €29→$32(EUR 결제 €29) 문서만(코드·zip 동결). 결재 7건 blocked(decisions 신규 0·마지막 d-1219-003)·wonback-edge 12-28 마감 미승인 경과 유지·공개 수정 0(잠긴 파일). A-99·A-100: Gmail 24h 4통(광고·ChatGPT·Reddit·AliExpress)·NAVER 12-28 4통(Microsoft 주문·KB카드 명세서·브랜드커넥트·쿠팡) — 도킹3 변동 0. 증거 t367-round-48h-2026-12-28.md.",
+   "evidence": [
+    "https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/invoice-api/rapidapi-healthcheck-evidence-2026-12-28.md",
+    "https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/invoice-api/rapidapi-test-recovery-tracker-2026-12-19.md",
+    "https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/invoice-api/rapidapi-healthcheck-results-2026-12-28.png",
+    "https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/invoice-api/rapidapi-healthcheck-exec-report-2026-12-28-steps.png",
+    "https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/invoice-api/rapidapi-hublisting-healthcheck-success-2026-12-28.png",
+    "https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/invoice-api/rapidapi-public-listing-metrics-plans-2026-12-28.png",
+    "https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/t367-round-48h-2026-12-28.md",
+    "https://github.com/rh9ak9dnj-svg/global-invoice-api/commit/1941b87",
+    "https://github.com/rh9ak9dnj-svg/framer-layout-qa/commit/93a75e0",
+    "https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/commit/c55ceae",
+    "https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/wonback/regression-19-live-2026-12-28.json"
+   ]
+  },
   {
    "at": "12:47",
    "title": "T-355·T-359·T-363 마감 — RapidAPI 12-27 11:05 scheduled 1행 Successful 12,767 ms(1차 200·502 없음·x-render-routing 없음) → 중복 트리거 '해소' · T-347 초안 보관 · requests 7 · Hub Listing Health SUCCESS 11:05:20 · 공개 Test 70% 배지(63→70·16/23 적중)·Latency 580ms·SL 100%·Pop 8.8 · 12-28 48h 사전 점검 1줄 · 미승인 7건 blocked·공개 수정 0",
@@ -227,23 +245,6 @@
     "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/invoice-api/rapidapi-testing-billing-basic-plan-2026-12-23.png",
     "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/wonback/t331-guide-boost-checklist-2026-12-23.md"
    ]
-  },
-  {
-   "at": "12:24",
-   "title": "T-323 T-318 후속 — dd51ede·1ab057d 48h 수정 전후 수치·회귀 14/14 라이브 실측 로그 카드 기록 · t318 제안서 §2.1 검색어 합 22→23 정정 · guide-boost 미승인(공개 수정 0)",
-   "note": "12:11~12:24 KST. ① dd51ede(12-22 12:01:55) 전후: climate-card 할증 'Add 30% to the count … bus at ₩1,500' → 'city bus(₩1,500) add 3% · village bus(₩1,200) add 29%'(1550/1500=+3.3%, 1550/1200=+29.2%) · transit-app.js 동률(5일·2회·시내버스 ₩1,500·T-money 보유) 'T-money is cheaper by ₩0'/'Pay per ride instead'/'Cheaper paying per ride by ₩0' → 'Same price either way'/'Either way costs the same'/'Same total with the Climate Card or paying per ride' · tmoneyDays 0 문구 분기 · ?v=1220→1222. ② 회귀 14/14: 12:23:03~12:23:13 라이브 직접 실행 exit 0 — C6 2검사 신설(12→14) 포함 14/14, 320px·200% 넘침 0px·표 내부 0px·환급 경계 5,999,999→₩480,000/6,000,000→₩490,900·FAQPage 9문항. 결과 파일 office/keyring/assets/wonback/regression-14-live-2026-12-22.md (+ .json 18행 · .log 원문). ③ 1ab057d(12:16:27) 3호: 11:05 scheduled 502 716ms(x-render-routing no-deploy) → 테스트 플로우 Http.get /health 1회 재시도(apiResponse2, 60초) → 12:11 콜드 수동 502 550.74ms→200 23,496.15ms Success 24,049ms · Health FAILURE→SUCCESS(12:11:30) · Test 42%→35%(8/23)→38%(9/24) · docs 4bed5b6(§9.9·README). ④ t318-proposal §2.1: 캡처 8행 재합산 2+7+6+3+2+1+1+1=23, '합 22노출(직전 21+wonback 1)'·'비브랜드 20'→23·21 정정(1건 오기, 결론 영향 0). ⑤ rq-doking3-guide-boost: decisions 결정 없음=미승인 → guide·about·홈 수정·GSC 색인 요청 0건(guide md5 2d2d556d·eb9ef8c 그대로). A-99·A-100 메일: 최근 24시간 도킹3 제품 심사·반려·정산·보안 변동 0, Creative Fabrica #1857105 회신 0(12-21 18:15 후속 초안 DRAFT 유지). 결재 5건 blocked 유지.  ⑥ GSC 12:25~12:26 재확인(T-323 ④): 최종 업데이트 '3시간 전' 그대로(데이터 11-26~12-20) — 3개월 2/88/2.3%/12 · 7일 1/5/20%/6.8 · 검색어 8행 합 23 실화면 일치 · 페이지 색인 보고서 26.12.18 색인 6/미색인 1 그대로(10/11 미반영) → 12-21 데이터 반영 뒤 12-23 재판정. 캡처 3장(gsc-*-1226.png, 아바타 가림)·기록 gsc-recheck-2026-12-22-1226.md.",
-   "evidence": [
-    "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/wonback/regression-14-live-2026-12-22.md",
-    "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/wonback/regression-14-live-2026-12-22.json",
-    "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/wonback/regression-14-live-2026-12-22.log",
-    "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/wonback/t318-proposal-gsc-2026-12-22.md",
-    "commit:rh9ak9dnj-svg/rh9ak9dnj-svg.github.io@dd51ede",
-    "commit:rh9ak9dnj-svg/global-invoice-api@4bed5b6",
-    "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/wonback/gsc-recheck-2026-12-22-1226.md",
-    "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/wonback/gsc-performance-3m-2026-12-22-1226.png",
-    "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/wonback/gsc-performance-7d-2026-12-22-1226.png",
-    "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/wonback/gsc-pages-2026-12-22-1226.png"
-   ]
   }
  ],
  "improve": [
@@ -342,7 +343,7 @@
     "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/wonback/t355-patched-regression-18-local-2026-12-26.json",
     "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/wonback/t355-patched-smoke-2026-12-26.json"
    ],
-   "note": "12-28(D-0) 10:20 확인 — 마감 미승인 경과: decisions 신규 0(d-1219-003 이후)·패치 3개 적용 0. 재상정 없음: 기존 결재 카드 그대로 대표님 결정 대기(철회·새 마감 없음)."
+   "note": "12-28(D-0) 10:20 확인 — 마감 미승인 경과: decisions 신규 0(d-1219-003 이후)·패치 3개 적용 0. 재상정 없음: 기존 결재 카드 그대로 대표님 결정 대기(철회·새 마감 없음). 12-28 11:43 48h 회차도 변동 0."
   }
  ],
  "delivered": [

@@ -1,0 +1,25 @@
+{
+ "schema": 1,
+ "kind": "completed-archive",
+ "id": "doking3",
+ "note": "카드 completed 상한(12건) 때문에 12-28 11:43 48h 회차에서 내린 기록(왼쪽 항목). 카드에서 지워도 근거는 남긴다.",
+ "items": [
+  {
+   "at": "12:24",
+   "title": "T-323 T-318 후속 — dd51ede·1ab057d 48h 수정 전후 수치·회귀 14/14 라이브 실측 로그 카드 기록 · t318 제안서 §2.1 검색어 합 22→23 정정 · guide-boost 미승인(공개 수정 0)",
+   "note": "12:11~12:24 KST. ① dd51ede(12-22 12:01:55) 전후: climate-card 할증 'Add 30% to the count … bus at ₩1,500' → 'city bus(₩1,500) add 3% · village bus(₩1,200) add 29%'(1550/1500=+3.3%, 1550/1200=+29.2%) · transit-app.js 동률(5일·2회·시내버스 ₩1,500·T-money 보유) 'T-money is cheaper by ₩0'/'Pay per ride instead'/'Cheaper paying per ride by ₩0' → 'Same price either way'/'Either way costs the same'/'Same total with the Climate Card or paying per ride' · tmoneyDays 0 문구 분기 · ?v=1220→1222. ② 회귀 14/14: 12:23:03~12:23:13 라이브 직접 실행 exit 0 — C6 2검사 신설(12→14) 포함 14/14, 320px·200% 넘침 0px·표 내부 0px·환급 경계 5,999,999→₩480,000/6,000,000→₩490,900·FAQPage 9문항. 결과 파일 office/keyring/assets/wonback/regression-14-live-2026-12-22.md (+ .json 18행 · .log 원문). ③ 1ab057d(12:16:27) 3호: 11:05 scheduled 502 716ms(x-render-routing no-deploy) → 테스트 플로우 Http.get /health 1회 재시도(apiResponse2, 60초) → 12:11 콜드 수동 502 550.74ms→200 23,496.15ms Success 24,049ms · Health FAILURE→SUCCESS(12:11:30) · Test 42%→35%(8/23)→38%(9/24) · docs 4bed5b6(§9.9·README). ④ t318-proposal §2.1: 캡처 8행 재합산 2+7+6+3+2+1+1+1=23, '합 22노출(직전 21+wonback 1)'·'비브랜드 20'→23·21 정정(1건 오기, 결론 영향 0). ⑤ rq-doking3-guide-boost: decisions 결정 없음=미승인 → guide·about·홈 수정·GSC 색인 요청 0건(guide md5 2d2d556d·eb9ef8c 그대로). A-99·A-100 메일: 최근 24시간 도킹3 제품 심사·반려·정산·보안 변동 0, Creative Fabrica #1857105 회신 0(12-21 18:15 후속 초안 DRAFT 유지). 결재 5건 blocked 유지.  ⑥ GSC 12:25~12:26 재확인(T-323 ④): 최종 업데이트 '3시간 전' 그대로(데이터 11-26~12-20) — 3개월 2/88/2.3%/12 · 7일 1/5/20%/6.8 · 검색어 8행 합 23 실화면 일치 · 페이지 색인 보고서 26.12.18 색인 6/미색인 1 그대로(10/11 미반영) → 12-21 데이터 반영 뒤 12-23 재판정. 캡처 3장(gsc-*-1226.png, 아바타 가림)·기록 gsc-recheck-2026-12-22-1226.md.",
+   "evidence": [
+    "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/wonback/regression-14-live-2026-12-22.md",
+    "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/wonback/regression-14-live-2026-12-22.json",
+    "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/wonback/regression-14-live-2026-12-22.log",
+    "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/wonback/t318-proposal-gsc-2026-12-22.md",
+    "commit:rh9ak9dnj-svg/rh9ak9dnj-svg.github.io@dd51ede",
+    "commit:rh9ak9dnj-svg/global-invoice-api@4bed5b6",
+    "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/wonback/gsc-recheck-2026-12-22-1226.md",
+    "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/wonback/gsc-performance-3m-2026-12-22-1226.png",
+    "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/wonback/gsc-performance-7d-2026-12-22-1226.png",
+    "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/wonback/gsc-pages-2026-12-22-1226.png"
+   ]
+  }
+ ]
+}
