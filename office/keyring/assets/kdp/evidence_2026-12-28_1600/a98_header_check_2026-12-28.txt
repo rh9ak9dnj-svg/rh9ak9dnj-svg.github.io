@@ -1,0 +1,33 @@
+A-98 상단 우측 계정 헤더 가림 자동 점검 시험 — 2026-12-28 12:16 KST (도킹4 · T-372 ④)
+대상: 12-27 18:05 Amazon 상세 캡처 4장(전날 A-98 재마스킹판) · 스크립트: kdp-project/tools/check_amazon_header_masked.py (저장소 사본 office/keyring/assets/kdp/check_amazon_header_masked.py)
+스크립트: 6,327B · md5 7128953fef9ccd80902babd830669911 · PIL(Pillow) 사용 · x 1588~1714 · y 10~50(1920px 폭 기준, 다른 폭은 너비 비율 환산) · 검정 RGB 각 <= 15 비율 >= 99% 이면 PASS, 미만 FAIL(exit 1)
+
+== ① 본 점검: 마스킹된 12-27 18:05 Amazon 캡처 4장 (exit 0)
+$ python3 kdp-project/tools/check_amazon_header_masked.py --dir repo-doking4/office/keyring/assets/kdp/evidence_2026-12-27_1805 --glob amazon_*_detail*_2026-12-27_1805.png
+Amazon 상세 캡처 계정 헤더 가림 자동 점검 (A-98 · T-372 ④) — 실행 시각: 2026-12-28T12:16:56+09:00
+영역: x 1588~1714 · y 10~50 (1920px 폭 기준, 다른 폭은 너비 비율 환산) · 기준: RGB 각 <= 15 인 픽셀 비율 >= 99% 이면 PASS
+PASS  amazon_3ho_detail_top_2026-12-27_1805.png  1920x945  region x1588-1714 y10-50  black 5040/5040 = 100.00%  md5 de8bc95f3527064b7ac8668527559ada
+PASS  amazon_4ho_detail_2026-12-27_1805.png  1920x945  region x1588-1714 y10-50  black 5040/5040 = 100.00%  md5 5eeac87a9717826df2ccf0a2fb6f5859
+PASS  amazon_6ho_detail_2026-12-27_1805.png  1920x945  region x1588-1714 y10-50  black 5040/5040 = 100.00%  md5 7dea5217b5e03c7f76495b5ce93bed48
+PASS  amazon_7ho_detail_top_2026-12-27_1805.png  1920x945  region x1588-1714 y10-50  black 5040/5040 = 100.00%  md5 cbc577934d077f0a3b3e2d629ec34b74
+결과: 4/4 PASS (exit 0)
+[exit code 0]
+
+== ② 음성 대조: 가림 없는 화면 1장 (검사가 미가림을 실제로 FAIL로 잡는지 확인)
+   — amazon_3ho_aplus_2026-12-27_1805.png 는 계정 헤더가 없는 A+ 모듈 캡처(검정 박스 없음).
+$ python3 kdp-project/tools/check_amazon_header_masked.py repo-doking4/office/keyring/assets/kdp/evidence_2026-12-27_1805/amazon_3ho_aplus_2026-12-27_1805.png
+Amazon 상세 캡처 계정 헤더 가림 자동 점검 (A-98 · T-372 ④) — 실행 시각: 2026-12-28T12:16:56+09:00
+영역: x 1588~1714 · y 10~50 (1920px 폭 기준, 다른 폭은 너비 비율 환산) · 기준: RGB 각 <= 15 인 픽셀 비율 >= 99% 이면 PASS
+FAIL  amazon_3ho_aplus_2026-12-27_1805.png  1920x945  region x1588-1714 y10-50  black 0/5040 = 0.00%  md5 705645b594df5ad2bed39aebd010edff
+결과: 0/1 PASS (exit 1)
+[exit code 1]
+
+== ③ 해상도 환산 확인: 위 3호 캡처를 1280x630으로 축소한 사본(tmp/verify_2026-12-28_1600/scaled_1280.png, 저장소 미커밋)
+$ python3 kdp-project/tools/check_amazon_header_masked.py tmp/verify_2026-12-28_1600/scaled_1280.png
+Amazon 상세 캡처 계정 헤더 가림 자동 점검 (A-98 · T-372 ④) — 실행 시각: 2026-12-28T12:16:56+09:00
+영역: x 1588~1714 · y 10~50 (1920px 폭 기준, 다른 폭은 너비 비율 환산) · 기준: RGB 각 <= 15 인 픽셀 비율 >= 99% 이면 PASS
+PASS  scaled_1280.png  1280x630  region x1059-1143 y7-33  black 2184/2184 = 100.00%  md5 6ef0ce951be8291cadf4945e6ed0c67f
+결과: 1/1 PASS (exit 0)
+[exit code 0]
+
+== 결론: 마스킹된 캡처 4장 전부 PASS(검정 5040/5040 = 100.00%) · 미가림 화면 FAIL(0.00%, exit 1) · 1280px 축소 사본도 PASS(비율 환산 동작). 체크리스트 1줄: scheduled-actions/🔄-kdp-cf-2일-주기-퀄리티-업데이트/notes.md.

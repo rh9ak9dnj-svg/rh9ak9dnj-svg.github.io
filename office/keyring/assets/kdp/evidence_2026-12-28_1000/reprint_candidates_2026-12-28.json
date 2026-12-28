@@ -1,7 +1,7 @@
 {
  "schema": 1,
  "generated_at": "2026-12-28T10:04:46+09:00",
- "note": "KDP 3호·7호 새 판(개정판) 재출간 후보 메타데이터 — rq-doking4-pa34 승인 대기(발행 0). 현행 라이브 값은 12-25 10:01·10:03 공개 상세 실측 + 12-17 18:10 KDP Bookshelf 키워드 7칸 실측(2026-12-17 48h 보고서 §2-5). 라이브 키워드는 upload_v4/v3 메타데이터 문서(12-03·12-09 작성)와 4칸(3호)·3칸(7호) 다르므로 이 파일의 books.*.keywords_live를 기준으로 한다. 12-27 18:2x: k7-C 후보 추가(정의 동일·키워드 7번만 pa35 C안 `maze activity book for kids ages 4-7` 36자) 12-28 10:xx: k7-D 후보 추가(정의 동일·키워드 7번만 D안 `maze workbook for kids ages 4-7` 31자, 새 축 `workbook`).",
+ "note": "KDP 3호·7호 새 판(개정판) 재출간 후보 메타데이터 — rq-doking4-pa34 승인 대기(발행 0). 현행 라이브 값은 12-25 10:01·10:03 공개 상세 실측 + 12-17 18:10 KDP Bookshelf 키워드 7칸 실측(2026-12-17 48h 보고서 §2-5). 라이브 키워드는 upload_v4/v3 메타데이터 문서(12-03·12-09 작성)와 4칸(3호)·3칸(7호) 다르므로 이 파일의 books.*.keywords_live를 기준으로 한다. 12-27 18:15: k7-C 후보 추가(정의 동일·키워드 7번만 pa35 C안 `maze activity book for kids ages 4-7` 36자) 12-28 10:04: k7-D 후보 추가(정의 동일·키워드 7번만 D안 `maze workbook for kids ages 4-7` 31자, 새 축 `workbook`). 시각 자리표시자 정정(12-28 T-372 ②): 12-27 k7-C 추가 시각 18:15(evidence_2026-12-27_1805/reprint_candidates_2026-12-27.json mtime 18:15:22) · 12-28 k7-D 추가 시각 10:04(generated_at 2026-12-28T10:04:46+09:00).",
  "author": "Doking Press",
  "kdp_rule": {
   "title_plus_subtitle_max": 200,

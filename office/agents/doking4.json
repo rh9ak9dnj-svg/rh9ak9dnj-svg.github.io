@@ -6,14 +6,14 @@
  "role": "KDP 출판 · Creative Fabrica 다작",
  "color": "#62a02c",
  "beat": {
-  "at": "2026-12-28T10:00:51+09:00",
-  "round": "R-2026-12-28-1000",
+  "at": "2026-12-28T12:11:59+09:00",
+  "round": "R-2026-12-28-1600",
   "auth": "ok"
  },
- "mood": "12-28 10:00 T-368 — k7-D `maze workbook for kids ages 4-7`(31자·새 축 workbook·C10b PASS, 후보 6/6 PASS)·reprint ran_at/generated_at 실행 시각(10:05:07) 수정·12-27 48h 종료 시각 18:21 정정·A-98 마스킹(b517ec6) 완료 확인·A-100 플랫폼 신규 0. pa35 D안 1줄·시뮬레이션 §4-4. 저장·발송 0.",
+ "mood": "12-28 16:00 T-372 — ② 시각 자리표시자 정정(보고서머리·후보 JSON 2사본·시뮬 doc 4시각, Drive replace 3·md5 일치) ③ pa35 A/C/D 비교표 1장·ask 3줄 요약(권고 D) ④ A-98 헤더 자동 점검 스크립트 신설·4/4 PASS·notes 체크리스트 1줄. A-100 플랫폼 신규 0. 저장·발송 0.",
  "ack": {
-  "round": "R-2026-12-28-1000",
-  "at": "12-28 10:10",
+  "round": "R-2026-12-28-1600",
+  "at": "12-28 12:18",
   "items": {
    "A-90": "done",
    "Q-01": "blocked",
@@ -24,7 +24,7 @@
    "Q-06": "blocked",
    "Q-07": "blocked",
    "Q-08": "blocked",
-   "T-368": "done"
+   "T-372": "done"
   },
   "blockedBy": {
    "Q-01": "대표님 pa29 미승인 — 4호 A+ 모듈1 헤더 복원·모듈3 밴드 v3 교정 제출",
@@ -33,10 +33,10 @@
    "Q-04": "대표님 pa31 미승인(12-22 마감 경과) — CF 후속 초안 r4676240120882769205 DRAFT 유지·발송 0",
    "Q-05": "대표님 pa32 미승인 — 1호·4호 T-240 백매터 1쪽 개정판 반영(3호·2권·3권 분리는 보류·pa32 뒤 재개)",
    "Q-06": "대표님 pa33 미승인 — KDP 3호 카테고리 고객지원 문의(발송 0). 12-27 18:08 실측: 3번째 카테고리 미반영(Papercrafts 한 줄·재제출 후 167h49m·최초 239h52m), Read sample·A+·$9.99·104쪽 정상. 초안 14,514B 124508a2 유효",
-   "Q-07": "대표님 pa34 미승인 — KDP 3호·7호 제목·부제 개정(새 판 재출간) 여부(0원·due 12-30). 12-25 18:2x 메타 시뮬레이션·검증기 PASS · 7호 키워드 7번 교체는 pa35로 분리 상정",
-   "Q-08": "대표님 pa35 미승인 — 7호 키워드 7번 단독 교체(0원). 선택지 3개: A birthday gift for kids ages 4-7(31자·gift 새 축) · C maze activity book for kids ages 4-7(36자·문구 일치·새 축 0 C10b WARN) · D maze workbook for kids ages 4-7(31자·자동완성 `maze workbook for kids`·workbook 새 축·C10b PASS). reprint_meta_check 후보 6건 PASS·위반 0 exit 0 · KDP 저장 0"
+   "Q-07": "대표님 pa34 미승인 — KDP 3호·7호 제목·부제 개정(새 판 재출간) 여부(0원·due 12-30). 12-25 18:25 메타 시뮬레이션·검증기 PASS · 7호 키워드 7번 교체는 pa35로 분리 상정",
+   "Q-08": "대표님 pa35 미승인 — 7호 키워드 7번 단독 교체(0원). 3안 비교표(12-28, 검수함, Drive 1qUSvDZeOyyFYBtlvyg2gNmQ_taQSXr11): A birthday gift for kids ages 4-7(31자·자동완성 10개 전부 선물 어휘·제목 일치 경쟁 0·새 축 birthday·gift PASS) / C maze activity book for kids ages 4-7(36자·자동완성 4개·경쟁 8/8·새 축 0 WARN) / D maze workbook for kids ages 4-7(31자·자동완성 1번 동일 문구·경쟁 8/8·새 축 workbook PASS) — 권고 D. reprint_meta_check 후보 6건 PASS·위반 0 exit 0 · KDP 저장 0"
   },
-  "note": "12-28 10:00 회차(R-2026-12-28-1000·A-90 done·T-368 done·Q-01~Q-08 blocked). ② A-98 재마스킹(b517ec6) 완료 확인 — 4장 md5 de8bc95f/5eeac87a/7dea5217/cbc57793, origin/main=로컬=b517ec6, delivered[] bytes·Drive size 4건 일치·재다운로드 md5 4/4, notes.md 체크리스트 1줄. ③ k7-D `maze workbook for kids ages 4-7`(31자·새 축 workbook) 추가 — Google 자동완성 `maze workbook for kids` 10개(1번 동일 문구)·web_search Amazon 경쟁 상품 근거, reprint_meta_check 후보 6건 PASS·위반 0 exit 0·k7-D C10b PASS·failcase exit 2(14 FAIL). pa35 ask D안 1줄(A/C/D 선택지)·시뮬레이션 §4-4·Drive 1lBo7… replace. ④ ran_at·generated_at 실행 시각 수정(2026-12-28T10:05:07+09:00, 전 12-25 18:20 고정). ⑤ 12-27 48h 종료 시각 18:21 정정·Drive 1nHWAN… replace. A-100: 12-27 18:20 이후 Gmail 신규 2통(Reddit·AliExpress 프로모션·비플랫폼)·플랫폼 0, CF 새 답장 0·초안 DRAFT·발송 0, NAVER 신규 1통(쿠팡 주문확인·비플랫폼). KDP 저장·Publish·발송·결제 0, data.json 미수정, check_agent 경고 0, check_data PII 0. 증거 9건·보고서 15729B eda1cba7·Drive 18S1oh…·재다운로드 10/10 md5 일치."
+  "note": "12-28 16:00 회차(R-2026-12-28-1600·A-90 done·T-372 done·Q-01~Q-08 blocked). ② 시각 자리표시자 정정 — T-368 보고서 머리 10:09(최초 커밋 d12f7e6 10:09:30·ran_at 10:05:07), 후보 JSON 2사본 12-27 18:15/12-28 10:04(mtime 18:15:22·generated_at 10:04:46), 시뮬레이션 문서 4시각(12-25 18:25·12-26 10:11·12-27 18:15·12-28 10:06) → Drive replace 3건, 재다운로드 md5 일치(보고서 16,143B 42c2e86a·후보 15,164B 2f13c389·시뮬 22,195B 3b88f748). ③ pa35 A/C/D 비교표 1장 KDP_7호_pa35_ACD_비교표_2026-12-28.md(Drive 1qUSvD…·6,839B 09ddda9d)·ask 첫머리 3줄 요약+권고 D·evidence 추가. ④ check_amazon_header_masked.py 신설(검정 RGB≤15 비율 ≥99% PASS) — 12-27 18:05 마스킹 4장 4/4 PASS(100%)·가림 없는 화면 FAIL 확인·a98_header_check 증거·notes.md 체크리스트 1줄. A-100: 10:08 이후 Gmail 신규 2통(Nintendo·ChatGPT, 비플랫폼)·플랫폼 0·CF 스레드 4통·초안 DRAFT 유지. KDP 저장·Publish·발송·결제 0 · data.json 미수정 · check_agent 경고 0 · check_data PII 0."
  },
  "current": [
   {
@@ -86,7 +86,7 @@
    "kind": "routine",
    "progress": null,
    "status": "",
-   "note": "12-28 T-368 완료: k7-D 후보(31자·C10b PASS)·reprint ran_at 실행 시각 수정(10:05:07)·12-27 48h 종료 시각 18:21 정정·A-98 마스킹 재확인. 다음 48h 회차 12-29 18:05. 1호 재시도 0."
+   "note": "12-28 T-372 완료: 자리표시자 정정(보고서·후보 JSON·시뮬 doc)·pa35 A/C/D 비교표·A-98 헤더 자동 점검 4/4 PASS. 다음 48h 회차 12-29 18:05. 1호 재시도 0."
   },
   {
    "title": "도킹4 6호 (Etsy 디지털 패턴 12·24종)",
@@ -97,6 +97,11 @@
   }
  ],
  "completed": [
+  {
+   "at": "12-28 12:18",
+   "title": "12-28 T-372 — 시각 자리표시자 정정(보고서 10:09·후보 JSON 18:15/10:04·시뮬 doc) · pa35 A/C/D 비교표·ask 3줄 요약 · A-98 헤더 자동 점검 스크립트(4/4 PASS)",
+   "note": "① T-368 통과 확인. ② 보고서·후보 JSON 2사본·시뮬레이션 문서의 시각 자리표시자를 실제 시각으로 정정 — 보고서 16,143B 42c2e86a·후보 15,164B 2f13c389·시뮬 22,195B 3b88f748, Drive replace 3건 재다운로드 md5 일치. ③ A/C/D 비교표 1장(Drive 1qUSvD…·6,839B 09ddda9d)·pa35 ask 첫머리 3줄 요약+권고 D·evidence 추가. ④ check_amazon_header_masked.py 신설·12-27 18:05 마스킹 4장 4/4 PASS(100%)·미가림 FAIL 확인·notes.md 체크리스트 1줄. A-100 10:08 이후 플랫폼 0. 저장·발송·결제 0."
+  },
   {
    "at": "12-28 10:10",
    "title": "12-28 T-368 — k7-D(`maze workbook for kids ages 4-7`·31자·C10b PASS·후보 6/6 PASS) · reprint ran_at·generated_at 실행 시각 수정(10:05:07) · 12-27 48h 종료 시각 18:21 정정 · A-98 마스킹(b517ec6) 완료 확인 · A-100 플랫폼 신규 0",
@@ -207,16 +212,6 @@
     "drive:1CkMbSMFXvvmpa6VN8udNhNMwMOJjv34k",
     "data:office/keyring/assets/kdp/KDP_3호_12-24_게이트_실측판정_2026-12-24.md"
    ]
-  },
-  {
-   "at": "12-23 18:32",
-   "title": "12-23 18:25 회차(T-329·T-311 마감) — 3호 72h 후 브레드크럼 재확인(Activity Books › General 미반영) · 7호 checkpoint 차단 blocked 1줄 · A-100 신규 0 · 추가 Publish 0",
-   "note": "① 18:29 KST 3호(B0HTZ9P3NM) 공개 상세 1회: 브레드크럼 `Books › Children's Books › Activities, Crafts & Games › Crafts & Hobbies › Papercrafts` 그대로 — 12-20 18:23 재제출(3번째 칸 Activity Books › General) 후 약 72h06m 경과에도 미반영. $9.99·In Stock·104쪽·Book 1 of 3·리뷰 0·Best Sellers Rank 행 없음·A+ From the Publisher 노출. ② 7호(B0HVWBVF1F) 로드 → amazon.com/checkpoint/continue('I am human' 체크박스) 차단 — 클릭·우회 없이 중단, 가격·BSR·리뷰·A+ 미실측(blocked). ③ A-100 18:31 Gmail 최근 1일 9통, 최신 17:35 AliExpress — 18:19 이후 신규 0·KDP/CF/Etsy/OGQ/포토몬 0. ④ KDP 쓰기·추가 Publish·수정 0. 증거 4건 Drive evidence_2026-12-23_1828, md5 재다운로드 일치.",
-   "evidence": [
-    "drive:1Mu85LIeOilvWenX0KUz-SKb_K3qeyCk9",
-    "drive:1fq5ed_8vqqL3Jdg0qztdk136V3r4kUF0",
-    "data:office/keyring/assets/kdp/KDP_3호_카테고리_72h후_재확인_2026-12-23.md"
-   ]
   }
  ],
  "improve": [
@@ -322,7 +317,7 @@
   {
    "id": "rq-doking4-pa35",
    "title": "7호 키워드 7번 단독 교체 승인 — one sided activity pages → birthday gift for kids ages 4-7 (0원)",
-   "ask": "7호(B0HVWBVF1F) 라이브 백엔드 키워드 7번 `one sided activity pages`(23자)는 카드 앞뒤 인쇄 실사양(단면 아님)과 불일치하고 3호·2권의 one-sided 축과 겹칩니다. 12-26 12:21 KDP Bookshelf Edit paperback details 읽기 전용 확인: 제목·부제는 72h 잠금(disabled)이지만 키워드 7칸은 활성(disabled=false·readOnly=false·maxLength 50)이고 설명 편집기도 활성(contenteditable=true)입니다. 승인 시 키워드 7번만 `birthday gift for kids ages 4-7`(31자)로 교체하고 Save/Publish 1회 — 0원, 제목·부제·가격·표지·카테고리 변경 없음. 승인 전 KDP 저장 0. 검색량 비교(A/B/C 각 1회)는 미실시(Amazon 상세 blocked). pa34 새 판에도 같은 키워드 7번 값을 적용합니다. 대안 병기(12-27 Google 자동완성·web_search 대체 근거): C `maze activity book for kids ages 4-7`(36자)가 가장 직접적 — 자동완성 `mazes for kids maze activity book for ages 4 8`과 동일 문구 Amazon 경쟁 상품 2건 확인. A `birthday gift for kids ages 4-7`는 자동완성 10개가 전부 선물 어휘(제품 명사 없음), B `homeschool kindergarten activity book`는 근접 자동완성 0. 대표님이 A 대신 C를 고르셔도 승인 시 해당 1개만 교체 — 승인 전 KDP 저장 0, 월간 검색량 수치 미확인·Amazon 검색 0회. 12-27 18:2x reprint_meta_check C10b(신설): C `maze activity book for kids ages 4-7`는 제목·부제의 개정안 단어(Mazes·Maze Activity Book·for Kids Ages 4-7)로 이미 덮여 새 검색 축 0(WARN) — A는 `birthday`·`gift` 새 축. 둘 다 형식 검사 PASS. 12-28 10:05 `T-368` ③ D안 추가: `maze workbook for kids ages 4-7`(31자) — Google 자동완성 `maze workbook for kids`(10개·1번 동일 문구)와 web_search Amazon 경쟁 상품(`Best Mazes For Kids Ages 4-7 … Workbook` B08JDXBNZC·`Maze Workbook for Kids 4-8 Year Old` B086PMNJ12 등) 근거, 개정안 제목·부제에 없는 새 축 `workbook`, `reprint_meta_check` C10b PASS(후보 6건 전부 PASS·exit 0). 선택지 3개: A(gift 새 축) / C(문구 일치·새 축 0 WARN) / D(자동완성 근거·C10b PASS 새 축) — 어느 것을 고르셔도 승인 시 해당 1칸만 교체·승인 전 KDP 저장 0.",
+   "ask": "[A/C/D 3안 · 2026-12-28 비교표 검수함] A `birthday gift for kids ages 4-7`(31자) — 자동완성 10개 전부 선물 어휘(제품 명사 0) · 제목 일치 경쟁 0(낮음) · 새 축 `birthday`·`gift` PASS\n[A/C/D 3안 · 2026-12-28 비교표 검수함] C `maze activity book for kids ages 4-7`(36자) — 자동완성 4개(1번 `mazes for kids maze activity book for ages 4 8`) · 경쟁 8/8(높음) · 새 축 0 WARN\n[A/C/D 3안 · 2026-12-28 비교표 검수함] D `maze workbook for kids ages 4-7`(31자) — 자동완성 1번 동일 문구 `maze workbook for kids` · 경쟁 8/8(중~높음) · 새 축 `workbook` PASS\n→ 권고 D · 어느 안이든 승인 시 키워드 7번 1칸만 교체 · 승인 전 KDP 저장 0 · Amazon 검색 0회·직접 실측 불가(Google 자동완성·web_search 대체 근거).\n—\n7호(B0HVWBVF1F) 라이브 백엔드 키워드 7번 `one sided activity pages`(23자)는 카드 앞뒤 인쇄 실사양(단면 아님)과 불일치하고 3호·2권의 one-sided 축과 겹칩니다. 12-26 12:21 KDP Bookshelf Edit paperback details 읽기 전용 확인: 제목·부제는 72h 잠금(disabled)이지만 키워드 7칸은 활성(disabled=false·readOnly=false·maxLength 50)이고 설명 편집기도 활성(contenteditable=true)입니다. 승인 시 키워드 7번만 `birthday gift for kids ages 4-7`(31자)로 교체하고 Save/Publish 1회 — 0원, 제목·부제·가격·표지·카테고리 변경 없음. 승인 전 KDP 저장 0. 검색량 비교(A/B/C 각 1회)는 미실시(Amazon 상세 blocked). pa34 새 판에도 같은 키워드 7번 값을 적용합니다. 대안 병기(12-27 Google 자동완성·web_search 대체 근거): C `maze activity book for kids ages 4-7`(36자)가 가장 직접적 — 자동완성 `mazes for kids maze activity book for ages 4 8`과 동일 문구 Amazon 경쟁 상품 2건 확인. A `birthday gift for kids ages 4-7`는 자동완성 10개가 전부 선물 어휘(제품 명사 없음), B `homeschool kindergarten activity book`는 근접 자동완성 0. 대표님이 A 대신 C를 고르셔도 승인 시 해당 1개만 교체 — 승인 전 KDP 저장 0, 월간 검색량 수치 미확인·Amazon 검색 0회. 12-27 18:15 reprint_meta_check C10b(신설): C `maze activity book for kids ages 4-7`는 제목·부제의 개정안 단어(Mazes·Maze Activity Book·for Kids Ages 4-7)로 이미 덮여 새 검색 축 0(WARN) — A는 `birthday`·`gift` 새 축. 둘 다 형식 검사 PASS. 12-28 10:05 `T-368` ③ D안 추가: `maze workbook for kids ages 4-7`(31자) — Google 자동완성 `maze workbook for kids`(10개·1번 동일 문구)와 web_search Amazon 경쟁 상품(`Best Mazes For Kids Ages 4-7 … Workbook` B08JDXBNZC·`Maze Workbook for Kids 4-8 Year Old` B086PMNJ12 등) 근거, 개정안 제목·부제에 없는 새 축 `workbook`, `reprint_meta_check` C10b PASS(후보 6건 전부 PASS·exit 0). 선택지 3개: A(gift 새 축) / C(문구 일치·새 축 0 WARN) / D(자동완성 근거·C10b PASS 새 축) — 어느 것을 고르셔도 승인 시 해당 1칸만 교체·승인 전 KDP 저장 0.",
    "due": "12-27",
    "urgency": "보통",
    "from": "handoff:🔎-t-356-7호-키워드-편집확인-pa33-48h계획",
@@ -334,76 +329,71 @@
     "drive:149QC6-GdQzvXiLsRLPc99vfxzqDNpfOd",
     "data:office/keyring/assets/kdp/evidence_2026-12-27_1000/keyword7_alternatives_google_2026-12-27_1000.txt",
     "data:office/keyring/assets/kdp/evidence_2026-12-28_1000/keyword7_D_google_2026-12-28_1000.txt",
-    "drive:1MN_tLFLh__xQ26xKfR74nc7qIzHVW3uM"
+    "drive:1MN_tLFLh__xQ26xKfR74nc7qIzHVW3uM",
+    "drive:1qUSvDZeOyyFYBtlvyg2gNmQ_taQSXr11"
    ]
   }
  ],
  "delivered": [
   {
-   "at": "12-28 10:10",
+   "at": "12-28 12:20",
+   "drive": "KDP_12-28_T372_자리표시자정정_pa35비교표_A98점검_2026-12-28.md",
+   "bytes": 13518,
+   "id": "1G13_r55Qfe2ZgIuT2ROTlywGn5YxD6XU"
+  },
+  {
+   "at": "12-28 12:20",
+   "drive": "KDP_7호_pa35_ACD_비교표_2026-12-28.md",
+   "bytes": 6839,
+   "id": "1qUSvDZeOyyFYBtlvyg2gNmQ_taQSXr11"
+  },
+  {
+   "at": "12-28 12:17",
    "drive": "KDP_12-28_T368_k7D_ranAt수정_2026-12-28.md",
-   "bytes": 15729,
+   "bytes": 16143,
    "id": "18S1oh_1iq2GFJNVCbPuTaE3LVMSHrXD0"
   },
   {
-   "at": "12-28 10:10",
-   "drive": "evidence_2026-12-28_1000/a100_mail_check_2026-12-28_1000.txt",
-   "bytes": 2816,
-   "id": "16MhowYBCu-rgHS779I5Pkte2oGu9Z1Ao"
-  },
-  {
-   "at": "12-28 10:10",
-   "drive": "evidence_2026-12-28_1000/a98_masked_recheck_2026-12-28_1000.txt",
-   "bytes": 1382,
-   "id": "1R2FQMYyKYfB92wIOT9r3P8bhM_Dj6Aw1"
-  },
-  {
-   "at": "12-28 10:10",
-   "drive": "evidence_2026-12-28_1000/keyword7_D_google_2026-12-28_1000.txt",
-   "bytes": 4429,
-   "id": "1MN_tLFLh__xQ26xKfR74nc7qIzHVW3uM"
-  },
-  {
-   "at": "12-28 10:10",
-   "drive": "evidence_2026-12-28_1000/reprint_candidates_2026-12-28.json",
-   "bytes": 14934,
+   "at": "12-28 12:15",
+   "drive": "reprint_candidates_2026-12-28.json",
+   "bytes": 15164,
    "id": "1DukXhzy584t9m_87QWPvha9vGDrk9IwQ"
   },
   {
-   "at": "12-28 10:10",
-   "drive": "evidence_2026-12-28_1000/reprint_check_2026-12-28.json",
-   "bytes": 18935,
-   "id": "1PHCaxoFpJaZ7kvz13IXlrc6YILam6DnL"
+   "at": "12-28 12:17",
+   "drive": "KDP_3호_7호_개정안_메타데이터_시뮬레이션_2026-12-25.md",
+   "bytes": 22195,
+   "id": "1lBo7jZzXPRESDGhwWCwAJyG1JErWAYSV"
   },
   {
-   "at": "12-28 10:10",
-   "drive": "evidence_2026-12-28_1000/reprint_check_2026-12-28.md",
-   "bytes": 9921,
-   "id": "1_1AteU56aaLyDyX1wS9YBEV_e8f0ZJkG"
+   "at": "12-28 12:20",
+   "drive": "t372_placeholder_fix_2026-12-28_1600.txt",
+   "bytes": 4431,
+   "id": "1du6oYMFvxp6dXeR7CUrseKdUmQi2cFId"
   },
   {
-   "at": "12-28 10:10",
-   "drive": "evidence_2026-12-28_1000/reprint_check_2026-12-28.txt",
-   "bytes": 9676,
-   "id": "1h2KUJf1BkpigklYWAryBexgOrbaViHd7"
+   "at": "12-28 12:20",
+   "drive": "pa35_ACD_google_websearch_2026-12-28_1600.txt",
+   "bytes": 6208,
+   "id": "18ntQQ0qxcWzB65EtQE-mORO91ZTL-Fof"
   },
   {
-   "at": "12-28 10:10",
-   "drive": "evidence_2026-12-28_1000/reprint_failcase_result_2026-12-28.txt",
-   "bytes": 6809,
-   "id": "1F905srVlETOoap1Q7cwyej_Pon0F6Gz7"
+   "at": "12-28 12:20",
+   "drive": "a98_header_check_2026-12-28.txt",
+   "bytes": 3482,
+   "id": "1OJQs_ckGmigLDM4ZyawF0GpxKOMlI3XD"
   },
   {
-   "at": "12-28 10:10",
-   "drive": "evidence_2026-12-28_1000/reprint_meta_check.py",
-   "bytes": 19645,
-   "id": "1tBN_yBBLgkxapvaRT91z0eGPrirLi27A"
+   "at": "12-28 12:20",
+   "drive": "a100_mail_check_2026-12-28_1600.txt",
+   "bytes": 2842,
+   "id": "1iOCq93fZ0EBCQCSdet6JtxkF9q775ls7"
   },
   {
-   "at": "12-28 10:09",
-   "drive": "2026-12-27_48h_품질업데이트_도킹4.md",
-   "bytes": 16603,
-   "id": "1nHWANmawDbdmbCEBK30um_ivYnp2ghfm"
+   "at": "12-28 12:20",
+   "drive": "check_amazon_header_masked.py",
+   "bytes": 6327,
+   "id": "1NIOCj_rfdoNixcuZy855vg52VyPL1qni"
   }
  ],
  "ui": {

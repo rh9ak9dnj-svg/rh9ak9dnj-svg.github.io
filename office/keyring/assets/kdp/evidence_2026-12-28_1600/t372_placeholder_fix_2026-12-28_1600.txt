@@ -1,0 +1,19 @@
+T-372 ② 시각 자리표시자 정정 기록 — 2026-12-28 12:15~12:18 KST (도킹4 · 문서 정정·Drive replace, 0원 · KDP 저장 0 · 판정·수치 변경 0)
+
+■ 정정한 파일 3건 (T-368 산출물) — 자리표시자 → 실제 시각, 근거, 전/후 md5·bytes, Drive 재다운로드
+
+| # | 파일 | 정정 | 근거 | 전 (bytes·md5) | 후 (bytes·md5) | Drive ID · 재다운로드 |
+| --- | --- | --- | --- | --- | --- | --- |
+| 1 | `office/keyring/assets/kdp/KDP_12-28_T368_k7D_ranAt수정_2026-12-28.md` | 머리 작성 시각 `10:[x][x]` → **10:09** (+ 정정 메모 1줄, §7 후보 JSON 행·§2/§8 시뮬 doc 행 새 md5 반영) | 최초 커밋 `d12f7e6` 10:09:30 · `ran_at` 2026-12-28T10:05:07+09:00 · 파일 생성 10:08~10:09 | 15,729B · `eda1cba788b5e7ae6a9ee24f9f7e0f0a` | 16,143B · `42c2e86a95cfec4ead9fffafbba3b350` | `18S1oh_1iq2GFJNVCbPuTaE3LVMSHrXD0` · replace · 재다운로드 md5 일치 |
+| 2 | `kdp-project/configs/reprint_candidates_2026-12-25.json` (= `office/keyring/assets/kdp/evidence_2026-12-28_1000/reprint_candidates_2026-12-28.json` = `kdp-project/evidence/2026-12-28_1000/reprint_candidates_2026-12-28.json`, 3사본 동일) | note `12-27 18:[2][x]` → **18:15**, `12-28 10:[x][x]` → **10:04** (+ 정정 괄호) | 12-27: `evidence_2026-12-27_1805/reprint_candidates_2026-12-27.json` mtime 18:15:22 · validators mtime 18:15:36 / 12-28: `generated_at` 2026-12-28T10:04:46+09:00 · 파일 mtime 10:04:46 | 14,934B · `d3c4508b4ef3f9f8185d48d629ac10d1` | 15,164B · `2f13c3897ad4b88afcb4447104695b7b` | `1DukXhzy584t9m_87QWPvha9vGDrk9IwQ` · replace · 재다운로드 md5 일치 |
+| 3 | `office/keyring/assets/kdp/KDP_3호_7호_개정안_메타데이터_시뮬레이션_2026-12-25.md` (grep 추가 발견 — T-368 ③·④가 §4-4 추기한 파일) | 11곳: 12-25 `18:[2][x]`→**18:25** · 12-26 `10:[0][x]`→**10:11** · 12-27 `18:[2][x]`→**18:15** · 12-28 `10:[0][x]`→**10:06** (+ 정정 메모 1줄) | 12-25: 회차 완료 기록 18:25·커밋 `c5276c5` 18:26:14 / 12-26: 회차 보고서 작성 10:11·커밋 `4592acb` 10:13:19 / 12-27: evidence mtime 18:15:22 / 12-28: 파일 mtime 10:06:38 | 21,855B · `8877e166daf5f47d6b4ece7e19d21e61` | 22,195B · `3b88f748e490887df78c6042626d11c2` | `1lBo7jZzXPRESDGhwWCwAJyG1JErWAYSV` · replace · 재다운로드 md5 일치 |
+
+- 12-28 10:06 정정 뒤 `kdp-project/tools/reprint_meta_check.py` 재실행(읽기 전용, 출력 파일 덮어쓰기 0) → **후보 6건 PASS · 위반 0 · exit 0** (k7-C C10b WARN 1 · k7-D C10b PASS — JSON note 문자열만 바꿨으므로 판정 변동 0).
+- Drive `drive get` size 3건 = 로컬(16,143 / 15,164 / 22,195) · `drive download` 재다운로드 md5 3/3 일치.
+- `office/data.json` 미수정(지시) — data.json의 같은 문구는 다음 재합침 때 doking4.json에서 반영.
+
+■ grep 확인 — `grep -rn -E "10:[x]{2}|18:2[x]|10:0[x]" repo-doking4 kdp-project --include="*.md" --include="*.json" --include="*.txt" --include="*.py"` (archive 제외)
+
+- **T-368 산출물 0건**: T-368 보고서 · evidence_2026-12-28_1000(9건) · evidence_2026-12-28_1600 · 시뮬레이션 문서 · pa35 비교표 · `office/agents/doking4.json` · 후보 JSON 3사본 → `10:[x][x]`/`18:[2][x]`/`10:[0][x]` **0건**.
+- **그 외 발견(수정 0 — 이전 회차 기록·회의록·남의 카드·이전 증거라 이번 T-368 산출물 범위 밖)**: `office/data.json`(9, 지시상 미수정) · `keyring/meetings/` 12-28·12-25·12-26·12-13 회의록(8) · `office/agents/doking1.json`(3) · `office/inbox/doking4.json`(2, 도킹1 발행 원문) · `office/board/review.json`(2, 검수록 원문) · `evidence_2026-12-27_1805/`(3: validators 2·reprint_candidates_2026-12-27.json 1) · `evidence_2026-12-27_1000/amazon_3ho_webfetch`(1) · `evidence_2026-12-25_1805/reprint_failcase_result`(1) · 이전 회차 문서 `KDP_유료광고_재검토_2026-12-20`·`KDP_3호_A안_새판_재출간_체크리스트_2026-12-25`·`KDP_12-26_상세재측정_T352`·`Etsy_24종_1번슬롯_최종본_2026-12-19`·`2026-12-25_48h_품질업데이트_도킹4`(각 1) · `keyring/candidates/vooy2…`(1) · `keyring/assets/qa-1227/drive-dashboard-1227-section.md`(1) · kdp-project 미러·docs·work 사본.
+- 정정한 문서와 이 증거 파일에는 자리표시자 원문 토큰을 남기지 않았다(정규식 표기 `[x]`로만 기록 — 정정 후 grep 0이 되도록).

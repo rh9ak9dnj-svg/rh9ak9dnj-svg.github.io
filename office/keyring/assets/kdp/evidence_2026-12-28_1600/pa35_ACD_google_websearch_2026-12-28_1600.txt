@@ -1,0 +1,60 @@
+7호(B0HVWBVF1F) pa35 키워드 7번 3안(A/C/D) 비교 — Google 자동완성·web_search 대체 근거 (Amazon 검색 0회)
+확인 시각: 2026-12-28 12:15~12:18 KST · 도킹4 · T-372 ③ · 읽기 전용(0원 · KDP 저장 0 · Amazon 검색 0회 · Amazon 직접 실측 불가)
+
+■ 방법 1) Google Autocomplete 공개 엔드포인트 (suggestqueries.google.com/complete/search?client=firefox&gl=us&hl=en) — 같은 시각·같은 파라미터로 3안 동일 기준
+
+[A] `birthday gift for kids ages 4-7`
+- q `birthday gift for kids ages 4-7` (12:15:58) → 10개:
+  ["birthday gift for boys ages 4 7","birthday gift for boys age 4 years","birthday gift for boys age 4","birthday gifts for kids ages 3 4","birthday presents for boys age 4","best birthday gift for boys age 4","birthday gift ideas for boys age 4","birthday gift for boys age 3 4","kids birthday gifts age 4","birthday toys for 7 year old"]
+  → 10개 전부 선물 어휘(boys age 4·gift·presents·toys), 제품 명사(maze/book/activity) 0.
+- 접두 q `birthday gift for kids` (12:15:59) → 10개: 1번 동일 접두 `birthday gift for kids`, 나머지 girl/boy/5 years old/8 years old/…/4 years — 전부 선물·연령 어휘.
+
+[C] `maze activity book for kids ages 4-7`
+- q `maze activity book for kids ages 4-7` (12:16:00) → 4개:
+  ["mazes for kids maze activity book for ages 4 8","activity books for 7 year olds","activity books for 5 year olds","activity books for 7 year old boy"]
+  → 1번 `mazes for kids maze activity book for ages 4 8`(연령 4-8, 문구 근접) · 정확 `ages 4-7` 일치는 0.
+- 접두 q `maze activity book for kids` (12:16:01) → 7개: 1번 동일 접두 `maze activity book for kids` · `maze game book for kids` · `mazes for kids maze activity book for ages 4 8` · `maze books for 10 year olds` · `activity books for 5 year olds` · `easy mazes for 5 year olds` · `children's book activity ideas`.
+
+[D] `maze workbook for kids ages 4-7`
+- q `maze workbook for kids ages 4-7` (12:16:02) → 0개
+- 접두 q `maze workbook for kids` (12:16:03) → 10개:
+  ["maze workbook for kids","maze worksheets for kids","maze book for kids","maze sheets for kids","maze printables for kids","maze sheets for kids printable","maze worksheets for kids pdf","maze worksheets for kids free","maze book for kids amazon","maze worksheets for kids printable"]
+  → 1번 자동완성이 후보 D 앞부분과 동일 문구 `maze workbook for kids` (12-28 10:04 측정 10개와 동일 — keyword7_D_google_2026-12-28_1000.txt).
+
+■ 방법 2) web_search — 3안 동일 쿼리 형식 `{후보} activity book amazon` (Amazon 검색 0회 · 검색 결과의 Amazon 상품 메타데이터 기준)
+
+- A 쿼리 `birthday gift for kids ages 4-7 activity book amazon` (12:15) → 상위 8건 전부 일반 액티비티북:
+  ① Learn & Play Activity Book … Kids Ages 4-7 (9798289937919)
+  ② ULTIMATE ACTIVITIES FOR KIDS AGES 4-7 (OCEAN THEMED) (B0FQ1V9QMM)
+  ③ 200 Jumbo Activity Book for Kids Ages 4-8 (9781070575674)
+  ④ Exploring Space Activity Book For Kids (9789370892453)
+  ⑤ Kalysky 24 Activity Books … Birthday Party Goodie Bags (B0FZTVVKBK — 파티 굿즈 Toys & Games, 도서 아님)
+  ⑥ So Many Mazes: 100+ Mazes for Kids Ages 4-8 (9781958803912)
+  ⑦ Play Smart Brain Boosters Age 4+ (9784056300192)
+  ⑧ Cute Farm Animals Activity Book: For Kids Ages 4-8 (9798163585786)
+  → 제목에 `birthday gift` 문구 0건. `Birthday` 단어 1건(⑤ — 파티 굿즈). 'birthday gift'는 상품 설명의 'gift idea'로만 등장 → 경쟁 0건 · 노출 수준 낮음.
+
+- C 쿼리 `maze activity book for kids ages 4-7 activity book amazon` (12:16) → 상위 8건 전부 maze+4~8세 계열:
+  ① B08JDXBNZC `Best Mazes For Kids Ages 4-7: Maze Activity Book - 80 Pages … Workbook for Games…` (80쪽·$7.75)
+  ② B0D731YVKH `Fun Mazes for Kids Ages 4-7` (132쪽·4.8★41)
+  ③ 9781989588451 `Mazes for Kids: Maze Activity Book for Ages 4 - 8` (110쪽·4.8★2,017)
+  ④ 9781951791094 `Mazes For Kids Ages 4-8: Maze Activity Book | 4-6, 6-8 | Workbook…` (83쪽·4.7★3,860)
+  ⑤ B09JVRWNH3 `Maze Puzzles for Kids Ages 4-8: Fun Activity Book…`
+  ⑥ 9781946525727 `Maze Puzzle Book for Kids 4-8: … Maze Activity Workbook…` (120쪽·4.7★1,580)
+  ⑦ 9781923014367 `A-MAZE-ing Mazes Activity Book for Kids Ages 4-8`
+  ⑧ 9798536665152 `MAZES FOR KIDS AGES 4-8: The Big Activity Book … workbook…`
+  → 제목에 `Maze Activity Book` 2건(①③) · `Ages 4-7` 정확 2건(①②) · 경쟁 8/8 · 노출 수준 높음.
+
+- D 쿼리 `maze workbook for kids ages 4-7 activity book amazon` (12:17) → 상위 8건 전부 Amazon maze 도서, 제목에 `Workbook`/`Workbooks` 8/8:
+  ① B08JDXBNZC `Best Mazes For Kids Ages 4-7: Maze Activity Book … Workbook for Games…` (80쪽·$7.75)
+  ② 9781671820494 `Maze Books For Kids 4-7 Year Olds: … Activity Maze Puzzles For Kids Workbooks` (101쪽·3.8★5)
+  ③ 9781951791094 `Mazes For Kids Ages 4-8: … Workbook…` (83쪽·4.7★3,860)
+  ④ 9781946525727 `Maze Puzzle Book for Kids 4-8: … Maze Activity Workbook…` (120쪽·4.7★1,580)
+  ⑤ B086PMNJ12 `Maze Workbook for Kids 4-8 Year Old (vol 1)` (131쪽·$4.99)
+  ⑥ 9781589470538 `School Zone Mazes Workbook … Ages 4-6` (64쪽·4.8★3,742)
+  ⑦ 9781696392013 `kindergarten Maze Workbook … ages 4-8` (64쪽)
+  ⑧ 9781774379264 `Alphabet and Number Mazes for Beginners: (Ages 4-8) Maze Activity Workbook` (80쪽)
+  → `Ages 4-7` 정확 2건(①②) · 제목이 `Maze Workbook for Kids`로 시작 1건(⑤) · 경쟁 8/8 · 노출 수준 중~높음.
+  (12-28 10:05 web_search 2회 목록과 같은 무리 — keyword7_D_google_2026-12-28_1000.txt)
+
+■ 1줄 결론: A는 자동완성 10개가 전부 선물 어휘·제목 일치 경쟁 0(새 축 birthday·gift PASS) / C는 자동완성·경쟁 상품이 가장 직접적이나 새 축 0(C10b WARN) / D는 자동완성 1번 동일 문구 `maze workbook for kids` + 제목 Workbook 경쟁 8/8 + 새 축 `workbook`(C10b PASS). 3안 모두 형식 검사 PASS(후보 6/6 PASS exit 0) · 월간 검색량 수치 미확인 · Amazon 검색 0회·직접 실측 불가 · 승인 전 KDP 저장 0.

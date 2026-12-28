@@ -1,0 +1,23 @@
+A-100 메일 간이 확인 기록 — 2026-12-28 12:13~12:16 KST (도킹4 · T-372 · A-100)
+기준: 2026-12-28 10:08 KST(전 회차 T-368 A-100 확인 끝) 이후 신규 플랫폼 회신 0 여부. 읽기 전용(발송 0).
+방법: gog --readonly gmail search "newer_than:1d" --max 30 (4통·has_more=false)
+      + gog --readonly gmail messages search "newer_than:1d (from:creativefabrica.com OR from:amazon.com OR from:etsy.com OR from:ogq.me OR from:photomon.com OR from:payoneer.com OR from:stripe.com OR from:adsense.com OR from:rapidapi.com OR subject:Creative Fabrica OR subject:OGQ OR subject:Etsy OR subject:KDP OR subject:Amazon)" --max 20 (0통)
+      + gog --readonly gmail messages search "Etsy OR etsy" --max 15 (0통)
+      + gog --readonly gmail thread get 1a2729aa20b718ee --sanitize-content (4통)
+      + gog --readonly gmail drafts get r4676240120882769205 (labelIds ["DRAFT"])
+      + naver-mail search --folder INBOX --since 2026-12-27 --limit 50 (5통)
+
+결과: 12-28 10:08 이후 신규 플랫폼(KDP·Creative Fabrica·Etsy·OGQ·포토몬·Payoneer·RapidAPI·AdSense·Stripe) 회신 **0통**. 발신 주소·계정 식별자·수신자 실명 미기재(A-98).
+
+| # | 시각(KST) | 발신 표시 | 제목 | 분류 |
+| --- | --- | --- | --- | --- |
+| 1 | 12-28 11:33 | Nintendo of Korea | (광고) 연말연시 다운로드 소프트웨어 세일! | 프로모션 · 비플랫폼 (10:08 이후 신규) |
+| 2 | 12-28 11:29 | ChatGPT | ChatGPT에서 사진을 새로운 스타일로 바꿔 보세요 | 업데이트 · 비플랫폼 (10:08 이후 신규) |
+| 3 | 12-27 19:58 | Reddit | PRAGMATA – Switch 2 Game on Android! \| Snapdragon 8 Elite | 프로모션 · 비플랫폼 (전 회차 기록분) |
+| 4 | 12-27 19:43 | AliExpress | (광고) 써보고 싶은 신상품 | 광고 · 비플랫폼 (전 회차 기록분) |
+
+- Gmail `newer_than:1d` 4통 중 10:08 이후 신규 2통(①②) — 둘 다 비플랫폼 프로모션/업데이트. 플랫폼 업무 메일 필터 **0통** · Gmail `Etsy OR etsy` **0통**.
+- CF 스레드 `1a2729aa20b718ee` **4통 그대로** — 12-17 SENT 1 · 12-18 지원팀 2 · 12-21 DRAFT 1, 새 답장 **0** (마지막 실제 답장 Alex 12-18 13:11 KST).
+- CF 초안 `r4676240120882769205` **DRAFT 유지 · 발송 0**(message id 1a297e2580b858b4 · labelIds ["DRAFT"]).
+- NAVER INBOX(12-27~28) **5통**: ① 12-28 11:19 KB국민카드 2027년 01월 명세서 ② 12-28 11:39 Microsoft 주문 번호 #2997842021 처리 안내 ③ 12-28 10:26 네이버 브랜드 커넥트 공지 ④ 12-28 01:22 쿠팡 주문확인 ⑤ 12-27 09:46 Brawl Stars 프로모션 — **플랫폼 업무 메일 0통** (10:08 이후 신규 3통 ①②③ 모두 비플랫폼).
+- Etsy 샵 개설 **변동 0** — Gmail `Etsy OR etsy` 0통 · 12-19 18:10 이후 9일째 새 메일 0. 계정 생성·제출·결제 0.
