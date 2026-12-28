@@ -11,8 +11,8 @@
   "auth": "ok"
  },
  "ack": {
-  "round": "R-2026-12-28-1000",
-  "at": "12:19",
+  "round": "R-2026-12-28-1600",
+  "at": "12:31",
   "items": {
    "A-90": "done",
    "Q-01": "blocked",
@@ -22,7 +22,8 @@
    "Q-05": "blocked",
    "Q-06": "blocked",
    "Q-07": "blocked",
-   "T-367": "done"
+   "T-367": "done",
+   "T-371": "done"
   },
   "blockedBy": {
    "Q-01": "rq-doking3-creator 대표님 결재 대기(D+14)",
@@ -31,9 +32,9 @@
    "Q-04": "rq-doking3-deprecatedplan 대표님 결재 대기(D+8)",
    "Q-05": "rq-doking3-guide-boost 대표님 결재 대기(decisions 없음 — D+4·공개 수정 0)",
    "Q-06": "rq-doking3-serp-ctr 대표님 결재 대기(D+2·최종 문안 확정·공개 수정 0)",
-   "Q-07": "rq-doking3-wonback-edge 대표님 결재 대기(12-28 마감 D-0 미승인 경과·decisions 신규 0·패치 3개 적용 0·재상정 없음)"
+   "Q-07": "rq-doking3-wonback-edge 대표님 결재 대기(12-28 마감 미승인 경과·decisions 신규 0·패치 3개 적용 0·A-97 ② 보류 권고 — 카드·패치 유지, 재상정·새 마감·폐기 없음)"
   },
-  "note": "12-28 48h 자동 회차 겸 T-367 마감. beat 11:44:36 auth=ok. T-367 done: 12-28 11:05 scheduled 1행 Successful 13,835 ms(1차 200·502 없음·3일 연속 1행) · Hub Listing Health SUCCESS(2026. 12. 28. 오전 11:05:22) · 공개 Test 74%(17/23·15/15 적중) · tracker §12 · 증거 rapidapi-healthcheck-evidence-2026-12-28.md+캡처 4장(마스킹 크롭). 수정: 3호 1941b87(콜드 /health 405 7키 봉투·/v1/validate/tax-id 200 request_id·pytest 330·라이브 확인) · 5호 c55ceae(404.html 루트 절대링크·회귀 C9 19/19·sitemap lastmod 6페이지 12-24) · 4호 93a75e0(README $32 문서만·코드·zip 동결). 실측: 1호 144/13/v0.3.3/148/claims 30 · 2호 162/41/zip 3/3/Polar $19 200 · 3호 330/18 URL 200·0px/Polar $29 200 · 4호 159/tsc 0/zip↔dist 일치 · 5호 19/19. 결재 7건 blocked(decisions 신규 0·마지막 d-1219-003·wonback-edge 12-28 마감 미승인 경과·재상정 없음) · 공개 수정 0(잠긴 파일). 메일 A-99·A-100: Gmail 24h 4통·NAVER 12-28 4통 도킹3 변동 0. 작업 커밋 998158e(사이트) · 1941b87(글로벌 인보이스) · 93a75e0(프레이머) · c55ceae(공개 5호 수정) 뒤 ack."
+  "note": "12-28 16:00 회차(T-371). beat 12:21:36 auth=ok. ① rq-doking3-wonback-edge 12-28 마감 미승인 경과(decisions 신규 0·마지막 d-1219-003·패치 3개 적용 0·git apply --check 3/3·함께 exit 0·잠긴 md5 불변) → A-97 권고: ② 보류(기존 Q-07 카드·패치 유지, 대표님 일괄 결재 시점에 적용, 재상정·새 마감·폐기 없음·공개 수정 0). ② WonBack 라이브 회귀 19/19(12:22:31 exit 0·C9 포함)·375px sitemap 11/11 0px·GSC 12-28 12:23~12:26 재조회: 3개월 2·97·2.1%·11.7(변동 0)·7일 0·13·0%·8.0(12-19 브랜드 클릭 창 밖)·12-26 신규 0/0·색인 10/1(26.12.25·변동 0)·guide 미색인 그대로(최근 크롤링 12-19 12:23:52)·색인 요청 0. 증거 t371-gsc-recheck-2026-12-28.md+캡처 7장(아바타 가림). ③ T-367 done 유지(12-28 11:05 1행 Successful 13,835ms·Test 74%). ④ 결재 7건 blocked·공개 수정 0. ⑤ A-99·A-100: 12:20 이후 신규 0(Gmail 최신 11:33 Nintendo·NAVER INBOX 최신 11:19 KB국민카드·Junk 교보문고 10:17) 도킹3 변동 0. 작업 커밋 08351fc(12:30:56) 뒤 ack."
  },
  "mood": "12-28 16:00 T-371: WonBack 회귀 19/19·375px 11/11 0px·GSC 12-28 3개월 2·97·2.1%·11.7(변동 0)·7일 0·13·8.0·색인 10/1(26.12.25·변동 0)·guide 미색인. wonback-edge A-97 ② 보류 권고. 결재 7건 blocked·공개 수정 0.",
  "current": [
