@@ -7,19 +7,22 @@
 <meta name="robots" content="noindex">
 <meta name="theme-color" content="#0c6b5d">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%230c6b5d'/%3E%3Ctext x='16' y='23' font-family='system-ui,sans-serif' font-size='19' font-weight='700' fill='white' text-anchor='middle'%3E%E2%82%A9%3C/text%3E%3C/svg%3E">
-<link rel="stylesheet" href="assets/styles.css">
+<!-- Root-relative on purpose: GitHub Pages serves this one file for any missing
+     path, including nested ones like /old/deep/page, where a relative
+     assets/styles.css or index.html resolves under /old/deep/ and 404s again. -->
+<link rel="stylesheet" href="/assets/styles.css">
 </head>
 <body>
 <header class="site-head">
   <div class="wrap head-inner">
-    <a class="brand" href="./">
+    <a class="brand" href="/">
       <span class="brand-mark" aria-hidden="true">₩</span>
       <span>WonBack<small>Korea refund tools</small></span>
     </a>
     <nav class="nav" aria-label="Main">
-      <a href="index.html#calc">Calculator</a>
-      <a href="index.html#guide">Guide</a>
-      <a href="about.html">About</a>
+      <a href="/index.html#calc">Calculator</a>
+      <a href="/index.html#guide">Guide</a>
+      <a href="/about.html">About</a>
     </nav>
   </div>
 </header>
@@ -27,7 +30,7 @@
   <div class="wrap">
     <h1>That page isn't here</h1>
     <p>The link may be old, or the address may have a typo. The calculator is still where you left it.</p>
-    <p><a class="btn btn-primary" href="index.html#calc">Go to the tax refund calculator</a></p>
+    <p><a class="btn btn-primary" href="/index.html#calc">Go to the tax refund calculator</a></p>
     <p class="hint">If you followed a link from another site, <a href="mailto:rh9ak9dnj@gmail.com">tell us</a> and we will fix it.</p>
   </div>
 </main>
@@ -35,9 +38,9 @@
   <div class="wrap foot-grid">
     <div><p class="foot-brand">WonBack</p></div>
     <nav class="foot-links" aria-label="Footer">
-      <a href="index.html">Home</a>
-      <a href="privacy.html">Privacy</a>
-      <a href="terms.html">Terms &amp; disclosure</a>
+      <a href="/index.html">Home</a>
+      <a href="/privacy.html">Privacy</a>
+      <a href="/terms.html">Terms &amp; disclosure</a>
     </nav>
   </div>
 </footer>

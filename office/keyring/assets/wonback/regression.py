@@ -34,6 +34,11 @@ C8  기준·최소 미달 케이스 — index.html 계산기에서 (2026-12-26 �
                           ₩14,900 → 환급 ₩0 · 0.0% · 'Below the KRW 15,000 minimum for one receipt.'
                           (12-26 10:10 라이브 실측을 고정한 값. C3 의 5,999,999·6,000,000 경계와
                           C6·C7 의 동률·복사 옆에 일상 금액 기준선이 비어 있던 사각을 망는다.)
+C9  404 깊은 경로        — 라이브 전용 (2026-12-28 신설)
+                          https://rh9ak9dnj-svg.github.io/nope/deep-page-check → HTTP 404 +
+                          'Page not found' + stylesheet href 가 / 로 시작·실제 로드 +
+                          'Go to the tax refund calculator' 버튼이 /index.html#calc 로 이동.
+                          (전에는 상대 경로라 CSS·버튼 모두 /nope/deep-page-check/ 아래로 다시 404.)
 
 사용법
 ------
@@ -300,6 +305,11 @@ def main():
         # C8 · 기준·최소 미달 케이스 (2026-12-26) — T-351③ 라이브 실측을 고정
         check_calculator_reference(page, index_url, record)
 
+        # C9 · 404 페이지 깊은 경로 (2026-12-28) — GitHub Pages 는 없는 경로 어느 깊이에서든
+        # 404.html 을 그대로 준다. 상대 경로였을 때 /nope/deep-page-check 의 CSS·버튼이 404 였다.
+        if not args.local:
+            check_404_nested(page, root_url, record)
+
         browser.close()
 
     passed = len([r for r in rows if r["ok"] and not r["check"].startswith("참고")])
@@ -317,6 +327,47 @@ def main():
     print("✓ WonBack 회귀 %d/%d 통과 — 320px 넘침 0px · 텍스트 200%% 넘침 0px · 표 내부 넘침 0px · 환급 경계 5,999,999→%s / 6,000,000→%s · FAQPage 9문항"
           % (passed, total, REFUND_AT_5999999, REFUND_AT_6000000))
     return 0
+
+
+def check_404_nested(page, root_url, record):
+    """404 페이지가 깊은 없는 경로에서도 스타일·링크가 맞는지 (2026-12-28 신설).
+
+    GitHub Pages 는 /nope/deep-page-check 같은 경로에도 404.html 을 그대로 내보낸다.
+    12-28 전 404.html 은 href="assets/styles.css"·href="index.html#calc" 같은
+    상대 경로여서 CSS 는 /nope/assets/styles.css 를 404 로 받고,
+    'Go to the tax refund calculator' 버튼도 /nope/deep-page-check/index.html 로 다시 404 였다.
+    이제 / 로 시작하는 절대 경로여야 한다.
+    """
+    url = root_url.rstrip("/") + "/nope/deep-page-check"
+    page.set_viewport_size({"width": WIDTH + 55, "height": 900})
+    resp = page.goto(url, wait_until="load")
+    status = resp.status if resp else 0
+    title = page.title()
+    css_root = page.eval_on_selector_all(
+        "link[rel=stylesheet]",
+        "els => els.length > 0 && els.every(e => (e.getAttribute('href') || '').startsWith('/'))",
+    )
+    css_loaded = page.evaluate(
+        "() => [...document.styleSheets].some(s => { try { return s.cssRules.length > 0 } catch (e) { return false } })"
+    )
+    page.click("a.btn-primary")
+    page.wait_for_load_state("load")
+    landed = page.url
+    ok = (
+        status == 404
+        and "Page not found" in title
+        and css_root
+        and css_loaded
+        and landed.endswith("/index.html#calc")
+        and "Korea Tax Refund Calculator" in page.title()
+    )
+    record(
+        "C9 404 깊은 경로 링크",
+        ok,
+        "HTTP %s · CSS %s/%s · 버튼 → %s"
+        % (status, "root" if css_root else "relative", "loaded" if css_loaded else "missing", landed),
+    )
+    page.goto(root_url, wait_until="load")
 
 
 def check_calculator_tie(page, url, record):
