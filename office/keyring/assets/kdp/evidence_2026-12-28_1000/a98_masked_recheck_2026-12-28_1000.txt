@@ -1,0 +1,15 @@
+A-98 재마스킹 재확인 — 2026-12-28 10:06 KST (도킹4 · T-368 ② 완료 확인)
+- 커밋 `b517ec6` (2026-12-27 19:02:30 +0900) · origin/main HEAD = 로컬 HEAD = `b517ec642f15d059cbebdc1fabd97a335084d812`.
+- 4장 마스킹 후 md5 / bytes (저장소 = Drive 재다운로드 일치):
+
+| 파일 | md5 | bytes | Drive ID |
+| --- | --- | ---: | --- |
+| amazon_3ho_detail_top_2026-12-27_1805.png | de8bc95f3527064b7ac8668527559ada | 370,985 | 1635z0dp3xhlbE4UcscVYiCXXI9VZHwD4 |
+| amazon_4ho_detail_2026-12-27_1805.png | 5eeac87a9717826df2ccf0a2fb6f5859 | 315,884 | 1ZBxvGszLDFKx-Ub-Clc3YT8ycI1yqja3 |
+| amazon_6ho_detail_2026-12-27_1805.png | 7dea5217b5e03c7f76495b5ce93bed48 | 329,415 | 1nxyWyRIOWyH4EzLwAfgn_8MjTG2JhdT_ |
+| amazon_7ho_detail_top_2026-12-27_1805.png | cbc577934d077f0a3b3e2d629ec34b74 | 332,833 | 19_neXq7-Fl35sPeCEeQ40fDi9YkEw1gm |
+
+- `office/agents/doking4.json` `delivered[]` bytes 4건 = 370985 / 315884 / 329415 / 332833 (`b517ec6` 반영 확인).
+- Drive 메타 size 4건도 370985 / 315884 / 329415 / 332833 · 재다운로드 md5 4/4 일치.
+- 육안 확인: 3호 캡처 상단 우측 계정 헤더(`Hello, …` / Account & Lists) 검은 박스 가림 확인.
+- `scheduled-actions/🔄-kdp-cf-2일-주기-퀄리티-업데이트/notes.md` 체크리스트 1줄 추가 완료: 캡처 후 상단 계정 헤더(`Hello, …`) 가림 여부 육안 확인.

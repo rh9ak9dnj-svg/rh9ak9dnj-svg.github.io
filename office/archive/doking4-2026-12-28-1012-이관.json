@@ -1,0 +1,141 @@
+{
+ "schema": 1,
+ "kind": "agent-archive",
+ "agent": "doking4",
+ "movedAt": "2026-12-28T10:09:07+09:00",
+ "note": "12-28 10:00 T-368 회차 갱신 때 completed 상한(12)·delivered 상한(20)을 넘은 항목을 원문 그대로 옮겨 두었다. completed 1건, delivered 20건(12-27 18:05 회차분 전부). 참고: 12-27 48h 보고서 1건은 12-28 종료 시각 18:21 정정으로 bytes 16532→16603 갱신돼 active delivered에 12-28 10:09 항목으로 재기재했다. 화면은 읽지 않는다.",
+ "completed": [
+  {
+   "at": "12-23 18:21",
+   "title": "12-23 18:05 48h 회차(T-328④·T-332②) — 3호·2권·3권 T-240 별도 1쪽 샘플 빌드(105/107/107쪽) · backmatter_check 10/10 · 검증기 전수 PASS · 12-24 게이트 프로토콜 편입",
+   "note": "① 3호·2권·3권 `review_page=False` 기본 옵션 신설, review_page=True 샘플 전용 경로 — 3호 105쪽 495,139B 4d39a36a · 2권 107쪽 1,267,096B f3507e26 · 3권 107쪽 842,082B de04eaf3. Live 104/106/106쪽 md5 9eb58f54·d890acd3·96386a21·plan.json 불변. ② `backmatter_check.py` 대상 7→10+`mixed_with_promotion` 경고 → 10/10 PASS exit 0(혼재 경고 3=기존 Live 3호·2권·3권만). ③ `build_review_note_samples.py` 신설·150dpi 육안·scissor 테스트 60→63 OK. ④ 검증기 전수: kakuro 31 OK·pipeline 45 OK·validate 4종 OK·aplus 밴드 10/10·차트 OK·Etsy 46/46. ⑤ CF 포트폴리오·ZIP 3종·Etsy ZIP 4종 무결성 통과, OGQ 14일째 유지(재접속 0), A-100 신규 0·초안 DRAFT. ⑥ 48h 보고서에 12-24 게이트 프로토콜 편입. T-329 18:25 별도 대기.",
+   "evidence": [
+    "drive:1aNkyDuhhX9WdfWeipyi4KbWgW1rGTeK4",
+    "drive:1eNx8tR44P8W8EullcC4NK8CI9PffHJzQ",
+    "data:office/keyring/assets/kdp/2026-12-23_48h_품질업데이트_도킹4.md"
+   ]
+  }
+ ],
+ "delivered": [
+  {
+   "at": "12-27 18:22",
+   "drive": "2026-12-27_48h_품질업데이트_도킹4.md",
+   "bytes": 16532,
+   "id": "1nHWANmawDbdmbCEBK30um_ivYnp2ghfm"
+  },
+  {
+   "at": "12-27 18:19",
+   "drive": "evidence_2026-12-27_1805/a100_mail_check_2026-12-27_1805.txt",
+   "bytes": 2668,
+   "id": "1ppBzUqgJ3eKSzt2aZjQ7HkdQ1WFHIYbf"
+  },
+  {
+   "at": "12-27 18:19",
+   "drive": "evidence_2026-12-27_1805/amazon_3ho_aplus_2026-12-27_1805.png",
+   "bytes": 435864,
+   "id": "1zNcHKkQZvMX47uvxip5V4N2EBLouDNKO"
+  },
+  {
+   "at": "12-27 18:19",
+   "drive": "evidence_2026-12-27_1805/amazon_3ho_detail_top_2026-12-27_1805.png",
+   "bytes": 370985,
+   "id": "1635z0dp3xhlbE4UcscVYiCXXI9VZHwD4"
+  },
+  {
+   "at": "12-27 18:19",
+   "drive": "evidence_2026-12-27_1805/amazon_4ho_detail_2026-12-27_1805.png",
+   "bytes": 315884,
+   "id": "1ZBxvGszLDFKx-Ub-Clc3YT8ycI1yqja3"
+  },
+  {
+   "at": "12-27 18:19",
+   "drive": "evidence_2026-12-27_1805/amazon_6ho_detail_2026-12-27_1805.png",
+   "bytes": 329415,
+   "id": "1nxyWyRIOWyH4EzLwAfgn_8MjTG2JhdT_"
+  },
+  {
+   "at": "12-27 18:19",
+   "drive": "evidence_2026-12-27_1805/amazon_7ho_detail_top_2026-12-27_1805.png",
+   "bytes": 332833,
+   "id": "19_neXq7-Fl35sPeCEeQ40fDi9YkEw1gm"
+  },
+  {
+   "at": "12-27 18:19",
+   "drive": "evidence_2026-12-27_1805/aplus_band_check_2026-12-27.json",
+   "bytes": 3268,
+   "id": "1uFNUdikKJ9SxeuNQ2bXj45mSaEoLXnyR"
+  },
+  {
+   "at": "12-27 18:19",
+   "drive": "evidence_2026-12-27_1805/backmatter_check_2026-12-27.json",
+   "bytes": 2913,
+   "id": "1AdelI6_xMS_wTgUcTi9G_WwnE2eFxuMD"
+  },
+  {
+   "at": "12-27 18:19",
+   "drive": "evidence_2026-12-27_1805/etsy_verify_result_2026-12-27.json",
+   "bytes": 6759,
+   "id": "14Tx6c7GYn8Zh_vWFx0WxbuFKW9fS_M39"
+  },
+  {
+   "at": "12-27 18:19",
+   "drive": "evidence_2026-12-27_1805/etsy_verify_result_2026-12-27.md",
+   "bytes": 6146,
+   "id": "1yHFAecpbx8wLLiGIJCBfhtLoG2EwSkR5"
+  },
+  {
+   "at": "12-27 18:19",
+   "drive": "evidence_2026-12-27_1805/etsy_verify_result_2026-12-27.txt",
+   "bytes": 4445,
+   "id": "1sRpRh9VAIqgyV9JXlfTAHF0D2Zez036B"
+  },
+  {
+   "at": "12-27 18:19",
+   "drive": "evidence_2026-12-27_1805/integrity_2026-12-27_1805.txt",
+   "bytes": 2359,
+   "id": "1foqrNjZiwmUkYSo7z1iztcopxi5Gj_KD"
+  },
+  {
+   "at": "12-27 18:19",
+   "drive": "evidence_2026-12-27_1805/ogq_review_2026-12-27_1631.png",
+   "bytes": 93687,
+   "id": "1irE3-Gosa5ax8uvsSGmLMQn_dXYgMofF"
+  },
+  {
+   "at": "12-27 18:19",
+   "drive": "evidence_2026-12-27_1805/reprint_candidates_2026-12-27.json",
+   "bytes": 12696,
+   "id": "1Z09w9m_RI2ewP8TU7e5_3W_4TAuUe3zA"
+  },
+  {
+   "at": "12-27 18:19",
+   "drive": "evidence_2026-12-27_1805/reprint_check_2026-12-27.json",
+   "bytes": 15826,
+   "id": "18y1Lz1FLCHS-MAA1AlPHTCsjJg1jggV9"
+  },
+  {
+   "at": "12-27 18:19",
+   "drive": "evidence_2026-12-27_1805/reprint_check_2026-12-27.md",
+   "bytes": 8408,
+   "id": "13xqLhZUiGxHwuUznERGTKuV4aYkJwutW"
+  },
+  {
+   "at": "12-27 18:19",
+   "drive": "evidence_2026-12-27_1805/reprint_check_2026-12-27.txt",
+   "bytes": 8075,
+   "id": "1cYMMLZ00pLrQPcQHl3TNf_KPCLvb8qLK"
+  },
+  {
+   "at": "12-27 18:19",
+   "drive": "evidence_2026-12-27_1805/reprint_failcase_result_2026-12-27.txt",
+   "bytes": 6809,
+   "id": "1tSvbh53SF2pBx4rdJpXCQSZpzNrtgoaJ"
+  },
+  {
+   "at": "12-27 18:19",
+   "drive": "evidence_2026-12-27_1805/reprint_meta_check.py",
+   "bytes": 19495,
+   "id": "1zcoRr4reof1bkLK3qcVoJb6gpjCSLXwq"
+  }
+ ]
+}

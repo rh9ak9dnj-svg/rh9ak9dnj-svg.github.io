@@ -1,0 +1,32 @@
+7호(B0HVWBVF1F) 백엔드 키워드 7번 D안 — Google 자동완성·web_search 대체 근거
+확인 시각: 2026-12-28 10:04~10:05 KST · 도킹4 · T-368 ③ · 읽기 전용(0원 · KDP 저장 0 · Amazon 검색 0회)
+
+후보 D: `maze workbook for kids ages 4-7` (31자)
+- 새 검색 축: `workbook` — 개정안 제목(`Cut and Solve Mazes for Kids Ages 4-7`)·부제(`48 Cut-Out Maze Cards in 4 Skill Levels — Maze Activity Book, …`)에 없는 낱말(C10b PASS).
+  다른 6개 키워드(easy mazes for preschoolers / logic puzzles for kids ages 4-7 / screen free activity book / kindergarten maze puzzles / travel activity book for kids / brain teaser book for kids)에도 없는 축.
+- 실사양: 7호는 카드 앞뒤 인쇄(단면 아님) → one-sided/single-sided 없음. 연령 4-7 일치. 50자 이내(31자).
+
+방법 1) Google Autocomplete 공개 엔드포인트 (suggestqueries.google.com/complete/search?client=firefox&gl=us&hl=en · 2026-12-28 10:04:54 KST)
+- q `maze workbook for kids` → 원문:
+  ["maze workbook for kids",["maze workbook for kids","maze worksheets for kids","maze book for kids","maze sheets for kids","maze printables for kids","maze sheets for kids printable","maze worksheets for kids pdf","maze worksheets for kids free","maze book for kids amazon","maze worksheets for kids printable"],[],{…}]
+  → 1번 자동완성이 후보 D의 앞부분과 같은 문구 `maze workbook for kids` (10개 전부 미로 워크북/활동지 계열).
+- q `maze workbook` → ["maze workbook",["maze workbook","maze workbook series pdf","maze phonics workbook series pdf","maze phonics workbook series"],[],{…}]
+- q `maze workbook for kids ages 4-7` → [] (긴 문구는 자동완성 0 — 기존 C안과 같은 특성)
+- q `maze worksheets for kids` → ["maze worksheets for kids",["maze worksheets for kids","maze worksheets for kids pdf","maze worksheets for kids free","maze worksheets for kids hard","maze printable for kids","maze puzzles for kids","maze activities for kids","maze puzzles for kids pdf","maze printable for kids pdf","maze printable for kids free"],[],{…}]
+- 비교) q `maze activity book for kids ages 4-7` → ["maze activity book for kids ages 4-7",["mazes for kids maze activity book for ages 4 8","activity books for 7 year olds","activity books for 5 year olds","activity books for 7 year old boy"],[],{…}]
+  → C안은 문구 일치 자동완성이 있으나 제목·부제 단어로 이미 덮여 C10b WARN(새 검색 축 0).
+
+방법 2) web_search (2026-12-28 10:05 KST · 2회)
+- 쿼리 `maze workbook for kids ages 4-7 activity book amazon` →
+  ① Amazon `Best Mazes For Kids Ages 4-7: Maze Activity Book - 80 Pages, Ages 4 to 7, Preschool, Kindergarten - Workbook for Games, Puzzles, Wide Paths, and Problem-Solving.` — B08JDXBNZC · 80쪽 · $7.75 · 979-8688191790
+  ② Amazon `Maze Books For Kids 4-7 Year Olds: Fun and Easy First Activity Maze Puzzles For Kids Workbooks` — 9781671820494 · 101쪽 · 3.8★(5)
+  ③ Amazon `Maze Puzzle Book for Kids 4-8: … Maze Activity Workbook for Children` — 9781946525727 · 120쪽 · 4.7★(1,580)
+  ④ Amazon `Mazes For Kids Ages 4-8: Maze Activity Book | 4-6, 6-8 | Workbook for Games, Puzzles, and Problem-Solving` — 9781951791094 · 83쪽 · 4.7★(3,860)
+  ⑤ Amazon `Maze Workbook for Kids 4-8 Year Old (vol 1): Kids Maze Puzzles` — B086PMNJ12 · 131쪽 · $4.99
+- 쿼리 `"maze workbook" for kids ages 4-7 book` →
+  · Amazon `Mazes for Kids: Challenging Maze Workbook for Children | Fun Activity Book for Kids ages 4-8` — B09JBHGSKR · 175쪽
+  · Amazon `School Zone Mazes Workbook: 96 Pages, Pre-K, Preschool, Kindergarten … Ages 4 to 6` — 9781601591654 · 4.8★(351)
+  · Amazon `kindergarten Maze Workbook: Maze Activity Books for Kids … ages 4-8, Preschool to Kindergarten` — 9781696392013 · 64쪽
+  · Kumon `My Book of Mazes Around the World` — 80쪽 · Ages 4-8 (maze workbook 시리즈)
+
+1줄 결론: D `maze workbook for kids ages 4-7`(31자)는 Google 자동완성 1번 문구 `maze workbook for kids`와 Amazon 경쟁 상품 다수(제목에 Maze Workbook/Workbook·Ages 4-7 병기 — B08JDXBNZC·9781671820494·9781946525727·9781951791094·B086PMNJ12)로 `workbook` 축이 실재하며, 개정안 제목·부제(및 기존 6개 키워드)에 없는 새 낱말 `workbook`을 더해 C10b PASS. 월간 검색량 수치 미확인 · Amazon 검색 0회.
