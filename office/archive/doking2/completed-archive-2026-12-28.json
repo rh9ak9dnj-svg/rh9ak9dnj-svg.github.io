@@ -2,12 +2,17 @@
  "schema": 1,
  "kind": "completed-archive",
  "id": "doking2",
- "note": "카드 completed 상한(12건) 때문에 12-28 T-366 회차에서 내린 기록 1건. 카드에서 지워도 근거는 남긴다.",
+ "note": "카드 completed 상한(12건) 때문에 12-28 T-366·T-370 회차에서 내린 기록 2건. 카드에서 지워도 근거는 남긴다.",
  "items": [
   {
    "at": "12-20 18:50",
    "title": "T-309 완료 — 노션 7호 16:45 게시 승인 반영·제출 ID 정정·검로드 ZIP 요약 결재(pa29) 상정·note 축소",
    "note": "① A-100: 12-20 16:45:04 Notion 게시 승인 메일(1a2926958c255dd6, 포워딩 Gmail 수신함) 및 공개 상세(notion-7-public-after-1645-2026-12-20.png, 옛 제목 0건·새 커버·'마지막 업데이트 오늘') 2호·10호 반영 및 '재심사 승인 대기' 제거. ② 제출 ID 정정: 기존 1a291748d9664849(Gmail 404 오기) → 실제 포워딩 Gmail 수신함 접수 메일 ID 1a291749506f281f 정정. ③ 375px 캡처 대안 1회 시도(T-305 blocked): 원격 브라우저 1920×945 고정(resize/에뮬레이션 도구 없음·evaluate window.open/resizeTo 읽기전용 차단) 및 로컬 Chromium 미설치·Playwright libnspr4.so 부재로 불가. ④ 검로드 7호 Buy this 아래 ZIP 4종 요약 개선안 새 결재 요청 rq-doking2-pa29 상정(승인 전 저장·결제 0). ⑤ current[1].note 274자 → 216자 축소"
+  },
+  {
+   "at": "12-21 12:24",
+   "title": "T-313 완료 — 48h 품질 업데이트(노션 7호 검색·수치, 검로드 체크아웃 실측, 크티 452, retainer-floor 개선, 2호 waiting)",
+   "note": "전후 실측(12-20 → 12-21): ① 노션 7호 공개 검색 'Solo freelancer back office' 1위(10건 중)·'Freelancer Cash Flow OS' 3위(100+ 중, notion-7-search-cashflow-os-2026-12-21.png)·'freelancer invoice template' 첫 페이지 미노출, Analytics(12-19 UTC) 보기 4→5(+1)·다운로드 0(7호 보기 2·다운로드 0) ② 검로드 30일 조회 141→148(+7)·체크아웃 15·구매 0·다운로드 0·kingsearch-site 0. 체크아웃 구매자 화면(gumroad.com/checkout) 1회 읽기 실측: KRW 자동 감지 + VAT 10% 별도 가산(Subtotal ₩55,558 + VAT ₩5,552 = Total ₩61,110), 체크아웃 내 30일 환불 보장 문구 및 Promo code 입력란 미노출(현 세션 창작자 테스트 구매 배너 상태, 일반 카드/PayPal UI와 구분) ③ 크티 최근 30일 조회 450→452(+2)·36호 8→9(+1)·post/3 1→2(+1) ④ 2호 kind active·progress 100 → waiting 정리(check_data 경고 해소) ⑤ 375px 추가 시도 중단(T-305 결정 카드 이관), pa29 승인 전 저장 0 유지. 48h 개선 3건: retainer-floor index/guide CTA에 ZIP 4종·비구독·30일 환불 명시 및 7호 링크·sitemap 2026-12-21 갱신 + 2호 waiting 정리. 보고서 Drive 검수함 업로드(1GMox-doeIOwTEMpoCLQpMyvH6J9S1z0D)"
   }
  ]
 }
