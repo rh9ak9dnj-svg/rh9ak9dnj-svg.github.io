@@ -6,8 +6,8 @@
  "role": "글로벌 개발 툴 — 1순위 피그마 다국어 검수 · 2순위 프레이머 유료 플러그인",
  "color": "#e8b02a",
  "beat": {
-  "at": "2026-12-27T12:41:09+09:00",
-  "round": "R-2026-12-27-1600",
+  "at": "2026-12-28T10:06:30+09:00",
+  "round": "R-2026-12-28-1000",
   "auth": "ok"
  },
  "ack": {
@@ -56,7 +56,7 @@
    "kind": "active",
    "progress": 90,
    "status": "",
-   "note": "12-27 16:00: 11:05 scheduled 1행 Successful 12,767 ms(1차 200·502 없음) · Hub Health SUCCESS 11:05:20 · 공개 Test 70% 배지(68→70)·Latency 580ms·SL 100%·Pop 8.8 → 중복 트리거 해소(tracker §11 닫음)·T-347 초안 보관·requests 7·공개 수정 0."
+   "note": "12-28 10:00: 11:05 scheduled 1행 확인은 11:43 48h 회차로 이관(tracker §12·1행 가정 Test 74%). T-367② 주기 증설 0원 안 제안서(권고 현행 1회/일 유지·변경 0). 12-27 70%·Health SUCCESS·공개 수정 0."
   },
   {
    "title": "도킹3 1호 (VS코드 스니펫)",
@@ -70,14 +70,14 @@
    "kind": "routine",
    "progress": null,
    "status": "",
-   "note": "12-27 16:00: 12-28 11:43 48h 사전 점검 — 3호 deprecatedplan·wfperm / 5호 guide-boost·serp-ctr·edge(12-28) / 1호 12-30 판정·wfperm / 2호 pa06, 승인·대표님 몫 대기로 오늘 투자 0·공개 수정 0(t363-48h-prep-2026-12-27.md). 결재 7건 blocked."
+   "note": "12-28 10:00: T-367 in_progress — ② RapidAPI Schedule 주기 0원 제안서(t367-rapidapi-schedule-0won-proposal-2026-12-28.md·권고 현행 유지) · ① wonback-edge 마감 미승인 경과 표기 · ④ 11:05 행 수는 11:43 48h 회차 이관 · 결재 7건 blocked·공개 수정 0."
   },
   {
    "title": "도킹3 5호 (WonBack 달러 애드센스 웹툴)",
    "kind": "active",
    "progress": 60,
    "status": "",
-   "note": "12-27 16:00: 48h 잔여 guide-boost·serp-ctr·wonback-edge(12-28 마감) 미승인 → 공개 수정 0. 10:08 GSC 3개월 2·97·2.1%·11.7 / 7일 1·14·7.1%·7.9 / 색인 10/1·guide 미색인 → serp-ctr 근거 보강. 12-28 48h 사전 점검 1줄(t363-48h-prep-2026-12-27.md)."
+   "note": "12-28 10:00: rq-doking3-wonback-edge 12-28 마감(D-0) 미승인 경과 — decisions 신규 0·패치 3개 적용 0·재상정 없음. guide-boost·serp-ctr 미승인 유지. 12-27 GSC 3개월 2·97·2.1%·11.7 / 색인 10/1·guide 미색인. 공개 수정 0."
   }
  ],
  "completed": [
@@ -341,7 +341,8 @@
     "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/wonback/t351-patch-calc-over6m-message.patch",
     "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/wonback/t355-patched-regression-18-local-2026-12-26.json",
     "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/wonback/t355-patched-smoke-2026-12-26.json"
-   ]
+   ],
+   "note": "12-28 10:20 마감(D-0) 미승인 경과 — decisions 신규 0(d-1219-003 이후)·패치 3개 적용 0. 재상정 없음: 기존 결재 카드 그대로 대표님 결정 대기(철회·새 마감 없음)."
   }
  ],
  "delivered": [
