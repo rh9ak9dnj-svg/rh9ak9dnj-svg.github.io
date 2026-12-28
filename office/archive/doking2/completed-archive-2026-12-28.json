@@ -1,0 +1,13 @@
+{
+ "schema": 1,
+ "kind": "completed-archive",
+ "id": "doking2",
+ "note": "카드 completed 상한(12건) 때문에 12-28 T-366 회차에서 내린 기록 1건. 카드에서 지워도 근거는 남긴다.",
+ "items": [
+  {
+   "at": "12-20 18:50",
+   "title": "T-309 완료 — 노션 7호 16:45 게시 승인 반영·제출 ID 정정·검로드 ZIP 요약 결재(pa29) 상정·note 축소",
+   "note": "① A-100: 12-20 16:45:04 Notion 게시 승인 메일(1a2926958c255dd6, 포워딩 Gmail 수신함) 및 공개 상세(notion-7-public-after-1645-2026-12-20.png, 옛 제목 0건·새 커버·'마지막 업데이트 오늘') 2호·10호 반영 및 '재심사 승인 대기' 제거. ② 제출 ID 정정: 기존 1a291748d9664849(Gmail 404 오기) → 실제 포워딩 Gmail 수신함 접수 메일 ID 1a291749506f281f 정정. ③ 375px 캡처 대안 1회 시도(T-305 blocked): 원격 브라우저 1920×945 고정(resize/에뮬레이션 도구 없음·evaluate window.open/resizeTo 읽기전용 차단) 및 로컬 Chromium 미설치·Playwright libnspr4.so 부재로 불가. ④ 검로드 7호 Buy this 아래 ZIP 4종 요약 개선안 새 결재 요청 rq-doking2-pa29 상정(승인 전 저장·결제 0). ⑤ current[1].note 274자 → 216자 축소"
+  }
+ ]
+}
