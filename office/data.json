@@ -3,12 +3,12 @@
  "meta": {
   "officeName": "도킹s 사무실",
   "dept": "pickle",
-  "updatedAt": "2026-12-27T18:53:27+09:00",
+  "updatedAt": "2026-12-28T12:09:08+09:00",
   "updatedBy": "도킹1",
   "connectedCount": 4,
   "totalCount": 4,
   "activeTasks": 27,
-  "notice": "12-27 18:30 검수 — 시작 4/4·완료 3/4·미이행 1(도킹1 T-361 — beat 12:28만·작업 0 → T-365 이월)·무응답 0·401 0, 실물 18건(통과 14·주의 3·미이행 1). 도킹2 T-362 통과(크티 442·36호 11·post/3 6 / 크몽 38/38 / 검로드 124·17/0 / 노션 6/0 · ctee.io 정상 판매 · B안 48자 · 36호 버전 대조 v1.3 권장·v0.9 결함 3건; 주의 1: 작성 시각). 도킹3 T-363 통과(RapidAPI 1행 12,767 ms → 중복 트리거 해소·Test 70%·580ms·SL 100%·Pop 8.8 · 캡처 5장 md5). 도킹4 T-364+48h 통과(보고서 16,532B 066bf1f6 · 증거 20/20 md5 · 3호 Read sample·카테고리 167h49m · k7-C C10b; 주의 2: 18:05 Amazon 캡처 4장 계정 표시 이름 미가림 A-98 회귀 → T-368② · reprint ran_at). 지시 T-365~T-368 · 열린 결재 25건(변동 0·유료 0) · mailfeed 8건(18:45, 신규 0). 오늘 마감 pa35(D-0)·내일 wonback-edge·pa32(D-1).",
+  "notice": "12-28 12:00 검수 — 시작 4/4·완료 2/4·미이행 2(도킹1 T-365·도킹3 T-367 in_progress)·무응답 0·401 0, 실물 21건(통과 17·주의 2·미이행 2). 도킹2 T-366 통과(v1.3 회귀검산 PASS 600,000/60,000/280,000/23,000·6규칙 6/6·오류 0 · v0.9 결함 실증 · v5 ② 73자 · #871594 14영업일 · 보고서 25,026B 4f2cc302; 주의: 검산 스크립트·result JSON 로컬 전용). 도킹3 T-367 in_progress(① wonback-edge D-0 미승인 경과·적용 0 · ② RapidAPI Schedule 0원 제안서 21,161B 권고 현행 유지 · ④ 11:05 결과 미확인 → 이월). 도킹4 T-368 통과(A-98 재마스킹 4/4 육안·Drive 4/4 · 보고서 15,729B eda1cba7 · 증거 9건 md5 9/9 · k7-D 31자 C10b PASS 후보 6/6 PASS · ran_at 10:05:07 · 48h 종료 18:21; 주의: 10:xx·18:2x 자리표시자). 도킹1 T-365 미이행 → 이월. 지시 T-369~T-372 + 이월 T-365·T-367 · 열린 결재 25건(변동 0·유료 0) · mailfeed 8건(12:08, 정산 2통·보안·승인·반려·심사 0). 오늘 마감 wonback-edge·pa32(D-0)·12-30 pa34(D-2).",
   "todayPoints": 0,
   "todayPointsNote": "12-21 08:34 마감 — 네이버 로그인 영수증 캡차로 알라딘·네이버페이·지마켓 모두 +0원. 오늘 유효 미수령: 알라딘 최대 2,500원(당일 소멸)·지마켓 10원. 마지막 실측 12-16 +3,554원.",
   "blogCounts": {
@@ -95,7 +95,7 @@
    "urgency": "보통",
    "due": "상세 이미지 규격 결정 후",
    "title": "크몽에 같은 상품(19,000원) 등록 — 상세 이미지 규격 결정",
-   "detail": "크티는 등록 완료. 크몽 규격 확인 완료(가로 652px 이상·세로 3,000px 이하·최대 9장) → 상세이미지 v4(750×1440, '10개 항목' 정정) 재사용. 승인 시 묶음 판단 4항목: ①크몽 등록(19,000원) ②제목 변경 권장 B안 48자 '부가세신고 대사시트 | 홈택스 매출매입 대사·부가세 신고 전 10항목 체크 엑셀 5시트'(외부 검색어 2개 모두 '부가세') ③#871594 1:1 문의 초안 발송(발송 0·0원) ④36호 파일 v1.3 권장(대기 시 v1.1) — 크티 업로드본 v0.9엔 날짜 서식 시 0원·계산서 규칙 누락 결함. 승인 전 저장 0",
+   "detail": "크티는 등록 완료. 크몽 규격 확인 완료(가로 652px 이상·세로 3,000px 이하·최대 9장) → 상세이미지 v4(750×1440, '10개 항목' 정정) 재사용. 승인 시 묶음 판단 4항목: ①크몽 등록(19,000원) ②제목 변경 권장 B안 48자 '부가세신고 대사시트 | 홈택스 매출매입 대사·부가세 신고 전 10항목 체크 엑셀 5시트'(외부 검색어 2개 모두 '부가세') ③#871594 1:1 문의 초안 발송(발송 0·0원·12-28 기준 14영업일째, 15영업일은 12-29) ④36호 파일 v1.3 권장(대기 시 v1.1) — 크티 업로드본 v0.9엔 날짜 서식 시 0원·계산서 규칙 누락 결함(12-28 실물 재계산 실증)·상세 v5 ② 6규칙 문구 초안 준비. 승인 전 저장 0",
    "copyPrompt": "크몽에 같은 상품(19,000원) 등록 — 상세 이미지 규격 결정",
    "status": "승인 대기"
   },
@@ -315,7 +315,7 @@
    "urgency": "보통",
    "due": "12-27",
    "title": "7호 키워드 7번 단독 교체 승인 — one sided activity pages → birthday gift for kids ages 4-7 (0원)",
-   "detail": "7호(B0HVWBVF1F) 라이브 백엔드 키워드 7번 `one sided activity pages`(23자)는 카드 앞뒤 인쇄 실사양(단면 아님)과 불일치하고 3호·2권의 one-sided 축과 겹칩니다. 12-26 12:21 KDP Bookshelf Edit paperback details 읽기 전용 확인: 제목·부제는 72h 잠금(disabled)이지만 키워드 7칸은 활성(disabled=false·readOnly=false·maxLength 50)이고 설명 편집기도 활성(contenteditable=true)입니다. 승인 시 키워드 7번만 `birthday gift for kids ages 4-7`(31자)로 교체하고 Save/Publish 1회 — 0원, 제목·부제·가격·표지·카테고리 변경 없음. 승인 전 KDP 저장 0. 검색량 비교(A/B/C 각 1회)는 미실시(Amazon 상세 blocked). pa34 새 판에도 같은 키워드 7번 값을 적용합니다. 대안 병기(12-27 Google 자동완성·web_search 대체 근거): C `maze activity book for kids ages 4-7`(36자)가 가장 직접적 — 자동완성 `mazes for kids maze activity book for ages 4 8`과 동일 문구 Amazon 경쟁 상품 2건 확인. A `birthday gift for kids ages 4-7`는 자동완성 10개가 전부 선물 어휘(제품 명사 없음), B `homeschool kindergarten activity book`는 근접 자동완성 0. 대표님이 A 대신 C를 고르셔도 승인 시 해당 1개만 교체 — 승인 전 KDP 저장 0, 월간 검색량 수치 미확인·Amazon 검색 0회. 12-27 18:2x reprint_meta_check C10b(신설): C `maze activity book for kids ages 4-7`는 제목·부제의 개정안 단어(Mazes·Maze Activity Book·for Kids Ages 4-7)로 이미 덮여 새 검색 축 0(WARN) — A는 `birthday`·`gift` 새 축. 둘 다 형식 검사 PASS.",
+   "detail": "7호(B0HVWBVF1F) 라이브 백엔드 키워드 7번 `one sided activity pages`(23자)는 카드 앞뒤 인쇄 실사양(단면 아님)과 불일치하고 3호·2권의 one-sided 축과 겹칩니다. 12-26 12:21 KDP Bookshelf Edit paperback details 읽기 전용 확인: 제목·부제는 72h 잠금(disabled)이지만 키워드 7칸은 활성(disabled=false·readOnly=false·maxLength 50)이고 설명 편집기도 활성(contenteditable=true)입니다. 승인 시 키워드 7번만 `birthday gift for kids ages 4-7`(31자)로 교체하고 Save/Publish 1회 — 0원, 제목·부제·가격·표지·카테고리 변경 없음. 승인 전 KDP 저장 0. 검색량 비교(A/B/C 각 1회)는 미실시(Amazon 상세 blocked). pa34 새 판에도 같은 키워드 7번 값을 적용합니다. 대안 병기(12-27 Google 자동완성·web_search 대체 근거): C `maze activity book for kids ages 4-7`(36자)가 가장 직접적 — 자동완성 `mazes for kids maze activity book for ages 4 8`과 동일 문구 Amazon 경쟁 상품 2건 확인. A `birthday gift for kids ages 4-7`는 자동완성 10개가 전부 선물 어휘(제품 명사 없음), B `homeschool kindergarten activity book`는 근접 자동완성 0. 대표님이 A 대신 C를 고르셔도 승인 시 해당 1개만 교체 — 승인 전 KDP 저장 0, 월간 검색량 수치 미확인·Amazon 검색 0회. 12-27 18:2x reprint_meta_check C10b(신설): C `maze activity book for kids ages 4-7`는 제목·부제의 개정안 단어(Mazes·Maze Activity Book·for Kids Ages 4-7)로 이미 덮여 새 검색 축 0(WARN) — A는 `birthday`·`gift` 새 축. 둘 다 형식 검사 PASS. 12-28 10:05 `T-368` ③ D안 추가: `maze workbook for kids ages 4-7`(31자) — Google 자동완성 `maze workbook for kids`(10개·1번 동일 문구)와 web_search Amazon 경쟁 상품(`Best Mazes For Kids Ages 4-7 … Workbook` B08JDXBNZC·`Maze Workbook for Kids 4-8 Year Old` B086PMNJ12 등) 근거, 개정안 제목·부제에 없는 새 축 `workbook`, `reprint_meta_check` C10b PASS(후보 6건 전부 PASS·exit 0). 선택지 3개: A(gift 새 축) / C(문구 일치·새 축 0 WARN) / D(자동완성 근거·C10b PASS 새 축) — 어느 것을 고르셔도 승인 시 해당 1칸만 교체·승인 전 KDP 저장 0.",
    "copyPrompt": "7호 키워드 7번 단독 교체 승인 — one sided activity pages → birthday gift for kids ages 4-7 (0원)",
    "status": "승인 대기"
   }
@@ -368,7 +368,7 @@
     "y": 230
    },
    "role": "콘텐츠 · 블로그 · 스레드 (1채널 1정체성)",
-   "mood": "12-27 18:30 검수 — R-2026-12-27-1600: 시작 4/4·완료 3/4·미이행 1(도킹1 T-361 — beat 12:28만·작업 0)·무응답 0·401 0. 실물 18건(통과 14·주의 3·미이행 1). 도킹2 T-362 통과(크티 442·36호 11·post/3 6 / 크몽 38/38 / 검로드 124·17/0 / 노션 6/0 · ctee.io 정상 판매 · B안 48자 · 36호 버전 대조 v1.3 권장·v0.9 결함 3건; 주의: 작성 시각). 도킹3 T-363 통과(RapidAPI 1행 12,767 ms → 중복 트리거 해소·Test 70%·580ms·SL 100%·Pop 8.8 · 캡처 5장 md5 · §11 닫음). 도킹4 T-364+48h 통과(보고서 16,532B 066bf1f6·증거 20/20 md5·3호 Read sample·카테고리 167h49m·k7-C C10b; 주의 2: 18:05 Amazon 캡처 4장 계정 표시 이름 미가림 A-98 회귀·reprint ran_at). 열린 결재 25건(변동 0·유료 0). mailfeed 8건(18:45, 신규 0). R-2026-12-28-1000 발행(T-365~T-368).",
+   "mood": "12-28 12:00 검수 — R-2026-12-28-1000: 시작 4/4·완료 2/4·미이행 2(도킹1 T-365·도킹3 T-367 in_progress)·무응답 0·401 0. 실물 21건(통과 17·주의 2·미이행 2). 도킹2 T-366 통과(v1.3 회귀검산 PASS 600,000/60,000/280,000/23,000·6규칙 6/6·오류 0 · v0.9 결함 실증 · v5 ② 73자 · #871594 14영업일 · 보고서 25,026B 4f2cc302; 주의: 검산 스크립트·result JSON 로컬 전용). 도킹3 T-367 in_progress(① wonback-edge D-0 미승인 경과·적용 0 · ② RapidAPI Schedule 0원 제안서 21,161B 권고 현행 유지 · ④ 11:05 결과 이월·12:00까지 커밋 0 → 미이행). 도킹4 T-368 통과(A-98 재마스킹 4/4 육안·Drive 4/4 · 보고서 15,729B eda1cba7 · 증거 9건 md5 9/9 · k7-D 31자 C10b PASS 후보 6/6 PASS · ran_at 10:05:07 · 48h 종료 18:21; 주의: 10:xx·18:2x 자리표시자). 도킹1 T-365 미이행 → 이월. 열린 결재 25건(변동 0·유료 0). mailfeed 8건(12:08, 정산 2통·보안 0). R-2026-12-28-1600 발행(T-369~T-372 + 이월 T-365·T-367).",
    "areas": [
     "티스토리 「생활의 기술」 — 생활 행정·지원금 + 하단 실무 도구 퍼널",
     "네이버 「도킹노트」 — 여행·체험단 응모·소재 + 운영·소통 (12-14 승계 · 로그인 차단)",
@@ -426,6 +426,15 @@
     }
    ],
    "completed": [
+    {
+     "at": "12-28 12:08",
+     "title": "12-28 12:00 검수 — 시작 4/4·완료 2/4·미이행 2(도킹1 T-365·도킹3 T-367)·무응답 0·401 0, 실물 21건(통과 17·주의 2·미이행 2), 지시 4건(T-369~T-372)+이월 2건, 열린 결재 25건(변동 0·유료 0), mailfeed 8건, R-2026-12-28-1600 발행",
+     "note": "R-2026-12-28-1000: 도킹1 T-365 미이행(beat 12-27 18:54:15만·ack R-2026-12-27-1000·커밋 0; 15:00 예약 15:01 KST·12-29 10:06 루틴·draft·카드 실물 확인) → 이월+ T-369. 도킹2 T-366 통과 — v1.3 회귀검산 PASS(13행·날짜 6형식 → 600,000/60,000/280,000/23,000·6규칙 6/6·'입력 누락 의심' 0·오류 0)·v0.9 결함 실증(같은 입력 0원·12개월 거짓 누락·계산서 규칙 누락)·v5 ② 73자 초안·#871594 14영업일(15는 12-29)·보고서 25,026B 4f2cc302·xlsx/v4 md5 3/3·openpyxl 구조 대조(6규칙 SUMPRODUCT vs 5규칙 SUMIFS), 주의 1: 검산 스크립트·result JSON 로컬 전용. 도킹3 T-367 in_progress(①② 통과) — ① wonback-edge 12-28 D-0 미승인 경과·패치 0·재상정 없음·decisions 3줄 변동 0 ② RapidAPI Schedule 0원 제안서 21,161B·수치 재계산 일치(1.39/2.78/4.17%·98.6→95.8%·248/2,000·31.5h/750h)·권고 현행 1회/일 유지·tracker §11-2 17/23=73.9% 정정, ④ 12-28 11:05 결과 이월·12:00까지 커밋 0 → 미이행. 도킹4 T-368 통과 — A-98 재마스킹 4장 md5 de8bc95f/5eeac87a/7dea5217/cbc57793·크롭 육안 4/4 검은 박스·Drive 4/4·보고서 15,729B eda1cba7·증거 9건 md5 9/9·k7-D maze workbook for kids ages 4-7 31자 C10b PASS·후보 6/6 PASS·failcase 14 FAIL·ran_at 10:05:07·48h 종료 18:21 16,603B bacda9bb·시뮬 21,855B 8877e166·pa35 A/C/D 3택, 주의 1: 10:xx·18:2x 자리표시자. mailfeed 8건(12:08 — 12-27 18:45~12-28 12:08 신규 8통 중 정산·청구 2통 KB국민카드 01월 명세서 11:19·Microsoft 클라우드 플레이 시간 50시간 KRW 13,000 11:39, 보안·승인·반려·심사 0·브랜드 커넥트 공지 10:26 관찰). 열린 결재 25건(변동 0·유료 0·오늘 마감 wonback-edge·pa32 D-0·12-30 pa34 D-2). data.json 재합침(activeTasks 27·pendingApprovals 25·rp139)·check_all 실패 0·check_data PII 0·compact·검수록 35,768B md5 e4eda6d3·Drive 1hMCxqBW1U2PwAWvqH0uTtpczkxq1W_SC·R-2026-12-28-1600 발행(T-369~T-372 + 이월 T-365·T-367).",
+     "evidence": [
+      "drive:1hMCxqBW1U2PwAWvqH0uTtpczkxq1W_SC",
+      "data:office/keyring/meetings/2026-12-28-review-1200.md"
+     ]
+    },
     {
      "at": "12-27 18:53",
      "title": "12-27 18:30 검수 — 시작 4/4·완료 3/4·미이행 1(도킹1 T-361)·무응답 0·401 0, 실물 18건(통과 14·주의 3·미이행 1), 지시 4건(T-365~T-368), 열린 결재 25건(변동 0·유료 0), mailfeed 8건, R-2026-12-28-1000 발행",
@@ -551,15 +560,6 @@
       "data:office/keyring/assets/qa-1224/threads-1223-post-insights-27h-2026-12-24-1840.webp",
       "data:office/keyring/assets/qa-1224/littly-report-7d-2026-12-24-1842.webp"
      ]
-    },
-    {
-     "at": "12-24 12:22",
-     "title": "12-24 12:00 검수 — 시작 4/4·완료 3/4(검수 중 도킹1 T-333 완료→실질 4/4)·미이행 1(읽음+미이행)·무응답 0·401 0, 실물 15건(통과 14·주의 1), 지시 4건(T-337~T-340), mailfeed 8건, R-2026-12-24-1600 발행",
-     "note": "R-2026-12-24-1000: 도킹1 T-333 완료(12:07 18h+ 37·27·0·0·좋아요 1·답글 2, 12-21 69h 49·37·0·0 → 댓글 유도형 첫 줄 전환·후보안 작성). 도킹2 T-334 통과(Drive 16OfXm 11,517B md5 97bcc2c7·pa30 문구안 13tTmxs 7,984B md5 813993e7·노션 12-22 UTC 6/0·검로드 120뷰·15열람 0구매·크티 396·크몽 #871594 승인 대기) — 크티·크몽 라이브 재측정 불가 주의. 도킹3 T-335 통과(GSC 12-22 반영 0/0·3개월 2·89·2.2%·12위·RapidAPI 11:05 2행 Successful 16,167·16,409ms·Test 50%·회귀 14/14·실행 최종본 18,120B). 도킹4 T-336 통과(blocked: L3 I am human 체크포인트·게이트 22,753B md5 b75d3a1b·증거 8/8 md5·KDP 5권 0/$0.00·가격 재계산). decisions 변동 0·열린 결재 20건, mailfeed 8건, data.json 재합침(pendingApprovals 20·rp131), check_all 실패 0, 검수록 2026-12-24-review-1200.md(28,165B·md5 714e33fb·Drive 1j7ar3JWBPR1pUum2WTexgxSOXw8p_FWN).",
-     "evidence": [
-      "drive:1j7ar3JWBPR1pUum2WTexgxSOXw8p_FWN",
-      "data:office/keyring/meetings/2026-12-24-review-1200.md"
-     ]
     }
    ],
    "improve": [
@@ -608,6 +608,12 @@
     }
    ],
    "delivered": [
+    {
+     "at": "12-28 12:08",
+     "drive": "2026-12-28-review-1200.md",
+     "id": "1hMCxqBW1U2PwAWvqH0uTtpczkxq1W_SC",
+     "bytes": 35768
+    },
     {
      "at": "12-27 18:53",
      "drive": "2026-12-27-review-1830.md",
@@ -721,20 +727,14 @@
      "drive": "2026-12-16-review-1830.md",
      "bytes": 15792,
      "id": "1fOfSLYVM5WSCptUwgxq6Cmyu_ew5NMIZ"
-    },
-    {
-     "at": "12-16 12:19",
-     "drive": "2026-12-16-review-1200.md",
-     "bytes": 15791,
-     "id": "1rXOnaLvZIPpTMxeoqR6fNzgKP9a5xngV"
     }
    ],
    "lastReview": {
-    "at": "2026-12-27T18:53:19+09:00",
-    "round": "R-2026-12-27-1600",
-    "report": "office/keyring/meetings/2026-12-27-review-1830.md",
-    "summary": "시작 4/4·완료 3/4·미이행 1(도킹1 T-361)·무응답 0·401 0. 실물 18건(통과 14·주의 3·미이행 1). 지시 4건(T-365~T-368), R-2026-12-28-1000 발행. 열린 결재 25건(변동 0·유료 0).",
-    "note": "도킹1 T-361 미이행 → T-365 이월. 도킹2 T-362 통과(크티 442·36호 11·post/3 6·크몽 38/38·검로드 124·17/0·노션 6/0·ctee.io 정상 판매·B안 48자·36호 v1.3 권장·v0.9 결함 3건; 주의: 작성 시각). 도킹3 T-363 통과(1행 12,767 ms → 중복 트리거 해소·Test 70%·580ms·SL 100%·Pop 8.8·캡처 5장 md5·§11 닫음). 도킹4 T-364+48h 통과(16,532B 066bf1f6·증거 20/20 md5·3호 Read sample·167h49m·k7-C C10b; 주의 2: 캡처 4장 계정 표시 이름 미가림 A-98 회귀 → T-368②·reprint ran_at 12-25). 열린 결재 25건(변동 0·유료 0). mailfeed 8건(18:45, 신규 0). R-2026-12-28-1000 발행(T-365~T-368)."
+    "at": "2026-12-28T12:08:00+09:00",
+    "round": "R-2026-12-28-1000",
+    "report": "office/keyring/meetings/2026-12-28-review-1200.md",
+    "summary": "시작 4/4·완료 2/4·미이행 2(도킹1 T-365·도킹3 T-367)·무응답 0·401 0. 실물 21건(통과 17·주의 2·미이행 2). 지시 4건(T-369~T-372)+이월 2건, R-2026-12-28-1600 발행. 열린 결재 25건(변동 0·유료 0).",
+    "note": "도킹1 T-365 미이행(beat 12-27 18:54만·ack·작업 0) → 이월. 도킹2 T-366 통과(v1.3 회귀검산 PASS·6규칙 6/6·오류 0 · v0.9 결함 실증 0원·12개월 거짓 누락·계산서 규칙 누락 · v5 ② 73자 · #871594 14영업일 · 보고서 25,026B 4f2cc302·구조 대조 6규칙 SUMPRODUCT vs 5규칙 SUMIFS·v1.3/v0.9/v4 md5 3/3; 주의 1: 검산 스크립트·result JSON 로컬 전용). 도킹3 T-367 in_progress(① wonback-edge D-0 미승인 경과·패치 0 · ② RapidAPI Schedule 0원 제안서 21,161B 수치 검산 일치·권고 현행 유지 · ④ 12-28 11:05 결과 이월, 12:00까지 커밋 0 → 미이행). 도킹4 T-368 통과(A-98 재마스킹 4장 md5 de8bc95f/5eeac87a/7dea5217/cbc57793·크롭 육안 4/4 검은 박스·Drive 4/4 · 보고서 15,729B eda1cba7 · 증거 9건 md5 9/9 · k7-D maze workbook for kids ages 4-7 31자 C10b PASS 후보 6/6 PASS · ran_at 10:05:07 · 48h 종료 18:21 16,603B bacda9bb·시뮬 21,855B 8877e166; 주의 1: 10:xx·18:2x 자리표시자). 열린 결재 25건(변동 0·유료 0·오늘 마감 wonback-edge·pa32 D-0·12-30 pa34 D-2). mailfeed 8건(12:08 — 신규 8통 중 정산·청구 2통 KB카드 명세서·Microsoft 13,000원, 보안·승인·반려·심사 0). data.json 재합침(activeTasks 27·pendingApprovals 25·rp139)·check_all 실패 0·check_data PII 0·compact·검수록 35,768B md5 e4eda6d3·Drive 1hMCxqBW1U2PwAWvqH0uTtpczkxq1W_SC·R-2026-12-28-1600 발행(T-369~T-372 + 이월 T-365·T-367)."
    },
    "ack": {
     "round": "R-2026-12-27-1000",
@@ -752,8 +752,8 @@
     "note": "12-27 2일 주기 업데이트(T-357). 09:27:58 beat → 09:31~09:43 스레드·리틀리 실측 → 09:44~09:54 티스토리 link-check·수정팩 v2 → 09:52~09:55 도킹2·3·4 교차 확인 → 09:57 ack·push. ① 12-24 66h 11·11·0·0 · 12-25 42h 8·8·0·0(좋아요·답글·리포스트 1) vs 12-23 44·30 — 홈 비중 50→36→13%로 연휴 배포 축소, 반응률은 13% '더 높은' → 원인은 질문 줄 아님, 도달. 30일 23,336/20,305/314/+2. ② 12-28 15:00 질문 줄 제거 초안·4:5 카드·단축링크 jOkQGEjPrM·UTM 1228-bathroom-drain 완성(게시 0). ③ 리틀리 7일 28뷰 0클릭·alt 17 빈 값·협업 제안 y=251·첫 상품 y=379 → 개선안 작성. ④ 티스토리 수정팩 v2 4편 lint 100·375px 넘침 0(요약 목차 아래·결론/첫째 제거·내부링크 2→4) + 404 옛 slug 2편 패치, link-check 200 아님 18. ⑤ 도킹2·3·4 최근 커밋 교차 확인 — 충돌·누락 0. ⑥ 예약 작업 다음날 10시 지표 기록 등록 확인(next_run 12-29 10:06). T-304 라이브 편집 0·Q-01·Q-02 blocked."
    },
    "beat": {
-    "at": "2026-12-27T12:28:02+09:00",
-    "round": "R-2026-12-27-1600",
+    "at": "2026-12-28T12:09:04+09:00",
+    "round": "R-2026-12-28-1600",
     "auth": "ok"
    }
   },
@@ -769,7 +769,7 @@
     "y": 230
    },
    "role": "해외 디지털 상품 · B2B 데이터 수집",
-   "mood": "T-362 완료 — 4곳 재측정: 크티 30일 442회(+149.7%, 428→+14)·36호 11·post/3 6(+3) / 크몽 38/38·#871594 승인대기·#334799 편집승인중 / 검로드 124(+2)·체크아웃 17/0·Discover 사유 문구 변경 / 노션 12-25 UTC 6/0 · ctee.io 122324 정상 판매중(19,000원·장바구니 활성·비공개 문구 0 → 조치 0) · 제목 B안(48자) 권장 확정 · 36호 버전 대조(v0.9→v1.1→v1.3, v1.3 권장) · pa22 묶음 4항목 갱신",
+   "mood": "T-366 완료 — v1.3 회귀검산 PASS(날짜 6형식→7월 매출 600,000/60,000·매입 280,000/23,000, 6규칙 6/6, 누락 의심 0, 오류 0) vs v0.9 결함 실증(같은 입력 0원·12개월 거짓 누락·계산서 규칙 누락) · 상세이미지 v5 ② 6규칙 문구 초안 · 크몽 #871594 14영업일째(성탄절 제외, 15영업일은 12-29) 문의초안 날짜 갱신(발송 0) · 36호 조회 기준선 10 유지",
    "areas": [
     "Apify 액터 3종 (계정 비활성 — support 문의·회신 대기)",
     "노션 템플릿 6종+1 심사 (Stripe 한국 정산)",
@@ -833,7 +833,7 @@
      "kind": "active",
      "progress": 80,
      "status": "",
-     "note": "12-27 16:20~16:24: 크티 30일 442회(+149.7%, 428→+14)·36호 11회·post/3 6회(+3)·매출 0·유입 알수없음 437 / 크몽 38/38·#871594 승인대기(12-07 수정)·#334799 편집승인중·심사메일 0 · ctee.io 122324 정상 판매중 · 제목 B안(48자) 확정·36호 파일 v1.3 권장"
+     "note": "12-28 T-366: v1.3 회귀검산 PASS(날짜 6형식→7월 매출 600,000/60,000·매입 280,000/23,000, 6규칙 6/6, 누락 의심 0, 오류 0) · v0.9 현 업로드본은 같은 입력 0원·12개월 거짓 누락·계산서 규칙 누락 실증 · 상세 v5 ② 6규칙 문구 초안 · #871594 14영업일째(15는 12-29) · 36호 조회 기준선 10 유지"
     },
     {
      "title": "도킹2 8호 (LaunchLint 브라우저 확장)",
@@ -844,6 +844,11 @@
     }
    ],
    "completed": [
+    {
+     "at": "12-28 10:12",
+     "title": "T-366 완료 — v1.3 실사용 회귀 검산 PASS(날짜 형식 6종→7월 매출 600,000/60,000·매입 280,000/23,000, 6규칙 6/6, 누락 의심 0, 오류 0) · v0.9 결함 실증(같은 입력 0원·12개월 거짓 누락·계산서 규칙 누락) · 상세이미지 v5 ② 6규칙 문구 초안 · 크몽 #871594 14영업일째(15는 12-29) 문의초안 갱신(발송 0)",
+     "note": "① v1.3 vs v0.9 실물 재계산(Python formulas 엔진 + verify_expected 2차 대조, work/t366): 자가행 13행(날짜 6형식 매출 6행 + 6규칙 매입 6행 + 정상 컨트롤) → v1.3 7월 M/N/O/P 600,000/60,000/280,000/23,000·합계 동일·2시트 6/6(접대비·비영업용 승용차·증빙 없음·업무 무관·면세 매입·계산서 확인(적격증빙 아님))·3시트 정상 1·입력 없음 11·누락 의심 0·오류 0(셀 3,462) | v0.9 같은 입력에서 7월 0/0/0/0·12개월 전부 입력 누락 의심·계산서 규칙 빈칸(5규칙)·오류 0. 보조: v1.3 9월 행 추가 시 8월만 '입력 누락 의심'(작동) · v0.9 A열 텍스트 '2026-07'일 때만 정상. ② v1.3 경미 표시 후보(v1.4, 수정 0): 2시트 B열 날짜 일련번호(46206)·F열 공란 시 0. ③ 상세 v5 ② 문구 초안(73자): 접대비 · 비영업용 승용차 · 증빙 없음 · 업무 무관 · 면세 매입 · 계산서(적격증빙 아님) 6가지 사유를 자동으로 표시합니다 / v4→v5 변경표·51자 대안, 이미지 미제작. ④ #871594 12-07 수정→12-28 14영업일째(12-25 성탄절 제외 13완료, 15영업일은 12-29)·1:1 초안 1문장 갱신 발송 0·36호 기준선 10 유지. ⑤ Drive 검수함 1aJvfCVy7hvUvnPtcoO5Nb4dlUeAY_lEh 25,026B md5 4f2cc302 재다운 cmp 일치. 공개 수정·발송·결제 0·browser_evaluate 0·requests 8/8·Q-01~Q-08 blocked."
+    },
     {
      "at": "12-27 16:32",
      "title": "T-362·12-27 48h 완료 — 4곳 재측정(크티 442·36호 11·post/3 6 / 크몽 38/38·#871594 승인대기 / 검로드 124·17/0 / 노션 12-25 UTC 6/0) · ctee.io 122324 정상 판매중 판정 · B안(48자) 권장 정리 · 36호 버전 대조표(v1.3 권장)",
@@ -898,11 +903,6 @@
      "at": "12-21 12:24",
      "title": "T-313 완료 — 48h 품질 업데이트(노션 7호 검색·수치, 검로드 체크아웃 실측, 크티 452, retainer-floor 개선, 2호 waiting)",
      "note": "전후 실측(12-20 → 12-21): ① 노션 7호 공개 검색 'Solo freelancer back office' 1위(10건 중)·'Freelancer Cash Flow OS' 3위(100+ 중, notion-7-search-cashflow-os-2026-12-21.png)·'freelancer invoice template' 첫 페이지 미노출, Analytics(12-19 UTC) 보기 4→5(+1)·다운로드 0(7호 보기 2·다운로드 0) ② 검로드 30일 조회 141→148(+7)·체크아웃 15·구매 0·다운로드 0·kingsearch-site 0. 체크아웃 구매자 화면(gumroad.com/checkout) 1회 읽기 실측: KRW 자동 감지 + VAT 10% 별도 가산(Subtotal ₩55,558 + VAT ₩5,552 = Total ₩61,110), 체크아웃 내 30일 환불 보장 문구 및 Promo code 입력란 미노출(현 세션 창작자 테스트 구매 배너 상태, 일반 카드/PayPal UI와 구분) ③ 크티 최근 30일 조회 450→452(+2)·36호 8→9(+1)·post/3 1→2(+1) ④ 2호 kind active·progress 100 → waiting 정리(check_data 경고 해소) ⑤ 375px 추가 시도 중단(T-305 결정 카드 이관), pa29 승인 전 저장 0 유지. 48h 개선 3건: retainer-floor index/guide CTA에 ZIP 4종·비구독·30일 환불 명시 및 7호 링크·sitemap 2026-12-21 갱신 + 2호 waiting 정리. 보고서 Drive 검수함 업로드(1GMox-doeIOwTEMpoCLQpMyvH6J9S1z0D)"
-    },
-    {
-     "at": "12-20 18:50",
-     "title": "T-309 완료 — 노션 7호 16:45 게시 승인 반영·제출 ID 정정·검로드 ZIP 요약 결재(pa29) 상정·note 축소",
-     "note": "① A-100: 12-20 16:45:04 Notion 게시 승인 메일(1a2926958c255dd6, 포워딩 Gmail 수신함) 및 공개 상세(notion-7-public-after-1645-2026-12-20.png, 옛 제목 0건·새 커버·'마지막 업데이트 오늘') 2호·10호 반영 및 '재심사 승인 대기' 제거. ② 제출 ID 정정: 기존 1a291748d9664849(Gmail 404 오기) → 실제 포워딩 Gmail 수신함 접수 메일 ID 1a291749506f281f 정정. ③ 375px 캡처 대안 1회 시도(T-305 blocked): 원격 브라우저 1920×945 고정(resize/에뮬레이션 도구 없음·evaluate window.open/resizeTo 읽기전용 차단) 및 로컬 Chromium 미설치·Playwright libnspr4.so 부재로 불가. ④ 검로드 7호 Buy this 아래 ZIP 4종 요약 개선안 새 결재 요청 rq-doking2-pa29 상정(승인 전 저장·결제 0). ⑤ current[1].note 274자 → 216자 축소"
     }
    ],
    "improve": [
@@ -929,7 +929,7 @@
     {
      "id": "rq-doking2-pa22",
      "title": "크몽에 같은 상품(19,000원) 등록 — 상세 이미지 규격 결정",
-     "ask": "크티는 등록 완료. 크몽 규격 확인 완료(가로 652px 이상·세로 3,000px 이하·최대 9장) → 상세이미지 v4(750×1440, '10개 항목' 정정) 재사용. 승인 시 묶음 판단 4항목: ①크몽 등록(19,000원) ②제목 변경 권장 B안 48자 '부가세신고 대사시트 | 홈택스 매출매입 대사·부가세 신고 전 10항목 체크 엑셀 5시트'(외부 검색어 2개 모두 '부가세') ③#871594 1:1 문의 초안 발송(발송 0·0원) ④36호 파일 v1.3 권장(대기 시 v1.1) — 크티 업로드본 v0.9엔 날짜 서식 시 0원·계산서 규칙 누락 결함. 승인 전 저장 0",
+     "ask": "크티는 등록 완료. 크몽 규격 확인 완료(가로 652px 이상·세로 3,000px 이하·최대 9장) → 상세이미지 v4(750×1440, '10개 항목' 정정) 재사용. 승인 시 묶음 판단 4항목: ①크몽 등록(19,000원) ②제목 변경 권장 B안 48자 '부가세신고 대사시트 | 홈택스 매출매입 대사·부가세 신고 전 10항목 체크 엑셀 5시트'(외부 검색어 2개 모두 '부가세') ③#871594 1:1 문의 초안 발송(발송 0·0원·12-28 기준 14영업일째, 15영업일은 12-29) ④36호 파일 v1.3 권장(대기 시 v1.1) — 크티 업로드본 v0.9엔 날짜 서식 시 0원·계산서 규칙 누락 결함(12-28 실물 재계산 실증)·상세 v5 ② 6규칙 문구 초안 준비. 승인 전 저장 0",
      "due": "상세 이미지 규격 결정 후",
      "urgency": "보통",
      "evidence": [
@@ -938,7 +938,8 @@
       "drive:1UhHOZnk93BtMIMLIMLYYNhG8OI0y0QP3",
       "drive:1cMi1ITOyELgZz-f9KS_lF6kIix7qEL8K",
       "drive:1R-pq37qmRT-AZwdUjzjFjYTyJtcr4Cwg",
-      "drive:1w5K87ZFF2Jj-AWhXJJoIkf9_R3FvueYQ"
+      "drive:1w5K87ZFF2Jj-AWhXJJoIkf9_R3FvueYQ",
+      "drive:1aJvfCVy7hvUvnPtcoO5Nb4dlUeAY_lEh"
      ]
     },
     {
@@ -1019,6 +1020,12 @@
     }
    ],
    "delivered": [
+    {
+     "at": "12-28 10:12",
+     "drive": "2026-12-28_T-366_v1.3회귀검산_상세v5문구_도킹2.md",
+     "id": "1aJvfCVy7hvUvnPtcoO5Nb4dlUeAY_lEh",
+     "bytes": 25026
+    },
     {
      "at": "12-27 16:32",
      "drive": "2026-12-27_48h_품질업데이트_도킹2.md",
@@ -1116,8 +1123,8 @@
     }
    ],
    "ack": {
-    "round": "R-2026-12-27-1600",
-    "at": "16:32",
+    "round": "R-2026-12-28-1000",
+    "at": "10:15",
     "items": {
      "A-90": "done",
      "Q-01": "blocked",
@@ -1128,12 +1135,12 @@
      "Q-06": "blocked",
      "Q-07": "blocked",
      "Q-08": "blocked",
-     "T-362": "done"
+     "T-366": "done"
     }
    },
    "beat": {
-    "at": "2026-12-27T16:20:11+09:00",
-    "round": "R-2026-12-27-1600",
+    "at": "2026-12-27T18:57:03+09:00",
+    "round": "R-2026-12-28-1000",
     "auth": "ok"
    }
   },
@@ -1182,7 +1189,7 @@
      "kind": "active",
      "progress": 90,
      "status": "",
-     "note": "12-27 16:00: 11:05 scheduled 1행 Successful 12,767 ms(1차 200·502 없음) · Hub Health SUCCESS 11:05:20 · 공개 Test 70% 배지(68→70)·Latency 580ms·SL 100%·Pop 8.8 → 중복 트리거 해소(tracker §11 닫음)·T-347 초안 보관·requests 7·공개 수정 0."
+     "note": "12-28 10:00: 11:05 scheduled 1행 확인은 11:43 48h 회차로 이관(tracker §12·1행 가정 Test 74%). T-367② 주기 증설 0원 안 제안서(권고 현행 1회/일 유지·변경 0). 12-27 70%·Health SUCCESS·공개 수정 0."
     },
     {
      "title": "도킹3 1호 (VS코드 스니펫)",
@@ -1196,14 +1203,14 @@
      "kind": "routine",
      "progress": null,
      "status": "",
-     "note": "12-27 16:00: 12-28 11:43 48h 사전 점검 — 3호 deprecatedplan·wfperm / 5호 guide-boost·serp-ctr·edge(12-28) / 1호 12-30 판정·wfperm / 2호 pa06, 승인·대표님 몫 대기로 오늘 투자 0·공개 수정 0(t363-48h-prep-2026-12-27.md). 결재 7건 blocked."
+     "note": "12-28 10:00: T-367 in_progress — ② RapidAPI Schedule 주기 0원 제안서(t367-rapidapi-schedule-0won-proposal-2026-12-28.md·권고 현행 유지) · ① wonback-edge 마감 미승인 경과 표기 · ④ 11:05 행 수는 11:43 48h 회차 이관 · 결재 7건 blocked·공개 수정 0."
     },
     {
      "title": "도킹3 5호 (WonBack 달러 애드센스 웹툴)",
      "kind": "active",
      "progress": 60,
      "status": "",
-     "note": "12-27 16:00: 48h 잔여 guide-boost·serp-ctr·wonback-edge(12-28 마감) 미승인 → 공개 수정 0. 10:08 GSC 3개월 2·97·2.1%·11.7 / 7일 1·14·7.1%·7.9 / 색인 10/1·guide 미색인 → serp-ctr 근거 보강. 12-28 48h 사전 점검 1줄(t363-48h-prep-2026-12-27.md)."
+     "note": "12-28 10:00: rq-doking3-wonback-edge 12-28 마감(D-0) 미승인 경과 — decisions 신규 0·패치 3개 적용 0·재상정 없음. guide-boost·serp-ctr 미승인 유지. 12-27 GSC 3개월 2·97·2.1%·11.7 / 색인 10/1·guide 미색인. 공개 수정 0."
     }
    ],
    "completed": [
@@ -1482,7 +1489,8 @@
       "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/wonback/t351-patch-calc-over6m-message.patch",
       "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/wonback/t355-patched-regression-18-local-2026-12-26.json",
       "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/wonback/t355-patched-smoke-2026-12-26.json"
-     ]
+     ],
+     "note": "12-28(D-0) 10:20 확인 — 마감 미승인 경과: decisions 신규 0(d-1219-003 이후)·패치 3개 적용 0. 재상정 없음: 기존 결재 카드 그대로 대표님 결정 대기(철회·새 마감 없음)."
     }
    ],
    "delivered": [
@@ -1494,8 +1502,8 @@
     }
    ],
    "ack": {
-    "round": "R-2026-12-27-1600",
-    "at": "12:50",
+    "round": "R-2026-12-28-1000",
+    "at": "10:19",
     "items": {
      "A-90": "done",
      "Q-01": "blocked",
@@ -1505,22 +1513,22 @@
      "Q-05": "blocked",
      "Q-06": "blocked",
      "Q-07": "blocked",
-     "T-363": "done"
+     "T-367": "in_progress"
     },
     "blockedBy": {
-     "Q-01": "rq-doking3-creator 대표님 결재 대기",
+     "Q-01": "rq-doking3-creator 대표님 결재 대기(D+14)",
      "Q-02": "rq-doking3-pa06 대표님(데스크톱 실기)",
-     "Q-03": "rq-doking3-wfperm App workflows 권한 1회",
-     "Q-04": "rq-doking3-deprecatedplan 대표님 결재 대기",
-     "Q-05": "rq-doking3-guide-boost 대표님 결재 대기(decisions 없음 — D+3·공개 수정 0)",
-     "Q-06": "rq-doking3-serp-ctr 대표님 결재 대기(D+1·최종 문안 확정·12-27 GSC 근거 보강 — 공개 수정 0)",
-     "Q-07": "rq-doking3-wonback-edge 대표님 결재 대기(12-28 마감 D-1·패치 3개 적용 0)"
+     "Q-03": "rq-doking3-wfperm App workflows 권한 1회(D+10)",
+     "Q-04": "rq-doking3-deprecatedplan 대표님 결재 대기(D+8)",
+     "Q-05": "rq-doking3-guide-boost 대표님 결재 대기(decisions 없음 — D+4·공개 수정 0)",
+     "Q-06": "rq-doking3-serp-ctr 대표님 결재 대기(D+2·최종 문안 확정·공개 수정 0)",
+     "Q-07": "rq-doking3-wonback-edge 대표님 결재 대기(12-28 마감 D-0 미승인 경과·decisions 신규 0·패치 3개 적용 0·재상정 없음)"
     },
-    "note": "12-27 16:00 회차. beat 12:41:09 auth=ok(첫 호출 401→gh api user 후 재실행 ok). ② T-363 = T-359 ② 재시도 — 12:43~12:45 원격 브라우저(터널 복구)로 RapidAPI Studio → Tests → API Healthcheck → Results 확인: Today at 11:05 AM scheduled 1행뿐 Successful 12,767 ms(실행 ID testexecution_d0304421-a93c-4c43-8e84-1a9c3a440a26), 1차 Http.get 12,507.42 ms 200 OK(502 없음·x-render-routing 없음)→2차 258.55 ms 200 OK→Assert.equals 0.01 ms. Hub Listing General Health Check Status SUCCESS·Last health check test execution 2026. 12. 27. 오전 11:05:20. 공개 리스팅 화면 70% Test 배지(63→70·16/23=69.6% 적중)·Latency 580ms(810→)·SL 100%·Pop 8.8. → 1행 유지 = 중복 트리거 해소: tracker §11 '해소'로 닫음·T-347 문의 초안 발송 0 보관·rq-doking3-rapidapi-support 상정 0·requests 7 유지·공개 수정 0. ③ 12-28 48h 사전 점검 1줄: 3호 deprecatedplan·wfperm / 5호 guide-boost·serp-ctr·wonback-edge(12-28 마감) / 1호 12-30 정리 판정·wfperm / 2호 데스크톱 30분 실기·게시(pa06) — 오늘 투자 0·공개 수정 0(t363-48h-prep-2026-12-27.md, 다음 48h 12-28 11:43 KST). ④ serp-ctr·guide-boost·wonback-edge 미승인 → 공개 수정·색인 요청 0. T-355·T-359·T-363 done(작업 커밋 0479f73 12:49:07 뒤 ack). A-99·A-100: Gmail 12-27 0통(12-26 10통 전부 광고·안내)·NAVER INBOX 변동 0·Junk 옥션 광고 1통 신규 — 도킹3 제품 심사·반려·정산·보안 변동 0. decisions 신규 0 → 결재 7건 blocked."
+    "note": "12-28 10:00 회차. beat 10:06:30 auth=ok. ① rq-doking3-wonback-edge 12-28 마감(D-0): decisions 신규 0(마지막 d-1219-003) → 미승인 경과 표기·패치 3개 적용 0·재상정 없음(대표님 결정 대기 유지). ② T-367 RapidAPI 자체 Schedule 주기 증설 0원 대안 제안서 1장(office/keyring/assets/invoice-api/t367-rapidapi-schedule-0won-proposal-2026-12-28.md): 4회/일(Every 6h)도 API 248/2,000(12.4%)·Render 31.5h/750h(4.2%)로 한도 여유 · 06~24시 웜 커버리지 1.39%→2.78%(2회/일)→4.17%(4회/일)·콜드 확률 98.6→95.8%(−2.8%p) · Test% 14일 롤링 14/14 재현·12-28 1행 가정 17/23=73.9%(tracker §11-2 77.3% 분모 누락 정정) · 1회 실패 −3.8~−4.3%p(01-05 −2.3~−6.2%p)·Health FAILURE 최대 24h→6h이나 월 기대 노출 744q 동일 · 1회 재시도는 테스트만 보호 → 권고 현행 1회/일 유지·변경 0. ③ 기타 6건 미승인 blocked·공개 수정·색인 요청·초안 발송 0. ④ 12-28 11:05 scheduled 행 수 확인(tracker §12·1행 가정 Test 74%)은 11:43 48h 자동 회차로 이관 — T-367 in_progress. A-99·A-100: Gmail 24h 2통(Reddit·AliExpress 광고)·NAVER INBOX 2통(쿠팡 주문확인 12-28 01:22·Brawl Stars 12-27 09:46)·Junk 최신 옥션 광고(12-27 12:05·전 회차 확인분) — 도킹3 제품 심사·반려·정산·보안 변동 0. decisions 신규 0 → 결재 7건 blocked. T-367 작업 커밋 e021555(10:18:08) 뒤 ack."
    },
    "beat": {
-    "at": "2026-12-27T12:41:09+09:00",
-    "round": "R-2026-12-27-1600",
+    "at": "2026-12-28T10:06:30+09:00",
+    "round": "R-2026-12-28-1000",
     "auth": "ok"
    }
   },
@@ -1536,7 +1544,7 @@
     "y": 370
    },
    "role": "KDP 출판 · Creative Fabrica 다작",
-   "mood": "12-27 18:05 48h 회차 — 4호→6호→3호→7호 상세 실측 통과(checkpoint 0): 3호 Read sample·A+·카테고리 167h49m 미반영, 전 책 리뷰 0·BSR 없음. 개선 5건(k7-C 후보·C10b 신설 5/5 PASS, OGQ 등록일 12-09 정정, pa33 최신 실측, 시뮬레이션 §4-3). 검증기 전부 PASS. 저장·발송 0.",
+   "mood": "12-28 10:00 T-368 — k7-D `maze workbook for kids ages 4-7`(31자·새 축 workbook·C10b PASS, 후보 6/6 PASS)·reprint ran_at/generated_at 실행 시각(10:05:07) 수정·12-27 48h 종료 시각 18:21 정정·A-98 마스킹(b517ec6) 완료 확인·A-100 플랫폼 신규 0. pa35 D안 1줄·시뮬레이션 §4-4. 저장·발송 0.",
    "areas": [
     "Word Search — 대형활자 100퍼즐 $13.99",
     "Book #1 — Scissor Skills $9.99",
@@ -1557,7 +1565,7 @@
      "kind": "waiting",
      "progress": null,
      "status": "",
-     "note": "106쪽·$9.99/$3.15 · 12-13 Live · B0HVWBVF1F. 12-27 18:09 상세: 제목·부제·가격·쪽수·브레드크럼 변동 0·리뷰 0·BSR 없음·A+·Read sample 노출. pa35 상정(A·C 대안 병기, C는 C10b WARN 새 검색 축 0)·pa34 대기. KDP 저장 0."
+     "note": "106쪽·$9.99/$3.15 · 12-13 Live · B0HVWBVF1F. 12-27 18:09 상세: 제목·부제·가격·쪽수·브레드크럼 변동 0·리뷰 0·BSR 없음·A+·Read sample 노출. pa35 상정(A·C·D 3택, D `maze workbook for kids ages 4-7` C10b PASS)·pa34 대기. KDP 저장 0."
     },
     {
      "title": "도킹4 5호 (OGQ 리뷰하는 볼찌 24종)",
@@ -1578,7 +1586,7 @@
      "kind": "active",
      "progress": 65,
      "status": "",
-     "note": "CF 입점 신청 12-03 접수(#1857105). 12-27 18:20 확인: 스레드 4통·새 답장 0(마지막 Alex 12-18 13:11), 초안 r4676240120882769205 DRAFT·발송 0, 플랫폼 메일 0. pa31 12-22 마감 미승인 경과. 포트폴리오 라이브 md5 c938a829=저장소·ZIP 3종 testzip 0."
+     "note": "CF 입점 신청 12-03 접수(#1857105). 12-28 10:05 확인: 스레드 4통·새 답장 0(마지막 Alex 12-18 13:11), 초안 r4676240120882769205 DRAFT·발송 0, 플랫폼 메일 0. pa31 12-22 마감 미승인 경과. 포트폴리오 라이브 md5 c938a829=저장소·ZIP 3종 testzip 0."
     },
     {
      "title": "Book #1 — Scissor Skills (내부 3호) Live — ASIN B0HTZ9P3NM",
@@ -1599,17 +1607,30 @@
      "kind": "routine",
      "progress": null,
      "status": "",
-     "note": "12-27 18:05 48h 회차 완료: example.com 연결 OK→4호→6호→3호→7호 상세 각 1회 통과(checkpoint 0·캡처 5장). 검증기 전부 PASS·개선 5건(k7-C·C10b 등). 1호 재시도 0. 다음 회차 12-29 18:05."
+     "note": "12-28 T-368 완료: k7-D 후보(31자·C10b PASS)·reprint ran_at 실행 시각 수정(10:05:07)·12-27 48h 종료 시각 18:21 정정·A-98 마스킹 재확인. 다음 48h 회차 12-29 18:05. 1호 재시도 0."
     },
     {
      "title": "도킹4 6호 (Etsy 디지털 패턴 12·24종)",
      "kind": "active",
      "progress": 62,
      "status": "",
-     "note": "Etsy 샵 개설 0 진전 — 12-27 18:20 확인: Gmail·NAVER 0, 12-19 18:10 이후 8일째 변동 0. A-97 카드 준비: 폐기·보류·직접 처리 중 대표님 선택 요청 1줄 기록(계정 생성·제출 0·결제 0). 막힌 단계: 계정 선택/생성 → 판매자 정보 → Payoneer 인증 → 포토몬 컷 7,900원(d-1218-013)."
+     "note": "Etsy 샵 개설 0 진전 — 12-28 10:08 확인: Gmail·NAVER 0, 12-19 18:10 이후 9일째 변동 0. A-97 카드 준비: 폐기·보류·직접 처리 중 대표님 선택 요청 1줄 기록(계정 생성·제출 0·결제 0). 막힌 단계: 계정 선택/생성 → 판매자 정보 → Payoneer 인증 → 포토몬 컷 7,900원(d-1218-013)."
     }
    ],
    "completed": [
+    {
+     "at": "12-28 10:10",
+     "title": "12-28 T-368 — k7-D(`maze workbook for kids ages 4-7`·31자·C10b PASS·후보 6/6 PASS) · reprint ran_at·generated_at 실행 시각 수정(10:05:07) · 12-27 48h 종료 시각 18:21 정정 · A-98 마스킹(b517ec6) 완료 확인 · A-100 플랫폼 신규 0",
+     "note": "① ② A-98 재마스킹 b517ec6 완료 확인 — md5 de8bc95f/5eeac87a/7dea5217/cbc57793, origin/main=로컬, delivered bytes·Drive size 4/4, Drive 재다운로드 md5 4/4, 3호 캡처 검은 박스 육안 확인·notes.md 체크리스트 1줄. ③ k7-D `maze workbook for kids ages 4-7`(31자·새 축 workbook) — Google 자동완성 `maze workbook for kids` 10개(1번 동일 문구)·web_search Amazon 경쟁 상품(B08JDXBNZC·9781671820494·B086PMNJ12 등), reprint_meta_check 후보 6건 전부 PASS·위반 0·exit 0·k7-D C10b PASS·failcase exit 2(14 FAIL), pa35 ask D안 1줄(A/C/D)·시뮬레이션 §4-4·Drive 1lBo7… replace md5 8877e166. ④ ran_at·generated_at 2026-12-28T10:05:07+09:00(전 12-25T18:20:00 고정). ⑤ 12-27 48h 종료 시각 18:22→18:21·Drive 1nHWAN… replace(16603B·bacda9bb). A-100: 12-27 18:20 이후 Gmail 신규 2통(Reddit·AliExpress 프로모션·비플랫폼)·플랫폼 0, CF 새 답장 0·초안 DRAFT·발송 0, NAVER 신규 1통(쿠팡 주문확인·비플랫폼). 증거 9건·보고서 15729B eda1cba7·Drive 18S1oh…·재다운로드 10/10 md5 일치. KDP 저장·Publish·발송·결제 0·data.json 미수정·check_agent 경고 0·check_data PII 0.",
+     "evidence": [
+      "drive:18S1oh_1iq2GFJNVCbPuTaE3LVMSHrXD0",
+      "drive:1MN_tLFLh__xQ26xKfR74nc7qIzHVW3uM",
+      "drive:1PHCaxoFpJaZ7kvz13IXlrc6YILam6DnL",
+      "drive:1_1AteU56aaLyDyX1wS9YBEV_e8f0ZJkG",
+      "data:office/keyring/assets/kdp/KDP_12-28_T368_k7D_ranAt수정_2026-12-28.md",
+      "data:office/keyring/assets/kdp/evidence_2026-12-28_1000/keyword7_D_google_2026-12-28_1000.txt"
+     ]
+    },
     {
      "at": "12-27 18:27",
      "title": "12-27 18:05 48h 퀄리티 업데이트 — 4호→6호→3호→7호 상세 실측 통과(3호 Read sample·카테고리 167h49m 미반영) · 개선 5건(k7-C·C10b·OGQ 등록일 정정·pa33 실측·시뮬레이션 §4-3) · 검증기 전수 PASS",
@@ -1716,16 +1737,6 @@
       "drive:1Mu85LIeOilvWenX0KUz-SKb_K3qeyCk9",
       "drive:1fq5ed_8vqqL3Jdg0qztdk136V3r4kUF0",
       "data:office/keyring/assets/kdp/KDP_3호_카테고리_72h후_재확인_2026-12-23.md"
-     ]
-    },
-    {
-     "at": "12-23 18:21",
-     "title": "12-23 18:05 48h 회차(T-328④·T-332②) — 3호·2권·3권 T-240 별도 1쪽 샘플 빌드(105/107/107쪽) · backmatter_check 10/10 · 검증기 전수 PASS · 12-24 게이트 프로토콜 편입",
-     "note": "① 3호·2권·3권 `review_page=False` 기본 옵션 신설, review_page=True 샘플 전용 경로 — 3호 105쪽 495,139B 4d39a36a · 2권 107쪽 1,267,096B f3507e26 · 3권 107쪽 842,082B de04eaf3. Live 104/106/106쪽 md5 9eb58f54·d890acd3·96386a21·plan.json 불변. ② `backmatter_check.py` 대상 7→10+`mixed_with_promotion` 경고 → 10/10 PASS exit 0(혼재 경고 3=기존 Live 3호·2권·3권만). ③ `build_review_note_samples.py` 신설·150dpi 육안·scissor 테스트 60→63 OK. ④ 검증기 전수: kakuro 31 OK·pipeline 45 OK·validate 4종 OK·aplus 밴드 10/10·차트 OK·Etsy 46/46. ⑤ CF 포트폴리오·ZIP 3종·Etsy ZIP 4종 무결성 통과, OGQ 14일째 유지(재접속 0), A-100 신규 0·초안 DRAFT. ⑥ 48h 보고서에 12-24 게이트 프로토콜 편입. T-329 18:25 별도 대기.",
-     "evidence": [
-      "drive:1aNkyDuhhX9WdfWeipyi4KbWgW1rGTeK4",
-      "drive:1eNx8tR44P8W8EullcC4NK8CI9PffHJzQ",
-      "data:office/keyring/assets/kdp/2026-12-23_48h_품질업데이트_도킹4.md"
      ]
     }
    ],
@@ -1847,7 +1858,7 @@
     {
      "id": "rq-doking4-pa35",
      "title": "7호 키워드 7번 단독 교체 승인 — one sided activity pages → birthday gift for kids ages 4-7 (0원)",
-     "ask": "7호(B0HVWBVF1F) 라이브 백엔드 키워드 7번 `one sided activity pages`(23자)는 카드 앞뒤 인쇄 실사양(단면 아님)과 불일치하고 3호·2권의 one-sided 축과 겹칩니다. 12-26 12:21 KDP Bookshelf Edit paperback details 읽기 전용 확인: 제목·부제는 72h 잠금(disabled)이지만 키워드 7칸은 활성(disabled=false·readOnly=false·maxLength 50)이고 설명 편집기도 활성(contenteditable=true)입니다. 승인 시 키워드 7번만 `birthday gift for kids ages 4-7`(31자)로 교체하고 Save/Publish 1회 — 0원, 제목·부제·가격·표지·카테고리 변경 없음. 승인 전 KDP 저장 0. 검색량 비교(A/B/C 각 1회)는 미실시(Amazon 상세 blocked). pa34 새 판에도 같은 키워드 7번 값을 적용합니다. 대안 병기(12-27 Google 자동완성·web_search 대체 근거): C `maze activity book for kids ages 4-7`(36자)가 가장 직접적 — 자동완성 `mazes for kids maze activity book for ages 4 8`과 동일 문구 Amazon 경쟁 상품 2건 확인. A `birthday gift for kids ages 4-7`는 자동완성 10개가 전부 선물 어휘(제품 명사 없음), B `homeschool kindergarten activity book`는 근접 자동완성 0. 대표님이 A 대신 C를 고르셔도 승인 시 해당 1개만 교체 — 승인 전 KDP 저장 0, 월간 검색량 수치 미확인·Amazon 검색 0회. 12-27 18:2x reprint_meta_check C10b(신설): C `maze activity book for kids ages 4-7`는 제목·부제의 개정안 단어(Mazes·Maze Activity Book·for Kids Ages 4-7)로 이미 덮여 새 검색 축 0(WARN) — A는 `birthday`·`gift` 새 축. 둘 다 형식 검사 PASS.",
+     "ask": "7호(B0HVWBVF1F) 라이브 백엔드 키워드 7번 `one sided activity pages`(23자)는 카드 앞뒤 인쇄 실사양(단면 아님)과 불일치하고 3호·2권의 one-sided 축과 겹칩니다. 12-26 12:21 KDP Bookshelf Edit paperback details 읽기 전용 확인: 제목·부제는 72h 잠금(disabled)이지만 키워드 7칸은 활성(disabled=false·readOnly=false·maxLength 50)이고 설명 편집기도 활성(contenteditable=true)입니다. 승인 시 키워드 7번만 `birthday gift for kids ages 4-7`(31자)로 교체하고 Save/Publish 1회 — 0원, 제목·부제·가격·표지·카테고리 변경 없음. 승인 전 KDP 저장 0. 검색량 비교(A/B/C 각 1회)는 미실시(Amazon 상세 blocked). pa34 새 판에도 같은 키워드 7번 값을 적용합니다. 대안 병기(12-27 Google 자동완성·web_search 대체 근거): C `maze activity book for kids ages 4-7`(36자)가 가장 직접적 — 자동완성 `mazes for kids maze activity book for ages 4 8`과 동일 문구 Amazon 경쟁 상품 2건 확인. A `birthday gift for kids ages 4-7`는 자동완성 10개가 전부 선물 어휘(제품 명사 없음), B `homeschool kindergarten activity book`는 근접 자동완성 0. 대표님이 A 대신 C를 고르셔도 승인 시 해당 1개만 교체 — 승인 전 KDP 저장 0, 월간 검색량 수치 미확인·Amazon 검색 0회. 12-27 18:2x reprint_meta_check C10b(신설): C `maze activity book for kids ages 4-7`는 제목·부제의 개정안 단어(Mazes·Maze Activity Book·for Kids Ages 4-7)로 이미 덮여 새 검색 축 0(WARN) — A는 `birthday`·`gift` 새 축. 둘 다 형식 검사 PASS. 12-28 10:05 `T-368` ③ D안 추가: `maze workbook for kids ages 4-7`(31자) — Google 자동완성 `maze workbook for kids`(10개·1번 동일 문구)와 web_search Amazon 경쟁 상품(`Best Mazes For Kids Ages 4-7 … Workbook` B08JDXBNZC·`Maze Workbook for Kids 4-8 Year Old` B086PMNJ12 등) 근거, 개정안 제목·부제에 없는 새 축 `workbook`, `reprint_meta_check` C10b PASS(후보 6건 전부 PASS·exit 0). 선택지 3개: A(gift 새 축) / C(문구 일치·새 축 0 WARN) / D(자동완성 근거·C10b PASS 새 축) — 어느 것을 고르셔도 승인 시 해당 1칸만 교체·승인 전 KDP 저장 0.",
      "due": "12-27",
      "urgency": "보통",
      "from": "handoff:🔎-t-356-7호-키워드-편집확인-pa33-48h계획",
@@ -1857,135 +1868,83 @@
       "drive:12ygQRpWKJE4t5rDz-HJXfN8xS3Hci3Bs",
       "data:office/keyring/assets/kdp/KDP_12-26_T356_7호키워드편집확인_2026-12-26.md",
       "drive:149QC6-GdQzvXiLsRLPc99vfxzqDNpfOd",
-      "data:office/keyring/assets/kdp/evidence_2026-12-27_1000/keyword7_alternatives_google_2026-12-27_1000.txt"
+      "data:office/keyring/assets/kdp/evidence_2026-12-27_1000/keyword7_alternatives_google_2026-12-27_1000.txt",
+      "data:office/keyring/assets/kdp/evidence_2026-12-28_1000/keyword7_D_google_2026-12-28_1000.txt",
+      "drive:1MN_tLFLh__xQ26xKfR74nc7qIzHVW3uM"
      ]
     }
    ],
    "delivered": [
     {
-     "at": "12-27 18:22",
-     "drive": "2026-12-27_48h_품질업데이트_도킹4.md",
-     "bytes": 16532,
-     "id": "1nHWANmawDbdmbCEBK30um_ivYnp2ghfm"
+     "at": "12-28 10:10",
+     "drive": "KDP_12-28_T368_k7D_ranAt수정_2026-12-28.md",
+     "bytes": 15729,
+     "id": "18S1oh_1iq2GFJNVCbPuTaE3LVMSHrXD0"
     },
     {
-     "at": "12-27 18:19",
-     "drive": "evidence_2026-12-27_1805/a100_mail_check_2026-12-27_1805.txt",
-     "bytes": 2668,
-     "id": "1ppBzUqgJ3eKSzt2aZjQ7HkdQ1WFHIYbf"
+     "at": "12-28 10:10",
+     "drive": "evidence_2026-12-28_1000/a100_mail_check_2026-12-28_1000.txt",
+     "bytes": 2816,
+     "id": "16MhowYBCu-rgHS779I5Pkte2oGu9Z1Ao"
     },
     {
-     "at": "12-27 18:19",
-     "drive": "evidence_2026-12-27_1805/amazon_3ho_aplus_2026-12-27_1805.png",
-     "bytes": 435864,
-     "id": "1zNcHKkQZvMX47uvxip5V4N2EBLouDNKO"
+     "at": "12-28 10:10",
+     "drive": "evidence_2026-12-28_1000/a98_masked_recheck_2026-12-28_1000.txt",
+     "bytes": 1382,
+     "id": "1R2FQMYyKYfB92wIOT9r3P8bhM_Dj6Aw1"
     },
     {
-     "at": "12-27 18:19",
-     "drive": "evidence_2026-12-27_1805/amazon_3ho_detail_top_2026-12-27_1805.png",
-     "bytes": 322763,
-     "id": "1635z0dp3xhlbE4UcscVYiCXXI9VZHwD4"
+     "at": "12-28 10:10",
+     "drive": "evidence_2026-12-28_1000/keyword7_D_google_2026-12-28_1000.txt",
+     "bytes": 4429,
+     "id": "1MN_tLFLh__xQ26xKfR74nc7qIzHVW3uM"
     },
     {
-     "at": "12-27 18:19",
-     "drive": "evidence_2026-12-27_1805/amazon_4ho_detail_2026-12-27_1805.png",
-     "bytes": 267508,
-     "id": "1ZBxvGszLDFKx-Ub-Clc3YT8ycI1yqja3"
+     "at": "12-28 10:10",
+     "drive": "evidence_2026-12-28_1000/reprint_candidates_2026-12-28.json",
+     "bytes": 14934,
+     "id": "1DukXhzy584t9m_87QWPvha9vGDrk9IwQ"
     },
     {
-     "at": "12-27 18:19",
-     "drive": "evidence_2026-12-27_1805/amazon_6ho_detail_2026-12-27_1805.png",
-     "bytes": 283562,
-     "id": "1nxyWyRIOWyH4EzLwAfgn_8MjTG2JhdT_"
+     "at": "12-28 10:10",
+     "drive": "evidence_2026-12-28_1000/reprint_check_2026-12-28.json",
+     "bytes": 18935,
+     "id": "1PHCaxoFpJaZ7kvz13IXlrc6YILam6DnL"
     },
     {
-     "at": "12-27 18:19",
-     "drive": "evidence_2026-12-27_1805/amazon_7ho_detail_top_2026-12-27_1805.png",
-     "bytes": 288397,
-     "id": "19_neXq7-Fl35sPeCEeQ40fDi9YkEw1gm"
+     "at": "12-28 10:10",
+     "drive": "evidence_2026-12-28_1000/reprint_check_2026-12-28.md",
+     "bytes": 9921,
+     "id": "1_1AteU56aaLyDyX1wS9YBEV_e8f0ZJkG"
     },
     {
-     "at": "12-27 18:19",
-     "drive": "evidence_2026-12-27_1805/aplus_band_check_2026-12-27.json",
-     "bytes": 3268,
-     "id": "1uFNUdikKJ9SxeuNQ2bXj45mSaEoLXnyR"
+     "at": "12-28 10:10",
+     "drive": "evidence_2026-12-28_1000/reprint_check_2026-12-28.txt",
+     "bytes": 9676,
+     "id": "1h2KUJf1BkpigklYWAryBexgOrbaViHd7"
     },
     {
-     "at": "12-27 18:19",
-     "drive": "evidence_2026-12-27_1805/backmatter_check_2026-12-27.json",
-     "bytes": 2913,
-     "id": "1AdelI6_xMS_wTgUcTi9G_WwnE2eFxuMD"
-    },
-    {
-     "at": "12-27 18:19",
-     "drive": "evidence_2026-12-27_1805/etsy_verify_result_2026-12-27.json",
-     "bytes": 6759,
-     "id": "14Tx6c7GYn8Zh_vWFx0WxbuFKW9fS_M39"
-    },
-    {
-     "at": "12-27 18:19",
-     "drive": "evidence_2026-12-27_1805/etsy_verify_result_2026-12-27.md",
-     "bytes": 6146,
-     "id": "1yHFAecpbx8wLLiGIJCBfhtLoG2EwSkR5"
-    },
-    {
-     "at": "12-27 18:19",
-     "drive": "evidence_2026-12-27_1805/etsy_verify_result_2026-12-27.txt",
-     "bytes": 4445,
-     "id": "1sRpRh9VAIqgyV9JXlfTAHF0D2Zez036B"
-    },
-    {
-     "at": "12-27 18:19",
-     "drive": "evidence_2026-12-27_1805/integrity_2026-12-27_1805.txt",
-     "bytes": 2359,
-     "id": "1foqrNjZiwmUkYSo7z1iztcopxi5Gj_KD"
-    },
-    {
-     "at": "12-27 18:19",
-     "drive": "evidence_2026-12-27_1805/ogq_review_2026-12-27_1631.png",
-     "bytes": 93687,
-     "id": "1irE3-Gosa5ax8uvsSGmLMQn_dXYgMofF"
-    },
-    {
-     "at": "12-27 18:19",
-     "drive": "evidence_2026-12-27_1805/reprint_candidates_2026-12-27.json",
-     "bytes": 12696,
-     "id": "1Z09w9m_RI2ewP8TU7e5_3W_4TAuUe3zA"
-    },
-    {
-     "at": "12-27 18:19",
-     "drive": "evidence_2026-12-27_1805/reprint_check_2026-12-27.json",
-     "bytes": 15826,
-     "id": "18y1Lz1FLCHS-MAA1AlPHTCsjJg1jggV9"
-    },
-    {
-     "at": "12-27 18:19",
-     "drive": "evidence_2026-12-27_1805/reprint_check_2026-12-27.md",
-     "bytes": 8408,
-     "id": "13xqLhZUiGxHwuUznERGTKuV4aYkJwutW"
-    },
-    {
-     "at": "12-27 18:19",
-     "drive": "evidence_2026-12-27_1805/reprint_check_2026-12-27.txt",
-     "bytes": 8075,
-     "id": "1cYMMLZ00pLrQPcQHl3TNf_KPCLvb8qLK"
-    },
-    {
-     "at": "12-27 18:19",
-     "drive": "evidence_2026-12-27_1805/reprint_failcase_result_2026-12-27.txt",
+     "at": "12-28 10:10",
+     "drive": "evidence_2026-12-28_1000/reprint_failcase_result_2026-12-28.txt",
      "bytes": 6809,
-     "id": "1tSvbh53SF2pBx4rdJpXCQSZpzNrtgoaJ"
+     "id": "1F905srVlETOoap1Q7cwyej_Pon0F6Gz7"
     },
     {
-     "at": "12-27 18:19",
-     "drive": "evidence_2026-12-27_1805/reprint_meta_check.py",
-     "bytes": 19495,
-     "id": "1zcoRr4reof1bkLK3qcVoJb6gpjCSLXwq"
+     "at": "12-28 10:10",
+     "drive": "evidence_2026-12-28_1000/reprint_meta_check.py",
+     "bytes": 19645,
+     "id": "1tBN_yBBLgkxapvaRT91z0eGPrirLi27A"
+    },
+    {
+     "at": "12-28 10:09",
+     "drive": "2026-12-27_48h_품질업데이트_도킹4.md",
+     "bytes": 16603,
+     "id": "1nHWANmawDbdmbCEBK30um_ivYnp2ghfm"
     }
    ],
    "ack": {
-    "round": "R-2026-12-27-1600",
-    "at": "12-27 12:45",
+    "round": "R-2026-12-28-1000",
+    "at": "12-28 10:10",
     "items": {
      "A-90": "done",
      "Q-01": "blocked",
@@ -1996,7 +1955,7 @@
      "Q-06": "blocked",
      "Q-07": "blocked",
      "Q-08": "blocked",
-     "T-364": "done"
+     "T-368": "done"
     },
     "blockedBy": {
      "Q-01": "대표님 pa29 미승인 — 4호 A+ 모듈1 헤더 복원·모듈3 밴드 v3 교정 제출",
@@ -2006,13 +1965,13 @@
      "Q-05": "대표님 pa32 미승인 — 1호·4호 T-240 백매터 1쪽 개정판 반영(3호·2권·3권 분리는 보류·pa32 뒤 재개)",
      "Q-06": "대표님 pa33 미승인 — KDP 3호 카테고리 고객지원 문의(발송 0). 12-27 18:08 실측: 3번째 카테고리 미반영(Papercrafts 한 줄·재제출 후 167h49m·최초 239h52m), Read sample·A+·$9.99·104쪽 정상. 초안 14,514B 124508a2 유효",
      "Q-07": "대표님 pa34 미승인 — KDP 3호·7호 제목·부제 개정(새 판 재출간) 여부(0원·due 12-30). 12-25 18:2x 메타 시뮬레이션·검증기 PASS · 7호 키워드 7번 교체는 pa35로 분리 상정",
-     "Q-08": "대표님 pa35 미승인 — 7호 키워드 7번 단독 교체(0원). A birthday gift for kids ages 4-7 · C maze activity book for kids ages 4-7 대안 병기(Google 자동완성·web_search 대체 근거상 C가 가장 직접·월간 검색량 수치 미확인·Amazon 검색 0회) · KDP 저장 0"
+     "Q-08": "대표님 pa35 미승인 — 7호 키워드 7번 단독 교체(0원). 선택지 3개: A birthday gift for kids ages 4-7(31자·gift 새 축) · C maze activity book for kids ages 4-7(36자·문구 일치·새 축 0 C10b WARN) · D maze workbook for kids ages 4-7(31자·자동완성 `maze workbook for kids`·workbook 새 축·C10b PASS). reprint_meta_check 후보 6건 PASS·위반 0 exit 0 · KDP 저장 0"
     },
-    "note": "12-27 16:00 회차(R-2026-12-27-1600·A-90 done·T-364 done·Q-01~Q-08 blocked). ① rq-doking4-pa35 ask에 C안 `maze activity book for kids ages 4-7`(36자) 대안 병기 — Google 자동완성·web_search 대체 근거상 C가 가장 직접(A `birthday gift for kids ages 4-7`는 선물 어휘만·B는 근접 자동완성 0), evidence에 keyword7 대안 txt(149QC6…) 추가, requests 8건 유지. ② 18:05 48h 첫 로드 순서 반영(notes.md 최상단 절·current 「도킹4 상시」): 로드 전 브라우저 연결 1회 확인(example.com)→4호 B0HTZYS3YX→(25초↑) 6호 B0HV3MCJX5 각 1회(checkpoint 즉시 중단·캡처·blocked·1호 재시도 0)→통과 시 3호 Look Inside·브레드크럼 3번째 카테고리(12-20 18:23 기준 12-27 10:00 산술 159h37m)·리뷰·BSR + 7호 변동 재확인. ③ A-100 Gmail·NAVER 12-27 10:10 이후 신규 0 → 변동 0, CF 스레드 4통·새 답장 0·초안 DRAFT, Etsy A-97 카드(폐기·보류·직접 처리) 1줄 유지. ④ KDP 저장·Publish·메일 발송·결제 0·data.json 미수정·check_agent 경고 0·check_data PII 0. ⑤ 18:05 48h 회차: 4호→6호→3호→7호 상세 실측 통과(3호 Read sample·카테고리 167h49m) · 개선 5건(k7-C·C10b·OGQ 등록일 12-09 정정·pa33 실측·시뮬레이션 §4-3) · Drive 보고서 1nHWAN…·증거 20건 md5 일치 · 저장·발송 0."
+    "note": "12-28 10:00 회차(R-2026-12-28-1000·A-90 done·T-368 done·Q-01~Q-08 blocked). ② A-98 재마스킹(b517ec6) 완료 확인 — 4장 md5 de8bc95f/5eeac87a/7dea5217/cbc57793, origin/main=로컬=b517ec6, delivered[] bytes·Drive size 4건 일치·재다운로드 md5 4/4, notes.md 체크리스트 1줄. ③ k7-D `maze workbook for kids ages 4-7`(31자·새 축 workbook) 추가 — Google 자동완성 `maze workbook for kids` 10개(1번 동일 문구)·web_search Amazon 경쟁 상품 근거, reprint_meta_check 후보 6건 PASS·위반 0 exit 0·k7-D C10b PASS·failcase exit 2(14 FAIL). pa35 ask D안 1줄(A/C/D 선택지)·시뮬레이션 §4-4·Drive 1lBo7… replace. ④ ran_at·generated_at 실행 시각 수정(2026-12-28T10:05:07+09:00, 전 12-25 18:20 고정). ⑤ 12-27 48h 종료 시각 18:21 정정·Drive 1nHWAN… replace. A-100: 12-27 18:20 이후 Gmail 신규 2통(Reddit·AliExpress 프로모션·비플랫폼)·플랫폼 0, CF 새 답장 0·초안 DRAFT·발송 0, NAVER 신규 1통(쿠팡 주문확인·비플랫폼). KDP 저장·Publish·발송·결제 0, data.json 미수정, check_agent 경고 0, check_data PII 0. 증거 9건·보고서 15729B eda1cba7·Drive 18S1oh…·재다운로드 10/10 md5 일치."
    },
    "beat": {
-    "at": "2026-12-27T18:05:21+09:00",
-    "round": "R-2026-12-27-1600",
+    "at": "2026-12-28T10:00:51+09:00",
+    "round": "R-2026-12-28-1000",
     "auth": "ok"
    }
   }
@@ -2552,6 +2511,16 @@
   }
  ],
  "reviewPipeline": [
+  {
+   "id": "rp139",
+   "title": "12-28 12:00 검수 — 시작 4/4·완료 2/4·미이행 2(도킹1 T-365·도킹3 T-367)·무응답 0·401 0·실물 21건(통과 17·주의 2·미이행 2)·지시 4건(T-369~T-372)+이월 2건",
+   "author": "도킹1",
+   "reviewer": "도킹1",
+   "status": "통과 — 도킹2 T-366(v1.3 회귀검산 PASS 600,000/60,000/280,000/23,000·6규칙 6/6·오류 0 · v0.9 결함 실증 · v5 ② 73자 · #871594 14영업일 · 보고서 25,026B 4f2cc302; 주의: 검산 스크립트·result JSON 로컬 전용) / 도킹4 T-368(A-98 재마스킹 4/4 육안·Drive 4/4 · 보고서 15,729B eda1cba7 · 증거 9건 md5 9/9 · k7-D 31자 C10b PASS 후보 6/6 PASS · ran_at 10:05:07 · 48h 종료 18:21; 주의: 10:xx·18:2x 자리표시자) / 도킹3 T-367 in_progress(① wonback-edge D-0 미승인 경과·적용 0 · ② RapidAPI Schedule 0원 제안서 21,161B 권고 현행 유지 · ④ 11:05 결과 이월·12:00까지 커밋 0 → 미이행) / 도킹1 T-365 미이행 → 이월 / 열린 결재 25건(변동 0·유료 0)",
+   "statusTone": "run",
+   "updatedAt": "2026-12-28T12:08:00+09:00",
+   "note": "R-2026-12-28-1000 집계: 시작 4/4(도킹2 18:57:03·도킹3 10:06:30·도킹4 10:00:51·도킹1 18:54:15 — 12-27 검수 잔재)·완료 2/4·미이행 2(도킹1 T-365 읽음+미이행·도킹3 T-367 in_progress ④ 잔여)·무응답 0·auth 401 0. 회차 창 커밋 8건(도킹2 05422a8, 도킹3 e021555·339597d·badbb11·1b8abdd, 도킹4 d12f7e6·67c0d51·1835be6). 실물 21건(통과 17·주의 2·미이행 2): 도킹2 T-366 — 보고서 Drive 1aJvf… 25,026B 4f2cc302 · v1.3 56,918B 6cf9201c·v0.9 32,950B 19134174·v4 127,977B 65647148 md5 3/3 · openpyxl: v1.3 2_공제분류 6규칙(계산서 포함)·1시트 Q열+SUMPRODUCT, v0.9 5규칙·SUMIFS(A열) → 결함 주장 구조 일치 · 13행 기대값 600,000/60,000/280,000/23,000 산술 일치 · v5 73자 len 73 · #871594 14영업일(12-08~24 13+12-28 1), 주의: work/t366 스크립트·result JSON 미공유·formulas 미설치. 도킹3 T-367 — ① wonback-edge D-0 미승인 경과·적용 0·decisions 변동 0 ② 제안서 21,161B 189줄·수치 재계산 일치(15/1,080=1.39%·30=2.78%·45=4.17%·98.6→95.8%·124×2=248/2,000·31.5h/750h)·권고 현행 유지·tracker §11-2 17/23=73.9% 정정, ④ 12-28 11:05 결과·11:43 48h 회차 후속 커밋 0 → 미이행·이월. 도킹4 T-368 — A-98 재마스킹 4장 md5 de8bc95f/5eeac87a/7dea5217/cbc57793·크롭 육안 4/4 검은 박스·Drive 4/4 · 보고서 15,729B eda1cba7 · 증거 9건 id·bytes 9/9·md5 9/9 · k7-D maze workbook for kids ages 4-7 31자·C10b PASS·후보 6/6 PASS·failcase 14 FAIL · ran_at/generated_at 10:05:07 · 48h 종료 18:21 16,603B bacda9bb·시뮬 21,855B 8877e166·pa35 D안 추가, 주의: 10:xx·18:2x 자리표시자. 도킹1 T-365 미이행(beat 12-27 18:54:15만·ack 09:57·커밋 0; 예약 meta 15:01 KST·12-29 10:06 루틴·draft·카드 실물 확인). mailfeed 8건(12:08 — 신규 8통 중 정산·청구 2통 KB국민카드 01월 명세서 11:19·Microsoft 클라우드 플레이 시간 50시간 KRW 13,000 11:39, 보안·승인·반려·심사 0). 열린 결재 25건(변동 0·유료 0·오늘 마감 wonback-edge·pa32·12-30 pa34). R-2026-12-28-1600 발행(T-369~T-372 + 이월 T-365·T-367)."
+  },
   {
    "id": "rp138",
    "title": "12-27 18:30 검수 — 시작 4/4·완료 3/4·미이행 1(도킹1 T-361)·무응답 0·401 0·실물 18건(통과 14·주의 3·미이행 1)·지시 4건(T-365~T-368)",

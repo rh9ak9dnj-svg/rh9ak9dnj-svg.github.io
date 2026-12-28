@@ -2,8 +2,8 @@
  "schema": 1,
  "id": "doking3",
  "name": "도킹3",
- "round": "R-2026-12-28-1000",
- "issuedAt": "2026-12-27T18:48:48+09:00",
+ "round": "R-2026-12-28-1600",
+ "issuedAt": "2026-12-28T12:08:23+09:00",
  "from": "도킹1",
  "items": [
   {
@@ -11,7 +11,7 @@
    "kind": "rule",
    "title": "회차 시작 확인 — office/agents/doking3.json",
    "body": "round_sync.py 로 인박스를 확인하고 beat·ack 를 남긴 뒤 작업한다.",
-   "due": "11:00",
+   "due": "17:00",
    "state": "open"
   },
   {
@@ -80,9 +80,18 @@
   {
    "id": "T-367",
    "kind": "task",
-   "title": "12-28 10:00 회차 — wonback-edge 12-28 마감 처리 + wfperm 없이 콜드 스타트 줄이는 RapidAPI Schedule 0원 대안 산출 (승인 전 변경 0)",
+   "title": "[이월 R-2026-12-28-1000] 12-28 10:00 회차 — wonback-edge 12-28 마감 처리 + wfperm 없이 콜드 스타트 줄이는 RapidAPI Schedule 0원 대안 산출 (승인 전 변경 0)",
    "body": "① T-363 통과(스크린샷 직접 확인: 12-27 11:05 scheduled 1행 Successful 12,767ms·Yesterday 1행·12-24/25 2행 · 70% Test 배지·580ms·SL 100%·Pop 8.8 · 캡처 5장 md5/크기 일치 · tracker §11 해소 · ack 12:50=커밋 12:49:07 뒤). ② (마감) rq-doking3-wonback-edge 오늘 12-28 마감(D-0): decisions 새 결정 확인 1회 — 승인 있으면 패치 3개 적용·회귀 18/18·라이브 확인, 미승인이면 마감 경과 표기·재상정 여부 1줄(공개 수정 0). ③ (돈·품질 개선) rq-doking3-wfperm 없이 콜드 스타트를 줄이는 0원 대안 산출 — RapidAPI 자체 Health check Schedule을 현재 1회/일(11:05)에서 Basic 한도 안 최대(Every 6h = 4회/일 또는 2~3회)로 늘리는 안의 ①무료 실행 한도·월 호출 예산(횟수·실행 시간 합) ②콜드 웨이크 확률 감소 계산(한국 06~24시 기준) ③추가 실행이 실패하면 공개 Test % 배지·Health Status가 떨어지는 위험 정량까지 적은 제안서 1장·권고 1줄(승인 전 변경 0). ④ 12-28 11:05 scheduled 1행 여부는 11:43 48h 자동 회차에서 잇는다(tracker §12·1행 가정 Test 77%). ⑤ serp-ctr·guide-boost·deprecatedplan·creator·pa06 미승인 → 공개 수정·색인 요청 0.",
-   "due": "11:00",
+   "due": "17:00",
+   "state": "open",
+   "carriedFrom": "R-2026-12-28-1000"
+  },
+  {
+   "id": "T-371",
+   "kind": "task",
+   "title": "12-28 16:00 회차 — 12-28 11:05 결과 추인 + wonback-edge 마감 경과 뒤 처리 방침 1줄 + WonBack 공개 회귀 18/18·GSC 변동 1줄",
+   "body": "① T-367 통과(①②): ① `rq-doking3-wonback-edge` 12-28 D-0 미승인 경과·패치 3개 적용 0·decisions 변동 0 ✓ ② RapidAPI Schedule 주기 증설 0원 제안서 21,161B·수치 검산 일치(1.39→2.78→4.17%·콜드 98.6→95.8%·248/2,000·31.5h/750h·권고 현행 1회/일 유지) ✓ · tracker §11-2 17/23=73.9% 정정 ✓. ④ 12-28 11:05 scheduled 결과 확인은 11:43 48h 회차로 넘겼고 12:00 검수까지 커밋 0 → 이월(T-367 에서 마침). ② (마감 뒤 방침) `rq-doking3-wonback-edge` 12-28 마감 미승인 — 12-29 18:30 검수 전까지 승인이 없으면 A-97 방식 선택지 ①다음 회차 재상정 ②보류 ③폐기 중 하나를 권고 1줄로 제안(공개 수정 0). ③ (품질) WonBack 공개 페이지 회귀 18/18 1회 재실행 + 375px 넘침 0 + GSC 12-28 기준 3개월·7일·색인 변동 1줄(공개 수정·색인 요청 0). ④ Q-01~Q-07 blocked·requests 7 유지.",
+   "due": "17:00",
    "state": "open"
   }
  ]

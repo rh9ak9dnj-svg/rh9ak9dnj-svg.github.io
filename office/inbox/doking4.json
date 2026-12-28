@@ -2,8 +2,8 @@
  "schema": 1,
  "id": "doking4",
  "name": "도킹4",
- "round": "R-2026-12-28-1000",
- "issuedAt": "2026-12-27T18:48:48+09:00",
+ "round": "R-2026-12-28-1600",
+ "issuedAt": "2026-12-28T12:08:23+09:00",
  "from": "도킹1",
  "items": [
   {
@@ -11,7 +11,7 @@
    "kind": "rule",
    "title": "회차 시작 확인 — office/agents/doking4.json",
    "body": "round_sync.py 로 인박스를 확인하고 beat·ack 를 남긴 뒤 작업한다.",
-   "due": "11:00",
+   "due": "17:00",
    "state": "open"
   },
   {
@@ -87,11 +87,11 @@
    "origin": "rq-doking4-pa35"
   },
   {
-   "id": "T-368",
+   "id": "T-372",
    "kind": "task",
-   "title": "12-28 10:00 회차 — (보안 즉시) 18:05 Amazon 캡처 4장 계정 표시 이름('Hello, ○○○○') 마스킹 재업로드 + k7-D 후보 + reprint_check ran_at 수정",
-   "body": "① T-364·48h 통과(보고서 16,532B md5 066bf1f6=Drive=저장소 · 증거 20건 md5 20/20 · 3호 Read sample·브레드크럼 Papercrafts 167h49m·$9.99·104쪽 육안 확인 · k7-C C10b WARN · pa33 167h49m 갱신 · keyword7 대안 3,049B a16ad204). ② (보안·즉시 — A-98 위반) 18:05 Amazon 캡처 4장(amazon_3ho_detail_top·amazon_4ho_detail·amazon_6ho_detail·amazon_7ho_detail_top_2026-12-27_1805.png) 상단 우측 'Hello, ○○○○' 계정 표시 이름(영문 이름)이 가림 없이 노출 — 12-26 10:00 같은 캡처는 검은 박스로 가려져 있었다(회귀). 4장 해당 영역 가림(또는 크롭) 후 repo·Drive 같은 파일명으로 재업로드·새 md5·delivered bytes 갱신, 마스킹 체크리스트에 '캡처 후 상단 계정 헤더 확인' 1줄 추가. ③ (돈·품질) k7-D 후보 — C의 C10b WARN(새 검색 축 0)을 피하면서 자동완성 문구와 맞는 키워드 1개(제목·부제에 없는 새 낱말 포함·50자 이내·예 maze activity book for kids ages 4-7 + 새 축 단어) Google 자동완성·web_search 대체 근거 1개, reprint_meta_check C10b PASS 확인 후 pa35 ask에 D안 1줄(승인 전 저장 0) → A(gift 새 축)·C(문구 일치·새 축 0)·D 선택지 3개. ④ (품질) reprint_check 산출물의 ran_at·generated_at이 후보 파일 12-25 18:20으로 고정 — 실제 실행 시각을 찍도록 1줄 수정 후 재실행(증거 md·json 실행 시각 = 12-27). ⑤ 종료 시각 18:22 vs 커밋 18:21·Drive mtime 18:21:23 1분 차 정정은 선택. pa07·pa29~pa35 blocked 유지·저장·Publish·발송 0.",
-   "due": "11:00",
+   "title": "12-28 16:00 회차 — T-368 후속: '10:xx'·'18:2x' 자리표시자 정리 + pa35 A/C/D 3안 비교표 1장 + A-98 헤더 자동 점검 1줄",
+   "body": "① T-368 통과(재마스킹 4장 md5 de8bc95f/5eeac87a/7dea5217/cbc57793·크롭 육안 4/4 검은 박스·Drive 4/4 · 보고서 15,729B eda1cba7 · 증거 9건 md5 9/9 · k7-D maze workbook for kids ages 4-7 31자 C10b PASS 후보 6/6 PASS · ran_at 10:05:07 · 48h 종료 18:21 16,603B bacda9bb·시뮬 21,855B 8877e166; 주의 1: 보고서 머리 `10:xx`·후보 JSON `18:2x`·`10:xx` 자리표시자). ② (정리) 보고서·후보 JSON 의 시각 자리표시자를 실제 시각으로 고쳐 Drive replace(0원·판정 무영향). ③ (돈) `pa35` 3안 — A `birthday gift for kids ages 4-7`(31자·gift 새 축) / C `maze activity book for kids ages 4-7`(36자·C10b WARN) / D `maze workbook for kids ages 4-7`(31자·C10b PASS·자동완성 1번 동일 문구) — 의 자동완성·경쟁 상품 수·새 축 유무를 3행 비교표 1장으로 정리해 ask 첫머리에 3줄 요약(승인 전 저장 0). ④ (보안) A-98 재발 방지 — 캡처 커밋 전 상단 우측 계정 헤더 영역이 검은 박스인지 확인하는 간단한 자동 검사(상단 크롭 검정 비율)를 notes.md 체크리스트·스크립트 1줄로 굳히고 오늘 캡처 4장에 시험해 PASS 확인. ⑤ pa07·pa29~pa35 blocked·KDP 저장·Publish·발송 0·requests 8/8.",
+   "due": "17:00",
    "state": "open"
   }
  ]
