@@ -1,0 +1,119 @@
+{
+ "at": "2026-12-28T12:22:54+09:00",
+ "width": 375,
+ "pages": [
+  {
+   "url": "https://rh9ak9dnj-svg.github.io/",
+   "status": 200,
+   "overflow": 0,
+   "scrollWidth": 375,
+   "clientWidth": 375,
+   "widest": "a.skip",
+   "widestPx": 999,
+   "pageErrors": 0
+  },
+  {
+   "url": "https://rh9ak9dnj-svg.github.io/climate-card.html",
+   "status": 200,
+   "overflow": 0,
+   "scrollWidth": 375,
+   "clientWidth": 375,
+   "widest": "a.skip",
+   "widestPx": 999,
+   "pageErrors": 0
+  },
+  {
+   "url": "https://rh9ak9dnj-svg.github.io/retainer-floor/",
+   "status": 200,
+   "overflow": 0,
+   "scrollWidth": 375,
+   "clientWidth": 375,
+   "widest": null,
+   "widestPx": 0,
+   "pageErrors": 0
+  },
+  {
+   "url": "https://rh9ak9dnj-svg.github.io/retainer-floor/guide/",
+   "status": 200,
+   "overflow": 0,
+   "scrollWidth": 375,
+   "clientWidth": 375,
+   "widest": null,
+   "widestPx": 0,
+   "pageErrors": 0
+  },
+  {
+   "url": "https://rh9ak9dnj-svg.github.io/about.html",
+   "status": 200,
+   "overflow": 0,
+   "scrollWidth": 375,
+   "clientWidth": 375,
+   "widest": "a.skip",
+   "widestPx": 999,
+   "pageErrors": 0
+  },
+  {
+   "url": "https://rh9ak9dnj-svg.github.io/privacy.html",
+   "status": 200,
+   "overflow": 0,
+   "scrollWidth": 375,
+   "clientWidth": 375,
+   "widest": "a.skip",
+   "widestPx": 999,
+   "pageErrors": 0
+  },
+  {
+   "url": "https://rh9ak9dnj-svg.github.io/terms.html",
+   "status": 200,
+   "overflow": 0,
+   "scrollWidth": 375,
+   "clientWidth": 375,
+   "widest": "a.skip",
+   "widestPx": 999,
+   "pageErrors": 0
+  },
+  {
+   "url": "https://rh9ak9dnj-svg.github.io/localeproof/privacy.html",
+   "status": 200,
+   "overflow": 0,
+   "scrollWidth": 375,
+   "clientWidth": 375,
+   "widest": null,
+   "widestPx": 0,
+   "pageErrors": 0
+  },
+  {
+   "url": "https://rh9ak9dnj-svg.github.io/layoutqa/",
+   "status": 200,
+   "overflow": 0,
+   "scrollWidth": 375,
+   "clientWidth": 375,
+   "widest": "table",
+   "widestPx": 15.8,
+   "pageErrors": 0
+  },
+  {
+   "url": "https://rh9ak9dnj-svg.github.io/layoutqa/privacy.html",
+   "status": 200,
+   "overflow": 0,
+   "scrollWidth": 375,
+   "clientWidth": 375,
+   "widest": null,
+   "widestPx": 0,
+   "pageErrors": 0
+  },
+  {
+   "url": "https://rh9ak9dnj-svg.github.io/layoutqa/terms.html",
+   "status": 200,
+   "overflow": 0,
+   "scrollWidth": 375,
+   "clientWidth": 375,
+   "widest": null,
+   "widestPx": 0,
+   "pageErrors": 0
+  }
+ ],
+ "bad": 0,
+ "total": 11,
+ "ok": true
+}

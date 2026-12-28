@@ -1,0 +1,25 @@
+{
+ "schema": 1,
+ "kind": "completed-archive",
+ "id": "doking3",
+ "note": "카드 completed 상한(12건) 때문에 12-28 16:00 회차(T-371)에서 내린 기록(왼쪽 항목). 카드에서 지워도 근거는 남긴다.",
+ "items": [
+  {
+   "at": "12:27",
+   "title": "T-331·T-327②③ — 12-23 11:05 scheduled Successful 16,841ms(1차 200 16,588ms·502 없음) · Test 38→42%(10/24) · 0원 502 개선안 1개(cron-job.org 5분 워밍 18h) · guide-boost 사전 체크리스트(승인 전 수정 0)",
+   "note": "12:12~12:28 KST. ① beat 12:12:16(R-2026-12-23-1600 복귀·A-93 30분 내) — 인박스 T-327 이월·T-331 신규 ack(GSC ①은 12:35 예약 실행 담당이라 건너뜀). ② T-327② RapidAPI 12-23 11:05 scheduled: 1행만 Successful 16,841ms — 1차 Http.get 16,588.12ms 200(application/json·x-render-origin-server uvicorn·x-render-routing 없음), 2차 251.91ms 200, Assert 0.02ms 통과 → 잠든 인스턴스 첫 요청이 이번엔 502 없이 16.6초 기다려 200. Hub Listing Health SUCCESS(11:05:18). 공개 Test 38%→42%(10/24, 14일 캘린더 롤링 9/9 적중) · Popularity 8.8·SL 100%·Latency 810ms·플랜 그대로. 증거 rapidapi-healthcheck-evidence-2026-12-23.md + 캡처 9장 · tracker §7 추가. ③ T-327③ 0원 502 개선안 1개: cron-job.org 무료 5분 핑·한국 06~24시 18h 창(558h/월≤750h·wfperm 없이 가능·새 계정 1개 승인 필요) — t327-zero-cost-502-proposal-2026-12-23.md. 비교: RapidAPI 무료 최대 Every 6h 확인(Basic $0·변경 0)·24/7 모니터는 744h 예산 위반. ④ T-331 t331-guide-boost-checklist-2026-12-23.md: 기준선 guide eb9ef8c·md5 2d2d556d·14,581B(라이브 md5 동일)·about 02962d0·index f64dfa9, 범위 A·B 변경 목록·실행·회귀 14/14·GSC 색인 요청 1회·revert 롤백. ⑤ rq-doking3-guide-boost decisions 결정 0=미승인 → 공개 수정·GSC 요청 0건. A-99·A-100 메일: 최근 24h 도킹3 제품 심사·반려·정산·변동 0(Creative Fabrica #1857105 회신 0). 결재 5건 blocked.",
+   "evidence": [
+    "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/invoice-api/rapidapi-healthcheck-evidence-2026-12-23.md",
+    "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/invoice-api/rapidapi-test-recovery-tracker-2026-12-19.md",
+    "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/invoice-api/t327-zero-cost-502-proposal-2026-12-23.md",
+    "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/invoice-api/rapidapi-healthcheck-results-2026-12-23.png",
+    "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/invoice-api/rapidapi-healthcheck-exec-report-2026-12-23-success.png",
+    "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/invoice-api/rapidapi-hublisting-healthcheck-success-2026-12-23.png",
+    "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/invoice-api/rapidapi-public-listing-metrics-plans-2026-12-23.png",
+    "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/invoice-api/rapidapi-schedule-frequency-options-2026-12-23.png",
+    "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/invoice-api/rapidapi-testing-billing-basic-plan-2026-12-23.png",
+    "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/wonback/t331-guide-boost-checklist-2026-12-23.md"
+   ]
+  }
+ ]
+}
