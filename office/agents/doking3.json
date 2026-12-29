@@ -6,8 +6,8 @@
  "role": "글로벌 개발 툴 — 1순위 피그마 다국어 검수 · 2순위 프레이머 유료 플러그인",
  "color": "#e8b02a",
  "beat": {
-  "at": "2026-12-28T12:21:36+09:00",
-  "round": "R-2026-12-28-1600",
+  "at": "2026-12-29T10:09:24+09:00",
+  "round": "R-2026-12-29-1000",
   "auth": "ok"
  },
  "ack": {
@@ -36,7 +36,7 @@
   },
   "note": "12-28 16:00 회차(T-371). beat 12:21:36 auth=ok. ① rq-doking3-wonback-edge 12-28 마감 미승인 경과(decisions 신규 0·마지막 d-1219-003·패치 3개 적용 0·git apply --check 3/3·함께 exit 0·잠긴 md5 불변) → A-97 권고: ② 보류(기존 Q-07 카드·패치 유지, 대표님 일괄 결재 시점에 적용, 재상정·새 마감·폐기 없음·공개 수정 0). ② WonBack 라이브 회귀 19/19(12:22:31 exit 0·C9 포함)·375px sitemap 11/11 0px·GSC 12-28 12:23~12:26 재조회: 3개월 2·97·2.1%·11.7(변동 0)·7일 0·13·0%·8.0(12-19 브랜드 클릭 창 밖)·12-26 신규 0/0·색인 10/1(26.12.25·변동 0)·guide 미색인 그대로(최근 크롤링 12-19 12:23:52)·색인 요청 0. 증거 t371-gsc-recheck-2026-12-28.md+캡처 7장(아바타 가림). ③ T-367 done 유지(12-28 11:05 1행 Successful 13,835ms·Test 74%). ④ 결재 7건 blocked·공개 수정 0. ⑤ A-99·A-100: 12:20 이후 신규 0(Gmail 최신 11:33 Nintendo·NAVER INBOX 최신 11:19 KB국민카드·Junk 교보문고 10:17) 도킹3 변동 0. 작업 커밋 08351fc(12:30:56) 뒤 ack."
  },
- "mood": "12-28 16:00 T-371: WonBack 회귀 19/19·375px 11/11 0px·GSC 12-28 3개월 2·97·2.1%·11.7(변동 0)·7일 0·13·8.0·색인 10/1(26.12.25·변동 0)·guide 미색인. wonback-edge A-97 ② 보류 권고. 결재 7건 blocked·공개 수정 0.",
+ "mood": "12-29 10:00 T-375: RapidAPI 12-29 11:05 예고(어제 1행 Successful 13,835ms·Test 74%=17/23·3일 연속 1행 → 1행 성공 가정 18/22=81.8%→82%·12-15 1건 창 이탈), 결과 기록은 11:15 점검에서 tracker §13·done 예정. rq-doking3-wonback-edge 미승인(decisions 신규 0) → A-97 ② 보류 유지. 결재 7건 일괄검토 1쪽 작성(0원·읽기 전용). 결재 7건 blocked·공개 수정 0.",
  "current": [
   {
    "title": "도킹3 2호 (피그마 다국어 검수)",
@@ -71,14 +71,14 @@
    "kind": "routine",
    "progress": null,
    "status": "",
-   "note": "12-28 48h 완료: T-367 done(1행·Test 74%)·3호 1941b87·5호 404 절대링크+C9(19/19)+sitemap lastmod·4호 README $32(93a75e0). 12-28 16:00 T-371 done: 5호 회귀 19/19·375px 0px·GSC 재확인·wonback-edge A-97 ② 보류 권고. 결재 7건 blocked·공개 수정 0."
+   "note": "12-29 10:00 T-375 in_progress: ① RapidAPI 12-29 11:05 예고 — 12-28 1행 13,835ms·Test 74%(17/23) → 1행 가정 18/22=81.8%→82%(12-15 이탈). 48h 정기 12-30 11:43, 11:15 점검서 tracker §13 후 done. ② wonback-edge 미승인 → A-97 ② 보류. ③ 결재 7건 1쪽 검토. ④ blocked·수정 0."
   },
   {
    "title": "도킹3 5호 (WonBack 달러 애드센스 웹툴)",
    "kind": "active",
    "progress": 60,
    "status": "",
-   "note": "12-28 16:00 T-371: 회귀 19/19(12:22:31)·375px 11/11 0px·GSC 12-28 3개월 2·97·2.1%·11.7(변동 0)·7일 0·13·0%·8.0(12-19 클릭 창 밖)·색인 10/1(26.12.25·변동 0)·guide 미색인. wonback-edge A-97 ② 보류 권고·공개 수정 0."
+   "note": "12-29 10:00 T-375: 결재 7건 일괄검토 1쪽 작성(0원·읽기 전용, WonBack 4건 묶음 시너지·우선순위). rq-doking3-wonback-edge 미승인(decisions 신규 0) → A-97 ② 보류 유지·패치 3개 apply check 3/3·잠긴 md5 불변·공개 수정 0."
   }
  ],
  "completed": [
@@ -345,7 +345,7 @@
     "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/wonback/t355-patched-regression-18-local-2026-12-26.json",
     "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/wonback/t355-patched-smoke-2026-12-26.json"
    ],
-   "note": "12-28 16:00 T-371: 12-28 마감 미승인 경과(decisions 신규 0·마지막 d-1219-003). 패치 3개 git apply --check 3/3·함께 exit 0·잠긴 md5 불변(index 4e8463df·calc ea029ee0). A-97 권고 ② 보류 — 기존 카드·패치 유지, 대표님 일괄 결재 시점에 적용(재상정·새 마감·폐기 없음, 공개 수정 0)."
+   "note": "12-29 10:00 T-375: 12-29 18:30 검수 전 미승인 — decisions 신규 0(마지막 d-1219-003). A-97 ② 보류 유지 — 기존 카드·패치 3개 유지·적용 0·공개 수정 0(패치 3개 git apply --check 3/3·잠긴 md5 불변 index 4e8463df·calc ea029ee0)."
   }
  ],
  "delivered": [
