@@ -1,0 +1,26 @@
+{
+ "schema": 1,
+ "kind": "completed-archive",
+ "id": "doking3",
+ "note": "카드 completed 상한(12건) 때문에 12-29 16:00 회차(T-379)에서 내린 기록(왼쪽 항목). 카드에서 지워도 근거는 남긴다.",
+ "items": [
+  {
+   "at": "10:47",
+   "title": "T-335 ①③④ (11:05 RapidAPI 는 11:15 후속) — 라이브 회귀 14/14(12-24 10:07) · GSC 12-24 재조회(12-22 반영 0/0·3개월 2·89·2.2%·12위·색인 6/1·guide 미색인) · 승인 시 실행 최종본(guide-boost·deprecatedplan·cron) · 미승인 수정 0",
+   "note": "① 10:07:48 KST 라이브 회귀 14/14(exit 0) — dd51ede·1ab057d 뒤, climate-card md5 09dac626·retainer-floor 8b52bcc2·guide 2d2d556d 모두 라이브=HEAD. ② GSC 10:10~10:18, 속성 /u/1, 최종 업데이트 3시간 전·범위 11-26~12-22(12-22 반영·12-23 미반영), 3개월 2·89·2.2%·12위, 7일 1·6·16.7%·7.5(12-22 0/0·12-21 0/1·12-20 0/4·12-19 1/1), 검색어 합 24 그대로, 페이지 / 1·87 about 1·2. 12-19 재크롤 뒤 4일 6노출·1클릭(브랜드) → 이탈 아님·회복 보류. 색인 보고서 26.12.18 6/1 그대로(12-20 요청 4건 미반영=10/11 아님), guide 미등록·크롤링됨-미색인·최근 크롤링 12-19 12:23:52. 색인 요청 0. ③④ 최종본: guide-boost 전/후 문구(desc 185→149자·FAQ 5문항 원문·링크 9→3·CTA 2→1·dateModified 3곳)·about 링크 2·홈 lede·제휴 블록 이동·배포/검증/롤백 / deprecatedplan 전/후 첫 문단 + Studio 실측(Deprecated 는 편집 항목 없음 — 구독 1명=본인 계정이 옛 BASIC 플랜, 전환 순서) / cron-job.org 5분·06~24 KST·558h/750h·0원·계정 1개 순서. ⑤ 결재 5건 blocked. 메일 24h 도킹3 변동 0(CF #1857105 회신 0).",
+   "evidence": [
+    "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/wonback/t335-gsc-recheck-2026-12-24.md",
+    "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/wonback/t335-approved-execution-pack-2026-12-24.md",
+    "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/invoice-api/t335-deprecatedplan-final-2026-12-24.md",
+    "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/wonback/regression-14-live-2026-12-24.log",
+    "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/wonback/gsc-performance-3m-2026-12-24.png",
+    "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/wonback/gsc-performance-7d-2026-12-24.png",
+    "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/wonback/gsc-performance-7d-daily-2026-12-24.png",
+    "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/wonback/gsc-performance-3m-pages-2026-12-24.png",
+    "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/wonback/gsc-pages-2026-12-24.png",
+    "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/wonback/gsc-guide-inspect-2026-12-24.png",
+    "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/invoice-api/rapidapi-monetize-public-plans-2026-12-24.png"
+   ]
+  }
+ ]
+}

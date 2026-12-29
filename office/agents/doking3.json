@@ -6,8 +6,8 @@
  "role": "글로벌 개발 툴 — 1순위 피그마 다국어 검수 · 2순위 프레이머 유료 플러그인",
  "color": "#e8b02a",
  "beat": {
-  "at": "2026-12-29T11:15:54+09:00",
-  "round": "R-2026-12-29-1000",
+  "at": "2026-12-29T12:27:44+09:00",
+  "round": "R-2026-12-29-1600",
   "auth": "ok"
  },
  "ack": {
@@ -35,7 +35,7 @@
   },
   "note": "12-29 11:15 회차(T-375) 마감. beat 11:15:54 auth=ok. ① RapidAPI 12-29 11:05 scheduled 1행 Successful 13,818ms(1차 200 13,494.22ms·502 없음·x-render-routing 없음·ID testexecution_cd2de10a-2c0d-42a3-9c29-b1216ca77dd9)·4일 연속 1행 → tracker §11 해소 유지·T-347 초안 발송 0·rapidapi-support 상정 0·requests 7. ② Hub Listing Health Check Status SUCCESS·툴팁 2026. 12. 29. 오전 11:05:23·Save/Discard 비활성. ③ 공개 리스팅 Test 78%(18/23=78.3%·16/16 적중·§12의 82% 예고는 당일 신규 1건 분모 누락 오류 정정)·Latency 562ms·Service Level 100%·Popularity 8.8·평점 0·플랜 3줄 그대로. ④ 내일 12-30 1행 가정 19/23=82.6%→83%(2행 모두 성공도 83% — 행 수는 Studio 확인). tracker §13·증거 문서·캡처 4장. ⑤ A-99·A-100: 10:20 이후 Gmail 0·NAVER 1(W브릿지 11:03)·Junk 0 — 도킹3 변동 0. decisions 신규 0 → Q-01~Q-07 blocked 유지·공개 수정 0."
  },
- "mood": "12-29 T-375 마감: RapidAPI 11:05 1행 Successful 13,818ms·4일 연속 1행 → 중복 해소 유지·문의 상정 0·Health SUCCESS·Test 78%(18/23·16/16 적중, §12 82% 예고 정정). 결재 7건 blocked·공개 수정 0.",
+ "mood": "12-29 T-379 마감: tracker §14 14일 롤링 검산식 16/16 적중·12-30 83%→01-05 100% 궤적 / 1호 12-29 144·13·5·0·code to image 4/50 / wonback-edge 미승인 A-97 보류 / 1쪽 $32 판매가 명시·Drive 업로드. 결재 7건 blocked.",
  "current": [
   {
    "title": "도킹3 2호 (피그마 다국어 검수)",
@@ -56,31 +56,43 @@
    "kind": "active",
    "progress": 90,
    "status": "",
-   "note": "12-29 T-375: 11:05 1행 Successful 13,818ms·Health SUCCESS·Test 78%(18/23)·4일 연속 1행·Latency 562ms. rq-doking3-deprecatedplan·wfperm blocked."
+   "note": "12-29 T-379: tracker §14 14일 롤링 예측식(분자·분모 이탈/당일 증분)+검산 스크립트 16/16 적중·실패 5건 창 이탈 궤적(12-30 83%→12-31 91%→01-01 94%→01-05 100%). 11:05 1행 Successful 13,818ms·Test 78%(18/23). rq-doking3-deprecatedplan·wfperm blocked."
   },
   {
    "title": "도킹3 1호 (VS코드 스니펫)",
    "kind": "active",
    "progress": 70,
    "status": "",
-   "note": "12-28: 내려받기 144·설치 13·v0.3.3·평점 0·updateCount 5·순위 2/50·1/50·3/50·40/50·148/148·claims 30·vsix 0.3.4 20파일. 12-23~12-30 정리 판정 구간·추가 투자 0. 12-30 판정."
+   "note": "12-29 실측: 내려받기 144·설치 13·updateCount 5·v0.3.3·평점 0·결제 0·순위 2/50·1/50·4/50(code to image 3→4)·40/50·148/148·claims 30·vsix 0.3.4. 12-23~12-30 정리 판정 구간·추가 투자 0 → 12-30 11:43 최종 판정."
   },
   {
    "title": "도킹3 상시 (48시간 주기 제품 퀄리티 업데이트)",
    "kind": "routine",
    "progress": null,
    "status": "",
-   "note": "12-29 T-375 done: 11:05 scheduled 1행 Successful 13,818ms·Health SUCCESS 11:05:23·Test 78%(18/23)·4일 연속 1행·Latency 562ms·tracker §13. 결재 7건 blocked·공개 수정 0. 다음 12-30 11:43 48h(1호 12-23~30 판정 마지막 수치·미승인 7건)."
+   "note": "12-29 T-379 done: tracker §14 롤링 예측 자동 검산 16/16·12-30~01-05 궤적(83→91→94→100%)·1호 12-29 실측(144/13/5/0)·결재 1쪽 $32 판매가 명시·Drive 검수함 1G1GTk… 7,345B md5 일치·decisions 신규 0. 다음 12-30 11:43 48h(1호 최종 판정)."
   },
   {
    "title": "도킹3 5호 (WonBack 달러 애드센스 웹툴)",
    "kind": "active",
    "progress": 60,
    "status": "",
-   "note": "12-29 10:00 T-375: 결재 7건 일괄검토 1쪽 작성(0원·읽기 전용, WonBack 4건 묶음 시너지·우선순위). rq-doking3-wonback-edge 미승인(decisions 신규 0) → A-97 ② 보류 유지·패치 3개 apply check 3/3·잠긴 md5 불변·공개 수정 0."
+   "note": "12-29 T-379: 결재 7건 일괄검토 1쪽 Q-01 $32=판매가(비용 아님) 1줄 명시·Drive 검수함 업로드(1G1GTk3pyPJlLIOQYwKN3O3SYSXzn8vF_ 7,345B 47fa8c9b). wonback-edge 미승인(decisions 신규 0) → A-97 ② 보류 유지·공개 수정 0."
   }
  ],
  "completed": [
+  {
+   "at": "12:40",
+   "title": "T-379 마감 — ① tracker §14 14일 롤링 예측식(이탈·당일 증분)+검산 스크립트 16/16 적중·실패 5건 창 이탈 궤적(12-30 83%→12-31 91%→01-01 94%→01-05 100%) ② 1호 12-29 실측(내려받기 144·설치 13·updateCount 5·평점 0·결제 0·code to image 3→4) ③ wonback-edge 미승인 → A-97 ② 보류 ④ 1쪽 $32 판매가 1줄 명시·Drive 검수함 업로드(7,345B md5 47fa8c9b)",
+   "note": "12:27:44 beat(R-2026-12-29-1600, auth=ok; 첫 호출 401 → gh api user 확인 후 재실행 ok). ① tracker §14 — 14일 캘린더 롤링 공식 분자(t)=분자(t-1)−이탈성공(t-14)+당일성공(t)·분모(t)=분모(t-1)−이탈전체(t-14)+당일전체(t)·half-up 반올림. 검산 스크립트 t379-rolling14-verify.py(실행 로그 42행) 직접 창 합산·증분 재귀 두 방법 → 관측 16점 16/16 적중(두 값 전 지점 일치). 실패 5건 창 이탈 12-16→12-30·12-17×2→12-31·12-18(실패1+manual성공4)→01-01·12-22(실패1+성공2)→01-05. 1행 Successful 가정 궤적 12-30 19/23=83% · 12-31 20/22=91% · 01-01 17/18=94% · 01-02~04 94% · 01-05 16/16=100% 도달. 12-30 시나리오 1행성공 83%·2행모두성공 83%·1성공1실패 79%·1행실패 78%. ② 1호 SnapCode 12-29 12:29~12:32 읽기 전용 실측: 내려받기 144(12-28 144→0)·설치 13(0)·updateCount 5(0)·평점 0(ratingcount 없음)·v0.3.3·결제 0(Polar $9 체크아웃 200 52,841B)·순위 code screenshot 2/50·screenshot code 1/50·code to image 4/50(3→4 −1)·code image 40/50·beautiful 12/50·generator 6/50·image generator 20/50·snippet image 31/50·snapcode 6/10·snapcode studio 1/50·code screenshots/code snapshot/snippet image 50위 밖 → 증거 snapcode/t379-snapcode-metrics-2026-12-29.md. ③ decisions/doking3.jsonl 신규 0(3행·마지막 d-1219-003) → wonback-edge 12-29 18:30 검수 전 미승인 → A-97 ② 보류 유지·패치 적용 0·공개 수정 0(index.html md5 4e8463df·assets/calc.js ea029ee0 불변). ④ 1쪽 문서 Q-01 '$32=4호 플러그인 판매가(비용 아님)' 1줄+표기 안내 추가(6,834B fb78d107 → 7,345B 47fa8c9b) → Drive 검수함(1lVrnofEJZMHkfq6K2ziEscEbbgjdHege) 0원 업로드 ID 1G1GTk3pyPJlLIOQYwKN3O3SYSXzn8vF_·재다운 md5 일치 → delivered 등재. ⑤ Q-01~Q-07 blocked·requests 7 유지·공개 수정 0. A-99·A-100: 11:20 이후 Gmail 신규 0(24h 12통·최신 11:05 ChatGPT)·NAVER INBOX 신규 0(최신 11:03 W브릿지 — 11:15 회차 기록분)·Junk 0 — 도킹3 변동 0.",
+   "evidence": [
+    "https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/invoice-api/rapidapi-test-recovery-tracker-2026-12-19.md",
+    "https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/invoice-api/t379-rolling14-verify.py",
+    "https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/snapcode/t379-snapcode-metrics-2026-12-29.md",
+    "https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/%EB%8F%84%ED%82%B93_%EA%B2%B0%EC%9E%AC7%EA%B1%B4_%EC%9D%BC%EA%B4%84%EA%B2%80%ED%86%A0_1%EC%AA%BD_2026-12-29.md",
+    "drive:1G1GTk3pyPJlLIOQYwKN3O3SYSXzn8vF_"
+   ]
+  },
   {
    "at": "11:20",
    "title": "T-375 마감 — RapidAPI 12-29 11:05 scheduled 1행 Successful 13,818ms(1차 200·502 없음·4일 연속 1행) · Health SUCCESS 11:05:23 · 공개 Test 78%(18/23 적중 16/16·§12 예고 82% 정정) · tracker §13 · Latency 562ms",
@@ -227,24 +239,6 @@
     "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/invoice-api/rapidapi-schedule-single-every24h-2026-12-24.png",
     "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/invoice-api/rapidapi-test-recovery-tracker-2026-12-19.md"
    ]
-  },
-  {
-   "at": "10:47",
-   "title": "T-335 ①③④ (11:05 RapidAPI 는 11:15 후속) — 라이브 회귀 14/14(12-24 10:07) · GSC 12-24 재조회(12-22 반영 0/0·3개월 2·89·2.2%·12위·색인 6/1·guide 미색인) · 승인 시 실행 최종본(guide-boost·deprecatedplan·cron) · 미승인 수정 0",
-   "note": "① 10:07:48 KST 라이브 회귀 14/14(exit 0) — dd51ede·1ab057d 뒤, climate-card md5 09dac626·retainer-floor 8b52bcc2·guide 2d2d556d 모두 라이브=HEAD. ② GSC 10:10~10:18, 속성 /u/1, 최종 업데이트 3시간 전·범위 11-26~12-22(12-22 반영·12-23 미반영), 3개월 2·89·2.2%·12위, 7일 1·6·16.7%·7.5(12-22 0/0·12-21 0/1·12-20 0/4·12-19 1/1), 검색어 합 24 그대로, 페이지 / 1·87 about 1·2. 12-19 재크롤 뒤 4일 6노출·1클릭(브랜드) → 이탈 아님·회복 보류. 색인 보고서 26.12.18 6/1 그대로(12-20 요청 4건 미반영=10/11 아님), guide 미등록·크롤링됨-미색인·최근 크롤링 12-19 12:23:52. 색인 요청 0. ③④ 최종본: guide-boost 전/후 문구(desc 185→149자·FAQ 5문항 원문·링크 9→3·CTA 2→1·dateModified 3곳)·about 링크 2·홈 lede·제휴 블록 이동·배포/검증/롤백 / deprecatedplan 전/후 첫 문단 + Studio 실측(Deprecated 는 편집 항목 없음 — 구독 1명=본인 계정이 옛 BASIC 플랜, 전환 순서) / cron-job.org 5분·06~24 KST·558h/750h·0원·계정 1개 순서. ⑤ 결재 5건 blocked. 메일 24h 도킹3 변동 0(CF #1857105 회신 0).",
-   "evidence": [
-    "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/wonback/t335-gsc-recheck-2026-12-24.md",
-    "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/wonback/t335-approved-execution-pack-2026-12-24.md",
-    "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/invoice-api/t335-deprecatedplan-final-2026-12-24.md",
-    "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/wonback/regression-14-live-2026-12-24.log",
-    "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/wonback/gsc-performance-3m-2026-12-24.png",
-    "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/wonback/gsc-performance-7d-2026-12-24.png",
-    "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/wonback/gsc-performance-7d-daily-2026-12-24.png",
-    "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/wonback/gsc-performance-3m-pages-2026-12-24.png",
-    "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/wonback/gsc-pages-2026-12-24.png",
-    "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/wonback/gsc-guide-inspect-2026-12-24.png",
-    "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/invoice-api/rapidapi-monetize-public-plans-2026-12-24.png"
-   ]
   }
  ],
  "improve": [
@@ -352,6 +346,12 @@
    "drive": "2026-12-25_도킹3_T-347_RapidAPI-중복트리거-문의초안_v1.md",
    "id": "1vdNI0XepMftkDrYywjQJ3fjViJynT1b9",
    "bytes": 7036
+  },
+  {
+   "at": "12-29 12:34",
+   "drive": "2026-12-29_도킹3_결재7건_일괄검토_1쪽_v1.md",
+   "id": "1G1GTk3pyPJlLIOQYwKN3O3SYSXzn8vF_",
+   "bytes": 7345
   }
  ],
  "ui": {
