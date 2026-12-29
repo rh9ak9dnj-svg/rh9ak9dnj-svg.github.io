@@ -11,8 +11,8 @@
   "auth": "ok"
  },
  "ack": {
-  "round": "R-2026-12-28-1600",
-  "at": "12:31",
+  "round": "R-2026-12-29-1000",
+  "at": "10:14",
   "items": {
    "A-90": "done",
    "Q-01": "blocked",
@@ -22,19 +22,18 @@
    "Q-05": "blocked",
    "Q-06": "blocked",
    "Q-07": "blocked",
-   "T-367": "done",
-   "T-371": "done"
+   "T-375": "in_progress"
   },
   "blockedBy": {
-   "Q-01": "rq-doking3-creator 대표님 결재 대기(D+14)",
+   "Q-01": "rq-doking3-creator 대표님 결재 대기(D+15)",
    "Q-02": "rq-doking3-pa06 대표님(데스크톱 실기)",
-   "Q-03": "rq-doking3-wfperm App workflows 권한 1회(D+10)",
-   "Q-04": "rq-doking3-deprecatedplan 대표님 결재 대기(D+8)",
-   "Q-05": "rq-doking3-guide-boost 대표님 결재 대기(decisions 없음 — D+4·공개 수정 0)",
-   "Q-06": "rq-doking3-serp-ctr 대표님 결재 대기(D+2·최종 문안 확정·공개 수정 0)",
-   "Q-07": "rq-doking3-wonback-edge 대표님 결재 대기(12-28 마감 미승인 경과·decisions 신규 0·패치 3개 적용 0·A-97 ② 보류 권고 — 카드·패치 유지, 재상정·새 마감·폐기 없음)"
+   "Q-03": "rq-doking3-wfperm App workflows 권한 1회(D+11)",
+   "Q-04": "rq-doking3-deprecatedplan 대표님 결재 대기(D+9)",
+   "Q-05": "rq-doking3-guide-boost 대표님 결재 대기(decisions 없음 — D+5·공개 수정 0)",
+   "Q-06": "rq-doking3-serp-ctr 대표님 결재 대기(D+3·최종 문안 확정·공개 수정 0)",
+   "Q-07": "rq-doking3-wonback-edge 대표님 결재 대기(12-29 18:30 검수 전 미승인 — decisions 신규 0·패치 3개 적용 0·A-97 ② 보류 유지·공개 수정 0)"
   },
-  "note": "12-28 16:00 회차(T-371). beat 12:21:36 auth=ok. ① rq-doking3-wonback-edge 12-28 마감 미승인 경과(decisions 신규 0·마지막 d-1219-003·패치 3개 적용 0·git apply --check 3/3·함께 exit 0·잠긴 md5 불변) → A-97 권고: ② 보류(기존 Q-07 카드·패치 유지, 대표님 일괄 결재 시점에 적용, 재상정·새 마감·폐기 없음·공개 수정 0). ② WonBack 라이브 회귀 19/19(12:22:31 exit 0·C9 포함)·375px sitemap 11/11 0px·GSC 12-28 12:23~12:26 재조회: 3개월 2·97·2.1%·11.7(변동 0)·7일 0·13·0%·8.0(12-19 브랜드 클릭 창 밖)·12-26 신규 0/0·색인 10/1(26.12.25·변동 0)·guide 미색인 그대로(최근 크롤링 12-19 12:23:52)·색인 요청 0. 증거 t371-gsc-recheck-2026-12-28.md+캡처 7장(아바타 가림). ③ T-367 done 유지(12-28 11:05 1행 Successful 13,835ms·Test 74%). ④ 결재 7건 blocked·공개 수정 0. ⑤ A-99·A-100: 12:20 이후 신규 0(Gmail 최신 11:33 Nintendo·NAVER INBOX 최신 11:19 KB국민카드·Junk 교보문고 10:17) 도킹3 변동 0. 작업 커밋 08351fc(12:30:56) 뒤 ack."
+  "note": "12-29 10:00 회차(T-375). beat 10:09:24 auth=ok. ① RapidAPI 12-29 11:05 예고: 12-28 1행 Successful 13,835ms·Test 74%(17/23=73.9%·3일 연속 1행) → 1행 성공 가정 18/22=81.8%→배지 82%(14일 창 12-15 실패 1건 이탈 예상). 정기 48h 업데이트는 12-30 11:43이라 별도 11:15 일회성 점검에서 tracker §13 기록 후 T-375 done 마감. ② rq-doking3-wonback-edge: decisions 신규 0(마지막 d-1219-003) → 12-29 18:30 검수 전 미승인 → A-97 ② 보류 유지·공개 수정 0. ③ 도킹3_결재7건_일괄검토_1쪽_2026-12-29.md 작성(0원·읽기 전용 — Q-01~Q-07 각 1행 비용/기대효과/위험/소요 + WonBack 4건 묶음 시너지·우선순위). 패치 4종 git apply --check 통과·잠긴 md5 불변(index 4e8463df·calc ea029ee0). ④ Q-01~Q-07 blocked·requests 7·공개 수정 0. ⑤ A-99·A-100: 12-28 12:30 이후 Gmail 9통(광고 3·ChatGPT/OpenAI 3·Google Play 3)·NAVER 4통(엠브레인·Riot Games 개인정보·무신사 약관·무신사 개인정보) — 도킹3 심사·반려·정산 변동 0. 작업 커밋 495c777(10:13:53) 뒤 ack."
  },
  "mood": "12-29 10:00 T-375: RapidAPI 12-29 11:05 예고(어제 1행 Successful 13,835ms·Test 74%=17/23·3일 연속 1행 → 1행 성공 가정 18/22=81.8%→82%·12-15 1건 창 이탈), 결과 기록은 11:15 점검에서 tracker §13·done 예정. rq-doking3-wonback-edge 미승인(decisions 신규 0) → A-97 ② 보류 유지. 결재 7건 일괄검토 1쪽 작성(0원·읽기 전용). 결재 7건 blocked·공개 수정 0.",
  "current": [
