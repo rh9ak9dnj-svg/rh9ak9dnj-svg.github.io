@@ -1,0 +1,26 @@
+{
+ "at": "2026-12-29 10:02:23",
+ "body_len": 228,
+ "body_len_with_nl": 234,
+ "reply_len": 184,
+ "external_links_in_body": 0,
+ "reply_links": [
+  "https://litt.ly/dokingnote?utm_source=threads&utm_medium=social&utm_campaign=1229-static-spray&utm_content=1229-static-spray"
+ ],
+ "question_line": "",
+ "render": {
+  "vw": 375,
+  "scrollW": 375,
+  "scrollH": 1076,
+  "cardW": 375,
+  "cardH": 469,
+  "over": 0
+ },
+ "px375": {
+  "headline72": 25.0,
+  "body40": 13.9,
+  "box34": 11.8,
+  "label30": 10.4,
+  "source26": 9.0
+ }
+}
