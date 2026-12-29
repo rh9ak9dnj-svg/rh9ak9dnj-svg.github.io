@@ -47,7 +47,7 @@
 - **375px 렌더**(`render-375-v1.py`): scrollW 375 · 넘침 0 · 표 폭 305~351px · 내부 링크 4개 — `fix-08-preview375-fold.png`, `fix-03-preview375-fold.png`
 - 링크: energy.or.kr · gov.kr · bokjiro.go.kr · energyv.or.kr · law.go.kr(에너지법·지방세법·시행령·기본법) · wetax.go.kr · yd21.go.kr · 내부 링크 4개 전부 200 (12-29 10:20~10:25)
 
-## 5. 적용 방법 (도훈 님 로그인 1회 뒤)
+## 5. 적용 방법 (대표님 로그인 1회 뒤)
 
 1. 티스토리 → 해당 글 수정 → HTML 편집 모드에서 본문 전체를 `fix-08-inner.html` / `fix-03-inner.html` 로 교체(이미지는 에디터에서 `captures/` 파일을 업로드하면 `src`에 파일명이 들어가 있어 자동 교체됨) → 08은 제목도 새 제목으로 변경.
 2. 저장 후 공개 화면에서 문단·표·캡처 확인.
