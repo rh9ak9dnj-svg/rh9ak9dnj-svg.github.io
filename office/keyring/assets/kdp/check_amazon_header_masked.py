@@ -14,10 +14,14 @@
   python3 kdp-project/tools/check_amazon_header_masked.py <캡처.png> [<캡처.png> ...]
   python3 kdp-project/tools/check_amazon_header_masked.py --dir <폴더> --glob 'amazon_*.png'
   ... --min-ratio 0.99  --channel-max 15  --json out.json
+  ... --min-files 4   # 이 회차에 찍어야 할 캡처 수 — 하나라도 빠지면 exit 1 (2026-12-29 T-380 추기)
+
+  --min-files: glob 이 찾은 파일이 이 수보다 적으면 PASS 여도 실패(exit 1)로 끝낸다.
+  (예: 4권 캡처 회차에 3장만 남았는데 3/3 PASS 로 통과하던 빈틈을 막는다. 기본 1.)
 
 종료코드
-  0  전부 PASS
-  1  하나라도 FAIL · 파일 없음 · 사용법 오류
+  0  전부 PASS (그리고 파일 수 >= --min-files)
+  1  하나라도 FAIL · 파일 없음 · 파일 수 < --min-files · 사용법 오류
   2  PIL(Pillow) 없음
 """
 from __future__ import annotations
@@ -93,6 +97,8 @@ def main() -> int:
     ap.add_argument("--glob", default="amazon_*.png", help="--dir 안에서 찾을 파일 패턴 (기본 amazon_*.png)")
     ap.add_argument("--min-ratio", type=float, default=0.99, help="PASS 기준 검정 픽셀 비율 (기본 0.99)")
     ap.add_argument("--channel-max", type=int, default=15, help="검정으로 볼 RGB 상한 (기본 15)")
+    ap.add_argument("--min-files", type=int, default=1,
+                    help="기대하는 최소 캡처 수 — 이보다 적으면 실패(exit 1) (기본 1)")
     ap.add_argument("--json", dest="json_out", help="결과 JSON 저장 경로")
     args = ap.parse_args()
 
@@ -120,6 +126,10 @@ def main() -> int:
     if missing:
         sys.stderr.write("파일이 없습니다: " + ", ".join(missing) + "\n")
         return 1
+    if len(paths) < args.min_files:
+        sys.stderr.write("파일 수 부족: %d장 < 기대 최소 %d장 (--min-files) — 캡처가 빠졌습니다: %s\n"
+                         % (len(paths), args.min_files, ", ".join(os.path.basename(p) for p in paths)))
+        return 1
 
     try:
         import PIL  # noqa: F401
@@ -130,7 +140,7 @@ def main() -> int:
     now_kst = datetime.now(timezone(timedelta(hours=9))).isoformat(timespec="seconds")
     print(f"Amazon 상세 캡처 계정 헤더 가림 자동 점검 (A-98 · T-372 ④) — 실행 시각: {now_kst}")
     print(f"영역: x 1588~1714 · y 10~50 (1920px 폭 기준, 다른 폭은 너비 비율 환산) · "
-          f"기준: RGB 각 <= {args.channel_max} 인 픽셀 비율 >= {args.min_ratio:.0%} 이면 PASS")
+          f"기준: RGB 각 <= {args.channel_max} 인 픽셀 비율 >= {args.min_ratio:.0%} 이면 PASS · 최소 파일 수 {args.min_files}")
     results = []
     for p in paths:
         r = check_file(p, args.min_ratio, args.channel_max)
@@ -140,15 +150,15 @@ def main() -> int:
               f"region x{x0}-{x1} y{y0}-{y1}  black {r['dark']}/{r['pixels']} = {r['ratio']*100:.2f}%  md5 {r['md5']}")
     passed = sum(1 for r in results if r["verdict"] == "PASS")
     total_n = len(results)
-    ok = passed == total_n
-    print(f"결과: {passed}/{total_n} PASS (exit {0 if ok else 1})")
+    ok = passed == total_n and total_n >= args.min_files
+    print(f"결과: {passed}/{total_n} PASS (최소 파일 수 {args.min_files} · exit {0 if ok else 1})")
 
     if args.json_out:
         with open(args.json_out, "w", encoding="utf-8") as f:
             json.dump({
                 "ran_at": now_kst,
                 "rule": {"box_ref_1920": list(BOX_REF), "min_ratio": args.min_ratio,
-                         "channel_max": args.channel_max},
+                         "channel_max": args.channel_max, "min_files": args.min_files},
                 "summary": {"total": total_n, "pass": passed, "fail": total_n - passed},
                 "results": results,
             }, f, ensure_ascii=False, indent=1)

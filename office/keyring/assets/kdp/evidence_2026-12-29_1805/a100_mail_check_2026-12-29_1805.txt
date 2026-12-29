@@ -1,0 +1,44 @@
+A-100 메일 간이 확인 기록 — 2026-12-29 18:13~18:15 KST (도킹4 · 12-29 48h 회차 T-380)
+기준: 2026-12-29 12:29 KST(오늘 12:27~12:29 T-380 A-100 확인 끝) 이후 신규 플랫폼 회신 0 여부. 읽기 전용(발송 0).
+
+방법:
+  gog --readonly gmail messages search "newer_than:1d" --max 25 → 10통 · has_more=false
+  gog --readonly gmail messages search "newer_than:2d (amazon OR kdp OR creativefabrica OR etsy OR ogq OR photomon OR payoneer OR rapidapi OR adsense OR stripe)" --max 20 → 0통
+  gog --readonly gmail messages search "newer_than:2d (Doking Press OR KDP OR Kindle Direct Publishing)" --max 20 → 0통
+  gog --readonly gmail messages search "newer_than:3d (Etsy OR etsy)" --max 10 → 0통
+  gog --readonly gmail thread get 1a2729aa20b718ee --sanitize-content → 4통
+  gog --readonly gmail drafts get r4676240120882769205 → labelIds ["DRAFT"]
+  naver-mail search --folder INBOX --since 2026-12-29 --limit 50 → 11통
+  naver-mail search --folder INBOX --since 2026-12-01 --subject etsy --limit 10 → 0통
+  naver-mail search --folder INBOX --since 2026-12-29 --subject kdp --limit 10 → 0통
+
+결과: 12-29 12:29 이후 신규 플랫폼(KDP·Creative Fabrica·Etsy·OGQ·포토몬·Payoneer·RapidAPI·AdSense·Stripe) 회신 **0통**. 발신 주소·계정 식별자·수신자 실명 미기재(A-98).
+
+Gmail newer_than:1d 10통 (12-29 12:29 이후 신규 = ①):
+| # | 시각(KST) | 발신 표시 | 제목 | 분류 |
+| --- | --- | --- | --- | --- |
+| 1 | 12-29 16:29 | AliExpress | 고객님의 소중한 의견을 들려 주세요! | 업데이트 · 비플랫폼 (신규) |
+| 2 | 12-29 11:05 | ChatGPT | ChatGPT로 일상을 더 편리하게 만드는 방법 | 업데이트 · 비플랫폼 (12:27 기록분) |
+| 3 | 12-29 10:52 | Notion Team | 새 기기로 계정에 로그인했습니다. | 업데이트 · 비플랫폼 (12:27 기록분) |
+| 4 | 12-29 10:52 | Notion Team | 새 기기로 계정에 로그인했습니다. | 업데이트 · 비플랫폼 (12:27 기록분) |
+| 5 | 12-28 21:42 | Google Play | Google One 정기 결제가 취소됩니다 | 업데이트 · 비플랫폼 (전 회차 기록분) |
+| 6 | 12-28 21:39 | Google Play | Google Play 주문 영수증(2026. 12. 28.) | 업데이트 · 비플랫폼 (전 회차 기록분) |
+| 7 | 12-28 21:39 | Google Play | Google Play 환불이 승인됨 | 업데이트 · 비플랫폼 (전 회차 기록분) |
+| 8 | 12-28 20:53 | OpenAI | ChatGPT - 플랜이 갱신되지 않습니다 | 업데이트 · 비플랫폼 (전 회차 기록분) |
+| 9 | 12-28 20:49 | ChatGPT | 워크스페이스 설정하기 | 업데이트 · 비플랫폼 (전 회차 기록분) |
+| 10 | 12-28 20:49 | OpenAI | ChatGPT - 새로 이용하시는 플랜 | 업데이트 · 비플랫폼 (전 회차 기록분) |
+
+- Gmail 플랫폼 업무 메일 필터 0통 · Gmail `Doking Press OR KDP OR Kindle Direct Publishing` 0통 · Gmail `Etsy OR etsy` 0통.
+- CF 스레드 1a2729aa20b718ee 4통 그대로 — 12-17 19:56 PST SENT · 12-18 03:58 UTC 지원팀 접수 · 12-18 04:11 UTC 지원팀 회신 · 12-21 01:15 PST DRAFT. 새 답장 0 (마지막 실제 지원팀 회신 12-18 13:11 KST).
+- CF 초안 r4676240120882769205 **DRAFT 유지 · 발송 0** (message id 1a297e2580b858b4 · labelIds ["DRAFT"]).
+- NAVER INBOX(12-29) 11통 — 12:29 이후 신규 6통(전부 비플랫폼):
+  ① 17:20:48 한국정보통신 KICC 「쿠팡(주) [신용카드]결제 내역」 — 비플랫폼 (신규)
+  ② 17:20:53 쿠팡 「주문하신 내역을 확인해주세요」 — 비플랫폼 (신규)
+  ③ 15:40:23 엠브레인 「소비자 조사 참여 안내」 — 비플랫폼 (신규)
+  ④ 14:41:30 KST(05:41 UTC) 쿠팡 「주문하신 내역을 확인해주세요」 — 비플랫폼 (신규)
+  ⑤ 14:41:29 NHN KCP 「쿠팡(주) 결제 내역」 — 비플랫폼 (신규)
+  ⑥ 13:36:19 KST(04:36 UTC) 아하 「아지트 베리몰 오픈·베리 이관 안내」 — 비플랫폼 (신규)
+  ⑦ 11:03:50 W브릿지 — 비플랫폼 (12:27 기록분) ⑧ 10:19:44 네이버 커머스 ID — 비플랫폼 (12:27 기록분)
+  ⑨ 06:11:07 무신사 — 비플랫폼 (전 회차 기록분) ⑩ 03:03 Riot Games — 비플랫폼 (전 회차 기록분) ⑪ 02:17:01 무신사 — 비플랫폼 (전 회차 기록분)
+- NAVER etsy 0통 · NAVER kdp 0통 — 플랫폼 업무 메일 0통.
+- Etsy 샵 개설 변동 0 — Gmail `Etsy OR etsy` 0통 · NAVER etsy 0통 · 12-19 18:10 이후 10일째 새 메일 0. 계정 생성·제출·결제 0.

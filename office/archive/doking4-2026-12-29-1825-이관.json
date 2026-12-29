@@ -1,0 +1,94 @@
+{
+ "schema": 1,
+ "kind": "agent-archive",
+ "agent": "doking4",
+ "movedAt": "2026-12-29T18:25:00+09:00",
+ "note": "12-29 18:05 48h 회차 갱신 때 completed 상한(12)을 넘은 1건과 delivered 교체로 밀려난 직전(12-29 12:34분) delivered 13건을 원문 그대로 옮겨 두었다. completed 1건, delivered 13건. 화면은 읽지 않는다.",
+ "completed": [
+  {
+   "at": "12-25 10:16",
+   "title": "12-25 T-344 — 공개 상세 재측정(3호·7호·1호·4호 통과·6호 checkpoint blocked) · L3 유기 8권 제목 문법·3호·7호 개정안(pa34) · T-340 시각 정정",
+   "note": "① 검색 0·상세만: 3호 10:01 통과($9.99·리뷰 0·BSR 없음·A+·104쪽·Papercrafts — Activity Books › General 111h39m 미반영) → 7호·1호·4호 통과 → 6호 10:06 checkpoint/continue('I am human') → 클릭·우회·재시도 0·blocked 1권. ② L3 유기 8권 제목 문법 표 + 3호 A안(178자·One-Sided·Preschool Workbook)·7호 A안(188자·Maze Activity Book) → rq-doking4-pa34(0원·due 12-30). ③ T-340 문서 머리 12:35/12:40 → 12:29 정정·Drive --replace(md5 일치). ④ A-100 신규 3통(광고)·플랫폼 0. ⑤ 저장·Publish·발송 0."
+  }
+ ],
+ "delivered": [
+  {
+   "at": "12-29 12:34",
+   "drive": "KDP_12-29_T380_Reports실측_결재확인_2026-12-29.md",
+   "bytes": 18637,
+   "id": "17K4XZgsjMVKoeBivlxsJTDqRpKYqw-a_"
+  },
+  {
+   "at": "12-29 12:34",
+   "drive": "kdp_dashboard_thismonth_2026-12-29_1600.png",
+   "bytes": 51771,
+   "id": "1d-dZfS_y5mWfdHmJ6pz2fNmy49NSUWZd"
+  },
+  {
+   "at": "12-29 12:34",
+   "drive": "kdp_dashboard_no_sales_2026-12-29_1600.png",
+   "bytes": 41165,
+   "id": "12Y5nMnoYmAv0l8q2sJ9Irgwo5_CI-mPd"
+  },
+  {
+   "at": "12-29 12:34",
+   "drive": "kdp_orders_last7days_2026-12-23_to_29_2026-12-29_1600.png",
+   "bytes": 55004,
+   "id": "1L6IzhcHmVaWr-l-jmxemLDfqiDHx4o_C"
+  },
+  {
+   "at": "12-29 12:34",
+   "drive": "kdp_orders_2026-12-01_to_29_2026-12-29_1600.png",
+   "bytes": 54466,
+   "id": "185Vpw5ZpR5aJv3RuJ85JQOyNzHMqNGOy"
+  },
+  {
+   "at": "12-29 12:34",
+   "drive": "kdp_orders_table_5books_0_2026-12-29_1600.png",
+   "bytes": 83514,
+   "id": "1AKD3guf7TJTU8-GqLL4wBnxLiLAIIx_-"
+  },
+  {
+   "at": "12-29 12:34",
+   "drive": "kdp_orders_2026-12-03_to_29_0_2026-12-29_1600.png",
+   "bytes": 54974,
+   "id": "16289GqIf08PiQFxZLS2Ufx1CeV17kqR2"
+  },
+  {
+   "at": "12-29 12:34",
+   "drive": "kdp_kenp_2026-12-01_to_29_0_2026-12-29_1600.png",
+   "bytes": 53093,
+   "id": "180AzjLP5km1vLIS_63rM-7lTIHeikexV"
+  },
+  {
+   "at": "12-29 12:34",
+   "drive": "kdp_mtd_paperback_0_2026-12-29_1600.png",
+   "bytes": 51239,
+   "id": "1FSP81PFdRLEnGV6eVrOk81Rxb8_vQOeB"
+  },
+  {
+   "at": "12-29 12:34",
+   "drive": "kdp_pmr_dec2026_0_2026-12-29_1600.png",
+   "bytes": 58761,
+   "id": "1g5RaLV9s_WTsgB8QX2dT02mdk7Zy5Zu_"
+  },
+  {
+   "at": "12-29 12:34",
+   "drive": "kdp_reports_measure_2026-12-29_1600.txt",
+   "bytes": 3846,
+   "id": "1tDxMYZXf01T-ME2lKQz9-XXTyXYp_Tdf"
+  },
+  {
+   "at": "12-29 12:34",
+   "drive": "a100_mail_check_2026-12-29_1600.txt",
+   "bytes": 4412,
+   "id": "1FHhUnoqTEH0DLzNHli-kIxYX-2_IGTIC"
+  },
+  {
+   "at": "12-29 12:34",
+   "drive": "t380_status_check_2026-12-29_1600.txt",
+   "bytes": 3057,
+   "id": "1k1Yihzm_gEbKrNjoo2SptYJYip5w8O_O"
+  }
+ ]
+}

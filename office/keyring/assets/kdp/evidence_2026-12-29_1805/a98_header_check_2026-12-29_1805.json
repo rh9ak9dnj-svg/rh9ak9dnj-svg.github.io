@@ -1,0 +1,85 @@
+{
+ "ran_at": "2026-12-29T18:19:37+09:00",
+ "rule": {
+  "box_ref_1920": [
+   1588,
+   10,
+   1714,
+   50
+  ],
+  "min_ratio": 0.99,
+  "channel_max": 15,
+  "min_files": 4
+ },
+ "summary": {
+  "total": 4,
+  "pass": 4,
+  "fail": 0
+ },
+ "results": [
+  {
+   "file": "amazon_3ho_detail_top_2026-12-29_1805.png",
+   "md5": "6f9e8ff94f4f9c1e6b01e510e32bac1e",
+   "width": 1920,
+   "height": 945,
+   "region": [
+    1588,
+    10,
+    1714,
+    50
+   ],
+   "pixels": 5040,
+   "dark": 5040,
+   "ratio": 1.0,
+   "verdict": "PASS"
+  },
+  {
+   "file": "amazon_4ho_detail_2026-12-29_1805.png",
+   "md5": "9c40c3590afa611963880525b8718c6b",
+   "width": 1920,
+   "height": 945,
+   "region": [
+    1588,
+    10,
+    1714,
+    50
+   ],
+   "pixels": 5040,
+   "dark": 5040,
+   "ratio": 1.0,
+   "verdict": "PASS"
+  },
+  {
+   "file": "amazon_6ho_detail_2026-12-29_1805.png",
+   "md5": "830e0429e76c256aea284a7cdfba4626",
+   "width": 1920,
+   "height": 945,
+   "region": [
+    1588,
+    10,
+    1714,
+    50
+   ],
+   "pixels": 5040,
+   "dark": 5040,
+   "ratio": 1.0,
+   "verdict": "PASS"
+  },
+  {
+   "file": "amazon_7ho_detail_top_2026-12-29_1805.png",
+   "md5": "ae833457a24c1d0e4ab2ace9272ec6e0",
+   "width": 1920,
+   "height": 945,
+   "region": [
+    1588,
+    10,
+    1714,
+    50
+   ],
+   "pixels": 5040,
+   "dark": 5040,
+   "ratio": 1.0,
+   "verdict": "PASS"
+  }
+ ]
+}

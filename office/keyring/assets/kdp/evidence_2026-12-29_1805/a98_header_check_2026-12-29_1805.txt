@@ -1,0 +1,30 @@
+A-98 상단 우측 계정 헤더 가림 자동 점검 — 2026-12-29 18:19 KST (도킹4 · 12-29 48h 회차 T-380 ①)
+대상: repo-doking4/office/keyring/assets/kdp/evidence_2026-12-29_1805 (amazon_*_detail*.png 4장 · 1920x945 · 캡처 18:07:09~18:09:36)
+스크립트: kdp-project/tools/check_amazon_header_masked.py (2026-12-29 --min-files 추가 · 저장소 사본 동일 md5)
+
+== ① 자동 점검 명령과 출력 (--min-files 4 · exit 0)
+$ python3 kdp-project/tools/check_amazon_header_masked.py --dir repo-doking4/office/keyring/assets/kdp/evidence_2026-12-29_1805 --glob 'amazon_*_detail*.png' --min-files 4 --json repo-doking4/office/keyring/assets/kdp/evidence_2026-12-29_1805/a98_header_check_2026-12-29_1805.json
+Amazon 상세 캡처 계정 헤더 가림 자동 점검 (A-98 · T-372 ④) — 실행 시각: 2026-12-29T18:19:37+09:00
+영역: x 1588~1714 · y 10~50 (1920px 폭 기준, 다른 폭은 너비 비율 환산) · 기준: RGB 각 <= 15 인 픽셀 비율 >= 99% 이면 PASS · 최소 파일 수 4
+PASS  amazon_3ho_detail_top_2026-12-29_1805.png  1920x945  region x1588-1714 y10-50  black 5040/5040 = 100.00%  md5 6f9e8ff94f4f9c1e6b01e510e32bac1e
+PASS  amazon_4ho_detail_2026-12-29_1805.png  1920x945  region x1588-1714 y10-50  black 5040/5040 = 100.00%  md5 9c40c3590afa611963880525b8718c6b
+PASS  amazon_6ho_detail_2026-12-29_1805.png  1920x945  region x1588-1714 y10-50  black 5040/5040 = 100.00%  md5 830e0429e76c256aea284a7cdfba4626
+PASS  amazon_7ho_detail_top_2026-12-29_1805.png  1920x945  region x1588-1714 y10-50  black 5040/5040 = 100.00%  md5 ae833457a24c1d0e4ab2ace9272ec6e0
+결과: 4/4 PASS (최소 파일 수 4 · exit 0)
+[exit code 0]
+
+== ② --min-files 음성 시험 (기대 5장 > 실제 4장 → exit 1)
+[exit code 1]
+파일 수 부족: 4장 < 기대 최소 5장 (--min-files) — 캡처가 빠졌습니다: amazon_3ho_detail_top_2026-12-29_1805.png, amazon_4ho_detail_2026-12-29_1805.png, amazon_6ho_detail_2026-12-29_1805.png, amazon_7ho_detail_top_2026-12-29_1805.png
+
+== ③ 가림 누락 음성 시험 (마스킹 전 원본 1장 → FAIL exit 1 · 검출력 유지)
+[exit code 1]
+영역: x 1588~1714 · y 10~50 (1920px 폭 기준, 다른 폭은 너비 비율 환산) · 기준: RGB 각 <= 15 인 픽셀 비율 >= 99% 이면 PASS · 최소 파일 수 1
+FAIL  amazon_4ho_detail_2026-12-29_1805-2026-12-29-180709.png  1920x945  region x1588-1714 y10-50  black 0/5040 = 0.00%  md5 2528d8bdb653ae115f42dd4911a41629
+결과: 0/1 PASS (최소 파일 수 1 · exit 1)
+
+== ④ 가림 처리·육안 확인
+- 원본 브라우저 캡처 4장 상단 우측에 'Hello, DOHOON / Account & Lists' 표시 → x 1588~1714 · y 10~50 (1920px 폭 기준)을 #000000 검은 박스로 덮음(Returns & Orders·EN·Cart 유지).
+- 저장: amazon_4ho_detail / amazon_6ho_detail / amazon_3ho_detail_top / amazon_7ho_detail_top (evidence_2026-12-29_1805).
+- 확대 크롭 4장 육안 확인(검은 박스 안 잔여 글자 0 · 박스 밖 Returns & Orders 정상) · 3호 상단 원본 전체 판독 확인.
+- A+ 캡처 amazon_3ho_aplus_2026-12-29_1805.png(399,352B · md5 b7194c9a0ae99a363d100b2ec4e522b6)는 스크롤 후 모듈 화면으로 상단 계정 헤더가 없다(가림 대상 없음).

@@ -1,0 +1,24 @@
+== 무결성 확인 2026-12-29 18:11~ KST (읽기 전용 · Amazon 검색 0)
+CF 포트폴리오 라이브 https://rh9ak9dnj-svg.github.io/cf-portfolio/index.html
+  - HTTP 200 · 30624B
+  - md5 c938a82906c9c6822d550f9713f675b1 (라이브) / c938a82906c9c6822d550f9713f675b1 (저장소)
+  - 'ending in 53' 횟수: 라이브 1 · 저장소 1
+CF ZIP 3종 (testzip)
+  - Scissor_Skills_KDP_Interior_47_SVG.zip                        2,680,715B md5 05453985 · 49항목 · testzip None
+  - Cut_and_Paste_KDP_Interior_106pages.zip                       1,208,985B md5 fbaf899c · 2항목 · testzip None
+  - Cut_and_Solve_Mazes_KDP_Interior_106pages.zip                   795,149B md5 a38b5cc2 · 2항목 · testzip None
+  - GeometricDigitalPaper_12SeamlessPatterns_12x12_300dpi_PNG.zip    678,666B md5 4ad01886 · 14항목 · testzip None
+  - GeometricDigitalPaper_24SeamlessPatterns_12x12_300dpi_PNG.zip  1,517,837B md5 479a8661 · 26항목 · testzip None
+  - etsy-listing-images-12.zip                                    2,806,680B md5 15554bf5 · 8항목 · testzip None
+  - etsy-listing-images-24.zip                                    3,245,097B md5 3e4ed732 · 9항목 · testzip None
+기본 Live PDF 불변 (오늘 회차 빌드 0)
+/usr/local/lib/python3.12/site-packages/fitz/__init__.py:17: FutureWarning: The `fitz` API is deprecated and will be removed in future. Use `import pymupdf` instead.
+  warnings.warn(
+  - kdp-project/scissor-skills/build/interior.pdf  104쪽 494,561B md5 9eb58f54e31446e4b8bef3879e11c69b
+  - kdp-project/cut-and-paste/build/interior.pdf   106쪽 1,266,248B md5 d890acd35ac33b7af13fa446dcfc5dfe
+  - kdp-project/cut-solve-mazes/build/interior.pdf 106쪽 841,232B md5 96386a21ec0d87c18d6c6dfd2c06bc2e
+  - kdp-project/scissor-skills/build/cover.pdf     1쪽 70,890B md5 3fa1dfcbcf2a171b10e49427fda153b0
+  - kdp-project/cut-solve-mazes/build/cover.pdf    1쪽 88,519B md5 ca65bd6521024ea1c4f495d2b899de23
+OGQ 1호 (리뷰하는 볼찌 24종) — 12-27 16:31 KST 실측 유지(재접속 0)
+  - 판매중 0건 · 심사중 1건 · 심사반려 0건 · 판매중지 0건 · 화면 표기 '심사 등록일 2026년 12월 09일'
+  - 다음 재확인 2026-12-30 10:00 · 스크린샷 evidence_2026-12-27_1805/ogq_review_2026-12-27_1631.png
