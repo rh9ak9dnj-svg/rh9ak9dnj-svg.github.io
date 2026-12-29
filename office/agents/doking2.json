@@ -12,7 +12,7 @@
  },
  "ack": {
   "round": "R-2026-12-29-1000",
-  "at": "10:16",
+  "at": "10:18",
   "items": {
    "A-90": "done",
    "Q-01": "blocked",
@@ -87,9 +87,9 @@
  ],
  "completed": [
   {
-   "at": "12-29 10:16",
+   "at": "12-29 10:18",
    "title": "T-374 완료 — 크몽 1/4 등록 개수 기준 변경 Q-01 승인 요청 체크 3항목(12-31까지 등록+승인 요청해야 유지·#871594 포함되나 유지·하루 5개 1/5) · v1.4 재현 자료 6종 Drive 검수함 고정 6/6 md5 일치 · #871594 15영업일·문의초안 날짜 갱신 발송 0",
-   "note": "① 크몽 1/4 정책(메일 12-28 14:22 1a2bb19e26e72595·전문가센터 posts/829·830): 2027-01-04 시행, 등급별 등록 가능 서비스 수 NEW 3·LEVEL1 5·LEVEL2 15·LEVEL3 30·LEVEL4/MASTER 50(판매중+승인 대기 포함, 임시저장·판매중지·비승인·삭제 제외, 매월 1일 등급 산정, 하루 신규 승인 요청 5개, 시행일 전 판매중·승인요청 건은 초과해도 유지). 실측(10:08~10:12 읽기 전용 5쪽, browser_close): dashboard 내 등급 '-', my-grade '전문가님의 12월 등급 -'(누적 판매 0건·활성화 39일·만족도 0.0, 다음 등급 심사일 1월 1일→NEW 예상), my-gigs '등록한 서비스 38/100'·전체 38/판매전 0/판매중 38/비승인 0/판매중지 0·#871594 승인 대기 중 영업일 7일 이내. 판정: (a) 시행 전 신규 1건 가능하나 12-29~12-31 3영업일 안에 등록+승인 요청을 끝내야 유지(1-4 후엔 38>NEW 3으로 새 승인 요청 불가) (b) #871594는 등록 수에 포함되지만 Q4로 취소·중지 없이 정상 심사·승인 후 초과해도 판매 유지 (c) 하루 5개 한도는 1건이라 무관(1/5). 1쪽 문서 reports/2026-12-29_T-374_크몽1월4일정책_Q-01승인요청_체크_1쪽_도킹2.md(6,029B d1ef5fa3)→Drive 1kSsBJYCTlPukHc-Rh3fLbc6hAvF4p1Th. ② v1.4 재현 6종 Drive 검수함 0원 업로드·재다운 6/6 md5 일치: v1.4 후보 xlsx 1xOSpUKHNxRTPvmt_8-PPUZCyuKImkg64(56,770B 805ebebd)·fix_v14.py 1KO5sML5gfgze7ApiLc3w5I-bndisptbm(3,024B 3faea290)·compare_v13_v14.py 1iwimWro2TwejvtKtewxlPjJ3K_jQXmZk(4,053B af0362bf)+재현입력 result_v14.json 13Q5nqpx-u0GVO7f2llzvOfaDSdb4MCLY(2,600B 67280d61)·case_v14.xlsx 1mcr_rAxBxNkjz43zJag8XGSFf0sBUzoM(56,100B 820fb30d)·v1.3 원본 1r51r6Hs_5mvcpjk-wvNLC-uhPNSmy6JA(56,918B 6cf9201c). 재다운 v1.3으로 fix_v14.py 재실행→md5 805ebebd 동일·compare_v13_v14.py→변경 14셀(B14~B26 13+F22 1)·합계 600,000/60,000/280,000/23,000·S1/S3 동일·오류 0(3,462셀)·기대값 일치 True/True. ③ #871594 12-29 15영업일째(완료 14)·Gmail 2계정 심사메일 0(최신 12-28 14:22 정책 안내)·화면 승인 대기 중 유지·문의초안 work/t374/inquiry_draft_v1229.txt(1,116B 9f08f0a7, 날짜 한 문장만 갱신·발송 0). ④ Q-01~Q-08 blocked·requests 8/8·공개 수정/발송/결제 0·browser_evaluate 0. ⑤ 이 보고서 Drive 15Se8H0gIrabeMRNQdfYXgl7Ob6Yu00bh(23,382B md5 6a71b229337eb9775ccaed4bbd2fb49d, 재다운 일치)."
+   "note": "① 크몽 1/4 정책(메일 12-28 14:22 1a2bb19e26e72595·전문가센터 posts/829·830): 2027-01-04 시행, 등급별 등록 가능 서비스 수 NEW 3·LEVEL1 5·LEVEL2 15·LEVEL3 30·LEVEL4/MASTER 50(판매중+승인 대기 포함, 임시저장·판매중지·비승인·삭제 제외, 매월 1일 등급 산정, 하루 신규 승인 요청 5개, 시행일 전 판매중·승인요청 건은 초과해도 유지). 실측(10:08~10:12 읽기 전용 5쪽, browser_close): dashboard 내 등급 '-', my-grade '전문가님의 12월 등급 -'(누적 판매 0건·활성화 39일·만족도 0.0, 다음 등급 심사일 1월 1일→NEW 예상), my-gigs '등록한 서비스 38/100'·전체 38/판매전 0/판매중 38/비승인 0/판매중지 0·#871594 승인 대기 중 영업일 7일 이내. 판정: (a) 시행 전 신규 1건 가능하나 12-29~12-31 3영업일 안에 등록+승인 요청을 끝내야 유지(1-4 후엔 38>NEW 3으로 새 승인 요청 불가) (b) #871594는 등록 수에 포함되지만 Q4로 취소·중지 없이 정상 심사·승인 후 초과해도 판매 유지 (c) 하루 5개 한도는 1건이라 무관(1/5). 1쪽 문서 reports/2026-12-29_T-374_크몽1월4일정책_Q-01승인요청_체크_1쪽_도킹2.md(6,029B d1ef5fa3)→Drive 1kSsBJYCTlPukHc-Rh3fLbc6hAvF4p1Th. ② v1.4 재현 6종 Drive 검수함 0원 업로드·재다운 6/6 md5 일치: v1.4 후보 xlsx 1xOSpUKHNxRTPvmt_8-PPUZCyuKImkg64(56,770B 805ebebd)·fix_v14.py 1KO5sML5gfgze7ApiLc3w5I-bndisptbm(3,024B 3faea290)·compare_v13_v14.py 1iwimWro2TwejvtKtewxlPjJ3K_jQXmZk(4,053B af0362bf)+재현입력 result_v14.json 13Q5nqpx-u0GVO7f2llzvOfaDSdb4MCLY(2,600B 67280d61)·case_v14.xlsx 1mcr_rAxBxNkjz43zJag8XGSFf0sBUzoM(56,100B 820fb30d)·v1.3 원본 1r51r6Hs_5mvcpjk-wvNLC-uhPNSmy6JA(56,918B 6cf9201c). 재다운 v1.3으로 fix_v14.py 재실행→md5 805ebebd 동일·compare_v13_v14.py→변경 14셀(B14~B26 13+F22 1)·합계 600,000/60,000/280,000/23,000·S1/S3 동일·오류 0(3,462셀)·기대값 일치 True/True. ③ #871594 12-29 15영업일째(완료 14)·Gmail 2계정 심사메일 0(최신 12-28 14:22 정책 안내)·화면 승인 대기 중 유지·문의초안 work/t374/inquiry_draft_v1229.txt(1,116B 9f08f0a7, 날짜 한 문장만 갱신·발송 0). ④ Q-01~Q-08 blocked·requests 8/8·공개 수정/발송/결제 0·browser_evaluate 0. ⑤ 이 보고서 Drive 15Se8H0gIrabeMRNQdfYXgl7Ob6Yu00bh(23,811B md5 f18ce5fc433001a820b1979371fc8334, 재다운 일치)."
   },
   {
    "at": "12-28 17:45",
@@ -254,13 +254,13 @@
  ],
  "delivered": [
   {
-   "at": "12-29 10:16",
+   "at": "12-29 10:18",
    "drive": "2026-12-29_T-374_크몽1월4일정책_v1.4재현고정_871594_도킹2.md",
    "id": "15Se8H0gIrabeMRNQdfYXgl7Ob6Yu00bh",
-   "bytes": 23382
+   "bytes": 23811
   },
   {
-   "at": "12-29 10:16",
+   "at": "12-29 10:18",
    "drive": "2026-12-29_T-374_크몽1월4일정책_Q-01승인요청_체크_1쪽_도킹2.md",
    "id": "1kSsBJYCTlPukHc-Rh3fLbc6hAvF4p1Th",
    "bytes": 6029
