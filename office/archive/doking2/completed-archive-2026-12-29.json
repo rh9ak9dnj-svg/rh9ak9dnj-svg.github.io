@@ -1,0 +1,13 @@
+{
+ "schema": 1,
+ "kind": "completed-archive",
+ "id": "doking2",
+ "note": "카드 completed 상한(12건) 때문에 12-29 T-374 회차에서 내린 기록 1건. 카드에서 지워도 근거는 남긴다.",
+ "items": [
+  {
+   "at": "12-21 18:50",
+   "title": "T-317 완료 — 노션 7호 12-20 UTC 유입·키워드 개선안, 검로드 pa30 통합 결재 상정, 크티 453·가림 캡처 2장",
+   "note": "① 노션 7호 12-20 UTC 보기 5→6(+1)·다운로드 0(7호 보기 2→3·다운로드 0, STR 1), 'Freelancer Cash Flow OS' 3위/95 유지, 'freelancer invoice template' 첫 9건 미노출 원인 실측(상위 9건 중 무료 6건 + 제목 Invoice/Tracker/Ledger 직접 매칭 + 누적 평점, 7호는 복수형 Invoices·$17 신규) → 키워드 개선안 1개(부제/설명 첫 줄·태그에 'freelancer invoice template, invoice tracker' 보강, 공개 수정은 결재 후). ② 검로드 pa29(ZIP 4종 요약)+체크아웃 실측(KRW VAT 10% 별도·환불문구 미표시)을 통합한 새 0원 결재 rq-doking2-pa30 상정(저장 0). ③ 크티 30일 조회 452→453(+1, +1194.3%)·36호 9·post/3 2. ④ 가림 캡처 2장(notion-analytics-1220utc-masked-2026-12-21.png, gumroad-analytics-1221-masked-2026-12-21.png) repo 커밋. ⑤ 2호 waiting·Q-01~Q-07 blocked 유지"
+  }
+ ]
+}
