@@ -1,0 +1,36 @@
+KDP Reports 읽기 전용 실측 기록 — 2026-12-29 12:27~12:29 KST (도킹4 · T-380 ② · R-2026-12-29-1600)
+
+- 접속: browser_navigate https://kdpreports.amazon.com/ → https://kdpreports.amazon.com/dashboard 자동 이동·로드(로그인 세션 유지).
+  checkpoint 0 · 로그인 요구 0 · 차단 0 · dialog 0. 읽기 전용(화면 읽기·날짜/포맷 선택만, 저장·수정·다운로드 클릭 0). browser_close 완료(12:29 KST).
+- A-98: 캡처 9장 모두 머리글에 "Help · Your account" 링크만 노출 — 계정명·이메일·수신인 실명 0건(원본 크기 read_file 육안 확인). 마스킹 대상 0(검은 박스 불필요).
+
+[1] Dashboard — https://kdpreports.amazon.com/dashboard (캡처 12:27:17·12:27:25 KST)
+- This month 탭: Estimated royalties 🔒 잠금("To see today's estimated royalties, choose your settings." — 12-21과 동일, 설정 미선택)
+  · Orders 0 Processed orders · KENP 0 Pages
+- Last 30 days 차트(01 Dec–29 Dec, Orders 탭): Y축 0~5 눈금, 데이터 선 전부 0
+- Top-earning books(오늘): "You have no sales to report." / "We are unable to detect any sales activity for this time period."
+- Top royalty sources (December)·Top marketplaces (December): 🔒 잠금(Choose your settings)
+
+[2] Orders — https://kdpreports.amazon.com/orders · Orders Processed 탭 · All authors/All books/All marketplaces/All formats/All pricing/All distributions
+- 최근 7일 (Start 12/23/2026 – End 12/29/2026, 캡처 12:27:58): Units Processed 0 · All 5 books · Dec 23 - 29, 2026 → eBook 0 · Print 0 · Total 0 (차트 23 Dec~29 Dec 전부 0)
+- 최근 29~30일 (Start 12/01/2026 – End 12/29/2026, 대시보드 Last 30 days 차트와 같은 01 Dec–29 Dec 구간 · 캡처 12:27:35·12:27:40): Units Processed 0 · All 5 books · Dec 1 - 29, 2026
+  책별 표(5 Results):
+  1. Cut and Paste Activity Book for Kids Ages 3-5 … (6호·B0HV3MCJX5) — eBook 0 · Print 0 · Total Units 0
+  2. Cut and Solve Mazes for Kids Ages 4-7 … (7호·B0HVWBVF1F) — eBook 0 · Print 0 · Total Units 0
+  3. Kakuro Extra Large Print … (4호·B0HTZYS3YX) — eBook 0 · Print 0 · Total Units 0
+  4. Large Print Word Search for Seniors … (1호·B0HTZ7XBQY) — eBook 0 · Print 0 · Total Units 0
+  5. Scissor Skills Activity Book for Kids Ages 3-5 … (3호·B0HTZ9P3NM) — eBook 0 · Print 0 · Total Units 0
+- 전체 기간 (Start 12/03/2026 – End 12/29/2026, 캡처 12:29:17): Units Processed 0 · All 5 books · Dec 3 - 29, 2026 → eBook 0 · Print 0 · Total 0
+  (날짜 선택기에서 12/01·12/02는 선택 불가 — 최초 출간 12-03 이전 데이터 없음. 11/30 입력은 "This date is not available."로 미적용)
+
+[3] KENP — https://kdpreports.amazon.com/kenpc (캡처 12:28:11 KST)
+- 12/01/2026–12/29/2026 · All 5 books · All formats · All marketplaces: Pages 0 (차트 01 Dec–29 Dec 전부 0)
+
+[4] Month-to-Date — https://kdpreports.amazon.com/mtd (캡처 12:28:38 KST)
+- Choose a month: Current month · Select a format: Paperback · All Marketplaces: "You have no sales to report."
+
+[5] Prior Months' Royalties — https://kdpreports.amazon.com/pmr (캡처 12:28:18 KST)
+- Choose a month: December 2026. 표의 모든 마켓 행: eBook royalties 0.00 · Paperback royalties 0.00 · Hardcover royalties 0.00 · Kindle+ reads and listens 0 pages · Total earnings N/A
+  (화면 노출 행: United States USD · United Kingdom GBP · Germany EUR · France EUR · Japan JPY · Canada CAD · Italy EUR · Spain EUR · India INR · Netherlands EUR · Poland PLN … 전 행 0.00/0 pages)
+
+결론: 2026-12-01~12-29(실제 전체 출간 기간 12-03~12-29 포함) 5권 주문 0 · KENP 0쪽 · 로열티 $0.00 — 직전 기록(12-24 10:11, 12-01~24 기준 "주문 0·로열티 $0.00")을 12-29 12:27~12:28 실측으로 최신화. 변동 0.
