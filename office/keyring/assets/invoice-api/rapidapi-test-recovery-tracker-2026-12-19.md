@@ -386,3 +386,32 @@
 
 - 공개 리스팅 화면에서 `74% Test` 배지 직접 확인. Latency 580ms·Service Level 100%·Popularity 8.8·평점 0 (0) 유지 · 플랜 `$0.00 BASIC` / `$0.00 BASIC Deprecated` / `$29.00 PRO` 그대로(수정 0) · 구독자 1(BASIC).
 - 남은 실패(14일 창) 6건: 12-15 1 · 12-16 1 · 12-17 2 · 12-18 1 · 12-22 1. 내일(12-29) 12-15 1건 창 이탈 — 1행 Successful 가정 **18/22 = 81.8%(배지 82%)**.
+
+## 13. 12-29 실측 — 11:05 scheduled **1행** Successful(13,818 ms, 1차 200·502 없음) · 중복 트리거 재발 없음(4일 연속 1행) · Test **78%** (18/23)
+
+상세·캡처: `rapidapi-healthcheck-evidence-2026-12-29.md`.
+
+### 13-1. 12-29 11:05 scheduled [확정 — 원격 브라우저 11:15~11:20 KST Studio]
+
+| 항목 | 실측값 |
+|---|---|
+| 실행 | Today at 11:05 AM · **scheduled 1행만** · complete · (none) · N. Virginia (어제 1행·전날 1행) |
+| 결과 | **Successful · 13,818 ms** · 실행 ID `testexecution_cd2de10a-2c0d-42a3-9c29-b1216ca77dd9` (Timeout 300,000 ms) |
+| 스텝 | 1차 `Http.get` **13,494.22 ms — 200 OK**(502 없음 · `x-render-routing` 없음 · `rndr-id: e869a5b6-3509-4167` · `x-render-origin-server: uvicorn` · `cf-ray: a7153cf8bd7cd63c-IAD` · `date: Tue, 29 Dec 2026 02:05:23 GMT`) → 2차 `Http.get` **323.53 ms — 200 OK** → `Assert.equals` 0.02 ms 통과 |
+| Hub Listing General | **Health Check Status SUCCESS** · 툴팁 `Last health check test execution: 2026. 12. 29. 오전 11:05:23` · Save/Discard 비활성(변경 0) |
+| Schedule | 설정 편집·변경 0 (12-28 확인 `Every 1440 minutes` 1개 그대로) |
+
+- 1차 요청이 502 없이 13.5초 대기 뒤 200(12-23·12-25·12-26·12-27·12-28 과 같은 유형). 재시도 스텝은 오늘 쓰이지 않았다(스텝 2는 0.32초 정상 후속 호출).
+- **중복 트리거 추이**: 12-22 2행 · 12-23 1행 · 12-24 2행 · 12-25 2행 · 12-26 1행 · 12-27 1행 · 12-28 1행 · **12-29 1행** → **4일 연속 1행**. `§11` 의 「해소」 판정 유지 · `T-347` 초안(Drive `1vdNI0XepMftkDrYywjQJ3fjViJynT1b9`) 발송 0 보관 · `rq-doking3-rapidapi-support` 상정 0 · 결재 7건 blocked.
+
+### 13-2. 공개 Test 관측 이력 [확정 — 11:19 화면 배지]
+
+| 관측 시각 | Test | 비고 |
+|---|---:|---|
+| 12-28 11:50 | 74% | 17/23 = 73.9% |
+| **12-29 11:19** | **78%** | **18/23 = 78.3% — 1행 Successful 가정 적중(16/16)** |
+
+- 공개 리스팅 화면에서 `78% Test` 배지 직접 확인. Latency **562ms**(580→)·Service Level 100%·Popularity 8.8·평점 0 (0) 유지 · 플랜 `$0.00 BASIC` / `$0.00 BASIC Deprecated` / `$29.00 PRO` 그대로(수정 0) · 구독자 1(BASIC).
+- **정정**: `§12` 의 "12-29 1행 Successful 가정 18/22 = 81.8% → 82%" 예고는 분모에 당일 새 실행 1건(+1)을 넣지 않은 계산 오류다. 올바른 14일 창은 17/23 → 12-15 실패 이탈(22건) → 오늘 성공 진입(23건) = **18/23 = 78.3% → 78%**(실측 78%).
+- 남은 실패(14일 창) 5건: 12-16 1 · 12-17 2 · 12-18 1 · 12-22 1.
+- **내일(12-30) 1행 Successful 가정**: 12-16 1건 창 이탈 → 18/22, 당일 성공 1건 진입 → **19/23 = 82.6% → 배지 83%**. 참고: 12-30 이 2행 모두 Successful 이면 20/24 = 83.3% → 역시 83% 라 배지로는 1행·2행 구분 불가(Studio Results 에서 행 수 확인). 2행 중 1행 실패면 19/24 = 79.2% → 79%.
