@@ -11,8 +11,8 @@
   "auth": "ok"
  },
  "ack": {
-  "round": "R-2026-12-29-1000",
-  "at": "11:20",
+  "round": "R-2026-12-29-1600",
+  "at": "12:35",
   "items": {
    "A-90": "done",
    "Q-01": "blocked",
@@ -22,7 +22,7 @@
    "Q-05": "blocked",
    "Q-06": "blocked",
    "Q-07": "blocked",
-   "T-375": "done"
+   "T-379": "done"
   },
   "blockedBy": {
    "Q-01": "rq-doking3-creator 대표님 결재 대기(D+15)",
@@ -33,7 +33,7 @@
    "Q-06": "rq-doking3-serp-ctr 대표님 결재 대기(D+3·최종 문안 확정·공개 수정 0)",
    "Q-07": "rq-doking3-wonback-edge 대표님 결재 대기(12-29 18:30 검수 전 미승인 — decisions 신규 0·패치 3개 적용 0·A-97 ② 보류 유지·공개 수정 0)"
   },
-  "note": "12-29 11:15 회차(T-375) 마감. beat 11:15:54 auth=ok. ① RapidAPI 12-29 11:05 scheduled 1행 Successful 13,818ms(1차 200 13,494.22ms·502 없음·x-render-routing 없음·ID testexecution_cd2de10a-2c0d-42a3-9c29-b1216ca77dd9)·4일 연속 1행 → tracker §11 해소 유지·T-347 초안 발송 0·rapidapi-support 상정 0·requests 7. ② Hub Listing Health Check Status SUCCESS·툴팁 2026. 12. 29. 오전 11:05:23·Save/Discard 비활성. ③ 공개 리스팅 Test 78%(18/23=78.3%·16/16 적중·§12의 82% 예고는 당일 신규 1건 분모 누락 오류 정정)·Latency 562ms·Service Level 100%·Popularity 8.8·평점 0·플랜 3줄 그대로. ④ 내일 12-30 1행 가정 19/23=82.6%→83%(2행 모두 성공도 83% — 행 수는 Studio 확인). tracker §13·증거 문서·캡처 4장. ⑤ A-99·A-100: 10:20 이후 Gmail 0·NAVER 1(W브릿지 11:03)·Junk 0 — 도킹3 변동 0. decisions 신규 0 → Q-01~Q-07 blocked 유지·공개 수정 0."
+  "note": "12-29 16:00 회차(T-379) 마감. beat 12:27:44 auth=ok(첫 호출 401 → gh api user 확인 후 재실행 ok). ① tracker §14 — 14일 롤링 예측식(분자/분모 이탈·당일 증분·half-up)+검산 스크립트 t379-rolling14-verify.py 16/16 적중·직접 합산=증분 재귀 일치. 실패 5건 창 이탈 12-16→12-30·12-17×2→12-31·12-18→01-01·12-22→01-05. 1행 성공 가정 궤적 12-30 19/23=83%→12-31 20/22=91%→01-01 17/18=94%→01-05 16/16=100%(도달일). ② 1호 12-29 실측 내려받기 144·설치 13·updateCount 5·평점 0·결제 0·v0.3.3·code to image 4/50(3→4)·나머지 순위 동일. ③ decisions 신규 0(마지막 d-1219-003) → wonback-edge 미승인·A-97 ② 보류·공개 수정 0. ④ 1쪽 Q-01 $32=판매가(비용 아님) 1줄 명시·Drive 검수함 업로드 1G1GTk3pyPJlLIOQYwKN3O3SYSXzn8vF_ 7,345B md5 47fa8c9b 재다운 일치·delivered 등재. ⑤ Q-01~Q-07 blocked·requests 7 유지·공개 수정 0. A-99·A-100: 11:20 이후 Gmail 0·NAVER 0·Junk 0 — 도킹3 변동 0."
  },
  "mood": "12-29 T-379 마감: tracker §14 14일 롤링 검산식 16/16 적중·12-30 83%→01-05 100% 궤적 / 1호 12-29 144·13·5·0·code to image 4/50 / wonback-edge 미승인 A-97 보류 / 1쪽 $32 판매가 명시·Drive 업로드. 결재 7건 blocked.",
  "current": [
