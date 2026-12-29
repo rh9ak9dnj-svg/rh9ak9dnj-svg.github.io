@@ -1,0 +1,13 @@
+{
+ "schema": 1,
+ "kind": "completed-archive",
+ "id": "doking2",
+ "note": "카드 completed 상한(12건) 때문에 12-29 16:00 T-378 회차에서 내린 기록 1건. 카드에서 지워도 근거는 남긴다.",
+ "items": [
+  {
+   "at": "12-22 12:23",
+   "title": "T-322 완료 — 노션 7호 키워드 결재(rq-doking2-pa31) 상정 및 숫자 보완 가림 캡처 3장 커밋",
+   "note": "① 노션 7호 키워드 개선안(부제/설명 첫 줄·태그에 'freelancer invoice template, invoice tracker' 보강)을 새 0원 결재 요청 rq-doking2-pa31로 상정(승인 전 저장·변경 0). ② 검수 지적 숫자 보완 가림 캡처 3장 repo 커밋(A-95·A-98 계정·이메일 0건 육안 검증): office/keyring/assets/notion/notion-analytics-table-1220utc-masked-2026-12-22.png(12-20 UTC 상위 5종 보기 3/0/0/1/0 · 다운로드 전부 0 명시), office/keyring/assets/gumroad/gumroad-checkout-funnel-1221-masked-2026-12-22.png(2026.11.21~12.21 UTC Checkout funnel 10개 상품 합 15 Opened / 0 Bought / 100% Drop-off + Referrer), office/keyring/assets/ctee/ctee-dashboard-1222-masked-2026-12-22.png(12-22 12:22 실측 최근 30일 조회 442회·+522.5%·매출 0·팔로워 0, 전일 453→롤링 30일 변동). ③ rq-doking2-pa30은 미승인 유지(저장 0). ④ 12-23 48h 업데이트 전후 비교 준비 및 Q-01~Q-07 blocked 유지."
+  }
+ ]
+}

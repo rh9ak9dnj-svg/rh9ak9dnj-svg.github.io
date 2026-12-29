@@ -1,0 +1,37 @@
+{
+ "schema": 1,
+ "kind": "delivered-archive",
+ "id": "doking2",
+ "note": "카드 delivered 상한(20건) 때문에 12-29 16:00 T-378 회차에서 내린 오래된 기록 5건. 카드에서 지워도 근거는 남긴다.",
+ "items": [
+  {
+   "at": "12-24 10:30",
+   "drive": "2026-12-24_48h_품질업데이트_도킹2.md",
+   "id": "16OfXm159kBdXmsyqQCW7i6veddNXjk85",
+   "bytes": 11517
+  },
+  {
+   "at": "12-23 12:16",
+   "drive": "2026-12-23_48h_품질업데이트_도킹2.md",
+   "id": "1w4T-gK-FcpGJ64FNt9b_WbfLaplnUPNd",
+   "bytes": 5437
+  },
+  {
+   "at": "12-21 12:24",
+   "drive": "2026-12-21_48h_품질업데이트_도킹2.md",
+   "id": "1GMox-doeIOwTEMpoCLQpMyvH6J9S1z0D",
+   "bytes": 5932
+  },
+  {
+   "at": "12-19 18:51",
+   "drive": "2026-12-19_48h_품질업데이트_도킹2.md",
+   "id": "12qWVcLAmqwUi6duiW4PpMNZBFXxSfq1n",
+   "bytes": 7820
+  },
+  {
+   "at": "12-14 12:22",
+   "drive": "2026-12-14_도킹2_도킹4_공용자원_역할분리_v1.md",
+   "bytes": 2525
+  }
+ ]
+}
