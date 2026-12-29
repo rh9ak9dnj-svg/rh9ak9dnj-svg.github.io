@@ -1,0 +1,89 @@
+{
+ "schema": 1,
+ "kind": "agent-archive",
+ "agent": "doking4",
+ "movedAt": "2026-12-29T10:08:00+09:00",
+ "note": "12-29 10:00 T-376 회차 갱신 때 completed 상한(12)을 넘은 1건과 delivered 상한(20) 정리를 위해 직전 회차 delivered 10건(12-28 16:00 T-372분)을 원문 그대로 옮겨 두었다. completed 1건, delivered 10건. 화면은 읽지 않는다.",
+ "completed": [
+  {
+   "at": "12-24 10:28",
+   "title": "12-24 10:00 T-336 게이트 — 측정 3/4 0건·L3 checkpoint blocked 판정 · 5권 상세 blocked · KDP Reports 12-01~24 0/$0.00 · 가격 인하 로열티 재계산",
+   "note": "① 깨끗한 세션 미확보(저장 프로필 로그인·최근검색 노출) 한계 병기, A-98 마스킹. ② Amazon US 10:07~10:09: H `scissor skills activity book for kids ages 3-5` 1쪽 1-16 of over 10,000·2쪽 17-32 of over 10,000 → 유기 32위 안 3호/Doking 0건; L1 `cutting practice for preschoolers` 370·32위 0건; L2 `kindergarten cutting workbook` 648·32위 0건; L3 `one sided activity book for kids` → amazon.com/checkpoint/continue(I am human) → 클릭·우회·재시도 0, 측정 중단. ③ 3호·7호·1호·4호·6호 상세 로드 미실시 blocked → 판정 `blocked`(측정 실패, G-C 근거로 쓰지 않음). 12-23 18:29 T-329: 3호 브레드크럼 구 카테고리 유지(72h06m, Activity Books › General 미반영)·$9.99·리뷰 0·BSR 없음·A+ 노출. ④ KDP Reports 10:10~10:11: Dashboard This month Orders 0·KENP 0, Orders 12/01~12/24 All 5 books 0/0/0(각 권 0), MTD Paperback no sales → 12-01~24 주문 0·로열티 $0.00. ⑤ A-100 10:15: Gmail newer_than:2d 13통, 12-23 18:19 이후 신규 2통(12-23 19:53 AliExpress 광고·12-24 09:45 Spotify), KDP·CF·Etsy·OGQ·포토몬 0; CF 스레드 1a2729aa20b718ee 4통·Alex 회신 뒤 새 답장 0; 초안 r4676240120882769205 DRAFT·발송 0. ⑥ 문서: KDP_3호_12-24_게이트_실측판정_2026-12-24.md(22,753B·md5 b75d3a1b) — §2 측정표·§3 blocked 판정·§4 판정별 다음 행동+가격 인하 로열티 재계산($9.99 60% $3.15 / $9.98 50% $2.15 / $7.99 $1.16 / $5.99 $0.16, 인쇄비 $2.84 고정)·§5 5권 키워드 변경 효과(12-17→12-24) 표. ⑦ 저장·Publish·가격·키워드·메일 발송 0, pa29·pa30·pa31·pa32·pa07 blocked 유지.",
+   "evidence": [
+    "drive:1Q1RbjacNf3gmTVGDTPfyVupgvaMBm9Dx",
+    "drive:1JVbouZTfu6b-dBLaBqPcoshf5jmCnFIk",
+    "drive:1m_41BCATvObC_MeBcfGkvhru0QPN-EiW",
+    "drive:1VisXgTdvQPXZPsU6aYB_BX0v81fGXdqf",
+    "drive:1ZP5iGinWHHGUOgY2PoA4G5jlMqzb6Epl",
+    "drive:1QFXPc1bfYUBIYM233NMvp_7O2fmXfxCV",
+    "drive:1xUnNdpVp1ILCojNV5IVVXhxVhU9FAiVm",
+    "drive:1_kb4mT7j9IYJzEvTB8ANnVMPQ4Nn70lq",
+    "drive:1KcdJm5wl0NxdZgP8fTiAXfeI9XQcFMai",
+    "drive:1CkMbSMFXvvmpa6VN8udNhNMwMOJjv34k",
+    "data:office/keyring/assets/kdp/KDP_3호_12-24_게이트_실측판정_2026-12-24.md"
+   ]
+  }
+ ],
+ "delivered": [
+  {
+   "at": "12-28 12:20",
+   "drive": "KDP_12-28_T372_자리표시자정정_pa35비교표_A98점검_2026-12-28.md",
+   "bytes": 13568,
+   "id": "1G13_r55Qfe2ZgIuT2ROTlywGn5YxD6XU"
+  },
+  {
+   "at": "12-28 12:20",
+   "drive": "KDP_7호_pa35_ACD_비교표_2026-12-28.md",
+   "bytes": 6839,
+   "id": "1qUSvDZeOyyFYBtlvyg2gNmQ_taQSXr11"
+  },
+  {
+   "at": "12-28 12:17",
+   "drive": "KDP_12-28_T368_k7D_ranAt수정_2026-12-28.md",
+   "bytes": 16143,
+   "id": "18S1oh_1iq2GFJNVCbPuTaE3LVMSHrXD0"
+  },
+  {
+   "at": "12-28 12:15",
+   "drive": "reprint_candidates_2026-12-28.json",
+   "bytes": 15164,
+   "id": "1DukXhzy584t9m_87QWPvha9vGDrk9IwQ"
+  },
+  {
+   "at": "12-28 12:17",
+   "drive": "KDP_3호_7호_개정안_메타데이터_시뮬레이션_2026-12-25.md",
+   "bytes": 22195,
+   "id": "1lBo7jZzXPRESDGhwWCwAJyG1JErWAYSV"
+  },
+  {
+   "at": "12-28 12:20",
+   "drive": "t372_placeholder_fix_2026-12-28_1600.txt",
+   "bytes": 4431,
+   "id": "1du6oYMFvxp6dXeR7CUrseKdUmQi2cFId"
+  },
+  {
+   "at": "12-28 12:20",
+   "drive": "pa35_ACD_google_websearch_2026-12-28_1600.txt",
+   "bytes": 6208,
+   "id": "18ntQQ0qxcWzB65EtQE-mORO91ZTL-Fof"
+  },
+  {
+   "at": "12-28 12:20",
+   "drive": "a98_header_check_2026-12-28.txt",
+   "bytes": 3482,
+   "id": "1OJQs_ckGmigLDM4ZyawF0GpxKOMlI3XD"
+  },
+  {
+   "at": "12-28 12:20",
+   "drive": "a100_mail_check_2026-12-28_1600.txt",
+   "bytes": 2842,
+   "id": "1iOCq93fZ0EBCQCSdet6JtxkF9q775ls7"
+  },
+  {
+   "at": "12-28 12:20",
+   "drive": "check_amazon_header_masked.py",
+   "bytes": 6327,
+   "id": "1NIOCj_rfdoNixcuZy855vg52VyPL1qni"
+  }
+ ]
+}

@@ -1,0 +1,38 @@
+Amazon 3호(B0HTZ9P3NM) 공개 상세 재실측 1회 기록 — 2026-12-29 10:02~10:03 KST (도킹4 · T-376 ②)
+규칙: Amazon 검색 0회 · /dp/ 1회 로드만 · checkpoint/continue 차단 시 클릭·우회·재시도 0 즉시 중단.
+
+== 1) 로드 전 연결 확인
+- https://example.com/ → 정상 로드(Example Domain · exit KR), 10:02:27 KST 전후.
+
+== 2) 3호 공개 상세 1회 로드 (검색 0회)
+- URL: https://www.amazon.com/dp/B0HTZ9P3NM (리다이렉트 후 ?th=1)
+- 결과: 정상 로드 · checkpoint/continue 없음 · 차단 없음
+- 상단 캡처 10:02:58 · A+ 캡처 10:03:21 · browser_close 완료(10:03:30경)
+
+== 3) 실측 항목
+| 항목 | 실측값 |
+| --- | --- |
+| 제목 | Scissor Skills Activity Book for Kids Ages 3-5: Cut, Color & Paste: 47 Fun Cutting Practice Pages with 4 Skill Levels, from First Snips to Paper Crafts (Cut, Color & Play!) |
+| 브레드크럼 | Books › Children's Books › Activities, Crafts & Games › Crafts & Hobbies › Papercrafts |
+| 3번째 카테고리 `Activity Books › General` | **미반영** — 브레드크럼 한 줄(Papercrafts)만, `Activity Books` 없음 |
+| 가격 | $9.99 (Format Paperback · Other New from $9.99) |
+| 쪽수 | 104 pages (Print length) |
+| 리뷰 | 0 — "There are 0 customer reviews." |
+| BSR 행 | 없음 (Product details: ASIN·Publisher·Publication date·Language·Print length·ISBN-13·Item Weight·Reading age·Dimensions·Book 1 of 3 만, Best Sellers Rank 없음) |
+| A+ | `From the Publisher` 노출 — 모듈(First snips·Curves and corners·Cut and play 등) + Inside the book 표(Activities 47·Levels 4·Pages 104·Printing One-sided·Certificate Yes·Ages 3 to 5·Trim size 8.5 x 11 in·Publisher Doking Press) + 5권 비교표 |
+| Read sample | `Read sample` 버튼 노출 |
+| 기타 | Reading age 3-5 · Book 1 of 3: Cut, Color & Play! · ASIN B0HTZ9P3NM · ISBN-13 979-8148413172 · Publication date December 3, 2026 · In Stock |
+
+== 4) 경과 시간 (재측정 시각 2026-12-29 10:02:58 KST 기준)
+- 재제출 2026-12-20 18:23 KST 이후: **207h39m** (8일 15시간 39분 58초 · 약 8.65일)
+- 최초 제출 2026-12-17 18:20 KST 이후: **279h42m** (11일 15시간 42분 58초 · 약 11.65일)
+- 직전 실측 12-27 18:08(경과 산출 18:12 기준): 167h49m · 239h52m → 12-29 10:02 207h39m · 279h42m
+
+== 5) 캡처 (1920x945 · A-98 가림)
+- amazon_3ho_detail_top_2026-12-29_1000.png — 369,868B · md5 5d82e5270575c90f55341ee385f7681c
+  상단 우측 계정 헤더 x 1588~1714 · y 10~50(1920px 폭 기준)을 #000000 검은 박스로 덮음 → check_amazon_header_masked.py PASS 100.00% (a98_header_check_2026-12-29_1000.txt)
+- amazon_3ho_aplus_2026-12-29_1000.png — 406,953B · md5 34e1326f8ce03d0106121be49dc6f337 (스크롤 후 A+ 모듈 캡처, 계정 헤더 없음)
+
+== 6) 판정
+- 브레드크럼 3번째 카테고리 **미반영 지속** (207h39m / 279h42m). 나머지($9.99·104쪽·리뷰 0·BSR 없음·A+·Read sample) 정상.
+- 결재 `rq-doking4-pa33`(고객지원 문의 발송) 승인 전 발송 0 · KDP 저장 0.

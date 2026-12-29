@@ -1,0 +1,31 @@
+A-100 메일 간이 확인 기록 — 2026-12-29 10:02~10:05 KST (도킹4 · T-376 · A-100)
+기준: 2026-12-28 12:16 KST(전 회차 T-372 A-100 확인 끝) 이후 신규 플랫폼 회신 0 여부. 읽기 전용(발송 0).
+방법: gog --readonly gmail messages search "newer_than:1d" --max 25 (11통·has_more=false)
+      + gog --readonly gmail messages search "newer_than:2d (amazon OR kdp OR creativefabrica OR etsy OR ogq OR photomon OR payoneer OR rapidapi OR adsense OR stripe)" --max 20 (0통)
+      + gog --readonly gmail messages search "newer_than:3d (Etsy OR etsy)" --max 10 (0통)
+      + gog --readonly gmail thread get 1a2729aa20b718ee (4통)
+      + gog --readonly gmail drafts get r4676240120882769205 (labelIds ["DRAFT"])
+      + naver-mail search --folder INBOX --since 2026-12-28 --limit 50 (10통)
+      + naver-mail search --folder INBOX --since 2026-12-01 --subject etsy --limit 10 (0통)
+
+결과: 12-28 12:16 이후 신규 플랫폼(KDP·Creative Fabrica·Etsy·OGQ·포토몬·Payoneer·RapidAPI·AdSense·Stripe) 회신 **0통**. 발신 주소·계정 식별자·수신자 실명 미기재(A-98).
+
+| # | 시각(KST) | 발신 표시 | 제목 | 분류 |
+| --- | --- | --- | --- | --- |
+| 1 | 12-28 21:42 | Google Play | Google One 정기 결제가 취소됩니다 | 업데이트 · 비플랫폼 (12:16 이후 신규) |
+| 2 | 12-28 21:39 | Google Play | Google Play 주문 영수증(2026. 12. 28.) | 업데이트 · 비플랫폼 (신규) |
+| 3 | 12-28 21:39 | Google Play | Google Play 환불이 승인됨 | 업데이트 · 비플랫폼 (신규) |
+| 4 | 12-28 20:53 | OpenAI | ChatGPT - 플랜이 갱신되지 않습니다 | 업데이트 · 비플랫폼 (신규) |
+| 5 | 12-28 20:49 | ChatGPT | 워크스페이스 설정하기 | 업데이트 · 비플랫폼 (신규) |
+| 6 | 12-28 20:49 | OpenAI | ChatGPT - 새로 이용하시는 플랜 | 업데이트 · 비플랫폼 (신규) |
+| 7 | 12-28 14:57 | Agoda | [AD] ○○, top price drops in Hanoi, selected for you! | 프로모션 · 비플랫폼 (신규) |
+| 8 | 12-28 12:50 | Adobe Lightroom | (광고) 새해 사진에 화사한 빛과 생동감을 더해 보세요 | 프로모션 · 비플랫폼 (신규) |
+| 9 | 12-28 12:33 | NVIDIA GeForce | (광고) GeForce RTX 5060 Ti를 받을 마지막 기회! | 프로모션 · 비플랫폼 (신규) |
+| 10 | 12-28 11:33 | Nintendo of Korea | (광고) 연말연시 다운로드 소프트웨어 세일! | 프로모션 · 비플랫폼 (전 회차 기록분) |
+| 11 | 12-28 11:29 | ChatGPT | ChatGPT에서 사진을 새로운 스타일로 바꿔 보세요 | 업데이트 · 비플랫폼 (전 회차 기록분) |
+
+- Gmail `newer_than:1d` 11통 중 12-28 12:16 이후 신규 9통(①~⑨) — 전부 비플랫폼(Google Play·OpenAI/ChatGPT·Agoda·Adobe·NVIDIA). 플랫폼 업무 메일 필터 **0통** · Gmail `Etsy OR etsy` **0통**.
+- CF 스레드 `1a2729aa20b718ee` **4통 그대로** — 12-18 12:56 SENT 1 · 12-18 12:58 지원팀 접수 1 · 12-18 13:11 지원팀 회신 1 · 12-21 18:15 DRAFT 1, 새 답장 **0** (마지막 실제 답장 12-18 13:11 KST).
+- CF 초안 `r4676240120882769205` **DRAFT 유지 · 발송 0** (message id 1a297e2580b858b4 · labelIds ["DRAFT"]).
+- NAVER INBOX(12-28~29) **10통**: 무신사 2(12-29 02:17 약관 개정·06:11 개인정보 이용 내역) · Riot Games 1(12-29 03:03) · 엠브레인 1(12-28 18:01) · 현대해상 1(12-28 14:17) · 대한항공 1(12-28 17:23) · KB국민카드 1(12-28 11:19 명세서) · Microsoft 1(12-28 11:39 주문 처리) · 네이버 브랜드 커넥트 1(12-28 10:26) · 쿠팡 1(12-28 01:22) — **플랫폼 업무 메일 0통** · NAVER etsy **0통**.
+- Etsy 샵 개설 **변동 0** — Gmail `Etsy OR etsy` 0통 · NAVER etsy 0통 · 12-19 18:10 이후 **10일째** 새 메일 0. 계정 생성·제출·결제 0.
