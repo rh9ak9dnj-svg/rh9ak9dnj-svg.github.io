@@ -11,8 +11,8 @@
   "auth": "ok"
  },
  "ack": {
-  "round": "R-2026-12-29-1600",
-  "at": "12:35",
+  "round": "R-2026-12-30-1000",
+  "at": "10:20",
   "items": {
    "A-90": "done",
    "Q-01": "blocked",
@@ -22,18 +22,18 @@
    "Q-05": "blocked",
    "Q-06": "blocked",
    "Q-07": "blocked",
-   "T-379": "done"
+   "T-383": "in_progress"
   },
   "blockedBy": {
-   "Q-01": "rq-doking3-creator 대표님 결재 대기(D+15)",
+   "Q-01": "rq-doking3-creator 대표님 결재 대기(D+16)",
    "Q-02": "rq-doking3-pa06 대표님(데스크톱 실기)",
-   "Q-03": "rq-doking3-wfperm App workflows 권한 1회(D+11)",
-   "Q-04": "rq-doking3-deprecatedplan 대표님 결재 대기(D+9)",
-   "Q-05": "rq-doking3-guide-boost 대표님 결재 대기(decisions 없음 — D+5·공개 수정 0)",
-   "Q-06": "rq-doking3-serp-ctr 대표님 결재 대기(D+3·최종 문안 확정·공개 수정 0)",
-   "Q-07": "rq-doking3-wonback-edge 대표님 결재 대기(12-29 18:30 검수 전 미승인 — decisions 신규 0·패치 3개 적용 0·A-97 ② 보류 유지·공개 수정 0)"
+   "Q-03": "rq-doking3-wfperm App workflows 권한 1회(D+12)",
+   "Q-04": "rq-doking3-deprecatedplan 대표님 결재 대기(D+10)",
+   "Q-05": "rq-doking3-guide-boost 대표님 결재 대기(decisions 없음 — D+6·공개 수정 0)",
+   "Q-06": "rq-doking3-serp-ctr 대표님 결재 대기(D+4·최종 문안 확정·공개 수정 0)",
+   "Q-07": "rq-doking3-wonback-edge 대표님 결재 대기(12-30 18:30 검수 전 미승인 — decisions 신규 0·패치 3개 적용 0·A-97 ② 보류 유지·공개 수정 0)"
   },
-  "note": "12-29 16:00 회차(T-379) 마감. beat 12:27:44 auth=ok(첫 호출 401 → gh api user 확인 후 재실행 ok). ① tracker §14 — 14일 롤링 예측식(분자/분모 이탈·당일 증분·half-up)+검산 스크립트 t379-rolling14-verify.py 16/16 적중·직접 합산=증분 재귀 일치. 실패 5건 창 이탈 12-16→12-30·12-17×2→12-31·12-18→01-01·12-22→01-05. 1행 성공 가정 궤적 12-30 19/23=83%→12-31 20/22=91%→01-01 17/18=94%→01-05 16/16=100%(도달일). ② 1호 12-29 실측 내려받기 144·설치 13·updateCount 5·평점 0·결제 0·v0.3.3·code to image 4/50(3→4)·나머지 순위 동일. ③ decisions 신규 0(마지막 d-1219-003) → wonback-edge 미승인·A-97 ② 보류·공개 수정 0. ④ 1쪽 Q-01 $32=판매가(비용 아님) 1줄 명시·Drive 검수함 업로드 1G1GTk3pyPJlLIOQYwKN3O3SYSXzn8vF_ 7,345B md5 47fa8c9b 재다운 일치·delivered 등재. ⑤ Q-01~Q-07 blocked·requests 7 유지·공개 수정 0. A-99·A-100: 11:20 이후 Gmail 0·NAVER 0·Junk 0 — 도킹3 변동 0."
+  "note": "12-30 10:00 회차(T-383). beat 10:06:14 auth=ok. ① RapidAPI 12-30 11:05 점검·T-383 done 마감은 11:15 예약이 이어서(T-383 in_progress 유지). ② 1호 SnapCode 12-30 10:07~10:11 읽기 전용 실측: 내려받기 146(12-29 144→+2)·설치 13(0)·updateCount 5·평점 0·결제 0(Polar $9 체크아웃 200·50,394B)·v0.3.3·순위 13/13 동일(2/50·1/50·4/50·40/50·12/50·6/50·20/50·31/50·6/10·1/50, 3개 50위 밖) → 12-23~12-30 정리 판정 1쪽 권고 = 정리(4주 유료 전환 0·추가 투자 중단·0원 동결·외부 변경 0, 삭제·비공개는 승인 전) → snapcode/t383-snapcode-verdict-2026-12-30.md. ③ GSC·색인 12-30 10:10~10:14 읽기 전용: 3개월 2·103·1.9%·12.6(12-28 2·97·2.1%·11.7 → 노출 +6·CTR −0.2%p·순위 +0.9 악화)·검색어 10행 합 33(신규 korea tax refund calculator 0/5)·익명 70 / 7일 0·14·0%·16(0·13·0%·8.0 → 노출 +1·12-28 신규 6노출)·검색어 3행 합 9 / 3개월 페이지 / 1·100·about 1·2·layoutqa/ 0·1 / 색인 10/1(26.12.25 변동 0·목록 10건 동일)·guide 미등록·미색인·최근 크롤링 12-19 12:23:52 그대로·색인 요청 0 → wonback/t383-gsc-recheck-2026-12-30.md+캡처 7장(아바타 가림). ④ decisions 신규 0(3행·마지막 d-1219-003) → wonback-edge 미승인 → A-97 ② 보류 유지·패치 3개 apply check 3/3·함께 exit 0·잠긴 md5 불변(index 4e8463df·calc ea029ee0)·공개 수정 0. ⑤ Q-01~Q-07 blocked·requests 7 유지. 메일: 12-29 12:30 이후 Gmail 4통(22:55 Duolingo·20:59 ChatGPT·18:38 Notion/Stripe·16:29 AliExpress)·NAVER INBOX 8통(최신 12-30 00:30 쿠팡·20:00 OGQ 심사 반려는 사용자 콘텐츠 스튜디오 통지로 도킹3 무관)·Junk 3통(광고) — 도킹3 제품 심사·반려·정산·보안 변동 0. 작업 커밋 a1af303(10:19) 뒤 ack."
  },
  "mood": "12-30 10:00 T-383: ① RapidAPI 11:05 점검·done은 11:15 예약 이어서. ② 1호 12-30 실측 146·13·5·0·평점 0·결제 0·순위 13/13 동일 → 정리 판정 1쪽 권고(추가 투자 중단·0원 동결). ③ GSC 3개월 2·103·1.9%·12.6(노출 +6)·7일 0·14·0%·16·색인 10/1·guide 미색인. ④ wonback-edge 미승인 → A-97 ② 보류 유지. ⑤ 결재 7건 blocked·메일 변동 0.",
  "current": [
