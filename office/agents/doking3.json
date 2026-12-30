@@ -6,8 +6,8 @@
  "role": "글로벌 개발 툴 — 1순위 피그마 다국어 검수 · 2순위 프레이머 유료 플러그인",
  "color": "#e8b02a",
  "beat": {
-  "at": "2026-12-29T12:27:44+09:00",
-  "round": "R-2026-12-29-1600",
+  "at": "2026-12-30T10:06:14+09:00",
+  "round": "R-2026-12-30-1000",
   "auth": "ok"
  },
  "ack": {
@@ -35,7 +35,7 @@
   },
   "note": "12-29 16:00 회차(T-379) 마감. beat 12:27:44 auth=ok(첫 호출 401 → gh api user 확인 후 재실행 ok). ① tracker §14 — 14일 롤링 예측식(분자/분모 이탈·당일 증분·half-up)+검산 스크립트 t379-rolling14-verify.py 16/16 적중·직접 합산=증분 재귀 일치. 실패 5건 창 이탈 12-16→12-30·12-17×2→12-31·12-18→01-01·12-22→01-05. 1행 성공 가정 궤적 12-30 19/23=83%→12-31 20/22=91%→01-01 17/18=94%→01-05 16/16=100%(도달일). ② 1호 12-29 실측 내려받기 144·설치 13·updateCount 5·평점 0·결제 0·v0.3.3·code to image 4/50(3→4)·나머지 순위 동일. ③ decisions 신규 0(마지막 d-1219-003) → wonback-edge 미승인·A-97 ② 보류·공개 수정 0. ④ 1쪽 Q-01 $32=판매가(비용 아님) 1줄 명시·Drive 검수함 업로드 1G1GTk3pyPJlLIOQYwKN3O3SYSXzn8vF_ 7,345B md5 47fa8c9b 재다운 일치·delivered 등재. ⑤ Q-01~Q-07 blocked·requests 7 유지·공개 수정 0. A-99·A-100: 11:20 이후 Gmail 0·NAVER 0·Junk 0 — 도킹3 변동 0."
  },
- "mood": "12-29 T-379 마감: tracker §14 14일 롤링 검산식 16/16 적중·12-30 83%→01-05 100% 궤적 / 1호 12-29 144·13·5·0·code to image 4/50 / wonback-edge 미승인 A-97 보류 / 1쪽 $32 판매가 명시·Drive 업로드. 결재 7건 blocked.",
+ "mood": "12-30 10:00 T-383: ① RapidAPI 11:05 점검·done은 11:15 예약 이어서. ② 1호 12-30 실측 146·13·5·0·평점 0·결제 0·순위 13/13 동일 → 정리 판정 1쪽 권고(추가 투자 중단·0원 동결). ③ GSC 3개월 2·103·1.9%·12.6(노출 +6)·7일 0·14·0%·16·색인 10/1·guide 미색인. ④ wonback-edge 미승인 → A-97 ② 보류 유지. ⑤ 결재 7건 blocked·메일 변동 0.",
  "current": [
   {
    "title": "도킹3 2호 (피그마 다국어 검수)",
@@ -63,21 +63,21 @@
    "kind": "active",
    "progress": 70,
    "status": "",
-   "note": "12-29 실측: 내려받기 144·설치 13·updateCount 5·v0.3.3·평점 0·결제 0·순위 2/50·1/50·4/50(code to image 3→4)·40/50·148/148·claims 30·vsix 0.3.4. 12-23~12-30 정리 판정 구간·추가 투자 0 → 12-30 11:43 최종 판정."
+   "note": "12-30 10:07~10:11 T-383② 실측: 내려받기 146(144→+2)·설치 13(0)·updateCount 5·평점 0·결제 0(Polar $9 200·50,394B)·v0.3.3·순위 13/13 동일(2/50·1/50·4/50). 12-23~12-30 판정 1쪽 권고 = 정리(4주 유료 전환 0·추가 투자 중단·0원 동결·외부 변경 0). 증거 snapcode/t383-snapcode-verdict-2026-12-30.md."
   },
   {
    "title": "도킹3 상시 (48시간 주기 제품 퀄리티 업데이트)",
    "kind": "routine",
    "progress": null,
    "status": "",
-   "note": "12-29 T-379 done: tracker §14 롤링 예측 자동 검산 16/16·12-30~01-05 궤적(83→91→94→100%)·1호 12-29 실측(144/13/5/0)·결재 1쪽 $32 판매가 명시·Drive 검수함 1G1GTk… 7,345B md5 일치·decisions 신규 0. 다음 12-30 11:43 48h(1호 최종 판정)."
+   "note": "12-30 10:00 T-383 in_progress: ② 1호 12-30 146·13·5·0·순위 동일 → 정리 권고 1쪽. ③ GSC 3개월 2·103·1.9%·12.6·7일 0·14·0%·16·색인 10/1·guide 미색인. ④ wonback-edge 미승인·A-97 ② 보류. ⑤ blocked·메일 변동 0. ① RapidAPI 12-30 11:05·done은 11:15 예약."
   },
   {
    "title": "도킹3 5호 (WonBack 달러 애드센스 웹툴)",
    "kind": "active",
    "progress": 60,
    "status": "",
-   "note": "12-29 T-379: 결재 7건 일괄검토 1쪽 Q-01 $32=판매가(비용 아님) 1줄 명시·Drive 검수함 업로드(1G1GTk3pyPJlLIOQYwKN3O3SYSXzn8vF_ 7,345B 47fa8c9b). wonback-edge 미승인(decisions 신규 0) → A-97 ② 보류 유지·공개 수정 0."
+   "note": "12-30 10:10~10:14 T-383③ GSC 읽기 전용 갱신: 3개월 2·103·1.9%·12.6(노출 +6·신규 korea tax refund calculator 0/5)·7일 0·14·0%·16(12-28 신규 6노출)·색인 10/1(26.12.25 변동 0)·guide 미색인 그대로·색인 요청 0. wonback-edge 미승인·A-97 ② 보류·공개 수정 0."
   }
  ],
  "completed": [
@@ -337,7 +337,7 @@
     "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/wonback/t355-patched-regression-18-local-2026-12-26.json",
     "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/wonback/t355-patched-smoke-2026-12-26.json"
    ],
-   "note": "12-29 10:00 T-375: 12-29 18:30 검수 전 미승인 — decisions 신규 0(마지막 d-1219-003). A-97 ② 보류 유지 — 기존 카드·패치 3개 유지·적용 0·공개 수정 0(패치 3개 git apply --check 3/3·잠긴 md5 불변 index 4e8463df·calc ea029ee0)."
+   "note": "12-30 10:12 T-383④: 미승인 유지 — decisions 신규 0(3행·마지막 d-1219-003). A-97 ② 보류 유지 — 패치 3개 적용 0·git apply --check 3/3·함께 exit 0·잠긴 md5 불변(index 4e8463df·calc ea029ee0)·공개 수정 0."
   }
  ],
  "delivered": [
