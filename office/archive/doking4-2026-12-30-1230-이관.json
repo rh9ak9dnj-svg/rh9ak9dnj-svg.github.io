@@ -1,0 +1,99 @@
+{
+ "schema": 1,
+ "kind": "agent-archive",
+ "agent": "doking4",
+ "movedAt": "2026-12-30T12:30:00+09:00",
+ "note": "12-30 16:00 T-388(R-2026-12-30-1600) 회차 갱신 때 delivered 교체(상한 20)로 밀려난 직전(12-30 10:14분) delivered 15건을 원문 그대로 옮겨 두었다. delivered 15건. 화면은 읽지 않는다.",
+ "delivered": [
+  {
+   "at": "12-30 10:14",
+   "drive": "KDP_12-30_T384_pa34_OGQ반려_1호재시도_3호실측_2026-12-30.md",
+   "bytes": 20059,
+   "id": "1I8dRKzb2c9wmSNj9UXV65pr1iIY1Blh4"
+  },
+  {
+   "at": "12-30 10:14",
+   "drive": "amazon_detail_measure_2026-12-30_1000.txt",
+   "bytes": 5459,
+   "id": "17F-HJNUD2Dlk4ySkcL4XNX3YPq_E7hj0"
+  },
+  {
+   "at": "12-30 10:14",
+   "drive": "amazon_1ho_detail_2026-12-30_1000.png",
+   "bytes": 359822,
+   "id": "1uxwuxfuWDFm8gEp4klQOTsW0opeYBgfE"
+  },
+  {
+   "at": "12-30 10:14",
+   "drive": "amazon_1ho_aplus_2026-12-30_1000.png",
+   "bytes": 417646,
+   "id": "1zJGxV4WZPUWnd5LhJC-nb-w_2MvXnAAd"
+  },
+  {
+   "at": "12-30 10:14",
+   "drive": "amazon_3ho_detail_top_2026-12-30_1000.png",
+   "bytes": 355306,
+   "id": "1fpP-ItDVT0S4L9cKRSMA3UjXwGTeSMMe"
+  },
+  {
+   "at": "12-30 10:14",
+   "drive": "amazon_3ho_aplus_2026-12-30_1000.png",
+   "bytes": 388366,
+   "id": "1mEdAebXAuEUvXbB9dO6ytIqP-VqpkPKO"
+  },
+  {
+   "at": "12-30 10:14",
+   "drive": "a98_header_check_2026-12-30_1000.txt",
+   "bytes": 780,
+   "id": "1TahQXZ1_ozNU3nTTI3AZDkREKlBWLWUv"
+  },
+  {
+   "at": "12-30 10:14",
+   "drive": "a98_header_check_2026-12-30_1000.json",
+   "bytes": 1068,
+   "id": "1JfJzPoOwhkVsJFFoSOMT_uOKIjdU2zPZ"
+  },
+  {
+   "at": "12-30 10:14",
+   "drive": "check_amazon_header_masked.py",
+   "bytes": 7313,
+   "id": "18NSZxKdHdq99BO-3eqkQCD8HcpTbZsBa"
+  },
+  {
+   "at": "12-30 10:14",
+   "drive": "ogq_rejected_detail_2026-12-29.png",
+   "bytes": 146297,
+   "id": "1GXz-KxS2cqZvenQiHqeEJEHdExPKquRc"
+  },
+  {
+   "at": "12-30 10:14",
+   "drive": "reprint_check_2026-12-30.json",
+   "bytes": 18935,
+   "id": "1dd2mZQfYuZm51x0uYuXNYtwuPVG1D_rM"
+  },
+  {
+   "at": "12-30 10:14",
+   "drive": "reprint_check_2026-12-30.md",
+   "bytes": 9921,
+   "id": "1KXRHjL60eNVcYt1bdPpCZmSHU4NMDiTB"
+  },
+  {
+   "at": "12-30 10:14",
+   "drive": "reprint_failcase_result_2026-12-30.txt",
+   "bytes": 6809,
+   "id": "1y4GEY-ICd9vBRgCfZTy7V_-kzZVBAw_Q"
+  },
+  {
+   "at": "12-30 10:14",
+   "drive": "t384_status_check_2026-12-30_1000.txt",
+   "bytes": 4943,
+   "id": "1YcLov-joXwHiSOBWaI_u0kmmgN3EAPzw"
+  },
+  {
+   "at": "12-30 10:14",
+   "drive": "a100_mail_check_2026-12-30_1000.txt",
+   "bytes": 4961,
+   "id": "1ZqMzMnel0kK-epwWE-EpIUBZBDvROrW9"
+  }
+ ]
+}

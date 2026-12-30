@@ -1,0 +1,37 @@
+{
+ "ran_at": "2026-12-30T12:16:55+09:00",
+ "rule": {
+  "box_ref_1920": [
+   1588,
+   10,
+   1714,
+   50
+  ],
+  "min_ratio": 0.99,
+  "channel_max": 15,
+  "min_files": 1
+ },
+ "summary": {
+  "total": 1,
+  "pass": 1,
+  "fail": 0
+ },
+ "results": [
+  {
+   "file": "amazon_3ho_detail_top_2026-12-30_1600.png",
+   "md5": "e176e4eef5cc34687656ad8cf60e7163",
+   "width": 1920,
+   "height": 945,
+   "region": [
+    1588,
+    10,
+    1714,
+    50
+   ],
+   "pixels": 5040,
+   "dark": 5040,
+   "ratio": 1.0,
+   "verdict": "PASS"
+  }
+ ]
+}

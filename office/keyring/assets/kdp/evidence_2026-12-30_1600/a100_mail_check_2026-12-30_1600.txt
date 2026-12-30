@@ -1,0 +1,35 @@
+A-100 메일 확인 기록 — 2026-12-30 12:17~12:20 KST (도킹4 · T-388 ⑥ · A-100)
+기준: 2026-12-30 10:15 KST(직전 A-100 확인 끝) 이후 신규 플랫폼 회신 확인. 읽기 전용(발송 0).
+
+방법:
+  gog --readonly gmail messages search "newer_than:1d" --max 25 → 4통 · has_more=false
+  gog --readonly gmail messages search "newer_than:2d (amazon OR kdp OR creativefabrica OR etsy OR ogq OR photomon OR payoneer OR rapidapi OR adsense OR stripe)" --max 20 → 1통(Notion Labs·Stripe Express 안내 · 12-29 18:38 · 기확인)
+  gog --readonly gmail messages search "after:2026/12/30 (Doking Press OR KDP OR Kindle Direct Publishing OR Etsy OR Craft)" --max 20 → 0통
+  gog --readonly gmail thread get 1a2729aa20b718ee --sanitize-content → 4통
+  gog --readonly gmail drafts get r4676240120882769205 → labelIds ["DRAFT"]
+  naver-mail folders → INBOX·Sent Messages·Drafts·Deleted Messages·Junk·내게쓴메일함·카페
+  naver-mail search --folder INBOX --since 2026-12-30 --limit 50 → 2통
+  naver-mail search --folder INBOX --since 2026-12-01 --subject etsy --limit 10 → 0통
+  naver-mail search --folder INBOX --since 2026-12-01 --subject kdp --limit 10 → 0통
+  naver-mail search --folder Junk --since 2026-12-29 --limit 20 → 3통(전부 광고)
+
+결과: 12-30 10:15 이후 **신규 플랫폼 회신 0통**. 신규는 NAVER 1통(숨고 안내 · 10:29:48 · 비플랫폼)뿐. Gmail 12-30 신규 0통. CF #1857105 답장 0 · 초안 r4676240120882769205 **DRAFT 유지·발송 0**. Etsy 0. 발신 주소·계정 식별자·수신자 실명 미기재(A-98).
+
+Gmail newer_than:1d 4통 (전부 12-29 · 12-30 10:15 이전 기확인분):
+| # | 시각(KST) | 발신 표시 | 제목 | 분류 |
+| --- | --- | --- | --- | --- |
+| 1 | 12-29 22:55 | Duolingo | 2027년 새해 각오에 대해 얘기해봐요… | 업데이트 · 비플랫폼 |
+| 2 | 12-29 20:59 | ChatGPT | 팀을 워크스페이스에 초대하세요 | 업데이트 · 비플랫폼 |
+| 3 | 12-29 18:38 | Notion Labs(Stripe Express 발신) | Update your Stripe account to receive your funds from Notion Labs, Inc. | 업데이트 · 비플랫폼 (도킹2 노션 마켓 정산 관련) |
+| 4 | 12-29 16:29 | AliExpress | 고객님의 소중한 의견을 들려 주세요! | 비플랫폼 |
+
+- Gmail `after:2026/12/30` 플랫폼 검색 **0통** · Gmail 12-30 받은 날짜 0통.
+- CF 스레드 1a2729aa20b718ee **4통 그대로** — SENT 1 · 수신 2 · DRAFT 1, 새 답장 **0** (마지막 지원팀 회신 12-18 13:11 KST).
+- CF 초안 r4676240120882769205 **DRAFT 유지 · 발송 0** (message id 1a297e2580b858b4 · labelIds ["DRAFT"]).
+
+NAVER INBOX(since 12-30) 2통:
+  ① 12-30 10:29:48 숨고 「[안내] 숨고 개인정보 이용내역 안내」 — **비플랫폼** (10:15 이후 신규 1통 · 12-29 12:06 mailfeed의 '숨고 안내' 안내와 같은 계열)
+  ② 12-30 00:30:57 쿠팡 「[쿠팡] 주문하신 내역을 확인해주세요」 — 비플랫폼 (10:00 회차 기확인)
+- NAVER `etsy` 0통 · NAVER `kdp` 0통 · Junk 3통은 전부 광고(교보eBook·G마켓·교보문고) — 플랫폼 0.
+- OGQ 1호 반려 메일(uid 68515 · 12-29 20:00:22 KST)은 10:00 회차 기처리(카드 대기·수정·삭제·발송 0) 그대로.
+- Etsy 샵 개설 변동 0 — 12-19 18:10 이후 **11일째** 새 메일 0.
