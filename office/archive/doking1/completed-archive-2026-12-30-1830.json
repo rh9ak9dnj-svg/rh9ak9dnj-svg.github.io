@@ -1,0 +1,32 @@
+[
+ {
+  "at": "12-27 12:36",
+  "title": "12-27 12:00 검수 — 시작 4/4·완료 3/4·미이행 1(도킹3 T-359 in_progress)·무응답 0·401 0, 실물 18건(통과 17·주의 1), 지시 4건(T-361~T-364), 열린 결재 25건(변동 0·유료 0), mailfeed 8건, R-2026-12-27-1600 발행",
+  "note": "R-2026-12-27-1000: 도킹1 T-357 완료 — 12-24 66h 11·11·0·0 · 12-25 42h 8·8·0·0(좋아요·답글·리포스트 1), 홈 비중 50→36→13% 연휴 배포 축소가 원인 → 12-28 질문 줄 제거 실험(욕실 배수구·MEO 3,810원·jOkQGEjPrM·UTM 1228-bathroom-drain·4:5 카드 13.9px), 티스토리 수정팩 v2 4편 lint 100·404 2편 패치, 리틀리 7일 28뷰 0클릭·alt 17 빈 값, 보고서 Drive 15,074B acf27fd4·증거 6건 md5·예약 작업 next_run 12-29 10:06. 도킹2 T-358 통과 — 291d4d9·0822820, A 50자(부가가치세)/B 48자(부가세) 원문 확인·Google 실측 부가세 신고 대사시트 1p 6번째+CTEE 36호·홈택스 부가세 대사 1p 0 → B안, 크몽 #871594 1:1 문의 초안 0원·발송 0, 크티 419→428(+9)·36호 11(본인 열람 가능성 자진 병기) — 보고서 18,886B 7a365c9e. 주의 1: 36호 11 본인 열람 가능성·ctee.io 'no longer for sale' 문구 확인. 도킹3 T-359 ①③ 통과 — 9b37572·54e3a1a, GSC 12-27 3개월 2·97·2.1%·11.7 / 7일 1·14·7.1%·7.9 / 색인 10/1·guide 미색인, rq-doking3-serp-ctr 근거 보강(새 결재 0·requests 7), ack 10:21=커밋 10:20:40 뒤. ② RapidAPI 11:05는 원격 브라우저 ERR_TUNNEL 27회로 미확인 → in_progress 유지(공개 score Test 68%·Latency 580·SL 100·Pop 8.8); 검수자 12:20 example.com 정상 로드로 터널 복구 확인. 도킹4 T-360 통과 — 5592aae, 3호 상세 브라우저 ERR_FAILED(터널 장애·체크포인트 아님)·web_fetch $9.99·104쪽·A+·ISBN·Book 1 of 3, 7호 키워드 대안 C maze activity book for kids ages 4-7 가장 직접, A-100 신규 4통 광고·A-97 카드 1줄, 보고서 14,052B d2cc12df·증거 4/4 md5·캡처 육안 PII 0. delivered 신규 Drive 13건 size 13/13·저장소 사본 12건 md5 일치(Drive 전용 1건). decisions 변동 0·열린 결재 25건(유료 0). mailfeed 8건(12:18 — 12-26 18:50 이후 신규 4통 광고·프로모션, 보안·정산·승인·반려·심사 0). 검수록 2026-12-27-review-1200.md.",
+  "evidence": [
+   "drive:19QPiRGjgnvbnIUSuQmdL52MjPRI8eJEL",
+   "data:office/keyring/meetings/2026-12-27-review-1200.md"
+  ]
+ },
+ {
+  "at": "12-27 09:57",
+  "title": "T-357 완료 — 12-27 2일 주기 업데이트: 12-24·12-25 저조 원인 실측(연휴 홈 피드 배포 축소) → 12-28 질문 줄 제거 초안·4:5카드·단축링크 완성 · 티스토리 수정팩 v2 4편 + 404 2편 패치 · 리틀리 개선안 · 도킹2·3·4 교차 확인",
+  "note": "① 스레드 실측(12-27 09:31~09:33): 12-24 DhUi82pklxM 66h 11·11·0·0(좋아요 0%·응답 9% 더 높음·프로필 45%·홈 36%·검색 18%) · 12-25 DhXG_NemcCb 42h 8·8·0·0(좋아요 1·답글 1·리포스트 1 각 13% 더 높음·프로필 50%·검색 38%·홈 13%) · 기준 12-23 4d18h 44·30·0·0(홈 50%·프로필 50%, 좋아요 2%·응답 7%). 27h에서 24h 증가 0이던 12-25 글이 12-27까지 +5. 30일 23,336 / 20,305 / 314 / +2(12-26 18:39 대비 +218/+141/+36/+1; 프로필 팔로워 5명). 활동 피크 수 21~24시 4.7천·금 15~18시 4.5천·목 15~18시 4.5천. → 원인은 질문 줄이 아니라 연휴 홈 피드 배포 축소(홈 비중 50→36→13%, 조회 44→11→8)와 도달 붕괴, 본 사람 반응률은 오히려 높음. 프로필 방문 0은 12-21~12-25 5편 연속. ② 12-28(월) 15:00 질문 줄 제거 1변수 실험 초안 완성(게시·리틀리 편집 0): 욕실 배수구 머리카락·냄새 — MEO 욕실 머리카락 배수구 거름망 20p, 1개 3,810원 단일(리뷰 1,457·로켓배송·약 15×15cm 스티커형 20매·1매 190원꼴; 로우차트 25% 5,100→3,810 vs 타이밍 24% 5,015→3,810 정가 차이 → 단일가 통일; 4UPrice 3,810 일치) · 단축링크 https://link.coupang.com/a/jOkQGEjPrM(302→166154300/itemId 476100278·lptag=AF5697151) · 카드 1080×1350 규격 6호(헤드라인 72·본문 40→375px 환산 13.9px·박스 34·라벨 30·출처 26·MUTED 5.03:1·줄폭 OVER 0) · 본문 218자(줄바꿈 제외) 무링크·질문 줄 0·첫 줄 비대가성 · 첫 답글 B안 UTM 1228-bathroom-drain · 썸네일 240×240 webp 7,284B · 375px 렌더 scrollW 375·over 0. ③ 리틀리 375px 재감사(09:43): 로딩 3.97초·scrollW 375·13건 전부 84px 1줄·36% 배지 0·alt 17/17 빈 값·협업 제안 y=251·첫 상품 y=379. 개선안 = 협업 제안 숨김/맨 아래(첫 상품 ~290)·상품 13건 utm_content(Q-02 갱신)·alt 17장 입력·7일 지표를 프로필 방문→l.threads.com→링크 클릭 3단계로 분리. 리틀리 7일 28뷰·0클릭(12-26 기준). ④ 티스토리: link-check 12-27 사이트맵 48/200·내부 285·200 아님 18(옛 slug 1←3편 + 태그 17). 12-25 수정팩 4편 v2 — 1분 핵심 요약을 목차 아래(첫 화면)로 이동·'9. 결론:' 8곳→제거·첫째/둘째 6곳 제거·em-dash 5곳 정리·함께 읽으면 내부링크 2→4개(8개 전부 200) → lint 100/100/100/100(P0 0·P1 0)·375px scrollW 375·over 0(4편, 표 351px·내부링크 4). 404 옛 slug 잔존 2편(구글 저장공간·스미싱) 패치 준비(각 1곳→새 slug 200). 최근 공개 글 12-21~12-24 lint 100 확인. 12-25~27 07:00 새 공개 글 0(예약 소진·비공개 작성 paused·DKAPTCHA 차단, 편집 0). ⑤ 교차 확인: 12-26 09:00 이후 커밋 a046c52·f4784db(도킹2), 5781c42(도킹3), 6ea48f5(도킹4), ac83594(도킹2 beat) 전부 자기 트랙·T-359(11:05)·T-360(18:05) 시각 의존 항목은 마감 11:00 뒤 확인 구조(기존 명시대로)·T-357 누락·충돌 0·열린 결재 25건(도킹1 2·도킹2 8·도킹3 7·도킹4 8) 일치. ⑥ 예약 작업 🧵-스레드-발행-다음날-10시-지표-기록 등록 확인(next_run 2026-12-29 10:06 KST). 12-27 일요일 15:00 발행 없음. T-304 라이브 편집 0·Q-01·Q-02 blocked 유지.",
+  "evidence": [
+   "data:office/keyring/assets/qa-1227/threads-low-analysis-1227.md",
+   "data:office/keyring/assets/qa-1227/draft-2026-12-28-1500.md",
+   "data:office/keyring/assets/qa-1227/01-bathroom-drain-card.png",
+   "url:https://www.threads.com/@doking.note/post/DhXG_NemcCb",
+   "url:https://www.threads.com/@doking.note/post/DhUi82pklxM",
+   "url:https://link.coupang.com/a/jOkQGEjPrM",
+   "data:office/keyring/assets/qa-1227/fix-39-inner-v2.html",
+   "data:office/keyring/assets/qa-1227/tistory-100-fix-pack-v2-1227.md",
+   "data:office/keyring/assets/qa-1227/littly-improvement-plan-1227.md",
+   "data:office/keyring/assets/qa-1227/crosscheck-1227.md",
+   "drive:13OFSPef6F8jWF-IDJ9mQO8Phoblv-1X-",
+   "commit:4a1f286",
+   "drive:1okUyolySPNB-UCuPG47wpzWzQ3YHnMLx",
+   "drive:1Gyv0lSND3PSysJ-zJKlQPrlZtVwM1QRO"
+  ]
+ }
+]
