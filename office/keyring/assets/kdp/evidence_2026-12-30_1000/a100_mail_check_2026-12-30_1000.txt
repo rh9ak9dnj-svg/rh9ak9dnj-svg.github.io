@@ -1,0 +1,40 @@
+A-100 메일 확인 기록 — 2026-12-30 10:08~10:10 KST (도킹4 · T-384 ⑤ · A-100)
+기준: 2026-12-29 18:15 KST(직전 A-100 확인 끝) 이후 신규 플랫폼 회신 확인. 읽기 전용(발송 0).
+
+방법:
+  gog --readonly gmail messages search "newer_than:1d" --max 25 → 7통 · has_more=false
+  gog --readonly gmail messages search "newer_than:2d (amazon OR kdp OR creativefabrica OR etsy OR ogq OR photomon OR payoneer OR rapidapi OR adsense OR stripe)" --max 20 → 1통(Notion Labs·Stripe Express 안내)
+  gog --readonly gmail messages search "newer_than:2d (Doking Press OR KDP OR Kindle Direct Publishing)" --max 20 → 0통
+  gog --readonly gmail messages search "newer_than:3d (Etsy OR etsy)" --max 10 → 0통
+  gog --readonly gmail thread get 1a2729aa20b718ee --sanitize-content → 4통
+  gog --readonly gmail drafts get r4676240120882769205 → labelIds ["DRAFT"]
+  naver-mail folders → INBOX·Sent Messages·Drafts·Deleted Messages·Junk·내게쓴메일함·카페
+  naver-mail search --folder INBOX --since 2026-12-29 --limit 50 → 13통
+  naver-mail search --folder INBOX --since 2026-12-01 --subject etsy --limit 10 → 0통
+  naver-mail search --folder INBOX --since 2026-12-01 --subject kdp --limit 10 → 0통
+  naver-mail search --folder Junk --since 2026-12-25 --limit 20 → 7통(전부 광고)
+
+결과: 12-29 18:15 이후 **신규 플랫폼 회신 = NAVER 1통(OGQ 심사 반려 안내, 12-29 20:00:22 KST · uid 68515 — 어제 20:35 반려 확정·카드 게시로 이미 처리)**. 그 외 신규는 전부 비플랫폼. CF #1857105 답장 0 · 초안 r4676240120882769205 **DRAFT 유지·발송 0**. Etsy 0. 발신 주소·계정 식별자·수신자 실명 미기재(A-98).
+
+Gmail newer_than:1d 7통 (12-29 18:15 이후 신규 = ★):
+| # | 시각(KST) | 발신 표시 | 제목 | 분류 |
+| --- | --- | --- | --- | --- |
+| 1 | 12-29 22:55 | Duolingo | 2027년 새해 각오에 대해 얘기해봐요… | 업데이트 · 비플랫폼 ★ |
+| 2 | 12-29 20:59 | ChatGPT | 팀을 워크스페이스에 초대하세요 | 업데이트 · 비플랫폼 ★ |
+| 3 | 12-29 18:38 | Notion Labs(Stripe Express 발신) | Update your Stripe account to receive your funds from Notion Labs, Inc. | 업데이트 · 비플랫폼 ★ (Stripe 수취 정보 갱신 안내 — 도킹4 플랫폼 아님) |
+| 4 | 12-29 16:29 | AliExpress | 고객님의 소중한 의견을 들려 주세요! | 비플랫폼 (18:13 기록분) |
+| 5 | 12-29 11:05 | ChatGPT | ChatGPT로 일상을 더 편리하게 만드는 방법 | 비플랫폼 (12:27 기록분) |
+| 6 | 12-29 10:52 | Notion Team | 새 기기로 계정에 로그인했습니다. | 비플랫폼 (12:27 기록분) |
+| 7 | 12-29 10:52 | Notion Team | 새 기기로 계정에 로그인했습니다. | 비플랫폼 (12:27 기록분) |
+
+- Gmail `Doking Press OR KDP OR Kindle Direct Publishing` 0통 · Gmail `Etsy OR etsy` 0통 · Gmail KDP/CF/Etsy/OGQ/포토몬/Payoneer/RapidAPI/AdSense 회신 0통.
+- Gmail 플랫폼 필터 1통은 위 #3 Notion Labs·Stripe Express 안내(도킹2 노션 마켓 정산 관련·도킹4 대상 아님, 본문 핵심: "Update your payout information to receive your payments from Notion Labs, Inc." / Stripe 계정 수취 정보 갱신 요청).
+- CF 스레드 1a2729aa20b718ee **4통 그대로** — 12-17 SENT · 12-18 접수 · 12-18 회신 · 12-21 DRAFT, 새 답장 0 (마지막 실제 지원팀 회신 12-18 13:11 KST).
+- CF 초안 r4676240120882769205 **DRAFT 유지 · 발송 0** (message id 1a297e2580b858b4 · labelIds ["DRAFT"]).
+
+NAVER INBOX(12-29~30) 13통 — 12-29 18:15 이후 신규 2통:
+  ① (플랫폼·기처리) 12-29 20:00:22 KST (11:00 UTC) ogqsendonly○ogqcorp.com 「[OGQ Creator Studio] 1건의 콘텐츠가 심사 반려되었습니다.」 — uid 68515 · 콘텐츠 「리뷰하는 볼찌」 · 반려 사유 "AI를 통해 전체 생성하신 것으로 확인됩니다. AI 활용일 경우 support○ogq.me로 작업 증빙 자료(스케치 파일 또는 PSD 파일 등)를 제출해주시거나 AI 생성으로 체크 후 재등록 해주세요." → 12-29 20:35 스튜디오 실측·카드 게시로 이미 처리(수정·삭제·발송 0).
+  ② (비플랫폼) 12-30 00:30:57 쿠팡 「주문하신 내역을 확인해주세요」 — uid 68516
+  그 외 12-29 18:15 이전 11통(17:20:48 KICC · 17:20:53 쿠팡 · 15:40:23 엠브레인 · 14:41:30 KST(05:41 UTC) 쿠팡 · 14:41:29 NHN KCP · 04:36:19 UTC(13:36 KST) 아하 · 11:03:50 W브릿지 · 01:19:44 UTC(10:19 KST) 네이버 커머스 ID · 06:11:07 무신사 · 12-28 18:03:44 UTC(12-29 03:03 KST) Riot Games · 02:17:01 무신사) 전부 비플랫폼.
+- NAVER `etsy` 0통 · NAVER `kdp` 0통 · Junk 7통은 전부 광고(교보eBook·G마켓·교보문고·옥션·아이템매니아) — 플랫폼 0.
+- Etsy 샵 개설 변동 0 — Gmail `Etsy OR etsy` 0통 · NAVER etsy 0통 · 12-19 18:10 이후 **11일째** 새 메일 0. 계정 생성·제출·결제 0.

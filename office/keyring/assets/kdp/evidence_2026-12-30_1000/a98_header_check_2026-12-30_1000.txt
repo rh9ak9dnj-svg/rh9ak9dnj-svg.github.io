@@ -1,0 +1,6 @@
+Amazon 상세 캡처 계정 헤더 가림 자동 점검 (A-98 · T-372 ④) — 실행 시각: 2026-12-30T10:07:32+09:00
+영역: x 1588~1714 · y 10~50 (1920px 폭 기준, 다른 폭은 너비 비율 환산) · 기준: RGB 각 <= 15 인 픽셀 비율 >= 99% 이면 PASS · 최소 파일 수 3
+PASS  amazon_1ho_detail_2026-12-30_1000.png  1920x945  region x1588-1714 y10-50  black 5040/5040 = 100.00%  md5 58578661ea329b49a7f7cba76e558c6c
+PASS  amazon_1ho_aplus_2026-12-30_1000.png  1920x945  region x1588-1714 y10-50  black 5040/5040 = 100.00%  md5 4df50b73db8aead4c7e47049fd227c71
+PASS  amazon_3ho_detail_top_2026-12-30_1000.png  1920x945  region x1588-1714 y10-50  black 5040/5040 = 100.00%  md5 b44cc1fa2023e7cd0d53231dcd3465af
+결과: 3/3 PASS (최소 파일 수 3 · exit 0)

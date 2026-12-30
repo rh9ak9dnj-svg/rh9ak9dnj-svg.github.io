@@ -1,0 +1,49 @@
+Amazon 공개 상세 2회 실측 기록 — 2026-12-30 10:04~10:06 KST (도킹4 · T-384 ③④)
+규칙: Amazon 검색 0회 · /dp/ 1회 로드만 · 간격 25초↑ · checkpoint/continue 차단 시 클릭·우회·재시도 0 즉시 중단 · 1호(B0HTZ7XBQY)는 12-26~29 4일째 checkpoint 뒤 첫 재시도 1회.
+
+== 0) 로드 전 연결 확인
+- https://example.com/ 1회 → 정상 로드(Example Domain · exit: KR), 10:04:2x KST. (10:04:40 date 확인 뒤 로드 착수)
+
+== 1) 로드 순서·시각 (각 1회 · 간격)
+- ① 1호 B0HTZ7XBQY — 로드 10:04:42~10:04:50(8.3s settle)·상단 캡처 10:05:05·A+ 캡처 10:05:52 · checkpoint 없음(통과)
+- ② 3호 B0HTZ9P3NM — 로드 10:05:58(10.1s 예산·4요청 대기 상태였으나 본문 전체 로드)·상단 캡처 10:06:28·A+ 캡처 10:06:40 · checkpoint 없음(통과)
+- 간격: ① 로드 → ② 로드 76초(≥25초) · 2회 모두 checkpoint/continue 없음(차단 0) · 로드 후 browser_close 완료.
+
+== 2) ① 1호 Large Print Word Search B0HTZ7XBQY ★ 12-26~29 4일째 checkpoint 뒤 첫 통과
+- URL: https://www.amazon.com/dp/B0HTZ7XBQY?th=1
+- 제목: Large Print Word Search for Seniors: 100 Relaxing Themed Puzzles, One Puzzle per Page
+- 저자: Doking Press · Paperback · In Stock
+- 브레드크럼(카테고리): Books › Humor & Entertainment › Puzzles & Games › Word Games (변동 0)
+- 가격: $13.99
+- 쪽수: 122 pages · ISBN-13 979-8148415947 · Publication date December 3, 2026 · Dimensions 8.5 x 0.28 x 11 inches
+- 리뷰: 0건 ("There are 0 customer reviews.")
+- BSR: Best Sellers Rank 행 없음 (Product details: ASIN·Publisher·Publication date·Language·Print length·ISBN-13·Item Weight·Dimensions 만)
+- A+: `From the Publisher` 노출 — 모듈1 헤드라인 "One puzzle a page, in print you can read"(12-08 정정 문구 그대로) · Large letters · 12 words a puzzle · Answers in the back · Made for a quiet half hour · Inside the book 표(Puzzles 100·Page layout One puzzle per page·Words per puzzle 12·Grid and type 14 x 14 grid, 24-point letters·Answers All 100, six solutions to a page·Pages 122·Trim size 8.5 x 11 in·Publisher Doking Press) · 5권 비교표(가격 $13.99/$9.99/$9.99/$9.99/$12.99 · 활동 100/47/48/48/120)
+- `Read sample` 버튼 노출
+- 판정: **4일째 checkpoint 해소·상세 정상 통과**. 가격·쪽수·리뷰 0·BSR 없음·A+·Read sample·카테고리 Word Games 모두 12-25 직전 실측값과 변동 0.
+
+== 3) ② 3호 Scissor Skills B0HTZ9P3NM ★ 카테고리 재확인 대상
+- URL: https://www.amazon.com/dp/B0HTZ9P3NM?th=1
+- 제목: Scissor Skills Activity Book for Kids Ages 3-5: Cut, Color & Paste: 47 Fun Cutting Practice Pages with 4 Skill Levels, from First Snips to Paper Crafts (Cut, Color & Play!)
+- 브레드크럼: Books › Children's Books › Activities, Crafts & Games › Crafts & Hobbies › Papercrafts — **한 줄만, 3번째 카테고리 `Activity Books › General` 미반영**
+- 가격 $9.99 · 104 pages · Reading age 3 - 5 years · Book 1 of 3 · 리뷰 0 ("There are 0 customer reviews.") · BSR 행 없음
+- A+ `From the Publisher` 노출(모듈 Cutting practice that grows with the child · First snips · Curves and corners · Cut and play · Three to five, four levels, no tears + Inside the book 표(Activities 47·Levels 4·Pages 104, 8.5 x 11 in·Printing One-sided, blank back on every activity·Certificate Yes·Ages 3 to 5·Trim size 8.5 x 11 in·Publisher Doking Press) + 5권 비교표)
+- `Read sample` 버튼 노출 · ISBN-13 979-8148413172 · Publication date December 3, 2026 · In Stock
+- **경과 시간 (상단 캡처 2026-12-30 10:06:28 KST 기준)**
+  - 재제출 2026-12-20 18:23 KST 이후: **231h43m** (9일 15시간 43분 28초 · 약 9.66일)
+  - 최초 제출 2026-12-17 18:20 KST 이후: **303h46m** (12일 15시간 46분 28초 · 약 12.66일)
+  - 직전 실측 12-29 18:08:46(215h45m·287h48m) + 15h57m42s(산술 일치) → 231h43m·303h46m
+- 판정: 브레드크럼 3번째 카테고리 **미반영 지속**(231h43m / 303h46m). 나머지($9.99·104쪽·리뷰 0·BSR 없음·A+·Read sample) 정상.
+
+== 4) 캡처 4장 (1920x945 · A-98 상단 우측 계정 헤더 마스킹)
+| 파일 | 바이트 | md5 | 비고 |
+| --- | ---: | --- | --- |
+| amazon_1ho_detail_2026-12-30_1000.png | 359,822 | 58578661ea329b49a7f7cba76e558c6c | 마스킹 후 · 1호 상단 |
+| amazon_1ho_aplus_2026-12-30_1000.png | 417,646 | 4df50b73db8aead4c7e47049fd227c71 | 마스킹 후 · 1호 A+ From the Publisher(상단 고정 헤더 보임) |
+| amazon_3ho_detail_top_2026-12-30_1000.png | 355,306 | b44cc1fa2023e7cd0d53231dcd3465af | 마스킹 후 · 3호 상단 |
+| amazon_3ho_aplus_2026-12-30_1000.png | 388,366 | e7c729013afd662828868b5ec837edc3 | A+ From the Publisher(헤더 화면 밖, 계정 표시 0) |
+
+- 마스킹: 3장 상단 우측 x 1588~1714 · y 10~50(1920px 폭 기준)을 #000000 검은 박스로 덮음(원본에 `Hello, DOHOON / Account & Lists` 표시).
+- 자동 점검: `python3 kdp-project/tools/check_amazon_header_masked.py <3장> --min-files 3 --json ...` → **3/3 PASS · 100.00%(5040/5040) · exit 0** → `a98_header_check_2026-12-30_1000.txt/.json`.
+- 육안 확인: 3장 확대 크롭(1560~1920 x 0~70 → 4배)에서 검은 박스 안 잔여 글자 0 · 박스 밖 `Returns & Orders`·`Cart` 유지.
+- 3호 A+ 캡처는 스크롤 후 헤더가 화면 밖이어서 계정 표시 0(마스킹 불필요).

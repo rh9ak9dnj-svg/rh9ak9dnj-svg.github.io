@@ -1,0 +1,137 @@
+{
+ "schema": 1,
+ "kind": "agent-archive",
+ "agent": "doking4",
+ "movedAt": "2026-12-30T10:15:00+09:00",
+ "note": "12-30 10:00 T-384(R-2026-12-30-1000) 회차 갱신 때 completed 상한(12)을 넘은 1건과 delivered 교체로 밀려난 직전(12-29 18:22분) delivered 19건을 원문 그대로 옮겨 두었다. completed 1건, delivered 19건. 화면은 읽지 않는다.",
+ "completed": [
+  {
+   "at": "12-25 12:36",
+   "title": "12-25 T-348 — 6호 상세 1회 재측정 통과(2회 연속 blocked 아님) · 3호 A안 새 판 재출간 체크리스트 · Etsy 0 진전 확인",
+   "note": "① Amazon 검색 0·6호 B0HV3MCJX5 1회 로드 12:24 통과(체크포인트 없음): $9.99·106쪽·리뷰 0·BSR 행 없음·A+ From the Publisher+5권 비교표·브레드크럼 Papercrafts·ISBN 979-8149633012·Book 2 of 3·발행 Dec 7 2026·3–5세. 12-25 10:06 blocked 1회 뒤 통과 → 2회 연속 blocked 아님(중단 조건 미충족). 캡처 3장 A-98 마스킹. ② 3호 A안 새 판 재출간 체크리스트(0원): 제목 유지+부제 130자=177자(≤200)·72h 잠금 재확인·새 무료 KDP ISBN·바코드 자리 2×1.2in clean·표제지/판권 빌드 목록·설명 첫 줄 Previously published as …·시리즈 Book #1 순서·구 ASIN Unpublish 순서/리스크 13·D+0~D+28 일정. 앞표지 글자 무변경 실사양 확인. ③ Etsy 0 진전: 마지막 확인 12-19 18:10, 12-20 A-97 카드 이후 변동 0, Gmail·NAVER etsy 0. ④ A-100: Gmail 1d 9통 중 신규 1통 Klook 프로모션, 플랫폼 0. ⑤ Drive 검수함+evidence_2026-12-25_1225 6건 업로드·재다운로드 md5 6/6 일치. 저장·Publish·발송 0.",
+   "evidence": [
+    "drive:1zMSf41qHFD5WryF9Y6MQ6MhDOb6Xwqbs",
+    "drive:1LFeZhOFTzBUN2u7deXx7Ack9MXAbMAuO",
+    "drive:1L3sWPUbSOHEQCoU_Rk8ew-dUWu7hYygH",
+    "data:office/keyring/assets/kdp/KDP_3호_A안_새판_재출간_체크리스트_2026-12-25.md",
+    "data:office/keyring/assets/kdp/KDP_12-25_1225_6호상세재측정_T348_2026-12-25.md"
+   ]
+  }
+ ],
+ "delivered": [
+  {
+   "at": "12-29 18:22",
+   "drive": "2026-12-29_48h_품질업데이트_도킹4.md",
+   "bytes": 14323,
+   "id": "1QK7BoOTdVs_wzFmqZXtR09DZNeABIguS"
+  },
+  {
+   "at": "12-29 18:22",
+   "drive": "a100_mail_check_2026-12-29_1805.txt",
+   "bytes": 4511,
+   "id": "1d6tKt6Jj5nFBXWv0I6w39q6E1BLaIGbq"
+  },
+  {
+   "at": "12-29 18:22",
+   "drive": "a98_header_check_2026-12-29_1805.json",
+   "bytes": 1346,
+   "id": "1F8j6BKIYi4kXxZP02dVtb51MxyFNNuK1"
+  },
+  {
+   "at": "12-29 18:22",
+   "drive": "a98_header_check_2026-12-29_1805.txt",
+   "bytes": 3220,
+   "id": "1ZbVVJLtDb_sh66VQHhvHMH3eVuCoDT12"
+  },
+  {
+   "at": "12-29 18:22",
+   "drive": "amazon_3ho_aplus_2026-12-29_1805.png",
+   "bytes": 399352,
+   "id": "1-kwZsv1C4enHSFLYTXfZoUug_F9NYfv0"
+  },
+  {
+   "at": "12-29 18:22",
+   "drive": "amazon_3ho_detail_top_2026-12-29_1805.png",
+   "bytes": 352157,
+   "id": "1n-lH1LiQ02rGrhuPZ90eocpArJOMWSGW"
+  },
+  {
+   "at": "12-29 18:22",
+   "drive": "amazon_4ho_detail_2026-12-29_1805.png",
+   "bytes": 308274,
+   "id": "1CULpLjouDlrzcTlkH66U0AQaPKBRiaRC"
+  },
+  {
+   "at": "12-29 18:22",
+   "drive": "amazon_6ho_detail_2026-12-29_1805.png",
+   "bytes": 329450,
+   "id": "18BJFIhJVIqqXOZCicjBuLdbE8zMELCnC"
+  },
+  {
+   "at": "12-29 18:22",
+   "drive": "amazon_7ho_detail_top_2026-12-29_1805.png",
+   "bytes": 341092,
+   "id": "1rbpLcEUt7lMiG6pnUmRrIVLclw7qraib"
+  },
+  {
+   "at": "12-29 18:22",
+   "drive": "amazon_detail_measure_2026-12-29_1805.txt",
+   "bytes": 6110,
+   "id": "1P6gVzfmPt8w-aVcK0UsmPHKGfdlZ4yE6"
+  },
+  {
+   "at": "12-29 18:22",
+   "drive": "backmatter_check_2026-12-29.json",
+   "bytes": 2913,
+   "id": "130WOQDtw14piUw9v-TBzbvZid7MXYKrx"
+  },
+  {
+   "at": "12-29 18:22",
+   "drive": "check_amazon_header_masked.py",
+   "bytes": 7313,
+   "id": "1YLhWHH-y8eSbE7KXTP34XpY6tcH0Oqi0"
+  },
+  {
+   "at": "12-29 18:22",
+   "drive": "etsy_verify_result_2026-12-29.json",
+   "bytes": 6715,
+   "id": "18jmfHkX3iJw9y8-5927ETJDnbpcMtCKf"
+  },
+  {
+   "at": "12-29 18:22",
+   "drive": "etsy_verify_result_2026-12-29.md",
+   "bytes": 6124,
+   "id": "1m_YtIlSzNTGnAmiCIh4u_H2vfgIp-pYl"
+  },
+  {
+   "at": "12-29 18:22",
+   "drive": "integrity_2026-12-29_1805.txt",
+   "bytes": 2261,
+   "id": "1P_Rm28j-czv6eBvvtHtVAwx_wtw6CRbk"
+  },
+  {
+   "at": "12-29 18:22",
+   "drive": "reprint_check_2026-12-29.json",
+   "bytes": 18935,
+   "id": "1gG3scRcEoddg0emXcipNXv976Inzyj5l"
+  },
+  {
+   "at": "12-29 18:22",
+   "drive": "reprint_check_2026-12-29.md",
+   "bytes": 9921,
+   "id": "1R7xlqeRarMn_HIjhsjauVaoR-3Q7leMa"
+  },
+  {
+   "at": "12-29 18:22",
+   "drive": "reprint_failcase_result_2026-12-29.txt",
+   "bytes": 6809,
+   "id": "1i7QbXYdw-3Yy9jbNjCPb8sIzKEC7CGFQ"
+  },
+  {
+   "at": "12-29 18:22",
+   "drive": "validators_2026-12-29_1805.txt",
+   "bytes": 4390,
+   "id": "1i4zM8rtvQS-Zz1o62ivEG8_B7_my5Ju2"
+  }
+ ]
+}
