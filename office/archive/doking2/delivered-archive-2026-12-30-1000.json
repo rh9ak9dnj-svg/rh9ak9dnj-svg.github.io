@@ -1,0 +1,38 @@
+{
+ "schema": 1,
+ "kind": "delivered-archive",
+ "id": "doking2",
+ "note": "카드 delivered 상한(20건) 때문에 12-30 10:00 T-382 회차에서 내린 오래된 기록 5건. 카드에서 지워도 근거는 남긴다.",
+ "items": [
+  {
+   "at": "12-25 16:34",
+   "drive": "2026-12-25_pa22_크몽상세이미지_점검표_도킹2.md",
+   "id": "1UhHOZnk93BtMIMLIMLYYNhG8OI0y0QP3",
+   "bytes": 8516
+  },
+  {
+   "at": "12-25 16:35",
+   "drive": "2026-12-24_pa23_외부채널_영문글_초안_도킹2.md (제목 70자 정정판 덮어쓰기)",
+   "id": "17_REqH2cu4WHFVZAsnR0XfLLpIc1fTnh",
+   "bytes": 12941
+  },
+  {
+   "at": "12-24 19:02",
+   "drive": "2026-12-24_T342_T338_완료보고_도킹2.md",
+   "id": "15f4VRuaGpY6eQSzpoY-UmtqI8dolany9",
+   "bytes": 11672
+  },
+  {
+   "at": "12-24 19:01",
+   "drive": "2026-12-24_pa23_외부채널_영문글_초안_도킹2.md",
+   "id": "17_REqH2cu4WHFVZAsnR0XfLLpIc1fTnh",
+   "bytes": 12863
+  },
+  {
+   "at": "12-24 10:30",
+   "drive": "2026-12-24_pa30_유료상세_문구안_확정_도킹2.md",
+   "id": "13tTmxsLEOd_LLZIb8bq35MYBhSzpEuW3",
+   "bytes": 7984
+  }
+ ]
+}
