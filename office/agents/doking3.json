@@ -35,52 +35,63 @@
   },
   "note": "12-30 11:15 회차(T-383) done 마감. beat 11:15:41 auth=ok(첫 호출 401 → gh api user 확인 후 재실행 ok). ① RapidAPI 12-30 11:05 scheduled 2행 모두 Failed(502 no-deploy ×4, 2,709·1,340 ms)·Health FAILURE(11:05:13)·4일 만에 중복 트리거 재발(2초 간격) → §11 해소 판정 철회·T-347 초안 발송 0·rq-doking3-rapidapi-support 상정 0. 공개 Test 78→75%(18/24·§14-3 83% 예측 빗나감): 12-16 Failed 1 이탈+오늘 Failed 2 진입=18/24=75.0%. 11:25:45 직접 GET /health 200(15.59 s·uvicorn) — 서비스 정상, 11:05 콜드 웨이크 실패 추정. 검산 스크립트 44행(성공 27·실패 17)·관측 17점 17/17 적중 exit 0·12-31 19/23=83%·01-13 14/14=100% → tracker §15·rapidapi-healthcheck-evidence-2026-12-30.md·캡처 5장(아바타 가림). ② 1호 SnapCode 146·13·5·0·결제 0·순위 13/13 동일→정리 판정 1쪽 권고. ③ GSC 3개월 2·103·1.9%·12.6·7일 0·14·0%·16·색인 10/1(26.12.25)·guide 미색인. ④ wonback-edge 미승인(decisions 3행·마지막 d-1219-003)→A-97 ② 보류 유지·패치 적용 0·공개 수정 0. ⑤ Q-01~Q-07 blocked·requests 7 유지. 메일: 10:20 이후 Gmail 0(최신 12-29 22:55 Duolingo)·NAVER INBOX 1(10:29 숨고 개인정보 이용내역 안내 — 도킹3 무관)·Junk 0(09:46 교보eBook 광고, 10:20 이전) — 도킹3 제품 심사·반려·정산·보안 변동 0. 작업 커밋 c458552 뒤 ack."
  },
- "mood": "12-30 11:15 T-383 done: ① RapidAPI 11:05 scheduled 2행 모두 Failed(502 no-deploy ×4)·Health FAILURE·Test 78→75%(18/24·§14 83% 예측 빗나감)·검산 17/17·12-31 83%·100% 01-13. ② 1호 정리 권고 1쪽. ③ GSC 3개월 2·103·1.9%·12.6·7일 0·14·0%·16·색인 10/1. ④ wonback-edge 미승인 → A-97 ② 보류. ⑤ 결재 7건 blocked·메일 변동 0.",
+ "mood": "12-30 48h: 3호 오류 추적 ID·404 힌트·README 코드표(1119caa·pytest 333), 5호 retainer-floor NaN/Infinity(cb36a1e·회귀 22/22) 실제 수정·라이브 확인. 1호 148+30·2호 162+41·4호 159·plugin.zip 불변, 5호 11페이지 0px. 메일 변동 0·결재 7건 blocked 유지.",
  "current": [
   {
    "title": "도킹3 2호 (피그마 다국어 검수)",
    "kind": "waiting",
    "progress": null,
    "status": "",
-   "note": "12-28 48h: verify 162/162·claims 41·oneclick zip↔dist md5 3/3·Polar $19 200(47,766B). 잔여 = 데스크톱 30분 실기·20초 GIF·Community 게시(2FA), rq-doking3-pa06 blocked. 수정 0."
+   "note": "12-30 48h: verify 162/162·claims 41·oneclick zip↔dist md5 일치·Polar $19 200(47,764B). 잔여 = 데스크톱 30분 실기·20초 GIF·Community 게시(2FA), rq-doking3-pa06 blocked. 수정 0."
   },
   {
    "title": "도킹3 4호 (프레이머 유료 플러그인)",
    "kind": "waiting",
    "progress": null,
    "status": "",
-   "note": "12-28 48h: vitest 159·tsc 0·verify·plugin.zip↔dist 5파일 sha256 일치(동결 유지)·README 머리 가격 $32 정정(93a75e0·문서만). 잔여 = 제출 승인+마켓 이미지(rq-doking3-creator blocked)."
+   "note": "12-30 48h: vitest 159·tsc 0·check-secrets 0·plugin.zip sha256 c1b6305c 불변(동결 유지). 잔여 = 제출 승인+마켓 이미지(rq-doking3-creator blocked)."
   },
   {
    "title": "도킹3 3호 (인보이스 API)",
    "kind": "active",
-   "progress": 90,
+   "progress": 92,
    "status": "",
-   "note": "12-30 T-383①: 11:05 scheduled 2행 모두 Failed(502 no-deploy, 2,709·1,340 ms)·Health FAILURE·Test 78→75%(18/24). tracker §15·검산 17/17·12-31 83%·100% 01-13. 중복 트리거 재발. rq-doking3-deprecatedplan·wfperm blocked."
+   "note": "12-30 48h: 오류 추적 ID 계약 수정(1119caa·pytest 330→333·라이브 x-request-id=본문 ID·405 allow 유지·?raw=1 null 해소·/mcp 봉투 ID·404 힌트 경로별·README 코드표 7개) · 18 URL 200·320~414px 0px. 남은 병목 = RapidAPI 중복 트리거/콜드 웨이크(rq-doking3-wfperm·deprecatedplan blocked)."
   },
   {
    "title": "도킹3 1호 (VS코드 스니펫)",
    "kind": "active",
    "progress": 70,
    "status": "",
-   "note": "12-30 10:07~10:11 T-383② 실측: 내려받기 146(144→+2)·설치 13(0)·updateCount 5·평점 0·결제 0(Polar $9 200·50,394B)·v0.3.3·순위 13/13 동일(2/50·1/50·4/50). 12-23~12-30 판정 1쪽 권고 = 정리(4주 유료 전환 0·추가 투자 중단·0원 동결·외부 변경 0). 증거 snapcode/t383-snapcode-verdict-2026-12-30.md."
+   "note": "12-30 10:07~10:11 T-383② 실측: 내려받기 146·설치 13·updateCount 5·평점 0·결제 0·순위 13/13 동일 → 12-23~12-30 판정 = 정리(추가 투자 중단·0원 동결). 12-30 48h 회차에서 테스트 148/148·claims 30·vsix md5 9160c510 불변 재확인. 증거 snapcode/t383-snapcode-verdict-2026-12-30.md."
   },
   {
    "title": "도킹3 상시 (48시간 주기 제품 퀄리티 업데이트)",
    "kind": "routine",
    "progress": null,
    "status": "",
-   "note": "12-30 11:15 T-383 done: ① RapidAPI 2행 모두 Failed(502)·Test 75%(18/24)·§15·검산 17/17. ② 1호 146·13·5·0·순위 동일 → 정리 권고 1쪽. ③ GSC 3개월 2·103·1.9%·12.6·7일 0·14·0%·16·색인 10/1·guide 미색인. ④ wonback-edge 미승인·A-97 ② 보류. ⑤ blocked·메일 변동 0."
+   "note": "12-30 11:43 48h 회차: 3호 오류 추적 ID(1119caa·pytest 333)·404 힌트·README 코드표 + 5호 retainer NaN/Infinity(cb36a1e·회귀 22/22) 실제 수정. 1~5호 전수 재측정 이상 0 · 메일 변동 0 · Q-01~Q-07 blocked."
   },
   {
    "title": "도킹3 5호 (WonBack 달러 애드센스 웹툴)",
    "kind": "active",
-   "progress": 60,
+   "progress": 62,
    "status": "",
-   "note": "12-30 10:10~10:14 T-383③ GSC 읽기 전용 갱신: 3개월 2·103·1.9%·12.6(노출 +6·신규 korea tax refund calculator 0/5)·7일 0·14·0%·16(12-28 신규 6노출)·색인 10/1(26.12.25 변동 0)·guide 미색인 그대로·색인 요청 0. wonback-edge 미승인·A-97 ② 보류·공개 수정 0."
+   "note": "12-30 48h: retainer-floor NaN·Infinity 수정(cb36a1e·회귀 22/22)·11페이지 320/375/414px 0px·링크 0·sitemap lastmod 11건 일치. 잔여 = retainer-floor/guide meta description 206·185자(승인 대기 serp-ctr/guide-boost 와 함께) · wonback-edge 미승인·공개 수정 0."
   }
  ],
  "completed": [
+  {
+   "at": "12:12",
+   "title": "12-30 48h 퀄리티 업데이트 — 3호 오류 추적 ID/404 힌트/README 코드표 3건 + 5호 retainer-floor NaN·Infinity 1건 실제 수정·라이브 재검증",
+   "note": "11:44:51 beat(auth=ok, 첫 호출 401 → gh api user 확인 후 재실행) ~ 12:12 KST. ① 3호(커밋 1119caa·Render 11:58): 수정 전 라이브에서 성공 응답만 X-Request-Id 헤더, 404·405·403·422·500 은 본문만 → 오류 전 경로 헤더 추가(405 Allow 병합 유지), /demo/scanned?raw=1 422 가 request_id:null 이던 것을 실제 req_ ID 로, /mcp 키 실패 봉투에 request_id+헤더, 404 힌트를 경로별(/demo→/demo·/formats→/v1/formats·API→openapi)로, README §4 코드표에 EMPTY_DOCUMENT·UNSUPPORTED_MEDIA_TYPE·BAD_REQUEST·CONFLICT·INTERNAL·DIRECT_ACCESS_BLOCKED·LICENSE_SERVICE_UNAVAILABLE 명시. pytest 330→333, 신설 test_readme_documents_every_error_code_the_api_can_answer 가 코드(AST)+상태맵↔README 코드표를 대조해 재발을 막는다. ② 5호(사이트 cb36a1e·Pages 11:55): retainer-floor 마진0%·할인0% → Verdict 'NaN% of the profit'(0÷0), cost 1e308·hours 0.0001 → 'Infinity%' → 비유한 값 '—' 로, 기본값 $139.52·95% 불변. 회귀 C10 3검사 신설 19→22/22. ③ 전수 재측정: 1호 148/148·claims 30·vsix md5 9160c510 불변 · 2호 162/162·claims 41·zip↔dist md5 일치·Polar $19 200(47,764B) · 4호 159/159·tsc 0·check-secrets 0·plugin.zip c1b6305c 불변 · 3호 18 URL 200·320~414px 0px · 5호 11페이지 320/375/414px 0px·콘솔·4xx/5xx 0·내부 링크 0·sitemap lastmod 11건=실제 커밋일. ④ 메일: Gmail 24h 4통(Duolingo·ChatGPT·Notion Labs/Stripe·AliExpress)·NAVER 12-29 이후 15통(쿠팡·KCP·KICC·엠브레인·OGQ 반려 등) — 도킹3 제품 심사·반려·정산·보안 변동 0. decisions 3행 그대로(d-1219-003). ⑤ Q-01~Q-07 blocked 유지·공개 문구·리스팅·플랜·제출 변경 0.",
+   "evidence": [
+    "office/keyring/assets/wonback/t386-48h-2026-12-30.md",
+    "office/keyring/assets/wonback/screenshots-1230/after-verdict-fixed-1230.png",
+    "commit:global-invoice-api 1119caa",
+    "commit:site cb36a1e"
+   ]
+  },
   {
    "at": "11:27",
    "title": "T-383 마감 — ① RapidAPI 12-30 11:05 scheduled 2행 모두 Failed(502 no-deploy ×4, 2,709·1,340 ms)·4일 만에 중복 트리거 재발·Health FAILURE·Test 78→75%(18/24·§14 83% 예측 빗나감)→tracker §15·검산 17/17·12-31 83%·100% 도달 01-13 ② 1호 SnapCode 12-30 실측 146·13·5·0·결제 0·순위 13/13 동일→정리 판정 1쪽 권고 ③ GSC 3개월 2·103·1.9%·12.6·7일 0·14·0%·16·색인 10/1·guide 미색인 ④ wonback-edge 미승인 A-97 ② 보류 유지·공개 수정 0 ⑤ 메일·결정 변동 0",
@@ -222,16 +233,6 @@
     "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/invoice-api/rapidapi-t339-schedule-single-every1day-2026-12-24.png",
     "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/invoice-api/rapidapi-t339-schedule-edit-every24h-2026-12-24.png",
     "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/invoice-api/rapidapi-t339-results-two-rows-2026-12-24.png"
-   ]
-  },
-  {
-   "at": "12:15",
-   "title": "12-24 48시간 퀄리티 업데이트 — 3호 잘못된 JSON 본문 500 INTERNAL→422 INVALID_BODY(봉투 통일·pytest 324) · 5호 복사 문구 'by ₩0' 수정·회귀 C7 2검사(16/16) · 1호 테스트 경쟁(143/5→동시 2회 148/148) · 공개 7페이지 favicon 404·sitemap lastmod",
-   "note": "11:43~12:15 KST. beat 11:44:40+11:59 재확인. 실측: 1호 내려받기 143·설치 11·순위 API 회복(2/50·1/50·4/50·6/50)·148/27·vsix↔dist 일치 / 2호 162·41·zip 3/3·Polar $19 200 / 3호 pytest 316→324·라이브 콜드 502→/v1/formats 21.46s·Polar $29 200·11 URL 320~414px 0px / 4호 159·tsc 0·zip 5/5 / 5호 회귀 16/16. 수정 4건: 1ce5c3d(3호 INVALID_BODY 422·RequestValidationError 통일·TaxIdBody TAX_NO·README/deploy §9.10) · a9ca713(5호 복사 문구 'No pass is cheaper at this ride count'·C7 2검사·climate-card lastmod 12-24·7페이지 favicon) · 47a9e30(1호 buildBundles pid별 임시파일). 결재 5건 blocked(decisions d-1219-003 이후 변동 0)·미승인 공개 수정 0. 메일 Gmail 5·네이버 13 도킹3 변동 0.",
-   "evidence": [
-    "url:https://github.com/rh9ak9dnj-svg/global-invoice-api/commit/1ce5c3d",
-    "url:https://github.com/rh9ak9dnj-svg/snapcode-studio/commit/47a9e30",
-    "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/commit/a9ca713"
    ]
   }
  ],
@@ -389,5 +390,17 @@
    "naver": true
   }
  },
- "seedNote": "12-09 신규 구조 시드 — 원본 data.json/data.json 에서 옮겼다. 첫 회차(12-10 10:00)부터 beat·ack 를 직접 남긴다."
+ "seedNote": "12-09 신규 구조 시드 — 원본 data.json/data.json 에서 옮겼다. 첫 회차(12-10 10:00)부터 beat·ack 를 직접 남긴다.",
+ "archive": [
+  {
+   "at": "12:15",
+   "title": "12-24 48시간 퀄리티 업데이트 — 3호 잘못된 JSON 본문 500 INTERNAL→422 INVALID_BODY(봉투 통일·pytest 324) · 5호 복사 문구 'by ₩0' 수정·회귀 C7 2검사(16/16) · 1호 테스트 경쟁(143/5→동시 2회 148/148) · 공개 7페이지 favicon 404·sitemap lastmod",
+   "note": "11:43~12:15 KST. beat 11:44:40+11:59 재확인. 실측: 1호 내려받기 143·설치 11·순위 API 회복(2/50·1/50·4/50·6/50)·148/27·vsix↔dist 일치 / 2호 162·41·zip 3/3·Polar $19 200 / 3호 pytest 316→324·라이브 콜드 502→/v1/formats 21.46s·Polar $29 200·11 URL 320~414px 0px / 4호 159·tsc 0·zip 5/5 / 5호 회귀 16/16. 수정 4건: 1ce5c3d(3호 INVALID_BODY 422·RequestValidationError 통일·TaxIdBody TAX_NO·README/deploy §9.10) · a9ca713(5호 복사 문구 'No pass is cheaper at this ride count'·C7 2검사·climate-card lastmod 12-24·7페이지 favicon) · 47a9e30(1호 buildBundles pid별 임시파일). 결재 5건 blocked(decisions d-1219-003 이후 변동 0)·미승인 공개 수정 0. 메일 Gmail 5·네이버 13 도킹3 변동 0.",
+   "evidence": [
+    "url:https://github.com/rh9ak9dnj-svg/global-invoice-api/commit/1ce5c3d",
+    "url:https://github.com/rh9ak9dnj-svg/snapcode-studio/commit/47a9e30",
+    "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/commit/a9ca713"
+   ]
+  }
+ ]
 }
