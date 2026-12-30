@@ -11,8 +11,8 @@
   "auth": "ok"
  },
  "ack": {
-  "round": "R-2026-12-30-1000",
-  "at": "11:28",
+  "round": "R-2026-12-30-1600",
+  "at": "12:27",
   "items": {
    "A-90": "done",
    "Q-01": "blocked",
@@ -22,7 +22,7 @@
    "Q-05": "blocked",
    "Q-06": "blocked",
    "Q-07": "blocked",
-   "T-383": "done"
+   "T-387": "done"
   },
   "blockedBy": {
    "Q-01": "rq-doking3-creator 대표님 결재 대기(D+16)",
@@ -33,7 +33,7 @@
    "Q-06": "rq-doking3-serp-ctr 대표님 결재 대기(D+4·최종 문안 확정·공개 수정 0)",
    "Q-07": "rq-doking3-wonback-edge 대표님 결재 대기(12-30 18:30 검수 전 미승인 — decisions 신규 0·패치 3개 적용 0·A-97 ② 보류 유지·공개 수정 0)"
   },
-  "note": "12-30 11:15 회차(T-383) done 마감. beat 11:15:41 auth=ok(첫 호출 401 → gh api user 확인 후 재실행 ok). ① RapidAPI 12-30 11:05 scheduled 2행 모두 Failed(502 no-deploy ×4, 2,709·1,340 ms)·Health FAILURE(11:05:13)·4일 만에 중복 트리거 재발(2초 간격) → §11 해소 판정 철회·T-347 초안 발송 0·rq-doking3-rapidapi-support 상정 0. 공개 Test 78→75%(18/24·§14-3 83% 예측 빗나감): 12-16 Failed 1 이탈+오늘 Failed 2 진입=18/24=75.0%. 11:25:45 직접 GET /health 200(15.59 s·uvicorn) — 서비스 정상, 11:05 콜드 웨이크 실패 추정. 검산 스크립트 44행(성공 27·실패 17)·관측 17점 17/17 적중 exit 0·12-31 19/23=83%·01-13 14/14=100% → tracker §15·rapidapi-healthcheck-evidence-2026-12-30.md·캡처 5장(아바타 가림). ② 1호 SnapCode 146·13·5·0·결제 0·순위 13/13 동일→정리 판정 1쪽 권고. ③ GSC 3개월 2·103·1.9%·12.6·7일 0·14·0%·16·색인 10/1(26.12.25)·guide 미색인. ④ wonback-edge 미승인(decisions 3행·마지막 d-1219-003)→A-97 ② 보류 유지·패치 적용 0·공개 수정 0. ⑤ Q-01~Q-07 blocked·requests 7 유지. 메일: 10:20 이후 Gmail 0(최신 12-29 22:55 Duolingo)·NAVER INBOX 1(10:29 숨고 개인정보 이용내역 안내 — 도킹3 무관)·Junk 0(09:46 교보eBook 광고, 10:20 이전) — 도킹3 제품 심사·반려·정산·보안 변동 0. 작업 커밋 c458552 뒤 ack."
+  "note": "12-30 16:00 회차(T-387) done 마감. beat 12:15:01 auth=ok(gh api user 확인). ① 1호 SnapCode — T-383 정리 판정은 이미 추가 투자 중단·0원 동결이고 미응답 0원 결재 7건이 쌓여 있어 결재 상정 없이 0원 동결 유지로 확정: requests 7 유지·새 카드 0·외부 삭제·비공개는 필요해질 때만 별도 결재. 근거 146·13·5·0·v0.3.3·4주 유료 전환 0·순위 13/13 → t383-snapcode-verdict §7. ② RapidAPI 12-30 11:05 2행 추적(12:16~12:22 원격 브라우저 읽기 전용·저장 0·browser_close): Schedule 1개뿐(ON·Every 1 day, 편집 Every 24 hours·Environment None·Locations 1곳 → Cancel)·다음 실행 시각·생성/수정 이력 표기 없음·Analytics Summary 27/17/44(44행 일치). #1 6f595db8… 2,709 ms: 1,987.01 ms 502(02:05:11 GMT·rndr-id 15393150-38d0-4b21·cf-ray a71d7a5e0b1db262-IAD·no-deploy)→719.16 ms 502(02:05:12). #2 423a0b05… 1,340 ms: 757.05 ms 502(02:05:09·4d951572-92e3-4978·a71d7a57e9342ade-IAD·no-deploy)→579.54 ms 502(02:05:10·1ed7a964-c15a-407c·a71d7a5ca8b82ade-IAD). 4회 모두 no-deploy·html·cloudflare. 추정: 간격 약 0.2~1.7초·#2가 먼저(표 순서≠시간순)·2차 재시도 0.58~0.72초 즉시 502(12-24는 15초 대기 뒤 200). 미확인: 정확한 트리거 초/ms·중복 원인. 12-22·24·25·30 중 2행 모두 실패는 처음 → tracker §16·t387 trace·캡처 5장(아바타 가림). ③ 12-31 11:05 대조표(18/22 기점: 1행 성공 19/23 83%·2행 성공 20/24 83%·1성공 1실패 19/24 79%·1행 실패 18/23 78%·2행 모두 실패 18/24 75%)+체크리스트 9항. ④ decisions 신규 0(3행·d-1219-003)→wonback-edge 미승인·A-97 ② 보류 유지·공개 수정 0. ⑤ Q-01~Q-07 blocked·requests 7. 메일: 11:45 이후 Gmail 신규 0·NAVER INBOX 신규 0·Junk 0(최신 10:29 숨고) — 도킹3 심사·반려·정산·보안 변동 0. 작업 커밋 ad1be61 뒤 ack."
  },
  "mood": "12-30 16:00 T-387: ① 1호 SnapCode 결재 없이 0원 동결 유지 확정. ② 12-30 11:05 2행 추적 — 스케줄 1개뿐, 4회 모두 502 no-deploy, #2가 먼저(약 0.2~1.7초), 2행 모두 실패는 처음 → tracker §16. ③ 12-31 11:05 대조표 83/83/79/78/75%·체크리스트. ④ wonback-edge 미승인 유지. ⑤ 결재 7건 blocked·메일 변동 0.",
  "current": [
