@@ -1,14 +1,14 @@
 #!/usr/bin/env python3
-"""T-379 ① RapidAPI 공개 "Test" 배지 14일 캘린더 롤링 예측식 자동 검산 (2026-12-29).
+"""T-379 ① RapidAPI 공개 "Test" 배지 14일 캘린더 롤링 예측식 자동 검산 (2026-12-29 · 12-30 갱신).
 
-- 실행 로그(12-03 ~ 12-29, tracker §1-2·§5~§13 실측 42행)와 공개 Test 배지 관측 16점을 대조한다.
+- 실행 로그(12-03 ~ 12-30, tracker §1-2·§5~§13·§15 실측 44행)와 공개 Test 배지 관측 17점을 대조한다.
 - 모형: Test(t) = round_half_up( 성공(t) / 전체(t) * 100 ), 창 = 달력 14일 [t-13 .. t] (그날 관측 시각까지의 실행만).
 - 예측식(전일 대비): 분자(t) = 분자(t-1) - 이탈성공(t-14) + 당일성공(t)
                     분모(t) = 분모(t-1) - 이탈전체(t-14) + 당일전체(t)
   → 당일 새 실행(보통 scheduled 1행 Successful) +1 을 분모에 반드시 넣는다(12-28 82%·12-29 정정의 원인).
 - 두 방법(① 관측 시각 직접 창 합산 ② 이탈·진입 증분 재귀)으로 각각 계산해 값이 같은지 확인하고,
   관측 16점과 대조해 적중 수를 출력한다.
-- 마지막에 12-30 ~ 01-08 궤적표를 "매일 scheduled 1행 Successful" 가정으로 계산한다(미래는 추정).
+- 마지막에 12-31 ~ 01-13 궤적표를 "매일 scheduled 1행 Successful" 가정으로 계산한다(미래는 추정). 12-30 실측 2행 모두 Failed(18/24 = 75%)를 기점으로 한다.
 """
 from __future__ import annotations
 
@@ -65,6 +65,9 @@ LOG = [
     ("2026-12-27", "11:05", "scheduled", True),
     ("2026-12-28", "11:05", "scheduled", True),
     ("2026-12-29", "11:05", "scheduled", True),
+    # §15 (#43~#44) — 12-30 11:05 scheduled 2행 모두 Failed(502 no-deploy)
+    ("2026-12-30", "11:05", "scheduled", False),
+    ("2026-12-30", "11:05", "scheduled", False),
 ]
 
 # ── 공개 Test 배지 관측 16점 (시각, 배지 %, 출처 절)
@@ -85,6 +88,7 @@ OBS = [
     ("2026-12-27", "12:45", 70, "§11-2"),
     ("2026-12-28", "11:50", 74, "§12-2"),
     ("2026-12-29", "11:19", 78, "§13-2"),
+    ("2026-12-30", "11:25", 75, "§15-2"),
 ]
 
 
@@ -152,7 +156,7 @@ def main() -> int:
     obs_times = [_dt(d, t) for d, t, _p, _s in OBS]
     rec = recurrence(obs_times)
 
-    print("\n== 관측 16점 대조 (모형: 달력 14일 [t-13..t] 롤링 성공률, 반올림 half-up) ==")
+    print("\n== 관측 17점 대조 (모형: 달력 14일 [t-13..t] 롤링 성공률, 반올림 half-up) ==")
     print(f"{'#':>2}  {'관측 시각':<16} {'①직접':>8} {'②재귀':>8} {'예측%':>5} {'실측%':>5}  판정")
     hits = 0
     for i, ((d, t, p, src), at) in enumerate(zip(OBS, obs_times), 1):
@@ -165,15 +169,15 @@ def main() -> int:
         print(f"{i:>2}  {d} {t:<5} {f'{n1}/{d1}':>8} {f'{n2}/{d2}':>8} {p1:>5} {p:>5}  {'적중' if ok else '불일치'}  ({src})")
     print(f"\n적중: {hits}/{len(OBS)} · 두 방법(직접 창 합산 = 증분 재귀) 전 지점 일치")
 
-    # ── 궤적: 12-29 종료 상태에서 매일 scheduled 1행 Successful 가정
-    print("\n== 12-30 ~ 01-08 Test 배지 궤적 (가정: 매일 scheduled 1행 Successful) ==")
-    state_num, state_den = window_sum(_dt("2026-12-29", "23:59"))
-    print(f"기준 12-29 종료: {state_num}/{state_den} = {pct_half_up(state_num, state_den)}%")
-    # 일별 집계(지금까지) + 미래는 성공 1행
+    # ── 궤적: 12-30 실측(2행 모두 Failed, 18/24 = 75%)에서 매일 scheduled 1행 Successful 가정
+    print("\n== 12-31 ~ 01-13 Test 배지 궤적 (가정: 매일 scheduled 1행 Successful) ==")
+    state_num, state_den = window_sum(_dt("2026-12-30", "11:25"))
+    print(f"기준 12-30 실측: {state_num}/{state_den} = {pct_half_up(state_num, state_den)}%")
+    # 일별 집계(지금까지 — 12-30 실제 2행 실패 포함) + 미래는 성공 1행
     daily = {d: (s, n) for d, (s, n) in by_day.items()}
-    cur = D(2026, 12, 30)
+    cur = D(2026, 12, 31)
     print(f"{'날짜':<6} {'창에서 빠지는 날':<14} {'이탈(성공/전체)':>14} {'당일':>6} {'예측':>10} {'배지':>4}")
-    for _ in range(10):
+    for _ in range(14):
         exit_day = cur - timedelta(days=14)
         es, en = daily.get(exit_day, (0, 0))
         note = ""
@@ -181,7 +185,8 @@ def main() -> int:
             note = " (11:05 실패 1 + manual 성공 4)"
         elif exit_day == D(2026, 12, 22):
             note = " (scheduled 성공 1·실패 1 + manual 성공 1)"
-            # 12-22 manual 성공 1 도 같은 날 — daily 값 그대로
+        elif exit_day == D(2026, 12, 30):
+            note = " (scheduled 실패 2 — 마지막 실패 이탈)"
         state_num -= es
         state_den -= en
         add_s, add_n = 1, 1   # 당일 scheduled 1행 Successful 가정
@@ -192,11 +197,10 @@ def main() -> int:
         print(f"{cur.strftime('%m-%d'):<6} {exit_day.strftime('%m-%d'):<14} {f'{es}/{en}':>14} {'+1성공':>6} {f'{state_num}/{state_den}':>10} {p:>3}%{note}")
         cur += timedelta(days=1)
 
-    # ── 12-30 시나리오 (행 수·결과에 따른 배지)
-    print("\n== 12-30 당일 시나리오 (12-16 실패 1 이탈 → 18/22 에서 시작) ==")
-    base_n, base_d = window_sum(_dt("2026-12-29", "23:59"))
-    ex_s, ex_n = daily.get(D(2026, 12, 16), (0, 0))  # 이미 가정일로 덮였을 수 있어 직접 계산
-    ex_s, ex_n = by_day[D(2026, 12, 16)]
+    # ── 12-31 시나리오 (행 수·결과에 따른 배지): 12-17 실패 2 이탈 → 18/22 에서 시작
+    print("\n== 12-31 당일 시나리오 (12-17 실패 2 이탈 → 18/22 에서 시작) ==")
+    base_n, base_d = window_sum(_dt("2026-12-30", "11:25"))
+    ex_s, ex_n = by_day[D(2026, 12, 17)]
     b_n, b_d = base_n - ex_s, base_d - ex_n
     for label, s, n in [("1행 성공", 1, 1), ("2행 모두 성공", 2, 2), ("2행 중 1성공 1실패", 1, 2), ("1행 실패", 0, 1)]:
         t_n, t_d = b_n + s, b_d + n

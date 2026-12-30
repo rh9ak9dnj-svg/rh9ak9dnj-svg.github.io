@@ -1,0 +1,24 @@
+{
+ "schema": 1,
+ "kind": "completed-archive",
+ "id": "doking3",
+ "note": "카드 completed 상한(12건) 때문에 12-30 11:15 회차(T-383)에서 내린 기록(왼쪽 항목). 카드에서 지워도 근거는 남긴다.",
+ "items": [
+  {
+   "at": "11:30",
+   "title": "T-335⑤ (마감) — 12-24 11:05 scheduled Health check 2행 모두 Successful 16,167·16,409 ms(둘 다 1차 502→재시도 200) · Test 42→50%(12/24) · Health SUCCESS · 스케줄 1개(중복 트리거)",
+   "note": "11:16~11:34 KST. beat 11:16:24(A-90·A-93). ① RapidAPI Studio Results 11:19: Today at 11:05 AM scheduled 2행 — #1 Successful 16,167 ms(ID testexecution_164c7773-c060-4823-97c9-b50c58c81bb9: 1차 Http.get 844.31 ms 502 x-render-routing no-deploy·rndr-id 15afa1c5-f5bb-4774 → 2차 15,320.54 ms 200 uvicorn → Assert 0.02 ms), #2 Successful 16,409 ms(ID testexecution_67bee914-e964-410f-a36c-c0dc38187bf6: 1차 622.91 ms 502 → 2차 15,783.89 ms 200 → Assert 0.01 ms). 12-22 에 넣은 재시도 플로우가 scheduled 실패를 회복한 첫 실측. ② Schedule 페이지 11:24: Test Schedules 1개뿐(Every 1 day·N. Virginia·토글 ON) → 두 번째 행은 플랫폼 중복 트리거(12-22 와 같은 현상), 변경 0. ③ 공개 리스팅 11:23: 8.8·100%·810ms·Test 50%(+8%p)·평점 0(0)·구독자 1(BASIC)·플랜 $0 BASIC/$0 BASIC Deprecated/$29 PRO 그대로. 14일 캘린더 롤링 모델 적중: 12-23 10/24 → 12-10 Failed 2건 창 이탈 + 오늘 성공 2건 진입 = 12/24=50%(성공 1건 가정 48%=11/23 대비 +2%p). ④ Hub Listing General: Health Check Status SUCCESS·툴다운 '2026. 12. 24. 오전 11:05:20'·Save/Discard 비활성(미저장 변경 0). ⑤ 메일 24h Gmail 10·NAVER 13 — 도킹3 제품 심사·반려·정산·보안 변동 0. 결재 5건 blocked(decisions 마지막 d-1219-003) · 미승인 공개 수정 0.",
+   "evidence": [
+    "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/invoice-api/rapidapi-healthcheck-evidence-2026-12-24.md",
+    "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/invoice-api/rapidapi-healthcheck-results-2026-12-24.png",
+    "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/invoice-api/rapidapi-healthcheck-exec-report-2026-12-24-success.png",
+    "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/invoice-api/rapidapi-healthcheck-exec-report-2026-12-24-success-headers.png",
+    "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/invoice-api/rapidapi-healthcheck-exec-report-2026-12-24-second.png",
+    "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/invoice-api/rapidapi-public-listing-metrics-plans-2026-12-24.png",
+    "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/invoice-api/rapidapi-hublisting-healthcheck-success-2026-12-24.png",
+    "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/invoice-api/rapidapi-schedule-single-every24h-2026-12-24.png",
+    "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/invoice-api/rapidapi-test-recovery-tracker-2026-12-19.md"
+   ]
+  }
+ ]
+}

@@ -6,7 +6,7 @@
  "role": "글로벌 개발 툴 — 1순위 피그마 다국어 검수 · 2순위 프레이머 유료 플러그인",
  "color": "#e8b02a",
  "beat": {
-  "at": "2026-12-30T10:06:14+09:00",
+  "at": "2026-12-30T11:15:41+09:00",
   "round": "R-2026-12-30-1000",
   "auth": "ok"
  },
@@ -35,7 +35,7 @@
   },
   "note": "12-30 10:00 회차(T-383). beat 10:06:14 auth=ok. ① RapidAPI 12-30 11:05 점검·T-383 done 마감은 11:15 예약이 이어서(T-383 in_progress 유지). ② 1호 SnapCode 12-30 10:07~10:11 읽기 전용 실측: 내려받기 146(12-29 144→+2)·설치 13(0)·updateCount 5·평점 0·결제 0(Polar $9 체크아웃 200·50,394B)·v0.3.3·순위 13/13 동일(2/50·1/50·4/50·40/50·12/50·6/50·20/50·31/50·6/10·1/50, 3개 50위 밖) → 12-23~12-30 정리 판정 1쪽 권고 = 정리(4주 유료 전환 0·추가 투자 중단·0원 동결·외부 변경 0, 삭제·비공개는 승인 전) → snapcode/t383-snapcode-verdict-2026-12-30.md. ③ GSC·색인 12-30 10:10~10:14 읽기 전용: 3개월 2·103·1.9%·12.6(12-28 2·97·2.1%·11.7 → 노출 +6·CTR −0.2%p·순위 +0.9 악화)·검색어 10행 합 33(신규 korea tax refund calculator 0/5)·익명 70 / 7일 0·14·0%·16(0·13·0%·8.0 → 노출 +1·12-28 신규 6노출)·검색어 3행 합 9 / 3개월 페이지 / 1·100·about 1·2·layoutqa/ 0·1 / 색인 10/1(26.12.25 변동 0·목록 10건 동일)·guide 미등록·미색인·최근 크롤링 12-19 12:23:52 그대로·색인 요청 0 → wonback/t383-gsc-recheck-2026-12-30.md+캡처 7장(아바타 가림). ④ decisions 신규 0(3행·마지막 d-1219-003) → wonback-edge 미승인 → A-97 ② 보류 유지·패치 3개 apply check 3/3·함께 exit 0·잠긴 md5 불변(index 4e8463df·calc ea029ee0)·공개 수정 0. ⑤ Q-01~Q-07 blocked·requests 7 유지. 메일: 12-29 12:30 이후 Gmail 4통(22:55 Duolingo·20:59 ChatGPT·18:38 Notion/Stripe·16:29 AliExpress)·NAVER INBOX 8통(최신 12-30 00:30 쿠팡·20:00 OGQ 심사 반려는 사용자 콘텐츠 스튜디오 통지로 도킹3 무관)·Junk 3통(광고) — 도킹3 제품 심사·반려·정산·보안 변동 0. 작업 커밋 a1af303(10:19) 뒤 ack."
  },
- "mood": "12-30 10:00 T-383: ① RapidAPI 11:05 점검·done은 11:15 예약 이어서. ② 1호 12-30 실측 146·13·5·0·평점 0·결제 0·순위 13/13 동일 → 정리 판정 1쪽 권고(추가 투자 중단·0원 동결). ③ GSC 3개월 2·103·1.9%·12.6(노출 +6)·7일 0·14·0%·16·색인 10/1·guide 미색인. ④ wonback-edge 미승인 → A-97 ② 보류 유지. ⑤ 결재 7건 blocked·메일 변동 0.",
+ "mood": "12-30 11:15 T-383 done: ① RapidAPI 11:05 scheduled 2행 모두 Failed(502 no-deploy ×4)·Health FAILURE·Test 78→75%(18/24·§14 83% 예측 빗나감)·검산 17/17·12-31 83%·100% 01-13. ② 1호 정리 권고 1쪽. ③ GSC 3개월 2·103·1.9%·12.6·7일 0·14·0%·16·색인 10/1. ④ wonback-edge 미승인 → A-97 ② 보류. ⑤ 결재 7건 blocked·메일 변동 0.",
  "current": [
   {
    "title": "도킹3 2호 (피그마 다국어 검수)",
@@ -56,7 +56,7 @@
    "kind": "active",
    "progress": 90,
    "status": "",
-   "note": "12-29 T-379: tracker §14 14일 롤링 예측식(분자·분모 이탈/당일 증분)+검산 스크립트 16/16 적중·실패 5건 창 이탈 궤적(12-30 83%→12-31 91%→01-01 94%→01-05 100%). 11:05 1행 Successful 13,818ms·Test 78%(18/23). rq-doking3-deprecatedplan·wfperm blocked."
+   "note": "12-30 T-383①: 11:05 scheduled 2행 모두 Failed(502 no-deploy, 2,709·1,340 ms)·Health FAILURE·Test 78→75%(18/24). tracker §15·검산 17/17·12-31 83%·100% 01-13. 중복 트리거 재발. rq-doking3-deprecatedplan·wfperm blocked."
   },
   {
    "title": "도킹3 1호 (VS코드 스니펫)",
@@ -70,7 +70,7 @@
    "kind": "routine",
    "progress": null,
    "status": "",
-   "note": "12-30 10:00 T-383 in_progress: ② 1호 12-30 146·13·5·0·순위 동일 → 정리 권고 1쪽. ③ GSC 3개월 2·103·1.9%·12.6·7일 0·14·0%·16·색인 10/1·guide 미색인. ④ wonback-edge 미승인·A-97 ② 보류. ⑤ blocked·메일 변동 0. ① RapidAPI 12-30 11:05·done은 11:15 예약."
+   "note": "12-30 11:15 T-383 done: ① RapidAPI 2행 모두 Failed(502)·Test 75%(18/24)·§15·검산 17/17. ② 1호 146·13·5·0·순위 동일 → 정리 권고 1쪽. ③ GSC 3개월 2·103·1.9%·12.6·7일 0·14·0%·16·색인 10/1·guide 미색인. ④ wonback-edge 미승인·A-97 ② 보류. ⑤ blocked·메일 변동 0."
   },
   {
    "title": "도킹3 5호 (WonBack 달러 애드센스 웹툴)",
@@ -81,6 +81,16 @@
   }
  ],
  "completed": [
+  {
+   "at": "11:27",
+   "title": "T-383 마감 — ① RapidAPI 12-30 11:05 scheduled 2행 모두 Failed(502 no-deploy ×4, 2,709·1,340 ms)·4일 만에 중복 트리거 재발·Health FAILURE·Test 78→75%(18/24·§14 83% 예측 빗나감)→tracker §15·검산 17/17·12-31 83%·100% 도달 01-13 ② 1호 SnapCode 12-30 실측 146·13·5·0·결제 0·순위 13/13 동일→정리 판정 1쪽 권고 ③ GSC 3개월 2·103·1.9%·12.6·7일 0·14·0%·16·색인 10/1·guide 미색인 ④ wonback-edge 미승인 A-97 ② 보류 유지·공개 수정 0 ⑤ 메일·결정 변동 0",
+   "note": "12-30 11:15~11:27 KST. beat 11:15:41 auth=ok(첫 호출 401 → gh api user 확인 후 재실행 ok). ① RapidAPI Studio Results 11:17~11:24: Today at 11:05 AM scheduled 2행 모두 Failed — #1 2,709 ms(ID testexecution_6f595db8-305e-4507-a09f-0edb6e5984ae: 스텝1 Http.get 1,987.01 ms 502 Bad Gateway x-render-routing no-deploy·rndr-id 15393150-38d0-4b21·date 02:05:11 GMT → 스텝2 719.16 ms 502 → Assert.equals 0.02 ms 실패 502≠200), #2 1,340 ms(ID testexecution_423a0b05-a993-41dc-9e35-f5b26d40a878: 스텝1 757.05 ms 502 no-deploy·rndr-id 4d951572-92e3-4978·date 02:05:09 GMT → 스텝2 579.54 ms 502 → Assert 0.01 ms 실패). 4일 연속 1행 뒤 2행 재발(2초 간격) → §11 해소 판정 철회·T-347 초안 발송 0·rq-doking3-rapidapi-support 상정 0. Health Check Status FAILURE·툴팁 2026. 12. 30. 오전 11:05:13·Save/Discard 비활성(수정 0). 같은 날 11:25:45 직접 GET /health → 200 OK 15.59 s(rndr-id f66a459e-268f-4869·uvicorn) = 서비스 정상, 11:05 콜드 웨이크 실패 추정. 공개 리스팅 11:25: Test 78→75%(18/24)·Latency 562 ms·Service Level 100%·Popularity 8.8·평점 0·플랜 3줄 그대로 — 12-16 Failed 1 이탈(−1/1)+오늘 Failed 2 진입(+0/2)=18/24=75.0%. §14-3 예측 83% 빗나감(§14-4 네 시나리오에 없던 2행 모두 실패). 검산 스크립트 44행(성공 27·실패 17)·관측 17점 17/17 적중·직접 합산=증분 재귀 일치·exit 0. 12-31~01-13 궤적(매일 1행 성공 가정): 12-31 19/23=83%·01-01 16/19=84%·01-05 15/17=88%·01-13 14/14=100%(12-30 실패 2 이탈일) → tracker §15·rapidapi-healthcheck-evidence-2026-12-30.md·캡처 5장(아바타 가림). ② 1호 SnapCode 12-30 10:07~10:11 실측 내려받기 146·설치 13·updateCount 5·평점 0·결제 0·v0.3.3·순위 13/13 동일 → 정리 판정 1쪽 권고(추가 투자 중단·0원 동결·삭제·비공개는 승인 전). ③ GSC 12-30 10:10~10:14: 3개월 2·103·1.9%·12.6·7일 0·14·0%·16·색인 10/1(26.12.25 변동 0)·guide 미색인·색인 요청 0. ④ decisions 신규 0(3행·마지막 d-1219-003) → wonback-edge 미승인 → A-97 ② 보류 유지·패치 적용 0·잠긴 md5 불변·공개 수정 0. ⑤ Q-01~Q-07 blocked·requests 7 유지. A-99·A-100: 10:20 이후 Gmail 신규 0(최신 12-29 22:55 Duolingo)·NAVER INBOX 신규 1(10:29 숨고 개인정보 이용내역 안내 — 도킹3 무관)·Junk 1(09:46 교보eBook 광고, 10:20 이전) — 도킹3 제품 심사·반려·정산·보안 변동 0.",
+   "evidence": [
+    "https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/invoice-api/rapidapi-test-recovery-tracker-2026-12-19.md",
+    "https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/invoice-api/rapidapi-healthcheck-evidence-2026-12-30.md",
+    "https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/invoice-api/t379-rolling14-verify.py"
+   ]
+  },
   {
    "at": "12:40",
    "title": "T-379 마감 — ① tracker §14 14일 롤링 예측식(이탈·당일 증분)+검산 스크립트 16/16 적중·실패 5건 창 이탈 궤적(12-30 83%→12-31 91%→01-01 94%→01-05 100%) ② 1호 12-29 실측(내려받기 144·설치 13·updateCount 5·평점 0·결제 0·code to image 3→4) ③ wonback-edge 미승인 → A-97 ② 보류 ④ 1쪽 $32 판매가 1줄 명시·Drive 검수함 업로드(7,345B md5 47fa8c9b)",
@@ -222,22 +232,6 @@
     "url:https://github.com/rh9ak9dnj-svg/global-invoice-api/commit/1ce5c3d",
     "url:https://github.com/rh9ak9dnj-svg/snapcode-studio/commit/47a9e30",
     "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/commit/a9ca713"
-   ]
-  },
-  {
-   "at": "11:30",
-   "title": "T-335⑤ (마감) — 12-24 11:05 scheduled Health check 2행 모두 Successful 16,167·16,409 ms(둘 다 1차 502→재시도 200) · Test 42→50%(12/24) · Health SUCCESS · 스케줄 1개(중복 트리거)",
-   "note": "11:16~11:34 KST. beat 11:16:24(A-90·A-93). ① RapidAPI Studio Results 11:19: Today at 11:05 AM scheduled 2행 — #1 Successful 16,167 ms(ID testexecution_164c7773-c060-4823-97c9-b50c58c81bb9: 1차 Http.get 844.31 ms 502 x-render-routing no-deploy·rndr-id 15afa1c5-f5bb-4774 → 2차 15,320.54 ms 200 uvicorn → Assert 0.02 ms), #2 Successful 16,409 ms(ID testexecution_67bee914-e964-410f-a36c-c0dc38187bf6: 1차 622.91 ms 502 → 2차 15,783.89 ms 200 → Assert 0.01 ms). 12-22 에 넣은 재시도 플로우가 scheduled 실패를 회복한 첫 실측. ② Schedule 페이지 11:24: Test Schedules 1개뿐(Every 1 day·N. Virginia·토글 ON) → 두 번째 행은 플랫폼 중복 트리거(12-22 와 같은 현상), 변경 0. ③ 공개 리스팅 11:23: 8.8·100%·810ms·Test 50%(+8%p)·평점 0(0)·구독자 1(BASIC)·플랜 $0 BASIC/$0 BASIC Deprecated/$29 PRO 그대로. 14일 캘린더 롤링 모델 적중: 12-23 10/24 → 12-10 Failed 2건 창 이탈 + 오늘 성공 2건 진입 = 12/24=50%(성공 1건 가정 48%=11/23 대비 +2%p). ④ Hub Listing General: Health Check Status SUCCESS·툴다운 '2026. 12. 24. 오전 11:05:20'·Save/Discard 비활성(미저장 변경 0). ⑤ 메일 24h Gmail 10·NAVER 13 — 도킹3 제품 심사·반려·정산·보안 변동 0. 결재 5건 blocked(decisions 마지막 d-1219-003) · 미승인 공개 수정 0.",
-   "evidence": [
-    "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/invoice-api/rapidapi-healthcheck-evidence-2026-12-24.md",
-    "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/invoice-api/rapidapi-healthcheck-results-2026-12-24.png",
-    "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/invoice-api/rapidapi-healthcheck-exec-report-2026-12-24-success.png",
-    "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/invoice-api/rapidapi-healthcheck-exec-report-2026-12-24-success-headers.png",
-    "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/invoice-api/rapidapi-healthcheck-exec-report-2026-12-24-second.png",
-    "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/invoice-api/rapidapi-public-listing-metrics-plans-2026-12-24.png",
-    "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/invoice-api/rapidapi-hublisting-healthcheck-success-2026-12-24.png",
-    "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/invoice-api/rapidapi-schedule-single-every24h-2026-12-24.png",
-    "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/invoice-api/rapidapi-test-recovery-tracker-2026-12-19.md"
    ]
   }
  ],
