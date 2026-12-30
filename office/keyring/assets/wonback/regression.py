@@ -39,6 +39,9 @@ C9  404 깊은 경로        — 라이브 전용 (2026-12-28 신설)
                           'Page not found' + stylesheet href 가 / 로 시작·실제 로드 +
                           'Go to the tax refund calculator' 버튼이 /index.html#calc 로 이동.
                           (전에는 상대 경로라 CSS·버튼 모두 /nope/deep-page-check/ 아래로 다시 404.)
+C10 retainer-floor 엣지 — 마진 0%·할인 0% 에서 남는 이익·Verdict 가 'NaN% of the profit'
+                          (2026-12-30 신설), cost 1e308·hours 0.0001 에서 gapPct 'Infinity%'.
+                          셋 다 '—' 또는 유한한 값이어야 하고, 기본값 계산($139.52·95%)은 그대로.
 
 사용법
 ------
@@ -310,6 +313,10 @@ def main():
         if not args.local:
             check_404_nested(page, root_url, record)
 
+        # C10 · retainer-floor 엣지 입력 (2026-12-30) — 마진 0%·할인 0% 가 0/0 → "NaN% of the profit",
+        # cost/hours 극단값은 gapPct "Infinity%". 계산기 패널에 숫자 대신 NaN·Infinity 가 새던 것.
+        check_retainer_edges(page, record)
+
         browser.close()
 
     passed = len([r for r in rows if r["ok"] and not r["check"].startswith("참고")])
@@ -327,6 +334,55 @@ def main():
     print("✓ WonBack 회귀 %d/%d 통과 — 320px 넘침 0px · 텍스트 200%% 넘침 0px · 표 내부 넘침 0px · 환급 경계 5,999,999→%s / 6,000,000→%s · FAQPage 9문항"
           % (passed, total, REFUND_AT_5999999, REFUND_AT_6000000))
     return 0
+
+
+def check_retainer_edges(page, record):
+    """retainer-floor 계산기가 숫자 대신 NaN·Infinity 를 찍지 않는지 (2026-12-30 신설).
+
+    라이브 2026-12-30 11:53 KST 실측: 마진 0%·할인 0% 로 두면 남는 이익 칸은 "—" 인데
+    바로 아래 Verdict 가 "NaN% of the profit" 이었다(0/0). cost 1e308·hours 0.0001 에서는
+    "Left on the table this year" 가 "Infinity%" 였다. 방문자가 한 번 잘못 건드리면 보이는 자리다.
+    """
+    url = "https://rh9ak9dnj-svg.github.io/retainer-floor/"
+    page.set_viewport_size({"width": WIDTH + 55, "height": 1000})
+    page.goto(url, wait_until="load")
+    page.wait_for_timeout(250)
+    page.fill("#dmargin", "0")
+    page.fill("#disc", "0")
+    page.wait_for_timeout(200)
+    removed = page.inner_text("#removedOut").strip()
+    verdict = page.inner_text("#verdictOut").strip()
+    zero_ok = removed == "—" and verdict == "—"
+    record(
+        "C10 retainer 마진 0%%·할인 0%%",
+        zero_ok,
+        "남는 이익 %r · Verdict %r (기대 ‘—’)" % (removed, verdict),
+    )
+
+    page.goto(url, wait_until="load")
+    page.wait_for_timeout(200)
+    page.fill("#cost", "1e308")
+    page.fill("#hours", "0.0001")
+    page.wait_for_timeout(200)
+    gap_pct = page.inner_text("#gapPctOut").strip()
+    huge_ok = "Infinity" not in gap_pct and "NaN" not in gap_pct
+    record(
+        "C10 retainer 극단 비용·시간",
+        huge_ok,
+        "Left on the table %r (NaN·Infinity 없어야 함)" % gap_pct,
+    )
+
+    # 정상 입력은 그대로 계산되어야 한다(가드를 넣다 값을 망가뜨리지 않았는지).
+    page.goto(url, wait_until="load")
+    page.wait_for_timeout(250)
+    floor = page.inner_text("#floorOut").strip()
+    verdict_default = page.inner_text("#verdictOut").strip()
+    baseline_ok = floor == "$139.52" and verdict_default == "95% of the profit, gone"
+    record(
+        "C10 retainer 기본값 그대로",
+        baseline_ok,
+        "floor %s · Verdict %r" % (floor, verdict_default),
+    )
 
 
 def check_404_nested(page, root_url, record):

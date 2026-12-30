@@ -365,7 +365,8 @@
     $("gapOut").textContent=money(gap);
     $("shortOut").textContent=money(short);
     $("floorRevOut").textContent=money(ov*h);
-    $("gapPctOut").textContent=rev>0?((gap/rev)*100).toFixed(1)+"%":"—";
+    // An unreadable figure prints "—" like every other panel, not "Infinity%".
+    $("gapPctOut").textContent=(rev>0&&isFinite(gap/rev))?((gap/rev)*100).toFixed(1)+"%":"—";
   }
   function calcDiscount(){
     var m=num($("dmargin"),1)/100, d=num($("disc"),0)/100;
@@ -374,9 +375,12 @@
     $("removedOut").textContent=(isFinite(removed)?removed.toFixed(1)+"%":"—");
     $("pbOut").textContent=money(pb);
     $("paOut").textContent=money(pa);
-    $("verdictOut").textContent = removed>=100 ? "the discount is larger than the margin" :
+    // 12-30: 0% margin and 0% discount gave 0/0 → the verdict under the big number
+    // read "NaN% of the profit". The number beside it already says "—".
+    $("verdictOut").textContent = !isFinite(removed) ? "—" :
+      (removed>=100 ? "the discount is larger than the margin" :
       (removed>=60? Math.round(removed)+"% of the profit, gone" :
-      (removed>=30? Math.round(removed)+"% of the profit, gone" : Math.round(removed)+"% of the profit"));
+      (removed>=30? Math.round(removed)+"% of the profit, gone" : Math.round(removed)+"% of the profit")));
   }
   // The account panel follows the floor unless the reader edits that field,
   // and every change recalculates in the same pass so no panel lags a keystroke behind.
