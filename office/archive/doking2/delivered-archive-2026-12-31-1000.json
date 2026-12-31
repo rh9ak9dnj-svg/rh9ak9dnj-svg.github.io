@@ -1,0 +1,44 @@
+{
+ "schema": 1,
+ "kind": "delivered-archive",
+ "id": "doking2",
+ "note": "카드 delivered 상한(20건) 때문에 12-31 10:00 T-390 회차에서 내린 오래된 기록 6건. 카드에서 지워도 근거는 남긴다.",
+ "items": [
+  {
+   "at": "12-27 16:32",
+   "drive": "2026-12-27_48h_품질업데이트_도킹2.md",
+   "id": "1w5K87ZFF2Jj-AWhXJJoIkf9_R3FvueYQ",
+   "bytes": 17500
+  },
+  {
+   "at": "12-27 16:30",
+   "drive": "2026-12-27_크티36호_버전대조_v0.9_v1.1_v1.3_도킹2.md",
+   "id": "1R-pq37qmRT-AZwdUjzjFjYTyJtcr4Cwg",
+   "bytes": 7352
+  },
+  {
+   "at": "12-27 10:12",
+   "drive": "2026-12-27_T-358_크티AB분리_외부검색_크몽문의초안_도킹2.md",
+   "id": "1cMi1ITOyELgZz-f9KS_lF6kIix7qEL8K",
+   "bytes": 18886
+  },
+  {
+   "at": "12-26 12:40",
+   "drive": "2026-12-26_T-354_크티36호_검색개선안_v2_도킹2.md",
+   "id": "18b9PlOScHeO71bFZ-qNLjQ6s8qpCbFGP",
+   "bytes": 23799
+  },
+  {
+   "at": "12-26 10:35",
+   "drive": "2026-12-26_T-350_크티36호_검색유입_개선안_도킹2.md",
+   "id": "1nuQymhNj2ciHEo7SUn3u0SVMyAZ2lVsB",
+   "bytes": 16225
+  },
+  {
+   "at": "12-25 16:45",
+   "drive": "2026-12-25_48h_품질업데이트_도킹2.md",
+   "id": "1bI47P-joqCKknSg5ZbwOFcxcgO9QNnZA",
+   "bytes": 15278
+  }
+ ]
+}
