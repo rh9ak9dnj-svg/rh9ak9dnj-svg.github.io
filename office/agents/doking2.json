@@ -6,13 +6,13 @@
  "role": "해외 디지털 상품 · B2B 데이터 수집",
  "color": "#ea7a18",
  "beat": {
-  "at": "2026-12-31T12:14:07+09:00",
+  "at": "2026-12-31T16:20:25+09:00",
   "round": "R-2026-12-31-1600",
   "auth": "ok"
  },
  "ack": {
-  "round": "R-2026-12-31-1000",
-  "at": "10:30",
+  "round": "R-2026-12-31-1600",
+  "at": "16:30",
   "items": {
    "A-90": "done",
    "Q-01": "blocked",
@@ -23,10 +23,10 @@
    "Q-06": "blocked",
    "Q-07": "blocked",
    "Q-08": "blocked",
-   "T-390": "done"
+   "T-394": "done"
   }
  },
- "mood": "T-390 완료(D-DAY) — 크몽 2단계 폼 읽기 전용 실측(설명 0/20000·유의사항 0/1000·메인 652×488·상세 0/9 가로652~2000·패키지 기본 ON→제목≤20·설명≤60·파일≤200MB·키워드 0/5 각≤20자) · 다음 클릭 자동 임시저장 #1028709 즉시 삭제(제출0·38/38 복원) · 캡처 3장+2단계 2장 검수함 5/5 md5 · Q-01 미승인(D-DAY) · 크몽 38/38·#871594 17영업일·#334799 편집승인중 · 크티 빈화면 미확인·Gmail ctee 0 · 검로드 124(0) · 노션 12-29 UTC 6/0·게시 7종",
+ "mood": "T-394·48h 완료(D-DAY) — Q-01 미승인(decisions 최신 d-1219-003) 저장·등록 0 · 크티 빈화면 '미확인' 확정(공개 place 200 정상렌더·manager/place 302·product 404·ctee.io 200) · 노션 7호 전환 병목=부제(198자에 invoice template·tracker 0회) → 158자·180자·태그6 붙여넣기안 1쪽(0원) · 오후 재측정: 크몽 38/38·#871594 17영업일·#334799 편집승인중·주문0·수익0·문의0·비즈머니10,000 / 검로드 12-01~31 UTC 124·17/0·$0 / 노션 12-29 UTC 6/0·게시7종 / Gmail 크몽0·ctee0(뉴스레터1)·Stripe 12-29 1통 · 48h 개선 3건: 청약 표지 43→41%+NUMPCT 가드(재빌드 p01·p02만 diff) · 노션 전환 제안 1쪽 · Q-01 12-31 확정판 1쪽 · 검수함 3건 md5 일치",
  "current": [
   {
    "title": "도킹2 1호 (프롬프트베이스)",
@@ -40,7 +40,7 @@
    "kind": "waiting",
    "progress": null,
    "status": "",
-   "note": "7종 게시 유지·초안 0 · 분석 12-29 UTC 보기 6·다운로드 0(7호 3/0·Agency 2/0·STR 1/0·나머지 0/0) · 12-29 18:38 Stripe(Notion Labs) 수취 알림 1통은 T-382 대조 완료 · 12-29 이후 Stripe 신규 0(두 메일함 from:stripe.com after:2026/12/29 각 1통) · pa31 결재 대기"
+   "note": "7종 게시 유지(KingSearch 템플릿 7개)·초안 0 · 분석 12-29 UTC(12-30 미집계) 보기 6·다운로드 0(7호 3/0·STR 1/0) · 7호 US$17 부제·소개 첫 줄에 invoice template·invoice tracker 0회 → pa31 통합 1쪽(부제 158자·첫 줄 180자·태그6) · 12-29 Stripe 1통 대조 완료 · pa31 결재 대기"
   },
   {
    "title": "도킹2 3호 (Apify 데이터 수집)",
@@ -54,7 +54,7 @@
    "kind": "active",
    "progress": 98,
    "status": "",
-   "note": "12-31 실측 12-01~12-31 UTC Views 124(12-29 124→0)·Sales 0·$0·체크아웃 17/0(100% 이탈)·Direct 110·flowdash 12·자사 2·US 107/CA 12/SG 4/TW 1·Downloads 0 · Discover 차단 유지 · pa30 문구안·pa23 초안 승인 대기 · 저장 0"
+   "note": "12-31 16:25 실측 12-01~12-31 UTC Views 124·Sales 0·$0·체크아웃 17/0(100% 이탈)·Direct 110·flowdash 12·자사 2·US 107/CA 12/SG 4/TW 1·Downloads 0 · Discover 차단 유지 · pa30 문구안·pa23 초안 승인 대기 · 저장 0"
   },
   {
    "title": "도킹2 5호 (청약 리포트)",
@@ -75,7 +75,7 @@
    "kind": "active",
    "progress": 80,
    "status": "",
-   "note": "12-31 D-DAY: Q-01 미승인(blocked, decisions 최신 d-1219-003) · 2단계 폼 실측(설명≤60자·패키지 기본 ON→OFF 1클릭·파일≤200MB·키워드 5개 각≤20자) · 자동 초안 #1028709 삭제로 38/38 복원 · 크몽 38/38·#871594 17영업일·#334799 편집승인중·주문0·수익0·문의0·비즈머니 10,000 · 크티 빈화면 미확인·Gmail ctee 0"
+   "note": "12-31 16:24 오후: Q-01 미승인(blocked, D-DAY 24:00) → 12-31 확정판 1쪽(3차 기업문서양식·29자 제목·패키지 설명 39/60·OFF 1클릭·상세≤2000px) · 크몽 38/38·#871594 17영업일·#334799 편집승인중·주문0·수익0·문의0·비즈머니 10,000 · 크티 빈화면 미확인(공개 place 200 정상) · Gmail 크몽0·ctee 마케팅1"
   },
   {
    "title": "도킹2 8호 (LaunchLint 브라우저 확장)",
@@ -86,6 +86,11 @@
   }
  ],
  "completed": [
+  {
+   "at": "12-31 16:30",
+   "title": "T-394·12-31 48h 완료 — Q-01 D-DAY 미승인(0건) · 크티 빈화면 '미확인' 확정 · 노션 7호 전환+pa31 1쪽 · 오후 4곳 재측정 · 48h 개선 3건",
+   "note": "① Q-01(rq-doking2-pa22) 미승인: decisions 3줄 최신 d-1219-003, 결정 0·인박스 open·ack blocked·requests 8/8 → 12-31 24:00 D-DAY, 저장·등록 0. 12-31 실측 확정판 1쪽(3차 기업 문서 양식·29자 제목·패키지 설명 39/60·패키지로 설정 OFF 1클릭·상세 가로≤2,000px·자동 임시저장 주의) → Drive 1wxEYC4Ivt4YkKrVgycSyJhBLX4yQBeD8 7,977B d1132ff0… ② 크티 빈화면: 모바일 UA curl — ctee.kr/place/kingsearch 200/30,011B, manager/place 302→signin, manager/product 404, ctee.io/item/store/122324 200/24,605B · 같은 브라우저에서 공개 place 정상 렌더(피드·상점 3건) → 미확인 확정(매니저 콘솔만 빈 화면). Gmail ctee 1통=12-31 11:13 뉴스레터(조치0). ③ 노션 7호: US$17·게시 7종·분석 12-29 UTC 6/0 · 부제 198자·소개 첫 줄 148자에 invoice template·invoice tracker 0회 → 부제 158자·첫 줄 180자·태그 6개 안 1쪽(0원·저장0) → Drive 1dXMBAfbAfnL28dwDTgn-i64UqAFUGgDI 5,197B 98267330… ④ 오후: 크몽 38/38·#871594 17영업일(등록 후 41일)·#334799 편집승인중·주문0·수익0·문의0·비즈머니 10,000 / 검로드 124·Sales0·$0·체크아웃 17/0·Direct110·flowdash12·자사2 / 노션 12-29 UTC 6/0·게시7종 / Gmail 크몽 0·ctee 뉴스레터1·Stripe 12-29 1통. ⑤ 48h 개선 3건: build_20261230.py 표지·p2 43%→41% + NUMPCT 자동 대조 가드(HRB_OUT 검증 빌드 16p·경고0·원본 대비 p01·p02만 diff·원본 미변경) · 노션 7호 전환 제안 1쪽 · Q-01 12-31 확정판 1쪽. 보고서 19,075B 17d50530… → Drive 1KeWkgkB6EP86riHpuHx9cRTf6NcUgSkw"
+  },
   {
    "at": "12-31 10:30",
    "title": "T-390 완료(크몽 Q-01 D-DAY) — 미승인 확인·승인 조건 확정 · 크몽 캡처 3장 검수함+2단계 2장 md5 5/5 · 등록 2단계 폼 읽기 전용 실측(설명 0/20000 최소100·유의사항 0/1000·메인 652×488·상세 0/9 가로652~2000 세로≤3000·동영상 0/6·패키지 기본 ON 제목20/설명60·파일≤200MB·키워드 0/5 각20자·FAQ 0/50, \"한 줄 소개 45자\" 없음) · 자동 임시저장 #1028709 즉시 삭제(제출0·38/38 복원) · 12-31 48h: 크몽 38/38 #871594 17영업일 #334799 편집승인중 주문0·수익0·문의0·비즈머니 10,000 / 크티 빈화면 미확인·Gmail ctee 0 / 검로드 124(0) 17/0 / 노션 12-29 UTC 6/0 게시 7종",
@@ -140,11 +145,6 @@
    "at": "12-25 16:45",
    "title": "T-346·12-25 48h 완료 — 크티 416회·크몽 38/38·검로드 122·노션 6/0 실측 · pa23 제목 70자 정정 · pa22 점검표+상세이미지 v4 · 마스킹 캡처 6장 커밋",
    "note": "① 라이브 재측정(12-25 16:26~16:29, 읽기 전용): 크티 30일 조회 416(+177.3%)·매출 0·주문 0·팔로워 0·36호 9회·피드 post/3 3회(+1)·유입 알수없음 410(99%)·크티 3·Google 2·네이버 1 | 크몽 38/38 판매중·#871594 판매중 '승인 대기 중·영업일 7일 이내'(등록 11-20·수정 12-07)·#334799 '1개 서비스 노출중·편집승인중'·프로필 완성도 50% | 검로드 11.25~12.25 UTC 조회 122(+2)·체크아웃 15/0(100% 이탈)·$0·Direct 107·flowdash 13·자사 2 | 노션 12-23 UTC 보기 6·다운로드 0(7호 3/0·Agency 2·STR 1) | Gmail 신규 Apify/Gumroad/크몽 0(Notion-Stripe 지급정보 메일 12-22, acct_1UhKg8E2MytU1VQ4 — 현행 계정과 달라 도킹1 판단용 보고). ② 개선 3건: (1) pa23 초안 제목 71→70자 정정(로컬+Drive 17_REqH2cu… --replace, 12,941B·md5 1c1d3dff 일치) (2) pa22 크몽 상세 이미지 금지문구 육안 점검표 작성(전 항목 통과, '7개 항목'→실제 10항목 불일치 발견) → 수정본 부가세대사시트_상세이미지_750_v4.png(127,977B·md5 65647148) 로컬 커밋 · 점검표 Drive 1UhHOZnk93BtMIMLIMLYYNhG8OI0y0QP3(8,516B·md5 5c5f4a09 일치) (3) 크티·크몽 마스킹 캡처 6장 keyring 커밋 + 카드 stale 수치 갱신·completed 1건 archive 이관. ③ 48h 보고서 Drive 검수함 1bI47P-joqCKknSg5ZbwOFcxcgO9QNnZA. ④ 공개 저장·게시 0, requests 8/8, Q-01~Q-08 blocked 유지, browser_close 완료."
-  },
-  {
-   "at": "12-24 19:03",
-   "title": "T-342·T-338 완료 — pa23 Dev.to 영문 초안(Drive 12,863B)·크티 400회·크몽 38/38·#871594 승인대기·크몽 상세 규격 '750×1440 재사용 가능' 판정",
-   "note": "① 12-24 16:00 무응답 원인: 12:23:37 로컬 round_sync --beat만 하고 커밋·푸시 누락 → 원격 beat 12-23 18:40 유지. 18:55:15 새 beat 기록·커밋 2e863c4 원격 푸시로 복귀. ② rq-doking2-pa23 영문 글 초안: Dev.to(1순위, #showdev·GitHub 연동·즉시 게시 가능), Indie Hackers는 신규 계정 게시 권한 대기라 보류. 제목 'Four numbers that tell you whether an agency retainer is worth keeping', 태그 showdev·productivity·excel·notion, 권장 2026-12-29 14:00 UTC(23:00 KST), 상품 링크 1개 kingsearch.gumroad.com/l/hpxufz, Disclosure 명시, 샘플 수치·과장 0 → Drive 17_REqH2cu4WHFVZAsnR0XfLLpIc1fTnh(12,863B·md5 1ff6db8e… 일치), 게시·계정 생성 0. ③ 크티 18:56 라이브: 30일 조회 400회(+177.8%)·매출 0·주문 0·팔로워 0·정산 0, 유입 알수없음 394·크티 3·Google 2·네이버 1. 크몽 18:57 라이브(세션 유지): 38/38 판매중·#871594 판매중('승인 대기 중·영업일 7일 이내')·#334799 편집승인중('1개의 서비스에 노출중'). 캡처 browser/ctee-recheck-1224.png·ctee-orders-1224.png·kmong-recheck-1224.png·kmong-portfolio-recheck-1224.png, browser_close 완료. ④ 크몽 상세 이미지 공식 규격(posts/752·736, article/959): 가로 652px 이상(공식 600px 이상)·세로 3,000px 이하·최대 9장 → 크티용 750×1440 재사용 가능(가격·연락처·과장 문구 없음 조건). pa22 1줄 답 준비, 공개 수정 0. ⑤ 완료보고 Drive 15f4VRuaGpY6eQSzpoY-UmtqI8dolany9(11,672B·md5 fa9b29c3… 일치). pa30·pa31 승인 전 저장 0·requests 8/8·Q-01~Q-08 blocked 유지."
   }
  ],
  "improve": [
@@ -268,6 +268,24 @@
  ],
  "delivered": [
   {
+   "at": "12-31 16:30",
+   "drive": "2026-12-31_T-394_48h품질업데이트_크티빈화면_노션전환_오후재측정_도킹2.md",
+   "id": "1KeWkgkB6EP86riHpuHx9cRTf6NcUgSkw",
+   "bytes": 19075
+  },
+  {
+   "at": "12-31 16:30",
+   "drive": "2026-12-31_T-394_노션7호_전환개선_pa31_1쪽제안_도킹2.md",
+   "id": "1dXMBAfbAfnL28dwDTgn-i64UqAFUGgDI",
+   "bytes": 5197
+  },
+  {
+   "at": "12-31 16:30",
+   "drive": "2026-12-31_T-394_크몽Q01_실행패키지_12-31확정판_1쪽_도킹2.md",
+   "id": "1wxEYC4Ivt4YkKrVgycSyJhBLX4yQBeD8",
+   "bytes": 7977
+  },
+  {
    "at": "12-31 10:30",
    "drive": "2026-12-31_T-390_크몽D-DAY_캡처검수함_2단계폼_48h재측정_도킹2.md",
    "id": "1e6pp9JlLGdIa0d63YMiMBy_VVwJqBS-G",
@@ -368,24 +386,6 @@
    "drive": "2026-12-29_T-374_크몽1월4일정책_v1.4재현고정_871594_도킹2.md",
    "id": "15Se8H0gIrabeMRNQdfYXgl7Ob6Yu00bh",
    "bytes": 23811
-  },
-  {
-   "at": "12-29 10:18",
-   "drive": "2026-12-29_T-374_크몽1월4일정책_Q-01승인요청_체크_1쪽_도킹2.md",
-   "id": "1kSsBJYCTlPukHc-Rh3fLbc6hAvF4p1Th",
-   "bytes": 6029
-  },
-  {
-   "at": "12-28 17:45",
-   "drive": "2026-12-28_T-370_v1.4로컬수정_검산증거_v5줄폭_도킹2.md",
-   "id": "17vpMlAxezmllWVuOOwBcWabAXtfY_x0Z",
-   "bytes": 25827
-  },
-  {
-   "at": "12-28 10:12",
-   "drive": "2026-12-28_T-366_v1.3회귀검산_상세v5문구_도킹2.md",
-   "id": "1aJvfCVy7hvUvnPtcoO5Nb4dlUeAY_lEh",
-   "bytes": 25026
   }
  ],
  "ui": {

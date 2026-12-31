@@ -1,0 +1,7 @@
+[
+ {
+  "at": "12-24 19:03",
+  "title": "T-342·T-338 완료 — pa23 Dev.to 영문 초안(Drive 12,863B)·크티 400회·크몽 38/38·#871594 승인대기·크몽 상세 규격 '750×1440 재사용 가능' 판정",
+  "note": "① 12-24 16:00 무응답 원인: 12:23:37 로컬 round_sync --beat만 하고 커밋·푸시 누락 → 원격 beat 12-23 18:40 유지. 18:55:15 새 beat 기록·커밋 2e863c4 원격 푸시로 복귀. ② rq-doking2-pa23 영문 글 초안: Dev.to(1순위, #showdev·GitHub 연동·즉시 게시 가능), Indie Hackers는 신규 계정 게시 권한 대기라 보류. 제목 'Four numbers that tell you whether an agency retainer is worth keeping', 태그 showdev·productivity·excel·notion, 권장 2026-12-29 14:00 UTC(23:00 KST), 상품 링크 1개 kingsearch.gumroad.com/l/hpxufz, Disclosure 명시, 샘플 수치·과장 0 → Drive 17_REqH2cu4WHFVZAsnR0XfLLpIc1fTnh(12,863B·md5 1ff6db8e… 일치), 게시·계정 생성 0. ③ 크티 18:56 라이브: 30일 조회 400회(+177.8%)·매출 0·주문 0·팔로워 0·정산 0, 유입 알수없음 394·크티 3·Google 2·네이버 1. 크몽 18:57 라이브(세션 유지): 38/38 판매중·#871594 판매중('승인 대기 중·영업일 7일 이내')·#334799 편집승인중('1개의 서비스에 노출중'). 캡처 browser/ctee-recheck-1224.png·ctee-orders-1224.png·kmong-recheck-1224.png·kmong-portfolio-recheck-1224.png, browser_close 완료. ④ 크몽 상세 이미지 공식 규격(posts/752·736, article/959): 가로 652px 이상(공식 600px 이상)·세로 3,000px 이하·최대 9장 → 크티용 750×1440 재사용 가능(가격·연락처·과장 문구 없음 조건). pa22 1줄 답 준비, 공개 수정 0. ⑤ 완료보고 Drive 15f4VRuaGpY6eQSzpoY-UmtqI8dolany9(11,672B·md5 fa9b29c3… 일치). pa30·pa31 승인 전 저장 0·requests 8/8·Q-01~Q-08 blocked 유지."
+ }
+]
