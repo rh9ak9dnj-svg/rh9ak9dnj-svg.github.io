@@ -1,0 +1,32 @@
+KDP 3호(B0HTZ9P3NM) 공개 상세 1회 재실측 — 2026-12-31 10:03 KST (도킹4 · T-392 ② · 읽기 전용)
+
+■ 로드 순서 (checkpoint 0 · 검색 0 · 우회/반복 0)
+1. https://example.com/ → Example Domain · exit KR 정상 (10:02:5x)
+2. https://www.amazon.com/dp/B0HTZ9P3NM → 1회만 로드 (settled 5.2s · new document · URL ?th=1 리다이렉트 · exit KR) · checkpoint/continue 0
+3. 상단 캡처 10:03:35 → A+ 섹션으로 스크롤 → A+ 캡처 10:04:09 → browser_close 완료
+
+■ 실측값 (상단 캡처 2026-12-31 10:03:35 KST 기준)
+- 제목: Scissor Skills Activity Book for Kids Ages 3-5: Cut, Color & Paste: 47 Fun Cutting Practice Pages with 4 Skill Levels, from First Snips to Paper Crafts (Cut, Color & Play!) — 변동 0
+- 부제/시리즈: Book 1 of 3: Cut, Color & Play! · by Doking Press (Author) · Format: Paperback
+- 브레드크럼: Books › Children's Books › Activities, Crafts & Games › Crafts & Hobbies › Papercrafts — 한 줄만 (구 카테고리)
+  → 3번째 카테고리 `Activity Books › General` 미반영 지속
+- 가격: $9.99 (Other New from $9.99) · In Stock · You Earn: 10 pts
+- 쪽수: 104 pages (Print length 104 pages) · Reading age 3 - 5 years · Language English
+- 리뷰: "There are 0 customer reviews." — 0건
+- BSR: Product details에 Best Sellers Rank 행 없음
+- A+: `From the Publisher` 노출 — "Cutting practice that grows with the child" · First snips · Curves and corners · Cut and play · "Three to five, four levels, no tears" · `Inside the book` 표(Activities 47 cutting activities · Levels 4 · Pages 104, 8.5 x 11 in · Printing One-sided, blank back on every activity · Certificate Yes · Ages 3 to 5 · Publisher Doking Press) · 5권 비교표(1호 $13.99/100 · 3호 $9.99/47 · 2권 $9.99/48 · 3권 $9.99/48 · 4호 $12.99/120)
+- Read sample: 버튼 노출 정상
+- Product details: ASIN B0HTZ9P3NM · Publisher Independently published · Publication date December 3, 2026 · ISBN-13 979-8148413172 · Item Weight 11.7 ounces · Dimensions 8.5 x 0.24 x 11 inches
+
+■ 3번째 카테고리 미반영 경과 산술식 (기준: 재제출 2026-12-20 18:23 KST · 최초 제출 2026-12-17 18:20 KST)
+- 재제출 후: 2026-12-20 18:23:00 → 2026-12-31 10:03:35 = 10일 15h 40m 35s = 255h 40m 35s → **255h 40m**
+- 최초 제출 후: 2026-12-17 18:20:00 → 2026-12-31 10:03:35 = 13일 15h 43m 35s = 327h 43m 35s → **327h 43m**
+- 직전 실측(12-30 12:16:17 · 233h53m17s / 305h56m17s) + 경과 21h 47m 18s = 255h 40m 35s / 327h 43m 35s — 산술 일치
+- 참고: 12-31 18:04:57 KST(정기 48h 회차) 기준 예상 = 재제출 후 263h 41m · 최초 제출 후 335h 44m
+
+■ A-98 마스킹
+- 원본: browser/amazon_3ho_detail_top_2026-12-31_1000_raw-2026-12-31-100335.png (로컬 보관 · 미커밋)
+- 가린 사본: amazon_3ho_detail_top_2026-12-31_1000.png — 상단 우측 x 1588~1714 · y 10~50(1920px 기준) #000000 덮음 (계정 표시 "Hello, … / Account & Lists" 가림)
+- check_amazon_header_masked.py --min-files 1 → 1/1 PASS · 5040/5040 = 100.00% · exit 0 (a98_header_check_2026-12-31_1000.txt/.json)
+- 확대 크롭 a98_zoom_topright_2026-12-31_1000.png(1560~1920 × 0~70 → 4배): 검은 박스 안 잔여 글자 0, 박스 밖 `Returns & Orders`·`Cart` 유지 — 육안 확인
+- A+ 캡처 amazon_3ho_aplus_2026-12-31_1000.png — 스크롤 후 화면(상단 헤더·계정 표시 화면 밖 · 가림 대상 0)
