@@ -6,7 +6,7 @@
  "role": "글로벌 개발 툴 — 1순위 피그마 다국어 검수 · 2순위 프레이머 유료 플러그인",
  "color": "#e8b02a",
  "beat": {
-  "at": "2026-12-31T10:06:19+09:00",
+  "at": "2026-12-31T11:16:23+09:00",
   "round": "R-2026-12-31-1000",
   "auth": "ok"
  },
@@ -81,6 +81,16 @@
   }
  ],
  "completed": [
+  {
+   "at": "11:28",
+   "title": "T-391 마감 — ① RapidAPI 12-31 11:05 scheduled 2행 모두 Successful(15,518 ms·15,304 ms, 둘 다 1차 502 no-deploy→2차 200) · 이틀 연속 2행 · Hub Health SUCCESS · 공개 Test 83%(20/24, 「2행 모두 성공」 적중) · 검산 46행 18/18 exit 0 ② T-347 지원 문의 0원 결재 상정 권고 1쪽(requests 7 유지·발송 0) ③ evidence 12-31·tracker §17·캡처 6장 ④ 메일 변동 0",
+   "note": "11:16~11:28 KST. beat 11:16:23 auth=ok. ① Studio 읽기 전용(11:17~11:25, browser_close): Today at 11:05 AM 2행 모두 Successful — #1 testexecution_35877926-c675-4a2e-b22e-a1bab7c8f7b0 15,518 ms(스텝1 809.58 ms 502 date 02:05:12 GMT rndr-id 5d916447-306e-4ca6 cf-ray a725b7c4bd1b058a-IAD no-deploy → 스텝2 14,670.12 ms 200 uvicorn rndr-id 61e186ba-54af-467c cf-ray a725b7c9ddccbe7d-IAD), #2 testexecution_f35555dc-339a-4d66-ac8d-776277bf8188 15,304 ms(스텝1 530.76 ms 502 rndr-id 4077e3b6-2545-4ae7 cf-ray a725b7c49aeebe7d-IAD → 스텝2 14,713.95 ms 200 rndr-id 938a9988-2015-496c cf-ray a725b7c978dc058a-IAD). Schedule 1개(Every 1 day·ON·N. Virginia) 그대로·수정 0. Hub Listing Health Check Status SUCCESS·툴팁 2026. 12. 31. 오전 11:05:27·Save/Discard disabled. 공개 Test 83%·8.8 Popularity·100% Service Level·562ms Latency·평점 0·플랜 3줄 그대로. 직접 GET /health 11:22:38 200 14.43 s rndr-id 91f76285-f2a5-429d. t379-rolling14-verify.py 46행(성공 29·실패 17) 관측 18점 18/18 적중 exit 0 — 01-01 85%(17/20)·01-05 89%·01-07 88%·01-13 100%(12-30 실패 2 이탈) 궤적·01-01 시나리오 5종. ② 2일 연속 2행(최근 10일 5일)·12-30 2행 전패 → T-347 초안(Drive 1vdNI0XepMftkDrYywjQJ3fjViJynT1b9 7,036B 발송 0) 0원 결재(메일 1통)·rq-doking3-rapidapi-support 상정 권고 1쪽 작성(t391-rapidapi-support-inquiry-0won-verdict-2026-12-31.md) — requests 7 유지(추가 0)·발송 0·스케줄/플로우 수정 0. ⑤ evidence rapidapi-healthcheck-evidence-2026-12-31.md·tracker §17·캡처 6장(results·exec row1/row2·hublisting SUCCESS·public 83%·schedule). decisions 3행 신규 0(마지막 d-1219-003). 메일 10:15 이후 Gmail 1(11:13 크티CTEE)·NAVER 0 — 도킹3 심사·반려·정산·보안 변동 0·AI-POT 메일 0. completed 상한 12 유지 위해 최오래 T-343②③(10:13) archive 이관.",
+   "evidence": [
+    "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/invoice-api/rapidapi-healthcheck-evidence-2026-12-31.md",
+    "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/invoice-api/t391-rapidapi-support-inquiry-0won-verdict-2026-12-31.md",
+    "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/invoice-api/rapidapi-test-recovery-tracker-2026-12-19.md"
+   ]
+  },
   {
    "at": "12:33",
    "title": "T-387 마감 — ① 1호 SnapCode 결재 없이 0원 동결 유지 확정(requests 7 유지) ② RapidAPI 12-30 11:05 2행 추적: 스케줄 1개뿐·변경 0 / 2행 ID·date·rndr-id·cf-ray·no-deploy ×4 / #2가 먼저(약 0.2~1.7초 차) / 2행 모두 실패는 처음 → tracker §16 ③ 12-31 11:05 대조표·체크리스트 9항 ④ wonback-edge 미승인·A-97 ② 보류·공개 수정 0 ⑤ Q-01~Q-07 blocked·메일 변동 0",
@@ -220,17 +230,6 @@
     "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/invoice-api/rapidapi-public-listing-metrics-plans-2026-12-25.png",
     "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/invoice-api/rapidapi-hublisting-healthcheck-success-2026-12-25.png",
     "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/invoice-api/rapidapi-test-recovery-tracker-2026-12-19.md"
-   ]
-  },
-  {
-   "at": "10:13",
-   "title": "T-343②③ WonBack 계산기 환급률 % 실측(₩50,000→₩3,000·Your rate 6.0%) → rq-doking3-serp-ctr 최종 문안 확정 · 12-24 48h 2차 수정 라이브 확인 · 회귀 16/16",
-   "note": "10:07~10:13 KST. beat 10:07:44 auth=ok(A-90·A-93). ② 라이브 https://rh9ak9dnj-svg.github.io/ (index.html md5 4e8463df = HEAD, app.js md5 fe7ea3be = 로컬) 원격 Chrome(exit KR)으로 ₩50,000 입력 → Estimated refund ₩3,000 · VAT inside ₩4,545 · Your rate 6.0% · 내역 '6.0% of what you paid · refund at the store'. app.js pct(n)=n.toFixed(1)+'%' (44행) — % 표시 확인 → T-339 §5 미검증 해소, 권장안 A description 'Enter a receipt: refund percentage you actually get back in Korea — ₩15,000 minimum, store caps and operator fee applied. Free, no sign-up.'(139자 904px) 그대로 확정. title 'South Korea Tax Refund Calculator 2026: What You Get Back'(57자 584px) · og/twitter title 38자 386px · 대안 B 52자 534px/139자 899px. 자수·px 재측정(Liberation Sans Bold 20/Regular 14)으로 T-339 값 재현. ③ 라이브 transit-app.js md5 04649161 = 로컬·205행 'No pass is cheaper at this ride count — pay per ride' · 인라인 SVG favicon 8페이지(404·climate-card·layoutqa 3·localeproof/privacy·privacy·terms + index) 200/1개 · sitemap climate-card lastmod 2026-12-24 · 회귀 16/16 통과(exit 0). 공개 수정 0·결재 6건 blocked·guide-boost(D+1)·serp-ctr 승인 대기·① 11:05 RapidAPI 행은 11:15 후속 대기.",
-   "evidence": [
-    "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/wonback/t343-calc-rate-serp-ctr-final-2026-12-25.md",
-    "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/wonback/wonback-calc-50000-rate-2026-12-25.png",
-    "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/wonback/regression-16-live-2026-12-25.log",
-    "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/wonback/regression-16-live-2026-12-25.json"
    ]
   }
  ],
@@ -442,6 +441,17 @@
     "url:https://github.com/rh9ak9dnj-svg/global-invoice-api/commit/1ce5c3d",
     "url:https://github.com/rh9ak9dnj-svg/snapcode-studio/commit/47a9e30",
     "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/commit/a9ca713"
+   ]
+  },
+  {
+   "at": "10:13",
+   "title": "T-343②③ WonBack 계산기 환급률 % 실측(₩50,000→₩3,000·Your rate 6.0%) → rq-doking3-serp-ctr 최종 문안 확정 · 12-24 48h 2차 수정 라이브 확인 · 회귀 16/16",
+   "note": "10:07~10:13 KST. beat 10:07:44 auth=ok(A-90·A-93). ② 라이브 https://rh9ak9dnj-svg.github.io/ (index.html md5 4e8463df = HEAD, app.js md5 fe7ea3be = 로컬) 원격 Chrome(exit KR)으로 ₩50,000 입력 → Estimated refund ₩3,000 · VAT inside ₩4,545 · Your rate 6.0% · 내역 '6.0% of what you paid · refund at the store'. app.js pct(n)=n.toFixed(1)+'%' (44행) — % 표시 확인 → T-339 §5 미검증 해소, 권장안 A description 'Enter a receipt: refund percentage you actually get back in Korea — ₩15,000 minimum, store caps and operator fee applied. Free, no sign-up.'(139자 904px) 그대로 확정. title 'South Korea Tax Refund Calculator 2026: What You Get Back'(57자 584px) · og/twitter title 38자 386px · 대안 B 52자 534px/139자 899px. 자수·px 재측정(Liberation Sans Bold 20/Regular 14)으로 T-339 값 재현. ③ 라이브 transit-app.js md5 04649161 = 로컬·205행 'No pass is cheaper at this ride count — pay per ride' · 인라인 SVG favicon 8페이지(404·climate-card·layoutqa 3·localeproof/privacy·privacy·terms + index) 200/1개 · sitemap climate-card lastmod 2026-12-24 · 회귀 16/16 통과(exit 0). 공개 수정 0·결재 6건 blocked·guide-boost(D+1)·serp-ctr 승인 대기·① 11:05 RapidAPI 행은 11:15 후속 대기.",
+   "evidence": [
+    "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/wonback/t343-calc-rate-serp-ctr-final-2026-12-25.md",
+    "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/wonback/wonback-calc-50000-rate-2026-12-25.png",
+    "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/wonback/regression-16-live-2026-12-25.log",
+    "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/wonback/regression-16-live-2026-12-25.json"
    ]
   }
  ]
