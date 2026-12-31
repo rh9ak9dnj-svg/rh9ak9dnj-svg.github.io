@@ -1,0 +1,68 @@
+KDP 공개 상세 실측 — 2026-12-31 18:07~18:11 KST (도킹4 · 12-31 18:05 48h 회차 · T-396 ① · 읽기 전용)
+
+■ 로드 순서 (Amazon 검색 0 · 1호 B0HTZ7XBQY 재시도 0 · 우회/반복 0)
+1. https://example.com/ → Example Domain · exit KR 정상 (18:06:4x)
+2. https://www.amazon.com/dp/B0HTZYS3YX (4호 카쿠로) → 1회 로드 · settled 10.0s · title 정상 · checkpoint 0 · 상단 캡처 18:07:52
+3. (간격 59s) https://www.amazon.com/dp/B0HV3MCJX5 (6호 Cut & Paste) → 1회 로드 · settled 6.6s · checkpoint 0 · 상단 캡처 18:08:51
+4. (간격 56s) https://www.amazon.com/dp/B0HTZ9P3NM (3호 Scissor Skills) → 1회 로드 · settled 5.5s · checkpoint 0 · 상단 캡처 18:09:47 · A+ 스크롤 캡처 18:10:56
+5. (간격 79s · 마지막 로드 18:09:47 기준) https://www.amazon.com/dp/B0HVWBVF1F (7호 Mazes) → **amazon.com/checkpoint/continue** ("Check the box to continue." / "I am human") · 클릭·우회·재시도 0 · 즉시 중단 · 캡처 18:11:15 → **blocked(미실측)**
+6. browser_close 완료 (18:11:5x). 이후 Amazon 접속 0.
+
+■ ① 4호 카쿠로 B0HTZYS3YX — 상단 캡처 2026-12-31 18:07:52 KST
+- 제목(변동 0): Kakuro Extra Large Print: 120 Cross Sum Puzzles, One Puzzle per Page, Cells up to 1.2 Inches
+- by Doking Press (Author) · Format: Paperback
+- 가격: $12.99 (Other New from $12.99) · In Stock
+- 쪽수: 146 pages · Language English · Publication date December 6, 2026 · Dimensions 8.5 x 0.33 x 11 inches
+- 리뷰: 제목 아래 별점 행 없음(직전 실측 리뷰 0 유지)
+- Read sample: 버튼 노출
+- 브레드크럼: Books › Humor & Entertainment › Puzzles & Games › Logic & Brain Teasers
+- ISBN-13: 979-8149075454 · ASIN B0HTZYS3YX
+- A+·BSR 행은 상단 캡처 범위 밖(직전 12-29 18:07 실측: A+ `From the Publisher` 4모듈+5권 비교표 · BSR 행 없음 · 변동 보고 없음)
+
+■ ② 6호 Cut & Paste B0HV3MCJX5 — 상단 캡처 2026-12-31 18:08:51 KST
+- 제목(변동 0): Cut and Paste Activity Book for Kids Ages 3-5: 48 Cut-and-Paste Picture Scenes in 4 Skill Levels — Animals, Vehicles, Food and Story Scenes to Cut, ... Finish, One-Sided Pages (Cut, Color & Play!)
+- by Doking Press (Author) · Format: Paperback · Book 2 of 3: Cut, Color & Play!
+- 가격: $9.99 (Other New from $9.99) · In Stock
+- 쪽수: 106 pages · Reading age 3 - 5 years · Language English · Publication date December 7, 2026 · ISBN-13 979-8149633012
+- 리뷰: 제목 아래 별점 행 없음(직전 실측 리뷰 0 유지)
+- Read sample: 버튼 노출
+- 브레드크럼: Books › Children's Books › Activities, Crafts & Games › Crafts & Hobbies › Papercrafts
+- A+·BSR 행은 상단 캡처 범위 밖(직전 12-29 18:07 실측: A+ `From the Publisher` · BSR 행 없음 · 변동 보고 없음)
+
+■ ③ 3호 Scissor Skills B0HTZ9P3NM — 상단 캡처 2026-12-31 18:09:47 KST (+ A+ 스크롤 캡처 18:10:56)
+- 제목(변동 0): Scissor Skills Activity Book for Kids Ages 3-5: Cut, Color & Paste: 47 Fun Cutting Practice Pages with 4 Skill Levels, from First Snips to Paper Crafts (Cut, Color & Play!)
+- 부제/시리즈: Book 1 of 3: Cut, Color & Play! · by Doking Press (Author) · Format: Paperback
+- 브레드크럼: Books › Children's Books › Activities, Crafts & Games › Crafts & Hobbies › Papercrafts — 한 줄만 (구 카테고리)
+  → 3번째 카테고리 `Activity Books › General` 미반영 지속
+- 가격: $9.99 (Other New from $9.99) · In Stock
+- 쪽수: 104 pages (Print length 104 pages) · Reading age 3 - 5 years · Language English
+- 리뷰: "There are 0 customer reviews." — 0건
+- BSR: Product details 목록에 Best Sellers Rank 행 없음
+- A+: `From the Publisher` 노출 — "Cutting practice that grows with the child" · First snips · Curves and corners · Cut and play · "Three to five, four levels, no tears" · `Inside the book` 표(Activities 47 cutting activities · Levels 4, from first snips to paper crafts · Pages 104, 8.5 x 11 in · Printing One-sided, blank back on every activity · Certificate Yes, at the back of the book · Ages 3 to 5 · Trim size 8.5 x 11 in · Publisher Doking Press) · 5권 비교표(1호 $13.99/100 · 3호 $9.99/47 · 2권 $9.99/48 · 3권 $9.99/48 · 4호 $12.99/120)
+- Read sample: 버튼 노출 정상
+- Product details: ASIN B0HTZ9P3NM · Publisher Independently published · Publication date December 3, 2026 · ISBN-13 979-8148413172 · Item Weight 11.7 ounces · Dimensions 8.5 x 0.24 x 11 inches
+
+■ 3번째 카테고리 미반영 경과 산술식 (기준: 재제출 2026-12-20 18:23:00 KST · 최초 제출 2026-12-17 18:20:00 KST)
+- 재제출 후: 2026-12-20 18:23:00 → 2026-12-31 18:09:47 = 11일 - 13m 13s = 263h 46m 47s → **263h 46m**
+- 최초 제출 후: 2026-12-17 18:20:00 → 2026-12-31 18:09:47 = 14일 - 10m 13s = 335h 49m 47s → **335h 49m**
+- 직전 실측(12-31 10:03:35 · 255h40m35s / 327h43m35s) + 경과 8h 06m 12s = 263h 46m 47s / 335h 49m 47s — 산술 일치
+- 사전 산술 예상(18:04:57 기준 263h41m / 335h44m) + 4m 50s = 263h 46m 50s / 335h 49m 50s — 예상과 일치(±3초 반올림)
+- 다음 회차(2027-01-02 18:04:57 KST) 기준 산술 예상 = 재제출 후 **311h 41m** · 최초 제출 후 **383h 44m**(+47h 55m 10s)
+
+■ ④ 7호 Mazes B0HVWBVF1F — **blocked (checkpoint/continue · 미실측)**
+- 18:11:1x https://www.amazon.com/dp/B0HVWBVF1F → https://www.amazon.com/checkpoint/continue?token=… 리다이렉트 · 제목 "Amazon.com" · 본문 "Check the box to continue." / 체크박스 "I am human" / "Continue shopping" 버튼 disabled
+- 조치: 체크박스 클릭 0 · 우회 0 · 재시도 0 · 즉시 중단 · 브라우저 close. 캡처 `amazon_7ho_checkpoint_2026-12-31_1805.png`(A-98 헤더 가림)
+- 7호 공개 상세 변동 여부: **이번 회차 미확인** — 직전 실측 12-29 18:09(제목·부제 변동 0 · $9.99 · 106쪽 · Book 3 of 3 · 리뷰 0 · BSR 없음 · A+ · Read sample · Papercrafts)
+- 1호 B0HTZ7XBQY: 12-30 10:05 통과(4일째 checkpoint 해소) · 이번 회차 재시도 0
+
+■ A-98 마스킹
+- 원본(로컬 보관 · 미커밋): browser/amazon_4ho_detail_2026-12-31_1805-2026-12-31-180752.png · browser/amazon_6ho_detail_2026-12-31_1805-2026-12-31-180851.png · browser/amazon_3ho_detail_top_2026-12-31_1805-2026-12-31-180947.png · browser/amazon_7ho_checkpoint_2026-12-31_1805-2026-12-31-181115.png
+- 가린 사본 4장: 상단 우측 x 1588~1714 · y 10~50(1920px 기준) #000000 덮음 (계정 표시 "Hello, … / Account & Lists" 가림)
+  · amazon_4ho_detail_top_2026-12-31_1805.png md5 18fa5764bd48532908d9c883554126ab
+  · amazon_6ho_detail_top_2026-12-31_1805.png md5 ee0731d4293ef532d332c2ab60bbfee7
+  · amazon_3ho_detail_top_2026-12-31_1805.png md5 91b830e1a05819e68a6c461af552695e
+  · amazon_7ho_checkpoint_2026-12-31_1805.png (checkpoint 증거 · 헤더 가림)
+- check_amazon_header_masked.py --dir evidence_2026-12-31_1805 --glob '*detail_top*' --min-files 3 → **3/3 PASS · 5040/5040 = 100.00% · exit 0** (a98_header_check_2026-12-31_1805.txt/.json)
+- 확대 크롭 육안 확인: 3호·4호·6호·7호 checkpoint — 검은 박스 안 잔여 글자 0, 박스 밖 `Returns & Orders`·`Cart` 유지
+- A+ 캡처 `amazon_3ho_aplus_2026-12-31_1805.png`(18:10:56): 페이지 내 상단 이동 바(`Top | About this item …`)만 보이고 Amazon 계정 헤더(Hello, …) 없음 → 가림 대상 0
+  · 관찰: 스크롤을 `browser_scroll(ref=…)`(요소로 스크롤)로 하면 고정 헤더가 남는다(18:10:38 중간 캡처에서 `Hello, DOHOON` 노출 확인) → 실제 휠 스크롤로 1번 더 내려 고정 헤더가 사라진 위치에서 캡처함(18:10:56). A+ 캡처도 저장 전 상단 헤더 유무를 육안 확인할 것.

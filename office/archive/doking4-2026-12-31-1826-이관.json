@@ -1,0 +1,93 @@
+{
+ "schema": 1,
+ "kind": "agent-archive",
+ "agent": "doking4",
+ "movedAt": "2026-12-31T18:24:23+09:00",
+ "note": "12-31 18:05 48h 회차(T-396 done) 갱신 때 completed 상한(12)을 넘은 가장 오래된 1건(12-27 10:15 T-360)과 delivered 교체로 밀려난 직전(12-31 12:20 T-396 사전분) delivered 12건을 원문 그대로 옮겨 두었다. completed 1건, delivered 12건. 화면은 읽지 않는다.",
+ "completed": [
+  {
+   "at": "12-27 10:15",
+   "title": "12-27 T-360 — 3호 상세 브라우저 로드 blocked(브라우저 터널 장애·web_fetch $9.99·104쪽·A+ 대체 확인) · 7호 키워드 7번 대안 자동완성 근거 · A-100 플랫폼 0·Etsy A-97 카드 준비",
+   "note": "① 3호 B0HTZ9P3NM /dp 1URL 로드 시도: 브라우저 원격 세션 외부 연결 장애(Amazon ERR_FAILED·Google ERR_TUNNEL_CONNECTION_FAILED·example.com 실패), Amazon 체크포인트 아님·클릭/우회 0·browser_close. web_fetch 1회 대체: $9.99·104쪽·A+ From the Publisher(3모듈+Inside the book 표)·ISBN 979-8148413172·Dec 3 2026·Book 1 of 3. Look Inside·브레드크럼(3번째 Activity Books › General)·리뷰·BSR 미확인. ② 7호 B0HVWBVF1F 키워드 7번 대안: Google 자동완성(US·EN)·web_search — C maze activity book for kids ages 4-7 가장 직접(mazes for kids maze activity book for ages 4 8·아마존 경쟁 2건), A 선물 어휘 10개, B 근접 0. 검색량 수치 미확인·Amazon 검색 0·KDP 저장 0. ③ A-100: Gmail 1d 6통(신규 4: AliExpress 3·Agoda 1)·플랫폼 0·CF 스레드 4통·새 답장 0·초안 DRAFT·NAVER 2통(게임 프로모션 1 신규)·Etsy 0 → A-97 카드(폐기·보류·직접 처리) 준비 1줄. ④ 12-27 18:05 48h 첫 로드 4호→6호·1호 재시도 0 유지. ⑤ 보고 1oIULMSl 14,052B d2cc12df·증거 4건 1PlG4Hyz… md5 4/4·재다운 4/4.",
+   "evidence": [
+    "drive:1oIULMSlYb2IeuWE04eXWeos1Ne_Lf45b",
+    "drive:1PlG4Hyzz-4PEWzyc93ypC6MM2T1X-eld",
+    "data:office/keyring/assets/kdp/KDP_12-27_T360_3호LookInside_Etsy_2026-12-27.md"
+   ]
+  }
+ ],
+ "delivered": [
+  {
+   "at": "12-31 12:20",
+   "drive": "KDP_12-31_T396_사전점검_A98범위정리_2026-12-31.md",
+   "bytes": 18877,
+   "id": "1rL4XFYJDpFTUp8V0IeU3HreOOxroY8ST"
+  },
+  {
+   "at": "12-31 12:20",
+   "drive": "KDP_결재8건_우선순위표_2026-12-30.md",
+   "bytes": 12725,
+   "id": "1YQWA7K1CQLwDCFSXGvIclvht_KSaA1Ls"
+  },
+  {
+   "at": "12-31 12:20",
+   "drive": "a100_mail_check_2026-12-31_1600.txt",
+   "bytes": 3364,
+   "id": "1n-L_QUEA_OT1iym-IbdT20vRH5Iyt-wl"
+  },
+  {
+   "at": "12-31 12:20",
+   "drive": "a98_glob_compare_2026-12-31_1600.txt",
+   "bytes": 2197,
+   "id": "1wqG1L0PjfZU3WvZUa0XyGFog28r01Z33"
+  },
+  {
+   "at": "12-31 12:20",
+   "drive": "a98_header_check_detailtop_2026-12-31_1600.json",
+   "bytes": 523,
+   "id": "1dHvyDIyKx0CdyOkkdnXm_g0avvR-jpy6"
+  },
+  {
+   "at": "12-31 12:20",
+   "drive": "a98_header_check_detailtop_2026-12-31_1600.txt",
+   "bytes": 491,
+   "id": "1G3f3M3jNodFcxJPDFsa6xO-5BT_4OWs_"
+  },
+  {
+   "at": "12-31 12:20",
+   "drive": "check_amazon_header_masked.py",
+   "bytes": 7313,
+   "id": "1_glV8t2Ls1-3ywVpPFS14bRH3RY1f7CP"
+  },
+  {
+   "at": "12-31 12:20",
+   "drive": "reprint_check_2026-12-31_1600.json",
+   "bytes": 18935,
+   "id": "1dmS8DWCHOfpvGbjNklHrD4wGGxRsovCI"
+  },
+  {
+   "at": "12-31 12:20",
+   "drive": "reprint_check_2026-12-31_1600.md",
+   "bytes": 9921,
+   "id": "1IwvjpbWlA7zdgKFcyi_Ba5mW3CPVgJHg"
+  },
+  {
+   "at": "12-31 12:20",
+   "drive": "reprint_check_2026-12-31_1600.stdout.txt",
+   "bytes": 9676,
+   "id": "1iDYeY7WYqyhDsou9CUfW_qqVxsHnYgTS"
+  },
+  {
+   "at": "12-31 12:20",
+   "drive": "reprint_failcase_result_2026-12-31_1600.txt",
+   "bytes": 6809,
+   "id": "1AeBlyQHrFaxEuiPHi0I-ZVARUsVANXYu"
+  },
+  {
+   "at": "12-31 12:20",
+   "drive": "t396_status_check_2026-12-31_1600.txt",
+   "bytes": 4965,
+   "id": "1uEHHZfGDPoVBAw_mHjI37P02GO-dyZU_"
+  }
+ ]
+}
