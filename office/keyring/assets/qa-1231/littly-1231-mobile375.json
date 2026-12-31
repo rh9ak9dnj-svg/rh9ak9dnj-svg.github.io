@@ -1,0 +1,141 @@
+{
+ "vw": 375,
+ "scrollW": 375,
+ "bodyH": 2291,
+ "over": [
+  {
+   "tag": "DIV",
+   "cls": "absolute top-[-50px] z-0 h-40 w-12 rotat",
+   "right": 437
+  }
+ ],
+ "items": [
+  {
+   "text": "🛒 오늘의 추천템 · 제설용 염화칼슘 8,400원",
+   "href": "https://link.coupang.com/a/jTGXWN2aqG",
+   "y": 379,
+   "h": 84,
+   "w": 345
+  },
+  {
+   "text": "🔥 지난 추천템 · 정전기 스프레이 8,120원",
+   "href": "https://link.coupang.com/a/jRGhmGPxg4",
+   "y": 477,
+   "h": 84,
+   "w": 345
+  },
+  {
+   "text": "🔥 지난 추천템 · 배수구 거름망 3,810원",
+   "href": "https://link.coupang.com/a/jOkQGEjPrM",
+   "y": 575,
+   "h": 84,
+   "w": 345
+  },
+  {
+   "text": "🔥 지난 추천템 · 푸드워머 22,320원",
+   "href": "https://link.coupang.com/a/jK2tjpiac0",
+   "y": 673,
+   "h": 84,
+   "w": 345
+  },
+  {
+   "text": "🔥 지난 추천템 · 냉장고 탈취제 3% 4,220원",
+   "href": "https://link.coupang.com/a/jJJMvcU3mS",
+   "y": 771,
+   "h": 84,
+   "w": 345
+  },
+  {
+   "text": "🔥 지난 추천템 · 배수구 클리너 9,890원",
+   "href": "https://link.coupang.com/a/jH4LggWQCW",
+   "y": 869,
+   "h": 84,
+   "w": 345
+  },
+  {
+   "text": "🔥 지난 추천템 · 세탁조 크리너 70% 5,900원",
+   "href": "https://link.coupang.com/a/jGpQvAwNeC",
+   "y": 967,
+   "h": 84,
+   "w": 345
+  },
+  {
+   "text": "🔥 지난 추천템 · 조은리빙 이불 압축팩 17,900원",
+   "href": "https://link.coupang.com/a/jELzwoqOiq",
+   "y": 1065,
+   "h": 84,
+   "w": 345
+  },
+  {
+   "text": "🔥 지난 추천템 · 필터보감 렌지 후드 필터 22,020원",
+   "href": "https://link.coupang.com/a/jzMkETlDAi",
+   "y": 1163,
+   "h": 84,
+   "w": 345
+  },
+  {
+   "text": "🔥 지난 추천템 · 홈스타 바르는 곰팡이 싹 8,850원",
+   "href": "https://link.coupang.com/a/jx7foh2bMi",
+   "y": 1261,
+   "h": 84,
+   "w": 345
+  },
+  {
+   "text": "🔥 지난 추천템 · 아이프리 신발건조기 35,800원",
+   "href": "https://link.coupang.com/a/jwsvDUrih2",
+   "y": 1359,
+   "h": 84,
+   "w": 345
+  },
+  {
+   "text": "🔥 지난 추천템 · 계량기 보온커버 67% 9,900원",
+   "href": "https://link.coupang.com/a/juNQEaYW4a",
+   "y": 1457,
+   "h": 84,
+   "w": 345
+  },
+  {
+   "text": "🔥 지난 추천템 · 창문 틈막이 문풍지 3m 7,900원",
+   "href": "https://link.coupang.com/a/js8AhfJEOa",
+   "y": 1555,
+   "h": 84,
+   "w": 345
+  },
+  {
+   "text": "🔥 지난 추천템 · 샤오미 공기청정기4 26% 116,230원",
+   "href": "https://link.coupang.com/a/joalbBonCK",
+   "y": 1653,
+   "h": 84,
+   "w": 345
+  },
+  {
+   "text": "🔥 지난 추천템 · 필립스 스팀다리미 56% 28,400원",
+   "href": "https://link.coupang.com/a/jmuNPQvLSS",
+   "y": 1751,
+   "h": 84,
+   "w": 345
+  },
+  {
+   "text": "🔥 지난 추천템 · 탄소매트 전기요 65% 28,900원",
+   "href": "https://link.coupang.com/a/jkyFAgghYy",
+   "y": 1849,
+   "h": 84,
+   "w": 345
+  },
+  {
+   "text": "💰 생활 지원금 · 절약 정보 모음",
+   "href": "https://daily-saving-note.tistory.com/?utm_source=littly&utm_medium=linkinbio",
+   "y": 1947,
+   "h": 84,
+   "w": 345
+  },
+  {
+   "text": "✈️ 도킹노트 여행 · 일상 기록",
+   "href": "https://blog.naver.com/<naver-id>?utm_source=littly&utm_medium=linkinbio",
+   "y": 2045,
+   "h": 84,
+   "w": 345
+  }
+ ],
+ "load_s": 5.85
+}

@@ -1,0 +1,11 @@
+[
+ {
+  "at": "12-27 18:53",
+  "title": "12-27 18:30 검수 — 시작 4/4·완료 3/4·미이행 1(도킹1 T-361)·무응답 0·401 0, 실물 18건(통과 14·주의 3·미이행 1), 지시 4건(T-365~T-368), 열린 결재 25건(변동 0·유료 0), mailfeed 8건, R-2026-12-28-1000 발행",
+  "note": "R-2026-12-27-1600: 도킹1 T-361 미이행(beat 12:28:02만, ack·작업 0) → T-365 이월. 도킹2 T-362 통과 — 4곳 재측정(크티 442·36호 11·post/3 6 / 크몽 38/38·#871594 승인대기 / 검로드 124·17/0 / 노션 6/0)·ctee.io 122324 정상 판매(200·24,605B)·B안 48자·36호 버전 대조(v1.3 권장·v0.9 결함 3건)·Drive 17,500B f2531abd·7,352B 57211e4d, 주의: 작성 시각 16:32/16:35/16:36. 도킹3 T-363 통과 — RapidAPI 12-27 11:05 1행 Successful 12,767 ms(12-26·27 2일 연속 1행 → 중복 트리거 해소·tracker §11 닫음)·70% Test(63→70)·580ms·SL 100%·Pop 8.8·캡처 5장 md5 5/5·t363-48h-prep, ack 12:50 커밋 뒤. 도킹4 T-364+48h 통과 — 4·6·3·7호 실측(3호 Read sample·카테고리 167h49m)·개선 5건(k7-C·C10b WARN·OGQ 등록일 12-09 정정·pa33 갱신·시뮬레이션 §4-3)·보고서 16,532B 066bf1f6=Drive=저장소·증거 20건 md5 20/20·keyword7 3,049B a16ad204, 주의 2: 18:05 Amazon 캡처 4장 계정 표시 이름 미가림(A-98 회귀·12-26 검은 박스 가림 대비)→T-368②·reprint_check ran_at 12-25 고정. mailfeed 8건(18:45, 신규 0·Gmail 12-27 0통·네이버 09:46 Brawl Stars·12:05 옥션 기존). 열린 결재 25건(변동 0·유료 0·오늘 마감 pa35 D-0·내일 wonback-edge·pa32 D-1). data.json 재합침·rp138·check_all 실패 0(경고 2)·check_data PII 0·compact·검수록 34,974B md5 da0b802c·Drive 1-2PVGOJi4IujNCaZwZKGWEeIjYZz2aYD·R-2026-12-28-1000 발행(T-365~T-368).",
+  "evidence": [
+   "drive:1-2PVGOJi4IujNCaZwZKGWEeIjYZz2aYD",
+   "data:office/keyring/meetings/2026-12-27-review-1830.md"
+  ]
+ }
+]
