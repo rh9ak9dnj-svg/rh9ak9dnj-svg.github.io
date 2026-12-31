@@ -6,8 +6,8 @@
  "role": "글로벌 개발 툴 — 1순위 피그마 다국어 검수 · 2순위 프레이머 유료 플러그인",
  "color": "#e8b02a",
  "beat": {
-  "at": "2026-12-31T11:16:23+09:00",
-  "round": "R-2026-12-31-1000",
+  "at": "2026-12-31T12:14:27+09:00",
+  "round": "R-2026-12-31-1600",
   "auth": "ok"
  },
  "ack": {
@@ -81,6 +81,18 @@
   }
  ],
  "completed": [
+  {
+   "at": "12:22",
+   "title": "T-395 마감 — ① rq-doking3-rapidapi-support requests 상정(7→8건·0원·발송 0·Q-08) ② delivered 8→17건(12-31 증거 9건 실물 경로·바이트) ③ WonBack 계산기→제휴 1회 읽기 전용 실측(₩50,000→₩3,000·6.0%·#calc 링크 0·제휴 5개 결과 카드 +207/+351px·전환 실마리 1줄·공개 수정 0) ④ 01-01 11:43 48h 준비(next_run 11:43:54 KST·pytest 333·22/22·§17 85/86/81/80/76%) ⑤ decisions 신규 0·메일 Gmail 1(11:59 Spotify)·NAVER 0·AI-POT 0",
+   "note": "12:14:27 beat(R-2026-12-31-1600, auth=ok gh api user 확인) ~ 12:24 KST. ① requests 7→8: rq-doking3-rapidapi-support 추가(t391 verdict §3 문구 그대로 — 0원·support.rapidapi.com 문의 1통·스케줄/플로우/리스팅 수정 0·초안 Drive 1vdNI0XepMftkDrYywjQJ3fjViJynT1b9 7,036B·발송 0, due 01-02·urgency 보통·from T-391·evidence 5). 결정(decisions) 붙은 id 아님(신규 0·마지막 d-1219-003) — 다음 인박스에 Q-08로 뜸. Q-01~Q-07 blocked 유지. ② delivered 8→17(상한 20, archive 이관 0): 9건 실물 확인 후 등재 — evidence md 9,228·verdict md 5,425·tracker md 58,157·results png 394,990·exec row1 254,516·exec row2 254,608·hublisting 100,185·public listing 32,895·schedule 39,215. 지시서의 rapidapi-exec-report-2026-12-31-row1/2-headers.png 2건은 실제 파일명 rapidapi-healthcheck-exec-report-2026-12-31-row1/2-headers.png로 실물 경로·바이트 기재. ③ WonBack 전환 1건 읽기 전용 실측(t395-conversion-check-2026-12-31.md·t395-conversion-check.py·캡처 4장, 공개 수정 0·클릭 0·잠긴 md5 불변 index 4e8463df·calc ea029ee0): 라이브 https://rh9ak9dnj-svg.github.io/ 200 → ₩50,000 입력 → ₩3,000·VAT ₩4,545·Your rate 6.0%·Copy summary disabled→enabled. #calc 안 <a> 0개. 제휴 5개(#arrival Klook 3·#stay Trip.com 2) 모두 visible — 결과 카드 끝에서 데스크톱 +207px(문서 20.2%·1.7화면)·모바일 +351px(16.9%·2.7화면), #stay 27.2%/25.2%. rel sponsored nofollow noopener·target _blank 5/5. 목적지 Trip.com 200 2/2·Klook 맨 HTTP 403 3/3(봇 차단 추정·제휴 리다이렉트 클릭 0). 전환 실마리 1줄: 결과 카드에 #arrival 앵커 링크 1줄(공개 수정 0·승인 대기). ④ 01-01 11:43 48h: scheduled-actions/🔄-2일-주기-대규모-퀄리티-업데이트 meta next_run_at 2027-01-01T02:43:54.737886Z(=11:43:54 KST)·3호 pytest 333·5호 회귀 22/22(12-30 48h)·tracker §17 표 01-01 시나리오 85/86/81/80/76%·01-01 85%(17/20) 갱신 확인(재실행 0). ⑤ decisions 3행 신규 0(마지막 d-1219-003) → rq-doking3-wonback-edge 미승인 → A-97 ② 보류 유지·패치 적용 0·공개 수정 0. 메일 11:28 이후: Gmail 신규 1(11:59 Spotify)·NAVER INBOX·Junk 신규 0 — 도킹3 심사·반려·정산·보안 변동 0·AI-POT 1급 합격 발표 메일 0(10:00 캘린더 일정만). completed 상한 12 유지 위해 최오래 T-343①(12-25 11:22) archive 이관. 작업 커밋 뒤 ack.",
+   "evidence": [
+    "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/wonback/t395-conversion-check-2026-12-31.md",
+    "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/invoice-api/t391-rapidapi-support-inquiry-0won-verdict-2026-12-31.md",
+    "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/invoice-api/rapidapi-healthcheck-evidence-2026-12-31.md",
+    "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/invoice-api/rapidapi-test-recovery-tracker-2026-12-19.md",
+    "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/wonback/t395-conversion-desktop-2026-12-31-calc.png"
+   ]
+  },
   {
    "at": "11:28",
    "title": "T-391 마감 — ① RapidAPI 12-31 11:05 scheduled 2행 모두 Successful(15,518 ms·15,304 ms, 둘 다 1차 502 no-deploy→2차 200) · 이틀 연속 2행 · Hub Health SUCCESS · 공개 Test 83%(20/24, 「2행 모두 성공」 적중) · 검산 46행 18/18 exit 0 ② T-347 지원 문의 0원 결재 상정 권고 1쪽(requests 7 유지·발송 0) ③ evidence 12-31·tracker §17·캡처 6장 ④ 메일 변동 0",
@@ -216,21 +228,6 @@
     "https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/t347-48h-prep-2026-12-25.md",
     "drive:2026-12-25_도킹3_T-347_RapidAPI-중복트리거-문의초안_v1.md"
    ]
-  },
-  {
-   "at": "11:22",
-   "title": "T-343① (마감) — 12-25 11:05 scheduled Health check 또 2행 모두 Successful 14,850·14,596 ms(둘 다 1차 200·502 없음) · Test 50→58%(14/24) · Health SUCCESS 11:05:19 · 12-22·24·25 3일 중복(스케줄 1개)",
-   "note": "11:15~11:22 KST. beat 11:15:58 auth=ok(A-90·A-93). ① RapidAPI Studio Results 11:17: Today at 11:05 AM scheduled 2행 — #1 Successful 14,850 ms(ID testexecution_14b4b50b-ec83-4c8e-b85b-679567791af9: 1차 Http.get 14,538.69 ms 200 OK · 2차 311.35 ms 200 · Assert 0.01 ms), #2 Successful 14,596 ms(ID testexecution_b1f37f4a-fa5e-4cef-9df0-04c9e3c89335: 1차 14,346.38 ms 200 OK(x-render-routing 없음·date 02:05:19 GMT) · 2차 248.76 ms 200 · Assert 0.02 ms). 오늘은 502 없이 1차가 14.3~14.5초 기다려 200 — 12-22 에 넣은 재시도 스텝은 호출되지 않음(간헐 502). ② 중복 트리거 12-22 2행·12-23 1행·12-24 2행·12-25 2행 = 최근 나흘 중 사흘 2행 → 간헐을 넘어 반복 경향. 스케줄은 1개(12-24 12:27 확인)·설정 변경 0. ③ 공개 리스팅 11:22: 8.8·100%·810ms·Test 58%(+8%p, 14/24=58.3%, 14일 캘린더 롤링 11/11 적중: 12-11 Failed 2건 창 이탈 + 12-25 Successful 2건 진입)·평점 0(0)·구독자 1(BASIC)·플랜 3줄 그대로. 첫 로드 N/A Test → 새로고침 58%. ④ Hub Listing General 11:20: Health Check Status SUCCESS·툴팁 '2026. 12. 25. 오전 11:05:19'·Save/Discard 비활성(변경 0). ⑤ A-99(11:15)·A-100(11:23) Gmail 12-25 10:14 이후 신규 0(최신 09:49 AliExpress)·NAVER 신규 0(12-25 00:52 금융결제원·03:07 라이엇) — 도킹3 심사·반려·정산·보안 변동 0. 결재 6건 blocked(decisions 마지막 d-1219-003)·미승인 공개 수정 0.",
-   "evidence": [
-    "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/invoice-api/rapidapi-healthcheck-evidence-2026-12-25.md",
-    "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/invoice-api/rapidapi-healthcheck-results-2026-12-25.png",
-    "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/invoice-api/rapidapi-healthcheck-exec-report-2026-12-25-row1.png",
-    "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/invoice-api/rapidapi-healthcheck-exec-report-2026-12-25-row2.png",
-    "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/invoice-api/rapidapi-healthcheck-exec-report-2026-12-25-row2-headers.png",
-    "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/invoice-api/rapidapi-public-listing-metrics-plans-2026-12-25.png",
-    "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/invoice-api/rapidapi-hublisting-healthcheck-success-2026-12-25.png",
-    "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/invoice-api/rapidapi-test-recovery-tracker-2026-12-19.md"
-   ]
   }
  ],
  "improve": [
@@ -330,6 +327,22 @@
     "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/wonback/t355-patched-smoke-2026-12-26.json"
    ],
    "note": "12-30 10:12 T-383④: 미승인 유지 — decisions 신규 0(3행·마지막 d-1219-003). A-97 ② 보류 유지 — 패치 3개 적용 0·git apply --check 3/3·함께 exit 0·잠긴 md5 불변(index 4e8463df·calc ea029ee0)·공개 수정 0."
+  },
+  {
+   "id": "rq-doking3-rapidapi-support",
+   "title": "RapidAPI 지원 문의 제출 1회 — scheduled Health check 중복 트리거(최근 10일 중 5일 2행)",
+   "ask": "0원. T-347 영문 초안(Drive 1vdNI0XepMftkDrYywjQJ3fjViJynT1b9 · 7,036B · 발송 0)을 support.rapidapi.com Submit a request 로 1회 제출합니다. 스케줄·플로우·공개 리스팅 수정 0. 플레이스홀더 [YOUR NAME]·[ACCOUNT EMAIL]·[ACCOUNT ID]·[API ID] 4곳만 채워 보냅니다.",
+   "due": "01-02",
+   "urgency": "보통",
+   "from": "T-391",
+   "evidence": [
+    "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/invoice-api/t391-rapidapi-support-inquiry-0won-verdict-2026-12-31.md",
+    "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/invoice-api/rapidapi-healthcheck-evidence-2026-12-31.md",
+    "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/invoice-api/rapidapi-test-recovery-tracker-2026-12-19.md",
+    "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/invoice-api/t347-rapidapi-dup-trigger-inquiry-draft-2026-12-25.md",
+    "drive:1vdNI0XepMftkDrYywjQJ3fjViJynT1b9"
+   ],
+   "note": "12-31 12:20 T-395① 상정(7→8건·8/8 한도) — 0원·메일 1통·발송 0·스케줄/플로우/리스팅 수정 0·공개 수정 0. 대표님 결재 대기(다음 인박스 Q-08)."
   }
  ],
  "delivered": [
@@ -374,6 +387,51 @@
    "at": "12-31 10:10",
    "path": "office/keyring/assets/invoice-api/t387-rapidapi-analytics-summary-2026-12-30.png",
    "bytes": 113617
+  },
+  {
+   "at": "12-31 12:20",
+   "path": "office/keyring/assets/invoice-api/rapidapi-healthcheck-evidence-2026-12-31.md",
+   "bytes": 9228
+  },
+  {
+   "at": "12-31 12:20",
+   "path": "office/keyring/assets/invoice-api/t391-rapidapi-support-inquiry-0won-verdict-2026-12-31.md",
+   "bytes": 5425
+  },
+  {
+   "at": "12-31 12:20",
+   "path": "office/keyring/assets/invoice-api/rapidapi-test-recovery-tracker-2026-12-19.md",
+   "bytes": 58157
+  },
+  {
+   "at": "12-31 12:20",
+   "path": "office/keyring/assets/invoice-api/rapidapi-healthcheck-results-2026-12-31.png",
+   "bytes": 394990
+  },
+  {
+   "at": "12-31 12:20",
+   "path": "office/keyring/assets/invoice-api/rapidapi-healthcheck-exec-report-2026-12-31-row1-headers.png",
+   "bytes": 254516
+  },
+  {
+   "at": "12-31 12:20",
+   "path": "office/keyring/assets/invoice-api/rapidapi-healthcheck-exec-report-2026-12-31-row2-headers.png",
+   "bytes": 254608
+  },
+  {
+   "at": "12-31 12:20",
+   "path": "office/keyring/assets/invoice-api/rapidapi-hublisting-healthcheck-success-2026-12-31.png",
+   "bytes": 100185
+  },
+  {
+   "at": "12-31 12:20",
+   "path": "office/keyring/assets/invoice-api/rapidapi-public-listing-metrics-plans-2026-12-31.png",
+   "bytes": 32895
+  },
+  {
+   "at": "12-31 12:20",
+   "path": "office/keyring/assets/invoice-api/rapidapi-schedule-single-2026-12-31.png",
+   "bytes": 39215
   }
  ],
  "ui": {
@@ -452,6 +510,21 @@
     "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/wonback/wonback-calc-50000-rate-2026-12-25.png",
     "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/wonback/regression-16-live-2026-12-25.log",
     "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/wonback/regression-16-live-2026-12-25.json"
+   ]
+  },
+  {
+   "at": "11:22",
+   "title": "T-343① (마감) — 12-25 11:05 scheduled Health check 또 2행 모두 Successful 14,850·14,596 ms(둘 다 1차 200·502 없음) · Test 50→58%(14/24) · Health SUCCESS 11:05:19 · 12-22·24·25 3일 중복(스케줄 1개)",
+   "note": "11:15~11:22 KST. beat 11:15:58 auth=ok(A-90·A-93). ① RapidAPI Studio Results 11:17: Today at 11:05 AM scheduled 2행 — #1 Successful 14,850 ms(ID testexecution_14b4b50b-ec83-4c8e-b85b-679567791af9: 1차 Http.get 14,538.69 ms 200 OK · 2차 311.35 ms 200 · Assert 0.01 ms), #2 Successful 14,596 ms(ID testexecution_b1f37f4a-fa5e-4cef-9df0-04c9e3c89335: 1차 14,346.38 ms 200 OK(x-render-routing 없음·date 02:05:19 GMT) · 2차 248.76 ms 200 · Assert 0.02 ms). 오늘은 502 없이 1차가 14.3~14.5초 기다려 200 — 12-22 에 넣은 재시도 스텝은 호출되지 않음(간헐 502). ② 중복 트리거 12-22 2행·12-23 1행·12-24 2행·12-25 2행 = 최근 나흘 중 사흘 2행 → 간헐을 넘어 반복 경향. 스케줄은 1개(12-24 12:27 확인)·설정 변경 0. ③ 공개 리스팅 11:22: 8.8·100%·810ms·Test 58%(+8%p, 14/24=58.3%, 14일 캘린더 롤링 11/11 적중: 12-11 Failed 2건 창 이탈 + 12-25 Successful 2건 진입)·평점 0(0)·구독자 1(BASIC)·플랜 3줄 그대로. 첫 로드 N/A Test → 새로고침 58%. ④ Hub Listing General 11:20: Health Check Status SUCCESS·툴팁 '2026. 12. 25. 오전 11:05:19'·Save/Discard 비활성(변경 0). ⑤ A-99(11:15)·A-100(11:23) Gmail 12-25 10:14 이후 신규 0(최신 09:49 AliExpress)·NAVER 신규 0(12-25 00:52 금융결제원·03:07 라이엇) — 도킹3 심사·반려·정산·보안 변동 0. 결재 6건 blocked(decisions 마지막 d-1219-003)·미승인 공개 수정 0.",
+   "evidence": [
+    "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/invoice-api/rapidapi-healthcheck-evidence-2026-12-25.md",
+    "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/invoice-api/rapidapi-healthcheck-results-2026-12-25.png",
+    "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/invoice-api/rapidapi-healthcheck-exec-report-2026-12-25-row1.png",
+    "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/invoice-api/rapidapi-healthcheck-exec-report-2026-12-25-row2.png",
+    "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/invoice-api/rapidapi-healthcheck-exec-report-2026-12-25-row2-headers.png",
+    "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/invoice-api/rapidapi-public-listing-metrics-plans-2026-12-25.png",
+    "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/invoice-api/rapidapi-hublisting-healthcheck-success-2026-12-25.png",
+    "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/invoice-api/rapidapi-test-recovery-tracker-2026-12-19.md"
    ]
   }
  ]
