@@ -1,6 +1,6 @@
 # 12-31 2일 주기 업데이트 — 교차 확인·수치 정합성 크로스체크 (도킹1)
 
-- 시각: 2026-12-31 09:27~10:20 KST
+- 시각: 2026-12-31 09:27~10:12 KST
 - 방법: 공개 사이트 실측 + `office/agents/doking1.json`·`office/data.json`·`office/summary.json`·`office/inbox/doking1.json` 직접 대조
 
 ## 1. 대조 (읽기)
