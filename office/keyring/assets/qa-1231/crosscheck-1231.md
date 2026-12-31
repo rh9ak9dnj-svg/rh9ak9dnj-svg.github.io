@@ -33,7 +33,7 @@
 
 - `python3 office/check_agent.py office/agents/doking1.json` ✓ (completed 12·improve 3 상한 유지 — 오래된 것 1+2건 `office/archive/doking1/*-archive-2026-12-31.json` 으로 이관)
 - `python3 office/check_all.py` 실패 0 · 경고 2 (`data.json 189KB` · `agents 합계 185KB` — 기존 크기 경고)
-- `python3 office/check_data.py` 통과 — 개인정보 패턴 0건 (qa-1231 의 `rh9ak9dnj` 2건 → `<naver-id>` 마스킹)
+- `python3 office/check_data.py` 통과 — 개인정보 패턴 0건 (qa-1231 의 `<naver-id>` 2건 → `<naver-id>` 마스킹)
 - `python3 office/check_all.py` R-1(사본 오래됨) 경고 0 — data.json meta.updatedAt 동기화
 
 ## 4. 2회 발전적 크로스체크 (구조·매출 개선점)

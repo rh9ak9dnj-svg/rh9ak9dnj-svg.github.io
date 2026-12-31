@@ -25,7 +25,7 @@
 5. **리틀리 375px 실측** — scrollW 375·19블록·링크 18건 전건 정상. 로딩 5.85초 악화 → 상단 정리 제안.
 6. **사무실 정본 동기화** — `doking1.json` beat·current 4건·completed·improve(2건 신규, 상한 유지 위해 archive 이관) · `summary.json` asOf·activeTasks 28·highlights·tistory note · `data.json` meta·doking1 사본(240자 절단) · `crosscheck-1231.md`.
 7. **2회 발전적 크로스체크** — ① 비공개 초안엔 태그 금지(발행 파이프라인 규칙) ② 리틀리 `협업 제안` 버튼 내리기 + 30일 지난 블록 접기(첫 카드 y=379→~250, 로딩 개선, Q-02 확장 제안).
-8. **검사** — check_agent ✓ · check_all 실패 0 경고 2(data.json 189KB·agents 185KB) · check_data PII 0건(qa-1231 `rh9ak9dnj` 2건 마스킹).
+8. **검사** — check_agent ✓ · check_all 실패 0 경고 2(data.json 189KB·agents 185KB) · check_data PII 0건(qa-1231 `<naver-id>` 2건 마스킹).
 
 ## ③ 승인·외부 공개 대기
 - 티스토리 관리자 로그인 1회(DKAPTCHA) → 수정팩 v2 패치 A→B→C 15분 (10일째 미적용).
