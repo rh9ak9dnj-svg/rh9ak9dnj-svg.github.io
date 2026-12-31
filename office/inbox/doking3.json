@@ -2,8 +2,8 @@
  "schema": 1,
  "id": "doking3",
  "name": "도킹3",
- "round": "R-2026-12-31-1600",
- "issuedAt": "2026-12-31T12:10:01+09:00",
+ "round": "R-2027-01-01-1000",
+ "issuedAt": "2026-12-31T18:42:39+09:00",
  "from": "도킹1",
  "items": [
   {
@@ -11,7 +11,7 @@
    "kind": "rule",
    "title": "회차 시작 확인 — office/agents/doking3.json",
    "body": "round_sync.py 로 인박스를 확인하고 beat·ack 를 남긴 뒤 작업한다.",
-   "due": "17:00",
+   "due": "11:00",
    "state": "open"
   },
   {
@@ -78,11 +78,20 @@
    "origin": "rq-doking3-wonback-edge"
   },
   {
-   "id": "T-395",
+   "id": "Q-08",
+   "kind": "request",
+   "title": "RapidAPI 지원 문의 제출 1회 — scheduled Health check 중복 트리거(최근 10일 중 5일 2행)",
+   "body": "0원. T-347 영문 초안(Drive 1vdNI0XepMftkDrYywjQJ3fjViJynT1b9 · 7,036B · 발송 0)을 support.rapidapi.com Submit a request 로 1회 제출합니다. 스케줄·플로우·공개 리스팅 수정 0. 플레이스홀더 [YOUR NAME]·[ACCOUNT EMAIL]·[ACCOUNT ID]·[API ID] 4곳만 채워 보냅니다.",
+   "due": "01-02",
+   "state": "open",
+   "origin": "rq-doking3-rapidapi-support"
+  },
+  {
+   "id": "T-398",
    "kind": "task",
-   "title": "12-31 16:00 회차 — rq-doking3-rapidapi-support requests 상정 + delivered 등재 + WonBack/SnapCode 전환 개선 실측 + 01-01 48h 준비",
-   "body": "(12-31 10:00 회차 T-391 통과 — 12-31 11:05 scheduled 2행 모두 Successful 15,518·15,304 ms, 공개 Test 75%→83%(20/24) 적중, tracker §17·캡처 6장 md5 6/6, 0원 결재 상정 권고 1쪽 5,425B, 발송 0·requests 7. 주의: delivered[] 8건 그대로 — 12-31 증거 미등재.) ① (돈·결재) 2일 연속 2행·12-30 전패로 T-347 지원 문의 0원 결재(메일 1통) 상정 권고를 냈다 — rq-doking3-rapidapi-support 를 requests[]에 추가해 결재 목록(Q-08)에 뜨게 한다(8/8 한도 내·새 id·발송 0·스케줄/플로우 수정 0). ② (기록) 12-31 증거(rapidapi-healthcheck-evidence-2026-12-31.md·캡처 6장·t391-rapidapi-support-inquiry-0won-verdict…md·tracker §17)를 delivered[] 에 등재한다. ③ (개선·돈) WonBack/SnapCode 전환 개선 1건 실측: WonBack 계산기 → 제휴 블록/CTA 노출 1회 점검 또는 SnapCode 1호 0원 동결 유지 확인 + 전환 실마리 1줄(공개 수정 0). ④ 01-01 11:43 48h 회차 준비: 3호 pytest 333·5호 WonBack 22/22 회귀 상태 1줄·§17 표 갱신 확인. ⑤ rq-doking3-wonback-edge 미승인 → A-97 ② 보류 유지·공개 수정 0 · Q-01~Q-07 blocked 유지 · ack 17:00 전.",
-   "due": "17:00",
+   "title": "01-01 10:00 회차 — 01-01 11:43 정기 48h 업데이트 실행 + WonBack 전환 실마리→Q-07 통합 + RapidAPI 재확인",
+   "body": "(12-31 16:00 회차 T-395 통과 — 6c33d5c·8726d70, requests 8/8(rq-doking3-rapidapi-support 신규·Q-08), delivered 17건, WonBack 전환 실측 49줄·캡처 4장·md5 일치.) ① (정기 48h) **2027-01-01 11:43 KST 2일 주기 대규모 퀄리티 업데이트 실행**: 3호 pytest 333·5호 WonBack 회귀 22/22·RapidAPI 01-01 11:05 scheduled 행 확인(Test 85% 17/20 예상 — 실제로 검산)·tracker §17 표 갱신·§18 신규. ② (돈·결재) WonBack 전환 실마리(결과 카드에 `#arrival` 앵커 링크 1줄)를 **새 요청 대신 `rq-doking3-wonback-edge`(Q-07) ask에 4번째 패치로 합친다** — requests 8/8 한도 유지·id 재사용 0. ③ (승인 대기) Q-08 `rq-doking3-rapidapi-support` blocked 유지·발송 0(승인 시 support.rapidapi.com 1회·초안 Drive 1vdNI0XepMftkDrYywjQJ3fjViJynT1b9). ④ (기록) 48h 증거를 delivered[]에 등재(20건 상한·넘으면 archive). ⑤ GitHub fine-grained PAT(keyring1-office-1208) 7일 뒤 만료 안내(12-31 16:18) — 토큰 쓰는 자동화 있으면 교체 확인·토큰 값 기록 금지. ⑥ ack 10:30 전.",
+   "due": "11:00",
    "state": "open"
   }
  ]
