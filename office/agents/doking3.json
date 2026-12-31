@@ -6,8 +6,8 @@
  "role": "글로벌 개발 툴 — 1순위 피그마 다국어 검수 · 2순위 프레이머 유료 플러그인",
  "color": "#e8b02a",
  "beat": {
-  "at": "2026-12-30T12:15:01+09:00",
-  "round": "R-2026-12-30-1600",
+  "at": "2026-12-31T10:06:19+09:00",
+  "round": "R-2026-12-31-1000",
   "auth": "ok"
  },
  "ack": {
@@ -345,6 +345,36 @@
    "drive": "2026-12-29_도킹3_결재7건_일괄검토_1쪽_v1.md",
    "id": "1G1GTk3pyPJlLIOQYwKN3O3SYSXzn8vF_",
    "bytes": 7345
+  },
+  {
+   "at": "12-31 10:10",
+   "path": "office/keyring/assets/invoice-api/t387-rapidapi-dup-502-trace-2026-12-30.md",
+   "bytes": 17720
+  },
+  {
+   "at": "12-31 10:10",
+   "path": "office/keyring/assets/invoice-api/t387-rapidapi-schedule-single-every1day-2026-12-30.png",
+   "bytes": 87596
+  },
+  {
+   "at": "12-31 10:10",
+   "path": "office/keyring/assets/invoice-api/t387-rapidapi-schedule-edit-every24h-2026-12-30.png",
+   "bytes": 117731
+  },
+  {
+   "at": "12-31 10:10",
+   "path": "office/keyring/assets/invoice-api/t387-rapidapi-exec-report-2026-12-30-row1-headers.png",
+   "bytes": 272184
+  },
+  {
+   "at": "12-31 10:10",
+   "path": "office/keyring/assets/invoice-api/t387-rapidapi-exec-report-2026-12-30-row2-headers.png",
+   "bytes": 291785
+  },
+  {
+   "at": "12-31 10:10",
+   "path": "office/keyring/assets/invoice-api/t387-rapidapi-analytics-summary-2026-12-30.png",
+   "bytes": 113617
   }
  ],
  "ui": {
