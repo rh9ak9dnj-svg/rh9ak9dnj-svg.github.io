@@ -1,0 +1,111 @@
+{
+ "schema": 1,
+ "kind": "agent-archive",
+ "agent": "doking4",
+ "movedAt": "2026-12-31T12:19:00+09:00",
+ "note": "12-31 16:00 T-396(R-2026-12-31-1600) 사전 점검 회차 갱신 때 completed 상한(12)을 넘은 1건(12-26 12:27 T-356)과 delivered 교체로 밀려난 직전(12-31 10:10 T-392분) delivered 15건을 원문 그대로 옮겨 두었다. completed 1건, delivered 15건. 화면은 읽지 않는다.",
+ "completed": [
+  {
+   "at": "12-26 12:27",
+   "title": "12-26 T-356 — KDP Edit 읽기 전용: 7호 키워드 7칸·설명 활성 확인(제목·부제 잠김·저장 0) → pa35 상정 · pa33 초안 유효 · 12-27 18:05 첫 로드 4호·6호 지침",
+   "note": "① KDP Bookshelf→7호 B0HVWBVF1F Edit paperback details 12:20~12:22 읽기 전용(체크포인트 없음): 제목·부제 disabled+72h 잠금 문구, 키워드 7칸 disabled=false·readOnly=false·maxLength 50(7번 one sided activity pages 23자), 설명 contenteditable=true — 입력·저장·Publish 0. ② 키워드 7번→birthday gift for kids ages 4-7(31자) 0원 단독 교체 rq-doking4-pa35 상정(Q-08 blocked)·검색량 비교 미실시. ③ pa33 초안 14,514B 124508a2 그대로 유효·발송 0. ④ 12-27 18:05 첫 로드 4호·6호·1호 재시도 0 지침 doking4.json·notes.md 기록. ⑤ A-100 신규 2통(Amazon Fashion 프로모션·AliExpress 광고)·플랫폼 0·CF 4통·초안 DRAFT·Etsy 0. ⑥ 보고 1DJ0WLsv 14,568B bc99c126·증거 5건 1s-eAPQ… md5 5/5·재다운 5/5.",
+   "evidence": [
+    "drive:1DJ0WLsvFOPPGi4y2yLbboil5M_dkqLqh",
+    "drive:1s-eAPQ-4JXClJhIjntrmoiXJt4lZQjKH",
+    "data:office/keyring/assets/kdp/KDP_12-26_T356_7호키워드편집확인_2026-12-26.md"
+   ]
+  }
+ ],
+ "delivered": [
+  {
+   "at": "12-31 10:10",
+   "drive": "KDP_12-31_T392_pa34_3호실측_pa35정정_2026-12-31.md",
+   "bytes": 22939,
+   "id": "1uwLrGPjLEgz2mAj0j1orbJ8wSFRJpPEi"
+  },
+  {
+   "at": "12-31 10:10",
+   "drive": "KDP_결재8건_우선순위표_2026-12-30.md",
+   "bytes": 11673,
+   "id": "1YQWA7K1CQLwDCFSXGvIclvht_KSaA1Ls"
+  },
+  {
+   "at": "12-31 10:10",
+   "drive": "amazon_detail_measure_2026-12-31_1000.txt",
+   "bytes": 3461,
+   "id": "1mFVCzYlkZAv5ewcaqlzLCoVt_hJvPTVT"
+  },
+  {
+   "at": "12-31 10:10",
+   "drive": "amazon_3ho_detail_top_2026-12-31_1000.png",
+   "bytes": 369931,
+   "id": "153lL_UH_RWNv4FZNE53awsHT33NJixte"
+  },
+  {
+   "at": "12-31 10:10",
+   "drive": "amazon_3ho_aplus_2026-12-31_1000.png",
+   "bytes": 404201,
+   "id": "1Sx1qwyYrw5mSRE8cYqAMbH6KAKN0yOod"
+  },
+  {
+   "at": "12-31 10:10",
+   "drive": "a98_zoom_topright_2026-12-31_1000.png",
+   "bytes": 72382,
+   "id": "109HOhZVzj6RcchUGlKouVlSHlfR6vs2X"
+  },
+  {
+   "at": "12-31 10:10",
+   "drive": "a98_header_check_2026-12-31_1000.txt",
+   "bytes": 491,
+   "id": "1OQQr-Udyq-XTQPmJ_P-SDnl_FDyXJjPu"
+  },
+  {
+   "at": "12-31 10:10",
+   "drive": "a98_header_check_2026-12-31_1000.json",
+   "bytes": 523,
+   "id": "1H4LqjLRhw1c_sYNGPA9EcTMjrx_8PcUp"
+  },
+  {
+   "at": "12-31 10:10",
+   "drive": "check_amazon_header_masked.py",
+   "bytes": 7313,
+   "id": "1BT94rTh2zXqdT2EMLjWpZxaqzg4B7qvx"
+  },
+  {
+   "at": "12-31 10:10",
+   "drive": "reprint_check_2026-12-31.md",
+   "bytes": 9921,
+   "id": "1JWkUgyToSLMBS9afPJ_2ObK-eF18OxTZ"
+  },
+  {
+   "at": "12-31 10:10",
+   "drive": "reprint_check_2026-12-31.json",
+   "bytes": 18935,
+   "id": "1fH4KPL51WT_XSIQz0EEjWgCziT3gSWQV"
+  },
+  {
+   "at": "12-31 10:10",
+   "drive": "reprint_check_2026-12-31.stdout.txt",
+   "bytes": 9676,
+   "id": "1WRU1M2r88TZ9fjnClnI7GZ2MU5mWGKjW"
+  },
+  {
+   "at": "12-31 10:10",
+   "drive": "reprint_failcase_result_2026-12-31.txt",
+   "bytes": 6809,
+   "id": "1-zBsYfWtX8bsfK30A77RXPZaakGoi4y9"
+  },
+  {
+   "at": "12-31 10:10",
+   "drive": "t392_status_check_2026-12-31_1000.txt",
+   "bytes": 3660,
+   "id": "1S358q6S2bHuNKwkhHYmPXm9-khnbBKkI"
+  },
+  {
+   "at": "12-31 10:10",
+   "drive": "a100_mail_check_2026-12-31_1000.txt",
+   "bytes": 4288,
+   "id": "1NlfcvGWuhqVC1rhTFgjVOi0E13cajHV8"
+  }
+ ]
+}

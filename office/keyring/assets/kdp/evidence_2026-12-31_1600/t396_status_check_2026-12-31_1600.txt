@@ -1,0 +1,46 @@
+T-396 사전 항목 ②~⑥ 상태 점검 기록 — 2026-12-31 12:16~12:18 KST (도킹4 · R-2026-12-31-1600 · 읽기 전용)
+
+■ ② 재검증 — reprint_meta_check 1회 · pa34 경과 · pa35 D+4
+- reprint_meta_check 12:16:28 KST 1회 재실행: 후보 6건(k3-A·k3-B·k7-A·k7-B·k7-C·k7-D) 전부 PASS · 위반 0 · exit 0
+  · k7-C C10b WARN 1(키워드 `maze activity book for kids ages 4-7` — 제목·부제 단어로 이미 덮임·새 검색 축 0)
+  · k7-D C10b PASS(키워드 `maze workbook for kids ages 4-7` — 새 축 `workbook`) ← pa35 권고 D안 유지
+  → reprint_check_2026-12-31_1600.md / .json / .stdout.txt
+- 실패 사례(work/12-25/reprint_failcase.json): exit 2 · FAIL 14건 유지 → reprint_failcase_result_2026-12-31_1600.txt
+- rq-doking4-pa34: due 2026-12-30 · 상태 승인 대기(승인 0)
+  · 12-31 10:03 기준 24h 03m 경과(12-30 10:00 회차 기준 · D+1) → 12-31 12:17 기준 **26h 17m**(D+1 · D+2 대기) · 마감일 자정(12-31 00:00) 기준 12h 17m
+  · 승인 0 근거: office/decisions/doking4.jsonl 최신 = d-1219-014(2026-12-19 12:14:56 · rq-doking4-pa28) · office/data.json pendingApprovals 도킹4 8건 전부 "승인 대기" · memory/history/2026-12-30.jsonl·2026-12-31.jsonl 사용자 입력 0
+  · 조치: 승인 0 → KDP 저장·Publish·표지 변경·발행 **0**
+- rq-doking4-pa35: due 2026-12-27 · 상태 승인 대기(승인 0) · **D+4**(12-31 12:17)
+  · 권고 D `maze workbook for kids ages 4-7`(31자 · C10b PASS · 자동완성 1번 동일 문구) 유지 · 승인 0 → KDP 저장 0
+
+■ ③ A-98 재실행 범위 정리 — 헤더 캡처만(--glob '*detail_top*')
+- 규칙: A-98 헤더 가림 검증은 폴더 전체(기본 --glob 'amazon_*.png')가 아니라 헤더가 보이는 상세 상단 캡처만(--glob '*detail_top*') 검사한다.
+  · A+ 캡처(`*aplus*.png`)는 `From the Publisher` 스크롤 후 화면이라 상단 계정 헤더가 화면 밖(가림 대상 아님) → 폴더 전체로 돌리면 0% FAIL 오탐.
+- 직전 증거 폴더 evidence_2026-12-31_1000/ 재실행(12:16:34 KST):
+  `python3 kdp-project/tools/check_amazon_header_masked.py --dir repo-doking4/office/keyring/assets/kdp/evidence_2026-12-31_1000 --glob '*detail_top*' --min-files 1 --json .../a98_header_check_detailtop_2026-12-31_1600.json`
+  → **1/1 PASS · 5040/5040 = 100.00% · exit 0** (`amazon_3ho_detail_top_2026-12-31_1000.png` md5 69d3e219d23b93f6b801a3384ae06112)
+  → a98_header_check_detailtop_2026-12-31_1600.txt / .json
+- 같은 폴더 폴더 전체(기본 glob · 12:16:39 KST) 비교: 1/2 PASS exit 1 — `amazon_3ho_aplus_2026-12-31_1000.png` 0/5040 0.00% FAIL(오탐) · 상세 상단은 PASS 100.00%
+  → a98_glob_compare_2026-12-31_1600.txt
+- scheduled-actions/🔄-kdp-cf-2일-주기-퀄리티-업데이트/notes.md 최상단 체크리스트에 위 규칙·로드 순서·18:04:57 회차 항목 반영(12-31 12:17 1줄 추가)
+
+■ ③ 오늘 18:04:57 KST 정기 48h 회차 예고(사전 점검 · Amazon /dp/ 재접속 0회)
+- scheduled-actions/🔄-kdp-cf-2일-주기-퀄리티-업데이트/meta.json next_run_at = 2026-12-31T09:04:57Z = **2026-12-31 18:04:57 KST**
+- 로드 순서: example.com 연결 확인 → 4호 B0HTZYS3YX → 6호 B0HV3MCJX5 → 3호 B0HTZ9P3NM → 7호 B0HVWBVF1F 각 /dp/ 1회(checkpoint 즉시 중단·검색 0·1호 재시도 0)
+- 3호 카테고리 미반영 경과: 12-31 10:03:35 실측 255h40m / 327h43m → 18:04:57 기준 예상 **263h41m / 335h44m**(+8h01m22s)
+- 18:04:57 실측 뒤 pa33 초안 갱신·Drive 교체(ID 1VI2A8MAsSXcNdicW7BXBLAQdUu2Xd4mD 유지·발송 0) · A-98 `--glob '*detail_top*'` 검증
+
+■ ④ OGQ 1호 반려 카드 대기(1줄)
+- 카드 cht_01mb0sarqexskg1n5j07knn41y:1(12-29 20:36 게시 · 추천 a `AI 생성(20%)으로 체크해 재등록`) — 12-31 10:05 이후 신규 사용자 입력 0 → **응답 0 · 대기 유지**
+- OGQ 브라우저 재접속 0 · 수정·삭제·support○ogq.me 발송 0 · 21일째 반려 상태 그대로
+
+■ ⑤ 0원 결재 8건 우선순위표 갱신
+- 승인 0 → "지금 승인 3건(pa29 → pa33 → pa35)" 유지 · pa34 D+1 경과→D+2 대기(12-31 12:17 26h17m) · pa35 D+4 · 18:04:57 48h 예정(예상 263h41m/335h44m) 반영
+- 파일: KDP_결재8건_우선순위표_2026-12-30.md (같은 파일 갱신 · Drive 1YQWA7K1CQLwDCFSXGvIclvht_KSaA1Ls --replace)
+
+■ ⑥ completed[] · delivered[] 정리(이번 회차 보고에 기재)
+- completed 12건 상한 유지: 가장 오래된 1건(12-26 12:27 T-356)을 office/archive/doking4-2026-12-31-1219-이관.json으로 이관(원문 그대로 · 직전 delivered 15건도 함께 이관)
+- T-396 완료 항목 추가 → completed 12건 유지
+
+■ 안전 경계
+- KDP 저장·Publish 0 · 메일 발송 0 · 결제 0 · OGQ 수정·삭제·발송 0 · office/data.json 미수정 · Amazon /dp/ 재접속 0회 · Amazon 검색 0 · 결재 8건(pa07·pa29~pa35, Q-01~Q-08) blocked 유지 · requests 8/8
