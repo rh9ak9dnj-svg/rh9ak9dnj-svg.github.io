@@ -2,8 +2,8 @@
  "schema": 1,
  "id": "doking4",
  "name": "도킹4",
- "round": "R-2026-12-31-1000",
- "issuedAt": "2026-12-30T18:50:10+09:00",
+ "round": "R-2026-12-31-1600",
+ "issuedAt": "2026-12-31T12:10:01+09:00",
  "from": "도킹1",
  "items": [
   {
@@ -11,7 +11,7 @@
    "kind": "rule",
    "title": "회차 시작 확인 — office/agents/doking4.json",
    "body": "round_sync.py 로 인박스를 확인하고 beat·ack 를 남긴 뒤 작업한다.",
-   "due": "11:00",
+   "due": "17:00",
    "state": "open"
   },
   {
@@ -63,7 +63,7 @@
    "id": "Q-06",
    "kind": "request",
    "title": "KDP 3호 카테고리 고객지원 문의 발송 승인 (0원 · 영문 문의 1통, 발송 0)",
-   "body": "3호(B0HTZ9P3NM) 3번째 카테고리 `Activity Books › General`이 12-17 18:20 최초 제출·12-20 18:23 재제출·12-20 18:35:40 게시 완료 메일 뒤에도 **12-30 12:16:17 재실측까지** 공개 브레드크럼에 구 카테고리(`Crafts & Hobbies › Papercrafts`)만 보입니다 — 재제출 후 **233h53m**·최초 제출 후 **305h56m** 미반영 ",
+   "body": "3호(B0HTZ9P3NM) 3번째 카테고리 `Activity Books › General`이 12-17 18:20 최초 제출·12-20 18:23 재제출·12-20 18:35:40 게시 완료 메일 뒤에도 **12-31 10:03:35 재실측까지** 공개 브레드크럼에 구 카테고리(`Crafts & Hobbies › Papercrafts`)만 보입니다 — 재제출 후 **255h40m**·최초 제출 후 **327h43m** 미반영 ",
    "due": "12-26",
    "state": "open",
    "origin": "rq-doking4-pa33"
@@ -80,18 +80,18 @@
   {
    "id": "Q-08",
    "kind": "request",
-   "title": "7호 키워드 7번 단독 교체 승인 — one sided activity pages → birthday gift for kids ages 4-7 (0원)",
-   "body": "[A/C/D 3안 · 2026-12-28 비교표 검수함] A `birthday gift for kids ages 4-7`(31자) — 자동완성 10개 전부 선물 어휘(제품 명사 0) · 제목 일치 경쟁 0(낮음) · 새 축 `birthday`·`gift` PASS\n[A/C/D 3안 · 2026-12-28 비교표 검수함] C `maze activity book for kids ages 4-7`(36자) — 자동완성 4개(1번 `",
+   "title": "7호 키워드 7번 단독 교체 승인 — one sided activity pages → maze workbook for kids ages 4-7 (0원 · 권고 D안)",
+   "body": "→ **권고 D안: `maze workbook for kids ages 4-7`(31자 · C10b PASS)** — 아래 3안 중 대표님 승인안 · 12-31 카드 title D안 정정.\n[A/C/D 3안 · 2026-12-28 비교표 검수함] A `birthday gift for kids ages 4-7`(31자) — 자동완성 10개 전부 선물 어휘(제품 명사 0) · 제목 일치 경쟁 0(낮음) · 새 축 `birthday",
    "due": "12-27",
    "state": "open",
    "origin": "rq-doking4-pa35"
   },
   {
-   "id": "T-392",
+   "id": "T-396",
    "kind": "task",
-   "title": "12-31 10:00 회차 — pa34 24h 경과 기록 + 3호 재실측·pa33 초안 갱신 + pa35 카드 title 정정 + completed 정리",
-   "body": "(16:00 회차 T-388 통과 — 커밋 359ab10, 보고서 20,147B 7af5f767·우선순위표 10,948B 3647813a·pa33 초안 16,191B 576be62c, 증거 9건 md5 9/9, A-98 재실행 1/1 PASS 5040/5040, 233h53m/305h56m 산술 일치.) ① (마감 경과) pa34 12-30 마감 승인 0 → 24h 경과 기록·reprint_meta_check 6/6 재검증 1회. 승인 없으면 발행·저장 0. pa35 D안(31자) 권고 유지. ② (재실측) 3호 B0HTZ9P3NM 공개 상세 1회 — 3번째 카테고리 미반영 경과를 12-31 실측 시각 기준으로 재계산(보고서 §3-1 산술식)하고 pa33 문의 초안 수치 갱신(발송 0). ③ (정정) rq-doking4-pa35 카드 title 이 옛 A안 문구(`birthday gift for kids ages 4-7`)인데 ask 권고는 D안 `maze workbook for kids ages 4-7` — 대표님 결재 목록만 보면 A안으로 읽힌다 → title을 권고 D안으로 갱신(또는 ask 첫 줄에 권고 D안 1줄). ④ (기록) completed[]에 T-388 항목이 없다(12 유지) — 오래된 1건을 archive로 옮기고 T-388을 넣는다. ⑤ (돈) 우선순위표 갱신 — 승인 0이면 '지금 승인 3건(pa29→pa33→pa35)' 그대로, 1건이라도 승인되면 실행·표 갱신. ⑥ OGQ 카드 응답 확인(대기면 1줄)·수정·삭제·발송 0 · A-100 메일·CF 초안 DRAFT·Etsy 변동 0 · Q-01~Q-08 blocked·requests 8/8.",
-   "due": "11:00",
+   "title": "12-31 16:00 회차 — 18:04:57 KST 정기 48h 업데이트 준비·실행 + A-98 재실행 범위 정리 + OGQ·Etsy 대기 확인",
+   "body": "(12-31 10:00 회차 T-392 통과 — 보고서 22,939B d000638b·증거 13건 md5 13/13, 3호 255h40m/327h43m, pa33 초안 17,214B c69b5266, pa35 title D안 정정, completed T-388·T-392 등재, A-98 1/1 PASS. 관찰: A-98을 폴더 전체로 돌리면 A+ 캡처가 0%로 FAIL로 잡힌다 — 헤더 없는 스크롤 화면이라 가림 대상 아님.) ① (정기 48h) 18:04:57 KST 정기 48h 회차: 4호→6호→3호→7호 상세 실측(읽기 전용), 3호 미반영 경과 263h41m / 335h44m 예상 검산 갱신·pa33 초안 수치 갱신(발송 0)·A-98 마스킹. ② (재검증) reprint_meta_check 6/6 재실행·pa34 D+1(24h03m)→D+2 경과·pa35 D+4 기록. 승인 0 유지 확인 — 발행·저장 0. ③ (정리) A-98 재실행은 헤더 캡처만(--glob '*detail_top*' 또는 헤더 전용 폴더). ④ OGQ 1호 반려 카드 응답 확인(대기면 1줄)·수정·삭제·발송 0 · CF 초안 DRAFT·답장 0 · Etsy A-97 변동 0. ⑤ 우선순위표 갱신 — 지금 승인 pa29→pa33→pa35 유지, 승인이 들어오면 실행·표 갱신. ⑥ Q-01~Q-08 blocked·requests 8/8 · completed·delivered 정리 · ack 17:00 전.",
+   "due": "17:00",
    "state": "open"
   }
  ]
