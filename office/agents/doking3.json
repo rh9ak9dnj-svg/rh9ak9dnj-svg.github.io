@@ -11,8 +11,8 @@
   "auth": "ok"
  },
  "ack": {
-  "round": "R-2026-12-31-1000",
-  "at": "11:28",
+  "round": "R-2026-12-31-1600",
+  "at": "12:22",
   "items": {
    "A-90": "done",
    "Q-01": "blocked",
@@ -22,7 +22,8 @@
    "Q-05": "blocked",
    "Q-06": "blocked",
    "Q-07": "blocked",
-   "T-391": "done"
+   "Q-08": "blocked",
+   "T-395": "done"
   },
   "blockedBy": {
    "Q-01": "rq-doking3-creator 대표님 결재 대기(D+17)",
@@ -31,9 +32,10 @@
    "Q-04": "rq-doking3-deprecatedplan 대표님 결재 대기(D+11)",
    "Q-05": "rq-doking3-guide-boost 대표님 결재 대기(decisions 없음 — D+7·공개 수정 0)",
    "Q-06": "rq-doking3-serp-ctr 대표님 결재 대기(D+5·최종 문안 확정·공개 수정 0)",
-   "Q-07": "rq-doking3-wonback-edge 대표님 결재 대기(12-31 10:00 확인 미승인 — decisions 3행·신규 0·패치 3개 적용 0·A-97 ② 보류 유지·공개 수정 0)"
+   "Q-07": "rq-doking3-wonback-edge 대표님 결재 대기(D+3·12-31 12:20 확인 미승인 — decisions 3행·신규 0·패치 3개 적용 0·A-97 ② 보류 유지·공개 수정 0)",
+   "Q-08": "rq-doking3-rapidapi-support 대표님 결재 대기(12-31 신규 상정·0원·메일 1통·발송 0·스케줄/플로우/리스팅 수정 0)"
   },
-  "note": "12-31 11:15 일회성 회차(T-391 마감). beat 11:16:23 auth=ok(gh api user 확인). ① RapidAPI 12-31 11:05 scheduled: Today at 11:05 AM 2행 모두 Successful — #1 testexecution_35877926-c675-4a2e-b22e-a1bab7c8f7b0 15,518 ms(스텝1 809.58 ms 502 no-deploy → 스텝2 14,670.12 ms 200 uvicorn), #2 testexecution_f35555dc-339a-4d66-ac8d-776277bf8188 15,304 ms(스텝1 530.76 ms 502 no-deploy → 스텝2 14,713.95 ms 200 uvicorn), Assert 0.01 ms 통과 · 2일 연속 2행 중복(스케줄 1개 Every 1 day·수정 0) · Hub Listing Health Check Status SUCCESS(툴팁 2026. 12. 31. 오전 11:05:27·Save/Discard disabled) · 공개 Test 83%(20/24) — §15-5·§16-4 「2행 모두 성공」 20/24=83.3% 적중 · 직접 GET /health 11:22:38 200·14.43 s · t379-rolling14-verify.py 46행(성공 29·실패 17)·관측 18/18 적중 exit 0, 01-01 85%·01-05 89%·01-07 88%·01-13 100%. ② 2일 연속 2행·12-30 전패 → T-347 초안(Drive 1vdNI0XepMftkDrYywjQJ3fjViJynT1b9·7,036B·발송 0) 0원 결재(메일 1통) rq-doking3-rapidapi-support 상정 권고 1쪽(t391-rapidapi-support-inquiry-0won-verdict-2026-12-31.md) — requests 7 유지(추가 0)·발송 0·공개 수정 0. ③④⑤ 근거: rapidapi-healthcheck-evidence-2026-12-31.md·tracker §17·캡처 6장. ⑥ 조치 0(스케줄·플로우·리스팅 수정 0·decisions 3행 신규 0·마지막 d-1219-003). 메일(10:15 이후): Gmail 신규 1(11:13 크티CTEE) · NAVER INBOX·Junk 신규 0 — RapidAPI·도킹3 심사·반려·정산·보안 변동 0·AI-POT 메일 0. T-391 done 마감(completed 12 유지 위해 최오래 T-343②③ 10:13 archive 이관). 작업 커밋 뒤 ack."
+  "note": "12-31 12:14 회차(R-2026-12-31-1600) T-395 마감 — 작업 커밋 6c33d5c 뒤 ack. beat 12:14:27 auth=ok(gh api user 확인). ① rq-doking3-rapidapi-support requests 추가(7→8건·8/8 한도): 0원·support.rapidapi.com 문의 1통·스케줄/플로우/리스팅 수정 0·초안 Drive 1vdNI0XepMftkDrYywjQJ3fjViJynT1b9 7,036B·발송 0. 다음 인박스에 Q-08로 뜸 — 승인 전 blocked. Q-01~Q-07 blocked 유지. ② delivered 8→17건(상한 20): 12-31 증거 9건 등재 — evidence md 9,228·verdict md 5,425·tracker md 58,157·results png 394,990·exec row1 254,516·row2 254,608·hublisting 100,185·public listing 32,895·schedule 39,215(지시서 rapidapi-exec-report 2건은 실제 파일명 rapidapi-healthcheck-exec-report-…로 기재). ③ WonBack 전환 1건 읽기 전용 실측(t395-conversion-check-2026-12-31.md·스크립트·캡처 4장·공개 수정 0): ₩50,000→₩3,000·VAT ₩4,545·6.0%·Copy summary 활성, #calc 안 링크 0, 제휴 5개(#arrival Klook 3·#stay Trip.com 2) 결과 카드 +207px/+351px(문서 20.2%/16.9%)·전부 visible·rel sponsored nofollow noopener 5/5, Trip.com 200·Klook 맨 HTTP 403(봇 차단 추정)·클릭 0. 전환 실마리 1줄: 결과 카드에 #arrival 앵커 1줄(공개 수정 0·승인 대기). ④ 01-01 11:43 48h: next_run_at 2027-01-01T02:43:54Z(=11:43:54 KST)·pytest 333·WonBack 회귀 22/22·tracker §17 01-01 시나리오 85/86/81/80/76% 갱신 확인. ⑤ decisions 3행 신규 0(마지막 d-1219-003) → wonback-edge A-97 ② 보류·패치 적용 0·공개 수정 0. 메일 11:28 이후 Gmail 신규 1(11:59 Spotify)·NAVER INBOX·Junk 0 — 도킹3 심사·반려·정산·보안 변동 0·AI-POT 합격 발표 메일 0. completed 12 유지(T-343① archive 이관)."
  },
  "mood": "12-30 16:00 T-387: ① 1호 SnapCode 결재 없이 0원 동결 유지 확정. ② 12-30 11:05 2행 추적 — 스케줄 1개뿐, 4회 모두 502 no-deploy, #2가 먼저(약 0.2~1.7초), 2행 모두 실패는 처음 → tracker §16. ③ 12-31 11:05 대조표 83/83/79/78/75%·체크리스트. ④ wonback-edge 미승인 유지. ⑤ 결재 7건 blocked·메일 변동 0.",
  "current": [
