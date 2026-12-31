@@ -11,8 +11,8 @@
   "auth": "ok"
  },
  "ack": {
-  "round": "R-2026-12-30-1600",
-  "at": "12:27",
+  "round": "R-2026-12-31-1000",
+  "at": "10:11",
   "items": {
    "A-90": "done",
    "Q-01": "blocked",
@@ -22,18 +22,18 @@
    "Q-05": "blocked",
    "Q-06": "blocked",
    "Q-07": "blocked",
-   "T-387": "done"
+   "T-391": "in_progress"
   },
   "blockedBy": {
-   "Q-01": "rq-doking3-creator 대표님 결재 대기(D+16)",
+   "Q-01": "rq-doking3-creator 대표님 결재 대기(D+17)",
    "Q-02": "rq-doking3-pa06 대표님(데스크톱 실기)",
-   "Q-03": "rq-doking3-wfperm App workflows 권한 1회(D+12)",
-   "Q-04": "rq-doking3-deprecatedplan 대표님 결재 대기(D+10)",
-   "Q-05": "rq-doking3-guide-boost 대표님 결재 대기(decisions 없음 — D+6·공개 수정 0)",
-   "Q-06": "rq-doking3-serp-ctr 대표님 결재 대기(D+4·최종 문안 확정·공개 수정 0)",
-   "Q-07": "rq-doking3-wonback-edge 대표님 결재 대기(12-30 18:30 검수 전 미승인 — decisions 신규 0·패치 3개 적용 0·A-97 ② 보류 유지·공개 수정 0)"
+   "Q-03": "rq-doking3-wfperm App workflows 권한 1회(D+13)",
+   "Q-04": "rq-doking3-deprecatedplan 대표님 결재 대기(D+11)",
+   "Q-05": "rq-doking3-guide-boost 대표님 결재 대기(decisions 없음 — D+7·공개 수정 0)",
+   "Q-06": "rq-doking3-serp-ctr 대표님 결재 대기(D+5·최종 문안 확정·공개 수정 0)",
+   "Q-07": "rq-doking3-wonback-edge 대표님 결재 대기(12-31 10:00 확인 미승인 — decisions 3행·신규 0·패치 3개 적용 0·A-97 ② 보류 유지·공개 수정 0)"
   },
-  "note": "12-30 16:00 회차(T-387) done 마감. beat 12:15:01 auth=ok(gh api user 확인). ① 1호 SnapCode — T-383 정리 판정은 이미 추가 투자 중단·0원 동결이고 미응답 0원 결재 7건이 쌓여 있어 결재 상정 없이 0원 동결 유지로 확정: requests 7 유지·새 카드 0·외부 삭제·비공개는 필요해질 때만 별도 결재. 근거 146·13·5·0·v0.3.3·4주 유료 전환 0·순위 13/13 → t383-snapcode-verdict §7. ② RapidAPI 12-30 11:05 2행 추적(12:16~12:22 원격 브라우저 읽기 전용·저장 0·browser_close): Schedule 1개뿐(ON·Every 1 day, 편집 Every 24 hours·Environment None·Locations 1곳 → Cancel)·다음 실행 시각·생성/수정 이력 표기 없음·Analytics Summary 27/17/44(44행 일치). #1 6f595db8… 2,709 ms: 1,987.01 ms 502(02:05:11 GMT·rndr-id 15393150-38d0-4b21·cf-ray a71d7a5e0b1db262-IAD·no-deploy)→719.16 ms 502(02:05:12). #2 423a0b05… 1,340 ms: 757.05 ms 502(02:05:09·4d951572-92e3-4978·a71d7a57e9342ade-IAD·no-deploy)→579.54 ms 502(02:05:10·1ed7a964-c15a-407c·a71d7a5ca8b82ade-IAD). 4회 모두 no-deploy·html·cloudflare. 추정: 간격 약 0.2~1.7초·#2가 먼저(표 순서≠시간순)·2차 재시도 0.58~0.72초 즉시 502(12-24는 15초 대기 뒤 200). 미확인: 정확한 트리거 초/ms·중복 원인. 12-22·24·25·30 중 2행 모두 실패는 처음 → tracker §16·t387 trace·캡처 5장(아바타 가림). ③ 12-31 11:05 대조표(18/22 기점: 1행 성공 19/23 83%·2행 성공 20/24 83%·1성공 1실패 19/24 79%·1행 실패 18/23 78%·2행 모두 실패 18/24 75%)+체크리스트 9항. ④ decisions 신규 0(3행·d-1219-003)→wonback-edge 미승인·A-97 ② 보류 유지·공개 수정 0. ⑤ Q-01~Q-07 blocked·requests 7. 메일: 11:45 이후 Gmail 신규 0·NAVER INBOX 신규 0·Junk 0(최신 10:29 숨고) — 도킹3 심사·반려·정산·보안 변동 0. 작업 커밋 ad1be61 뒤 ack."
+  "note": "12-31 10:00 회차(T-391) 마감 전 선처리(③④⑤⑥). beat 10:06:19 auth=ok(gh api user 확인). ① RapidAPI 12-31 11:05 결과 확인·② 2행 반복 시 문의 결재 판단·T-391 done 마감은 11:15 예약이 이어서(T-391 in_progress 유지). ③ decisions/doking3.jsonl 3행 그대로(d-1214-001·d-1218-002·d-1219-003 이후 신규 0) → rq-doking3-wonback-edge 미승인 → A-97 ② 보류 유지·공개 수정 0(잠긴 파일 무변경). ④ 다음 정기 48h 회차 01-01 11:43 KST(meta next_run_at 2027-01-01T02:43:54Z 확인) 인계 1줄 = 3호 pytest 333·5호 WonBack 22/22(12-30 11:43 회차 결과 그대로, 반복 재실행 0). ⑤ delivered[]에 t387 증거 6개 추가(2→8): keyring/assets/invoice-api/t387-rapidapi-dup-502-trace-2026-12-30.md + png 5장(schedule-single-every1day·schedule-edit-every24h·exec-report-row1-headers·exec-report-row2-headers·analytics-summary, 실제 파일명·바이트 기재). ⑥ Q-01~Q-07 blocked·requests 7 유지·공개 변경 0. 메일(A-99·A-100, 12-30 12:30 이후): Gmail 4통(12-30 14:03 가비아 개인정보 안내·14:28 Agoda 광고·21:09 ChatGPT Business·12-31 07:21 Search Console daily-saving-note.tistory.com 색인 미생성) · NAVER INBOX 7통(신한투자증권 펀드 공시·Netflix 알림·USIMSA·티빙 등 안내/광고)·Junk 3통(광고) — 도킹3 심사·반려·정산·보안 변동 0 · AI-POT 1급 합격 발표 관련 메일 0(Gmail 검색 포함). 작업 커밋 e02ee51(10:10) 뒤 ack."
  },
  "mood": "12-30 16:00 T-387: ① 1호 SnapCode 결재 없이 0원 동결 유지 확정. ② 12-30 11:05 2행 추적 — 스케줄 1개뿐, 4회 모두 502 no-deploy, #2가 먼저(약 0.2~1.7초), 2행 모두 실패는 처음 → tracker §16. ③ 12-31 11:05 대조표 83/83/79/78/75%·체크리스트. ④ wonback-edge 미승인 유지. ⑤ 결재 7건 blocked·메일 변동 0.",
  "current": [
