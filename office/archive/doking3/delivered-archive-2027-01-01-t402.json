@@ -1,0 +1,14 @@
+{
+ "schema": 1,
+ "kind": "delivered-archive",
+ "id": "doking3",
+ "note": "카드 delivered 상한(20건) 때문에 01-01 16:00 회차(T-402②)에서 내린 가장 오래된 기록 1건. 카드에서 지워도 근거는 남긴다. 같은 트래커 rapidapi-test-recovery-tracker-2026-12-19.md 중복 2줄(12-31 58,157B·01-01 66,055B)은 최신 1줄(01-01 12:20·66,055B)로 합쳤다.",
+ "items": [
+  {
+   "at": "12-25 12:29",
+   "drive": "2026-12-25_도킹3_T-347_RapidAPI-중복트리거-문의초안_v1.md",
+   "id": "1vdNI0XepMftkDrYywjQJ3fjViJynT1b9",
+   "bytes": 7036
+  }
+ ]
+}

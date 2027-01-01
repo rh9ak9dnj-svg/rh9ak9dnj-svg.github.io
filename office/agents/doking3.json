@@ -6,8 +6,8 @@
  "role": "글로벌 개발 툴 — 1순위 피그마 다국어 검수 · 2순위 프레이머 유료 플러그인",
  "color": "#e8b02a",
  "beat": {
-  "at": "2027-01-01T11:44:51+09:00",
-  "round": "R-2027-01-01-1000",
+  "at": "2027-01-01T12:27:44+09:00",
+  "round": "R-2027-01-01-1600",
   "auth": "ok"
  },
  "ack": {
@@ -83,6 +83,11 @@
   }
  ],
  "completed": [
+  {
+   "at": "12:30",
+   "title": "T-402 마감 — ① Q-08(rq-doking3-rapidapi-support, due 01-02 D-1) 점검: decisions 신규 0·Drive 초안 7,036B md5 62dc6249 그대로(발송 0)·30초 결정 1쪽 작성(3일 연속 2행·최근 11일 중 6일 2행·Test 88% 22/25·0원·플레이스홀더 4곳만·승인/보류/폐기) ② delivered 보정: 48h md 9,902→9,893B·패치 2파일 등재(815B·3,071B)·트래커 중복 2줄→1줄(66,055B)·가장 오래된 Drive 초안 archive → 20/20 ③ Q-07 4패치 apply --check 4/4·회귀 21/21·48h 23/23·pytest 335 대조 ④ 메일 12:20 이후 신규 0·AI-POT 1급 발표 0",
+   "note": "12:27:44 beat(R-2027-01-01-1600 auth=ok, gh api user 확인) ~ 12:30 KST. ① Q-08(rq-doking3-rapidapi-support, due 01-02 D-1): office/decisions/doking3.jsonl 3행 그대로(마지막 d-1219-003) 신규 0 → blocked 유지. Drive 초안 1vdNI0XepMftkDrYywjQJ3fjViJynT1b9 읽기 전용 확인 — text/markdown 7,036B·modified 2026-12-25 03:29:16Z(12-25 12:29 KST) 그대로·내려받아 대조 md5 62dc6249… = 저장소 t347 초안과 동일 → 발송 0·수정 0. 오늘 11:05 3일 연속 2행(최근 11일 중 6일 2행: 12-22·24·25·30·31·01-01)·Test 88%(22/25) 반영 30초 결정 1쪽 t402-q08-rapidapi-support-1page-2027-01-01.md(8,173B·md5 d6aa01a6…) 작성(무엇을·왜·보내면 되는 것·0원·플레이스홀더 4곳만·스케줄/리스팅 수정 0·승인/보류/폐기). requests 8/8 유지·note 1줄 갱신. ② delivered 보정: t398-48h-2027-01-01.md 9,902→9,893B · 패치 2파일 등재(t398-patch-result-arrival-anchor.patch 815B·t398-patched-regression-21-local-2027-01-01.json 3,071B) · 같은 트래커 rapidapi-test-recovery-tracker-2026-12-19.md 중복 2줄(12-31 58,157B·01-01 66,055B)을 최신 01-01 66,055B 1줄로 합침 · 20건 초과분 가장 오래된 12-25 Drive 초안 7,036B를 office/archive/doking3/delivered-archive-2027-01-01-t402.json 으로 이관 → 최종 20/20 · 경로 항목 19/19 실물 바이트 일치(Drive 1건 제외). ③ 검수 근거 대조: Q-07 4패치 git apply --check 4/4 개별·함께 exit 0(적용 0·잠긴 md5 불변 index 4e8463df·calc ea029ee0) · t398-patched-regression-21-local-2027-01-01.json 21/21(C 21항목 ok·참고 4행 포함 25/25 ok) · t398-48h-2027-01-01.md 23/23(C11 신설) · 3호 pytest 333→335(fc83a3f). ④ 메일(12:20 이후): Gmail 신규 0(오늘 2통 11:48·12:02 광고는 48h 보고분) · NAVER INBOX 0(11:03 Riot Games)·Junk 0(11:57 옥션) — 도킹3 심사·반려·정산·보안 변동 0 · AI-POT 1급 합격자 발표 메일 0(Gmail·NAVER 검색 0). ⑤ Q-01~Q-08 blocked 유지 · 공개 수정·제출·발송 0 · completed T-402 등재(12건 유지, 가장 오래된 T-351 항목 office/archive/doking3/completed-archive-2027-01-01-t402.json 으로 이관)."
+  },
   {
    "at": "12:20",
    "title": "T-398 마감 — ① 01-01 48h 업데이트(실질 수정 4건: 3호 /health 콜드·웜 불일치 + OpenAPI 오류 계약·docs 드리프트 `fc83a3f` · 5호 climate-card 60일 초과 복사 문구 `cee6b6d`) ② RapidAPI 01-01 11:05 2행 모두 Successful·3일 연속 2행·Test 88%(22/25)·창은 336시간 슬라이딩 확정·19/19 적중·100% 도달일 01-13 ③ delivered 17→20 ④ Q-01~Q-08 blocked·AI-POT 0",
@@ -226,11 +231,6 @@
     "https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/invoice-api/rapidapi-public-listing-metrics-plans-2026-12-27.png",
     "https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/t363-48h-prep-2026-12-27.md"
    ]
-  },
-  {
-   "at": "12:07",
-   "title": "T-351 마감 ① 25f4fa9 · ② b76be98 · ③ 5781c42 — 3호 HTTPException(401/403/404/405/503) 오류 봉투(45ab566·pytest 324→329·라이브 403 FORBIDDEN) · 1호 0.3.4 vsix .github/workflows 유출 제거(890bdec·21→20파일·claims 27→30) · 5호 회귀 C8 기준·미달(18/18) · 2호 verify accuracy.json 더럽힘(44531bf)",
-   "note": "① 25f4fa9(11:05 scheduled 1행 12,786 ms·Test 63%·Health SUCCESS) · ② b76be98(이 회차 48h: 45ab566·890bdec·44531bf) · ③ 5781c42(WonBack 엣지 3케이스·패치 3개 적용 0·회귀 16/16). 11:43~12:10 KST. beat 11:45:25 auth=ok(첫 실행 401 → 재실행 ok). 실측: 1호 내려받기 143·설치 12·v0.3.3·평점 0·148/148·순위 2/50·1/50·3/50·40/50 / 2호 162/162·claims 41·zip↔dist 3/3 / 3호 pytest 324→329·콜드 13.45초 200·11 URL 200·320/375/414px 0px / 4호 vitest 159·tsc 0·zip↔dist 5파일 / 5호 회귀 16→18/18. M1 3호 api.py StarletteHTTPException 핸들러(401/403/404/405/429/503 봉투·hint·Allow 헤더·retryable 429/503) — 직접 403 FORBIDDEN 봉투 라이브 확인 · M2 1호 .vscodeignore .github/** + 재패키징(1,322,174→1,320,536 B, extension.js md5 e8532fe396 유지) + check-claims vsix 중앙 디렉터리 검사(옛 vsix FAIL 실증) · M3 5호 regression.py C8(₩50,000→₩3,000·₩4,545·6.0%·팁 / ₩14,900→₩0·0.0%·미달 안내) · M4 2호 accuracy.test.ts stableReport(타이밍만 다르면 유지). 결재 6건 blocked·공개 수정 0. A-100 Gmail 11통·NAVER 1통 도킹3 0. 증거 t351-2-round-48h-2026-12-26.md."
   }
  ],
  "improve": [
@@ -348,16 +348,10 @@
     "url:https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/invoice-api/t347-rapidapi-dup-trigger-inquiry-draft-2026-12-25.md",
     "drive:1vdNI0XepMftkDrYywjQJ3fjViJynT1b9"
    ],
-   "note": "12-31 12:20 T-395① 상정(7→8건·8/8 한도) — 0원·메일 1통·발송 0·스케줄/플로우/리스팅 수정 0·공개 수정 0. 대표님 결재 대기(다음 인박스 Q-08)."
+   "note": "12-31 12:20 T-395① 상정(7→8건·8/8 한도) — 0원·메일 1통·발송 0·스케줄/플로우/리스팅 수정 0·공개 수정 0. 대표님 결재 대기(다음 인박스 Q-08). 01-01 12:30 T-402① D-1 점검: decisions 신규 0 · Drive 초안 1vdNI0XepMftkDrYywjQJ3fjViJynT1b9 7,036B·md5 62dc6249…(저장소 t347 초안과 동일·발송 0·수정 0) · 3일 연속 2행·최근 11일 중 6일 2행·Test 88%(22/25) 반영 1쪽 요약 office/keyring/assets/invoice-api/t402-q08-rapidapi-support-1page-2027-01-01.md (0원·플레이스홀더 4곳만·스케줄/리스팅 수정 0·승인/보류/폐기)."
   }
  ],
  "delivered": [
-  {
-   "at": "12-25 12:29",
-   "drive": "2026-12-25_도킹3_T-347_RapidAPI-중복트리거-문의초안_v1.md",
-   "id": "1vdNI0XepMftkDrYywjQJ3fjViJynT1b9",
-   "bytes": 7036
-  },
   {
    "at": "12-29 12:34",
    "drive": "2026-12-29_도킹3_결재7건_일괄검토_1쪽_v1.md",
@@ -406,11 +400,6 @@
   },
   {
    "at": "12-31 12:20",
-   "path": "office/keyring/assets/invoice-api/rapidapi-test-recovery-tracker-2026-12-19.md",
-   "bytes": 58157
-  },
-  {
-   "at": "12-31 12:20",
    "path": "office/keyring/assets/invoice-api/rapidapi-healthcheck-results-2026-12-31.png",
    "bytes": 394990
   },
@@ -442,7 +431,7 @@
   {
    "at": "01-01 12:20",
    "path": "office/keyring/assets/wonback/t398-48h-2027-01-01.md",
-   "bytes": 9902
+   "bytes": 9893
   },
   {
    "at": "01-01 12:20",
@@ -453,6 +442,16 @@
    "at": "01-01 12:20",
    "path": "office/keyring/assets/invoice-api/rapidapi-test-recovery-tracker-2026-12-19.md",
    "bytes": 66055
+  },
+  {
+   "at": "01-01 12:30",
+   "path": "office/keyring/assets/wonback/t398-patch-result-arrival-anchor.patch",
+   "bytes": 815
+  },
+  {
+   "at": "01-01 12:30",
+   "path": "office/keyring/assets/wonback/t398-patched-regression-21-local-2027-01-01.json",
+   "bytes": 3071
   }
  ],
  "ui": {
