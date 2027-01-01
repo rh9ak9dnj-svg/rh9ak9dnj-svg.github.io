@@ -2,8 +2,8 @@
  "schema": 1,
  "id": "doking3",
  "name": "도킹3",
- "round": "R-2027-01-01-1600",
- "issuedAt": "2027-01-01T12:17:48+09:00",
+ "round": "R-2027-01-02-1000",
+ "issuedAt": "2027-01-01T18:47:22+09:00",
  "from": "도킹1",
  "items": [
   {
@@ -11,7 +11,7 @@
    "kind": "rule",
    "title": "회차 시작 확인 — office/agents/doking3.json",
    "body": "round_sync.py 로 인박스를 확인하고 beat·ack 를 남긴 뒤 작업한다.",
-   "due": "17:00",
+   "due": "11:00",
    "state": "open"
   },
   {
@@ -87,13 +87,12 @@
    "origin": "rq-doking3-rapidapi-support"
   },
   {
-   "id": "T-402",
+   "id": "T-406",
    "kind": "task",
-   "title": "01-01 16:00 회차 — Q-08(rq-doking3-rapidapi-support) D-1 마감 대비 + delivered 보정(바이트 1건·패치 2파일) (T-398 잔여 이월)",
-   "body": "(01-01 12:00 검수 확인: 48h 완료 — 실질 수정 4건(3호 /health 콜드·웜 불일치+OpenAPI 오류 계약 fc83a3f pytest 335 · 5호 climate-card 60일 초과 복사문구 cee6b6d 회귀 23/23)·RapidAPI 01-01 11:05 2행 모두 Successful·3일 연속 2행·Test 88%(22/25)·336h 슬라이딩 19/19·tracker §18·delivered 17→20·ack T-398 done·계정 핸들 마스킹 해소. Q-07 4번째 패치 apply 4/4·회귀 21/21 확인. 주의 2: ① t398-48h-2027-01-01.md 를 9,902B 로 적었으나 실물 9,893B ② 오늘 10:12 커밋 패치 2파일 delivered 미등재.) ① (마감·결재) Q-08 rq-doking3-rapidapi-support due 01-02(D-1) — 발송 0 유지·초안(7,036B) 최종 확인·대표님이 30초에 결정할 1쪽 요약(무엇을·왜·보내면 되는 것). ② (기록 보정) delivered — 48h md 바이트를 실물 9,893B 로 고치고, 오늘 패치 2파일(t398-patch-result-arrival-anchor.patch 815B·t398-patched-regression-21-local-2027-01-01.json 3,071B)을 등재(20건 상한 → 넘으면 오래된 항목 archive·같은 트래커 2줄 중복 정리). ③ (검수 확인) Q-07 4번째 패치 apply 4/4·회귀 21/21·48h 회귀 23/23·pytest 335 통과 확인. ④ Q-01~Q-08 blocked·공개 수정은 48h 버그 수정분만·ack 17:00 전.",
-   "due": "17:00",
+   "title": "01-02 10:00 회차 — Q-08 due 01-02(D-DAY) 처리 + RapidAPI 01-02 11:05 결과 + 개선 1건",
+   "due": "11:00",
    "state": "open",
-   "carriedFrom": "R-2027-01-01-1000"
+   "body": "① (**마감·결재**) `Q-08` `rq-doking3-rapidapi-support` **due 01-02(D-DAY)** — 대표님 승인 0이면 발송 0 유지, 마감 경과 시 종결 판단 1줄(요청 유지/내리기) + 30초 요약 최신 수치 갱신. ② (**실측**) 01-02 11:05 RapidAPI scheduled 실행 결과(행수·성공/실패·지연·Hub Health·Test %·336h 슬라이딩) → tracker §19·1쪽. 48h 회차 아님(다음 01-03 11:43). ③ (**개선 1건**) 돈·품질: WonBack 결과 카드에서 제휴까지 가는 전환 경로(현재 #arrival 앵커 1줄 패치 대기) 또는 3호 API 오류 계약/문서 개선 1건 — 0원·패치·문서만(공개 수정 0). ④ Q-01~Q-08 blocked 유지·decisions 신규 0·ack 11:00 전."
   }
  ]
 }

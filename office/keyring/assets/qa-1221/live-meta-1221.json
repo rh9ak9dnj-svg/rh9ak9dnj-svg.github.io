@@ -9,7 +9,7 @@
   },
   {
    "at": "09:32",
-   "event": "카카오계정으로 로그인 클릭 → accounts.kakao.com → 아이디 입력(dohoons2@…) + browser_fill_secret(kakao.com) + [로그인] 1회 → DKAPTCHA 지도 캡챠 즉시 표시(태평2차아파트·쿠쿠서비스센터)."
+   "event": "카카오계정으로 로그인 클릭 → accounts.kakao.com → 아이디 입력({계정}@…) + browser_fill_secret(kakao.com) + [로그인] 1회 → DKAPTCHA 지도 캡챠 즉시 표시(태평2차아파트·쿠쿠서비스센터)."
   },
   {
    "at": "09:32",
