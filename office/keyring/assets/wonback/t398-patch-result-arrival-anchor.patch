@@ -1,0 +1,12 @@
+diff --git a/index.html b/index.html
+index 0388ede..542eac9 100644
+--- a/index.html
++++ b/index.html
+@@ -212,6 +212,7 @@
+       <div class="empty-state" id="empty-state">Enter a receipt amount to see the refund.</div>
+ 
+       <button type="button" id="copy-summary" class="btn btn-primary btn-block" disabled>Copy summary</button>
++      <p class="fineprint" id="result-arrival-hint">Flying home from Incheon Airport? <a href="#arrival">See the AREX train, bus and eSIM options</a>.</p>
+       <p class="fineprint">Quick example: a ₩74,000 receipt returns ₩3,000; ₩75,000 returns ₩5,000. One extra item can be worth more than its price.</p>
+       <p class="fineprint">Estimate based on Global Tax Free's published tier table. The operator named on your receipt decides the final amount.</p>
+     </aside>
