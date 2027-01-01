@@ -12,7 +12,7 @@
  },
  "ack": {
   "round": "R-2027-01-01-1000",
-  "at": "10:12",
+  "at": "12:20",
   "items": {
    "A-90": "done",
    "Q-01": "blocked",
@@ -23,7 +23,7 @@
    "Q-06": "blocked",
    "Q-07": "blocked",
    "Q-08": "blocked",
-   "T-398": "in_progress"
+   "T-398": "done"
   },
   "blockedBy": {
    "Q-01": "rq-doking3-creator 대표님 결재 대기(D+18)",
@@ -33,9 +33,9 @@
    "Q-05": "rq-doking3-guide-boost 대표님 결재 대기(decisions 없음 — D+8·공개 수정 0)",
    "Q-06": "rq-doking3-serp-ctr 대표님 결재 대기(D+6·최종 문안 확정·공개 수정 0)",
    "Q-07": "rq-doking3-wonback-edge 대표님 결재 대기(D+4·01-01 4번째 패치 통합 — 패치 4개 ready·적용 0·decisions 3행·신규 0·공개 수정 0)",
-   "Q-08": "rq-doking3-rapidapi-support 대표님 결재 대기(01-01 blocked·0원·메일 1통·발송 0·스케줄/플로우/리스팅 수정 0)"
+   "Q-08": "rq-doking3-rapidapi-support 대표님 결재 대기(01-01 11:43 재확인 — 3일 연속 2행·Test 88%·0원·발송 0·스케줄/플로우/리스팅 수정 0)"
   },
-  "note": "01-01 10:06 beat(R-2027-01-01-1000·auth=ok gh api user=rh9ak9dnj-svg) → 10:12 ack. ①(Q-07) rq-doking3-wonback-edge ask·title에 4번째 패치 통합: 결과 카드 #arrival 앵커 1줄(index.html 215행 #result-arrival-hint·새 주장·외부 링크 0)·패치 t398-patch-result-arrival-anchor.patch·git apply --check 4/4·함께 exit 0·4패치 적용 regression --local 21/21(실패 0)·잠긴 md5 불변(index 4e8463df·calc ea029ee0)·적용 0. requests 8/8 유지·id 재사용 0·새 요청 0. ②(Q-08) blocked·발송 0 — decisions 3행(마지막 d-1219-003) 신규 0·Gmail Sent 12-19 이후 도킹3 발송 0·초안 Drive 1vdNI0XepMftkDrYywjQJ3fjViJynT1b9 그대로. ③ PAT keyring1-office-1208: 도킹3 리포 4곳+워크플로·scheduled-actions·doking3.json 참조 0(키링1 시절 archive·회의록 기록만) → 도킹3 자동화 영향 0. ④ 메일(12-31 12:30 이후): Gmail 신규 4(GitHub PAT 16:18 기등록·Duolingo 18:10·Chrome Web Store LaunchLint 정책 조치 20:30(도킹2)·ChatGPT 21:19)·NAVER INBOX 신규 2(엠브레인 [157505] 19:03·네이버페이 23:47)·Junk 0 — 도킹3 심사·반려·정산·보안 변동 0·AI-POT 1급 합격자 발표 메일 0. ⑤ T-398 in_progress — 11:43 48h(3호 pytest 333·5호 회귀·RapidAPI 11:05 행·tracker §17/§18·delivered 등재·T-398 done)는 11:43 회차로. ⑥ 공개 수정 0·발송 0·스케줄 수정 0. 작업 커밋 af58234 뒤 ack. check_all 실패 36은 전부 타인 카드(doking1·2·4) MM-DD 신년 롤오버 해석 결함(내 카드 실패 0)."
+  "note": "01-01 11:44:51 beat(R-2027-01-01-1000 auth=ok gh api user 확인) → 12:20 ack(T-398 done). ① T-398① RapidAPI 01-01 11:05 scheduled 2행 모두 Successful(15,389·15,731 ms, 둘 다 1차 502 no-deploy → 2차 200) — 3일 연속 2행 · Hub Health SUCCESS 11:05:28 · Schedule 1개 그대로(수정 0) · 공개 Test 88%(22/25) · 8.8/100%/562ms/평점 0/구독자 1 · Analytics 31/17/48 = 로그 48행 일치. 달력 14일 모형 86% 빗나감 → 창은 336시간 슬라이딩 확인(19/19 적중 · 100% 도달일 01-13 · 01-02 기대 86%) · tracker §18. 게이트웨이 경유 422 INVALID_BODY x-request-id 헤더=본문 유지. ② 48h 실질 수정 4건: 3호 /health 콜드 405 X-Request-Id 헤더·웜 HEAD 405/캐시 헤더 불일치·OpenAPI 오류 계약+docs 드리프트(fc83a3f, pytest 333→335) · 5호 climate-card 60일 초과 복사 문구(cee6b6d, 회귀 23/23 C11 신설). ③ 1~5호 전수: 1호 148+claims30·2호 162+41·3호 335·4호 159·5호 23/23 모두 정상(1호 0원 동결·4호 plugin.zip c1b6305c… 동결). ④ delivered 17→20(T-398④) · completed T-398 등재(12건 유지, 가장 오래된 T-347 항목 archive). ⑤ Q-01~Q-08 blocked 유지 · 공개 문구·리스팅·제출·발송 0 · decisions 3행 그대로 · 메일 Gmail 2·NAVER 1·Junk 1 모두 광고 — 도킹3 심사·반려·정산·보안 변동 0 · AI-POT 1급 합격자 발표 0. 작업 커밋 39a06be 뒤 ack. check_agent ✓ · check_all 실패 0(경고 5: data.json 지연·계정 식별자 2·용량 2)."
  },
  "mood": "12-30 16:00 T-387: ① 1호 SnapCode 결재 없이 0원 동결 유지 확정. ② 12-30 11:05 2행 추적 — 스케줄 1개뿐, 4회 모두 502 no-deploy, #2가 먼저(약 0.2~1.7초), 2행 모두 실패는 처음 → tracker §16. ③ 12-31 11:05 대조표 83/83/79/78/75%·체크리스트. ④ wonback-edge 미승인 유지. ⑤ 결재 7건 blocked·메일 변동 0.",
  "current": [
