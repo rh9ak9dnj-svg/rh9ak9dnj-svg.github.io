@@ -1,0 +1,39 @@
+T-399 상태 점검 기록 — 2027-01-01 10:03~10:08 KST (도킹4 · 회차 R-2027-01-01-1000 · 읽기 전용)
+
+■ ① KDP 3호 B0HTZ9P3NM 일일 갱신 (상세 재로드 1회)
+- 10:02:46 실측 **279h 39m / 351h 42m** 미반영(재제출 12-20 18:23 후 / 최초 12-17 18:20 후 · 직전 12-31 18:09:47 263h46m47s/335h49m47s + 15h52m59s = 279h39m46s/351h42m46s 산술 일치 · checkpoint 0)
+- 브레드크럼 `Books › Children's Books › Activities, Crafts & Games › Crafts & Hobbies › Papercrafts` 한 줄(구 카테고리 · 3번째 `Activity Books › General` 미반영)
+- $9.99 · 104쪽 · 리뷰 0("There are 0 customer reviews.") · BSR 행 없음 · A+ `From the Publisher`(Inside the book 표·5권 비교표) · `Read sample` · 제목·부제 변동 0 · ISBN-13 979-8148413172
+- A-98: 상단 1장 마스킹 → `--glob '*detail_top*' --min-files 1` **1/1 PASS · 5040/5040 = 100.00% · exit 0** · 확대 크롭 육안 0 · A+ 캡처 상단 헤더 0(휠 스크롤 후 촬영) · browser_close 10:03:08
+- 증거: evidence_2027-01-01_1000/amazon_3ho_detail_top_2027-01-01_1000.png(md5 afe8498bbd409c4eac20296279538bbd · 349,727B) · amazon_3ho_aplus_2027-01-01_1000.png(md5 b9f6997bb9dfc0f74b1662881958d281 · 116,575B) · a98_zoom_topright_2027-01-01_1000.png · a98_aplus_top_2027-01-01_1000.png · a98_header_check_2027-01-01_1000.txt/.json · check_amazon_header_masked.py
+
+■ ② 정기 48h 준비 (다음 회차 2027-01-02 18:04:57 KST)
+- scheduled-actions/🔄-kdp-cf-2일-주기-퀄리티-업데이트/meta.json `next_run_at 2027-01-02T09:04:57.142954Z` = **2027-01-02 18:04:57 KST** (확인)
+- 기준값 **311h 41m / 383h 44m** 예상 = 12-31 18:09:47 실측 + 47h 55m 10s (정확히 311h41m57s / 383h44m57s · 재제출 12-20 18:23 → 311h41m57s · 최초 12-17 18:20 → 383h44m57s)
+- 01-01 10:02:46 실측 279h39m/351h42m + 01-02 18:04:57까지 32h02m11s = 311h41m57s/383h44m57s
+- notes.md 최상단 체크리스트에 01-01 10:0x 준비 1줄 추가: **직전 12-31 18:11 7호 B0HVWBVF1F `checkpoint/continue` blocked(재시도 0·미실측)** → 다음 회차 첫 로드에서 7호부터 재확인(1호 재시도 0 · 검색 0) · 로드 순서 example.com → 4호 B0HTZYS3YX → 6호 B0HV3MCJX5 → 3호 B0HTZ9P3NM → 7호 B0HVWBVF1F 각 1회
+- A-98 검증 범위: 헤더 캡처(`--glob '*detail_top*'`)만, A+ 스크롤 캡처 제외(§ 최상단 체크리스트 유지)
+
+■ ③ 승인 대기 (승인 0 · 발행/저장/메일/결제 0)
+- 결재 8건 승인 0 유지(requests 8/8: pa29·pa30·pa07·pa31·pa32·pa33·pa34·pa35) · `office/decisions/doking4.jsonl` 최신 d-1219-014(12-19) 변동 0
+- 추천 순 **pa29 → pa33 → pa35** 유지
+- pa34: due 12-30 → **D+2 경과(01-01 10:03 기준 48h03m · 12-31 18:19 32h19m → +15h44m)** · 승인 0 · 01-01 회차 reprint 재검증 미실행(변동 0)
+- pa35: due 12-27 → **D+5**(01-01 10:03) · 권고 D안 `maze workbook for kids ages 4-7`(31자 · C10b PASS) 유지 · 승인 0 · 7호 상세 마지막 실측 12-29 18:09(12-31 18:11 checkpoint blocked로 미확인 · 01-01 재로드 0)
+- pa33 초안 갱신: 17,938B 90eb4f2b → **19,470B 3263f7b6e3ec5aaacd73cbc379fee75f**(279h39m/351h42m · 01-01 10:02:46 · 첨부 11건 · Drive 1VI2A8MAsSXcNdicW7BXBLAQdUu2Xd4mD 교체 · 발송 0)
+- 우선순위표 갱신: 13,630B beb3d481 → **14,332B 6c417f88827596fd4794904ae97da60b**(Drive 1YQWA7K1CQLwDCFSXGvIclvht_KSaA1Ls 교체 · 승인 0 · pa34 D+2 · pa35 D+5 · 279h39m/351h42m)
+
+■ ④ 대기 확인 (A-100 · 읽기 전용)
+- Gmail 12-31 18:17 이후 신규 2통(12-31 20:30 Chrome Web Store · 21:19 ChatGPT) — **전부 비플랫폼 · 플랫폼 회신 0**
+- NAVER 12-31 18:17 이후 신규 2통(12-31 19:03 엠브레인 [157505] · 23:47 네이버페이) — **전부 비플랫폼** · Junk 4통 광고
+- CF 스레드 1a2729aa20b718ee 4통 그대로(SENT 1·수신 2·DRAFT 1) · 새 답장 0 · 초안 r4676240120882769205 **DRAFT 유지·발송 0**
+- OGQ 1호 반려 카드 `cht_01mb0sarqexskg1n5j07knn41y:1` **응답 0**(수정·삭제·메일 0 · 재접속 0 · 22일째 반려)
+- Etsy `A-97` **13일째 변동 0**(12-19 18:10 이후 새 메일 0 · 결제 0)
+
+■ ⑤ GitHub PAT (참고)
+- `keyring1-office-1208`(12-31 16:18 만료 7일 전 알림) — 도킹4 `scheduled-actions/`·`kdp-project/`에서 미사용(Pickle 기본 GitHub 연동 사용). 토큰 원문·계정 주소 미기재.
+
+■ ⑥ doking4.json 갱신 계획
+- 기존 completed 12건(최상단 12-31 18:26 48h 회차 · 최하단 12-27 12:45 T-364) → 가장 오래된 1건(12-27 12:45 T-364)을 office/archive/doking4-2027-01-01-1008-이관.json으로 이관 + T-399 추가 → **completed 12건 유지**(상한 12)
+- delivered 교체(보고서·pa33 초안·우선순위표·증거)
+- ack: round R-2027-01-01-1000 · A-90 done · Q-01~Q-08 blocked 8/8 · T-399 done · at 01-01 10:2x(10:30 전)
+- 경계: KDP 저장·Publish 0 · 메일 발송 0 · 결제 0 · OGQ 수정/삭제/메일 0 · office/data.json 미수정 · Amazon 검색 0 · 1호 재시도 0

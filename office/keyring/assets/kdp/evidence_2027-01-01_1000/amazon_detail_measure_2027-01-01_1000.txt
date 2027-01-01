@@ -1,0 +1,37 @@
+KDP 공개 상세 실측 — 2027-01-01 10:02~10:03 KST (도킹4 · 01-01 10:00 회차 · T-399 ① 3호 일일 갱신 · 읽기 전용)
+
+■ 로드 순서 (Amazon 검색 0 · 1호 재시도 0 · 우회/반복 0)
+1. https://example.com/ → Example Domain · exit KR 정상 (10:02:1x)
+2. https://www.amazon.com/dp/B0HTZ9P3NM (3호 Scissor Skills) → 1회 로드 · /dp/B0HTZ9P3NM?th=1 로 정착 · 제목 정상 · checkpoint 0 · 상단 캡처 10:02:46
+3. A+ 위치로 요소 스크롤(From the Publisher, y 2047) → 휠 스크롤 0.35p 추가(y 2247) → 고정 헤더 사라진 화면에서 A+ 캡처 10:03:02
+4. browser_close 완료 (10:03:08). 이후 Amazon 접속 0.
+※ 이번 회차는 3호 1회만 로드(일일 갱신). 4호·6호·7호 로드 0.
+
+■ 3호 Scissor Skills B0HTZ9P3NM — 상단 캡처 2027-01-01 10:02:46 KST (+ A+ 캡처 10:03:02)
+- 제목(변동 0): Scissor Skills Activity Book for Kids Ages 3-5: Cut, Color & Paste: 47 Fun Cutting Practice Pages with 4 Skill Levels, from First Snips to Paper Crafts (Cut, Color & Play!)
+- 부제/시리즈: Book 1 of 3: Cut, Color & Play! · by Doking Press (Author) · Format: Paperback
+- 브레드크럼: Books › Children's Books › Activities, Crafts & Games › Crafts & Hobbies › Papercrafts — 한 줄만 (구 카테고리)
+  → 3번째 카테고리 `Activity Books › General` 미반영 지속
+- 가격: $9.99 (Other New from $9.99) · In Stock
+- 쪽수: 104 pages (Print length 104 pages) · Reading age 3 - 5 years · Language English
+- 리뷰: "There are 0 customer reviews." — 0건
+- BSR: Product details 목록에 Best Sellers Rank 행 없음(ASIN·Publisher·Publication date·Language·Print length·ISBN-13·Item Weight·Reading age·Dimensions·Book 1 of 3만)
+- A+: `From the Publisher` 노출 — "Cutting practice that grows with the child" · First snips · Curves and corners · Cut and play · "Three to five, four levels, no tears" · `Inside the book` 표(Activities 47 cutting activities · Levels 4, from first snips to paper crafts · Pages 104, 8.5 x 11 in · Printing One-sided, blank back on every activity · Certificate Yes, at the back of the book · Ages 3 to 5 · Trim size 8.5 x 11 in · Publisher Doking Press) · 5권 비교표(1호 $13.99/100 · 3호 $9.99/47 · 2권 $9.99/48 · 3권 $9.99/48 · 4호 $12.99/120)
+- Read sample: 버튼 노출 정상
+- Product details: ASIN B0HTZ9P3NM · Publisher Independently published · Publication date December 3, 2026 · ISBN-13 979-8148413172 · Item Weight 11.7 ounces · Dimensions 8.5 x 0.24 x 11 inches
+
+■ 3번째 카테고리 미반영 경과 산술식 (기준: 재제출 2026-12-20 18:23:00 KST · 최초 제출 2026-12-17 18:20:00 KST)
+- 재제출 후: 2026-12-20 18:23:00 → 2027-01-01 10:02:46 = 11일 15h 39m 46s = 279h 39m 46s → **279h 39m**
+- 최초 제출 후: 2026-12-17 18:20:00 → 2027-01-01 10:02:46 = 14일 15h 42m 46s = 351h 42m 46s → **351h 42m**
+- 직전 실측(12-31 18:09:47 · 263h46m47s / 335h49m47s) + 경과 15h 52m 59s = 279h 39m 46s / 351h 42m 46s — 산술 일치
+- 사전 산술 예상(01-01 10:00:00 기준 279h37m / 351h40m) + 2m 46s = 279h 39m 46s / 351h 42m 46s — 예상과 일치
+- 다음 회차(2027-01-02 18:04:57 KST) 기준 산술 예상 = 재제출 후 **311h 41m** · 최초 제출 후 **383h 44m**(12-31 18:09:47 + 47h 55m 10s · 정확히는 311h41m57s / 383h44m57s)
+
+■ A-98 마스킹
+- 원본(로컬 보관 · 미커밋): browser/amazon_3ho_detail_top_2027-01-01_1000-2027-01-01-100246.png · browser/amazon_3ho_aplus_2027-01-01_1000-2027-01-01-100301.png
+- 가린 사본 1장: 상단 우측 x 1588~1714 · y 10~50(1920px 기준) #000000 덮음 (계정 표시 "Hello, … / Account & Lists" 가림)
+  · amazon_3ho_detail_top_2027-01-01_1000.png md5 afe8498bbd409c4eac20296279538bbd (1920x945)
+- check_amazon_header_masked.py --dir evidence_2027-01-01_1000 --glob '*detail_top*' --min-files 1 → **1/1 PASS · 5040/5040 = 100.00% · exit 0** (a98_header_check_2027-01-01_1000.txt/.json)
+- 확대 크롭 육안 확인(a98_zoom_topright_2027-01-01_1000.png · tmp/crop_masked_2027-01-01.png): 검은 박스 안 잔여 글자 0, 박스 밖 `Returns & Orders`·`Cart`·좌측 국기+EN 유지(계정명 0)
+- A+ 캡처 `amazon_3ho_aplus_2027-01-01_1000.png`(10:03:02): 휠 스크롤로 고정 헤더가 사라진 위치 — 상단 띠(a98_aplus_top_2027-01-01_1000.png)에 Amazon 계정 헤더(Hello, …) 없음 → 가림 대상 0
+- 마스킹본에 커밋 전 육안: 상단·A+ 모두 계정명/이메일/주소 0

@@ -1,0 +1,35 @@
+A-100 메일 확인 기록 — 2027-01-01 10:04~10:06 KST (도킹4 · 01-01 10:00 회차 · T-399 ④)
+기준: 2026-12-31 18:17 KST(직전 A-100 확인 끝 · T-396 ④) 이후 신규 플랫폼 회신 확인. 읽기 전용(발송 0).
+
+방법 (모두 --readonly):
+  gog gmail messages search "newer_than:1d" --max 30 → 6통 (12-31 18:17 이후 신규 2통 · 전부 비플랫폼)
+  gog gmail messages search "after:2026/12/31 (amazon OR kdp OR kindle OR creativefabrica OR etsy OR ogq OR photomon OR payoneer OR rapidapi OR adsense OR stripe)" → 0통
+  gog gmail messages search "after:2026/12/31 (Doking Press OR KDP OR Kindle Direct Publishing OR Etsy OR Craft)" → 0통
+  gog gmail thread get 1a2729aa20b718ee --sanitize-content → 4통 (SENT 1 · INBOX 2 · DRAFT 1) · 새 답장 0
+  gog gmail drafts get r4676240120882769205 → draft id r4676240120882769205 · message 1a297e2580b858b4 · labelIds ["DRAFT"]
+  naver-mail search --folder INBOX --since 2026-12-31 --limit 50 → 11통 (12-31 18:17 이후 신규 2통 · 전부 비플랫폼)
+  naver-mail search --folder INBOX --since 2026-12-01 --subject etsy --limit 10 → 0통
+  naver-mail search --folder INBOX --since 2026-12-01 --subject kdp --limit 10 → 0통
+  naver-mail search --folder Junk --since 2026-12-30 --limit 20 → 4통(전부 광고)
+
+결과: 12-31 18:17 이후 **신규 플랫폼 회신 0통**. CF #1857105 답장 0 · 초안 r4676240120882769205 **DRAFT 유지·발송 0**. Etsy 변동 0. 발신 주소·계정 식별자·수신자 실명 미기재(A-98).
+
+Gmail 12-31 18:17 이후 신규 2통 (전부 비플랫폼):
+| # | 시각(KST) | 발신 표시 | 제목 | 분류 |
+| --- | --- | --- | --- | --- |
+| 1 | 12-31 20:30 | Chrome Web Store | 조치 필요: LaunchLint — Website QA Audit을(를) Chrome 웹 스토어 정책에 맞게 변경해야 합니다. | 비플랫폼(브라우저 확장 정책 알림 · 도킹4 판매 채널 아님) |
+| 2 | 12-31 21:19 | ChatGPT | 팀이 이미 사용하는 도구를 연결하세요 | 비플랫폼(프로모션) |
+
+- 12-31 18:17 이전 4통(16:18 GitHub PAT 만료 예정 · 18:10 Duolingo · 11:59 Spotify · 11:13 크티CTEE)은 18:17 A-100 기확인.
+- Gmail `after:2026/12/31` 플랫폼 필터 0통 · Doking Press/KDP/Etsy/Craft 필터 0통.
+- CF 스레드 1a2729aa20b718ee **4통 그대로** — SENT 1 · 수신 2 · DRAFT 1, 새 답장 **0** (마지막 지원팀 회신 12-18 13:11 KST).
+- CF 초안 r4676240120882769205 **DRAFT 유지 · 발송 0** (message id 1a297e2580b858b4 · labelIds ["DRAFT"]).
+
+NAVER: 12-31 18:17 이후 신규 2통 — 전부 비플랫폼.
+- 12-31 19:03 엠브레인 [157505](설문 초대 · 소요 1분 · 적립금 100원) · 12-31 23:47 네이버페이(결제 내역 안내).
+- 12-31 00:00~18:17 9통(05:44 USIMSA · 06:05 티빙 · 14:10 쿠팡 · 16:20·17:09·17:13 네이버페이 · 17:01 Netflix · 18:03 신한은행 · 18:14 엠브레인 [157312])은 18:17 A-100 기확인.
+- NAVER `etsy` 0통 · `kdp` 0통 · Junk 4통 전부 광고(WATCHA·교보문고·아이템매니아·교보eBook).
+
+- OGQ 1호 반려 메일(uid 68515 · 12-29 20:00:22 KST)은 12-30 10:00 회차 기처리(카드 대기·수정·삭제·발송 0) 그대로 — 01-01 10:06 카드 `cht_01mb0sarqexskg1n5j07knn41y:1` 응답 0(사용자 입력 0) · OGQ 브라우저 재접속 0.
+- Etsy 샵 개설 변동 0 — 12-19 18:10 이후 **13일째** 새 메일 0.
+- 참고(비플랫폼): 12-31 16:18 GitHub fine-grained PAT `keyring1-office-1208` 7일 뒤 만료 알림 — 도킹4 `scheduled-actions/`·`kdp-project/`는 이 토큰 미사용(Pickle 기본 GitHub 연동 사용). 토큰 원문·계정 주소 미기재.

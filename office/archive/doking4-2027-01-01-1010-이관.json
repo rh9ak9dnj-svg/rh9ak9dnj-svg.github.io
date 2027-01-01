@@ -1,0 +1,140 @@
+{
+ "schema": 1,
+ "kind": "agent-archive",
+ "agent": "doking4",
+ "movedAt": "2027-01-01T10:10:00+09:00",
+ "note": "01-01 10:00 T-399(R-2027-01-01-1000) 회차 갱신 때 completed 상한(12)을 넘은 가장 오래된 1건(12-27 12:45 T-364)과 delivered 교체로 밀려난 직전(12-31 18:26 48h 회차분) delivered 20건을 원문 그대로 옮겨 두었다. completed 1건, delivered 20건. 화면은 읽지 않는다.",
+ "completed": [
+  {
+   "at": "12-27 12:45",
+   "title": "12-27 T-364 — pa35 ask에 C안(maze activity book for kids ages 4-7) 대안 병기·evidence 추가 · 18:05 48h 로드 순서(브라우저 연결 확인→4호→6호→3호·7호) 반영 · A-100 신규 0·Etsy A-97 유지",
+   "note": "① rq-doking4-pa35 ask에 C안 `maze activity book for kids ages 4-7`(36자) 대안 병기: Google 자동완성·web_search 대체 근거상 C가 가장 직접(`mazes for kids maze activity book for ages 4 8` 자동완성·동일 문구 Amazon 경쟁 2건), A는 선물 어휘만, B는 근접 자동완성 0 — 대표님이 A 대신 C 선택 가능(승인 전 KDP 저장 0·월간 검색량 수치 미확인·Amazon 검색 0회). evidence에 drive:149QC6-GdQzvXiLsRLPc99vfxzqDNpfOd(keyword7 대안 txt) 추가·requests 8건 유지. ② notes.md 최상단 절·current 「도킹4 상시」에 18:05 48h 로드 순서 반영: 로드 전 브라우저 연결 1회 확인(example.com)→4호 B0HTZYS3YX→(25초↑) 6호 B0HV3MCJX5 각 1회(checkpoint 즉시 중단·캡처·blocked·1호 재시도 0)→통과 시 3호 B0HTZ9P3NM Look Inside·브레드크럼 3번째 카테고리(12-20 18:23 기준 12-27 10:00 산술 159h37m)·리뷰·BSR + 7호 B0HVWBVF1F 변동 재확인. ③ A-100 12-27 12:42~12:43 Gmail·NAVER 읽기 전용: 12-27 10:10 이후 신규 0(변동 0)·플랫폼 필터 0·Gmail Etsy 0·CF 스레드 1a2729aa20b718ee 4통·새 답장 0·초안 r4676240120882769205 DRAFT·NAVER 2통(12-26~27·신규 0) → Etsy A-97 카드(폐기·보류·직접 처리) 1줄 유지. ④ KDP 저장·Publish·메일 발송·결제 0·office/data.json 미수정.",
+   "evidence": [
+    "drive:149QC6-GdQzvXiLsRLPc99vfxzqDNpfOd",
+    "data:office/keyring/assets/kdp/evidence_2026-12-27_1245/a100_mail_check_2026-12-27_1245.txt"
+   ]
+  }
+ ],
+ "delivered": [
+  {
+   "at": "12-31 18:26",
+   "drive": "2026-12-31_48h_품질업데이트_도킹4.md",
+   "bytes": 15461,
+   "id": "1diTaTBv5YrO9tSUaLo9FXm-6AI0iufUP"
+  },
+  {
+   "at": "12-31 18:26",
+   "drive": "KDP_3호_카테고리_고객지원_문의초안_2026-12-24.md",
+   "bytes": 17938,
+   "id": "1VI2A8MAsSXcNdicW7BXBLAQdUu2Xd4mD"
+  },
+  {
+   "at": "12-31 18:26",
+   "drive": "KDP_결재8건_우선순위표_2026-12-30.md",
+   "bytes": 13630,
+   "id": "1YQWA7K1CQLwDCFSXGvIclvht_KSaA1Ls"
+  },
+  {
+   "at": "12-31 18:26",
+   "drive": "a100_mail_check_2026-12-31_1805.txt",
+   "bytes": 3088,
+   "id": "15pKbhEOoluVbzl15CXcxzEer6pWso82E"
+  },
+  {
+   "at": "12-31 18:26",
+   "drive": "a98_header_check_2026-12-31_1805.json",
+   "bytes": 1077,
+   "id": "1KcmJkw_-iadmSSIEVq1hRnc7pMnJU2Km"
+  },
+  {
+   "at": "12-31 18:26",
+   "drive": "a98_header_check_2026-12-31_1805.txt",
+   "bytes": 789,
+   "id": "1rU6VjTklHhlCOjFn3D8W0UIQ-Y522Tb8"
+  },
+  {
+   "at": "12-31 18:26",
+   "drive": "amazon_3ho_aplus_2026-12-31_1805.png",
+   "bytes": 126395,
+   "id": "1l4rxlfXW2btZjKCxBBQMoNEOM9343hOQ"
+  },
+  {
+   "at": "12-31 18:26",
+   "drive": "amazon_3ho_detail_top_2026-12-31_1805.png",
+   "bytes": 367511,
+   "id": "11hAYKfGa2shsMV-3Dq7r24U8O6--ePLW"
+  },
+  {
+   "at": "12-31 18:26",
+   "drive": "amazon_4ho_detail_top_2026-12-31_1805.png",
+   "bytes": 322406,
+   "id": "1yA3nehl6gCQblhUL_1CCAueFw6JuyTez"
+  },
+  {
+   "at": "12-31 18:26",
+   "drive": "amazon_6ho_detail_top_2026-12-31_1805.png",
+   "bytes": 324840,
+   "id": "1tJT3blJUpEZBQWgnXISousxRjAQuZtF7"
+  },
+  {
+   "at": "12-31 18:26",
+   "drive": "amazon_7ho_checkpoint_2026-12-31_1805.png",
+   "bytes": 78958,
+   "id": "1X28go0o1JFnfWPoL8a3tRuCdZIRtXM5I"
+  },
+  {
+   "at": "12-31 18:26",
+   "drive": "amazon_detail_measure_2026-12-31_1805.txt",
+   "bytes": 7786,
+   "id": "1fVe_3XuPJIo4BnNwGLc4uHC_Mcs7MxcZ"
+  },
+  {
+   "at": "12-31 18:26",
+   "drive": "etsy_verify_result_2026-12-31.json",
+   "bytes": 6759,
+   "id": "14-Dugd9pjWkILfH79DCDYNojaYeHBUYp"
+  },
+  {
+   "at": "12-31 18:26",
+   "drive": "etsy_verify_result_2026-12-31.md",
+   "bytes": 6146,
+   "id": "1FxPyd-ziD5QpRjqAvGfb-fRd4k7WOWsl"
+  },
+  {
+   "at": "12-31 18:26",
+   "drive": "integrity_2026-12-31_1805.txt",
+   "bytes": 2039,
+   "id": "1cL377L_Udf4j4PT2Rh4oYC4EALL9UkAQ"
+  },
+  {
+   "at": "12-31 18:26",
+   "drive": "reprint_check_2026-12-31.json",
+   "bytes": 18935,
+   "id": "1WEMERasjeOqFQsCxHkSkvUb_pL61Uz2-"
+  },
+  {
+   "at": "12-31 18:26",
+   "drive": "reprint_check_2026-12-31.md",
+   "bytes": 9921,
+   "id": "1kXkjRs87oFYafBeWD8uxV-kT0zLk6w7Q"
+  },
+  {
+   "at": "12-31 18:26",
+   "drive": "reprint_check_2026-12-31.stdout.txt",
+   "bytes": 9676,
+   "id": "1nt4rG99H9a3APHs9z9ATi1P-THznBCTP"
+  },
+  {
+   "at": "12-31 18:26",
+   "drive": "reprint_failcase_result_2026-12-31.txt",
+   "bytes": 6809,
+   "id": "1078uoBeMmF2dUlloKZbVU-ui_m-13eVz"
+  },
+  {
+   "at": "12-31 18:26",
+   "drive": "validators_2026-12-31_1805.txt",
+   "bytes": 4901,
+   "id": "1Q0jiVvNPIrrxyx646zmdRng6bCyB8k0L"
+  }
+ ]
+}
