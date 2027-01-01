@@ -1,0 +1,45 @@
+A-95 실명 마스킹 인벤토리 — 2027-01-01 12:35~12:50 KST (도킹4 · 회차 R-2027-01-01-1600 · 지시 T-403 ④ · 읽기/치환 전용)
+
+■ 대상 문자열
+- Amazon 공개 상세 상단 헤더의 계정 표시 이름(영문 6글자) — 보고서·증거에는 액면을 적지 않는다(A-95).
+- 검색: repo-doking4/office/keyring/assets/kdp/ 및 repo-doking4/office/agents/doking4.json, scheduled-actions/🔄-kdp-cf-2일-주기-퀄리티-업데이트/notes.md 에서 해당 문자열 grep
+- 치환: 헤더 인사말 `Hello, <표시 이름>` → `Hello, {표시 이름}` · 단독 노출 → `{표시 이름}` · 계정 소유자 표기·로그인 표기의 실명도 `{표시 이름}`으로 통일
+
+■ 결과 요약
+- 저장소 kdp 폴더: 파일 14개 · 17곳 치환 → 치환 후 grep 0건
+- scheduled-actions notes.md: 3곳 치환 → grep 0건 (저장소 밖 · 116,376B md5 bf33c360bca6330450f2a2d6cbb07082)
+- office/agents/doking4.json: 원래 0건 (치환 0)
+- 합계: 파일 15개(저장소 14 + notes 1) · 20곳 치환
+
+■ 저장소 파일별 내역 (치환 전 → 후 · 크기 B · md5 앞 8자)
+
+| # | 파일 | 곳 | 전 B | 전 md5 | 후 B | 후 md5 | Drive ID |
+| --- | --- | ---: | ---: | --- | ---: | --- | --- |
+| 1 | 2026-12-21_1805_48h_품질업데이트_도킹4.md | 1 | 15,507 | 120c8172 | 15,516 | 96fe2951 | 1Wg-N2euUuOr0NgbIybgPHj7BzFE8H0lH |
+| 2 | 2026-12-29_48h_품질업데이트_도킹4.md | 1 | 14,323 | 6a4dc4f3 | 14,332 | 240f4a90 | 1QK7BoOTdVs_wzFmqZXtR09DZNeABIguS |
+| 3 | 2026-12-31_48h_품질업데이트_도킹4.md | 3 | 15,461 | 778b551b | 15,488 | e94516ae | 1diTaTBv5YrO9tSUaLo9FXm-6AI0iufUP |
+| 4 | Etsy_실물컷_포토몬_주문절차_및_결제카드_확인_2026-12-16.md | 1 | 10,138 | d3e86a4c | 10,143 | 1f679924 | 1r7LQYXFOAHsz-BlyztEdwBOMrvXLZeIP |
+| 5 | KDP_01-01_T399_3호일일갱신_48h준비_2027-01-01.md | 1 | 18,423 | 341101e2 | 18,432 | 4a795929 | 1nOlL93uKdaihSYThdxGIekfQy3As-CVm |
+| 6 | KDP_12-29_T376_결재확인_3호재실측_Etsy_2026-12-29.md | 1 | 15,282 | fec5739e | 15,291 | 419564ed | 1Rf0poNg5SKR2hZq1AQ6Zu_BtHZvBblmZ |
+| 7 | KDP_12-30_T384_pa34_OGQ반려_1호재시도_3호실측_2026-12-30.md | 1 | 20,059 | 52d1a346 | 20,068 | fe127bab | 1I8dRKzb2c9wmSNj9UXV65pr1iIY1Blh4 |
+| 8 | KDP_유료광고_재검토_2026-12-20.md | 2 | 19,971 | 97ac35cb | 19,989 | 2043765c | 1aYTid-YnJEs8rmwGC5bkjOq-hv4HBztz |
+| 9 | README.md | 1 | 11,014 | eb925b01 | 11,023 | e55d512a | (Drive 미업로드) |
+| 10 | evidence_2026-12-29_1000/a98_header_check_2026-12-29_1000.txt | 1 | 1,975 | af582f9a | 1,984 | 44cc9500 | 1KJRvSX8FQPNmfGA-ZCHn1THCWcA3DKlV |
+| 11 | evidence_2026-12-29_1805/a98_header_check_2026-12-29_1805.txt | 1 | 3,220 | c72bde90 | 3,229 | d1164b48 | 1ZbVVJLtDb_sh66VQHhvHMH3eVuCoDT12 |
+| 12 | evidence_2026-12-29_1805/amazon_detail_measure_2026-12-29_1805.txt | 1 | 6,110 | 1285d0e4 | 6,119 | 72d2d340 | 1P6gVzfmPt8w-aVcK0UsmPHKGfdlZ4yE6 |
+| 13 | evidence_2026-12-30_1000/amazon_detail_measure_2026-12-30_1000.txt | 1 | 5,459 | d8511a2f | 5,468 | 720878d7 | 17F-HJNUD2Dlk4ySkcL4XNX3YPq_E7hj0 |
+| 14 | evidence_2026-12-31_1805/amazon_detail_measure_2026-12-31_1805.txt | 1 | 7,786 | 3c566f30 | 7,795 | e9b81f48 | 1fVe_3XuPJIo4BnNwGLc4uHC_Mcs7MxcZ |
+
+- 전수 치환은 바이트 단위(UTF-8) — 치환 전 Drive md5 = 전 md5 확인 후 `gog drive upload --replace <ID>`(ID 유지) → Drive md5 = 후 md5 → `gog drive download` 재다운 md5 = 후 md5 **13/13 일치**.
+- 파일 4(Etsy_실물컷…)는 검수함이 아니라 `도킹-통합본부` 폴더(1Xg4cs8pYJu4FCk7QuDQa3GnxKSpKWSWS)에 있어 같은 ID로 교체했다.
+- 파일 9(README.md)는 Drive 미업로드라 저장소만 수정.
+- 변경 이력(치환 결과 보고서): 마스킹 설명에도 실제 표시 이름을 적지 않고 `Hello, {표시 이름}`으로만 적는다.
+
+■ 저장소 밖(수정하지 않은 잔여 — 대표님 결정·타인 소유)
+- office/data.json · office/archive/2026-12.json · office/agents/doking1.json · office/board/review.json · office/inbox/doking4.json · office/keyring/meetings/2026-12-28-review-1200.md · 2026-12-28-review-1830.md · 2027-01-01-review-1200.md — 검수자(도킹1) 소유·검수 기록 사본. 지시 경계(`office/data.json` 미수정·타인 파일 미수정)에 따라 손대지 않았다.
+- CF_입점심사_상태확인_메일초안_2026-12-11.md — 다른 표기(영문 이름 서명 2곳). 이번 지시의 검색 문자열(영문 6글자) 밖이라 보존.
+- tmp/ 아래 로컬 임시 다운로드 사본(작업용 · 커밋·업로드 대상 아님).
+
+■ 검증
+- `grep -rn <표시 이름> repo-doking4/office/keyring/assets/kdp repo-doking4/office/agents/doking4.json` → 0건
+- `grep -n <표시 이름> scheduled-actions/🔄-kdp-cf-2일-주기-퀄리티-업데이트/notes.md` → 0건

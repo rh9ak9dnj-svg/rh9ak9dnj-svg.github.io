@@ -43,7 +43,7 @@ Amazon 공개 상세 2회 실측 기록 — 2026-12-30 10:04~10:06 KST (도킹4 
 | amazon_3ho_detail_top_2026-12-30_1000.png | 355,306 | b44cc1fa2023e7cd0d53231dcd3465af | 마스킹 후 · 3호 상단 |
 | amazon_3ho_aplus_2026-12-30_1000.png | 388,366 | e7c729013afd662828868b5ec837edc3 | A+ From the Publisher(헤더 화면 밖, 계정 표시 0) |
 
-- 마스킹: 3장 상단 우측 x 1588~1714 · y 10~50(1920px 폭 기준)을 #000000 검은 박스로 덮음(원본에 `Hello, DOHOON / Account & Lists` 표시).
+- 마스킹: 3장 상단 우측 x 1588~1714 · y 10~50(1920px 폭 기준)을 #000000 검은 박스로 덮음(원본에 `Hello, {표시 이름} / Account & Lists` 표시).
 - 자동 점검: `python3 kdp-project/tools/check_amazon_header_masked.py <3장> --min-files 3 --json ...` → **3/3 PASS · 100.00%(5040/5040) · exit 0** → `a98_header_check_2026-12-30_1000.txt/.json`.
 - 육안 확인: 3장 확대 크롭(1560~1920 x 0~70 → 4배)에서 검은 박스 안 잔여 글자 0 · 박스 밖 `Returns & Orders`·`Cart` 유지.
 - 3호 A+ 캡처는 스크롤 후 헤더가 화면 밖이어서 계정 표시 0(마스킹 불필요).

@@ -11,7 +11,7 @@ PASS  amazon_3ho_detail_top_2026-12-29_1000.png  1920x945  region x1588-1714 y10
 [exit code 0]
 
 == ② 가림 처리
-- 원본 브라우저 캡처 상단 우측에 `Hello, DOHOON / Account & Lists` 계정 표시가 보여 x 1588~1714 · y 10~50 을 #000000 검은 박스로 덮어 저장(Returns & Orders·EN·Cart 는 유지).
+- 원본 브라우저 캡처 상단 우측에 `Hello, {표시 이름} / Account & Lists` 계정 표시가 보여 x 1588~1714 · y 10~50 을 #000000 검은 박스로 덮어 저장(Returns & Orders·EN·Cart 는 유지).
 - 저장 파일: amazon_3ho_detail_top_2026-12-29_1000.png · 369,868B · md5 5d82e5270575c90f55341ee385f7681c.
 
 == ③ 육안 검수 (read_file 로 확대 크롭·원본 확인)

@@ -1,0 +1,32 @@
+T-403 상태 점검 기록 — 2027-01-01 12:30~13:00 KST (도킹4 · 회차 R-2027-01-01-1600 · Amazon 재접속 0 · 읽기 전용 + 문서 갱신)
+
+■ ① 01-02 정기 48h 사전 점검 (2027-01-02 18:04:57 KST)
+- meta.json `next_run_at 2027-01-02T09:04:57.142954Z` = **2027-01-02 18:04:57 KST** (변동 0 확인)
+- 기준값 **311h 41m / 383h 44m** 예상 — 12-31 18:09:47 실측 + 47h55m10s(정확히 311h41m57s / 383h44m57s) · 01-01 10:02:46 실측 279h39m46s/351h42m46s + 32h02m11s
+- 로드 순서 변경 반영: **`example.com` → 7호 B0HVWBVF1F(직전 12-31 18:11 checkpoint blocked 이력 → 첫 로드) → 4호 B0HTZYS3YX → 6호 B0HV3MCJX5 → 3호 B0HTZ9P3NM** 각 1회 · 간격 25~45초↑ · checkpoint 즉시 중단·재시도 0 · Amazon 검색 0 · 1호 재시도 0
+- A-98은 `--glob '*detail_top*'`만(헤더 캡처만 · `--min-files N`) — notes.md 최상단 체크리스트 유지
+- `scheduled-actions/🔄-kdp-cf-2일-주기-퀄리티-업데이트/notes.md`: 최상단에 01-01 12:40 KST T-403 사전 점검 1줄 추가 · 헤더 최신 반영 · 로드 순서 항목 갱신(7호→4호→6호→3호) · 3호 경과 항목 279h39m/351h42m로 갱신 · A-95 마스킹 표기 규칙 1줄 추가 · 실명 3곳 `{표시 이름}` 치환 → 116,376B md5 bf33c360bca6330450f2a2d6cbb07082
+
+■ ② 3호 B0HTZ9P3NM 미반영 경과 (Amazon 재접속 0 — 01-01 10:02:46 실측값 기준)
+- 재제출(12-20 18:23) 후 **279h 39m** · 최초 제출(12-17 18:20) 후 **351h 42m** (01-01 10:02:46 실측 · checkpoint 0 · 직전 12-31 18:09:47 263h46m47s/335h49m47s + 15h52m59s 산술 일치)
+- 12:30 시점 추정: 282h 06m / 354h 09m (실측 아님 · 10:02:46 경과분 +2h27m 단순 가산 — 참고치)
+- 다음 48h 회차(01-02 18:04:57) 예상 311h41m / 383h44m
+- 7호 B0HVWBVF1F: 12-31 18:11 `checkpoint/continue` blocked(재시도 0·미실측) 유지 — 01-02 첫 로드에서 재확인(이번 회차 7호 로드 0)
+- pa33 초안: 19,470B md5 3263f7b6e3ec5aaacd73cbc379fee75f 유지 확인(279h39m/351h42m · Drive 1VI2A8MAsSXcNdicW7BXBLAQdUu2Xd4mD md5 일치 · 발송 0)
+
+■ ③ 우선순위표 갱신 — KDP_결재8건_우선순위표_2026-12-30.md
+- 14,332B 6c417f88 → **15,089B d0af3ec7a8c18049f02a13c79f5af3fd** · Drive 1YQWA7K1CQLwDCFSXGvIclvht_KSaA1Ls `--replace`(ID 유지) · md5 일치 · 재다운 일치
+- 경과 **`pa29` D+12 · `pa33` D+6 · `pa34` D+2 · `pa35` D+5** (01-01 12:35 KST 기준 · due 12-20·12-26·12-30·12-27)
+- 추천 순 **`pa29 → pa33 → pa35`** 유지 · **승인 0 유지** (requests 8/8 · decisions 최신 d-1219-014 12-19 변동 0 · pendingApprovals 8건 승인 대기)
+- pa34: 12-30 마감 후 **D+2 경과 50h35m**(01-01 12:35 기준 · 01-01 10:03 48h03m) · 승인 0 · 발행 0
+- pa35: **D+5** · 권고 D안 `maze workbook for kids ages 4-7`(31자 · C10b PASS) 유지 · 승인 0 · KDP 저장 0
+- 상태줄 A-100 기간: 12-31 18:17~01-01 12:40 신규 플랫폼 회신 0
+
+■ ④ A-95 실명 마스킹 (상세 = masking_inventory_2027-01-01_1600.txt · drive_replace_result_2027-01-01_1600.json)
+- 저장소 kdp 14파일 17곳 + notes.md 3곳 = **15파일 20곳** `{표시 이름}` 치환 → grep 0건 · doking4.json 원래 0건
+- Drive 교체 **13건**(보고서 8 = 검수함 7 + 도킹-통합본부 1 · 증거 txt 5) ID 유지 · 전 파일 치환 전 Drive md5 일치 확인 → 교체 후 Drive md5·재다운 md5 13/13 일치
+- README.md는 Drive 미업로드 → 저장소만 수정
+- 타인 소유·검수 기록 사본(data.json·archive/2026-12.json·doking1.json · review.json · inbox · meetings)은 미수정
+
+■ ⑤ 경계
+- KDP 저장·Publish 0 · 메일 발송 0 · 결제 0 · OGQ 수정/삭제/메일 0 · `office/data.json` 미수정 · Amazon 재접속/검색 0 · 1호 재시도 0 · 토큰 원문·계정 주소·실제 표시 이름 신규 기록 0

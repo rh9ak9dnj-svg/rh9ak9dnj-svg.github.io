@@ -1,0 +1,94 @@
+{
+ "schema": 1,
+ "kind": "agent-archive",
+ "agent": "doking4",
+ "movedAt": "2027-01-01T12:34:37+09:00",
+ "note": "01-01 16:00 T-403(R-2027-01-01-1600) 회차 갱신 때 completed 상한(12)을 넘은 가장 오래된 1건(12-27 18:27 48h 회차)과 delivered 교체로 밀려난 직전(01-01 10:12 T-399분) delivered 13건을 원문 그대로 옮겨 두었다. completed 1건, delivered 13건. 화면은 읽지 않는다.",
+ "completed": [
+  {
+   "at": "2026-12-27 18:27",
+   "title": "12-27 18:05 48h 퀄리티 업데이트 — 4호→6호→3호→7호 상세 실측 통과(3호 Read sample·카테고리 167h49m 미반영) · 개선 5건(k7-C·C10b·OGQ 등록일 정정·pa33 실측·시뮬레이션 §4-3) · 검증기 전수 PASS",
+   "note": "① example.com 연결 정상→4호 B0HTZYS3YX($12.99·146쪽)→6호 B0HV3MCJX5($9.99·106쪽)→3호 B0HTZ9P3NM(Read sample 노출·브레드크럼 Papercrafts 한 줄·재제출 후 167h49m·$9.99·104쪽)→7호 B0HVWBVF1F(변동 0) 각 1회, 전 책 리뷰 0·BSR 없음·A+·checkpoint 0·1호 재시도 0·캡처 5장. ② 개선 5건: 후보 k7-C 추가·reprint_meta_check C10b(새 검색 축 0 WARN) 신설→5/5 PASS·failcase exit 2(14 FAIL) / OGQ 심사 등록일 12-08→12-09 정정(16:31 실측 18일째) / pa33 ask 12-27 18:08 실측 167h49m·239h52m로 갱신 / 시뮬레이션 §4-3. ③ 검증기 전수 PASS(31·64·45·10/10·10/10·46/46) · CF 라이브 md5 c938a829 일치 · ZIP 7종 testzip None · Live PDF 불변. ④ A-100 신규 0·CF 스레드 4통·초안 DRAFT·Etsy A-97 유지. ⑤ 저장·Publish·발송·결제 0 · data.json 미수정 · check_agent ✓ · check_data PII 0."
+  }
+ ],
+ "delivered": [
+  {
+   "at": "2027-01-01 10:12",
+   "drive": "KDP_01-01_T399_3호일일갱신_48h준비_2027-01-01.md",
+   "bytes": 18423,
+   "id": "1nOlL93uKdaihSYThdxGIekfQy3As-CVm"
+  },
+  {
+   "at": "2027-01-01 10:12",
+   "drive": "KDP_3호_카테고리_고객지원_문의초안_2026-12-24.md",
+   "bytes": 19470,
+   "id": "1VI2A8MAsSXcNdicW7BXBLAQdUu2Xd4mD"
+  },
+  {
+   "at": "2027-01-01 10:12",
+   "drive": "KDP_결재8건_우선순위표_2026-12-30.md",
+   "bytes": 14332,
+   "id": "1YQWA7K1CQLwDCFSXGvIclvht_KSaA1Ls"
+  },
+  {
+   "at": "2027-01-01 10:12",
+   "drive": "amazon_detail_measure_2027-01-01_1000.txt",
+   "bytes": 4529,
+   "id": "10CCOeo0Hhd2oJZLaouSMB5fmho31O9AN"
+  },
+  {
+   "at": "2027-01-01 10:12",
+   "drive": "amazon_3ho_detail_top_2027-01-01_1000.png",
+   "bytes": 349727,
+   "id": "10Rpm_iMCLwOmzDM8DVbSKBaesUN6DmB4"
+  },
+  {
+   "at": "2027-01-01 10:12",
+   "drive": "amazon_3ho_aplus_2027-01-01_1000.png",
+   "bytes": 116575,
+   "id": "1ipGOYloNN7Qv6WTPar5KY3PJA5FwuPnP"
+  },
+  {
+   "at": "2027-01-01 10:12",
+   "drive": "a98_zoom_topright_2027-01-01_1000.png",
+   "bytes": 73926,
+   "id": "1vXy5orkqvDYeRJIKinNCuZOz430NEe4t"
+  },
+  {
+   "at": "2027-01-01 10:12",
+   "drive": "a98_aplus_top_2027-01-01_1000.png",
+   "bytes": 39696,
+   "id": "1Dyb9eZSyRCrJ8KhczfFdNe6B_oxkoApu"
+  },
+  {
+   "at": "2027-01-01 10:12",
+   "drive": "a98_header_check_2027-01-01_1000.txt",
+   "bytes": 491,
+   "id": "1hxbsMDlo40JIv_YYKtMIsBshHBEAylIS"
+  },
+  {
+   "at": "2027-01-01 10:12",
+   "drive": "a98_header_check_2027-01-01_1000.json",
+   "bytes": 523,
+   "id": "1xQylA1fOPLT8DPhKoTUV0ltBNgFvzpMD"
+  },
+  {
+   "at": "2027-01-01 10:12",
+   "drive": "check_amazon_header_masked.py",
+   "bytes": 7313,
+   "id": "1hVfkathamo0eLkaDqhmpt02xsAZ5fGxf"
+  },
+  {
+   "at": "2027-01-01 10:12",
+   "drive": "a100_mail_check_2027-01-01_1000.txt",
+   "bytes": 3660,
+   "id": "1SSMNQQj_Q0ERGLAVrvALvEdCPMUr9N-6"
+  },
+  {
+   "at": "2027-01-01 10:12",
+   "drive": "t399_status_check_2027-01-01_1000.txt",
+   "bytes": 5055,
+   "id": "1C-i3FUQ1f4CgxvxEuifaa52sSZrQvbaF"
+  }
+ ]
+}

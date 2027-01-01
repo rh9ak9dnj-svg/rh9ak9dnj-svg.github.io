@@ -24,7 +24,7 @@ FAIL  amazon_4ho_detail_2026-12-29_1805-2026-12-29-180709.png  1920x945  region 
 결과: 0/1 PASS (최소 파일 수 1 · exit 1)
 
 == ④ 가림 처리·육안 확인
-- 원본 브라우저 캡처 4장 상단 우측에 'Hello, DOHOON / Account & Lists' 표시 → x 1588~1714 · y 10~50 (1920px 폭 기준)을 #000000 검은 박스로 덮음(Returns & Orders·EN·Cart 유지).
+- 원본 브라우저 캡처 4장 상단 우측에 'Hello, {표시 이름} / Account & Lists' 표시 → x 1588~1714 · y 10~50 (1920px 폭 기준)을 #000000 검은 박스로 덮음(Returns & Orders·EN·Cart 유지).
 - 저장: amazon_4ho_detail / amazon_6ho_detail / amazon_3ho_detail_top / amazon_7ho_detail_top (evidence_2026-12-29_1805).
 - 확대 크롭 4장 육안 확인(검은 박스 안 잔여 글자 0 · 박스 밖 Returns & Orders 정상) · 3호 상단 원본 전체 판독 확인.
 - A+ 캡처 amazon_3ho_aplus_2026-12-29_1805.png(399,352B · md5 b7194c9a0ae99a363d100b2ec4e522b6)는 스크롤 후 모듈 화면으로 상단 계정 헤더가 없다(가림 대상 없음).
