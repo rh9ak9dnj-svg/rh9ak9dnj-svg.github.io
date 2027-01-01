@@ -194,9 +194,20 @@
     var o = options();
     var r = T.compare(o);
     if (!r.days) return;
+    var enteredDays = T.toInt(els.days.value);
     var lines = ['Seoul transit: Climate Card vs T-money'];
-    lines.push(r.days + ' days, about ' + r.tripsPerDay + ' rides a day, ' + r.travellers + (r.travellers === 1 ? ' traveller' : ' travellers'));
-    r.plan.segments.forEach(function (seg) { lines.push('· ' + segmentLabel(seg) + ': ' + won(seg.price)); });
+    // 2027-01-01: over 60 days the engine prices the first 60 only (MAX_DAYS) and the
+    // page shows a warning note — but the copied plan said "60 days, about …" as if
+    // that were the whole stay, and carried no note at all.
+    var stay = enteredDays > r.days
+      ? 'First ' + r.days + ' of ' + enteredDays + ' days'
+      : r.days + ' days';
+    lines.push(stay + ', about ' + r.tripsPerDay + ' rides a day, ' + r.travellers + (r.travellers === 1 ? ' traveller' : ' travellers'));
+    // Same grouping as the plan list: eight 7-day passes are one line with a count,
+    // not eight identical lines in the pasted plan.
+    groupSegments(r.plan.segments).forEach(function (seg) {
+      lines.push('\u00B7 ' + segmentLabel(seg) + (seg.count > 1 ? ' \u00D7 ' + seg.count : '') + ': ' + won(seg.price * seg.count));
+    });
     lines.push('Climate Card total: ' + won(r.costs.climate.total) + ' (' + won(r.costs.climate.perDay) + ' a day)');
     lines.push('T-money total: ' + won(r.costs.tmoney.total) + ' (' + won(r.costs.tmoney.perDay) + ' a day)');
     lines.push(r.difference === 0
@@ -206,6 +217,10 @@
       : r.verdict === 'pass'
       ? 'Cheaper with the Climate Card by ' + won(r.savings)
       : 'Cheaper paying per ride by ' + won(r.savings));
+    if (enteredDays > r.days) {
+      lines.push('Note: you entered ' + enteredDays + ' days. The prices cover the first ' + r.days +
+        ' days only \u2014 a longer stay repeats the same pattern, so multiply the daily figures.');
+    }
     lines.push('Fares checked 16 Dec 2026: subway ' + won(T.SUBWAY_FARE) + ', bus ' + won(T.BUS_FARE) + '. WonBack');
 
     var text = lines.join('\n');

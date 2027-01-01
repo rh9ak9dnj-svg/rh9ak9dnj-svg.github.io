@@ -42,6 +42,9 @@ C9  404 깊은 경로        — 라이브 전용 (2026-12-28 신설)
 C10 retainer-floor 엣지 — 마진 0%·할인 0% 에서 남는 이익·Verdict 가 'NaN% of the profit'
                           (2026-12-30 신설), cost 1e308·hours 0.0001 에서 gapPct 'Infinity%'.
                           셋 다 '—' 또는 유한한 값이어야 하고, 기본값 계산($139.52·95%)은 그대로.
+C11 60일 초과 복사 문구 — 90일을 넣으면 엔진은 60일까지만 계산하고 화면은 "first 60 days only"
+                          안내를 띄우는데, 복사 문구는 "60 days, about …" 로 적고 안내가 없었다.
+                          "First 60 of 90 days" · "Note: you entered 90 days" · "× 8" 묶음 확인.
 
 사용법
 ------
@@ -486,6 +489,22 @@ def check_calculator_copy(page, url, record):
     last = text.split("\n")[-2] if text else ""
     ok = last.startswith("Same total with the Climate Card or paying per ride")
     record("C7 복사 문구 (동률)", ok, ("%s" % last)[:80] if ok else "복사 문구: %r" % last[:80])
+
+    # C11 — 60일 초과 복사 문구 (2027-01-01 신설)
+    # 엔진은 MAX_DAYS(60)까지만 계산하고 화면은 "Your stay is 90 days. The prices above
+    # cover the first 60 days only …" 안내를 띄우는데, 복사 문구는 둘째 줄에 "60 days, about …"
+    # 이라고 적어 90일치인 척했고 안내 문장도 없었다(라이브 90일·3회 실측). 또 같은 7일권
+    # 8장을 화면은 "× 8" 로 묶는데 복사문은 같은 줄 8번을 나열했다.
+    text = copied_for("90", "3", "1550", "have")
+    first = text.split("\n")[1] if text else ""
+    ok = (
+        first.startswith("First 60 of 90 days,")
+        and "Note: you entered 90 days" in text
+        and "prices cover the first 60 days only" in text
+        and "60 days, about" not in text
+        and "7-day Climate Card \u00d7 8" in text
+    )
+    record("C11 60일 초과 복사 문구", ok, first[:80] if ok else "복사 문구 둘째 줄: %r" % first[:80])
 
 
 def check_calculator_reference(page, index_url, record):
