@@ -1,0 +1,13 @@
+2027-01-01 11:53:31 KST
+# RapidAPI 게이트웨이 경유 오류 봉투 헤더 확인 — 읽기 전용 1회 · 키 원문 미기재
+POST https://invoice-core-api.p.rapidapi.com/v1/parse/invoice  body {"raw":123}
+HTTP/2 422 
+content-type: application/json
+rndr-id: 80a1a84a-6b56-406c
+x-render-origin-server: uvicorn
+x-request-id: req_1d942934ded34a2bb9cbe7c6
+x-rapidapi-request-id: 77d9117d5e50d384db32c2565f1933c66e2e70fdadb7ba7c044d632e3527ed1f
+x-content-type-options: nosniff
+status_code: 422 · time_total: 0.257374 s
+--- body ---
+{"ok":false,"code":"INVALID_BODY","message":"raw: Input should be a valid string","field":"raw","hint":"Fix the field and send the request again. The body schema is in /openapi.json.","retryable":false,"request_id":"req_1d942934ded34a2bb9cbe7c6"}

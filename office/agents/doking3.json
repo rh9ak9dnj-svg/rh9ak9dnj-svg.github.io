@@ -6,7 +6,7 @@
  "role": "글로벌 개발 툴 — 1순위 피그마 다국어 검수 · 2순위 프레이머 유료 플러그인",
  "color": "#e8b02a",
  "beat": {
-  "at": "2027-01-01T10:06:22+09:00",
+  "at": "2027-01-01T11:44:51+09:00",
   "round": "R-2027-01-01-1000",
   "auth": "ok"
  },
@@ -83,6 +83,19 @@
   }
  ],
  "completed": [
+  {
+   "at": "12:20",
+   "title": "T-398 마감 — ① 01-01 48h 업데이트(실질 수정 4건: 3호 /health 콜드·웜 불일치 + OpenAPI 오류 계약·docs 드리프트 `fc83a3f` · 5호 climate-card 60일 초과 복사 문구 `cee6b6d`) ② RapidAPI 01-01 11:05 2행 모두 Successful·3일 연속 2행·Test 88%(22/25)·창은 336시간 슬라이딩 확정·19/19 적중·100% 도달일 01-13 ③ delivered 17→20 ④ Q-01~Q-08 blocked·AI-POT 0",
+   "note": "11:44:51 beat(R-2027-01-01-1000 auth=ok, gh api user 확인) ~ 12:20 KST. ① RapidAPI 01-01 11:05 scheduled 2행 모두 Successful(#1 15,389ms testexecution_45c5f072…·#2 15,731ms testexecution_d9e8847a…, 둘 다 1차 502 no-deploy → 2차 200 13.3~13.5초) — 3일 연속 2행(12-30·31·01-01). Hub Health SUCCESS 2027.1.1. 11:05:28 · Schedule 1개 Every 1 day 그대로(수정 0). 공개 Test 88% = 22/25 · 8.8 · 100% · 562ms · 평점 0 · 구독자 1. Analytics 12-01~01-01 31/17/48 = 로그 48행 일치. 달력 14일 모형은 86% 예상으로 빗나감 → 창은 336시간 슬라이딩(12-18 11:05 실패는 밖, 12-18 manual 4건은 안) · t379-rolling14-verify.py 슬라이딩 전환 재실행 exit 0 · 19/19 적중 · 100% 도달일 01-13 · 01-02 기대 86% · tracker §18 추가. 게이트웨이 경유 422 INVALID_BODY x-request-id 헤더=본문(1119caa 배포 뒤 유지) · 1차 19.52s(콜드)→2차 0.257s(웜). ② 실질 수정 4건: M1 health.py 콜드 /health 405 에 X-Request-Id 헤더 누락(웜은 있음) → 헤더 추가 · M2 웜 /health HEAD 405(Allow: GET)·cache-control 없음 → 콜드 HEAD 200·no-store 와 불일치 → 한 라우트 GET+HEAD(Allow GET, HEAD)·no-store·operation_id 고정 · M3 OpenAPI 422 가 HTTPValidationError(detail)로 실제 INVALID_BODY 봉투와 다르고 docs/openapi.json 이 실서빙과 어긋남 → ErrorEnvelope 스키마+4XX 응답·docs 재생성·문서 전체 비교 테스트로 강화 · M4 5호 climate-card 90일 입력 복사문 '60 days' 로 90일치인 척(화면은 first 60 days only 경고) → 'First 60 of 90 days'+Note 문장·7일권 × 8 묶음·회귀 C11 신설 → 23/23. ③ 전수: 1호 148+claims30(147/14/v0.3.3, 0원 동결) · 2호 162+41(zip 3/3·Polar $19 200) · 3호 pytest 333→335·18 URL 200·320~414px 0px·Polar $29 200 · 4호 159·tsc 0·check-secrets 0·plugin.zip sha256 c1b6305c… 동결 · 5호 11페이지 0px·회귀 23/23. ④ delivered 17→20(상한 20): 48h 증거·RapidAPI 01-01 증거·tracker(§18) · completed 12건 유지(가장 오래된 T-347 항목은 archive/doking3/completed-archive-2027-01-01-t398.json 으로). Q-01~Q-08 blocked 유지·공개 문구·리스팅·제출·발송 0·decisions 3행 그대로(d-1219-003). 메일 10:12 이후 Gmail 2(11:48 ChatGPT·12:02 Frameo 광고)·NAVER INBOX 1(11:03 Riot 광고성 동의 안내)·Junk 1(옥션) — 도킹3 심사·반려·정산·보안 변동 0·AI-POT 1급 합격자 발표 메일 0.",
+   "evidence": [
+    "commit:fc83a3f",
+    "commit:cee6b6d",
+    "path:office/keyring/assets/wonback/t398-48h-2027-01-01.md",
+    "path:office/keyring/assets/invoice-api/rapidapi-healthcheck-evidence-2027-01-01.md",
+    "path:office/keyring/assets/invoice-api/rapidapi-test-recovery-tracker-2026-12-19.md",
+    "path:office/keyring/assets/invoice-api/t379-rolling14-verify.py"
+   ]
+  },
   {
    "at": "12:22",
    "title": "T-395 마감 — ① rq-doking3-rapidapi-support requests 상정(7→8건·0원·발송 0·Q-08) ② delivered 8→17건(12-31 증거 9건 실물 경로·바이트) ③ WonBack 계산기→제휴 1회 읽기 전용 실측(₩50,000→₩3,000·6.0%·#calc 링크 0·제휴 5개 결과 카드 +207/+351px·전환 실마리 1줄·공개 수정 0) ④ 01-01 11:43 48h 준비(next_run 11:43:54 KST·pytest 333·22/22·§17 85/86/81/80/76%) ⑤ decisions 신규 0·메일 Gmail 1(11:59 Spotify)·NAVER 0·AI-POT 0",
@@ -218,18 +231,6 @@
    "at": "12:07",
    "title": "T-351 마감 ① 25f4fa9 · ② b76be98 · ③ 5781c42 — 3호 HTTPException(401/403/404/405/503) 오류 봉투(45ab566·pytest 324→329·라이브 403 FORBIDDEN) · 1호 0.3.4 vsix .github/workflows 유출 제거(890bdec·21→20파일·claims 27→30) · 5호 회귀 C8 기준·미달(18/18) · 2호 verify accuracy.json 더럽힘(44531bf)",
    "note": "① 25f4fa9(11:05 scheduled 1행 12,786 ms·Test 63%·Health SUCCESS) · ② b76be98(이 회차 48h: 45ab566·890bdec·44531bf) · ③ 5781c42(WonBack 엣지 3케이스·패치 3개 적용 0·회귀 16/16). 11:43~12:10 KST. beat 11:45:25 auth=ok(첫 실행 401 → 재실행 ok). 실측: 1호 내려받기 143·설치 12·v0.3.3·평점 0·148/148·순위 2/50·1/50·3/50·40/50 / 2호 162/162·claims 41·zip↔dist 3/3 / 3호 pytest 324→329·콜드 13.45초 200·11 URL 200·320/375/414px 0px / 4호 vitest 159·tsc 0·zip↔dist 5파일 / 5호 회귀 16→18/18. M1 3호 api.py StarletteHTTPException 핸들러(401/403/404/405/429/503 봉투·hint·Allow 헤더·retryable 429/503) — 직접 403 FORBIDDEN 봉투 라이브 확인 · M2 1호 .vscodeignore .github/** + 재패키징(1,322,174→1,320,536 B, extension.js md5 e8532fe396 유지) + check-claims vsix 중앙 디렉터리 검사(옛 vsix FAIL 실증) · M3 5호 regression.py C8(₩50,000→₩3,000·₩4,545·6.0%·팁 / ₩14,900→₩0·0.0%·미달 안내) · M4 2호 accuracy.test.ts stableReport(타이밍만 다르면 유지). 결재 6건 blocked·공개 수정 0. A-100 Gmail 11통·NAVER 1통 도킹3 0. 증거 t351-2-round-48h-2026-12-26.md."
-  },
-  {
-   "at": "12:28",
-   "title": "T-347 ①~④ — RapidAPI 중복 트리거 문의 영문 초안(발송 0·4일 중 3일 2행) · serp-ctr <head> 6줄 패치 git apply --check 통과(적용 0) · 12-26 11:05 확인 예약 카드 반영 · 48h 2·4·1호 잔여 병목 1줄",
-   "note": "12:23~12:28 KST. beat 12:23:34 auth=ok(A-90·A-93, 첫 실행 401 → 재실행 ok). ① 카드: 12-25 11:05 scheduled 2행 확인 완료(둘 다 Successful 14,850·14,596 ms)·스케줄 1개(Every 1 day) 유지·설정 변경 0·12-26 11:05 행 수 확인 예약 = scheduled-actions/🏢-통합본부-12-26-11시15분-rapidapi-점검(2026-12-26 11:15·flexible false·next_run 02:15Z). ② RapidAPI 지원 문의 영문 초안 1건(t347-rapidapi-dup-trigger-inquiry-draft-2026-12-25.md) — 12-22·24·25 3일 2행(4일 중 3일)·실행 ID 2개·질문 4개(플랫폼 이슈 여부·쿼터·Test 점수 중복 집계·조치), 실명/이메일/ID/키 플레이스홀더, 접수 경로 support.rapidapi.com, 발송 0. ③ serp-ctr 최종 문안 head 6줄 교체 패치 t347-serp-ctr-head.patch(2,838B·md5 c399bf29) — git apply --check exit 0·numstat 6/6 index.html·임시 사본 적용 시 6·7·12·13·22·23줄만 변경(</head> 이후 동일)·라이브 index.html md5 4e8463df 그대로, 적용 0. ④ 48h 준비 t347-48h-prep-2026-12-25.md — 2호(실기·GIF·게시 pa06)·4호(제출 승인+마켓 이미지 creator)·1호(12-23~12-30 판정 구간·wfperm) 잔여 병목 1줄씩. A-99(12:25)·A-100(12:28): Gmail 신규 1통(Klook 광고 12:00)·NAVER 신규 0 — 도킹3 심사·반려·정산·보안 변동 0. 결재 6건 blocked·공개 수정 0. 별도 의견(② 새 결재 0원): 이번 회차 상정 안 함, 12-26 11:05 또 2행이면 rq-doking3-rapidapi-support 상정 권고.",
-   "evidence": [
-    "https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/invoice-api/t347-rapidapi-dup-trigger-inquiry-draft-2026-12-25.md",
-    "https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/wonback/t347-serp-ctr-head.patch",
-    "https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/wonback/t347-serp-ctr-head-patch-2026-12-25.md",
-    "https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/t347-48h-prep-2026-12-25.md",
-    "drive:2026-12-25_도킹3_T-347_RapidAPI-중복트리거-문의초안_v1.md"
-   ]
   }
  ],
  "improve": [
@@ -437,6 +438,21 @@
    "at": "12-31 12:20",
    "path": "office/keyring/assets/invoice-api/rapidapi-schedule-single-2026-12-31.png",
    "bytes": 39215
+  },
+  {
+   "at": "01-01 12:20",
+   "path": "office/keyring/assets/wonback/t398-48h-2027-01-01.md",
+   "bytes": 9902
+  },
+  {
+   "at": "01-01 12:20",
+   "path": "office/keyring/assets/invoice-api/rapidapi-healthcheck-evidence-2027-01-01.md",
+   "bytes": 11460
+  },
+  {
+   "at": "01-01 12:20",
+   "path": "office/keyring/assets/invoice-api/rapidapi-test-recovery-tracker-2026-12-19.md",
+   "bytes": 66055
   }
  ],
  "ui": {

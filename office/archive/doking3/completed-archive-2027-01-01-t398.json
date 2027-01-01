@@ -1,0 +1,20 @@
+{
+ "schema": 1,
+ "kind": "completed-archive",
+ "id": "doking3",
+ "note": "카드 completed 상한(12건) 때문에 01-01 12:26 회차(T-398)에서 내린 기록(왼쪽 항목). 카드에서 지워도 근거는 남긴다.",
+ "items": [
+  {
+   "at": "12:28",
+   "title": "T-347 ①~④ — RapidAPI 중복 트리거 문의 영문 초안(발송 0·4일 중 3일 2행) · serp-ctr <head> 6줄 패치 git apply --check 통과(적용 0) · 12-26 11:05 확인 예약 카드 반영 · 48h 2·4·1호 잔여 병목 1줄",
+   "note": "12:23~12:28 KST. beat 12:23:34 auth=ok(A-90·A-93, 첫 실행 401 → 재실행 ok). ① 카드: 12-25 11:05 scheduled 2행 확인 완료(둘 다 Successful 14,850·14,596 ms)·스케줄 1개(Every 1 day) 유지·설정 변경 0·12-26 11:05 행 수 확인 예약 = scheduled-actions/🏢-통합본부-12-26-11시15분-rapidapi-점검(2026-12-26 11:15·flexible false·next_run 02:15Z). ② RapidAPI 지원 문의 영문 초안 1건(t347-rapidapi-dup-trigger-inquiry-draft-2026-12-25.md) — 12-22·24·25 3일 2행(4일 중 3일)·실행 ID 2개·질문 4개(플랫폼 이슈 여부·쿼터·Test 점수 중복 집계·조치), 실명/이메일/ID/키 플레이스홀더, 접수 경로 support.rapidapi.com, 발송 0. ③ serp-ctr 최종 문안 head 6줄 교체 패치 t347-serp-ctr-head.patch(2,838B·md5 c399bf29) — git apply --check exit 0·numstat 6/6 index.html·임시 사본 적용 시 6·7·12·13·22·23줄만 변경(</head> 이후 동일)·라이브 index.html md5 4e8463df 그대로, 적용 0. ④ 48h 준비 t347-48h-prep-2026-12-25.md — 2호(실기·GIF·게시 pa06)·4호(제출 승인+마켓 이미지 creator)·1호(12-23~12-30 판정 구간·wfperm) 잔여 병목 1줄씩. A-99(12:25)·A-100(12:28): Gmail 신규 1통(Klook 광고 12:00)·NAVER 신규 0 — 도킹3 심사·반려·정산·보안 변동 0. 결재 6건 blocked·공개 수정 0. 별도 의견(② 새 결재 0원): 이번 회차 상정 안 함, 12-26 11:05 또 2행이면 rq-doking3-rapidapi-support 상정 권고.",
+   "evidence": [
+    "https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/invoice-api/t347-rapidapi-dup-trigger-inquiry-draft-2026-12-25.md",
+    "https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/wonback/t347-serp-ctr-head.patch",
+    "https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/wonback/t347-serp-ctr-head-patch-2026-12-25.md",
+    "https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/t347-48h-prep-2026-12-25.md",
+    "drive:2026-12-25_도킹3_T-347_RapidAPI-중복트리거-문의초안_v1.md"
+   ]
+  }
+ ]
+}
