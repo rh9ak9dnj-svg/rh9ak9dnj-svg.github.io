@@ -55,21 +55,50 @@ def _walk_strings(obj, path="$"):
             yield from _walk_strings(v, "%s[%d]" % (path, i))
 
 
+YEARLESS_ROLLBACK = timedelta(days=180)  # 연도 없는 MM-DD 가 올해로 읽어 이보다 미래면 작년 기록
+
+
+def _parse_yearless(s, fmt, now):
+    """연도 없는 'MM-DD [HH:MM]' → 올해로 읽되, 6개월 넘게 미래면 작년 기록으로 본다.
+
+    2027-01-01 연도 경계: '12-31 18:50' 을 올해(2027)로 읽으면 2026년 기록이
+    '미래 시각'으로 차단됐다. 6개월 안쪽의 미래는 올해로 그대로 두어 미래 시각 차단
+    (10분 초과)은 계속 동작한다. 연도가 있는 YYYY-MM-DD 형식에는 쓰지 않는다.
+    """
+    try:
+        dt = datetime.strptime(s, fmt)
+    except ValueError:
+        return None
+    try:
+        cur = dt.replace(year=now.year, tzinfo=KST)
+    except ValueError:  # 02-29 처럼 올해에 없는 날짜
+        cur = None
+    if cur is not None and cur <= now + YEARLESS_ROLLBACK:
+        return cur
+    try:
+        return dt.replace(year=now.year - 1, tzinfo=KST)
+    except ValueError:
+        return cur
+
+
 def parse_at(s):
     """'12-09 11:11' / ISO 문자열 → aware datetime (KST). 실패하면 None."""
     if not isinstance(s, str) or not s.strip():
         return None
     s = s.strip()
+    now = datetime.now(KST)
     for fmt in ("%Y-%m-%dT%H:%M:%S%z", "%Y-%m-%dT%H:%M:%S", "%m-%d %H:%M", "%Y-%m-%d %H:%M", "%m-%d"):
-        try:
-            dt = datetime.strptime(s, fmt)
-            if dt.tzinfo is None:
-                if fmt.startswith("%m-%d"):
-                    dt = dt.replace(year=datetime.now(KST).year)
-                dt = dt.replace(tzinfo=KST)
+        if fmt.startswith("%m-%d"):
+            dt = _parse_yearless(s, fmt, now)
+        else:
+            try:
+                dt = datetime.strptime(s, fmt)
+                if dt.tzinfo is None:
+                    dt = dt.replace(tzinfo=KST)
+            except ValueError:
+                dt = None
+        if dt is not None:
             return dt
-        except ValueError:
-            continue
     return None
 
 
