@@ -11,8 +11,8 @@
   "auth": "ok"
  },
  "ack": {
-  "round": "R-2027-01-02-1000",
-  "at": "11:23",
+  "round": "R-2027-01-02-1600",
+  "at": "12:28",
   "items": {
    "A-90": "done",
    "Q-01": "blocked",
@@ -23,7 +23,7 @@
    "Q-06": "blocked",
    "Q-07": "blocked",
    "Q-08": "blocked",
-   "T-406": "done"
+   "T-410": "done"
   },
   "blockedBy": {
    "Q-01": "rq-doking3-creator 대표님 결재 대기(D+19)",
@@ -33,9 +33,9 @@
    "Q-05": "rq-doking3-guide-boost 대표님 결재 대기(decisions 없음 — D+9·공개 수정 0)",
    "Q-06": "rq-doking3-serp-ctr 대표님 결재 대기(D+7·최종 문안 확정·공개 수정 0)",
    "Q-07": "rq-doking3-wonback-edge 대표님 결재 대기(D+5·패치 4개 ready·apply --check 4/4·적용 0·신규 0·공개 수정 0)",
-   "Q-08": "rq-doking3-rapidapi-support 대표님 결재 대기(D-DAY 01-02 경과·결정 0·발송 0·01-02 1행으로 2행 중복 끝·보류·유지 권고·1쪽 9,844B)"
+   "Q-08": "rq-doking3-rapidapi-support 대표님 결재 대기(D-DAY 01-02 경과·결정 0·발송 0·01-02 1행으로 2행 중복 끝·보류·유지 권고·1쪽 9,844B·종결은 18:30 검수 판단)"
   },
-  "note": "11:16:12 beat(R-2027-01-02-1000 auth=ok gh api user 확인) ~ 11:23 ack. T-406 ② 마감(①과 ③은 10:15 회차 완료). ② 01-02 11:05 RapidAPI scheduled = 1행 Successful 14,129 ms — 1차 502 no-deploy 587 ms → 2차 200 13,540 ms, 실행 ID testexecution_1b3d6ae4-882e-4dbf-a9f9-edb10acb651f, date 02:05:14→02:05:27 GMT. 3일 연속 2행(12-30~01-01) 끝, 최근 12일 2행 6일/1행 6일, 스케줄 1개 Every 1 day 변경 0. Hub Health SUCCESS 2027. 1. 2. 오전 11:05:27. 공개 Test 86%(18/21, 88→86, §18-5 「1행 성공」 적중)·Latency 1407 ms(562→)·SL 100%·Popularity 8.8·평점 0. Studio Analytics 12-02~01-02 32 Successful·17 Failed·49 Total = 로그 49행 일치. t379-rolling14-verify.py 49행·관측 20/20 적중·exit 0·100% 도달일 01-13[추정]·01-03 시나리오 1행성공 86%/2행모두성공 86%/1성공1실패 82%/1행실패 81%/2행모두실패 77%. 직접 GET /health 11:16:20 200 0.247 s(웜·uvicorn). tracker §19(73,903B)·evidence 2027-01-02 md(11,050B)+캡처 7장·1쪽 §7 1줄 갱신(9,844B md5 286b0bde). delivered 20/20(오래된 8건 archive)·completed 12/12(T-406 done·가장 오래된 1건 archive). Q-01~Q-08 blocked 유지·decisions 3행 그대로(마지막 d-1219-003)·공개 수정 0·메일 10:15 이후 신규 0(Gmail 0·NAVER INBOX 0·Junk 0)·AI-POT 1급 발표 0. check_agent ✓·check_all 실패 0."
+  "note": "12:23:55 beat(R-2027-01-02-1600 auth=ok gh api user 확인) ~ 12:28 ack. ① GitHub classic PAT keyring2-office-1209 사용 여부: scheduled-actions/ 36액션 137파일·office/agents/doking3.json·office/keyring/assets/invoice-api·wonback·로컬 클론 projects/snapcode-studio·global-invoice-api·framer-plugin(framer-layout-qa)·figma-i18n-qa 읽기 전용 grep → keyring2-office-1209·keyring1-office-1208·github_pat_·ghp_ 참조 0건(매칭은 도킹1 검수록·도킹4 kdp 문서·inbox 지시문뿐). 환경 GH_TOKEN 47자 비-PAT(api.github.com/user 401) · git/gh는 Pickle GitHub App 자격증명(credential helper) 경유 → classic PAT 미사용 확인 · 토큰 원문 기록 0. ② Q-08(rq-doking3-rapidapi-support, due 01-02 D-DAY) 경과: office/decisions/doking3.jsonl 3행 그대로(d-1214-001·d-1218-002·d-1219-003) 신규 0 → 발송 0·blocked 유지·requests 8/8, 마감 경과 종결 여부는 18:30 검수 판단(대표님 승인 아님). 01-02 11:05 실측(1행 Successful 14,129 ms·3일 연속 2행 끝·Test 86% 18/21·Latency 562→1407 ms)은 tracker §19(73,903B md5 3a11be96)·1쪽 t402-q08(9,844B md5 286b0bde) 반영 그대로, delivered 20/20 stat 실물 바이트 20/20 일치. ③ 01-03 11:43 48h 준비: meta.json next_run_at 2027-01-03T02:43:54.737886Z(=01-03 11:43:54 KST·직전 01-01 02:43:54Z·check_fail 0) 확인, 메모 office/keyring/assets/t410-48h-prep-2027-01-02.md(3,402B) — 3호 OpenAPI 5XX 패치 7,129B md5 2c3461a6 승인 대기·공개 수정 0·pytest 335 그대로, 01-03 11:05 시나리오 86/86/82/81/77%·Latency 1407ms 추이 확인 예정. ④ completed T-410 등재·가장 오래된 1건(12-28 48h) → completed-archive-2027-01-02-t410.json 이관 12/12, delivered 변경 0 20/20. A-100 메일: Gmail 최신 01-02 07:22 GitHub PAT 만료 예고(기반영·이후 신규 0)·NAVER INBOX 최신 02:42 쿠팡(신규 0)·Junk 12:06 G마켓 광고 1통 — 심사·반려·정산·보안 변동 0. Q-01~Q-08 blocked·공개 수정 0. check_agent ✓·check_all 실패 0·경고 2. 작업 커밋 28a7f5e 뒤 별도 ack 커밋."
  },
  "mood": "01-02 16:00 T-410 마감: ① classic PAT keyring2-office-1209 도킹3 미사용 확인(참조 0·GH_TOKEN 401·원문 0). ② Q-08 D-DAY 경과 decisions 신규 0 → 발송 0·blocked(18:30 검수 판단). ③ 01-03 11:43 48h 준비(next_run 02:43:54Z·5XX 패치 7,129B 승인 대기·pytest 335·시나리오 86/86/82/81/77%·Latency 1407ms). delivered 20/20·completed 12/12.",
  "current": [
