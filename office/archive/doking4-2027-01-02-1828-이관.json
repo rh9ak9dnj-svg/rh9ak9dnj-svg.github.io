@@ -1,0 +1,20 @@
+{
+ "schema": 1,
+ "kind": "agent-archive",
+ "agent": "doking4",
+ "movedAt": "2027-01-02T18:28:00+09:00",
+ "note": "01-02 18:05 정기 48h(T-411①) 회차 갱신 때 completed 상한(12)을 넘은 가장 오래된 1건을 원문 그대로 옮겨 두었다. completed 1건. 화면은 읽지 않는다.",
+ "completed": [
+  {
+   "at": "2026-12-29 10:08",
+   "title": "12-29 T-376 — 결재 8건 승인 0 확인 · 3호 B0HTZ9P3NM 브레드크럼 재실측(미반영 207h39m/279h42m·A-98 PASS 100%) · Etsy A-97 10일째 갱신 · OGQ 12-30 예약·18:05 48h 사전 점검",
+   "note": "① 결재 8건(pa07·pa29~pa35) 전부 승인 대기 — data.json pendingApprovals·decisions 최신 12-19·chat 사용자 입력 0(12-28~29) → 승인 0, KDP 저장·발송 0, pa35 D안 `maze workbook for kids ages 4-7`(31자) 권고 유지. ② 3호 B0HTZ9P3NM 공개 상세 1회 로드(example.com 정상→10:02:58·checkpoint 0): 브레드크럼 `… › Crafts & Hobbies › Papercrafts` 한 줄 — 3번째 카테고리 `Activity Books › General` 미반영 207h39m(재제출 12-20 18:23 후)·279h42m(최초 12-17 18:20 후)·$9.99·104쪽·리뷰 0·BSR 행 없음·A+ From the Publisher(모듈+Inside the book 표+5권 비교표)·Read sample. A-98 헤더 x1588~1714 y10~50 마스킹 → check_amazon_header_masked.py PASS 100.00%(5040/5040·exit 0)·read_file 육안 확인. pa33 ask·ack Q-06 12-29 실측으로 갱신. ③ Etsy 10일째 0 진전 — A-97 카드 선택지(폐기/보류/직접 처리) 대기·포토몬 컷 7,900원 결제 대기(결제 0) current 1줄 갱신. ④ OGQ 12-30 10:00 예약 유지(meta next_run 2026-12-30 10:02 KST·재접속 0)·18:05 48h 사전 점검(meta next_run 18:04:57 KST) notes.md 1줄. ⑤ A-100: 12-28 12:16 이후 Gmail 신규 9통·NAVER 10통 전부 비플랫폼·플랫폼 0·CF 스레드 4통·초안 DRAFT·발송 0. 보고서 15,282B md5 fec5739e·Drive 1Rf0poNg5SKR2hZq1AQ6Zu_BtHZvBblmZ·증거 6건 Drive 1Duh25… md5 6/6·재다운 6/6 일치. KDP 저장·Publish·발송·결제 0·data.json 미수정·check_agent 경고 0·check_data PII 0.",
+   "evidence": [
+    "drive:1Rf0poNg5SKR2hZq1AQ6Zu_BtHZvBblmZ",
+    "drive:1Duh25gBNxOqDFrwutuOlHFSqs39RL2lu",
+    "drive:1vglBopWxLdq2Z5Fn2mvMiYkgR8P2BX41",
+    "data:office/keyring/assets/kdp/KDP_12-29_T376_결재확인_3호재실측_Etsy_2026-12-29.md"
+   ]
+  }
+ ]
+}

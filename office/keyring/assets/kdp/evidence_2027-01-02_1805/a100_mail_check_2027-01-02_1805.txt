@@ -1,0 +1,37 @@
+A-100 메일 확인 기록 — 2027-01-02 18:14~18:16 KST (도킹4 · 01-02 18:05 48h 회차 · A-100)
+기준: 2027-01-02 12:30 KST(직전 A-100 확인 끝 · T-411 ②~④) 이후 신규 플랫폼 회신 확인. 읽기 전용(발송 0).
+
+방법 (모두 --readonly):
+  gog --readonly gmail messages search "newer_than:1d" --max 25 → 5통 (전부 12:30 이전 수신)
+  gog --readonly gmail messages search "after:2027/01/02 (amazon OR kdp OR kindle OR creativefabrica OR etsy OR ogq OR photomon OR payoneer OR rapidapi OR adsense OR stripe)" → 0통
+  gog --readonly gmail messages search "after:2027/01/02 (Doking Press OR KDP OR Kindle Direct Publishing OR Etsy OR Craft)" → 0통
+  gog --readonly gmail thread get 1a2729aa20b718ee --sanitize-content → 4통 (SENT 1 · INBOX 2 · DRAFT 1) · 새 답장 0
+  gog --readonly gmail drafts get r4676240120882769205 → draft id r4676240120882769205 · message 1a297e2580b858b4 · labelIds ["DRAFT"]
+  naver-mail search --folder INBOX --since 2027-01-02 --limit 50 → 3통 (전부 12:30 이전 수신 · 비플랫폼)
+  naver-mail search --folder INBOX --since 2026-12-01 --subject etsy --limit 10 → 0통
+  naver-mail search --folder INBOX --since 2026-12-01 --subject kdp --limit 10 → 0통
+  naver-mail search --folder Junk --since 2027-01-01 --limit 20 → 3통 (전부 광고·비플랫폼)
+
+결과: 01-02 12:30 이후 **신규 플랫폼 회신 0통**. CF #1857105 답장 0 · 초안 r4676240120882769205 **DRAFT 유지·발송 0**. Etsy 변동 0. 발신 주소·계정 식별자·수신자 실명 미기재(A-98).
+
+Gmail newer_than:1d 5통 (전부 12:30 이전 · 전부 비플랫폼):
+| # | 시각(KST) | 발신 표시 | 제목 | 분류 |
+| --- | --- | --- | --- | --- |
+| 1 | 01-02 07:22 | GitHub | [GitHub] Your personal access token (classic) is about to expire | 비플랫폼(연결 서비스 알림) |
+| 2 | 01-02 07:00 | Trip.com | 🎉 New Year, New Travel Deals | 비플랫폼(프로모션) |
+| 3 | 01-02 04:02 | Amazon.com | Your go-to brands are on Amazon | 비플랫폼(프로모션 · store-news) |
+| 4 | 01-02 00:24 | OLIVE YOUNG GLOBAL | [Important] Global Mall Account Transfer … | 비플랫폼(안내) |
+| 5 | 01-01 21:29 | ChatGPT | ChatGPT에서 함께 더 효율적으로 일하세요 | 비플랫폼(프로모션) |
+
+- 12-31 18:15 A-100 확인 이후~01-02 12:30 사이 신규는 위 5통뿐(전부 비플랫폼) — Amazon.com 1통은 store-news 프로모션으로 KDP/플랫폼 회신 아님.
+- Gmail `after:2027/01/02` 플랫폼 필터 0통 · Doking Press/KDP/Etsy/Craft 필터 0통.
+- CF 스레드 1a2729aa20b718ee **4통 그대로** — SENT 1 · 수신 2 · DRAFT 1, 새 답장 **0** (마지막 지원팀 회신 12-18 13:11 KST).
+- CF 초안 r4676240120882769205 **DRAFT 유지 · 발송 0** (message id 1a297e2580b858b4 · labelIds ["DRAFT"]).
+
+NAVER: INBOX 2027-01-01~02 3통 — 전부 비플랫폼·12:30 이전.
+- 01-01 15:01 스타벅스(약관 안내) · 01-02 02:42 쿠팡(주문 내역 안내) · 01-01 21:27 Netflix(콘텐츠 공개 안내).
+- Junk 3통(01-02 12:06 G마켓 광고 · 07:26 교보문고 광고 · 01-01 11:57 옥션 광고) — 전부 광고.
+- NAVER `etsy` 0통 · `kdp` 0통.
+
+- OGQ 1호 반려 메일(uid 68515 · 12-29 20:00:22 KST)은 12-30 10:00 회차 기처리(카드 대기·수정·삭제·발송 0) 그대로 — OGQ 브라우저 재접속 0 · **24일째**.
+- Etsy 샵 개설 변동 0 — 12-19 18:10 이후 **14일째** 새 메일 0.

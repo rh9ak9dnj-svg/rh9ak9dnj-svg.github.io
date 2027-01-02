@@ -1,0 +1,112 @@
+== validators 2027-01-02 18:10~ KST (read-only)
+-- kakuro unittest
+----------------------------------------------------------------------
+Ran 31 tests in 1.087s
+
+OK
+-- scissor unittest
+----------------------------------------------------------------------
+Ran 64 tests in 2.580s
+
+OK
+-- pipeline unittest (1호)
+----------------------------------------------------------------------
+Ran 45 tests in 26.061s
+
+OK
+
+-- aplus_band_check
+| 파일 | 크기 | 내용 x_max | x 최대 | y 최대 | 판정 (한계 60% 대비) |
+| --- | --- | --- | --- | --- | --- |
+| `work/aplus_13/b1_03_band_1940x600.png` | 1940×600 | 1107 | **57.1%** | 93.7% | ✅ PASS (-57 px) |
+| `work/aplus_13/b1_03_band_preview_970x300.png` | 970×300 | 554 | **57.1%** | 94.0% | ✅ PASS (-28 px) |
+| `work/aplus_13/b3_03_band_1940x600.png` | 1940×600 | 1124 | **57.9%** | 96.3% | ✅ PASS (-40 px) |
+| `work/aplus_13/b3_03_band_preview_970x300.png` | 970×300 | 562 | **57.9%** | 96.3% | ✅ PASS (-20 px) |
+| `cut-and-paste/work/aplus_2/03_band_1940x600.png` | 1940×600 | 726 | **37.4%** | 93.2% | ✅ PASS (-438 px) |
+| `cut-and-paste/work/aplus_2/03_band_cutpaste_1940x600.png` | 1940×600 | 726 | **37.4%** | 93.2% | ✅ PASS (-438 px) |
+| `cut-solve-mazes/work/aplus_5/05_03_band_1940x600.png` | 1940×600 | 1124 | **57.9%** | 91.5% | ✅ PASS (-40 px) |
+| `cut-solve-mazes/work/aplus_5/05_03_band_preview_970x300.png` | 970×300 | 563 | **58.0%** | 91.7% | ✅ PASS (-19 px) |
+| `kakuro/work/aplus_v5/03_band_1940x600.png` | 1940×600 | 1106 | **57.0%** | 93.3% | ✅ PASS (-58 px) |
+| `kakuro/work/aplus_v5/03_band_preview_970x300.png` | 970×300 | 553 | **57.0%** | 93.3% | ✅ PASS (-29 px) |
+
+총 10개 · 통과 10 · 위반 0 · 한계 60.0%
+보관본 4개는 기본 제외(측정 대상 아님) — 필요하면 --include-archive
+  exit=0
+-- aplus_chart_spec --check
+OK
+  exit=0
+-- backmatter_check
+[PASS] interior.pdf           122쪽 · 리뷰 요청 쪽 없음     · —
+[PASS] interior.pdf           104쪽 · 리뷰 요청 쪽 104    · If your child enjoyed this book, a short review helps other · ⚠ 혼재(T-240 추가 권고)
+[PASS] interior.pdf           106쪽 · 리뷰 요청 쪽 106    · If your child enjoyed this book, a short review helps other · ⚠ 혼재(T-240 추가 권고)
+[PASS] interior.pdf           106쪽 · 리뷰 요청 쪽 106    · If your child enjoyed this book, a short review helps other · ⚠ 혼재(T-240 추가 권고)
+[PASS] interior.pdf           146쪽 · 리뷰 요청 쪽 없음     · —
+[PASS] interior_review_note_sample.pdf 123쪽 · 리뷰 요청 쪽 123    · If this book gave you a good hour or two, an honest review on Amazon helps other
+[PASS] interior_review_note_sample.pdf 105쪽 · 리뷰 요청 쪽 105    · If your child enjoyed this book, an honest review on Amazon helps other
+[PASS] interior_review_note_sample.pdf 107쪽 · 리뷰 요청 쪽 107    · If your child enjoyed this book, an honest review on Amazon helps other
+[PASS] interior_review_note_sample.pdf 107쪽 · 리뷰 요청 쪽 107    · If your child enjoyed this book, an honest review on Amazon helps other
+[PASS] interior_review_note_sample.pdf 147쪽 · 리뷰 요청 쪽 147    · If this book gave you a good hour or two, an honest review on Amazon
+
+총 10권 · 통과 10 · 위반 0 · 혼재 경고 3
+  exit=0
+-- kakuro validate
+  "problems": [],
+  "notes": {
+   "cover_actual_size_label": true,
+   "min_type_pt": 10.5,
+   "min_type_at": "p2:Copyright © ",
+   "example_min_black_pt": 12.0,
+   "grid_width_in": 7.2,
+   "cover_actual_sample_cells": 5,
+   "back_band_left_pt": 0.0
+  }
+ }
+}
+  exit=0
+-- scissor validate
+/workspace/kdp-project/scissor-skills/build/validation.md
+OK
+ ~ SPINE: 7.9pt meets the KDP 7pt rule but is under the ~9pt needed once a 0.5 mm wrap shift is allowed for -> spine left without text on purpose
+  exit=0
+-- cutpaste validate
+/workspace/kdp-project/cut-and-paste/build/validation.md
+OK
+  exit=0
+-- mazes validate
+/workspace/kdp-project/cut-solve-mazes/build/validation.md
+OK
+  exit=0
+-- kakuro validate detail
+Traceback (most recent call last):
+  File "<stdin>", line 2, in <module>
+FileNotFoundError: [Errno 2] No such file or directory: 'build/validation.json'
+-- reprint_meta_check
+  exit=0
+   [PASS] C10 키워드 7칸·≤50자·중복/자매 0            7칸 · 최장 31자
+   [PASS] C10b 키워드가 제목·부제 밖 새 검색 축            7칸 모두 제목·부제에 없는 새 낱말 포함
+   [PASS] C11 ISBN                           ASSIGN_AT_D1_KDP_FREE_ISBN — D+1 KDP 무료 ISBN 발급 예약(새 번호 기록)
+
+== 현행 라이브 5권 점검
+   1호 워드서치                제목+부제  84자 · 키워드 7칸(최장 34자)
+   3호 가위놀이 (Book #1)      제목+부제 150자 · 키워드 7칸(최장 35자) · ⚠ 단면 책인데 제목·부제에 one-sided 표기 없음
+   2권 컷&페이스트 (Book #2)    제목+부제 179자 · 키워드 7칸(최장 38자)
+   7호 미로 (Book #3)        제목+부제 171자 · 키워드 7칸(최장 31자) · ⚠ one-sided 키워드(카드 앞뒤 인쇄 책): ['one sided activity pages']
+   4호 카쿠로                 제목+부제  91자 · 키워드 7칸(최장 34자)
+
+총 후보 6건 · 통과 6 · 위반 0
+-- reprint failcase
+  exit=2
+   4호 카쿠로                 제목+부제  91자 · 키워드 7칸(최장 34자)
+
+총 후보 4건 · 통과 2 · 위반 2
+-- etsy verify
+[PASS] 리스팅 ZIP = 최종본 보유 이미지         9항목 · 첫 항목 00-hero-labeled.jpg
+[참고] 리스팅 이미지 ZIP                  etsy-listing-images-24.zip · 3245097 B · md5 3e4ed732 · 9항목
+→ 통과 (23개 검사 중 0개 위반)
+
+총 2장 · 검사 46개 · 위반 0개
+  exit=0
+-- kakuro validate detail
+  interior·cover·overlap·claims = {'interior': True, 'cover': True, 'overlap': True, 'claims': True} · problems 0
+-- reprint failcase counts
+  exit 2 · FAIL 14건 (후보 4건 중 2건 위반)

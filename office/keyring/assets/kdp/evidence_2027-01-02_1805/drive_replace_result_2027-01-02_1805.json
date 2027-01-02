@@ -1,0 +1,116 @@
+{
+ "round": "R-2027-01-02-1600",
+ "task": "T-411",
+ "at": "2027-01-02T18:22+09:00 (md5·재다운 확인)",
+ "note": "T-411 ① 01-02 18:05 48h 회차 — pa33 초안·우선순위표·체크리스트·시뮬레이션 Drive 교체(ID 유지), 보고서 검수함 업로드, 증거 폴더 업로드·재다운 md5 일치. 보고서·증거에 실제 표시 이름·토큰 원문 미기재.",
+ "replaced": [
+  {
+   "path": "KDP_3호_카테고리_고객지원_문의초안_2026-12-24.md",
+   "id": "1VI2A8MAsSXcNdicW7BXBLAQdUu2Xd4mD",
+   "before": {
+    "size": 19470,
+    "md5": "3263f7b6e3ec5aaacd73cbc379fee75f"
+   },
+   "after": {
+    "size": 21071,
+    "md5": "ef33e015ed3ea2cb675c0e38f50f1db5",
+    "drive_md5": "ef33e015ed3ea2cb675c0e38f50f1db5",
+    "drive_size": "21071"
+   },
+   "redownload": {
+    "path": "tmp/verify_2027-01-02_1805/pa33.md",
+    "size": 21071,
+    "md5": "ef33e015ed3ea2cb675c0e38f50f1db5"
+   },
+   "match": true
+  },
+  {
+   "path": "KDP_결재8건_우선순위표_2026-12-30.md",
+   "id": "1YQWA7K1CQLwDCFSXGvIclvht_KSaA1Ls",
+   "before": {
+    "size": 17769,
+    "md5": "4045ccb139be3844d04d71834031854e"
+   },
+   "after": {
+    "size": 19658,
+    "md5": "14d709336aba679646c8bc8685d60d11",
+    "drive_md5": "14d709336aba679646c8bc8685d60d11",
+    "drive_size": "19658"
+   },
+   "redownload": {
+    "path": "tmp/verify_2027-01-02_1805/priority.md",
+    "size": 19658,
+    "md5": "14d709336aba679646c8bc8685d60d11"
+   },
+   "match": true
+  },
+  {
+   "path": "KDP_3호_A안_새판_재출간_체크리스트_2026-12-25.md",
+   "id": "1zMSf41qHFD5WryF9Y6MQ6MhDOb6Xwqbs",
+   "before": {
+    "size": 38147,
+    "md5": "84b804f1"
+   },
+   "after": {
+    "size": 41062,
+    "md5": "57a69a7d965919df091647fe46ffd371",
+    "drive_md5": "57a69a7d965919df091647fe46ffd371",
+    "drive_size": "41062"
+   },
+   "redownload": {
+    "path": "tmp/verify_2027-01-02_1805/checklist.md",
+    "size": 41062,
+    "md5": "57a69a7d965919df091647fe46ffd371"
+   },
+   "match": true
+  },
+  {
+   "path": "KDP_3호_7호_개정안_메타데이터_시뮬레이션_2026-12-25.md",
+   "id": "1lBo7jZzXPRESDGhwWCwAJyG1JErWAYSV",
+   "before": {
+    "size": 25758,
+    "md5": "d015edcd"
+   },
+   "after": {
+    "size": 27997,
+    "md5": "ef7be22ccd5c6dd08a6a8b5f114926fe",
+    "drive_md5": "ef7be22ccd5c6dd08a6a8b5f114926fe",
+    "drive_size": "27997"
+   },
+   "redownload": {
+    "path": "tmp/verify_2027-01-02_1805/sim.md",
+    "size": 27997,
+    "md5": "ef7be22ccd5c6dd08a6a8b5f114926fe"
+   },
+   "match": true
+  }
+ ],
+ "report": {
+  "path": "office/keyring/assets/kdp/2027-01-02_48h_품질업데이트_도킹4.md",
+  "id": "1uaIGJaGlsUJnBqnSa7sZUd85SFGxEbWo",
+  "size": 16154,
+  "md5": "dbd4ff153d04b1f718181093d691ad6b",
+  "drive_md5": "dbd4ff153d04b1f718181093d691ad6b",
+  "redownload": {
+   "path": "tmp/verify_2027-01-02_1805/report.md",
+   "size": 16154,
+   "md5": "dbd4ff153d04b1f718181093d691ad6b"
+  },
+  "match": true,
+  "note": "보고서 증거 건수 표기 정정(17→18건, drive_replace_result 포함) 후 --replace 재업로드·재다운 md5 일치."
+ },
+ "evidence_folder": {
+  "name": "evidence_2027-01-02_1805",
+  "id": "161bC6ln-tM0aohzQy6dHJ30_UMb88o5A",
+  "parent": "1lVrnofEJZMHkfq6K2ziEscEbbgjdHege",
+  "files": 18,
+  "md5_checked": 18,
+  "md5_mismatch": [],
+  "download_verify": {
+   "checked": 18,
+   "mismatch": []
+  },
+  "duplicate_folder": 0,
+  "note": "첫 업로드 뒤 drive_upload_verify가 검수함 200건 초과로 기존 폴더를 찾지 못해 같은 이름 폴더 1Q6ZgIax…를 새로 만들었음 → JSON 1건을 기존 폴더 161bC6ln…로 move, 새 폴더는 trashed(중복 0 확인 · 검수함 221건 전수 ls에서 evidence_2027-01-02_1805 폴더 1개)."
+ }
+}
