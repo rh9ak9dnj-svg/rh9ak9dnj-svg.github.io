@@ -74,14 +74,17 @@
   {
    "at": "01-02 10:0x",
    "title": "도킹1 01-02 2일 주기 퀄리티 업데이트 — 티스토리 806링크 재실측(404 162 변동 0) · 2027 연도 전환 수정팩 6편 · 01-04 스레드 후보(성에제거제·카드 169,013B) · 리틀리 375px(링크 20·alt 22/22 빈 값·load 3.24초) · 네이버 공개 진단 · mailfeed 11건",
-   "note": "① 티스토리 09:32~09:49 전수 재크롤: 사이트맵 48(글 39)·목록 8페이지 39=사이트맵·링크 806 = 200 644 + 404 162(고아 태그 161 + slug 1) — 12-31과 변동 0. 2027-01-01 기준 '2026년' 제목 4편·마감 지난 안내 2편(에너지바우처·근로장려금) → 2027 연도 전환 수정팩(기초연금 2027: 1~3월 349,700 동결·4월 3구간 차등은 12-31 본회의 계류(의안 2224166)·확정 2건 1/21·4/21·선정기준액 고시 전 / 부모급여·아동수당 2027: 7/1 아동기본수당·아이맞이지원금·1/1 이후 출생아 소급·아동수당 10세 미만·의안 2224172 계류) qa-0102. 편집 0. ② 01-04 15:00 후보: 월요일 -7℃·눈 51% 차 앞유리 성에 — nimin 성에제거제 500ml 9,900원(9%·리뷰 310·로켓배송·로우차트 1/2), 카드 1080×1350 169,013B OVER 0(출처 26→30px), 본문 237자·§8 2줄 답글, 19h 판정 전이라 변수 표만. ③ 리틀리 375px 09:31: 링크 20(쿠팡 18 302 lptag OK·채널 2 200)·문서 2,487px·첫 카드 y=379·가로 0·썸네일 ≤50KB·alt 22/22 빈 값·load 3.24~3.41초(payple 1.67s·gpay 1.23s가 느린 리소스 2·3위). ④ 네이버 공개: 오늘 10·전체 2,647·이웃 40·글 23 — 2022년 글 3편 공개·최신 글 내부링크 0·태그 0. ⑤ mailfeed 01-02 09:45 11건(신규 2: GitHub classic PAT keyring2-office-1209 ≈01-08·OLIVE YOUNG GLOBAL 약관 02-01 PT). ⑥ office: sync_dday 8건·data/summary 동기화·check_all 실패 0·check_data PII 0·Drive 검수함 업로드.",
+   "note": "① 티스토리 09:32~09:49 전수 재크롤: 사이트맵 48(글 39)·목록 8페이지 39=사이트맵·링크 806 = 200 644 + 404 162(고아 태그 161 + slug 1) — 12-31과 변동 0. 2027-01-01 기준 '2026년' 제목 4편·마감 지난 안내 2편(에너지바우처·근로장려금) → 2027 연도 전환 수정팩(기초연금 2027: 1~3월 349,700 동결·4월 3구간 차등은 12-31 본회의 계류(의안 2224166)·확정 2건 1/21·4/21·선정기준액 고시 전 / 부모급여·아동수당 2027: 7/1 아동기본수당·아이맞이지원금·1/1 이후 출생아 소급·아동수당 10세 미만·의안 2224172 계류) qa-0102. 편집 0. ② 01-04 15:00 후보: 월요일 -7℃·눈 51% 차 앞유리 성에 — nimin 성에제거제 500ml 9,900원(9%·리뷰 310·로켓배송·로우차트 1/2), 카드 1080×1350 169,013B OVER 0(출처 26→30px), 본문 237자·§8 2줄 답글, 19h 판정 전이라 변수 표만. ③ 리틀리 375px 09:31: 링크 20(쿠팡 18 302 lptag OK·채널 2 200)·문서 2,487px·첫 카드 y=379·가로 0·썸네일 ≤50KB·alt 22/22 빈 값·load 3.24~3.41초(payple 1.67s·gpay 1.23s가 느린 리소스 2·3위). ④ 네이버 공개: 오늘 10·전체 2,647·이웃 40·글 23 — 2022년 글 3편 공개·최신 글 내부링크 0·태그 0. ⑤ mailfeed 01-02 09:45 11건(신규 2: GitHub classic PAT keyring2-office-1209 ≈01-08·OLIVE YOUNG GLOBAL 약관 02-01 PT). ⑥ office: sync_dday 8건·data/summary 동기화·check_all 실패 0·check_data PII 0·Drive 검수함 업로드: 보고서 9,433B 1wAObBCw… · 수정팩 19,585B 1Kr5bdAa… · 0104 후보 7,183B 150uhl9_….",
    "evidence": [
     "data:office/keyring/assets/qa-0102/report-0102.md",
     "data:office/keyring/assets/qa-0102/tistory-2027-fix-pack-0102.md",
     "data:office/keyring/assets/qa-0102/tistory-link-check-0102.json",
     "data:office/keyring/assets/qa-0102/littly-0102-improvement.md",
     "data:work/threads/0104-post/candidate-2027-01-04-1500.md",
-    "data:office/keyring/assets/qa-0102/01-windshield-frost-card.png"
+    "data:office/keyring/assets/qa-0102/01-windshield-frost-card.png",
+    "drive:1wAObBCwfhOo6Nny82sTyohKIQSb_uuVt",
+    "drive:1Kr5bdAa2H2Kgt5IQr0ghpOvGysJLwxlV",
+    "drive:150uhl9_oqRaPShXhu1YoY-m6Phq7ANYy"
    ]
   },
   {
