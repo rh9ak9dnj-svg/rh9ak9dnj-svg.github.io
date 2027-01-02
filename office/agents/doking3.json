@@ -6,7 +6,7 @@
  "role": "글로벌 개발 툴 — 1순위 피그마 다국어 검수 · 2순위 프레이머 유료 플러그인",
  "color": "#e8b02a",
  "beat": {
-  "at": "2027-01-02T10:06:44+09:00",
+  "at": "2027-01-02T11:16:12+09:00",
   "round": "R-2027-01-02-1000",
   "auth": "ok"
  },
@@ -37,7 +37,7 @@
   },
   "note": "10:06:44 beat(R-2027-01-02-1000 auth=ok gh api user 확인) ~ 10:15 ack. ① T-406① Q-08(rq-doking3-rapidapi-support·due 01-02 D-DAY): office/decisions/doking3.jsonl 3행 그대로(마지막 d-1219-003) 신규 0 → blocked·발송 0·스케줄/리스팅 수정 0. D-DAY 판단 1줄 = 보류·유지 권고(요청 내리지 않음) — 12-30·12-31·01-01 3일 연속 2행(최근 11일 중 6일 2행) 재발 중, 오늘 11:05 실행 2행 여부는 11:15 실측 후 반영. 1쪽 요약 t402-q08-rapidapi-support-1page-2027-01-01.md §7 D-DAY 갱신(8,173→9,182B·md5 162494f6)·requests 8/8 유지·note 1줄 추가. ② 11:05 RapidAPI scheduled 실측+tracker §19+T-406 done 은 11:15 별도 예약 몫(오늘 미실행). ③ 개선 1건 = 3호 Invoice Core API OpenAPI 오류 계약 5XX 누락(저장소·라이브 /openapi.json 7/7 오퍼레이션 4XX만·5XX 0, README §4·ErrorEnvelope 는 4xx/5xx 봉투 약속·INTERNAL 500/503 retryable true) → 로컬 패치 4파일(api.py responses['5XX']·test_openapi 검사·README 4xx/5xx·docs/openapi.json 재생성 20,201→22,945B md5 c17618f3) = t406-patch-openapi-5xx-error-contract.patch 7,129B md5 2c3461a6 · 검증 t406-invoice-api-openapi-5xx-check-2027-01-02.md 5,099B·t406-openapi-5xx-verify.json 2,207B · 패치 후 pytest 335 passed in 7.45s·7/7 5XX ErrorEnvelope·원복 후 git apply --check exit 0·로컬 클론 fc83a3f clean. 공개 push·배포·라이브 수정 0. ④ delivered 4건 등재(1쪽 9,182B·패치 7,129B·검증 md 5,099B·verify json 2,207B)·가장 오래된 4건(12-29 Drive 1쪽·12-31 T-387 md+png 2장)을 archive/doking3/delivered-archive-2027-01-02-t406.json 이관 → 20/20. completed 12건 유지(T-406 in_progress·완료 등재 안 함). 메일(01-01 12:30 이후): Gmail 8통·NAVER INBOX 9통·Junk 1통 — 도킹3 심사·반려·정산·보안 변동 0·AI-POT 1급 발표 0. Q-01~Q-08 blocked 유지·공개 수정 0·decisions 신규 0. check_agent ✓·check_all 실패 0."
  },
- "mood": "01-02 10:13 T-406: ① Q-08 D-DAY decisions 신규 0 → 발송 0·보류·유지 권고(3일 연속 2행). ③ 3호 OpenAPI 5XX 오류 계약 패치 7,129B·pytest 335·공개 0. ④ delivered 4건 등재 20/20. ② 11:05 RapidAPI 실측은 11:15 별도 회차. Q-01~Q-08 blocked.",
+ "mood": "01-02 11:15 T-406 마감: ② 11:05 scheduled 1행 Successful 14,129 ms(3일 연속 2행 끝)·공개 Test 86%(18/21 적중)·검산 20/20·100% 도달 01-13[추정]. ① Q-08 D-DAY 결정 0·발송 0·blocked. delivered 20/20·completed 12/12.",
  "current": [
   {
    "title": "도킹3 2호 (피그마 다국어 검수)",
@@ -58,7 +58,7 @@
    "kind": "active",
    "progress": 92,
    "status": "",
-   "note": "01-02 T-406③: OpenAPI 5XX 오류 계약 누락(4XX만 선언·라이브 5XX 0) → 로컬 패치 4파일(pytest 335·apply --check 0·공개 0). 01-01 48h: /health 콜드·웜 불일치·OpenAPI 오류 계약(fc83a3f). 남은 병목 = 중복 트리거(wfperm·deprecatedplan blocked)."
+   "note": "01-02 T-406: ② 11:05 scheduled 1행 Successful 14,129 ms(3일 연속 2행 끝)·공개 Test 86%(18/21 적중)·100% 도달 01-13[추정]. ③ OpenAPI 5XX 오류 계약 로컬 패치(pytest 335·공개 0). 01-01 48h /health 콜드·웜(fc83a3f). 남은 병목 = 중복(wfperm·deprecatedplan blocked)."
   },
   {
    "title": "도킹3 1호 (VS코드 스니펫)",
@@ -72,7 +72,7 @@
    "kind": "routine",
    "progress": null,
    "status": "",
-   "note": "12-30 11:43 48h 회차: 3호 오류 추적 ID(1119caa·pytest 333)·404 힌트·README 코드표 + 5호 retainer NaN/Infinity(cb36a1e·회귀 22/22) 실제 수정. 1~5호 전수 재측정 이상 0 · 메일 변동 0 · Q-01~Q-07 blocked."
+   "note": "01-02 11:15 T-406② RapidAPI 실측(1행 Successful·Test 86%·tracker §19·검산 20/20). 12-30 11:43 48h: 3호 오류 추적 ID·404 힌트 + 5호 retainer NaN/Infinity 수정. 다음 정기 48h = 01-03 11:43. Q-01~Q-08 blocked."
   },
   {
    "title": "도킹3 5호 (WonBack 달러 애드센스 웹툴)",
@@ -83,6 +83,11 @@
   }
  ],
  "completed": [
+  {
+   "at": "11:23",
+   "title": "T-406 마감 — ① Q-08(D-DAY 01-02) decisions 신규 0·발송 0·blocked 유지·1쪽 §7 오늘 실측 1줄 갱신(9,844B) ② RapidAPI 01-02 11:05 scheduled 1행 Successful 14,129 ms(1차 502 no-deploy 587 ms→2차 200 13,540 ms)·3일 연속 2행 중복 끝(최근 12일 2행 6일/1행 6일)·Hub Health SUCCESS 11:05:27·공개 Test 86%(18/21·88→86·§18-5 적중)·Latency 562→1407 ms·Analytics 32/17/49(12-02~01-02) ③ tracker §19·증거 7장·검산 49행 20/20 exit 0·100% 도달 01-13[추정]·01-03 시나리오 86% ④ 직접 GET /health 200 0.247 s·delivered 20/20·메일 10:15 이후 신규 0·AI-POT 0",
+   "note": "11:23 KST. beat 11:16:12(R-2027-01-02-1000 auth=ok·gh api user 확인). ① Q-08: decisions/doking3.jsonl 3행 그대로(마지막 d-1219-003) → 결정 0·blocked·발송 0·requests 8/8 유지, 초안 Drive 7,036B 그대로. 1쪽 t402-q08-rapidapi-support-1page-2027-01-01.md §7 에 오늘 1행 실측 1줄 추가(9,182→9,844B md5 286b0bde). ② 11:05 scheduled 실행 ID testexecution_1b3d6ae4-882e-4dbf-a9f9-edb10acb651f, 스텝1 502 no-deploy(date 02:05:14 GMT·rndr-id d73b2e11-9495-4b92)→스텝2 200(time 1798855527=11:05:27·uvicorn·rndr-id 8f825840-e460-4505), Schedule 1개 Every 1 day 변경 0, Save/Discard 비활성. 공개 배지: Test 86%·Latency 1407ms(562→)·SL 100%·Popularity 8.8·평점 0. ③ tracker §19(66,055→73,903B)·evidence 2027-01-02 md(11,050B)·캡처 7장(상단 계정 배너 잘라 저장). t379-rolling14-verify.py 01-02 1행·관측 86% 반영·exit 0·49행(32/17)·관측 20/20·직접=재귀·100% 도달일 01-13·01-03 시나리오 1행성공 86%/2행성공 86%/1성공1실패 82%/1행실패 81%/2행실패 77%. ④ delivered 20/20(오래된 8건 delivered-archive-2027-01-02-t406b.json 이관·갱신 2건+신규 8건)·completed 12/12(가장 오래된 T-355·T-359·T-363→completed-archive-2027-01-02-t406.json). 직접 GET /health 11:16:20 200 0.247s 84B(웜). 메일 10:15 이후 Gmail 0·NAVER INBOX 0·Junk 0·AI-POT 0. Q-01~Q-08 blocked·공개 수정 0."
+  },
   {
    "at": "12:30",
    "title": "T-402 마감 — ① Q-08(rq-doking3-rapidapi-support, due 01-02 D-1) 점검: decisions 신규 0·Drive 초안 7,036B md5 62dc6249 그대로(발송 0)·30초 결정 1쪽 작성(3일 연속 2행·최근 11일 중 6일 2행·Test 88% 22/25·0원·플레이스홀더 4곳만·승인/보류/폐기) ② delivered 보정: 48h md 9,902→9,893B·패치 2파일 등재(815B·3,071B)·트래커 중복 2줄→1줄(66,055B)·가장 오래된 Drive 초안 archive → 20/20 ③ Q-07 4패치 apply --check 4/4·회귀 21/21·48h 23/23·pytest 335 대조 ④ 메일 12:20 이후 신규 0·AI-POT 1급 발표 0",
@@ -216,21 +221,6 @@
     "https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/commit/c55ceae",
     "https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/wonback/regression-19-live-2026-12-28.json"
    ]
-  },
-  {
-   "at": "12:47",
-   "title": "T-355·T-359·T-363 마감 — RapidAPI 12-27 11:05 scheduled 1행 Successful 12,767 ms(1차 200·502 없음·x-render-routing 없음) → 중복 트리거 '해소' · T-347 초안 보관 · requests 7 · Hub Listing Health SUCCESS 11:05:20 · 공개 Test 70% 배지(63→70·16/23 적중)·Latency 580ms·SL 100%·Pop 8.8 · 12-28 48h 사전 점검 1줄 · 미승인 7건 blocked·공개 수정 0",
-   "note": "12:41:09 beat(R-2026-12-27-1600, auth=ok). 12:43~12:45 KST 원격 브라우저(검수자 12:20 example.com 정상 확인)로 Studio 재진입. ① Results: Today at 11:05 AM scheduled 1행뿐(어제 1행) — Successful 12,767 ms · ID testexecution_d0304421-a93c-4c43-8e84-1a9c3a440a26. Execution Report: Http.get 12,507.42 ms 200 OK(502 없음 · x-render-routing 없음 · rndr-id 7bc8f462-a9d7-4d10 · x-render-origin-server uvicorn · date 02:05:20 GMT) → Http.get 258.55 ms 200 OK → Assert.equals 0.01 ms. ② Hub Listing General Health Check Status SUCCESS · Last health check test execution 2026. 12. 27. 오전 11:05:20. ③ 공개 리스팅 화면 70% Test 배지(63→70 · 14일 롤링 16/23=69.6% 적중 13/13) · Latency 580ms(810→) · SL 100% · Pop 8.8 · 플랜 3줄 그대로. → tracker §11 '해소'로 닫음 · T-347 초안(1vdNI0XepMftkDrYywjQJ3fjViJynT1b9) 발송 0 보관 · rq-doking3-rapidapi-support 상정 0 · requests 7 · 공개 수정 0. ④ 12-28 48h 사전 점검 t363-48h-prep-2026-12-27.md(3호 deprecatedplan·wfperm / 5호 guide-boost·serp-ctr·edge(12-28) / 1호 12-30 판정 / 2호 pa06 — 오늘 투자 0·공개 수정 0), next_run 12-28 11:43 KST. ⑤ A-99·A-100: Gmail 12-27 0통(12-26 10통 전부 광고·안내) · NAVER INBOX 변동 0 · Junk 옥션 광고 1통 신규 · decisions 신규 0 → 결재 7건 blocked. 캡처 5장(마스킹/크롭).",
-   "evidence": [
-    "https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/invoice-api/rapidapi-healthcheck-evidence-2026-12-27.md",
-    "https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/invoice-api/rapidapi-test-recovery-tracker-2026-12-19.md",
-    "https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/invoice-api/rapidapi-healthcheck-results-2026-12-27.png",
-    "https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/invoice-api/rapidapi-healthcheck-exec-report-2026-12-27-row1-headers.png",
-    "https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/invoice-api/rapidapi-healthcheck-exec-report-2026-12-27-row1-steps.png",
-    "https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/invoice-api/rapidapi-hublisting-healthcheck-success-2026-12-27.png",
-    "https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/invoice-api/rapidapi-public-listing-metrics-plans-2026-12-27.png",
-    "https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/t363-48h-prep-2026-12-27.md"
-   ]
   }
  ],
  "improve": [
@@ -353,46 +343,6 @@
  ],
  "delivered": [
   {
-   "at": "12-31 10:10",
-   "path": "office/keyring/assets/invoice-api/t387-rapidapi-exec-report-2026-12-30-row1-headers.png",
-   "bytes": 272184
-  },
-  {
-   "at": "12-31 10:10",
-   "path": "office/keyring/assets/invoice-api/t387-rapidapi-exec-report-2026-12-30-row2-headers.png",
-   "bytes": 291785
-  },
-  {
-   "at": "12-31 10:10",
-   "path": "office/keyring/assets/invoice-api/t387-rapidapi-analytics-summary-2026-12-30.png",
-   "bytes": 113617
-  },
-  {
-   "at": "12-31 12:20",
-   "path": "office/keyring/assets/invoice-api/rapidapi-healthcheck-evidence-2026-12-31.md",
-   "bytes": 9228
-  },
-  {
-   "at": "12-31 12:20",
-   "path": "office/keyring/assets/invoice-api/t391-rapidapi-support-inquiry-0won-verdict-2026-12-31.md",
-   "bytes": 5425
-  },
-  {
-   "at": "12-31 12:20",
-   "path": "office/keyring/assets/invoice-api/rapidapi-healthcheck-results-2026-12-31.png",
-   "bytes": 394990
-  },
-  {
-   "at": "12-31 12:20",
-   "path": "office/keyring/assets/invoice-api/rapidapi-healthcheck-exec-report-2026-12-31-row1-headers.png",
-   "bytes": 254516
-  },
-  {
-   "at": "12-31 12:20",
-   "path": "office/keyring/assets/invoice-api/rapidapi-healthcheck-exec-report-2026-12-31-row2-headers.png",
-   "bytes": 254608
-  },
-  {
    "at": "12-31 12:20",
    "path": "office/keyring/assets/invoice-api/rapidapi-hublisting-healthcheck-success-2026-12-31.png",
    "bytes": 100185
@@ -418,9 +368,9 @@
    "bytes": 11460
   },
   {
-   "at": "01-01 12:20",
+   "at": "01-02 11:23",
    "path": "office/keyring/assets/invoice-api/rapidapi-test-recovery-tracker-2026-12-19.md",
-   "bytes": 66055
+   "bytes": 73903
   },
   {
    "at": "01-01 12:30",
@@ -433,9 +383,9 @@
    "bytes": 3071
   },
   {
-   "at": "01-02 10:13",
+   "at": "01-02 11:23",
    "path": "office/keyring/assets/invoice-api/t402-q08-rapidapi-support-1page-2027-01-01.md",
-   "bytes": 9182
+   "bytes": 9844
   },
   {
    "at": "01-02 10:13",
@@ -451,6 +401,46 @@
    "at": "01-02 10:13",
    "path": "office/keyring/assets/invoice-api/t406-openapi-5xx-verify.json",
    "bytes": 2207
+  },
+  {
+   "at": "01-02 11:23",
+   "path": "office/keyring/assets/invoice-api/rapidapi-healthcheck-evidence-2027-01-02.md",
+   "bytes": 11050
+  },
+  {
+   "at": "01-02 11:23",
+   "path": "office/keyring/assets/invoice-api/rapidapi-healthcheck-results-2027-01-02.png",
+   "bytes": 153492
+  },
+  {
+   "at": "01-02 11:23",
+   "path": "office/keyring/assets/invoice-api/rapidapi-healthcheck-exec-report-2027-01-02-row1.png",
+   "bytes": 73575
+  },
+  {
+   "at": "01-02 11:23",
+   "path": "office/keyring/assets/invoice-api/rapidapi-healthcheck-exec-report-2027-01-02-row1-headers.png",
+   "bytes": 74387
+  },
+  {
+   "at": "01-02 11:23",
+   "path": "office/keyring/assets/invoice-api/rapidapi-hublisting-healthcheck-success-2027-01-02.png",
+   "bytes": 57023
+  },
+  {
+   "at": "01-02 11:23",
+   "path": "office/keyring/assets/invoice-api/rapidapi-public-listing-metrics-plans-2027-01-02.png",
+   "bytes": 28950
+  },
+  {
+   "at": "01-02 11:23",
+   "path": "office/keyring/assets/invoice-api/rapidapi-schedule-single-2027-01-02.png",
+   "bytes": 30437
+  },
+  {
+   "at": "01-02 11:23",
+   "path": "office/keyring/assets/invoice-api/rapidapi-tests-analytics-summary-2027-01-02.png",
+   "bytes": 37646
   }
  ],
  "ui": {

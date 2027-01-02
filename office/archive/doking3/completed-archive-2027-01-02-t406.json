@@ -1,0 +1,23 @@
+{
+ "schema": 1,
+ "kind": "completed-archive",
+ "id": "doking3",
+ "note": "카드 completed 상한(12건) 때문에 01-02 11:15 회차(T-406②)에서 내린 가장 오래된 완료 기록 1건(12-27 T-355·T-359·T-363). 카드에서 지워도 근거는 남긴다.",
+ "items": [
+  {
+   "at": "12:47",
+   "title": "T-355·T-359·T-363 마감 — RapidAPI 12-27 11:05 scheduled 1행 Successful 12,767 ms(1차 200·502 없음·x-render-routing 없음) → 중복 트리거 '해소' · T-347 초안 보관 · requests 7 · Hub Listing Health SUCCESS 11:05:20 · 공개 Test 70% 배지(63→70·16/23 적중)·Latency 580ms·SL 100%·Pop 8.8 · 12-28 48h 사전 점검 1줄 · 미승인 7건 blocked·공개 수정 0",
+   "note": "12:41:09 beat(R-2026-12-27-1600, auth=ok). 12:43~12:45 KST 원격 브라우저(검수자 12:20 example.com 정상 확인)로 Studio 재진입. ① Results: Today at 11:05 AM scheduled 1행뿐(어제 1행) — Successful 12,767 ms · ID testexecution_d0304421-a93c-4c43-8e84-1a9c3a440a26. Execution Report: Http.get 12,507.42 ms 200 OK(502 없음 · x-render-routing 없음 · rndr-id 7bc8f462-a9d7-4d10 · x-render-origin-server uvicorn · date 02:05:20 GMT) → Http.get 258.55 ms 200 OK → Assert.equals 0.01 ms. ② Hub Listing General Health Check Status SUCCESS · Last health check test execution 2026. 12. 27. 오전 11:05:20. ③ 공개 리스팅 화면 70% Test 배지(63→70 · 14일 롤링 16/23=69.6% 적중 13/13) · Latency 580ms(810→) · SL 100% · Pop 8.8 · 플랜 3줄 그대로. → tracker §11 '해소'로 닫음 · T-347 초안(1vdNI0XepMftkDrYywjQJ3fjViJynT1b9) 발송 0 보관 · rq-doking3-rapidapi-support 상정 0 · requests 7 · 공개 수정 0. ④ 12-28 48h 사전 점검 t363-48h-prep-2026-12-27.md(3호 deprecatedplan·wfperm / 5호 guide-boost·serp-ctr·edge(12-28) / 1호 12-30 판정 / 2호 pa06 — 오늘 투자 0·공개 수정 0), next_run 12-28 11:43 KST. ⑤ A-99·A-100: Gmail 12-27 0통(12-26 10통 전부 광고·안내) · NAVER INBOX 변동 0 · Junk 옥션 광고 1통 신규 · decisions 신규 0 → 결재 7건 blocked. 캡처 5장(마스킹/크롭).",
+   "evidence": [
+    "https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/invoice-api/rapidapi-healthcheck-evidence-2026-12-27.md",
+    "https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/invoice-api/rapidapi-test-recovery-tracker-2026-12-19.md",
+    "https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/invoice-api/rapidapi-healthcheck-results-2026-12-27.png",
+    "https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/invoice-api/rapidapi-healthcheck-exec-report-2026-12-27-row1-headers.png",
+    "https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/invoice-api/rapidapi-healthcheck-exec-report-2026-12-27-row1-steps.png",
+    "https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/invoice-api/rapidapi-hublisting-healthcheck-success-2026-12-27.png",
+    "https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/invoice-api/rapidapi-public-listing-metrics-plans-2026-12-27.png",
+    "https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/t363-48h-prep-2026-12-27.md"
+   ]
+  }
+ ]
+}

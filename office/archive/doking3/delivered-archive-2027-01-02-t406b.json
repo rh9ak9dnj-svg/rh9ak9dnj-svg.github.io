@@ -1,0 +1,48 @@
+{
+ "schema": 1,
+ "kind": "delivered-archive",
+ "id": "doking3",
+ "note": "카드 delivered 상한(20건) 때문에 01-02 11:15 회차(T-406②)에서 내린 가장 오래된 기록 8건(12-31 10:10 3건·12-31 12:20 5건). 카드에서 지워도 근거는 남긴다.",
+ "items": [
+  {
+   "at": "12-31 10:10",
+   "path": "office/keyring/assets/invoice-api/t387-rapidapi-exec-report-2026-12-30-row1-headers.png",
+   "bytes": 272184
+  },
+  {
+   "at": "12-31 10:10",
+   "path": "office/keyring/assets/invoice-api/t387-rapidapi-exec-report-2026-12-30-row2-headers.png",
+   "bytes": 291785
+  },
+  {
+   "at": "12-31 10:10",
+   "path": "office/keyring/assets/invoice-api/t387-rapidapi-analytics-summary-2026-12-30.png",
+   "bytes": 113617
+  },
+  {
+   "at": "12-31 12:20",
+   "path": "office/keyring/assets/invoice-api/rapidapi-healthcheck-evidence-2026-12-31.md",
+   "bytes": 9228
+  },
+  {
+   "at": "12-31 12:20",
+   "path": "office/keyring/assets/invoice-api/t391-rapidapi-support-inquiry-0won-verdict-2026-12-31.md",
+   "bytes": 5425
+  },
+  {
+   "at": "12-31 12:20",
+   "path": "office/keyring/assets/invoice-api/rapidapi-healthcheck-results-2026-12-31.png",
+   "bytes": 394990
+  },
+  {
+   "at": "12-31 12:20",
+   "path": "office/keyring/assets/invoice-api/rapidapi-healthcheck-exec-report-2026-12-31-row1-headers.png",
+   "bytes": 254516
+  },
+  {
+   "at": "12-31 12:20",
+   "path": "office/keyring/assets/invoice-api/rapidapi-healthcheck-exec-report-2026-12-31-row2-headers.png",
+   "bytes": 254608
+  }
+ ]
+}
