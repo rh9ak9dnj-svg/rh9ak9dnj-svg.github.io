@@ -1,0 +1,38 @@
+A-100 메일 확인 기록 — 2027-01-02 12:25~12:28 KST (도킹4 · 회차 R-2027-01-02-1600 · T-411 ④ · 읽기 전용)
+기준: 2027-01-02 10:04 KST(오전 T-407 ④ 확인 끝 · 실제 마지막 확인 10:07) 이후 신규 수신 확인. 발송 0.
+
+방법 (모두 --readonly):
+  gog gmail messages search "newer_than:1d" --max 30 → 8통 (최신 01-02 07:22 · 오전 T-407 확인분과 동일 · 10:07 이후 신규 0)
+  gog gmail messages search "newer_than:6h" --max 20 → 2통 (01-02 07:22 GitHub · 07:00 Trip.com — 모두 오전 기확인)
+  gog gmail messages search "newer_than:2h" → 0통 · "newer_than:1h" → 0통
+  gog gmail messages search "after:2027/01/01 (amazon OR kdp OR kindle OR creativefabrica OR etsy OR ogq OR photomon OR payoneer OR rapidapi OR adsense OR stripe)" → 1통 (01-02 04:02 Amazon.com store-news 마케팅 · 오전 기확인 · KDP/계정 회신 아님)
+  gog gmail messages search "after:2027/01/01 (Doking Press OR KDP OR Kindle Direct Publishing OR Etsy OR Craft)" → 0통
+  gog gmail thread get 1a2729aa20b718ee --sanitize-content → 4통 (SENT 1 · INBOX 2 · DRAFT 1) · 새 답장 0 (마지막 지원팀 회신 12-18 13:11:23)
+  gog gmail drafts get r4676240120882769205 → draft id r4676240120882769205 · message 1a297e2580b858b4 · labelIds ["DRAFT"]
+  naver-mail search --folder INBOX --since 2027-01-01 --limit 50 → 9통 (최신 01-02 02:42 · 오전 확인분과 동일 · 신규 0)
+  naver-mail search --folder Junk --since 2027-01-01 --limit 50 → 3통 (01-02 12:06 G마켓 광고 1통이 10:07 이후 신규)
+  naver-mail search --folder INBOX --since 2026-12-01 --subject etsy / kdp / "creative fabrica" / amazon → 각 0통
+
+결과: 01-02 10:07 이후 **신규 플랫폼 회신 0통**. 신규 수신은 NAVER Junk 광고 1통(01-02 12:06 G마켓)뿐. CF #1857105 답장 0 · 초안 r4676240120882769205 **DRAFT 유지·발송 0**. Etsy 변동 0.
+발신 주소·계정 식별자·수신자 실명 미기재(A-98).
+
+Gmail 01-02 10:07 이후 신규: 0통 (newer_than:1d 8통 = 오전 T-407 확인분 그대로, 최신 01-02 07:22 GitHub 토큰 만료 알림 — 오전 T-407에서 도킹4 미사용 확인 완료)
+- 오전 확인분 8통(01-01 13:59~01-02 07:22): Agoda Price Alerts · Klook Affiliates · duolingo · ChatGPT · OLIVE YOUNG GLOBAL · Amazon.com (store-news) · Trip.com · GitHub — 전부 비플랫폼(오전 T-407 a100 기록 참조)
+
+■ CF #1857105
+- 스레드 1a2729aa20b718ee 4통 그대로 — SENT 1(12-18 12:56:47) · INBOX 2(12-18 12:58:13 · 12-18 13:11:23) · DRAFT 1(12-21 18:15:23) · 새 답장 0
+- 초안 r4676240120882769205 → message 1a297e2580b858b4 · labelIds ["DRAFT"] — DRAFT 유지 · 발송 0
+
+■ NAVER (01-02 10:07 이후 신규)
+| # | 시각(KST) | 발신 표시 | 제목 요약 | 분류 |
+| --- | --- | --- | --- | --- |
+| 1 | 01-02 12:06 | G마켓 | (광고) 2027년 첫 쇼핑 월첫세일 프로모션 | 비플랫폼(광고 · Junk) |
+- INBOX 신규 0통 (최신 01-02 02:42 쿠팡 주문 안내 — 오전 확인분)
+- NAVER INBOX 제목 필터 etsy / kdp / creative fabrica / amazon → 각 0통
+- 12:06 G마켓은 광고성 → 플랫폼 회신 아님
+
+■ 대기 확인 (대응 0 유지)
+- OGQ 1호 반려 카드 cht_01mb0sarqexskg1n5j07knn41y:1 응답 0 대기 — 01-02 **24일째**(심사 등록일 2026-12-09 기준 날짜 차이 24일 · 12-29 20:00 심사 반려 확정) · 수정·삭제·메일 0 · OGQ 재접속 0.
+- Etsy A-97 — 12-19 18:10 이후 **14일째 변동 0**(경과일 기준 · 01-01 13일째) · 새 메일 0 · 결제 0(포토몬 7,900원 결제 0) · Etsy 작업 0.
+- 사용자 입력 0 — memory/history/2027-01-02.jsonl 사용자 메시지 0(오전 T-407 이후에도 0) → OGQ 반려 카드·Etsy A-97 카드 응답 0.
+- office/decisions/doking4.jsonl 최신 d-1219-014(2026-12-19) 변동 0 → 결재 8건 승인 0 유지(requests 8/8 · pendingApprovals 25건 중 도킹4 8건 승인 대기).

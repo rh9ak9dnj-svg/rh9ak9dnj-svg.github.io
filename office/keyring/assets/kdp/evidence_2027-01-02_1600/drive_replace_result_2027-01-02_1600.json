@@ -1,0 +1,90 @@
+{
+ "round": "R-2027-01-02-1600",
+ "task": "T-411",
+ "at": "2027-01-02T12:30+09:00 (md5·재다운 확인)",
+ "note": "T-411 ②③ 우선순위표 교체·pa33 초안 유지·notes.md 1줄 추가 결과. 보고서·증거에 실제 표시 이름·토큰 원문 미기재.",
+ "replaced": [
+  {
+   "path": "KDP_결재8건_우선순위표_2026-12-30.md",
+   "id": "1YQWA7K1CQLwDCFSXGvIclvht_KSaA1Ls",
+   "before": {
+    "size": 15916,
+    "md5": "3419415a383f585185e4c8bf4b5c60b6",
+    "drive_md5": "3419415a383f585185e4c8bf4b5c60b6"
+   },
+   "after": {
+    "size": 17769,
+    "md5": "4045ccb139be3844d04d71834031854e",
+    "drive_md5": "4045ccb139be3844d04d71834031854e",
+    "drive_size": "17769"
+   },
+   "redownload": {
+    "path": "tmp/t411_priority_verify.md",
+    "size": 17769,
+    "md5": "4045ccb139be3844d04d71834031854e"
+   },
+   "upload_ok": true,
+   "preservedFileId": true,
+   "replaced": true,
+   "match": true
+  }
+ ],
+ "unchanged_checked": [
+  {
+   "path": "KDP_3호_카테고리_고객지원_문의초안_2026-12-24.md",
+   "id": "1VI2A8MAsSXcNdicW7BXBLAQdUu2Xd4mD",
+   "size": 19470,
+   "md5": "3263f7b6e3ec5aaacd73cbc379fee75f",
+   "drive_md5": "3263f7b6e3ec5aaacd73cbc379fee75f",
+   "drive_size": "19470",
+   "match": true,
+   "sent": 0
+  }
+ ],
+ "notes_md": {
+  "path": "scheduled-actions/🔄-kdp-cf-2일-주기-퀄리티-업데이트/notes.md",
+  "before": {
+   "size": 116376
+  },
+  "after": {
+   "size": 117250,
+   "md5": "6baf8358c7d926f08bdd95f7c5051299"
+  },
+  "change": "최상단 체크리스트에 2027-01-02 12:30 KST 사전 점검(T-411) 1줄 추가 — 제출 목표 18:05~18:15·18:30 검수·기준값·로드 순서·A-98 glob·우선순위표 md5"
+ },
+ "daycount": {
+  "convention": "경과일 = 기준일(2027-01-02) − 마감일",
+  "pa29": {
+   "due": "12-20",
+   "elapsed_days": 13,
+   "inbox_inclusive_days": 14
+  },
+  "pa33": {
+   "due": "12-26",
+   "elapsed_days": 7,
+   "inbox_inclusive_days": 8
+  },
+  "pa34": {
+   "due": "12-30",
+   "elapsed_days": 3,
+   "overdue_hours_at_1230": "74h30m",
+   "inbox_inclusive_days": 4
+  },
+  "pa35": {
+   "due": "12-27",
+   "elapsed_days": 6,
+   "inbox_inclusive_days": 7
+  },
+  "ogq_card": {
+   "basis": "심사 등록 2026-12-09 00:04",
+   "date_diff_days": 24,
+   "morning_label": 23,
+   "corrected_label": 24
+  },
+  "etsy_a97": {
+   "basis": "12-19 18:10 이후",
+   "date_diff_days": 14,
+   "inbox_inclusive_days": 15
+  }
+ }
+}

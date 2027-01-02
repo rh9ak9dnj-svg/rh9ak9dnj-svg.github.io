@@ -1,0 +1,52 @@
+{
+ "schema": 1,
+ "kind": "agent-archive",
+ "agent": "doking4",
+ "movedAt": "2027-01-02T12:35:00+09:00",
+ "note": "01-02 16:00 T-411(R-2027-01-02-1600) 회차 갱신 때 completed 상한(12)을 넘은 가장 오래된 1건(12-28 12:18 T-372)과 delivered 교체로 밀려난 직전(01-02 10:08 T-407분) delivered 6건을 원문 그대로 옮겨 두었다. completed 1건, delivered 6건. 화면은 읽지 않는다.",
+ "completed": [
+  {
+   "at": "2026-12-28 12:18",
+   "title": "12-28 T-372 — 시각 자리표시자 정정(보고서 10:09·후보 JSON 18:15/10:04·시뮬 doc) · pa35 A/C/D 비교표·ask 3줄 요약 · A-98 헤더 자동 점검 스크립트(4/4 PASS)",
+   "note": "① T-368 통과 확인. ② 보고서·후보 JSON 2사본·시뮬레이션 문서의 시각 자리표시자를 실제 시각으로 정정 — 보고서 16,143B 42c2e86a·후보 15,164B 2f13c389·시뮬 22,195B 3b88f748, Drive replace 3건 재다운로드 md5 일치. ③ A/C/D 비교표 1장(Drive 1qUSvD…·6,839B 09ddda9d)·pa35 ask 첫머리 3줄 요약+권고 D·evidence 추가. ④ check_amazon_header_masked.py 신설·12-27 18:05 마스킹 4장 4/4 PASS(100%)·미가림 FAIL 확인·notes.md 체크리스트 1줄. A-100 10:08 이후 플랫폼 0. 저장·발송·결제 0."
+  }
+ ],
+ "delivered": [
+  {
+   "at": "2027-01-02 10:08",
+   "drive": "KDP_01-02_T407_CF서명마스킹_우선순위표_대기확인_2027-01-02.md",
+   "bytes": 15073,
+   "id": "1pW36vvgGnpPewJQ5kAAoa-Y0b9oErq-H"
+  },
+  {
+   "at": "2027-01-02 10:08",
+   "drive": "KDP_결재8건_우선순위표_2026-12-30.md",
+   "bytes": 15916,
+   "id": "1YQWA7K1CQLwDCFSXGvIclvht_KSaA1Ls"
+  },
+  {
+   "at": "2027-01-02 10:08",
+   "drive": "cf_signature_masking_2027-01-02_1000.txt",
+   "bytes": 2885,
+   "id": "19mQVhXqlIdDWFT_CV0dE1MRsiil9HEe1"
+  },
+  {
+   "at": "2027-01-02 10:08",
+   "drive": "a100_mail_check_2027-01-02_1000.txt",
+   "bytes": 5835,
+   "id": "1hQGnWAtb4wFiVJ_BCK0RDp_qybIinTMQ"
+  },
+  {
+   "at": "2027-01-02 10:08",
+   "drive": "t407_status_check_2027-01-02_1000.txt",
+   "bytes": 4655,
+   "id": "1P9bPZW4VNlETacHznQUKEmY1WeK7P3sZ"
+  },
+  {
+   "at": "2027-01-02 10:08",
+   "drive": "drive_replace_result_2027-01-02_1000.json",
+   "bytes": 2029,
+   "id": "1lH52coCHpBpegZYiSgPYmF5WTkO_ZTi4"
+  }
+ ]
+}
