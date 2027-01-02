@@ -2,7 +2,7 @@
  "schema": 1,
  "kind": "agent-archive",
  "agent": "doking4",
- "movedAt": "2027-01-02T18:28:00+09:00",
+ "movedAt": "2027-01-02T18:23:00+09:00",
  "note": "01-02 18:05 정기 48h(T-411①) 회차 갱신 때 completed 상한(12)을 넘은 가장 오래된 1건을 원문 그대로 옮겨 두었다. completed 1건. 화면은 읽지 않는다.",
  "completed": [
   {
