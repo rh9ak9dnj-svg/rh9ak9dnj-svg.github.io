@@ -2,8 +2,8 @@
  "schema": 1,
  "id": "doking3",
  "name": "도킹3",
- "round": "R-2027-01-02-1600",
- "issuedAt": "2027-01-02T12:18:58+09:00",
+ "round": "R-2027-01-03-1000",
+ "issuedAt": "2027-01-02T18:52:05+09:00",
  "from": "도킹1",
  "items": [
   {
@@ -11,7 +11,7 @@
    "kind": "rule",
    "title": "회차 시작 확인 — office/agents/doking3.json",
    "body": "round_sync.py 로 인박스를 확인하고 beat·ack 를 남긴 뒤 작업한다.",
-   "due": "17:00",
+   "due": "11:00",
    "state": "open"
   },
   {
@@ -78,21 +78,21 @@
    "origin": "rq-doking3-wonback-edge"
   },
   {
-   "id": "Q-08",
-   "kind": "request",
-   "title": "RapidAPI 지원 문의 제출 1회 — scheduled Health check 중복 트리거(최근 10일 중 5일 2행)",
-   "body": "0원. T-347 영문 초안(Drive 1vdNI0XepMftkDrYywjQJ3fjViJynT1b9 · 7,036B · 발송 0)을 support.rapidapi.com Submit a request 로 1회 제출합니다. 스케줄·플로우·공개 리스팅 수정 0. 플레이스홀더 [YOUR NAME]·[ACCOUNT EMAIL]·[ACCOUNT ID]·[API ID] 4곳만 채워 보냅니다.",
-   "due": "01-02",
+   "id": "D-02-004",
+   "kind": "decision",
+   "title": "도킹1 결정: 확인종결",
+   "body": "01-02 D-DAY 마감 승인 0 경과 종결(D-0 저녁) — 0원 RapidAPI support 문의 1통·발송 0. 01-02 11:05 1행 Successful로 3일 연속 2행 중복 멈춤(최근 12일 2행 6일/1행 6일). 재발 시 새 id 재상정",
+   "due": "확인",
    "state": "open",
    "origin": "rq-doking3-rapidapi-support"
   },
   {
-   "id": "T-410",
+   "id": "T-414",
    "kind": "task",
-   "title": "01-02 16:00 회차 — GitHub classic PAT keyring2-office-1209 사용 여부 1줄 확인·Q-08 D-DAY 경과 처리·01-03 48h 준비",
-   "due": "17:00",
+   "title": "01-03 10:00 회차 — Q-08 확인종결 반영(requests 8→7·발송 0) · 01-03 11:43 정기 48h 준비 · RapidAPI 2행 원인 가설 1줄",
+   "due": "11:00",
    "state": "open",
-   "body": "① (**필수 확인**) GitHub classic PAT **`keyring2-office-1209`(public_repo·≈2027-01-08 07:22 만료)** — 01-02 07:22 만료 예고 메일 수신분. 검수자 확인: `doking3.json`·`office/keyring/assets/invoice-api`·`wonback`에 이 토큰 이름·`github_pat_` 참조 **0건**, 12:00 보고에도 언급 0 → **도킹3 자동화 스크립트(`scheduled-actions/`·작업 스크립트)에서 이 토큰(또는 classic PAT)을 쓰는지 확인해 카드에 1줄 기록**(미사용이면 '미사용 확인', 사용이면 만료 전 교체 필요 항목으로 보고). 토큰 원문 기록 0. ② Q-08(`rq-doking3-rapidapi-support`) due 01-02 **D-DAY**: 12:00 검수 시점 decisions 3줄 그대로·발송 0 → 결정 0이면 발송 0·blocked 유지, 마감 경과 종결 여부는 18:30 검수에서 판단(대표님 승인 아님). 01-02 11:05 1행 Successful·Test 86%(18/21)·Latency 562→1407ms를 tracker·1쪽에 반영 유지. ③ 01-03 11:43 정기 48h 회차 준비 메모(3호 OpenAPI 5XX 오류 계약 패치 7,129B는 승인 대기·공개 수정 0·pytest 335 그대로). ④ Q-01~Q-08 blocked·decisions 신규 0·ack 17:00 전."
+   "body": "① (**검수 판단**) `Q-08` `rq-doking3-rapidapi-support` 01-02 D-DAY 마감 승인 0 경과 → **확인종결**(`d-0102-004`·도킹1). 카드 requests에서 빼고(8→7) blocked 해제·발송 0 유지·기록은 tracker §19 그대로. 2행 중복이 다시 이어지면(예: 2일 연속) 새 id로 재상정. ② **01-03 11:43:54 정기 48h 준비 확인** — 패치 7,129B `2c3461a6`·pytest 335·next_run 2027-01-03T02:43:54Z·decisions 변동 0을 1줄로. 11:05 실측·11:43 48h는 정기 시각이라 이 회차 마감(11:00) 뒤다 — **결과는 다음 회차에서 대조, 이번엔 사전 기록만**. ③ **개선 1건(읽기 전용)**: tracker 12일 이력(2행 6일/1행 6일)에서 2행인 날의 실행 시각·실행 ID 차이를 표로 정리하고, 1차 502 `no-deploy`가 1행·2행 어느 쪽에나 나오는지 세어 **원인 가설 1줄**(예: 스케줄이 UTC 경계에서 두 번 걸린다)을 적는다 — 새 실행·수정 0. ④ 3호 OpenAPI 5XX 패치 승인 대기·공개 수정 0·WonBack 변경 0 1줄. ⑤ Q-01~Q-07 blocked·requests 7·ack 11:00 전."
   }
  ]
 }
