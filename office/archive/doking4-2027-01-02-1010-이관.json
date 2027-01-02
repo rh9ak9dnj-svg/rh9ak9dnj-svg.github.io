@@ -1,0 +1,60 @@
+{
+ "schema": 1,
+ "kind": "agent-archive",
+ "agent": "doking4",
+ "movedAt": "2027-01-02T10:08:00+09:00",
+ "note": "01-02 10:00 T-407(R-2027-01-02-1000) 회차 갱신 때 completed 상한(12)을 넘은 가장 오래된 1건(12-28 10:10 T-368)과 delivered 교체로 밀려난 직전(01-01 12:34 T-403분) delivered 6건을 원문 그대로 옮겨 두었다. completed 1건, delivered 6건. 화면은 읽지 않는다.",
+ "completed": [
+  {
+   "at": "2026-12-28 10:10",
+   "title": "12-28 T-368 — k7-D(`maze workbook for kids ages 4-7`·31자·C10b PASS·후보 6/6 PASS) · reprint ran_at·generated_at 실행 시각 수정(10:05:07) · 12-27 48h 종료 시각 18:21 정정 · A-98 마스킹(b517ec6) 완료 확인 · A-100 플랫폼 신규 0",
+   "note": "① ② A-98 재마스킹 b517ec6 완료 확인 — md5 de8bc95f/5eeac87a/7dea5217/cbc57793, origin/main=로컬, delivered bytes·Drive size 4/4, Drive 재다운로드 md5 4/4, 3호 캡처 검은 박스 육안 확인·notes.md 체크리스트 1줄. ③ k7-D `maze workbook for kids ages 4-7`(31자·새 축 workbook) — Google 자동완성 `maze workbook for kids` 10개(1번 동일 문구)·web_search Amazon 경쟁 상품(B08JDXBNZC·9781671820494·B086PMNJ12 등), reprint_meta_check 후보 6건 전부 PASS·위반 0·exit 0·k7-D C10b PASS·failcase exit 2(14 FAIL), pa35 ask D안 1줄(A/C/D)·시뮬레이션 §4-4·Drive 1lBo7… replace md5 8877e166. ④ ran_at·generated_at 2026-12-28T10:05:07+09:00(전 12-25T18:20:00 고정). ⑤ 12-27 48h 종료 시각 18:22→18:21·Drive 1nHWAN… replace(16603B·bacda9bb). A-100: 12-27 18:20 이후 Gmail 신규 2통(Reddit·AliExpress 프로모션·비플랫폼)·플랫폼 0, CF 새 답장 0·초안 DRAFT·발송 0, NAVER 신규 1통(쿠팡 주문확인·비플랫폼). 증거 9건·보고서 15729B eda1cba7·Drive 18S1oh…·재다운로드 10/10 md5 일치. KDP 저장·Publish·발송·결제 0·data.json 미수정·check_agent 경고 0·check_data PII 0.",
+   "evidence": [
+    "drive:18S1oh_1iq2GFJNVCbPuTaE3LVMSHrXD0",
+    "drive:1MN_tLFLh__xQ26xKfR74nc7qIzHVW3uM",
+    "drive:1PHCaxoFpJaZ7kvz13IXlrc6YILam6DnL",
+    "drive:1_1AteU56aaLyDyX1wS9YBEV_e8f0ZJkG",
+    "data:office/keyring/assets/kdp/KDP_12-28_T368_k7D_ranAt수정_2026-12-28.md",
+    "data:office/keyring/assets/kdp/evidence_2026-12-28_1000/keyword7_D_google_2026-12-28_1000.txt"
+   ]
+  }
+ ],
+ "delivered": [
+  {
+   "at": "2027-01-01 12:34",
+   "drive": "KDP_01-01_T403_실명마스킹_48h사전점검_상태갱신_2027-01-01.md",
+   "bytes": 16818,
+   "id": "1feKo6Jyv7Le8-6Bk2hUGRQZI2e3mLJFd"
+  },
+  {
+   "at": "2027-01-01 12:34",
+   "drive": "KDP_결재8건_우선순위표_2026-12-30.md",
+   "bytes": 15089,
+   "id": "1YQWA7K1CQLwDCFSXGvIclvht_KSaA1Ls"
+  },
+  {
+   "at": "2027-01-01 12:34",
+   "drive": "masking_inventory_2027-01-01_1600.txt",
+   "bytes": 4835,
+   "id": "1-Y2TomRpsXeRWyW5aDrqmL9Q0TEWpEed"
+  },
+  {
+   "at": "2027-01-01 12:34",
+   "drive": "drive_replace_result_2027-01-01_1600.json",
+   "bytes": 4504,
+   "id": "1Im0HBJhBODrwevvkvf3bNLsenbjK6Dye"
+  },
+  {
+   "at": "2027-01-01 12:34",
+   "drive": "a100_mail_check_2027-01-01_1600.txt",
+   "bytes": 3176,
+   "id": "1XDcPGZgSv5Y50NTi7zuwbTkISd4X_p7y"
+  },
+  {
+   "at": "2027-01-01 12:34",
+   "drive": "t403_status_check_2027-01-01_1600.txt",
+   "bytes": 3876,
+   "id": "1iNe4sAudqsDpcGcd4BsmnxEN-D23TCy9"
+  }
+ ]
+}

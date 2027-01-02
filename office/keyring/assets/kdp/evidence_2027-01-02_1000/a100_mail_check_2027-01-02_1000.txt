@@ -1,0 +1,58 @@
+A-100 메일 확인 기록 — 2027-01-02 10:03~10:07 KST (도킹4 · 회차 R-2027-01-02-1000 · T-407 ④)
+기준: 2027-01-01 12:33 KST(직전 A-100 확인 끝 · T-403 ⑤) 이후 신규 플랫폼 회신 확인. 읽기 전용(발송 0).
+
+방법 (모두 --readonly):
+  gog gmail messages search "newer_than:1d" --max 30 → 10통 (01-01 12:33 이후 신규 8통 · 전부 비플랫폼)
+  gog gmail messages search "after:2027/01/01 (amazon OR kdp OR kindle OR creativefabrica OR etsy OR ogq OR photomon OR payoneer OR rapidapi OR adsense OR stripe)" → 1통 (Amazon.com store-news 마케팅 메일 · CATEGORY_PROMOTIONS · KDP/계정 회신 아님)
+  gog gmail messages search "after:2027/01/01 (Doking Press OR KDP OR Kindle Direct Publishing OR Etsy OR Craft)" → 0통
+  gog gmail get 1a2d3587a3e86b54 --sanitize-content → GitHub classic PAT 만료 예정 안내 1통
+  gog gmail thread get 1a2729aa20b718ee --sanitize-content → 4통 (SENT 1 · INBOX 2 · DRAFT 1) · 새 답장 0
+  gog gmail drafts get r4676240120882769205 → draft id r4676240120882769205 · message 1a297e2580b858b4 · labelIds ["DRAFT"]
+  naver-mail search --folder INBOX --since 2027-01-01 --limit 50 → 9통 (01-01 12:33 이후 신규 8통 · 전부 비플랫폼)
+  naver-mail search --folder Junk --since 2027-01-01 --limit 50 → 2통 (01-01 12:33 이후 신규 1통 · 광고)
+  naver-mail search --folder INBOX --since 2026-12-01 --subject etsy / kdp / "creative fabrica" / amazon → 각 0통
+
+결과: 01-01 12:33 이후 **신규 플랫폼 회신 0통**. CF #1857105 답장 0 · 초안 r4676240120882769205 **DRAFT 유지·발송 0**. Etsy 변동 0. 발신 주소·계정 식별자·수신자 실명 미기재(A-98).
+
+Gmail 01-01 12:33 이후 신규 8통 (전부 비플랫폼):
+| # | 시각(KST) | 발신 표시 | 제목 요약 | 분류 |
+| --- | --- | --- | --- | --- |
+| 1 | 01-01 13:59 | Agoda Price Alerts | 가격 알림(프로모션) | 비플랫폼(광고) |
+| 2 | 01-01 15:00 | Klook Affiliates | 신년 캠페인 안내 | 비플랫폼(제휴 프로모션) |
+| 3 | 01-01 17:55 | duolingo | 재참여 유도 안내 | 비플랫폼(프로모션) |
+| 4 | 01-01 21:29 | ChatGPT | 업무 활용 안내 | 비플랫폼(프로모션) |
+| 5 | 01-02 00:24 | OLIVE YOUNG GLOBAL | Global Mall→US 계정 이전·약관 개정 안내 | 비플랫폼(약관) |
+| 6 | 01-02 04:02 | Amazon.com (store-news) | 상품 추천 마케팅 메일 · CATEGORY_PROMOTIONS | 비플랫폼(마케팅 · KDP/계정 회신 아님) |
+| 7 | 01-02 07:00 | Trip.com | 신년 여행 프로모션 | 비플랫폼(프로모션) |
+| 8 | 01-02 07:22 | GitHub | personal access token (classic) 만료 예정 안내 | 비플랫폼(보안 알림 · 아래 1줄) |
+
+- 01-01 12:33 이전 2통(01-01 11:48 ChatGPT · 12:02 Frameo)은 T-403 A-100 기확인.
+- Gmail `after:2027/01/01` 플랫폼 필터 1통은 #6 Amazon.com store-news 마케팅 메일뿐(주문·KDP·심사·계정 회신 아님). Doking Press/KDP/Etsy/Craft 필터 0통.
+
+■ GitHub classic PAT 만료 알림 1줄 (T-407 ④)
+- 01-02 07:22 KST 수신(KST 환산) · 제목 「Your personal access token (classic) is about to expire」 · 본문: classic PAT **이름 `keyring2-office-1209`**(scope public_repo)이 **6일 뒤(약 2027-01-08 07:22 KST)** 만료 예정. 토큰 원문은 기록하지 않음.
+- **도킹4 미사용**: `scheduled-actions/`·`kdp-project/`·`work/` 의 도킹4 자동화에 이 토큰 이름·값 0건(Pickle 기본 GitHub 연동 사용). 도킹4 저장소 안에서는 `office/registry/mailfeed.json`(도킹1 메일 요약)에만 이름이 보임. → 만료돼도 도킹4 작업 영향 0.
+- 12-31 16:18 수신 `keyring1-office-1208`(fine-grained · 약 01-07 만료)과는 별개 토큰. 두 건 모두 대표님 재발급·교체 판단 사항(도킹4 실행 0).
+
+■ CF #1857105
+- 스레드 `1a2729aa20b718ee` **4통 그대로**(SENT 1 · 수신 2 · DRAFT 1) · 새 답장 **0**(마지막 지원팀 회신 12-18 13:11 KST).
+- 초안 `r4676240120882769205` → message `1a297e2580b858b4` · labelIds `["DRAFT"]` — **DRAFT 유지 · 발송 0**.
+
+■ NAVER: 01-01 12:33 이후 INBOX 신규 8통 (전부 비플랫폼):
+| # | 시각(KST) | 발신 표시 | 내용 | 분류 |
+| --- | --- | --- | --- | --- |
+| 1 | 01-01 12:32 | 피카플레이 | 마케팅 동의 안내 (경계 1분 전 · 01-01 확인 직후 도착 추정) | 비플랫폼 |
+| 2 | 01-01 13:45 | 홈플러스 멤버십 | 포인트 소멸 예정 안내 | 비플랫폼 |
+| 3 | 01-01 15:01 | 스타벅스 | 홈페이지 이용약관 개정 안내 | 비플랫폼(약관) |
+| 4 | 01-01 18:06 | 엠브레인 | 소비자 조사 참여 안내 | 비플랫폼 |
+| 5 | 01-01 19:41 | KICC | 카드 결제 내역 안내(쿠팡) | 비플랫폼(결제 알림) |
+| 6 | 01-01 19:41 | 쿠팡 | 주문 내역 확인 안내 | 비플랫폼 |
+| 7 | 01-01 21:27 | Netflix | 신작 공개 안내 | 비플랫폼(프로모션) |
+| 8 | 01-02 02:42 | 쿠팡 | 주문 내역 확인 안내 | 비플랫폼 |
+- Junk 01-01 12:33 이후 신규 1통: 01-02 07:26 교보문고 광고(01-01 11:57 옥션은 T-403 기확인).
+- NAVER `etsy`·`kdp`·`creative fabrica`·`amazon` 제목 필터 각 0통.
+
+■ 대기 확인 (대응 0 유지)
+- OGQ 1호 반려 카드 `cht_01mb0sarqexskg1n5j07knn41y:1` **응답 0** 대기 — 01-01 **22일째** → 01-02 **23일째** 경과 확인(심사 등록일 2026-12-09 기준 · 12-29 20:00 심사 반려 확정). 수정·삭제·메일 0 · OGQ 재접속 0. `memory/history/2027-01-01.jsonl`·`2027-01-02.jsonl` 사용자 입력 메시지 0.
+- Etsy `A-97` — 12-19 18:10 이후 **14일째 변동 0**(01-01 13일째) · 새 메일 0 · 결제 0(포토몬 7,900원 결제 0) · 에츠 샵 작업 0.
+- `office/decisions/doking4.jsonl` 최신 `d-1219-014`(2026-12-19) 변동 0 → 결재 8건 승인 0 유지(requests 8/8).

@@ -1,0 +1,36 @@
+T-407 상태 점검 기록 — 2027-01-02 10:00~10:10 KST (도킹4 · 회차 R-2027-01-02-1000 · Amazon 재접속 0 · 읽기 전용 + 문서 갱신)
+
+■ ① 정기 48h 실행 메모 (오늘 2027-01-02 18:04:57 KST)
+- `scheduled-actions/🔄-kdp-cf-2일-주기-퀄리티-업데이트/meta.json`: `next_run_at 2027-01-02T09:04:57.142954Z` = **2027-01-02 18:04:57 KST** (직전 실행 2026-12-31T09:04:57Z · 48h 간격 · 변동 0)
+- 기준값 **311h 41m / 383h 44m** = 01-01 10:02:46 실측 279h39m46s / 351h42m46s + 32h02m11s = 311h41m57s / 383h44m57s ✓ (12-31 18:09:47 실측 263h46m47s / 335h49m47s + 47h55m10s 와 동일 ✓)
+- 로드 순서: **`example.com` → 7호 `B0HVWBVF1F`(직전 12-31 18:11 checkpoint blocked 이력 → 첫 로드) → 4호 `B0HTZYS3YX` → 6호 `B0HV3MCJX5` → 3호 `B0HTZ9P3NM`** 각 `/dp/` **1회** · 간격 25~45초↑ · checkpoint 즉시 중단·재시도 0 · Amazon 검색 0 · 1호 재시도 0
+- **A-98 검증은 `--glob '*detail_top*'`만**(헤더 캡처만 · `--min-files N`) — A+ 스크롤 캡처 제외 유지
+- 오늘 10:00 회차는 Amazon 재접속 0(정기 48h는 18:04:57 정기 회차에서 실행) · notes.md 최상단 체크리스트(01-01 12:40 절)에 위 값 그대로 있음(수정 0)
+
+■ ② CF 초안 영문 서명 마스킹 (상세 = cf_signature_masking_2027-01-02_1000.txt)
+- `office/keyring/assets/kdp/CF_입점심사_상태확인_메일초안_2026-12-11.md` 52·88행 대소문자 혼합 영문 서명 2곳 → `{표시 이름}` 치환
+- 5,804B `0e2ea316ca42c81be9326ba813663088` → **5,814B `bec7ca5ea8a8a90673f4b2b08bb62059`**
+- `grep -rni` kdp 폴더 전체 → **0건**(치환 전 2건) · 변형(`doho|do_hoon|do-hoon`) 0건 · notes.md 0건 · doking4.json 0건
+- Drive 사본 없음(검색·검수함·도킹-통합본부 확인) → 저장소만 수정·Drive 교체 0
+- 계정 ID `A2V7YQJS36R880`·README 계정 표기 → 대표님 결정 대기 유지(변경 0)
+
+■ ③ 결재·우선순위표 갱신 — KDP_결재8건_우선순위표_2026-12-30.md
+- 15,089B `d0af3ec7a8c18049f02a13c79f5af3fd` → **15,916B `3419415a383f585185e4c8bf4b5c60b6`**
+- Drive `1YQWA7K1CQLwDCFSXGvIclvht_KSaA1Ls` `--replace`(ID 유지·preservedFileId true) · 교체 전 Drive md5 `d0af3ec7…` 일치 → 교체 후 Drive md5 `3419415a…`·15,916B 일치 → 재다운로드 `tmp/t407_priority_verify.md` 15,916B `3419415a383f585185e4c8bf4b5c60b6` 일치
+- 경과(01-02 10:04 KST 기준 · due 12-20·12-26·12-30·12-27): **`pa29` D+13 · `pa33` D+7 · `pa34` D+3(12-30 마감 후 72h04m) · `pa35` D+6**
+- 추천 순 **`pa29 → pa33 → pa35` 유지** · **승인 0 유지**(requests 8/8 · `office/decisions/doking4.jsonl` 최신 `d-1219-014` 12-19 변동 0 · pendingApprovals 8건 승인 대기)
+- `pa33` 초안 `KDP_3호_카테고리_고객지원_문의초안_2026-12-24.md` **19,470B `3263f7b6e3ec5aaacd73cbc379fee75f`** 유지 확인 · Drive `1VI2A8MAsSXcNdicW7BXBLAQdUu2Xd4mD` md5 `3263f7b6e3ec5aaacd73cbc379fee75f`·19,470B 일치 · 발송 0 (수정 0)
+- 3호 카테고리 미반영 **279h39m / 351h42m** 유지(01-01 10:02:46 실측 · 오늘 재접속 0 · 18:04:57 정기 48h 실측 예정)
+- 7호 `B0HVWBVF1F`: 12-31 18:11 `checkpoint/continue` blocked 유지(미실측 · 재시도 0 · 오늘 18:04:57 첫 로드 재확인)
+- `pa34` 후보 6건 PASS(12-31 18:13 재검증) 유지 · `pa35` 권고 D안 `maze workbook for kids ages 4-7`(31자) 유지 · KDP 저장·발행·발송 0
+
+■ ④ 대기 확인 (상세 = a100_mail_check_2027-01-02_1000.txt)
+- 01-01 12:33 이후 Gmail 신규 8통(전부 비플랫폼 · Amazon.com store-news 마케팅 1통은 KDP 회신 아님) · NAVER INBOX 8통 + Junk 1통(전부 비플랫폼) → **플랫폼 회신 0통**
+- GitHub classic PAT `keyring2-office-1209`(public_repo · 약 01-08 만료) 알림 1통 — **도킹4 자동화 미사용 확인**(scheduled-actions·kdp-project·work 0건 · Pickle 기본 GitHub 연동) · 토큰 원문 기록 0
+- CF 스레드 `1a2729aa20b718ee` 4통 그대로 · 새 답장 0 · 초안 `r4676240120882769205` labelIds `["DRAFT"]` · 발송 0
+- OGQ 1호 반려 카드 `cht_01mb0sarqexskg1n5j07knn41y:1` 응답 0 — 22일째(01-01) → **23일째(01-02)** 경과 확인 · 수정·삭제·메일 0 · 재접속 0
+- Etsy `A-97` **14일째 변동 0**(01-01 13일째) · 새 메일 0 · 결제 0
+- 01-01·01-02 대화 기록 사용자 입력 0
+
+■ ⑤ 경계
+- KDP 저장·Publish 0 · 메일 발송 0 · 결제 0 · OGQ 수정/삭제/메일 0 · `office/data.json` 미수정 · Amazon 재접속/검색 0 · 1호 재시도 0 · 토큰 원문·계정 주소·실제 표시 이름 신규 기록 0

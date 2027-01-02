@@ -1,0 +1,66 @@
+{
+ "round": "R-2027-01-02-1000",
+ "task": "T-407",
+ "at": "2027-01-02T10:06+09:00 (md5·재다운 확인)",
+ "note": "T-407 ②③ 문서 치환·우선순위표 교체·Drive 사본 확인 결과. 보고서·증거에 실제 표시 이름·토큰 원문 미기재.",
+ "replaced": [
+  {
+   "path": "KDP_결재8건_우선순위표_2026-12-30.md",
+   "id": "1YQWA7K1CQLwDCFSXGvIclvht_KSaA1Ls",
+   "before": {
+    "size": 15089,
+    "md5": "d0af3ec7a8c18049f02a13c79f5af3fd",
+    "drive_md5": "d0af3ec7a8c18049f02a13c79f5af3fd"
+   },
+   "after": {
+    "size": 15916,
+    "md5": "3419415a383f585185e4c8bf4b5c60b6",
+    "drive_md5": "3419415a383f585185e4c8bf4b5c60b6",
+    "drive_size": "15916"
+   },
+   "redownload": {
+    "path": "tmp/t407_priority_verify.md",
+    "size": 15916,
+    "md5": "3419415a383f585185e4c8bf4b5c60b6"
+   },
+   "upload_ok": true,
+   "preservedFileId": true,
+   "replaced": true,
+   "match": true
+  }
+ ],
+ "cf_draft": {
+  "path": "CF_입점심사_상태확인_메일초안_2026-12-11.md",
+  "before": {
+   "size": 5804,
+   "md5": "0e2ea316ca42c81be9326ba813663088"
+  },
+  "after": {
+   "size": 5814,
+   "md5": "bec7ca5ea8a8a90673f4b2b08bb62059"
+  },
+  "masked_lines": [
+   52,
+   88
+  ],
+  "drive_copy_found": false,
+  "drive_replace": 0,
+  "drive_check": "gog drive search 'CF_입점심사_상태확인_메일초안' 무관 5건뿐 · name contains '2026-12-11' 6건 중 0 · 검수함 1lVrnofEJZMHkfq6K2ziEscEbbgjdHege(100건/has_more)·도킹-통합본부 1Xg4cs8pYJu4FCk7QuDQa3GnxKSpKWSWS(22건) 목록 0 · 12-11 T-160 기록은 data: 근거만",
+  "grep": {
+   "after_case_insensitive_hits": 0,
+   "before_hits": 2,
+   "scope": "repo-doking4/office/keyring/assets/kdp/ (재귀 432파일)"
+  }
+ },
+ "unchanged_checked": [
+  {
+   "path": "KDP_3호_카테고리_고객지원_문의초안_2026-12-24.md",
+   "id": "1VI2A8MAsSXcNdicW7BXBLAQdUu2Xd4mD",
+   "size": 19470,
+   "md5": "3263f7b6e3ec5aaacd73cbc379fee75f",
+   "drive_md5": "3263f7b6e3ec5aaacd73cbc379fee75f",
+   "match": true,
+   "sent": 0
+  }
+ ]
+}
