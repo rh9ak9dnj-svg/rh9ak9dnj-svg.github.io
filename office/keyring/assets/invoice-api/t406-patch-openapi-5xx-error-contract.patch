@@ -1,0 +1,187 @@
+diff --git a/README.md b/README.md
+index 60566ba..1397a27 100644
+--- a/README.md
++++ b/README.md
+@@ -151,7 +151,7 @@ curl -s -X POST localhost:8000/v1/parse/invoice \
+ # verified 2041.8 EUR
+ ```
+ 
+-Error contract (4xx):
++Error contract (4xx/5xx):
+ 
+ ```json
+ {
+@@ -189,7 +189,10 @@ every error answer, and the header alone on the document answers of `/v1/parse/*
+ `/v1/validate/*` and `/v1/export/csv` (`?raw=1` demo answers and `/mcp` key
+ failures included) — a 405 also keeps its `Allow` header. The two static
+ catalogues (`/health`, `/v1/formats`) carry no request id, because nothing about
+-a document can fail there.
++a document can fail there. The OpenAPI document declares this same envelope as
++both the `4XX` and `5XX` response of every operation (5XX: `INTERNAL` 500 and
++`SERVICE_UNAVAILABLE` 503, both `retryable: true`), so a generated client has
++the error type for server failures as well.
+ 
+ ## 5. MCP tools
+ 
+diff --git a/docs/openapi.json b/docs/openapi.json
+index 8345901..d8cfc63 100644
+--- a/docs/openapi.json
++++ b/docs/openapi.json
+@@ -43,6 +43,16 @@
+                 }
+               }
+             }
++          },
++          "5XX": {
++            "description": "The same error envelope for server-side failures: INTERNAL (500, retryable: true) and SERVICE_UNAVAILABLE (503, retryable: true).",
++            "content": {
++              "application/json": {
++                "schema": {
++                  "$ref": "#/components/schemas/ErrorEnvelope"
++                }
++              }
++            }
+           }
+         }
+       }
+@@ -76,6 +86,16 @@
+                 }
+               }
+             }
++          },
++          "5XX": {
++            "description": "The same error envelope for server-side failures: INTERNAL (500, retryable: true) and SERVICE_UNAVAILABLE (503, retryable: true).",
++            "content": {
++              "application/json": {
++                "schema": {
++                  "$ref": "#/components/schemas/ErrorEnvelope"
++                }
++              }
++            }
+           }
+         }
+       }
+@@ -140,6 +160,16 @@
+                 }
+               }
+             }
++          },
++          "5XX": {
++            "description": "The same error envelope for server-side failures: INTERNAL (500, retryable: true) and SERVICE_UNAVAILABLE (503, retryable: true).",
++            "content": {
++              "application/json": {
++                "schema": {
++                  "$ref": "#/components/schemas/ErrorEnvelope"
++                }
++              }
++            }
+           }
+         },
+         "security": [
+@@ -200,6 +230,16 @@
+                 }
+               }
+             }
++          },
++          "5XX": {
++            "description": "The same error envelope for server-side failures: INTERNAL (500, retryable: true) and SERVICE_UNAVAILABLE (503, retryable: true).",
++            "content": {
++              "application/json": {
++                "schema": {
++                  "$ref": "#/components/schemas/ErrorEnvelope"
++                }
++              }
++            }
+           }
+         },
+         "security": [
+@@ -278,6 +318,16 @@
+                 }
+               }
+             }
++          },
++          "5XX": {
++            "description": "The same error envelope for server-side failures: INTERNAL (500, retryable: true) and SERVICE_UNAVAILABLE (503, retryable: true).",
++            "content": {
++              "application/json": {
++                "schema": {
++                  "$ref": "#/components/schemas/ErrorEnvelope"
++                }
++              }
++            }
+           }
+         },
+         "requestBody": {
+@@ -378,6 +428,16 @@
+                 }
+               }
+             }
++          },
++          "5XX": {
++            "description": "The same error envelope for server-side failures: INTERNAL (500, retryable: true) and SERVICE_UNAVAILABLE (503, retryable: true).",
++            "content": {
++              "application/json": {
++                "schema": {
++                  "$ref": "#/components/schemas/ErrorEnvelope"
++                }
++              }
++            }
+           }
+         },
+         "security": [
+@@ -438,6 +498,16 @@
+                 }
+               }
+             }
++          },
++          "5XX": {
++            "description": "The same error envelope for server-side failures: INTERNAL (500, retryable: true) and SERVICE_UNAVAILABLE (503, retryable: true).",
++            "content": {
++              "application/json": {
++                "schema": {
++                  "$ref": "#/components/schemas/ErrorEnvelope"
++                }
++              }
++            }
+           }
+         },
+         "security": [
+diff --git a/invoice_core/api.py b/invoice_core/api.py
+index 8ae4120..f6d5481 100644
+--- a/invoice_core/api.py
++++ b/invoice_core/api.py
+@@ -236,6 +236,17 @@ def _public_openapi() -> dict:
+                     },
+                 }
+             responses["4XX"] = dict(error_response)
++            # README §4 and the ErrorEnvelope description promise the same envelope
++            # for 4xx/5xx, but until 2027-01-02 the document declared only 4XX: a
++            # generated client typed the 500 INTERNAL and 503 SERVICE_UNAVAILABLE
++            # answers (both retryable: true) as an unknown/empty body.
++            responses["5XX"] = {
++                "description": (
++                    "The same error envelope for server-side failures: INTERNAL (500, "
++                    "retryable: true) and SERVICE_UNAVAILABLE (503, retryable: true)."
++                ),
++                "content": {"application/json": {"schema": {"$ref": "#/components/schemas/ErrorEnvelope"}}},
++            }
+     # HTTPValidationError was only ever the schema of that 422; nothing references it now.
+     for orphan in ("HTTPValidationError", "ValidationError"):
+         components.get("schemas", {}).pop(orphan, None)
+diff --git a/tests/test_openapi.py b/tests/test_openapi.py
+index b40f236..080b69d 100644
+--- a/tests/test_openapi.py
++++ b/tests/test_openapi.py
+@@ -88,3 +88,12 @@ def test_errors_are_documented_as_the_envelope_not_httpvalidationerror():
+             if "422" in operation["responses"]:
+                 ref422 = operation["responses"]["422"]["content"]["application/json"]["schema"]["$ref"]
+                 assert ref422 == "#/components/schemas/ErrorEnvelope", (method, path)
++            # Until 2027-01-02 the document declared only 4XX, while README §4 and
++            # ErrorEnvelope promise the same envelope for 4xx/5xx: a generated client
++            # had no type for 500 INTERNAL / 503 SERVICE_UNAVAILABLE (retryable: true).
++            assert "5XX" in operation["responses"], (method, path)
++            ref500 = operation["responses"]["5XX"]["content"]["application/json"]["schema"]["$ref"]
++            assert ref500 == "#/components/schemas/ErrorEnvelope", (method, path)
++            description = operation["responses"]["5XX"]["description"]
++            assert "INTERNAL" in description and "SERVICE_UNAVAILABLE" in description, (method, path)
++            assert "retryable: true" in description, (method, path)

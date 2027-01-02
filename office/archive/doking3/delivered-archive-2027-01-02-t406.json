@@ -1,0 +1,29 @@
+{
+ "schema": 1,
+ "kind": "delivered-archive",
+ "id": "doking3",
+ "note": "카드 delivered 상한(20건) 때문에 01-02 10:00 회차(T-406④)에서 내린 가장 오래된 기록 4건. 카드에서 지워도 근거는 남긴다.",
+ "items": [
+  {
+   "at": "12-29 12:34",
+   "drive": "2026-12-29_도킹3_결재7건_일괄검토_1쪽_v1.md",
+   "id": "1G1GTk3pyPJlLIOQYwKN3O3SYSXzn8vF_",
+   "bytes": 7345
+  },
+  {
+   "at": "12-31 10:10",
+   "path": "office/keyring/assets/invoice-api/t387-rapidapi-dup-502-trace-2026-12-30.md",
+   "bytes": 17720
+  },
+  {
+   "at": "12-31 10:10",
+   "path": "office/keyring/assets/invoice-api/t387-rapidapi-schedule-single-every1day-2026-12-30.png",
+   "bytes": 87596
+  },
+  {
+   "at": "12-31 10:10",
+   "path": "office/keyring/assets/invoice-api/t387-rapidapi-schedule-edit-every24h-2026-12-30.png",
+   "bytes": 117731
+  }
+ ]
+}

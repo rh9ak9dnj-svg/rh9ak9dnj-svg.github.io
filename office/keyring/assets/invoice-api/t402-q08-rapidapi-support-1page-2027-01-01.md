@@ -73,3 +73,10 @@
 - `office/keyring/assets/invoice-api/t347-rapidapi-dup-trigger-inquiry-draft-2026-12-25.md` (영문 초안 원문 · Drive 사본과 md5 동일)
 - `office/keyring/assets/invoice-api/rapidapi-healthcheck-evidence-2027-01-01.md` (01-01 11:05 실측 · 캡처 9장)
 - `office/keyring/assets/invoice-api/rapidapi-test-recovery-tracker-2026-12-19.md` §18 (01-01 · 336시간 슬라이딩 · 19/19 적중 · 01-02~01-14 궤적)
+
+## 7. D-DAY 갱신 (2027-01-02 10:12 KST · `T-406`①)
+
+- **오늘 01-02이 마감일(D-DAY)** — 10:12 KST 기준 `office/decisions/doking3.jsonl` **3행 그대로**(마지막 `d-1219-003`) → `rq-doking3-rapidapi-support` 결정 **0** → `Q-08` **`blocked` 유지 · 발송 0** · 스케줄·플로우·공개 리스팅 수정 0 · Drive 초안 수정 0.
+- **D-DAY 판단 1줄: 보류·유지 권고(요청 내리지 않음)** — `12-30`·`12-31`·`01-01` **3일 연속 2행**(최근 11일 중 6일 2행) 재발 중이므로 아직 폐기할 근거가 없습니다. 오늘 `11:05` 실행에서도 2행 여부는 `11:15` 실측 회차에서 `tracker` §19 와 이 1쪽에 반영합니다.
+- 승인 시 실행 절차는 §4 그대로(초안 1회 제출 · 플레이스홀더 4곳만 · 0원). `requests` **8/8** 유지 · 새 요청 0.
+- 메일(01-01 12:30 KST 이후): Gmail 8통 · NAVER INBOX 9통 · Junk 1통 — 도킹3 심사·반려·정산·보안 변동 0 · `AI-POT 1급 합격자 발표` 0.
