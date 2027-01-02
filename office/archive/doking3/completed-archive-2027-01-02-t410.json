@@ -1,0 +1,26 @@
+{
+ "schema": 1,
+ "kind": "completed-archive",
+ "id": "doking3",
+ "note": "카드 completed 상한(12건) 때문에 01-02 16:00 회차(T-410④)에서 내린 가장 오래된 완료 기록 1건(12-28 48h·T-367 마감, at 12:18). 카드에서 지워도 근거는 남긴다.",
+ "items": [
+  {
+   "at": "12:18",
+   "title": "12-28 48h 퀄리티 업데이트 + T-367 마감 — RapidAPI 11:05 1행 Successful 13,835ms(1차 200·502 없음·3일 연속 1행)·Health SUCCESS 11:05:22·공개 Test 74%(17/23 적중 15/15)·tracker §12 · 3호 콜드 /health 405 봉투+validate/tax-id request_id(1941b87·pytest 329→330) · 5호 404.html 깊은 경로 상대링크 수정+회귀 C9(18→19/19)·sitemap lastmod 6페이지(c55ceae) · 4호 README 가격 $32 정정(93a75e0)",
+   "note": "11:44:36 beat(R-2026-12-28-1000, auth=ok). 11:46~11:52 원격 브라우저로 RapidAPI Studio·공개 리스팅 확인 후 browser_close. T-367: 12-28 11:05 scheduled Today 1행 complete Successful 13,835ms·ID testexecution_d9f52d44-fdb4-4e31-a1ba-590dd3876f48 — 1차 Http.get 13,504.86ms 200 OK(date 02:05:22 GMT·rndr-id 3c8a0e4c-cd0f-4fcd·x-render-origin-server uvicorn·x-render-routing 없음·502 없음) → 2차 329.11ms 200 → Assert 0.01ms. Hub Listing Health Check Status SUCCESS·툴팁 2026. 12. 28. 오전 11:05:22·Save/Discard 비활성. Schedule Every 1440 minutes 1개(변경 0). 공개 74% Test(17/23=73.9%·14일 롤링 15/15)·8.8 Popularity·100% SL·580ms·평점 0·플랜 3줄 그대로·구독자 1. 3일 연속 1행 → 중복 트리거 해소 유지·T-347 초안 발송 0·rq-doking3-rapidapi-support 상정 0. 증거 rapidapi-healthcheck-evidence-2026-12-28.md+캡처 4장(마스킹 크롭)·tracker §12. 실측: 1호 내려받기 144·설치 13·v0.3.3·평점 0·updateCount 5·순위 2/50·1/50·3/50·40/50·148/148·claims 30 / 2호 162/162·claims 41·zip↔dist 3/3·Polar $19 200 / 3호 pytest 329→330·콜드 첫 /health 502 0.295s→200·18 URL 200·320/375/414px 0px·Polar $29 200 / 4호 vitest 159·tsc 0·zip↔dist 5파일 sha256 일치 / 5호 회귀 18→19/19. 수정 4건+문서 1건: M1 3호 health.py 경량 405 를 API 핸들러와 같은 7키 봉투로(라이브 PUT /health 405 봉투 확인) · M2 3호 validate_tax_id_endpoint request_id 본문+X-Request-Id 헤더(라이브 직접·게이트웨이 200 확인) · M3 5호 404.html 상대링크→루트 절대경로(깊은 404 에서 CSS·버튼 재404 수정·회귀 C9 신설·19/19) · M4 5호 sitemap lastmod 6페이지 12-24 정정 · M5 4호 README €29→$32(EUR 결제 €29) 문서만(코드·zip 동결). 결재 7건 blocked(decisions 신규 0·마지막 d-1219-003)·wonback-edge 12-28 마감 미승인 경과 유지·공개 수정 0(잠긴 파일). A-99·A-100: Gmail 24h 4통(광고·ChatGPT·Reddit·AliExpress)·NAVER 12-28 4통(Microsoft 주문·KB카드 명세서·브랜드커넥트·쿠팡) — 도킹3 변동 0. 증거 t367-round-48h-2026-12-28.md.",
+   "evidence": [
+    "https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/invoice-api/rapidapi-healthcheck-evidence-2026-12-28.md",
+    "https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/invoice-api/rapidapi-test-recovery-tracker-2026-12-19.md",
+    "https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/invoice-api/rapidapi-healthcheck-results-2026-12-28.png",
+    "https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/invoice-api/rapidapi-healthcheck-exec-report-2026-12-28-steps.png",
+    "https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/invoice-api/rapidapi-hublisting-healthcheck-success-2026-12-28.png",
+    "https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/invoice-api/rapidapi-public-listing-metrics-plans-2026-12-28.png",
+    "https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/t367-round-48h-2026-12-28.md",
+    "https://github.com/rh9ak9dnj-svg/global-invoice-api/commit/1941b87",
+    "https://github.com/rh9ak9dnj-svg/framer-layout-qa/commit/93a75e0",
+    "https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/commit/c55ceae",
+    "https://github.com/rh9ak9dnj-svg/rh9ak9dnj-svg.github.io/blob/main/office/keyring/assets/wonback/regression-19-live-2026-12-28.json"
+   ]
+  }
+ ]
+}
