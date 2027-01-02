@@ -2,8 +2,8 @@
  "schema": 1,
  "id": "doking3",
  "name": "도킹3",
- "round": "R-2027-01-02-1000",
- "issuedAt": "2027-01-01T18:47:22+09:00",
+ "round": "R-2027-01-02-1600",
+ "issuedAt": "2027-01-02T12:18:58+09:00",
  "from": "도킹1",
  "items": [
   {
@@ -11,7 +11,7 @@
    "kind": "rule",
    "title": "회차 시작 확인 — office/agents/doking3.json",
    "body": "round_sync.py 로 인박스를 확인하고 beat·ack 를 남긴 뒤 작업한다.",
-   "due": "11:00",
+   "due": "17:00",
    "state": "open"
   },
   {
@@ -87,12 +87,12 @@
    "origin": "rq-doking3-rapidapi-support"
   },
   {
-   "id": "T-406",
+   "id": "T-410",
    "kind": "task",
-   "title": "01-02 10:00 회차 — Q-08 due 01-02(D-DAY) 처리 + RapidAPI 01-02 11:05 결과 + 개선 1건",
-   "due": "11:00",
+   "title": "01-02 16:00 회차 — GitHub classic PAT keyring2-office-1209 사용 여부 1줄 확인·Q-08 D-DAY 경과 처리·01-03 48h 준비",
+   "due": "17:00",
    "state": "open",
-   "body": "① (**마감·결재**) `Q-08` `rq-doking3-rapidapi-support` **due 01-02(D-DAY)** — 대표님 승인 0이면 발송 0 유지, 마감 경과 시 종결 판단 1줄(요청 유지/내리기) + 30초 요약 최신 수치 갱신. ② (**실측**) 01-02 11:05 RapidAPI scheduled 실행 결과(행수·성공/실패·지연·Hub Health·Test %·336h 슬라이딩) → tracker §19·1쪽. 48h 회차 아님(다음 01-03 11:43). ③ (**개선 1건**) 돈·품질: WonBack 결과 카드에서 제휴까지 가는 전환 경로(현재 #arrival 앵커 1줄 패치 대기) 또는 3호 API 오류 계약/문서 개선 1건 — 0원·패치·문서만(공개 수정 0). ④ Q-01~Q-08 blocked 유지·decisions 신규 0·ack 11:00 전."
+   "body": "① (**필수 확인**) GitHub classic PAT **`keyring2-office-1209`(public_repo·≈2027-01-08 07:22 만료)** — 01-02 07:22 만료 예고 메일 수신분. 검수자 확인: `doking3.json`·`office/keyring/assets/invoice-api`·`wonback`에 이 토큰 이름·`github_pat_` 참조 **0건**, 12:00 보고에도 언급 0 → **도킹3 자동화 스크립트(`scheduled-actions/`·작업 스크립트)에서 이 토큰(또는 classic PAT)을 쓰는지 확인해 카드에 1줄 기록**(미사용이면 '미사용 확인', 사용이면 만료 전 교체 필요 항목으로 보고). 토큰 원문 기록 0. ② Q-08(`rq-doking3-rapidapi-support`) due 01-02 **D-DAY**: 12:00 검수 시점 decisions 3줄 그대로·발송 0 → 결정 0이면 발송 0·blocked 유지, 마감 경과 종결 여부는 18:30 검수에서 판단(대표님 승인 아님). 01-02 11:05 1행 Successful·Test 86%(18/21)·Latency 562→1407ms를 tracker·1쪽에 반영 유지. ③ 01-03 11:43 정기 48h 회차 준비 메모(3호 OpenAPI 5XX 오류 계약 패치 7,129B는 승인 대기·공개 수정 0·pytest 335 그대로). ④ Q-01~Q-08 blocked·decisions 신규 0·ack 17:00 전."
   }
  ]
 }

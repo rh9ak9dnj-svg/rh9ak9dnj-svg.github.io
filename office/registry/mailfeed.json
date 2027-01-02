@@ -1,15 +1,15 @@
 {
  "schema": 1,
  "kind": "mailfeed",
- "asOf": "2027-01-02T09:45:00+09:00",
+ "asOf": "2027-01-02T12:14:00+09:00",
  "note": "도킹1이 Gmail·네이버 메일을 대신 읽고 정산·승인·보안·반려·심사만 요약한다. 발신자 주소·제목 원문·본문·인증번호·계정 주소·토큰 원문은 넣지 않는다. 원문은 각자 메일함에서 확인하고, ref 는 확인용 위치 표시다.",
  "source": {
   "mailboxes": [
    "Gmail",
    "네이버"
   ],
-  "window": "2026-12-30~2027-01-02 08:01",
-  "note": "01-02 07:50~08:01 아침 전체 스캔(Gmail after:2026/12/31 10통·네이버 01-01 07:00 이후 INBOX 9통·Junk 2통)에서 mailfeed 대상 신규 2건을 반영: ① 01-02 07:22 GitHub classic PAT keyring2-office-1209(public_repo) 약 6일 뒤(≈01-08 07:22) 만료 ② 01-02 00:24 OLIVE YOUNG GLOBAL Global Mall→US 계정 이전 01-31(PT) 종료·약관 02-01(PT) 개정(한국 배송 이용자 변동 없음). 기존 9건 유지(신규 0·변동 없음). 비대상(기록 안 함): Gmail 프로모션 8통(Trip.com·Amazon·ChatGPT 2·Duolingo·Klook·Agoda·Frameo), 네이버 쿠팡 주문 2·KICC·Netflix·스타벅스(제목만)·피카플레이·Riot Games·Junk 광고 2. 발신자 주소·제목 원문·본문·인증번호·계정 주소·토큰 원문 0건."
+  "window": "2026-12-30~2027-01-02 12:14",
+  "note": "01-02 07:50~08:01 아침 전체 스캔(Gmail after:2026/12/31 10통·네이버 01-01 07:00 이후 INBOX 9통·Junk 2통)에서 mailfeed 대상 신규 2건을 반영: ① 01-02 07:22 GitHub classic PAT keyring2-office-1209(public_repo) 약 6일 뒤(≈01-08 07:22) 만료 ② 01-02 00:24 OLIVE YOUNG GLOBAL Global Mall→US 계정 이전 01-31(PT) 종료·약관 02-01(PT) 개정(한국 배송 이용자 변동 없음). 기존 9건 유지(신규 0·변동 없음). 비대상(기록 안 함): Gmail 프로모션 8통(Trip.com·Amazon·ChatGPT 2·Duolingo·Klook·Agoda·Frameo), 네이버 쿠팡 주문 2·KICC·Netflix·스타벅스(제목만)·피카플레이·Riot Games·Junk 광고 2. 발신자 주소·제목 원문·본문·인증번호·계정 주소·토큰 원문 0건. | 12:14 재확인(검수): Gmail after:2027/01/01 10통(최신 07:22 GitHub classic PAT 만료 예고·이미 등재) · 네이버 INBOX since 01-01 9통(최신 02:42 쿠팡 주문)·Junk 3통(신규 12:06 G마켓 광고) — 정산·승인·보안·반려·심사 신규 0건 → 11건 변동 0."
  },
  "items": [
   {
