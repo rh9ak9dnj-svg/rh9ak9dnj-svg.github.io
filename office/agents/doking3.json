@@ -12,7 +12,7 @@
  },
  "ack": {
   "round": "R-2027-01-02-1000",
-  "at": "10:15",
+  "at": "11:23",
   "items": {
    "A-90": "done",
    "Q-01": "blocked",
@@ -23,7 +23,7 @@
    "Q-06": "blocked",
    "Q-07": "blocked",
    "Q-08": "blocked",
-   "T-406": "in_progress"
+   "T-406": "done"
   },
   "blockedBy": {
    "Q-01": "rq-doking3-creator 대표님 결재 대기(D+19)",
@@ -33,9 +33,9 @@
    "Q-05": "rq-doking3-guide-boost 대표님 결재 대기(decisions 없음 — D+9·공개 수정 0)",
    "Q-06": "rq-doking3-serp-ctr 대표님 결재 대기(D+7·최종 문안 확정·공개 수정 0)",
    "Q-07": "rq-doking3-wonback-edge 대표님 결재 대기(D+5·패치 4개 ready·apply --check 4/4·적용 0·신규 0·공개 수정 0)",
-   "Q-08": "rq-doking3-rapidapi-support 대표님 결재 대기(D-DAY 01-02·신규 0·0원·발송 0·보류·유지 권고·1쪽 9,182B·오늘 11:05 2행 여부는 11:15 실측)"
+   "Q-08": "rq-doking3-rapidapi-support 대표님 결재 대기(D-DAY 01-02 경과·결정 0·발송 0·01-02 1행으로 2행 중복 끝·보류·유지 권고·1쪽 9,844B)"
   },
-  "note": "10:06:44 beat(R-2027-01-02-1000 auth=ok gh api user 확인) ~ 10:15 ack. ① T-406① Q-08(rq-doking3-rapidapi-support·due 01-02 D-DAY): office/decisions/doking3.jsonl 3행 그대로(마지막 d-1219-003) 신규 0 → blocked·발송 0·스케줄/리스팅 수정 0. D-DAY 판단 1줄 = 보류·유지 권고(요청 내리지 않음) — 12-30·12-31·01-01 3일 연속 2행(최근 11일 중 6일 2행) 재발 중, 오늘 11:05 실행 2행 여부는 11:15 실측 후 반영. 1쪽 요약 t402-q08-rapidapi-support-1page-2027-01-01.md §7 D-DAY 갱신(8,173→9,182B·md5 162494f6)·requests 8/8 유지·note 1줄 추가. ② 11:05 RapidAPI scheduled 실측+tracker §19+T-406 done 은 11:15 별도 예약 몫(오늘 미실행). ③ 개선 1건 = 3호 Invoice Core API OpenAPI 오류 계약 5XX 누락(저장소·라이브 /openapi.json 7/7 오퍼레이션 4XX만·5XX 0, README §4·ErrorEnvelope 는 4xx/5xx 봉투 약속·INTERNAL 500/503 retryable true) → 로컬 패치 4파일(api.py responses['5XX']·test_openapi 검사·README 4xx/5xx·docs/openapi.json 재생성 20,201→22,945B md5 c17618f3) = t406-patch-openapi-5xx-error-contract.patch 7,129B md5 2c3461a6 · 검증 t406-invoice-api-openapi-5xx-check-2027-01-02.md 5,099B·t406-openapi-5xx-verify.json 2,207B · 패치 후 pytest 335 passed in 7.45s·7/7 5XX ErrorEnvelope·원복 후 git apply --check exit 0·로컬 클론 fc83a3f clean. 공개 push·배포·라이브 수정 0. ④ delivered 4건 등재(1쪽 9,182B·패치 7,129B·검증 md 5,099B·verify json 2,207B)·가장 오래된 4건(12-29 Drive 1쪽·12-31 T-387 md+png 2장)을 archive/doking3/delivered-archive-2027-01-02-t406.json 이관 → 20/20. completed 12건 유지(T-406 in_progress·완료 등재 안 함). 메일(01-01 12:30 이후): Gmail 8통·NAVER INBOX 9통·Junk 1통 — 도킹3 심사·반려·정산·보안 변동 0·AI-POT 1급 발표 0. Q-01~Q-08 blocked 유지·공개 수정 0·decisions 신규 0. check_agent ✓·check_all 실패 0."
+  "note": "11:16:12 beat(R-2027-01-02-1000 auth=ok gh api user 확인) ~ 11:23 ack. T-406 ② 마감(①과 ③은 10:15 회차 완료). ② 01-02 11:05 RapidAPI scheduled = 1행 Successful 14,129 ms — 1차 502 no-deploy 587 ms → 2차 200 13,540 ms, 실행 ID testexecution_1b3d6ae4-882e-4dbf-a9f9-edb10acb651f, date 02:05:14→02:05:27 GMT. 3일 연속 2행(12-30~01-01) 끝, 최근 12일 2행 6일/1행 6일, 스케줄 1개 Every 1 day 변경 0. Hub Health SUCCESS 2027. 1. 2. 오전 11:05:27. 공개 Test 86%(18/21, 88→86, §18-5 「1행 성공」 적중)·Latency 1407 ms(562→)·SL 100%·Popularity 8.8·평점 0. Studio Analytics 12-02~01-02 32 Successful·17 Failed·49 Total = 로그 49행 일치. t379-rolling14-verify.py 49행·관측 20/20 적중·exit 0·100% 도달일 01-13[추정]·01-03 시나리오 1행성공 86%/2행모두성공 86%/1성공1실패 82%/1행실패 81%/2행모두실패 77%. 직접 GET /health 11:16:20 200 0.247 s(웜·uvicorn). tracker §19(73,903B)·evidence 2027-01-02 md(11,050B)+캡처 7장·1쪽 §7 1줄 갱신(9,844B md5 286b0bde). delivered 20/20(오래된 8건 archive)·completed 12/12(T-406 done·가장 오래된 1건 archive). Q-01~Q-08 blocked 유지·decisions 3행 그대로(마지막 d-1219-003)·공개 수정 0·메일 10:15 이후 신규 0(Gmail 0·NAVER INBOX 0·Junk 0)·AI-POT 1급 발표 0. check_agent ✓·check_all 실패 0."
  },
  "mood": "01-02 11:15 T-406 마감: ② 11:05 scheduled 1행 Successful 14,129 ms(3일 연속 2행 끝)·공개 Test 86%(18/21 적중)·검산 20/20·100% 도달 01-13[추정]. ① Q-08 D-DAY 결정 0·발송 0·blocked. delivered 20/20·completed 12/12.",
  "current": [
