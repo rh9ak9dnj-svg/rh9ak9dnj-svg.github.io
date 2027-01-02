@@ -1,0 +1,37 @@
+{
+ "checked_at": "2027-01-02 09:55:25",
+ "wall_load_s": 3.25,
+ "nav": {
+  "ttfb": 432,
+  "dcl": 3209,
+  "load": 3239,
+  "res": 31,
+  "transferKB": 0,
+  "slowest": [
+   [
+    "https://public.litt.ly/Uh2Y6EQmF4askYbzDQ2a4vIm6sp171LY/static/js/main.1735768b.",
+    1693
+   ],
+   [
+    "https://cpay.payple.kr/js/v1/payment.js?v=20250611090000",
+    1665
+   ],
+   [
+    "https://gpay.payple.kr/common/js/gpay-1.0.1.js",
+    1478
+   ],
+   [
+    "https://developers.kakao.com/sdk/js/kakao.min.js",
+    812
+   ],
+   [
+    "https://www.googletagmanager.com/gtm.js?id=GTM-MCB5G6BX&l=littlyDataLayer",
+    88
+   ],
+   [
+    "https://public.litt.ly/Uh2Y6EQmF4askYbzDQ2a4vIm6sp171LY/static/css/main.04e8428d",
+    57
+   ]
+  ]
+ }
+}
