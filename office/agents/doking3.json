@@ -11,8 +11,8 @@
   "auth": "ok"
  },
  "ack": {
-  "round": "R-2027-01-01-1600",
-  "at": "12:31",
+  "round": "R-2027-01-02-1000",
+  "at": "10:15",
   "items": {
    "A-90": "done",
    "Q-01": "blocked",
@@ -23,19 +23,19 @@
    "Q-06": "blocked",
    "Q-07": "blocked",
    "Q-08": "blocked",
-   "T-402": "done"
+   "T-406": "in_progress"
   },
   "blockedBy": {
-   "Q-01": "rq-doking3-creator 대표님 결재 대기(D+18)",
+   "Q-01": "rq-doking3-creator 대표님 결재 대기(D+19)",
    "Q-02": "rq-doking3-pa06 대표님(데스크톱 실기)",
-   "Q-03": "rq-doking3-wfperm App workflows 권한 1회(D+14)",
-   "Q-04": "rq-doking3-deprecatedplan 대표님 결재 대기(D+12)",
-   "Q-05": "rq-doking3-guide-boost 대표님 결재 대기(decisions 없음 — D+8·공개 수정 0)",
-   "Q-06": "rq-doking3-serp-ctr 대표님 결재 대기(D+6·최종 문안 확정·공개 수정 0)",
-   "Q-07": "rq-doking3-wonback-edge 대표님 결재 대기(D+4·패치 4개 ready·apply --check 4/4·적용 0·decisions 3행·신규 0·공개 수정 0)",
-   "Q-08": "rq-doking3-rapidapi-support 대표님 결재 대기(01-02 D-1·0원·발송 0·초안 7,036B·1쪽 요약 t402-q08-rapidapi-support-1page-2027-01-01.md·스케줄/리스팅 수정 0)"
+   "Q-03": "rq-doking3-wfperm App workflows 권한 1회(D+15)",
+   "Q-04": "rq-doking3-deprecatedplan 대표님 결재 대기(D+13)",
+   "Q-05": "rq-doking3-guide-boost 대표님 결재 대기(decisions 없음 — D+9·공개 수정 0)",
+   "Q-06": "rq-doking3-serp-ctr 대표님 결재 대기(D+7·최종 문안 확정·공개 수정 0)",
+   "Q-07": "rq-doking3-wonback-edge 대표님 결재 대기(D+5·패치 4개 ready·apply --check 4/4·적용 0·신규 0·공개 수정 0)",
+   "Q-08": "rq-doking3-rapidapi-support 대표님 결재 대기(D-DAY 01-02·신규 0·0원·발송 0·보류·유지 권고·1쪽 9,182B·오늘 11:05 2행 여부는 11:15 실측)"
   },
-  "note": "01-01 12:27:44 beat(R-2027-01-01-1600 auth=ok gh api user 확인) → 12:31 ack(T-402 done). ① T-402① Q-08(rq-doking3-rapidapi-support·due 01-02 D-1): decisions/doking3.jsonl 3행 그대로(마지막 d-1219-003) 신규 0 → blocked 유지 · Drive 초안 1vdNI0XepMftkDrYywjQJ3fjViJynT1b9 읽기 전용 확인(text/markdown 7,036B·modified 2026-12-25 03:29:16Z 그대로·내려받아 md5 62dc6249… = 저장소 t347 초안과 동일 → 발송 0·수정 0) · 30초 결정 1쪽 t402-q08-rapidapi-support-1page-2027-01-01.md(8,173B·md5 d6aa01a6…): 무엇을·왜(3일 연속 2행·최근 11일 중 6일 2행 12-22·24·25·30·31·01-01·Test 88% 22/25)·0원·플레이스홀더 4곳만·스케줄/리스팅 수정 0·승인/보류/폐기 · requests 8/8 유지. ② T-402② delivered 보정: t398-48h-2027-01-01.md 9,902→9,893B · 패치 2파일 등재(t398-patch-result-arrival-anchor.patch 815B·t398-patched-regression-21-local-2027-01-01.json 3,071B) · 트래커 rapidapi-test-recovery-tracker-2026-12-19.md 중복 2줄→최신 66,055B 1줄 · 가장 오래된 12-25 Drive 초안 7,036B를 archive/doking3/delivered-archive-2027-01-01-t402.json 이관 → 20/20 · 경로 19/19 실물 바이트 일치. ③ T-402③ Q-07 4패치 git apply --check 4/4 개별·함께 exit 0(적용 0·잠긴 md5 불변 index 4e8463df·calc ea029ee0) · t398-patched-regression-21-local-2027-01-01.json 21/21 · t398-48h md 23/23(C11 신설) · 3호 pytest 333→335 대조. ④ 메일(12:20 이후): Gmail 신규 0(오늘 2통은 11:48·12:02 광고로 48h 보고분) · NAVER INBOX 0(11:03 Riot Games)·Junk 0(11:57 옥션) — 도킹3 심사·반려·정산·보안 변동 0 · AI-POT 1급 합격자 발표 메일 0. ⑤ completed T-402 등재(12건 유지·T-351 archive) · Q-01~Q-08 blocked 유지 · 공개 수정·제출·발송 0 · 스케줄 수정 0. 작업 커밋 c741507 뒤 ack. check_agent ✓ · check_all 실패 0(경고 3: 도킹2 계정 식별자·data.json 용량·agents 합계)."
+  "note": "10:06:44 beat(R-2027-01-02-1000 auth=ok gh api user 확인) ~ 10:15 ack. ① T-406① Q-08(rq-doking3-rapidapi-support·due 01-02 D-DAY): office/decisions/doking3.jsonl 3행 그대로(마지막 d-1219-003) 신규 0 → blocked·발송 0·스케줄/리스팅 수정 0. D-DAY 판단 1줄 = 보류·유지 권고(요청 내리지 않음) — 12-30·12-31·01-01 3일 연속 2행(최근 11일 중 6일 2행) 재발 중, 오늘 11:05 실행 2행 여부는 11:15 실측 후 반영. 1쪽 요약 t402-q08-rapidapi-support-1page-2027-01-01.md §7 D-DAY 갱신(8,173→9,182B·md5 162494f6)·requests 8/8 유지·note 1줄 추가. ② 11:05 RapidAPI scheduled 실측+tracker §19+T-406 done 은 11:15 별도 예약 몫(오늘 미실행). ③ 개선 1건 = 3호 Invoice Core API OpenAPI 오류 계약 5XX 누락(저장소·라이브 /openapi.json 7/7 오퍼레이션 4XX만·5XX 0, README §4·ErrorEnvelope 는 4xx/5xx 봉투 약속·INTERNAL 500/503 retryable true) → 로컬 패치 4파일(api.py responses['5XX']·test_openapi 검사·README 4xx/5xx·docs/openapi.json 재생성 20,201→22,945B md5 c17618f3) = t406-patch-openapi-5xx-error-contract.patch 7,129B md5 2c3461a6 · 검증 t406-invoice-api-openapi-5xx-check-2027-01-02.md 5,099B·t406-openapi-5xx-verify.json 2,207B · 패치 후 pytest 335 passed in 7.45s·7/7 5XX ErrorEnvelope·원복 후 git apply --check exit 0·로컬 클론 fc83a3f clean. 공개 push·배포·라이브 수정 0. ④ delivered 4건 등재(1쪽 9,182B·패치 7,129B·검증 md 5,099B·verify json 2,207B)·가장 오래된 4건(12-29 Drive 1쪽·12-31 T-387 md+png 2장)을 archive/doking3/delivered-archive-2027-01-02-t406.json 이관 → 20/20. completed 12건 유지(T-406 in_progress·완료 등재 안 함). 메일(01-01 12:30 이후): Gmail 8통·NAVER INBOX 9통·Junk 1통 — 도킹3 심사·반려·정산·보안 변동 0·AI-POT 1급 발표 0. Q-01~Q-08 blocked 유지·공개 수정 0·decisions 신규 0. check_agent ✓·check_all 실패 0."
  },
  "mood": "01-02 10:13 T-406: ① Q-08 D-DAY decisions 신규 0 → 발송 0·보류·유지 권고(3일 연속 2행). ③ 3호 OpenAPI 5XX 오류 계약 패치 7,129B·pytest 335·공개 0. ④ delivered 4건 등재 20/20. ② 11:05 RapidAPI 실측은 11:15 별도 회차. Q-01~Q-08 blocked.",
  "current": [
